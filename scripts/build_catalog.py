@@ -2843,6 +2843,64 @@ def build_catalog():
              "rates": [{"value": 49500, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "全日制或兼读"}]},
         ]
         catalog["programs"].append(env_prog)
+
+    cuhk_sls = load("cuhk-life-sciences-admissions-20261129.json")
+    catalog["sources"].extend(cuhk_sls["sources"])
+    for pid, title, src, scope_text, bg_text in (
+        ("cuhk-biochemistry-rpg-2027", "生物化学研究学位", cuhk_sls["sources"][0],
+         "香港中文大学理学院生命科学学部生物化学。方向包括癌症与细胞免疫、蛋白质与分子生物学、神经与内分泌及食品与中医药。2027/28 研究学位。",
+         "项目页要求具备生物化学、生物学、化学或相关领域的认可大学学位。"),
+        ("cuhk-biology-rpg-2027", "生物学研究学位", cuhk_sls["sources"][1],
+         "香港中文大学理学院生命科学学部生物学。方向包括细胞与分子生物学、动植物及微生物生物技术、生理发育及海洋与环境科学。2027/28 研究学位。",
+         "项目页要求具备生物学或相关领域的认可大学学位。"),
+        ("cuhk-cmb-rpg-2027", "细胞及分子生物学研究学位", cuhk_sls["sources"][2],
+         "香港中文大学理学院生命科学学部细胞及分子生物学。方向包括干细胞、神经细胞、发育生物学、细胞结构与功能及生物信息学。2027/28 研究学位。",
+         "项目页要求具备细胞及分子生物学或相关领域的认可大学学位。"),
+        ("cuhk-envsci-rpg-2027", "环境科学研究学位", cuhk_sls["sources"][3],
+         "香港中文大学理学院生命科学学部环境科学。方向包括环境与分子毒理学、环境生物与化学、环境影响评价、海洋生态污染及废物处理。2027/28 研究学位。",
+         "项目页要求具备环境科学、生物化学、生物学、化学或相关领域的认可大学学位。"),
+    ):
+        sid = src["id"]
+        sls_prog = program(
+            pid, "cuhk", title, ["MPhil", "PhD"], scope_text,
+            "recommended", "项目页建议申请者在提交申请前先联系意向导师讨论研究兴趣。", [sid],
+            "按港中文研究院要求在线提交申请，须完成课程、学位论文及口试。", [sid, "cuhk-gs-requirements"],
+            [
+                deadline("常规主轮截止", "2026-12-01", [sid]),
+                deadline("清理轮截止，须仍有学额", "2027-03-31", [sid]),
+                deadline("HKPFS 向 RGC 初步申请", "2026-12-01", [sid], clock="12:00", degree="PhD", route="HKPFS"),
+                deadline("HKPFS 向港中文提交完整申请", "2026-12-01", [sid], clock="23:59", degree="PhD", route="HKPFS"),
+            ],
+            [sid, "cuhk-gs-requirements", "cuhk-gs-documents", "cuhk-gs-fees"],
+            "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+        )
+        sls_prog["entryUrl"] = src["url"]
+        sls_prog["requirements"] = [
+            {"label": "MPhil 学历", "degrees": ["MPhil"],
+             "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+             "action": "核对学历和本项目对相关专业的要求。", "sourceIds": ["cuhk-gs-requirements", sid]},
+            {"label": "PhD 学历", "degrees": ["PhD"],
+             "text": "按研究院 MPhil–PhD 项目的博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+             "action": "核对博士路线的学历资格，再查项目对相关专业的要求。", "sourceIds": ["cuhk-gs-requirements", sid]},
+            {"label": "本项目学科背景", "text": bg_text,
+             "action": "申请前联系意向导师并核对项目官网要求。", "sourceIds": [sid]},
+            {"label": "英语及申请材料",
+             "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+             "action": "打开研究院当期材料和英语要求，按学位准备。", "sourceIds": ["cuhk-gs-requirements", "cuhk-gs-documents"]},
+        ]
+        sls_prog["finances"] = [
+            {"id": f"{pid}-tuition", "kind": "tuition", "label": "2027/28 学费",
+             "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+             "sourceIds": [sid],
+             "rates": [{"value": 49500, "currency": "HKD", "unit": "year", "cycle": CYCLE, "basis": "academic_year", "condition": "2027/28 学年"}],
+             "action": "确认学习模式和实际费用。"},
+            {"id": f"{pid}-application", "kind": "application_fee", "label": "网申申请费",
+             "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+             "sourceIds": ["cuhk-gs-fees"],
+             "rates": [{"value": 500, "currency": "HKD", "unit": "application", "cycle": None, "basis": "page_reference", "condition": "按网申系统确认"}],
+             "action": "核对网申缴费金额。"},
+        ]
+        catalog["programs"].append(sls_prog)
     sds_affiliated = load("cuhksz-sds-affiliated-20261124.json")
     catalog["sources"].extend(sds_affiliated["sources"])
     catalog["directories"].append(sds_affiliated["directory"])
