@@ -1876,6 +1876,58 @@ def build_catalog():
         {**hku_common_finances[1], "id": "hku-chemistry-2027-tuition", "sourceIds": [fees_source, chem_fees]},
     ]
     catalog["programs"].append(chem)
+    hku_hkust_stem = load("hku-hkust-stem-admissions-20261129.json")
+    catalog["sources"].extend(hku_hkust_stem["sources"])
+    hku_phys_ref, hku_bio_ref, hkust_aes_ref, hkust_espm_ref = (item["id"] for item in hku_hkust_stem["sources"])
+    hku_science_base_reqs = [hku_engineering_requirements[0], hku_engineering_requirements[1], hku_engineering_requirements[3]]
+    hku_central_deadlines = [
+        deadline("校级主轮截止", "2026-12-01", chem_period, clock="23:59"),
+        deadline("校级第一轮补录截止（视余位）", "2027-04-30", chem_period, clock="23:59"),
+        deadline("校级第二轮补录截止（视余位）", "2027-08-31", chem_period, clock="23:59"),
+    ]
+    hku_physics = program(
+        "hku-physics-rpg-2027", "hku", "物理学研究学位", ["MPhil", "PhD"],
+        "香港大学理学院物理学系 MPhil 与 PhD，涵盖天体物理、原子光学与量子物理、凝聚态与材料物理及核与粒子物理；采用研究院 2027/28 校级申请轮次。",
+        "recommended", "物理学系鼓励申请者直接联系意向导师了解具体研究项目，并欢迎参观实验室。", [hku_phys_ref],
+        "经港大研究院（Graduate School）统一网申并按研究院与学系流程审核。", [hku_phys_ref, *chem_period],
+        hku_central_deadlines,
+        [hku_phys_ref, *chem_period, fees_source, *language, mphil_source, phd3_source, phd4_source],
+        "系页所列 2026/27 项目册与奖学金参考标准不能直接套用为 2027/28 必获待遇；补录视主轮后学额。",
+    )
+    hku_physics["entryUrl"] = hku_hkust_stem["sources"][0]["url"]
+    hku_physics["requirements"] = [
+        *hku_science_base_reqs,
+        {"label": "学系研讨会与具体要求", "text": "物理学系要求参与并在学术研讨会上作报告，以及其他学系具体培养要求。",
+         "action": "申请前联系意向导师并核对物理学系与研究院最新说明。", "sourceIds": [hku_phys_ref]},
+    ]
+    hku_physics["finances"] = [
+        {**item, "id": item["id"].replace("hku-dase-", "hku-physics-")} for item in hku_common_finances
+    ] + [
+        {"id": "hku-physics-pgs-reference", "kind": "studentship", "label": "研究生奖学金参考（旧年度口径）",
+         "text": "系页在 2026/27 说明中提及，具二级甲等荣誉或以上学士的全日制 MPhil/PhD 通常可获考虑研究生奖学金（页面列 19,135 港元/月）；2027/28 实际标准与获批资格以研究院审核为准。",
+         "action": "在港大研究院官网核对 2027/28 奖学金标准与条件。", "sourceIds": [hku_phys_ref], "rates": []},
+    ]
+    catalog["programs"].append(hku_physics)
+
+    hku_biosch = program(
+        "hku-biosciences-rpg-2027", "hku", "生物科学研究学位", ["MPhil", "PhD"],
+        "香港大学理学院生物科学学院 MPhil（2 年）与 PhD（3 或 4 年），分生态与生物多样性、分子与细胞生物学两大方向；采用研究院 2027/28 校级申请轮次。",
+        "recommended", "学院强烈建议先浏览各研究方向教师页面并电邮联系意向导师，确认当年是否招收新生及匹配度，再共同拟定研究课题。", [hku_bio_ref],
+        "经港大研究院统一网申并按研究院与学院流程审核。", [hku_bio_ref, *chem_period],
+        hku_central_deadlines,
+        [hku_bio_ref, *chem_period, fees_source, *language, mphil_source, phd3_source, phd4_source],
+        "学院页未单列 2027/28 截止日期与收费，采用港大研究院校级轮次及费用口径；补录视主轮后学额。",
+    )
+    hku_biosch["entryUrl"] = hku_hkust_stem["sources"][1]["url"]
+    hku_biosch["requirements"] = [
+        *hku_science_base_reqs,
+        {"label": "学院课程与研讨会要求", "text": "须修读两门必修课与两门选修课，参与并在研讨会上作报告（MPhil 亦含指导学习）。",
+         "action": "先电邮联系意向导师拟定课题，再按港大研究院网申清单准备材料。", "sourceIds": [hku_bio_ref]},
+    ]
+    hku_biosch["finances"] = [
+        {**item, "id": item["id"].replace("hku-dase-", "hku-biosciences-")} for item in hku_common_finances
+    ]
+    catalog["programs"].append(hku_biosch)
     marine = load("hkust-marine-science-admissions-20261129.json")
     catalog["sources"].extend(marine["sources"])
     marine_refs = [item["id"] for item in marine["sources"]]
@@ -2740,6 +2792,57 @@ def build_catalog():
              ]},
         ])
         polyu_route["sourceIds"] = list(dict.fromkeys(polyu_route["sourceIds"] + ["polyu-eee-20261111-fee", "polyu-eee-20261111-tuition"]))
+
+    for pid, title, ref_id, url, scope_prefix in (
+        ("hkust-aes-rpg-2027", "大气环境科学研究学位", hkust_aes_ref,
+         "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-aes",
+         "香港校区环境及可持续发展学部，2027/28 秋季；涵盖大气环境科学研究。全日制与兼读分开核对，持学生签证或入境许可的非本地学生不可兼读。"),
+        ("hkust-espm-rpg-2027", "环境科学、政策与管理研究学位", hkust_espm_ref,
+         "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-espm",
+         "香港校区环境及可持续发展学部，2027/28 秋季；跨学科环境科学、政策与管理研究。全日制与兼读分开核对，持学生签证或入境许可的非本地学生不可兼读。"),
+    ):
+        env_prog = program(
+            pid, "hkust", title, ["MPhil", "PhD"], scope_prefix,
+            "unknown", "课程目录未注明申请前必须先联系导师，请按学部主页与研究院网申指引核对。", [ref_id],
+            "经港科大霍英东研究生院网申，滚动审理。香港博士奖学金另有 RGC 与港科大两步申请。", [ref_id],
+            [
+                deadline("秋季非本地申请截止", "2027-06-01", [ref_id]),
+                deadline("秋季本地申请截止", "2027-07-15", [ref_id]),
+                deadline("HKPFS 第一步：研究资助局", "2026-12-01", [ref_id], clock="12:00", degree="PhD", route="HKPFS"),
+                deadline("HKPFS 第二步：港科大", "2026-12-01", [ref_id], clock="23:59", degree="PhD", route="HKPFS"),
+            ],
+            [ref_id, fytgs_docs_ref, mech_tuition],
+            "2026/27 春季入学另列，不能使用本卡的秋季截止日期；不套用授课型项目或广州校区要求。",
+        )
+        env_prog["entryUrl"] = url
+        env_prog["requirements"] = [
+            {"label": "MPhil 学历与学制", "degrees": ["MPhil"],
+             "text": "认可院校学士学位或同等资格。标准修读年限为全日制 2 年、兼读 4 年。",
+             "action": "准备学历与成绩证明并核对修读模式。", "sourceIds": [ref_id]},
+            {"label": "PhD 学历与学制", "degrees": ["PhD"],
+             "text": "认可院校学士且成绩优异，或在研究生阶段全日制至少一年、兼读至少两年并表现合格。具相关研究硕士通常全日制 3 年、其余 4 年；兼读 6 年。",
+             "action": "按自己适用的学历路径准备证明并核对学制。", "sourceIds": [ref_id]},
+            {"label": "英语成绩",
+             "text": "IELTS 学术类总分至少 6.5、各项至少 5.5。TOEFL iBT 在 2026 年 1 月 21 日前考试须 80 分，自该日起须 4.5 分（亦列 pBT 550 / 修订纸笔 60）。须单次成绩且不接受居家考试；英语母语或英语授课学士豁免另核。",
+             "action": "按实际考试日期、考试类型与适用豁免核对。", "sourceIds": [ref_id]},
+            {"label": "申请材料与学术推荐",
+             "text": "网申扫描上传身份证明、完整高等教育成绩单与学位证、学校评分制度说明、英语证明、研究计划与过往研究经历，并提名 2 至 5 位学术推荐人在线填报。申请阶段无须邮寄纸质正本，除非项目办公室另行要求。",
+             "action": "按霍英东研究生院材料清单准备扫描件并提前联系 2 至 5 位推荐人。", "sourceIds": [fytgs_docs_ref]},
+            {"label": "兼读与签证身份",
+             "text": "本地与非本地的截止日期分别列出；持学生签证或入境许可的非本地学生不能在香港修读兼读研究学位。",
+             "action": "按签证身份与修读模式核对申请安排。", "sourceIds": [ref_id]},
+        ]
+        env_prog["finances"] = [
+            {"id": f"{pid}-application-fee", "kind": "application_fee", "label": "申请费",
+             "text": "180 港元。", "action": "在申请系统核对付款。",
+             "sourceIds": [ref_id],
+             "rates": [{"value": 180, "currency": "HKD", "unit": "application", "basis": "intake", "cycle": CYCLE, "condition": "经网申缴付"}]},
+            {"id": f"{pid}-tuition", "kind": "tuition", "label": "学费",
+             "text": "2027/28 学年每年 49,500 港元，全日制及兼读适用。", "action": "按入学学年核对教务处费率。",
+             "sourceIds": [mech_tuition],
+             "rates": [{"value": 49500, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "全日制或兼读"}]},
+        ]
+        catalog["programs"].append(env_prog)
     sds_affiliated = load("cuhksz-sds-affiliated-20261124.json")
     catalog["sources"].extend(sds_affiliated["sources"])
     catalog["directories"].append(sds_affiliated["directory"])
