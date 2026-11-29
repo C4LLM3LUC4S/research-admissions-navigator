@@ -14,7 +14,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-CHECKED = "2026-11-29"
+CHECKED = "2026-11-30"
 BASE_SOURCE_DATE = "2026-10-26"
 CYCLE = "2027/28"
 TAGS = ("人工智能", "机器学习", "计算机视觉", "自然语言处理", "机器人与控制", "数据挖掘", "网络与系统", "理论与优化", "数学与统计", "金融与精算", "生物医学与健康", "软件工程与编程语言", "网络安全", "人机交互", "数据库与数据系统", "计算机图形学", "计算机音乐与音频", "环境与可持续发展", "物理与化学", "材料与能源", "土木与机械工程", "经济与管理", "人文与社会科学", "教育学", "设计与创意", "旅游与酒店管理", "电子与集成电路", "生命科学与生物工程", "化学工程")
@@ -2901,6 +2901,271 @@ def build_catalog():
              "action": "核对网申缴费金额。"},
         ]
         catalog["programs"].append(sls_prog)
+
+    relay6 = load("cuhk-sls-polyu-health-admissions-20261129.json")
+    catalog["sources"].extend(relay6["sources"])
+    for pid, title, src, scope_text, bg_text in (
+        ("cuhk-fns-rpg-2027", "食品及营养科学研究学位", relay6["sources"][0],
+         "香港中文大学理学院生命科学学部食品及营养科学。方向包括食品生物活性成分、功能性食品、食品毒理安全、风味品质及营养免疫。2027/28 研究学位。",
+         "项目页要求具备食品科学、营养学或相关领域的认可大学学位。"),
+        ("cuhk-mbt-rpg-2027", "分子生物技术学研究学位", relay6["sources"][1],
+         "香港中文大学理学院生命科学学部分子生物技术学。方向包括动植物与微生物生物技术、基因组/蛋白质组与生信、蛋白质结构与基因工程及免疫神经科学。2027/28 研究学位。",
+         "项目页要求具备分子生物技术、生物化学、生物学或相关领域的认可大学学位。"),
+    ):
+        sid = src["id"]
+        sls_extra = program(
+            pid, "cuhk", title, ["MPhil", "PhD"], scope_text,
+            "recommended", "项目页建议申请者在提交申请前先联系意向导师讨论研究兴趣。", [sid],
+            "按港中文研究院要求在线提交申请，须完成课程、学位论文及口试。", [sid, "cuhk-gs-requirements"],
+            [
+                deadline("常规主轮截止", "2026-12-01", [sid]),
+                deadline("清理轮截止，须仍有学额", "2027-03-31", [sid]),
+                deadline("HKPFS 向 RGC 初步申请", "2026-12-01", [sid], clock="12:00", degree="PhD", route="HKPFS"),
+                deadline("HKPFS 向港中文提交完整申请", "2026-12-01", [sid], clock="23:59", degree="PhD", route="HKPFS"),
+            ],
+            [sid, "cuhk-gs-requirements", "cuhk-gs-documents", "cuhk-gs-fees"],
+            "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+        )
+        sls_extra["entryUrl"] = src["url"]
+        sls_extra["requirements"] = [
+            {"label": "MPhil 学历", "degrees": ["MPhil"],
+             "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+             "action": "核对学历和本项目对相关专业的要求。", "sourceIds": ["cuhk-gs-requirements", sid]},
+            {"label": "PhD 学历", "degrees": ["PhD"],
+             "text": "按研究院 MPhil–PhD 项目的博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+             "action": "核对博士路线的学历资格，再查项目对相关专业的要求。", "sourceIds": ["cuhk-gs-requirements", sid]},
+            {"label": "本项目学科背景", "text": bg_text,
+             "action": "申请前联系意向导师并核对项目官网要求。", "sourceIds": [sid]},
+            {"label": "英语及申请材料",
+             "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+             "action": "打开研究院当期材料和英语要求，按学位准备。", "sourceIds": ["cuhk-gs-requirements", "cuhk-gs-documents"]},
+        ]
+        sls_extra["finances"] = [
+            {"id": f"{pid}-tuition", "kind": "tuition", "label": "2027/28 学费",
+             "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+             "sourceIds": [sid],
+             "rates": [{"value": 49500, "currency": "HKD", "unit": "year", "cycle": CYCLE, "basis": "academic_year", "condition": "2027/28 学年"}],
+             "action": "确认学习模式和实际费用。"},
+            {"id": f"{pid}-application", "kind": "application_fee", "label": "网申申请费",
+             "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+             "sourceIds": ["cuhk-gs-fees"],
+             "rates": [{"value": 500, "currency": "HKD", "unit": "application", "cycle": None, "basis": "page_reference", "condition": "按网申系统确认"}],
+             "action": "核对网申缴费金额。"},
+        ]
+        catalog["programs"].append(sls_extra)
+
+    polyu_base_reqs = [
+        {"label": "MPhil 学历", "degrees": ["MPhil"],
+         "text": "校级通常要求二等荣誉学士或同等资格。",
+         "action": "核对学士学历是否符合校级研究硕士要求。", "sourceIds": ["polyu-rpg-requirements"]},
+        {"label": "PhD 学历", "degrees": ["PhD"],
+         "text": "校级三年制通常要求研究型硕士及学士；四年制可按硕士加学士或一等荣誉学士等资格核对。",
+         "action": "按拟申请的培养路径核对学历和学制。", "sourceIds": ["polyu-rpg-requirements"]},
+        {"label": "英语证明",
+         "text": "校级原文列 IELTS Academic 6.5 或 TOEFL iBT 80（两年内有效）。英语授课学历可核对替代证明。",
+         "action": "核对英语证明方式和成绩有效期。", "sourceIds": ["polyu-rpg-requirements"]},
+    ]
+    for pid, title, src, scope_text, contact_status, contact_text, selection_text, due_date, doc_text, doc_action in (
+        ("polyu-best-rpg-sept-2027", "生物医学工程及体育科技研究学位", relay6["sources"][2],
+         "港理工工程学院生物医学工程及体育科技学系（原 BME），2027 年 9 月，全日制或兼读。",
+         "recommended", "项目页建议直接联系学系教研人员讨论研究机会。",
+         "按校级网申提交标准表格研究计划和学系必交材料。",
+         "2027-05-31",
+         "必交两份学术推荐报告、简历、个人陈述、官网标准表格研究计划及成绩单与学历证书；雇主推荐为选交。",
+         "联系两位学术推荐人并从项目页下载标准研究计划表。"),
+        ("polyu-hti-rpg-sept-2027", "医疗科技及资讯学研究学位", relay6["sources"][3],
+         "港理工医疗及社会科学院医疗科技及资讯学系（HTI），2027 年 9 月，全日制或兼读。含糖尿病与代谢疾病、免疫代谢等重点方向。",
+         "unknown", "研究计划表须注明拟选主导师，具体提前联系要求请查看项目与导师页。",
+         "按校级网申提交指定研究计划与官方学历成绩文件。",
+         "2027-05-31",
+         "须提名两位学术推荐人（须用大学或机构邮箱；拟任理大或合作院校导师及非学术人士不可担任），并交简历、注明拟选主导师的标准表格研究计划及含学分与等级的官方成绩单证书。",
+         "提前确定拟选主导师与两位合规学术推荐人，并准备官方成绩单。"),
+        ("polyu-rs-rpg-sept-2027", "康复治疗科学研究学位", relay6["sources"][4],
+         "港理工医疗及社会科学院康复治疗科学系（RS），2027 年 9 月，全日制或兼读。涵盖神经科学、肌肉骨骼与运动科学、健康老龄化及基层医疗转化研究。",
+         "unknown", "拟任主/副导师不可作为推荐人，申请前联系导师安排请以学系页面为准。",
+         "按校级网申在 4 月 30 日前提交完整材料（早于校级 5 月底常规截止）。",
+         "2027-04-30",
+         "必交完整学位证/成绩单及官方评分说明、两份学术推荐（须官方工作邮箱，拟任主/副导师不可担任）、详列论文（含 DOI、最新 JCR 影响因子与分区）及奖项的简历、标准格式研究计划与个人陈述。",
+         "注意 2027-04-30 较早截止，按清单补齐带 DOI/JCR 信息的简历和评分说明。"),
+        ("polyu-sn-rpg-sept-2027", "护理学研究学位", relay6["sources"][5],
+         "港理工医疗及社会科学院护理学院（SN），2027 年 9 月，全日制或兼读，聚焦循证护理与健康研究。",
+         "unknown", "页面未单列强制提前联系导师要求，可电邮学院核对导师匹配。",
+         "材料不齐的申请不予处理；合适申请者可能获邀参加面试。",
+         "2027-04-09",
+         "必交两份学术推荐报告、简历、标准表格研究计划，以及本科及硕士（如适用）成绩单与学历证明。",
+         "注意 2027-04-09 较早截止，确保全部必交材料齐备后再提交。"),
+    ):
+        sid = src["id"]
+        p_prog = program(
+            pid, "polyu", title, ["MPhil", "PhD"], scope_text,
+            contact_status, contact_text, [sid], selection_text, [sid],
+            [deadline("2027 年 9 月入学截止", due_date, [sid])],
+            [sid, "polyu-rpg-requirements", "polyu-eee-20261111-fee", "polyu-eee-20261111-tuition"],
+            "普通入学截止适用于此处的九月硕博申请。奖学金和推荐报告的额外截止请按对应计划核对。",
+        )
+        p_prog["entryUrl"] = src["url"]
+        p_prog["requirements"] = [
+            *polyu_base_reqs,
+            {"label": "申请材料与推荐人", "text": doc_text, "action": doc_action, "sourceIds": [sid]},
+        ]
+        p_prog["finances"] = [
+            {"id": f"{pid}-application-fee", "kind": "application_fee", "label": "申请费",
+             "text": "2027/28 申请费为 600 港元，提交网申时支付。",
+             "action": "提交网申时核对当期申请费。",
+             "sourceIds": ["polyu-eee-20261111-fee"],
+             "rates": [{"value": 600, "currency": "HKD", "unit": "application", "basis": "intake", "cycle": CYCLE, "condition": "提交申请时缴付"}]},
+            {"id": f"{pid}-tuition", "kind": "tuition", "label": "学费",
+             "text": "2027/28 全日制无助学金每年 99,000 港元，有助学金每年 49,500 港元；兼读每年 49,500 港元。录取后另有注册费及抵扣安排。",
+             "action": "按资助类别和修读模式核对校级学费。",
+             "sourceIds": ["polyu-eee-20261111-tuition"],
+             "rates": [
+                 {"value": 99000, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "全日制无助学金"},
+                 {"value": 49500, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "全日制有助学金"},
+                 {"value": 49500, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "兼读"},
+             ]},
+        ]
+        catalog["programs"].append(p_prog)
+
+    cuhk_med = load("cuhk-medicine-admissions-20261130.json")
+    catalog["sources"].extend(cuhk_med["sources"])
+    for pid, title, src, scope_text, sel_text, extra_reqs in (
+        ("cuhk-biomedsci-rpg-2027", "生物医学研究学位", cuhk_med["sources"][0],
+         "香港中文大学医学院生物医学学部。方向包括肿瘤生物学与实验治疗、神经/血管与代谢生物学、发育与再生生物学。2027/28 研究学位。",
+         "入围申请者将获邀赴香港中文大学参加面试。",
+         [{"label": "学科背景与面试", "text": "优先考虑具生物医学或生命科学相关领域荣誉学士（优先二级甲等荣誉或以上）；入围者须参加面试。",
+           "action": "准备相关学科成绩证明并留意面试通知。", "sourceIds": ["cuhk-biomedsci-gs-2027-20261130"]}]),
+        ("cuhk-transgenomics-rpg-2027", "转化基因组学研究学位", cuhk_med["sources"][1],
+         "香港中文大学医学院外科学部转化基因组学。方向涵盖基因组学、生物信息学、计算生物学、机器学习与深度学习。2027/28 研究学位。",
+         "按港中文研究院要求在线提交申请，须完成课程、学位论文及口试。",
+         []),
+        ("cuhk-publichealth-rpg-2027", "公共卫生研究学位", cuhk_med["sources"][2],
+         "香港中文大学医学院赛马会公共卫生及基层医疗学院。方向涵盖慢病与基层医疗、生信与医疗大数据机器学习、环境健康与传染病及全球卫生。2027/28 研究学位。",
+         "按港中文研究院要求提交申请；硕博课程衔接，经学部批准可按规定互转。",
+         []),
+        ("cuhk-nursing-rpg-2027", "护理学研究学位", cuhk_med["sources"][3],
+         "香港中文大学医学院那打素护理学院。方向包括肿瘤及纾缓护理、心血管代谢及中风护理、老龄化与心理健康。2027/28 研究学位。",
+         "按港中文研究院要求提交申请，必要时须参加面试。",
+         [{"label": "MPhil 英文研究陈述（600 词）", "degrees": ["MPhil"],
+           "text": "MPhil 须提交 600 词英文书面研究兴趣陈述及简要研究计划大纲。标准学制全日制 2 年、兼读 3 年。",
+           "action": "按 600 词要求撰写英文研究兴趣陈述与大纲。", "sourceIds": ["cuhk-nursing-gs-2027-20261130"]},
+          {"label": "PhD 英文研究计划大纲（1,000 词）", "degrees": ["PhD"],
+           "text": "PhD 须提交 1,000 词英文研究计划大纲并阐述所选研究方向依据。标准学制全日制 4 年（具认可研究硕士 3 年）、兼读 64 个月（具认可研究硕士 48 个月）。",
+           "action": "按 1,000 词要求准备英文研究计划大纲及选题依据。", "sourceIds": ["cuhk-nursing-gs-2027-20261130"]}]),
+        ("cuhk-ent-rpg-2027", "耳鼻咽喉与言语沟通科学研究学位", cuhk_med["sources"][4],
+         "香港中文大学医学院耳鼻咽喉—头颈外科及沟通科学学部。方向涵盖微创手术、植入式助听装置、头颈肿瘤标志物、言语吞咽障碍与听力学。2027/28 研究学位。",
+         "按港中文研究院要求在线提交申请及 4 页英文研究计划。",
+         [{"label": "4 页英文研究计划", "text": "除研究院一般材料外，申请者须提交一份 4 页的英文研究计划。",
+           "action": "按 4 页篇幅撰写英文研究计划后上传网申。", "sourceIds": ["cuhk-ent-gs-2027-20261130"]}]),
+    ):
+        sid = src["id"]
+        med_prog = program(
+            pid, "cuhk", title, ["MPhil", "PhD"], scope_text,
+            "unknown", "项目页未注明强制提前联系导师，建议结合学部官网查看导师研究方向。", [sid],
+            sel_text, [sid, "cuhk-gs-requirements"],
+            [
+                deadline("常规主轮截止", "2026-12-01", [sid]),
+                deadline("清理轮截止，须仍有学额", "2027-03-31", [sid]),
+                deadline("HKPFS 向 RGC 初步申请", "2026-12-01", [sid], clock="12:00", degree="PhD", route="HKPFS"),
+                deadline("HKPFS 向港中文提交完整申请", "2026-12-01", [sid], clock="23:59", degree="PhD", route="HKPFS"),
+            ],
+            [sid, "cuhk-gs-requirements", "cuhk-gs-documents", "cuhk-gs-fees"],
+            "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+        )
+        med_prog["entryUrl"] = src["url"]
+        med_prog["requirements"] = [
+            {"label": "MPhil 学历", "degrees": ["MPhil"],
+             "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+             "action": "核对硕士路线的学历资格。", "sourceIds": ["cuhk-gs-requirements", sid]},
+            {"label": "PhD 学历", "degrees": ["PhD"],
+             "text": "按研究院 MPhil–PhD 项目的博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+             "action": "核对博士路线的学历资格。", "sourceIds": ["cuhk-gs-requirements", sid]},
+            *extra_reqs,
+            {"label": "英语及申请材料",
+             "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+             "action": "打开研究院当期材料和英语要求，按学位准备。", "sourceIds": ["cuhk-gs-requirements", "cuhk-gs-documents"]},
+        ]
+        med_prog["finances"] = [
+            {"id": f"{pid}-tuition", "kind": "tuition", "label": "2027/28 学费",
+             "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+             "sourceIds": [sid],
+             "rates": [{"value": 49500, "currency": "HKD", "unit": "year", "cycle": CYCLE, "basis": "academic_year", "condition": "2027/28 学年"}],
+             "action": "确认学习模式和实际费用。"},
+            {"id": f"{pid}-application", "kind": "application_fee", "label": "网申申请费",
+             "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+             "sourceIds": ["cuhk-gs-fees"],
+             "rates": [{"value": 500, "currency": "HKD", "unit": "application", "cycle": None, "basis": "page_reference", "condition": "按网申系统确认"}],
+             "action": "核对网申缴费金额。"},
+        ]
+        catalog["programs"].append(med_prog)
+
+    cuhk_ba = load("cuhk-business-admissions-20261130.json")
+    catalog["sources"].extend(cuhk_ba["sources"])
+    for pid, title, src, phd_only, scope_text in (
+        ("cuhk-dot-rpg-2027", "决策、运营与科技研究学位", cuhk_ba["sources"][0], False,
+         "香港中文大学商学院决策、运营与科技学系。方向涵盖商业经济、管理信息系统、运营管理及量化方法（博弈论、计量与机器学习）。2027/28 研究学位。"),
+        ("cuhk-finance-rpg-2027", "金融学研究学位（MPhil 暂停直接申请）", cuhk_ba["sources"][1], True,
+         "香港中文大学商学院金融学系。方向涵盖行为金融、公司金融、衍生品、实证资产定价及金融市场与机构。项目页注明 MPhil 当前不接受入学申请。"),
+        ("cuhk-accountancy-rpg-2027", "会计学研究学位（MPhil 暂停直接申请）", cuhk_ba["sources"][2], True,
+         "香港中文大学商学院会计学院。方向涵盖财务会计、管理会计与信息系统、审计及国际与中国会计。项目页注明 MPhil 当前不接受入学申请。"),
+        ("cuhk-management-rpg-2027", "管理学研究学位", cuhk_ba["sources"][3], False,
+         "香港中文大学商学院管理学系。方向涵盖组织行为学、人力资源管理、战略管理、国际商务及创业学。2027/28 研究学位。"),
+        ("cuhk-marketing-rpg-2027", "市场学研究学位", cuhk_ba["sources"][4], False,
+         "香港中文大学商学院市场学系。方向涵盖消费者行为、结构计量与机器学习实证建模、博弈与实验分析建模。2027/28 研究学位。"),
+    ):
+        sid = src["id"]
+        ba_note = ("研究院项目页备注 MPhil Stream 当前不接受入学申请，仅开放博士直接申请；普通轮次仅注明日期。"
+                   if phd_only else "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。")
+        ba_prog = program(
+            pid, "cuhk", title, ["MPhil", "PhD"], scope_text,
+            "unknown", "每位学生入读后由院系教师直接指导；申请前是否须先联系导师请核对商学院硕博项目网站。", [sid],
+            "除港中文研究院一般要求外，须满足商学院规定的入学条件并完成书面资格考与论文答辩。", [sid, "cuhk-gs-requirements"],
+            [
+                deadline("常规主轮截止", "2026-12-01", [sid]),
+                deadline("清理轮截止，须仍有学额", "2027-03-31", [sid]),
+                deadline("HKPFS 向 RGC 初步申请", "2026-12-01", [sid], clock="12:00", degree="PhD", route="HKPFS"),
+                deadline("HKPFS 向港中文提交完整申请", "2026-12-01", [sid], clock="23:59", degree="PhD", route="HKPFS"),
+            ],
+            [sid, "cuhk-gs-requirements", "cuhk-gs-documents", "cuhk-gs-fees"],
+            ba_note,
+        )
+        ba_prog["entryUrl"] = src["url"]
+        ba_reqs = []
+        if not phd_only:
+            ba_reqs.append({"label": "MPhil 学历", "degrees": ["MPhil"],
+                            "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+                            "action": "核对硕士路线的学历资格及商学院补充要求。", "sourceIds": ["cuhk-gs-requirements", sid]})
+        ba_reqs.extend([
+            {"label": "PhD 学历", "degrees": ["PhD"],
+             "text": "按研究院 MPhil–PhD 项目的博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+             "action": "核对博士路线的学历资格及商学院补充要求。", "sourceIds": ["cuhk-gs-requirements", sid]},
+            {"label": "商学院特定入学要求",
+             "text": "除研究院一般条件外，须满足港中文商学院设定的具体入学要求（如标准化考试及背景材料，详见商学院项目网站）。",
+             "action": "核对商学院官网公布的具体考试与材料细则。", "sourceIds": [sid]},
+            {"label": "英语及申请材料",
+             "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+             "action": "打开研究院当期材料和英语要求，按学位准备。", "sourceIds": ["cuhk-gs-requirements", "cuhk-gs-documents"]},
+        ])
+        ba_prog["requirements"] = ba_reqs
+        ba_prog["finances"] = [
+            {"id": f"{pid}-tuition", "kind": "tuition", "label": "2027/28 学费",
+             "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+             "sourceIds": [sid],
+             "rates": [{"value": 49500, "currency": "HKD", "unit": "year", "cycle": CYCLE, "basis": "academic_year", "condition": "2027/28 学年"}],
+             "action": "确认学习模式和实际费用。"},
+            {"id": f"{pid}-application", "kind": "application_fee", "label": "网申申请费",
+             "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+             "sourceIds": ["cuhk-gs-fees"],
+             "rates": [{"value": 500, "currency": "HKD", "unit": "application", "cycle": None, "basis": "page_reference", "condition": "按网申系统确认"}],
+             "action": "核对网申缴费金额。"},
+        ]
+        catalog["programs"].append(ba_prog)
+        if phd_only:
+            catalog["directApplicationRoutes"][pid] = {
+                "cycle": CYCLE,
+                "degrees": ["PhD"],
+                "sourceId": sid,
+                "checkedAt": "2026-11-30",
+            }
     sds_affiliated = load("cuhksz-sds-affiliated-20261124.json")
     catalog["sources"].extend(sds_affiliated["sources"])
     catalog["directories"].append(sds_affiliated["directory"])
