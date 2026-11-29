@@ -3166,6 +3166,203 @@ def build_catalog():
                 "sourceId": sid,
                 "checkedAt": "2026-11-30",
             }
+
+    relay9 = load("cuhk-socsci-polyu-bus-admissions-20261130.json")
+    catalog["sources"].extend(relay9["sources"])
+    for pid, title, degs, src, scope_text, contact_text, sel_text, clearing_date, extra_reqs, note_text in (
+        ("cuhk-esgs-rpg-2027", "地球系统与地理信息科学研究学位", ["MPhil", "PhD"], relay9["sources"][0],
+         "香港中文大学跨学院地球系统与地理信息科学学部（ESGS）。方向涵盖卫星遥感、地理信息系统、社会/空间与环境及城市与都市区。2027/28 研究学位。",
+         "项目页未注明强制提前联系导师，可结合学部官网核对导师研究方向。",
+         "按港中文研究院要求在线提交申请及学习计划，入读后须通过两项综合考试。",
+         "2027-03-31",
+         [{"label": "MPhil 学习计划", "degrees": ["MPhil"],
+           "text": "除研究院一般要求外，MPhil 方向须提交学习计划（study plan）供评审。",
+           "action": "撰写学习计划后随网申一并上传。", "sourceIds": ["cuhk-esgs-gs-2027-20261130"]},
+          {"label": "PhD 学习计划与研究证明", "degrees": ["PhD"],
+           "text": "PhD 方向须提交学习计划，并附强学术推荐或已发表论文等研究能力证明。",
+           "action": "准备学习计划、过往论文及学术推荐材料。", "sourceIds": ["cuhk-esgs-gs-2027-20261130"]}],
+         "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。"),
+        ("cuhk-econ-rpg-2027", "经济学研究学位", ["MPhil", "PhD"], relay9["sources"][1],
+         "香港中文大学社会科学院经济学系。2027/28 研究学位，强调经济学与数学/统计基础，不设清理轮。",
+         "项目页未注明强制提前联系导师，建议先核对经济学系招生页要求。",
+         "须在主轮截止前提交完整扫描件；推荐信须于 2026 年 12 月 4 日（或系统更早日期）前送达；无清理轮。",
+         None,
+         [{"label": "学科与 GRE 要求",
+           "text": "MPhil 须经济学或相关学士及良好数学/统计背景；PhD 通常须相关硕士（优秀本科具研究潜力亦可申请）。所有 PhD 及非本地 MPhil（除持香港院校学位之 MPhil）须考 GRE General（院校码 3153、系码 1801；缺 GRE 仍可考虑但处劣势）。",
+           "action": "确认 GRE 考点送分（3153/1801）及 TOEFL 送分代码（0812/84）。", "sourceIds": ["cuhk-econ-gs-2027-20261130"]},
+          {"label": "PhD 研究计划或工作论文", "degrees": ["PhD"],
+           "text": "PhD 申请者须提交约 5 页研究计划及/或已完成的工作论文，并在文件名注明材料类型。",
+           "action": "准备约 5 页研究计划或工作论文并明确标注文档类型。", "sourceIds": ["cuhk-econ-gs-2027-20261130"]},
+          {"label": "推荐信与证明材料",
+           "text": "须缴清申请费后由系统发送推荐邀请；推荐信提交截止为 2026 年 12 月 4 日（PhD 三封、MPhil 两封）。简历所列论文、奖项与实习均须按类合并为单一 PDF 上传证明。",
+           "action": "尽早完成缴费并提醒推荐人于 12 月 4 日前提交。", "sourceIds": ["cuhk-econ-gs-2027-20261130"]}],
+         "项目页明确注明无清理轮（No clearing round），仅设 2026-12-01 主轮；博士 HKPFS 具体时间仅适用于奖学金申请。"),
+        ("cuhk-grm-rpg-2027", "地理与资源管理研究学位", ["MPhil", "PhD"], relay9["sources"][2],
+         "香港中文大学社会科学院地理与资源管理学系。方向涵盖地理空间数据科学、自然环境与资源管理、城市与区域发展、智慧可持续城市及博士计算社会科学（CSS）专修。2027/28 研究学位。",
+         "项目页未注明强制提前联系导师，拟申博士 CSS 专修须在入学前提出。",
+         "所有申请者须提交研究计划；PhD 申请者另须提供硕士论文或学术论文。",
+         "2027-03-31",
+         [{"label": "背景与研究计划",
+           "text": "本科须具地理或其他相关学科基础训练；所有申请者均须提交研究计划。",
+           "action": "准备研究计划并核对地理或相关学科课程背景。", "sourceIds": ["cuhk-grm-gs-2027-20261130"]},
+          {"label": "PhD 硕士学位与论文样本", "degrees": ["PhD"],
+           "text": "PhD 申请者须具地理或相关领域硕士学位，并提交硕士论文或学术论文。",
+           "action": "准备硕士学位证明及硕士论文或代表性学术论文。", "sourceIds": ["cuhk-grm-gs-2027-20261130"]}],
+         "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。"),
+        ("cuhk-psychology-rpg-2027", "心理学研究学位", ["MPhil", "PhD"], relay9["sources"][3],
+         "香港中文大学社会科学院心理学系。涵盖认知、教育、健康与社区、工业组织、毕生发展、神经、知觉、人格、定量、社会心理及博士 CSS 专修。2027/28 研究学位。",
+         "项目页备注：须在研究陈述标题中明确注明拟选意向导师（potential supervisor）。",
+         "全部申请材料（含保密推荐信）须在截止日期当日或之前送达心理学学部。",
+         "2027-03-31",
+         [{"label": "MPhil 绩点与 750 词研究兴趣陈述", "degrees": ["MPhil"],
+           "text": "须具心理学或相关学士且总 GPA ≥ 3.0；提交完整简历、750 词英文研究兴趣陈述与论证、职业目标与规划陈述，并在陈述标题注明意向导师。",
+           "action": "核对 GPA ≥ 3.0，撰写 750 词英文陈述并在标题标明意向导师。", "sourceIds": ["cuhk-psychology-gs-2027-20261130"]},
+          {"label": "PhD 绩点、论文背景与 2,500 词计划", "degrees": ["PhD"],
+           "text": "须具心理学或相关学士、总 GPA ≥ 3.5 或二级甲等以上荣誉，并已完成个人指导研究论文；提交完整简历、2,500 词及以上英文研究计划与职业规划陈述，并在标题注明意向导师。",
+           "action": "准备个人指导研究论文证明及 2,500 词以上英文研究计划。", "sourceIds": ["cuhk-psychology-gs-2027-20261130"]}],
+         "普通轮次仅注明日期，且含推荐信在内的全部材料须在截止日前送达学部；HKPFS 具体时间仅适用于博士奖学金。"),
+        ("cuhk-sociology-rpg-2027", "社会学研究学位", ["MPhil", "PhD"], relay9["sources"][4],
+         "香港中文大学社会科学院社会学系。涵盖比较历史、经济、医学、迁移、组织、社会网络、社会分层、城市社会学及博士 CSS 专修。2027/28 研究学位。",
+         "项目页未注明强制提前联系导师，拟申博士 CSS 专修须在入学前提出。",
+         "优先考虑社科基础扎实且研究兴趣明确者；所有申请者须交研究计划，PhD 须附研究能力证明。",
+         "2027-03-31",
+         [{"label": "学科背景与研究计划",
+           "text": "优先具社会学、人类学或心理学等扎实社科背景者；所有申请者须提交研究计划；PhD 方向须附强学术推荐或过往论文等研究能力证明。",
+           "action": "准备研究计划，博士申请者一并整理论文与推荐证明。", "sourceIds": ["cuhk-sociology-gs-2027-20261130"]}],
+         "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。"),
+        ("cuhk-education-phd-2027", "教育学博士", ["PhD"], relay9["sources"][5],
+         "香港中文大学教育学院。仅列博士（PhD）学位，方向涵盖课程与教学、教育行政与政策、教育心理学及体育运动科学。2027/28 研究学位。",
+         "项目页未注明强制提前联系导师，可结合教育学院官网核对各方向导师。",
+         "须提交英文研究计划与研究能力证明，通过教育学部面试（必要时另设入学笔试）；清理轮较早为 1 月 31 日。",
+         "2027-01-31",
+         [{"label": "教育资历、研究计划与面试", "degrees": ["PhD"],
+           "text": "建议具学位教师教育文凭（PGDE）或同等教育资历/相关经验；须交英文研究计划及过往论文、硕士论文或学术推荐等研究能力证明，并通过学部面试（必要时设笔试）。",
+           "action": "注意 2027-01-31 较早清理轮，备齐英文研究计划并准备面试。", "sourceIds": ["cuhk-education-gs-2027-20261130"]}],
+         "仅列 PhD 学位；清理轮早于多数院系（2027-01-31）；普通轮次仅注明日期，HKPFS 时间仅适用于奖学金申请。"),
+    ):
+        sid = src["id"]
+        c_deadlines = [deadline("常规主轮截止", "2026-12-01", [sid])]
+        if clearing_date:
+            label_cl = "清理轮截止" if pid == "cuhk-education-phd-2027" else "清理轮截止，须仍有学额"
+            c_deadlines.append(deadline(label_cl, clearing_date, [sid]))
+        c_deadlines.extend([
+            deadline("HKPFS 向 RGC 初步申请", "2026-12-01", [sid], clock="12:00", degree="PhD", route="HKPFS"),
+            deadline("HKPFS 向港中文提交完整申请", "2026-12-01", [sid], clock="23:59", degree="PhD", route="HKPFS"),
+        ])
+        c_prog = program(
+            pid, "cuhk", title, degs, scope_text,
+            "unknown", contact_text, [sid], sel_text, [sid, "cuhk-gs-requirements"],
+            c_deadlines, [sid, "cuhk-gs-requirements", "cuhk-gs-documents", "cuhk-gs-fees"], note_text,
+        )
+        c_prog["entryUrl"] = src["url"]
+        c_reqs = []
+        if "MPhil" in degs:
+            c_reqs.append({"label": "MPhil 学历", "degrees": ["MPhil"],
+                           "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+                           "action": "核对硕士路线的学历资格。", "sourceIds": ["cuhk-gs-requirements", sid]})
+        c_reqs.append({"label": "PhD 学历", "degrees": ["PhD"],
+                       "text": "按研究院博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+                       "action": "核对博士路线的学历资格。", "sourceIds": ["cuhk-gs-requirements", sid]})
+        c_reqs.extend(extra_reqs)
+        c_reqs.append({"label": "英语及申请材料",
+                       "text": ("研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历成绩文件与三份推荐。"
+                                if degs == ["PhD"] else
+                                "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。"),
+                       "action": "打开研究院当期材料和英语要求，按学位准备。", "sourceIds": ["cuhk-gs-requirements", "cuhk-gs-documents"]})
+        c_prog["requirements"] = c_reqs
+        c_prog["finances"] = [
+            {"id": f"{pid}-tuition", "kind": "tuition", "label": "2027/28 学费",
+             "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+             "sourceIds": [sid],
+             "rates": [{"value": 49500, "currency": "HKD", "unit": "year", "cycle": CYCLE, "basis": "academic_year", "condition": "2027/28 学年"}],
+             "action": "确认学习模式和实际费用。"},
+            {"id": f"{pid}-application", "kind": "application_fee", "label": "网申申请费",
+             "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+             "sourceIds": ["cuhk-gs-fees"],
+             "rates": [{"value": 500, "currency": "HKD", "unit": "application", "cycle": None, "basis": "page_reference", "condition": "按网申系统确认"}],
+             "action": "核对网申缴费金额。"},
+        ]
+        catalog["programs"].append(c_prog)
+
+    for pid, title, degs, full_time_only, src, scope_text, contact_text, sel_text, due_date, doc_text, doc_action, exam_req, note_text in (
+        ("polyu-af-phd-sept-2027", "会计及金融博士", ["PhD"], True, relay9["sources"][6],
+         "港理工工商管理学院会计及金融学院（AF），2027 年 9 月仅列全日制 PhD（3/4 年制）。方向涵盖会计与审计、公司金融与资产定价。",
+         "拟任理大或合作院校导师及非学术人士不可担任学术推荐人；是否提前联系导师请核对商学院研究学位页。",
+         "按校级网申于 2027 年 2 月 28 日前提交；页面注明优先考虑 12 月 1 日前以理大为首选申请 HKPFS 者。",
+         "2027-02-28",
+         "必交两份学术推荐（须大学或机构邮箱）、简历、个人陈述、标准表格研究计划、过往研究作品及全部本科及硕士（如适用）成绩单与证书。",
+         "注意 2027-02-28 截止，准备过往研究作品、标准研究计划表及两位学术推荐人。",
+         {"label": "GMAT 或 GRE（考点成绩）", "degrees": ["PhD"],
+          "text": "须提交 GMAT Focus Edition / GMAT / GRE 成绩，有效期自考试日起 5 年；仅接受考点（test centre）考试成绩。",
+          "action": "核对 5 年内有效的考点 GMAT/GRE 成绩并上传。", "sourceIds": ["polyu-af-phd-2027-20261130"]},
+         "仅列全日制 PhD；2027-02-28 截止适用于 2027 年 9 月博士申请，HKPFS 截止 12 月 1 日并获优先考虑。"),
+        ("polyu-lms-phd-sept-2027", "物流及航运博士", ["PhD"], True, relay9["sources"][7],
+         "港理工工商管理学院物流及航运学系（LMS），2027 年 9 月仅列全日制 PhD（3/4 年制）。方向涵盖航空管理、海商法与航运金融、海事研究、运营与供应链及交通物流管理。",
+         "拟任理大或合作院校导师及非学术人士不可担任学术推荐人；申请前联系导师安排请核对商学院页面。",
+         "因学额有限，页面强烈建议于 2026 年 12 月 1 日前提交（之后除非首轮仍有余位，通常不予考虑）；系统截止 2027 年 4 月 30 日。",
+         "2027-04-30",
+         "必交两份学术推荐（须大学或机构邮箱）、简历、标准表格研究计划、过往研究作品及全部本科及硕士（如适用）成绩单与证书。",
+         "尽量赶 2026-12-01 首轮提交，备齐标准研究计划表与过往研究作品。",
+         {"label": "GMAT 或 GRE 分数线", "degrees": ["PhD"],
+          "text": "须达 GMAT ≥ 600、GMAT Focus ≥ 575 或 GRE Verbal ≥ 150 且 Quantitative ≥ 162；网申时可暂不提交，但须在注册入学前满足。",
+          "action": "按 GMAT 600 / Focus 575 / GRE V150+Q162 规划考试，确保注册前达标。", "sourceIds": ["polyu-lms-phd-2027-20261130"]},
+         "仅列全日制 PhD；系统截止 2027-04-30，但学系强烈建议 2026-12-01 前递交首轮申请。"),
+        ("polyu-mm-phd-sept-2027", "管理及市场博士", ["PhD"], True, relay9["sources"][8],
+         "港理工工商管理学院管理及市场学系（MM），2027 年 9 月仅列全日制 PhD（3/4 年制）。方向涵盖战略管理、组织行为、管理信息系统、消费者行为及定量营销与战略。",
+         "拟任理大或合作院校导师及非学术人士不可担任学术推荐人；申请前联系导师安排请核对商学院页面。",
+         "因学额有限，强烈建议 2026 年 12 月 1 日前提交（之后仅视首轮余位考虑）；项目截止为 2027 年 1 月 31 日。",
+         "2027-01-31",
+         "必交两份学术推荐（须大学或机构邮箱）、简历、标准表格研究计划、过往研究作品及全部学历成绩单与证书；雇主推荐为选交。",
+         "注意 2027-01-31 较早截止并尽量赶 12 月 1 日首轮，备齐标准研究计划表与过往研究作品。",
+         {"label": "GMAT 或 GRE 分数线（考点成绩）", "degrees": ["PhD"],
+          "text": "须提交 5 年内有效考点考试成绩：常规博士须 GMAT Focus ≥ 605 / GMAT ≥ 650 / 同等 GRE；双博士项目须 GMAT Focus ≥ 525 / GMAT ≥ 550 / 同等 GRE。",
+          "action": "确认考点成绩达到对应轨道最低分数线并上传。", "sourceIds": ["polyu-mm-phd-2027-20261130"]},
+         "仅列全日制 PhD；项目截止 2027-01-31 且强烈建议 2026-12-01 前递交首轮申请。"),
+        ("polyu-apss-rpg-sept-2027", "应用社会科学研究学位", ["MPhil", "PhD"], False, relay9["sources"][9],
+         "港理工医疗及社会科学院应用社会科学系（APSS），2027 年 9 月，全日制或兼读。涵盖家庭/儿童/青年与老龄化、性别/族群与劳动及社会政策等应用社科研究。",
+         "项目页按方向列示多位教师邮箱，可按研究领域提前联系核对导师匹配。",
+         "按校级网申于 2027 年 5 月 31 日前提交标准表格研究计划与必交材料。",
+         "2027-05-31",
+         "必交两份学术推荐、简历、个人陈述、官网标准表格研究计划及全部本科与硕士（如适用）成绩单证书；论文/奖项/执业资格及硕士含重要研究成分证明为选交。",
+         "从项目页下载标准研究计划表，并联系两位学术推荐人。",
+         None,
+         "普通入学截止适用于此处的九月硕博申请。奖学金和推荐报告的额外截止请按对应计划核对。"),
+    ):
+        sid = src["id"]
+        p_prog = program(
+            pid, "polyu", title, degs, scope_text,
+            "unknown", contact_text, [sid], sel_text, [sid],
+            [deadline("2027 年 9 月入学截止", due_date, [sid], degree="PhD" if degs == ["PhD"] else None)],
+            [sid, "polyu-rpg-requirements", "polyu-eee-20261111-fee", "polyu-eee-20261111-tuition"],
+            note_text,
+        )
+        p_prog["entryUrl"] = src["url"]
+        p_reqs = [req for req in polyu_base_reqs if not req.get("degrees") or set(req["degrees"]) <= set(degs)]
+        if exam_req:
+            p_reqs.append(exam_req)
+        p_reqs.append({"label": "申请材料与推荐人", "text": doc_text, "action": doc_action, "sourceIds": [sid]})
+        p_prog["requirements"] = p_reqs
+        tuition_rates = [
+            {"value": 99000, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "全日制无助学金"},
+            {"value": 49500, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "全日制有助学金"},
+        ]
+        if not full_time_only:
+            tuition_rates.append({"value": 49500, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "兼读"})
+        p_prog["finances"] = [
+            {"id": f"{pid}-application-fee", "kind": "application_fee", "label": "申请费",
+             "text": "2027/28 申请费为 600 港元，提交网申时支付。",
+             "action": "提交网申时核对当期申请费。",
+             "sourceIds": ["polyu-eee-20261111-fee"],
+             "rates": [{"value": 600, "currency": "HKD", "unit": "application", "basis": "intake", "cycle": CYCLE, "condition": "提交申请时缴付"}]},
+            {"id": f"{pid}-tuition", "kind": "tuition", "label": "学费",
+             "text": ("2027/28 全日制无助学金每年 99,000 港元，有助学金每年 49,500 港元（本项目仅列全日制）。录取后另有注册费及抵扣安排。"
+                      if full_time_only else
+                      "2027/28 全日制无助学金每年 99,000 港元，有助学金每年 49,500 港元；兼读每年 49,500 港元。录取后另有注册费及抵扣安排。"),
+             "action": "按资助类别和修读模式核对校级学费。",
+             "sourceIds": ["polyu-eee-20261111-tuition"],
+             "rates": tuition_rates},
+        ]
+        catalog["programs"].append(p_prog)
     sds_affiliated = load("cuhksz-sds-affiliated-20261124.json")
     catalog["sources"].extend(sds_affiliated["sources"])
     catalog["directories"].append(sds_affiliated["directory"])
