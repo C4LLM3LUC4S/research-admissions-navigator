@@ -3363,6 +3363,176 @@ def build_catalog():
              "rates": tuition_rates},
         ]
         catalog["programs"].append(p_prog)
+
+    relay10 = load("hkust-sbm-shss-polyu-fh-admissions-20261130.json")
+    catalog["sources"].extend(relay10["sources"])
+    for pid, title, src, sbm_phd_only, scope_text, dls, extra_reqs, note_text in (
+        ("hkust-acct-rpg-2027", "会计学（硕博贯通，MPhil不单独招生）", relay10["sources"][0], True,
+         "香港校区商学院会计学系，2027/28 秋季硕博贯通；MPhil 不开放单独申请，网申须直接选择 PhD。",
+         [("秋季非本地申请截止", "2027-03-15"), ("秋季本地申请截止", "2027-07-15")],
+         [{"label": "MPhil 不单独招生", "text": "课程目录明确：MPhil 仅设于硕博贯通培养方案内，不开放单独申请，网申系统须选择 PhD 项目。",
+           "action": "在港科大网申系统选择 PhD 项目递交。", "sourceIds": ["hkust-acct-2027-20261130"]},
+          {"label": "GMAT 或 GRE 要求", "text": "须提交合格 GMAT 或 GRE 成绩；持港科大商学院 MPhil 学位者可获豁免。",
+           "action": "提前规划 GMAT 或 GRE 考试与送分。", "sourceIds": ["hkust-acct-2027-20261130"]}],
+         "MPhil 仅经硕博贯通培养，不开放单独申请；普通秋季截止仅注明日期，HKPFS 两个具体时间仅适用于博士奖学金。"),
+        ("hkust-econ-rpg-2027", "经济学（硕博贯通，MPhil不单独招生）", relay10["sources"][1], True,
+         "香港校区商学院经济学系，2027/28 秋季硕博贯通；MPhil 不开放单独申请，网申须直接选择 PhD。",
+         [("秋季常规截止（本地与非本地）", "2026-12-01")],
+         [{"label": "MPhil 不单独招生", "text": "课程目录明确：MPhil 仅设于硕博贯通培养方案内，不开放单独申请，网申系统须选择 PhD 项目。",
+           "action": "在港科大网申系统选择 PhD 项目递交。", "sourceIds": ["hkust-econ-2027-20261130"]},
+          {"label": "GMAT 或 GRE 要求", "text": "须提交合格 GMAT 或 GRE 成绩；持港科大商学院 MPhil 学位者可获豁免。",
+           "action": "提前规划 GMAT 或 GRE 考试并注意 2026-12-01 较早截止。", "sourceIds": ["hkust-econ-2027-20261130"]}],
+         "MPhil 仅经硕博贯通培养，不开放单独申请；常规截止为 2026-12-01，HKPFS 两个具体时间仅适用于博士奖学金。"),
+        ("hkust-mark-rpg-2027", "市场学（硕博贯通，MPhil不单独招生）", relay10["sources"][2], True,
+         "香港校区商学院市场学系，2027/28 秋季硕博贯通；MPhil 不开放单独申请，网申须直接选择 PhD。",
+         [("秋季常规截止（本地与非本地）", "2027-01-15")],
+         [{"label": "MPhil 不单独招生", "text": "课程目录明确：MPhil 仅设于硕博贯通培养方案内，不开放单独申请，网申系统须选择 PhD 项目。",
+           "action": "在港科大网申系统选择 PhD 项目递交。", "sourceIds": ["hkust-mark-2027-20261130"]},
+          {"label": "GMAT 或 GRE 要求", "text": "须提交合格 GMAT 或 GRE 成绩；持港科大商学院 MPhil 学位者可获豁免。",
+           "action": "提前规划 GMAT 或 GRE 考试并注意 2027-01-15 截止。", "sourceIds": ["hkust-mark-2027-20261130"]}],
+         "MPhil 仅经硕博贯通培养，不开放单独申请；常规截止为 2027-01-15，HKPFS 两个具体时间仅适用于博士奖学金。"),
+        ("hkust-mgmt-rpg-2027", "管理学（硕博贯通，MPhil不单独招生）", relay10["sources"][3], True,
+         "香港校区商学院管理学系，2027/28 秋季硕博贯通；MPhil 不开放单独申请，且学系强烈倾向全日制修读。",
+         [("秋季常规截止（本地与非本地）", "2026-12-01")],
+         [{"label": "MPhil 不单独招生", "text": "课程目录明确：MPhil 仅设于硕博贯通培养方案内，不开放单独申请，网申系统须选择 PhD 项目。",
+           "action": "在港科大网申系统选择 PhD 项目递交。", "sourceIds": ["hkust-mgmt-2027-20261130"]},
+          {"label": "GMAT/GRE 与全日制偏好", "text": "须提交合格 GMAT 或 GRE 成绩（持港科大商学院 MPhil 学位者豁免）；页面另注明强烈倾向全日制修读。",
+           "action": "准备 GMAT/GRE 成绩并优先按全日制规划。", "sourceIds": ["hkust-mgmt-2027-20261130"]}],
+         "MPhil 仅经硕博贯通培养，不开放单独申请；常规截止为 2026-12-01，HKPFS 两个具体时间仅适用于博士奖学金。"),
+        ("hkust-om-rpg-2027", "营运管理学（硕博贯通，MPhil不单独招生）", relay10["sources"][4], True,
+         "香港校区商学院营运管理方向，2027/28 秋季硕博贯通；MPhil 不开放单独申请，分两轮审理。",
+         [("秋季第一轮截止（本地与非本地）", "2026-12-31"), ("秋季第二轮截止（本地与非本地）", "2027-04-01")],
+         [{"label": "MPhil 不单独招生", "text": "课程目录明确：MPhil 仅设于硕博贯通培养方案内，不开放单独申请，网申系统须选择 PhD 项目。",
+           "action": "在港科大网申系统选择 PhD 项目递交。", "sourceIds": ["hkust-om-2027-20261130"]},
+          {"label": "GMAT 或 GRE 要求", "text": "须提交合格 GMAT 或 GRE 成绩；持港科大商学院 MPhil 学位者可获豁免。",
+           "action": "按第一轮 2026-12-31 或第二轮 2027-04-01 安排 GMAT/GRE 送分。", "sourceIds": ["hkust-om-2027-20261130"]}],
+         "MPhil 仅经硕博贯通培养，不开放单独申请；设 2026-12-31 与 2027-04-01 两轮，HKPFS 时间仅适用于博士奖学金。"),
+        ("hkust-huma-rpg-2027", "人文学研究学位", relay10["sources"][5], False,
+         "香港校区人文社会科学学院人文学部，2027/28 秋季 MPhil/PhD。全日制与兼读分开核对，持学生签证非本地生不可兼读。",
+         [("秋季常规截止（本地与非本地）", "2027-01-28")],
+         [],
+         "常规截止为 2027-01-28（滚动审理），仅注明日期；HKPFS 两个具体时间仅适用于博士奖学金。"),
+        ("hkust-sosc-rpg-2027", "社会科学研究学位", relay10["sources"][6], False,
+         "香港校区人文社会科学学院社会科学部，2027/28 秋季 MPhil/PhD。全日制与兼读分开核对，持学生签证非本地生不可兼读。",
+         [("秋季常规截止（本地与非本地）", "2027-01-03")],
+         [],
+         "常规截止为 2027-01-03（滚动审理），仅注明日期；HKPFS 两个具体时间仅适用于博士奖学金。"),
+    ):
+        sid = src["id"]
+        h_deadlines = [deadline(lbl, dt, [sid]) for lbl, dt in dls] + [
+            deadline("HKPFS 第一步：研究资助局", "2026-12-01", [sid], clock="12:00", degree="PhD", route="HKPFS"),
+            deadline("HKPFS 第二步：港科大", "2026-12-01", [sid], clock="23:59", degree="PhD", route="HKPFS"),
+        ]
+        h_prog = program(
+            pid, "hkust", title, ["MPhil", "PhD"], scope_text,
+            "unknown", "课程目录未注明申请前必须先联系导师，请按学系主页与研究院网申指引核对。", [sid],
+            "经港科大霍英东研究生院网申，滚动审理。香港博士奖学金另有 RGC 与港科大两步申请。", [sid],
+            h_deadlines, [sid, fytgs_docs_ref, mech_tuition], note_text,
+        )
+        h_prog["entryUrl"] = src["url"]
+        h_reqs = []
+        if not sbm_phd_only:
+            h_reqs.append({"label": "MPhil 学历与学制", "degrees": ["MPhil"],
+                           "text": "认可院校学士学位或同等资格。标准修读年限为全日制 2 年、兼读 4 年。",
+                           "action": "准备学历与成绩证明并核对修读模式。", "sourceIds": [sid]})
+        h_reqs.extend([
+            {"label": "PhD 学历与学制", "degrees": ["PhD"],
+             "text": "认可院校学士且成绩优异，或在研究生阶段全日制至少一年、兼读至少两年并表现合格。具相关研究硕士通常全日制 3 年、其余 4 年；兼读 6 年。",
+             "action": "按自己适用的学历路径准备证明并核对学制。", "sourceIds": [sid]},
+            *extra_reqs,
+            {"label": "英语成绩",
+             "text": "IELTS 学术类总分至少 6.5、各项至少 5.5。TOEFL iBT 在 2026 年 1 月 21 日前考试须 80 分，自该日起须 4.5 分（亦列 pBT 550 / 修订纸笔 60）。须单次成绩且不接受居家考试；英语母语或英语授课学士豁免另核。",
+             "action": "按实际考试日期、考试类型与适用豁免核对。", "sourceIds": [sid]},
+            {"label": "申请材料与学术推荐",
+             "text": "网申扫描上传身份证明、完整高等教育成绩单与学位证、学校评分制度说明、英语证明、研究计划与过往研究经历，并提名 2 至 5 位学术推荐人在线填报。申请阶段无须邮寄纸质正本，除非项目办公室另行要求。",
+             "action": "按霍英东研究生院材料清单准备扫描件并提前联系 2 至 5 位推荐人。", "sourceIds": [fytgs_docs_ref]},
+            {"label": "兼读与签证身份",
+             "text": "持学生签证或入境许可的非本地学生不能在香港修读兼读研究学位。",
+             "action": "按签证身份与修读模式核对申请安排。", "sourceIds": [sid]},
+        ])
+        h_prog["requirements"] = h_reqs
+        h_prog["finances"] = [
+            {"id": f"{pid}-application-fee", "kind": "application_fee", "label": "申请费",
+             "text": "180 港元。", "action": "在申请系统核对付款。", "sourceIds": [sid],
+             "rates": [{"value": 180, "currency": "HKD", "unit": "application", "basis": "intake", "cycle": CYCLE, "condition": "经网申缴付"}]},
+            {"id": f"{pid}-tuition", "kind": "tuition", "label": "学费",
+             "text": "2027/28 学年每年 49,500 港元，全日制及兼读适用。", "action": "按入学学年核对教务处费率。",
+             "sourceIds": [mech_tuition],
+             "rates": [{"value": 49500, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "全日制或兼读"}]},
+        ]
+        catalog["programs"].append(h_prog)
+        if sbm_phd_only:
+            catalog["directApplicationRoutes"][pid] = {
+                "cycle": CYCLE,
+                "degrees": ["PhD"],
+                "sourceId": sid,
+                "checkedAt": "2026-11-30",
+            }
+
+    for pid, title, degs, full_time_only, src, scope_text, contact_text, sel_text, doc_text, doc_action, note_text in (
+        ("polyu-engl-phd-sept-2027", "英文及传意博士", ["PhD"], True, relay10["sources"][7],
+         "港理工人文学院英文及传意学系（ENGL），2027 年 9 月仅列全日制 PhD。方向涵盖应用语言学、社会语言学、专业传意、AI 与数据分析及话语分析。",
+         "必交材料单列致意向导师自荐信（Cover Letter to Supervisor），建议申请前先确定研究匹配的导师。",
+         "按校级网申于 2027 年 5 月 31 日前提交标准表格研究计划、致意向导师自荐信及必交材料。",
+         "必交两份学术推荐报告、官网标准表格研究计划、含评分制度的成绩单及学位证书，以及致意向导师自荐信（Cover Letter to Supervisor）。",
+         "准备致意向导师自荐信、官网标准研究计划表及带评分说明的成绩单。",
+         "仅列全日制 PhD；2027-05-31 截止适用于九月博士申请，奖学金额外截止请按对应计划核对。"),
+        ("polyu-chc-rpg-sept-2027", "中国历史及文化研究学位", ["MPhil", "PhD"], False, relay10["sources"][8],
+         "港理工人文学院中国历史及文化学系（CHC），2027 年 9 月，全日制或兼读。聚焦中国历史、中国文化与跨文化研究。",
+         "页面未单列强制提前联系导师要求，可按研究方向查看学系师资。",
+         "按校级网申于 2027 年 5 月 31 日前提交标准表格研究计划与必交材料。",
+         "必交两份学术推荐报告、官网标准表格研究计划及成绩单与学历证书。",
+         "从项目页下载标准研究计划表，并联系两位学术推荐人。",
+         "普通入学截止适用于此处的九月硕博申请。奖学金和推荐报告的额外截止请按对应计划核对。"),
+        ("polyu-lst-rpg-sept-2027", "语言科学与技术研究学位", ["MPhil", "PhD"], False, relay10["sources"][9],
+         "港理工人文学院语言科学与技术学系（LST），2027 年 9 月，全日制或兼读。结合核心语言学、认知神经与 AI/大数据计算方法，面向传意、教育及医疗应用。",
+         "页面未单列强制提前联系导师要求，可结合学系跨学科研究方向查看导师。",
+         "按校级网申于 2027 年 5 月 31 日前提交标准表格研究计划与必交材料。",
+         "必交两份学术推荐报告、简历、官网标准表格研究计划，以及本科及硕士（如适用）成绩单与学历证书。",
+         "从项目页下载标准研究计划表，备齐简历与两位学术推荐人。",
+         "普通入学截止适用于此处的九月硕博申请。奖学金和推荐报告的额外截止请按对应计划核对。"),
+        ("polyu-aih-rpg-sept-2027", "人工智能与人文研究学位", ["MPhil", "PhD"], False, relay10["sources"][10],
+         "港理工人文学院人工智能与人文学科部（AIH，2026 年 1 月 1 日成立），2027 年 9 月，全日制或兼读。涵盖计算语言学、AI 语言神经科学、数字人文及 AI 教育传意。",
+         "页面未单列强制提前联系导师要求，建议核对新设学部各方向师资。",
+         "按校级网申于 2027 年 5 月 31 日前提交标准表格研究计划与必交材料。",
+         "必交两份学术推荐报告、简历、官网标准表格研究计划，以及本科及硕士（如适用）成绩单与学历证书。",
+         "从项目页下载标准研究计划表，备齐简历与两位学术推荐人。",
+         "普通入学截止适用于此处的九月硕博申请。奖学金和推荐报告的额外截止请按对应计划核对。"),
+    ):
+        sid = src["id"]
+        fh_prog = program(
+            pid, "polyu", title, degs, scope_text,
+            "unknown", contact_text, [sid], sel_text, [sid],
+            [deadline("2027 年 9 月入学截止", "2027-05-31", [sid], degree="PhD" if degs == ["PhD"] else None)],
+            [sid, "polyu-rpg-requirements", "polyu-eee-20261111-fee", "polyu-eee-20261111-tuition"],
+            note_text,
+        )
+        fh_prog["entryUrl"] = src["url"]
+        fh_prog["requirements"] = [
+            *[req for req in polyu_base_reqs if not req.get("degrees") or set(req["degrees"]) <= set(degs)],
+            {"label": "申请材料与推荐人", "text": doc_text, "action": doc_action, "sourceIds": [sid]},
+        ]
+        fh_rates = [
+            {"value": 99000, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "全日制无助学金"},
+            {"value": 49500, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "全日制有助学金"},
+        ]
+        if not full_time_only:
+            fh_rates.append({"value": 49500, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "兼读"})
+        fh_prog["finances"] = [
+            {"id": f"{pid}-application-fee", "kind": "application_fee", "label": "申请费",
+             "text": "2027/28 申请费为 600 港元，提交网申时支付。",
+             "action": "提交网申时核对当期申请费。",
+             "sourceIds": ["polyu-eee-20261111-fee"],
+             "rates": [{"value": 600, "currency": "HKD", "unit": "application", "basis": "intake", "cycle": CYCLE, "condition": "提交申请时缴付"}]},
+            {"id": f"{pid}-tuition", "kind": "tuition", "label": "学费",
+             "text": ("2027/28 全日制无助学金每年 99,000 港元，有助学金每年 49,500 港元（本项目仅列全日制）。录取后另有注册费及抵扣安排。"
+                      if full_time_only else
+                      "2027/28 全日制无助学金每年 99,000 港元，有助学金每年 49,500 港元；兼读每年 49,500 港元。录取后另有注册费及抵扣安排。"),
+             "action": "按资助类别和修读模式核对校级学费。",
+             "sourceIds": ["polyu-eee-20261111-tuition"],
+             "rates": fh_rates},
+        ]
+        catalog["programs"].append(fh_prog)
     sds_affiliated = load("cuhksz-sds-affiliated-20261124.json")
     catalog["sources"].extend(sds_affiliated["sources"])
     catalog["directories"].append(sds_affiliated["directory"])
