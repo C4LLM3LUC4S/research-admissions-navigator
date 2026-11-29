@@ -9959,18 +9959,22 @@
         "PhD"
       ],
       "cycle": "2027/28",
-      "scope": "香港校区，2027/28秋季。方向包括海洋生态、海洋学与海洋技术；全日制和兼读分开核对。",
+      "scope": "香港校区海洋科学系，2027/28 秋季；全日制和兼读分开核对。持学生签证或入境许可的非本地学生不可兼读。",
       "contact": {
         "status": "unknown",
-        "text": "先查看项目要求与相关教师研究方向。",
+        "text": "海洋科学系培养页与招生页均引向霍英东研究生院网申，未另列申请前必须先联系导师或当期余位要求。",
         "sourceIds": [
-          "hkust-oces-20261111-programme"
+          "hkust-oces-admissions-catalogue-20261129",
+          "hkust-oces-admissions-mphil-20261129",
+          "hkust-oces-admissions-phd-20261129",
+          "hkust-oces-admissions-page-20261129"
         ]
       },
       "selection": {
-        "text": "MPhil须具认可学士或同等资格；PhD可凭表现优异学士，或满足原页规定的研究生学习经历申请。",
+        "text": "经港科大霍英东研究生院网申，滚动审理。香港博士奖学金另有 RGC 与港科大两步申请。",
         "sourceIds": [
-          "hkust-oces-20261111-programme"
+          "hkust-oces-admissions-catalogue-20261129",
+          "hkust-oces-admissions-page-20261129"
         ]
       },
       "deadlines": [
@@ -9982,7 +9986,7 @@
           "route": "常规申请",
           "cycle": "2027/28",
           "sourceIds": [
-            "hkust-oces-20261111-programme"
+            "hkust-oces-admissions-catalogue-20261129"
           ]
         },
         {
@@ -9993,38 +9997,89 @@
           "route": "常规申请",
           "cycle": "2027/28",
           "sourceIds": [
-            "hkust-oces-20261111-programme"
+            "hkust-oces-admissions-catalogue-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 第一步：研究资助局：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "hkust-oces-admissions-catalogue-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 第二步：港科大：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "hkust-oces-admissions-catalogue-20261129"
           ]
         }
       ],
       "sourceIds": [
-        "hkust-oces-20261111-programme"
+        "hkust-oces-20261111-programme",
+        "hkust-oces-admissions-catalogue-20261129",
+        "hkust-oces-admissions-mphil-20261129",
+        "hkust-oces-admissions-phd-20261129",
+        "hkust-oces-admissions-page-20261129",
+        "hkust-fytgs-documents-20261129",
+        "hkust-amc-2027-tuition"
       ],
-      "evidenceNote": "研究学位与联合博士培养分开；不套用授课型项目或广州校区要求。",
+      "evidenceNote": "研究学位与联合博士培养分开，2026/27 春季入学另列，不能使用本卡的秋季截止日期；不套用授课型项目或广州校区要求。",
       "entryUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-mes",
       "requirements": [
         {
-          "label": "学历背景",
-          "text": "MPhil须具认可学士或同等资格。PhD须具表现优异学士，或已完成至少一年全日制或两年兼读研究生学习并表现合格。",
-          "action": "对照研究院原页核对学历条件。",
+          "label": "MPhil 学历与学制",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "认可院校学士学位或同等资格。标准修读年限为全日制 2 年、兼读 4 年。",
+          "action": "准备学历与成绩证明并核对修读模式。",
           "sourceIds": [
-            "hkust-oces-20261111-programme"
+            "hkust-oces-admissions-catalogue-20261129"
           ]
         },
         {
-          "label": "语言成绩",
-          "text": "IELTS学术类总分6.5、各项5.5。TOEFL iBT在2026年1月21日前考试须80分，此日起须4.5分。须单次成绩，不接受居家考试；英语母语或英语授课学士豁免另核。",
-          "action": "按实际考试日期和考试类型核对，不自行换算。",
+          "label": "PhD 学历与学制",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "认可院校学士且成绩优异，或在研究生阶段全日制至少一年、兼读至少两年并表现合格。具相关研究硕士通常全日制 3 年、其余 4 年；兼读 6 年。",
+          "action": "按自己适用的学历路径准备证明并核对学制。",
           "sourceIds": [
-            "hkust-oces-20261111-programme"
+            "hkust-oces-admissions-catalogue-20261129"
           ]
         },
         {
-          "label": "兼读与身份",
+          "label": "英语成绩",
+          "text": "IELTS 学术类总分至少 6.5、各项至少 5.5。TOEFL iBT 在 2026 年 1 月 21 日前考试须 80 分，自该日起须 4.5 分（亦列 pBT 550 / 修订纸笔 60）。须单次成绩且不接受居家考试；英语母语或英语授课学士豁免另核。",
+          "action": "按实际考试日期、考试类型与适用豁免核对。",
+          "sourceIds": [
+            "hkust-oces-admissions-catalogue-20261129"
+          ]
+        },
+        {
+          "label": "申请材料与学术推荐",
+          "text": "网申扫描上传身份证明、完整高等教育成绩单与学位证、学校评分制度说明、英语证明、研究计划与过往研究经历，并提名 2 至 5 位学术推荐人在线填报。申请阶段无须邮寄纸质正本，除非项目办公室另行要求。",
+          "action": "按霍英东研究生院材料清单准备扫描件并提前联系 2 至 5 位推荐人。",
+          "sourceIds": [
+            "hkust-fytgs-documents-20261129",
+            "hkust-oces-admissions-page-20261129"
+          ]
+        },
+        {
+          "label": "兼读与签证身份",
           "text": "本地与非本地的截止日期分别列出；持学生签证或入境许可的非本地学生不能在香港修读兼读研究学位。",
           "action": "按签证身份与修读模式核对申请安排。",
           "sourceIds": [
-            "hkust-oces-20261111-programme"
+            "hkust-oces-admissions-catalogue-20261129"
           ]
         }
       ],
@@ -10033,12 +10088,41 @@
           "id": "hkust-mes-application-fee",
           "kind": "application_fee",
           "label": "申请费",
-          "text": "研究学位申请费180港元。",
-          "action": "在正式系统查看付款安排。",
+          "text": "180 港元。",
+          "action": "在申请系统核对付款。",
           "sourceIds": [
-            "hkust-oces-20261111-programme"
+            "hkust-oces-admissions-catalogue-20261129"
           ],
-          "rates": []
+          "rates": [
+            {
+              "value": 180,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "intake",
+              "cycle": "2027/28",
+              "condition": "经网申缴付"
+            }
+          ]
+        },
+        {
+          "id": "hkust-mes-tuition",
+          "kind": "tuition",
+          "label": "学费",
+          "text": "2027/28 学年每年 49,500 港元，全日制及兼读适用。",
+          "action": "按入学学年核对教务处费率。",
+          "sourceIds": [
+            "hkust-amc-2027-tuition"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "全日制或兼读"
+            }
+          ]
         }
       ]
     },
@@ -282556,6 +282640,77 @@
       ]
     },
     {
+      "id": "hkust-oces-admissions-catalogue-20261129",
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-mes",
+      "title": "港科大 2027/28 海洋环境科学研究学位",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "香港校区海洋科学系，MPhil 及 PhD 标准修读年限、学历语言门槛、申请费，以及秋季、春季和博士奖学金申请窗口。",
+      "claims": [
+        "标准修读年限：MPhil 全日制 2 年、兼读 4 年；PhD 具相关研究硕士全日制 3 年、其余 4 年，兼读 6 年。",
+        "2027/28 秋季常规申请，非本地 2027 年 6 月 1 日、本地 7 月 15 日，目录未标时刻；滚动审理。",
+        "香港博士奖学金（仅限博士）2026 年 12 月 1 日 12:00 为 RGC 第一步截止，23:59 为港科大第二步截止。",
+        "2026/27 春季另列，本地截止 2026 年 12 月 15 日，非本地 11 月 1 日。两者与 2027/28 秋季分开。",
+        "页列申请费 180 港元、校级英语（含单次成绩与不接受居家考要求）及分学位最低学历要求；持学生签证或入境许可的非本地研究生不可兼读。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hkust-oces-admissions-mphil-20261129",
+      "url": "https://oces.hkust.edu.hk/programs/master-philosophy-marine-environmental-science-mphil-mes",
+      "title": "港科大海洋科学系 · 海洋环境科学硕士",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "MPhil 系级培养介绍，指向霍英东研究生院办理申请。",
+      "claims": [
+        "院系内容以培养与选课为主，未另列先联系导师或当期余位要求。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hkust-oces-admissions-phd-20261129",
+      "url": "https://oces.hkust.edu.hk/programs/doctor-philosophy-marine-environmental-science-phd-mes",
+      "title": "港科大海洋科学系 · 海洋环境科学博士",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "PhD 系级培养介绍，指向霍英东研究生院办理申请。",
+      "claims": [
+        "博士资格考试前的论文计划属于培养环节，非额外网申门槛。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hkust-oces-admissions-page-20261129",
+      "url": "https://oces.hkust.edu.hk/admissions",
+      "title": "港科大海洋科学系 · 招生入口",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "海洋科学系招生总页中面向研究生申请者的指引。",
+      "claims": [
+        "研究生入学要求与申请流程统一指向霍英东研究生院（FYTGS）官网，并单列香港博士奖学金（HKPFS）入口。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hkust-fytgs-documents-20261129",
+      "url": "https://fytgs.hkust.edu.hk/admissions/Admission-to-Hong-Kong-Campus/submitting-an-application/documents-required",
+      "title": "港科大霍英东研究生院 · 申请材料与学术推荐",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "香港校区研究型研究生网申所需扫描材料与在线推荐人要求。",
+      "claims": [
+        "网申阶段扫描上传：身份证明、完整高等教育成绩单与学位证书、学校评分制度说明、英语能力证明、研究计划与过往研究经历；除非项目办公室要求，申请阶段无须邮寄纸质正本。",
+        "须提名 2 至 5 位学术推荐人，由系统邮件邀请在线填写推荐报告。",
+        "指定格式附加研究计划仅适用于人文、社科、IIP 及 TIE 项目，不涉及海洋环境科学。"
+      ],
+      "knownIssues": []
+    },
+    {
       "id": "hku-ece-rap-directory-20261122",
       "url": "https://ece.hku.hk/people/",
       "title": "港大电机与计算机工程系 · 研究助理教授",
@@ -372393,5 +372548,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:84ce6d3484ce82c5fb174d48f0e432deabbfd378070f98c19f2e9857d503d4a3"
+  "snapshotId": "sha256:09651602684a5514300d5344dcfec65b70e1f8d624873ef56254d461d2ba8dc3"
 }

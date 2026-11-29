@@ -1876,6 +1876,60 @@ def build_catalog():
         {**hku_common_finances[1], "id": "hku-chemistry-2027-tuition", "sourceIds": [fees_source, chem_fees]},
     ]
     catalog["programs"].append(chem)
+    marine = load("hkust-marine-science-admissions-20261129.json")
+    catalog["sources"].extend(marine["sources"])
+    marine_refs = [item["id"] for item in marine["sources"]]
+    marine_catalogue = [marine_refs[0]]
+    marine_dept_refs = marine_refs[1:4]
+    marine_materials = [marine_refs[4], marine_refs[3]]
+    marine_route = next(row for row in catalog["programs"] if row["id"] == "hkust-mes-rpg-2027")
+    marine_route.update(
+        scope="香港校区海洋科学系，2027/28 秋季；全日制和兼读分开核对。持学生签证或入境许可的非本地学生不可兼读。",
+        contact={
+            "status": "unknown",
+            "text": "海洋科学系培养页与招生页均引向霍英东研究生院网申，未另列申请前必须先联系导师或当期余位要求。",
+            "sourceIds": [marine_refs[0], *marine_dept_refs],
+        },
+        selection={
+            "text": "经港科大霍英东研究生院网申，滚动审理。香港博士奖学金另有 RGC 与港科大两步申请。",
+            "sourceIds": [marine_refs[0], marine_refs[3]],
+        },
+        deadlines=[
+            deadline("秋季非本地申请截止", "2027-06-01", marine_catalogue),
+            deadline("秋季本地申请截止", "2027-07-15", marine_catalogue),
+            deadline("HKPFS 第一步：研究资助局", "2026-12-01", marine_catalogue, clock="12:00", degree="PhD", route="HKPFS"),
+            deadline("HKPFS 第二步：港科大", "2026-12-01", marine_catalogue, clock="23:59", degree="PhD", route="HKPFS"),
+        ],
+        evidenceNote="研究学位与联合博士培养分开，2026/27 春季入学另列，不能使用本卡的秋季截止日期；不套用授课型项目或广州校区要求。",
+        requirements=[
+            {"label": "MPhil 学历与学制", "degrees": ["MPhil"],
+             "text": "认可院校学士学位或同等资格。标准修读年限为全日制 2 年、兼读 4 年。",
+             "action": "准备学历与成绩证明并核对修读模式。", "sourceIds": marine_catalogue},
+            {"label": "PhD 学历与学制", "degrees": ["PhD"],
+             "text": "认可院校学士且成绩优异，或在研究生阶段全日制至少一年、兼读至少两年并表现合格。具相关研究硕士通常全日制 3 年、其余 4 年；兼读 6 年。",
+             "action": "按自己适用的学历路径准备证明并核对学制。", "sourceIds": marine_catalogue},
+            {"label": "英语成绩",
+             "text": "IELTS 学术类总分至少 6.5、各项至少 5.5。TOEFL iBT 在 2026 年 1 月 21 日前考试须 80 分，自该日起须 4.5 分（亦列 pBT 550 / 修订纸笔 60）。须单次成绩且不接受居家考试；英语母语或英语授课学士豁免另核。",
+             "action": "按实际考试日期、考试类型与适用豁免核对。", "sourceIds": marine_catalogue},
+            {"label": "申请材料与学术推荐",
+             "text": "网申扫描上传身份证明、完整高等教育成绩单与学位证、学校评分制度说明、英语证明、研究计划与过往研究经历，并提名 2 至 5 位学术推荐人在线填报。申请阶段无须邮寄纸质正本，除非项目办公室另行要求。",
+             "action": "按霍英东研究生院材料清单准备扫描件并提前联系 2 至 5 位推荐人。", "sourceIds": marine_materials},
+            {"label": "兼读与签证身份",
+             "text": "本地与非本地的截止日期分别列出；持学生签证或入境许可的非本地学生不能在香港修读兼读研究学位。",
+             "action": "按签证身份与修读模式核对申请安排。", "sourceIds": marine_catalogue},
+        ],
+        finances=[
+            {"id": "hkust-mes-application-fee", "kind": "application_fee", "label": "申请费",
+             "text": "180 港元。", "action": "在申请系统核对付款。",
+             "sourceIds": marine_catalogue,
+             "rates": [{"value": 180, "currency": "HKD", "unit": "application", "basis": "intake", "cycle": CYCLE, "condition": "经网申缴付"}]},
+            {"id": "hkust-mes-tuition", "kind": "tuition", "label": "学费",
+             "text": "2027/28 学年每年 49,500 港元，全日制及兼读适用。", "action": "按入学学年核对教务处费率。",
+             "sourceIds": ["hkust-amc-2027-tuition"],
+             "rates": [{"value": 49500, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "全日制或兼读"}]},
+        ],
+    )
+    marine_route["sourceIds"] = list(dict.fromkeys(marine_route["sourceIds"] + marine_refs + ["hkust-amc-2027-tuition"]))
     ece_directory = next(d for d in catalog["directories"] if d["id"] == "wide-dir-hku-ece")
     ece_directory.setdefault("reviewSourceIds", []).extend([ece_areas, ece_research])
     for pack_name in ("hku-ece-research-assistants-20261122.json", "hku-ece-rap-followup-20261124.json"):
