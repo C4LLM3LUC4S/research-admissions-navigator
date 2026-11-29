@@ -2901,6 +2901,130 @@ def build_catalog():
              "action": "核对网申缴费金额。"},
         ]
         catalog["programs"].append(sls_prog)
+
+    relay6 = load("cuhk-sls-polyu-health-admissions-20261129.json")
+    catalog["sources"].extend(relay6["sources"])
+    for pid, title, src, scope_text, bg_text in (
+        ("cuhk-fns-rpg-2027", "食品及营养科学研究学位", relay6["sources"][0],
+         "香港中文大学理学院生命科学学部食品及营养科学。方向包括食品生物活性成分、功能性食品、食品毒理安全、风味品质及营养免疫。2027/28 研究学位。",
+         "项目页要求具备食品科学、营养学或相关领域的认可大学学位。"),
+        ("cuhk-mbt-rpg-2027", "分子生物技术学研究学位", relay6["sources"][1],
+         "香港中文大学理学院生命科学学部分子生物技术学。方向包括动植物与微生物生物技术、基因组/蛋白质组与生信、蛋白质结构与基因工程及免疫神经科学。2027/28 研究学位。",
+         "项目页要求具备分子生物技术、生物化学、生物学或相关领域的认可大学学位。"),
+    ):
+        sid = src["id"]
+        sls_extra = program(
+            pid, "cuhk", title, ["MPhil", "PhD"], scope_text,
+            "recommended", "项目页建议申请者在提交申请前先联系意向导师讨论研究兴趣。", [sid],
+            "按港中文研究院要求在线提交申请，须完成课程、学位论文及口试。", [sid, "cuhk-gs-requirements"],
+            [
+                deadline("常规主轮截止", "2026-12-01", [sid]),
+                deadline("清理轮截止，须仍有学额", "2027-03-31", [sid]),
+                deadline("HKPFS 向 RGC 初步申请", "2026-12-01", [sid], clock="12:00", degree="PhD", route="HKPFS"),
+                deadline("HKPFS 向港中文提交完整申请", "2026-12-01", [sid], clock="23:59", degree="PhD", route="HKPFS"),
+            ],
+            [sid, "cuhk-gs-requirements", "cuhk-gs-documents", "cuhk-gs-fees"],
+            "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+        )
+        sls_extra["entryUrl"] = src["url"]
+        sls_extra["requirements"] = [
+            {"label": "MPhil 学历", "degrees": ["MPhil"],
+             "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+             "action": "核对学历和本项目对相关专业的要求。", "sourceIds": ["cuhk-gs-requirements", sid]},
+            {"label": "PhD 学历", "degrees": ["PhD"],
+             "text": "按研究院 MPhil–PhD 项目的博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+             "action": "核对博士路线的学历资格，再查项目对相关专业的要求。", "sourceIds": ["cuhk-gs-requirements", sid]},
+            {"label": "本项目学科背景", "text": bg_text,
+             "action": "申请前联系意向导师并核对项目官网要求。", "sourceIds": [sid]},
+            {"label": "英语及申请材料",
+             "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+             "action": "打开研究院当期材料和英语要求，按学位准备。", "sourceIds": ["cuhk-gs-requirements", "cuhk-gs-documents"]},
+        ]
+        sls_extra["finances"] = [
+            {"id": f"{pid}-tuition", "kind": "tuition", "label": "2027/28 学费",
+             "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+             "sourceIds": [sid],
+             "rates": [{"value": 49500, "currency": "HKD", "unit": "year", "cycle": CYCLE, "basis": "academic_year", "condition": "2027/28 学年"}],
+             "action": "确认学习模式和实际费用。"},
+            {"id": f"{pid}-application", "kind": "application_fee", "label": "网申申请费",
+             "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+             "sourceIds": ["cuhk-gs-fees"],
+             "rates": [{"value": 500, "currency": "HKD", "unit": "application", "cycle": None, "basis": "page_reference", "condition": "按网申系统确认"}],
+             "action": "核对网申缴费金额。"},
+        ]
+        catalog["programs"].append(sls_extra)
+
+    polyu_base_reqs = [
+        {"label": "MPhil 学历", "degrees": ["MPhil"],
+         "text": "校级通常要求二等荣誉学士或同等资格。",
+         "action": "核对学士学历是否符合校级研究硕士要求。", "sourceIds": ["polyu-rpg-requirements"]},
+        {"label": "PhD 学历", "degrees": ["PhD"],
+         "text": "校级三年制通常要求研究型硕士及学士；四年制可按硕士加学士或一等荣誉学士等资格核对。",
+         "action": "按拟申请的培养路径核对学历和学制。", "sourceIds": ["polyu-rpg-requirements"]},
+        {"label": "英语证明",
+         "text": "校级原文列 IELTS Academic 6.5 或 TOEFL iBT 80（两年内有效）。英语授课学历可核对替代证明。",
+         "action": "核对英语证明方式和成绩有效期。", "sourceIds": ["polyu-rpg-requirements"]},
+    ]
+    for pid, title, src, scope_text, contact_status, contact_text, selection_text, due_date, doc_text, doc_action in (
+        ("polyu-best-rpg-sept-2027", "生物医学工程及体育科技研究学位", relay6["sources"][2],
+         "港理工工程学院生物医学工程及体育科技学系（原 BME），2027 年 9 月，全日制或兼读。",
+         "recommended", "项目页建议直接联系学系教研人员讨论研究机会。",
+         "按校级网申提交标准表格研究计划和学系必交材料。",
+         "2027-05-31",
+         "必交两份学术推荐报告、简历、个人陈述、官网标准表格研究计划及成绩单与学历证书；雇主推荐为选交。",
+         "联系两位学术推荐人并从项目页下载标准研究计划表。"),
+        ("polyu-hti-rpg-sept-2027", "医疗科技及资讯学研究学位", relay6["sources"][3],
+         "港理工医疗及社会科学院医疗科技及资讯学系（HTI），2027 年 9 月，全日制或兼读。含糖尿病与代谢疾病、免疫代谢等重点方向。",
+         "unknown", "研究计划表须注明拟选主导师，具体提前联系要求请查看项目与导师页。",
+         "按校级网申提交指定研究计划与官方学历成绩文件。",
+         "2027-05-31",
+         "须提名两位学术推荐人（须用大学或机构邮箱；拟任理大或合作院校导师及非学术人士不可担任），并交简历、注明拟选主导师的标准表格研究计划及含学分与等级的官方成绩单证书。",
+         "提前确定拟选主导师与两位合规学术推荐人，并准备官方成绩单。"),
+        ("polyu-rs-rpg-sept-2027", "康复治疗科学研究学位", relay6["sources"][4],
+         "港理工医疗及社会科学院康复治疗科学系（RS），2027 年 9 月，全日制或兼读。涵盖神经科学、肌肉骨骼与运动科学、健康老龄化及基层医疗转化研究。",
+         "unknown", "拟任主/副导师不可作为推荐人，申请前联系导师安排请以学系页面为准。",
+         "按校级网申在 4 月 30 日前提交完整材料（早于校级 5 月底常规截止）。",
+         "2027-04-30",
+         "必交完整学位证/成绩单及官方评分说明、两份学术推荐（须官方工作邮箱，拟任主/副导师不可担任）、详列论文（含 DOI、最新 JCR 影响因子与分区）及奖项的简历、标准格式研究计划与个人陈述。",
+         "注意 2027-04-30 较早截止，按清单补齐带 DOI/JCR 信息的简历和评分说明。"),
+        ("polyu-sn-rpg-sept-2027", "护理学研究学位", relay6["sources"][5],
+         "港理工医疗及社会科学院护理学院（SN），2027 年 9 月，全日制或兼读，聚焦循证护理与健康研究。",
+         "unknown", "页面未单列强制提前联系导师要求，可电邮学院核对导师匹配。",
+         "材料不齐的申请不予处理；合适申请者可能获邀参加面试。",
+         "2027-04-09",
+         "必交两份学术推荐报告、简历、标准表格研究计划，以及本科及硕士（如适用）成绩单与学历证明。",
+         "注意 2027-04-09 较早截止，确保全部必交材料齐备后再提交。"),
+    ):
+        sid = src["id"]
+        p_prog = program(
+            pid, "polyu", title, ["MPhil", "PhD"], scope_text,
+            contact_status, contact_text, [sid], selection_text, [sid],
+            [deadline("2027 年 9 月入学截止", due_date, [sid])],
+            [sid, "polyu-rpg-requirements", "polyu-eee-20261111-fee", "polyu-eee-20261111-tuition"],
+            "普通入学截止适用于此处的九月硕博申请。奖学金和推荐报告的额外截止请按对应计划核对。",
+        )
+        p_prog["entryUrl"] = src["url"]
+        p_prog["requirements"] = [
+            *polyu_base_reqs,
+            {"label": "申请材料与推荐人", "text": doc_text, "action": doc_action, "sourceIds": [sid]},
+        ]
+        p_prog["finances"] = [
+            {"id": f"{pid}-application-fee", "kind": "application_fee", "label": "申请费",
+             "text": "2027/28 申请费为 600 港元，提交网申时支付。",
+             "action": "提交网申时核对当期申请费。",
+             "sourceIds": ["polyu-eee-20261111-fee"],
+             "rates": [{"value": 600, "currency": "HKD", "unit": "application", "basis": "intake", "cycle": CYCLE, "condition": "提交申请时缴付"}]},
+            {"id": f"{pid}-tuition", "kind": "tuition", "label": "学费",
+             "text": "2027/28 全日制无助学金每年 99,000 港元，有助学金每年 49,500 港元；兼读每年 49,500 港元。录取后另有注册费及抵扣安排。",
+             "action": "按资助类别和修读模式核对校级学费。",
+             "sourceIds": ["polyu-eee-20261111-tuition"],
+             "rates": [
+                 {"value": 99000, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "全日制无助学金"},
+                 {"value": 49500, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "全日制有助学金"},
+                 {"value": 49500, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "兼读"},
+             ]},
+        ]
+        catalog["programs"].append(p_prog)
     sds_affiliated = load("cuhksz-sds-affiliated-20261124.json")
     catalog["sources"].extend(sds_affiliated["sources"])
     catalog["directories"].append(sds_affiliated["directory"])
