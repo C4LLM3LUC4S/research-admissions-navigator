@@ -14,7 +14,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-CHECKED = "2026-11-29"
+CHECKED = "2026-11-30"
 BASE_SOURCE_DATE = "2026-10-26"
 CYCLE = "2027/28"
 TAGS = ("人工智能", "机器学习", "计算机视觉", "自然语言处理", "机器人与控制", "数据挖掘", "网络与系统", "理论与优化", "数学与统计", "金融与精算", "生物医学与健康", "软件工程与编程语言", "网络安全", "人机交互", "数据库与数据系统", "计算机图形学", "计算机音乐与音频", "环境与可持续发展", "物理与化学", "材料与能源", "土木与机械工程", "经济与管理", "人文与社会科学", "教育学", "设计与创意", "旅游与酒店管理", "电子与集成电路", "生命科学与生物工程", "化学工程")
@@ -3025,6 +3025,78 @@ def build_catalog():
              ]},
         ]
         catalog["programs"].append(p_prog)
+
+    cuhk_med = load("cuhk-medicine-admissions-20261130.json")
+    catalog["sources"].extend(cuhk_med["sources"])
+    for pid, title, src, scope_text, sel_text, extra_reqs in (
+        ("cuhk-biomedsci-rpg-2027", "生物医学研究学位", cuhk_med["sources"][0],
+         "香港中文大学医学院生物医学学部。方向包括肿瘤生物学与实验治疗、神经/血管与代谢生物学、发育与再生生物学。2027/28 研究学位。",
+         "入围申请者将获邀赴香港中文大学参加面试。",
+         [{"label": "学科背景与面试", "text": "优先考虑具生物医学或生命科学相关领域荣誉学士（优先二级甲等荣誉或以上）；入围者须参加面试。",
+           "action": "准备相关学科成绩证明并留意面试通知。", "sourceIds": ["cuhk-biomedsci-gs-2027-20261130"]}]),
+        ("cuhk-transgenomics-rpg-2027", "转化基因组学研究学位", cuhk_med["sources"][1],
+         "香港中文大学医学院外科学部转化基因组学。方向涵盖基因组学、生物信息学、计算生物学、机器学习与深度学习。2027/28 研究学位。",
+         "按港中文研究院要求在线提交申请，须完成课程、学位论文及口试。",
+         []),
+        ("cuhk-publichealth-rpg-2027", "公共卫生研究学位", cuhk_med["sources"][2],
+         "香港中文大学医学院赛马会公共卫生及基层医疗学院。方向涵盖慢病与基层医疗、生信与医疗大数据机器学习、环境健康与传染病及全球卫生。2027/28 研究学位。",
+         "按港中文研究院要求提交申请；硕博课程衔接，经学部批准可按规定互转。",
+         []),
+        ("cuhk-nursing-rpg-2027", "护理学研究学位", cuhk_med["sources"][3],
+         "香港中文大学医学院那打素护理学院。方向包括肿瘤及纾缓护理、心血管代谢及中风护理、老龄化与心理健康。2027/28 研究学位。",
+         "按港中文研究院要求提交申请，必要时须参加面试。",
+         [{"label": "MPhil 英文研究陈述（600 词）", "degrees": ["MPhil"],
+           "text": "MPhil 须提交 600 词英文书面研究兴趣陈述及简要研究计划大纲。标准学制全日制 2 年、兼读 3 年。",
+           "action": "按 600 词要求撰写英文研究兴趣陈述与大纲。", "sourceIds": ["cuhk-nursing-gs-2027-20261130"]},
+          {"label": "PhD 英文研究计划大纲（1,000 词）", "degrees": ["PhD"],
+           "text": "PhD 须提交 1,000 词英文研究计划大纲并阐述所选研究方向依据。标准学制全日制 4 年（具认可研究硕士 3 年）、兼读 64 个月（具认可研究硕士 48 个月）。",
+           "action": "按 1,000 词要求准备英文研究计划大纲及选题依据。", "sourceIds": ["cuhk-nursing-gs-2027-20261130"]}]),
+        ("cuhk-ent-rpg-2027", "耳鼻咽喉与言语沟通科学研究学位", cuhk_med["sources"][4],
+         "香港中文大学医学院耳鼻咽喉—头颈外科及沟通科学学部。方向涵盖微创手术、植入式助听装置、头颈肿瘤标志物、言语吞咽障碍与听力学。2027/28 研究学位。",
+         "按港中文研究院要求在线提交申请及 4 页英文研究计划。",
+         [{"label": "4 页英文研究计划", "text": "除研究院一般材料外，申请者须提交一份 4 页的英文研究计划。",
+           "action": "按 4 页篇幅撰写英文研究计划后上传网申。", "sourceIds": ["cuhk-ent-gs-2027-20261130"]}]),
+    ):
+        sid = src["id"]
+        med_prog = program(
+            pid, "cuhk", title, ["MPhil", "PhD"], scope_text,
+            "unknown", "项目页未注明强制提前联系导师，建议结合学部官网查看导师研究方向。", [sid],
+            sel_text, [sid, "cuhk-gs-requirements"],
+            [
+                deadline("常规主轮截止", "2026-12-01", [sid]),
+                deadline("清理轮截止，须仍有学额", "2027-03-31", [sid]),
+                deadline("HKPFS 向 RGC 初步申请", "2026-12-01", [sid], clock="12:00", degree="PhD", route="HKPFS"),
+                deadline("HKPFS 向港中文提交完整申请", "2026-12-01", [sid], clock="23:59", degree="PhD", route="HKPFS"),
+            ],
+            [sid, "cuhk-gs-requirements", "cuhk-gs-documents", "cuhk-gs-fees"],
+            "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+        )
+        med_prog["entryUrl"] = src["url"]
+        med_prog["requirements"] = [
+            {"label": "MPhil 学历", "degrees": ["MPhil"],
+             "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+             "action": "核对硕士路线的学历资格。", "sourceIds": ["cuhk-gs-requirements", sid]},
+            {"label": "PhD 学历", "degrees": ["PhD"],
+             "text": "按研究院 MPhil–PhD 项目的博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+             "action": "核对博士路线的学历资格。", "sourceIds": ["cuhk-gs-requirements", sid]},
+            *extra_reqs,
+            {"label": "英语及申请材料",
+             "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+             "action": "打开研究院当期材料和英语要求，按学位准备。", "sourceIds": ["cuhk-gs-requirements", "cuhk-gs-documents"]},
+        ]
+        med_prog["finances"] = [
+            {"id": f"{pid}-tuition", "kind": "tuition", "label": "2027/28 学费",
+             "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+             "sourceIds": [sid],
+             "rates": [{"value": 49500, "currency": "HKD", "unit": "year", "cycle": CYCLE, "basis": "academic_year", "condition": "2027/28 学年"}],
+             "action": "确认学习模式和实际费用。"},
+            {"id": f"{pid}-application", "kind": "application_fee", "label": "网申申请费",
+             "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+             "sourceIds": ["cuhk-gs-fees"],
+             "rates": [{"value": 500, "currency": "HKD", "unit": "application", "cycle": None, "basis": "page_reference", "condition": "按网申系统确认"}],
+             "action": "核对网申缴费金额。"},
+        ]
+        catalog["programs"].append(med_prog)
     sds_affiliated = load("cuhksz-sds-affiliated-20261124.json")
     catalog["sources"].extend(sds_affiliated["sources"])
     catalog["directories"].append(sds_affiliated["directory"])

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedDate": "2026-11-29",
+  "checkedDate": "2026-11-30",
   "cycle": "2027/28",
   "universities": [
     {
@@ -17312,6 +17312,824 @@
               "condition": "兼读"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "cuhk-biomedsci-rpg-2027",
+      "universityId": "cuhk",
+      "name": "生物医学研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港中文大学医学院生物医学学部。方向包括肿瘤生物学与实验治疗、神经/血管与代谢生物学、发育与再生生物学。2027/28 研究学位。",
+      "contact": {
+        "status": "unknown",
+        "text": "项目页未注明强制提前联系导师，建议结合学部官网查看导师研究方向。",
+        "sourceIds": [
+          "cuhk-biomedsci-gs-2027-20261130"
+        ]
+      },
+      "selection": {
+        "text": "入围申请者将获邀赴香港中文大学参加面试。",
+        "sourceIds": [
+          "cuhk-biomedsci-gs-2027-20261130",
+          "cuhk-gs-requirements"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "常规主轮截止：2026-12-01（官网未说明具体时间）",
+          "date": "2026-12-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-biomedsci-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "清理轮截止，须仍有学额：2027-03-31（官网未说明具体时间）",
+          "date": "2027-03-31",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-biomedsci-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-biomedsci-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向港中文提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-biomedsci-gs-2027-20261130"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cuhk-biomedsci-gs-2027-20261130",
+        "cuhk-gs-requirements",
+        "cuhk-gs-documents",
+        "cuhk-gs-fees"
+      ],
+      "evidenceNote": "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/medicine/mphil-phd-biomedical-sciences",
+      "requirements": [
+        {
+          "label": "MPhil 学历",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+          "action": "核对硕士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-biomedsci-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "PhD 学历",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "按研究院 MPhil–PhD 项目的博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+          "action": "核对博士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-biomedsci-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "学科背景与面试",
+          "text": "优先考虑具生物医学或生命科学相关领域荣誉学士（优先二级甲等荣誉或以上）；入围者须参加面试。",
+          "action": "准备相关学科成绩证明并留意面试通知。",
+          "sourceIds": [
+            "cuhk-biomedsci-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "英语及申请材料",
+          "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+          "action": "打开研究院当期材料和英语要求，按学位准备。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-gs-documents"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cuhk-biomedsci-rpg-2027-tuition",
+          "kind": "tuition",
+          "label": "2027/28 学费",
+          "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+          "sourceIds": [
+            "cuhk-biomedsci-gs-2027-20261130"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ],
+          "action": "确认学习模式和实际费用。"
+        },
+        {
+          "id": "cuhk-biomedsci-rpg-2027-application",
+          "kind": "application_fee",
+          "label": "网申申请费",
+          "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统确认"
+            }
+          ],
+          "action": "核对网申缴费金额。"
+        }
+      ]
+    },
+    {
+      "id": "cuhk-transgenomics-rpg-2027",
+      "universityId": "cuhk",
+      "name": "转化基因组学研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港中文大学医学院外科学部转化基因组学。方向涵盖基因组学、生物信息学、计算生物学、机器学习与深度学习。2027/28 研究学位。",
+      "contact": {
+        "status": "unknown",
+        "text": "项目页未注明强制提前联系导师，建议结合学部官网查看导师研究方向。",
+        "sourceIds": [
+          "cuhk-transgenomics-gs-2027-20261130"
+        ]
+      },
+      "selection": {
+        "text": "按港中文研究院要求在线提交申请，须完成课程、学位论文及口试。",
+        "sourceIds": [
+          "cuhk-transgenomics-gs-2027-20261130",
+          "cuhk-gs-requirements"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "常规主轮截止：2026-12-01（官网未说明具体时间）",
+          "date": "2026-12-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-transgenomics-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "清理轮截止，须仍有学额：2027-03-31（官网未说明具体时间）",
+          "date": "2027-03-31",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-transgenomics-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-transgenomics-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向港中文提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-transgenomics-gs-2027-20261130"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cuhk-transgenomics-gs-2027-20261130",
+        "cuhk-gs-requirements",
+        "cuhk-gs-documents",
+        "cuhk-gs-fees"
+      ],
+      "evidenceNote": "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/medicine/mphil-phd-translational-genomics",
+      "requirements": [
+        {
+          "label": "MPhil 学历",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+          "action": "核对硕士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-transgenomics-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "PhD 学历",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "按研究院 MPhil–PhD 项目的博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+          "action": "核对博士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-transgenomics-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "英语及申请材料",
+          "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+          "action": "打开研究院当期材料和英语要求，按学位准备。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-gs-documents"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cuhk-transgenomics-rpg-2027-tuition",
+          "kind": "tuition",
+          "label": "2027/28 学费",
+          "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+          "sourceIds": [
+            "cuhk-transgenomics-gs-2027-20261130"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ],
+          "action": "确认学习模式和实际费用。"
+        },
+        {
+          "id": "cuhk-transgenomics-rpg-2027-application",
+          "kind": "application_fee",
+          "label": "网申申请费",
+          "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统确认"
+            }
+          ],
+          "action": "核对网申缴费金额。"
+        }
+      ]
+    },
+    {
+      "id": "cuhk-publichealth-rpg-2027",
+      "universityId": "cuhk",
+      "name": "公共卫生研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港中文大学医学院赛马会公共卫生及基层医疗学院。方向涵盖慢病与基层医疗、生信与医疗大数据机器学习、环境健康与传染病及全球卫生。2027/28 研究学位。",
+      "contact": {
+        "status": "unknown",
+        "text": "项目页未注明强制提前联系导师，建议结合学部官网查看导师研究方向。",
+        "sourceIds": [
+          "cuhk-publichealth-gs-2027-20261130"
+        ]
+      },
+      "selection": {
+        "text": "按港中文研究院要求提交申请；硕博课程衔接，经学部批准可按规定互转。",
+        "sourceIds": [
+          "cuhk-publichealth-gs-2027-20261130",
+          "cuhk-gs-requirements"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "常规主轮截止：2026-12-01（官网未说明具体时间）",
+          "date": "2026-12-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-publichealth-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "清理轮截止，须仍有学额：2027-03-31（官网未说明具体时间）",
+          "date": "2027-03-31",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-publichealth-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-publichealth-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向港中文提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-publichealth-gs-2027-20261130"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cuhk-publichealth-gs-2027-20261130",
+        "cuhk-gs-requirements",
+        "cuhk-gs-documents",
+        "cuhk-gs-fees"
+      ],
+      "evidenceNote": "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/medicine/mphil-phd-public-health",
+      "requirements": [
+        {
+          "label": "MPhil 学历",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+          "action": "核对硕士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-publichealth-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "PhD 学历",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "按研究院 MPhil–PhD 项目的博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+          "action": "核对博士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-publichealth-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "英语及申请材料",
+          "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+          "action": "打开研究院当期材料和英语要求，按学位准备。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-gs-documents"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cuhk-publichealth-rpg-2027-tuition",
+          "kind": "tuition",
+          "label": "2027/28 学费",
+          "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+          "sourceIds": [
+            "cuhk-publichealth-gs-2027-20261130"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ],
+          "action": "确认学习模式和实际费用。"
+        },
+        {
+          "id": "cuhk-publichealth-rpg-2027-application",
+          "kind": "application_fee",
+          "label": "网申申请费",
+          "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统确认"
+            }
+          ],
+          "action": "核对网申缴费金额。"
+        }
+      ]
+    },
+    {
+      "id": "cuhk-nursing-rpg-2027",
+      "universityId": "cuhk",
+      "name": "护理学研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港中文大学医学院那打素护理学院。方向包括肿瘤及纾缓护理、心血管代谢及中风护理、老龄化与心理健康。2027/28 研究学位。",
+      "contact": {
+        "status": "unknown",
+        "text": "项目页未注明强制提前联系导师，建议结合学部官网查看导师研究方向。",
+        "sourceIds": [
+          "cuhk-nursing-gs-2027-20261130"
+        ]
+      },
+      "selection": {
+        "text": "按港中文研究院要求提交申请，必要时须参加面试。",
+        "sourceIds": [
+          "cuhk-nursing-gs-2027-20261130",
+          "cuhk-gs-requirements"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "常规主轮截止：2026-12-01（官网未说明具体时间）",
+          "date": "2026-12-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-nursing-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "清理轮截止，须仍有学额：2027-03-31（官网未说明具体时间）",
+          "date": "2027-03-31",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-nursing-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-nursing-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向港中文提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-nursing-gs-2027-20261130"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cuhk-nursing-gs-2027-20261130",
+        "cuhk-gs-requirements",
+        "cuhk-gs-documents",
+        "cuhk-gs-fees"
+      ],
+      "evidenceNote": "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/medicine/mphil-phd-nursing",
+      "requirements": [
+        {
+          "label": "MPhil 学历",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+          "action": "核对硕士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-nursing-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "PhD 学历",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "按研究院 MPhil–PhD 项目的博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+          "action": "核对博士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-nursing-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "MPhil 英文研究陈述（600 词）",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "MPhil 须提交 600 词英文书面研究兴趣陈述及简要研究计划大纲。标准学制全日制 2 年、兼读 3 年。",
+          "action": "按 600 词要求撰写英文研究兴趣陈述与大纲。",
+          "sourceIds": [
+            "cuhk-nursing-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "PhD 英文研究计划大纲（1,000 词）",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "PhD 须提交 1,000 词英文研究计划大纲并阐述所选研究方向依据。标准学制全日制 4 年（具认可研究硕士 3 年）、兼读 64 个月（具认可研究硕士 48 个月）。",
+          "action": "按 1,000 词要求准备英文研究计划大纲及选题依据。",
+          "sourceIds": [
+            "cuhk-nursing-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "英语及申请材料",
+          "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+          "action": "打开研究院当期材料和英语要求，按学位准备。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-gs-documents"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cuhk-nursing-rpg-2027-tuition",
+          "kind": "tuition",
+          "label": "2027/28 学费",
+          "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+          "sourceIds": [
+            "cuhk-nursing-gs-2027-20261130"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ],
+          "action": "确认学习模式和实际费用。"
+        },
+        {
+          "id": "cuhk-nursing-rpg-2027-application",
+          "kind": "application_fee",
+          "label": "网申申请费",
+          "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统确认"
+            }
+          ],
+          "action": "核对网申缴费金额。"
+        }
+      ]
+    },
+    {
+      "id": "cuhk-ent-rpg-2027",
+      "universityId": "cuhk",
+      "name": "耳鼻咽喉与言语沟通科学研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港中文大学医学院耳鼻咽喉—头颈外科及沟通科学学部。方向涵盖微创手术、植入式助听装置、头颈肿瘤标志物、言语吞咽障碍与听力学。2027/28 研究学位。",
+      "contact": {
+        "status": "unknown",
+        "text": "项目页未注明强制提前联系导师，建议结合学部官网查看导师研究方向。",
+        "sourceIds": [
+          "cuhk-ent-gs-2027-20261130"
+        ]
+      },
+      "selection": {
+        "text": "按港中文研究院要求在线提交申请及 4 页英文研究计划。",
+        "sourceIds": [
+          "cuhk-ent-gs-2027-20261130",
+          "cuhk-gs-requirements"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "常规主轮截止：2026-12-01（官网未说明具体时间）",
+          "date": "2026-12-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-ent-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "清理轮截止，须仍有学额：2027-03-31（官网未说明具体时间）",
+          "date": "2027-03-31",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-ent-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-ent-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向港中文提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-ent-gs-2027-20261130"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cuhk-ent-gs-2027-20261130",
+        "cuhk-gs-requirements",
+        "cuhk-gs-documents",
+        "cuhk-gs-fees"
+      ],
+      "evidenceNote": "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/medicine/mphil-phd-otorhinolaryngology-and-communication-sciences",
+      "requirements": [
+        {
+          "label": "MPhil 学历",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+          "action": "核对硕士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-ent-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "PhD 学历",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "按研究院 MPhil–PhD 项目的博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+          "action": "核对博士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-ent-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "4 页英文研究计划",
+          "text": "除研究院一般材料外，申请者须提交一份 4 页的英文研究计划。",
+          "action": "按 4 页篇幅撰写英文研究计划后上传网申。",
+          "sourceIds": [
+            "cuhk-ent-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "英语及申请材料",
+          "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+          "action": "打开研究院当期材料和英语要求，按学位准备。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-gs-documents"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cuhk-ent-rpg-2027-tuition",
+          "kind": "tuition",
+          "label": "2027/28 学费",
+          "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+          "sourceIds": [
+            "cuhk-ent-gs-2027-20261130"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ],
+          "action": "确认学习模式和实际费用。"
+        },
+        {
+          "id": "cuhk-ent-rpg-2027-application",
+          "kind": "application_fee",
+          "label": "网申申请费",
+          "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统确认"
+            }
+          ],
+          "action": "核对网申缴费金额。"
         }
       ]
     },
@@ -291303,6 +292121,82 @@
       "knownIssues": []
     },
     {
+      "id": "cuhk-biomedsci-gs-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/medicine/mphil-phd-biomedical-sciences",
+      "title": "港中文研究院 · 生物医学 MPhil/PhD",
+      "checkedAt": "2026-11-30",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "医学院生物医学学部 2027/28 MPhil/PhD 研究方向、学费、优先学科荣誉要求、面试与截止日期。",
+      "claims": [
+        "研究方向包括肿瘤生物学与实验治疗、神经/血管与代谢生物学、发育与再生生物学。",
+        "2027/28 学年学费每年 49,500 港元，不区分修读模式。",
+        "除研究院一般要求外，优先考虑具生物医学或生命科学相关领域荣誉学士（优先二级甲等荣誉或以上）之申请者；入围者将获邀在港中文参加面试。",
+        "主轮截止 2026 年 12 月 1 日，清理轮 2027 年 3 月 31 日（视余位）；博士 HKPFS 为 2026 年 12 月 1 日 12:00（RGC）与 23:59（港中文）。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-transgenomics-gs-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/medicine/mphil-phd-translational-genomics",
+      "title": "港中文研究院 · 转化基因组学 MPhil/PhD",
+      "checkedAt": "2026-11-30",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "医学院外科学部转化基因组学 2027/28 MPhil/PhD 研究方向、学费、一般入学要求与截止日期。",
+      "claims": [
+        "研究方向涵盖基因组学、生物信息学、计算生物学、经典机器学习与深度学习，衔接基础与临床诊疗研究。",
+        "2027/28 学年学费每年 49,500 港元，不区分修读模式；入学条件参照研究院一般要求。",
+        "主轮截止 2026 年 12 月 1 日，清理轮 2027 年 3 月 31 日（视余位）；博士 HKPFS 为 2026 年 12 月 1 日 12:00（RGC）与 23:59（港中文）。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-publichealth-gs-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/medicine/mphil-phd-public-health",
+      "title": "港中文研究院 · 公共卫生 MPhil/PhD",
+      "checkedAt": "2026-11-30",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "医学院公共卫生及基层医疗学院 2027/28 MPhil/PhD 研究方向、硕博衔接规定、学费与截止日期。",
+      "claims": [
+        "研究方向涵盖慢病/老龄化与基层医疗、生物信息学/机器学习与大数据、环境健康与传染病、全球卫生政策及心理行为健康；硕博课程衔接，经学部批准可按规互转。",
+        "2027/28 学年学费每年 49,500 港元，不区分修读模式；入学条件参照研究院一般要求。",
+        "主轮截止 2026 年 12 月 1 日，清理轮 2027 年 3 月 31 日（视余位）；博士 HKPFS 为 2026 年 12 月 1 日 12:00（RGC）与 23:59（港中文）。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-nursing-gs-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/medicine/mphil-phd-nursing",
+      "title": "港中文研究院 · 护理学 MPhil/PhD",
+      "checkedAt": "2026-11-30",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "医学院那打素护理学院 2027/28 MPhil/PhD 标准修读年限、分学位英文研究计划词数要求、学费与截止日期。",
+      "claims": [
+        "标准修读年限：MPhil 全日制 2 年、兼读 3 年；PhD 全日制 4 年（具认可研究硕士为 3 年）、兼读 64 个月（具认可研究硕士为 48 个月）。",
+        "除研究院一般要求及必要时面试外，MPhil 须交 600 词英文研究兴趣陈述与简要研究计划大纲；PhD 须交 1,000 词英文研究计划大纲并阐述选题依据。",
+        "2027/28 学年学费每年 49,500 港元，不区分修读模式；主轮截止 2026 年 12 月 1 日，清理轮 2027 年 3 月 31 日（视余位），博士 HKPFS 为 2026 年 12 月 1 日 12:00（RGC）与 23:59（港中文）。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-ent-gs-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/medicine/mphil-phd-otorhinolaryngology-and-communication-sciences",
+      "title": "港中文研究院 · 耳鼻咽喉与言语沟通科学 MPhil/PhD",
+      "checkedAt": "2026-11-30",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "医学院耳鼻咽喉—头颈外科及沟通科学学部 2027/28 MPhil/PhD 研究方向、4 页英文研究计划要求、学费与截止日期。",
+      "claims": [
+        "研究方向包括微创及鼻内镜手术、植入式助听装置、头颈肿瘤精准标志物、吞咽及言语沟通障碍、听力学与言语听觉神经科学。",
+        "除研究院一般要求外，须提交 4 页英文研究计划；2027/28 学年学费每年 49,500 港元，不区分修读模式。",
+        "主轮截止 2026 年 12 月 1 日，清理轮 2027 年 3 月 31 日（视余位）；博士 HKPFS 为 2026 年 12 月 1 日 12:00（RGC）与 23:59（港中文）。"
+      ],
+      "knownIssues": []
+    },
+    {
       "id": "cuhksz-sds-affiliated-roster-20261124",
       "url": "https://sds.cuhk.edu.cn/en/teacher-honorary",
       "title": "港中文（深圳）数据科学学院 · 礼聘与兼任",
@@ -375334,5 +376228,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:8d4c7dd34978ee5fa2aa223b47c769a78f175e1c6640a969631518cba98a1751"
+  "snapshotId": "sha256:792d2efe4fcc71d50cb5e0cc8d6b88c897ef574d209c462a70b44f0dd975bfda"
 }
