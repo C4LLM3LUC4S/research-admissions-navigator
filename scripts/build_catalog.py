@@ -2694,6 +2694,52 @@ def build_catalog():
          "rates": [{"value": 49500, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "全日制或兼读"}]},
     ]
     lifs["sourceIds"] = list(dict.fromkeys(lifs["sourceIds"] + [lifs_dates_ref, fytgs_docs_ref, mech_tuition]))
+
+    cuhk_bme_gs = load("cuhk-bme-polyu-fees-20261129.json")
+    catalog["sources"].extend(cuhk_bme_gs["sources"])
+    cuhk_bme_gs_id = cuhk_bme_gs["sources"][0]["id"]
+    cuhk_bme = next(row for row in catalog["programs"] if row["id"] == "cuhk-bme-rpg")
+    cuhk_bme["entryUrl"] = cuhk_bme_gs["sources"][0]["url"]
+    cuhk_bme["requirements"].append({
+        "label": "研究院项目页建议补充材料",
+        "text": "研究院项目页另列建议或须备材料：个人简历（CV）、研究成果、约 500 词研究兴趣或学习目的陈述、获奖及证书复印件、班级排名。",
+        "action": "在研究院网申系统中核对并补充上传上述材料。",
+        "sourceIds": [cuhk_bme_gs_id],
+    })
+    cuhk_bme["finances"].extend([
+        {"id": "cuhk-bme-2027-tuition", "kind": "tuition", "label": "学费",
+         "text": "研究院项目页列 2027/28 学年学费每年 49,500 港元，不区分修读模式。",
+         "action": "按入学学年核对港中文研究院学费标准。",
+         "sourceIds": [cuhk_bme_gs_id],
+         "rates": [{"value": 49500, "currency": "HKD", "unit": "year", "cycle": CYCLE, "basis": "academic_year", "condition": "2027/28 学年"}]},
+        {"id": "cuhk-bme-application-fee", "kind": "application_fee", "label": "申请费",
+         "text": "研究院费用页列每项目 500 港元，该金额行未单独注明轮次。",
+         "action": "在网申系统核对当期申请费实付金额。",
+         "sourceIds": ["cuhk-gs-fees"],
+         "rates": [{"value": 500, "currency": "HKD", "unit": "application", "cycle": None, "basis": "page_reference", "condition": "按网申系统核对当期金额"}]},
+    ])
+    cuhk_bme["sourceIds"] = list(dict.fromkeys(cuhk_bme["sourceIds"] + [cuhk_bme_gs_id, "cuhk-gs-fees"]))
+
+    for pid, slug in (("polyu-ama-rpg", "ama"), ("polyu-dsai-rpg", "dsai")):
+        polyu_route = next(row for row in catalog["programs"] if row["id"] == pid)
+        polyu_route["entryUrl"] = f"https://www.polyu.edu.hk/study/pg/rpg/2027/{slug}"
+        polyu_route["finances"].extend([
+            {"id": f"{pid}-application-fee-2027", "kind": "application_fee", "label": "申请费",
+             "text": "2027/28 申请费为 600 港元，提交网申时支付。",
+             "action": "提交网申时核对当期申请费。",
+             "sourceIds": ["polyu-eee-20261111-fee"],
+             "rates": [{"value": 600, "currency": "HKD", "unit": "application", "basis": "intake", "cycle": CYCLE, "condition": "提交申请时缴付"}]},
+            {"id": f"{pid}-tuition-2027", "kind": "tuition", "label": "学费",
+             "text": "2027/28 全日制无助学金每年 99,000 港元，有助学金每年 49,500 港元；兼读每年 49,500 港元。录取后另有注册费及抵扣安排。",
+             "action": "按资助类别和修读模式核对校级学费。",
+             "sourceIds": ["polyu-eee-20261111-tuition"],
+             "rates": [
+                 {"value": 99000, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "全日制无助学金"},
+                 {"value": 49500, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "全日制有助学金"},
+                 {"value": 49500, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "兼读"},
+             ]},
+        ])
+        polyu_route["sourceIds"] = list(dict.fromkeys(polyu_route["sourceIds"] + ["polyu-eee-20261111-fee", "polyu-eee-20261111-tuition"]))
     sds_affiliated = load("cuhksz-sds-affiliated-20261124.json")
     catalog["sources"].extend(sds_affiliated["sources"])
     catalog["directories"].append(sds_affiliated["directory"])

@@ -2789,7 +2789,9 @@
         "polyu-fcms-ama-general-programme-20261027",
         "polyu-faq",
         "polyu-calendar",
-        "polyu-rpg-requirements"
+        "polyu-rpg-requirements",
+        "polyu-eee-20261111-fee",
+        "polyu-eee-20261111-tuition"
       ],
       "requirements": [
         {
@@ -2886,8 +2888,65 @@
             "polyu-fcms-ama-general-programme-20261027"
           ],
           "rates": []
+        },
+        {
+          "id": "polyu-ama-rpg-application-fee-2027",
+          "kind": "application_fee",
+          "label": "申请费",
+          "text": "2027/28 申请费为 600 港元，提交网申时支付。",
+          "action": "提交网申时核对当期申请费。",
+          "sourceIds": [
+            "polyu-eee-20261111-fee"
+          ],
+          "rates": [
+            {
+              "value": 600,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "intake",
+              "cycle": "2027/28",
+              "condition": "提交申请时缴付"
+            }
+          ]
+        },
+        {
+          "id": "polyu-ama-rpg-tuition-2027",
+          "kind": "tuition",
+          "label": "学费",
+          "text": "2027/28 全日制无助学金每年 99,000 港元，有助学金每年 49,500 港元；兼读每年 49,500 港元。录取后另有注册费及抵扣安排。",
+          "action": "按资助类别和修读模式核对校级学费。",
+          "sourceIds": [
+            "polyu-eee-20261111-tuition"
+          ],
+          "rates": [
+            {
+              "value": 99000,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "全日制无助学金"
+            },
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "全日制有助学金"
+            },
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "兼读"
+            }
+          ]
         }
-      ]
+      ],
+      "entryUrl": "https://www.polyu.edu.hk/study/pg/rpg/2027/ama"
     },
     {
       "id": "polyu-dsai-rpg",
@@ -2943,7 +3002,9 @@
         "polyu-fcms-dsai-general-programme-20261027",
         "polyu-faq",
         "polyu-calendar",
-        "polyu-rpg-requirements"
+        "polyu-rpg-requirements",
+        "polyu-eee-20261111-fee",
+        "polyu-eee-20261111-tuition"
       ],
       "requirements": [
         {
@@ -3029,8 +3090,65 @@
             "polyu-fcms-dsai-general-programme-20261027"
           ],
           "rates": []
+        },
+        {
+          "id": "polyu-dsai-rpg-application-fee-2027",
+          "kind": "application_fee",
+          "label": "申请费",
+          "text": "2027/28 申请费为 600 港元，提交网申时支付。",
+          "action": "提交网申时核对当期申请费。",
+          "sourceIds": [
+            "polyu-eee-20261111-fee"
+          ],
+          "rates": [
+            {
+              "value": 600,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "intake",
+              "cycle": "2027/28",
+              "condition": "提交申请时缴付"
+            }
+          ]
+        },
+        {
+          "id": "polyu-dsai-rpg-tuition-2027",
+          "kind": "tuition",
+          "label": "学费",
+          "text": "2027/28 全日制无助学金每年 99,000 港元，有助学金每年 49,500 港元；兼读每年 49,500 港元。录取后另有注册费及抵扣安排。",
+          "action": "按资助类别和修读模式核对校级学费。",
+          "sourceIds": [
+            "polyu-eee-20261111-tuition"
+          ],
+          "rates": [
+            {
+              "value": 99000,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "全日制无助学金"
+            },
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "全日制有助学金"
+            },
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "兼读"
+            }
+          ]
         }
-      ]
+      ],
+      "entryUrl": "https://www.polyu.edu.hk/study/pg/rpg/2027/dsai"
     },
     {
       "id": "hkust-cbme-rpg",
@@ -5202,7 +5320,9 @@
         "bme-rpg-entry-20261028",
         "bme-requirements-2027-28",
         "seem-central-requirements",
-        "seem-central-documents"
+        "seem-central-documents",
+        "cuhk-bme-gs-2027-20261129",
+        "cuhk-gs-fees"
       ],
       "evidenceNote": "PDF有明确2027/28文件名及2026/2027日期。院系较早安排和材料要求保留；旧页面资助数额不补成当期保证。",
       "deadlines": [
@@ -5317,6 +5437,14 @@
             "seem-central-documents",
             "seem-central-requirements"
           ]
+        },
+        {
+          "label": "研究院项目页建议补充材料",
+          "text": "研究院项目页另列建议或须备材料：个人简历（CV）、研究成果、约 500 词研究兴趣或学习目的陈述、获奖及证书复印件、班级排名。",
+          "action": "在研究院网申系统中核对并补充上传上述材料。",
+          "sourceIds": [
+            "cuhk-bme-gs-2027-20261129"
+          ]
         }
       ],
       "finances": [
@@ -5331,8 +5459,49 @@
             "bme-rpg-entry-20261028"
           ],
           "rates": []
+        },
+        {
+          "id": "cuhk-bme-2027-tuition",
+          "kind": "tuition",
+          "label": "学费",
+          "text": "研究院项目页列 2027/28 学年学费每年 49,500 港元，不区分修读模式。",
+          "action": "按入学学年核对港中文研究院学费标准。",
+          "sourceIds": [
+            "cuhk-bme-gs-2027-20261129"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ]
+        },
+        {
+          "id": "cuhk-bme-application-fee",
+          "kind": "application_fee",
+          "label": "申请费",
+          "text": "研究院费用页列每项目 500 港元，该金额行未单独注明轮次。",
+          "action": "在网申系统核对当期申请费实付金额。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统核对当期金额"
+            }
+          ]
         }
-      ]
+      ],
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/engineering/mphil-phd-biomedical-engineering"
     },
     {
       "id": "hkust-chemistry-rpg",
@@ -288689,6 +288858,21 @@
       "knownIssues": []
     },
     {
+      "id": "cuhk-bme-gs-2027-20261129",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/mphil-phd-biomedical-engineering",
+      "title": "港中文研究院 · 生物医学工程 MPhil/PhD",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "研究院 2027/28 生物医学工程 MPhil/PhD 学费、建议提交材料与主轮/清理轮/HKPFS 截止日期。",
+      "claims": [
+        "2027/28 学年学费每年 49,500 港元，不区分修读模式。",
+        "除研究院一般要求外，建议或须准备：个人简历（CV）、研究成果、约 500 词研究兴趣/学习目的陈述、获奖与证书复印件及班级排名。",
+        "主轮截止 2026 年 12 月 1 日，清理轮 2027 年 3 月 31 日（视余位）；博士 HKPFS 第一步 RGC 2026 年 12 月 1 日 12:00，第二步港中文 23:59。"
+      ],
+      "knownIssues": []
+    },
+    {
       "id": "cuhksz-sds-affiliated-roster-20261124",
       "url": "https://sds.cuhk.edu.cn/en/teacher-honorary",
       "title": "港中文（深圳）数据科学学院 · 礼聘与兼任",
@@ -372720,5 +372904,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:3eb5a24c6daf87e30ff7290189db6cd57a4b012ad5447e5f5bbbd3efcc43cb74"
+  "snapshotId": "sha256:694cb6c01f170280757102be9c367626ccd1bc5adbc412634b83f1b49ebed9da"
 }
