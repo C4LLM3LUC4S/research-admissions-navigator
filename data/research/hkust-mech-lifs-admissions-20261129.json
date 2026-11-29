@@ -1,0 +1,36 @@
+{
+  "sources": [
+    {
+      "id": "hkust-mech-catalogue-deadlines-20261129",
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-mech",
+      "title": "港科大 2027/28 机械工程研究学位 · 截止日期与申请费",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "香港校区机械及航空航天工程学系 MPhil/PhD 2027/28 秋季常规截止、博士 HKPFS 两步截止、申请费与修读限制。",
+      "claims": [
+        "申请费 180 港元；滚动审理。",
+        "2027/28 秋季常规申请，非本地 2027 年 6 月 1 日、本地 7 月 15 日，官网未标具体时刻。",
+        "香港博士奖学金（仅限博士）2026 年 12 月 1 日 12:00 为 RGC 第一步截止，23:59 为港科大第二步截止。",
+        "2026/27 春季另列，非本地截止 2026 年 11 月 1 日，本地 12 月 15 日；持学生签证或入境许可的非本地研究生不可兼读。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hkust-lifs-catalogue-deadlines-20261129",
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-lifs",
+      "title": "港科大 2027/28 生命科学研究学位 · 截止日期与申请费",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "香港校区生命科学部 MPhil/PhD 2027/28 秋季常规截止、博士 HKPFS 两步截止、申请费、科学计算方向选报提示与修读限制。",
+      "claims": [
+        "申请费 180 港元；滚动审理。",
+        "2027/28 秋季常规申请，非本地 2027 年 6 月 1 日、本地 7 月 15 日，官网未标具体时刻。",
+        "香港博士奖学金（仅限博士）2026 年 12 月 1 日 12:00 为 RGC 第一步截止，23:59 为港科大第二步截止。",
+        "申请 Life Science - Scientific Computation Concentration 须在网申系统选择对应项目选项；2026/27 春季另列；持学生签证或入境许可的非本地研究生不可兼读。"
+      ],
+      "knownIssues": []
+    }
+  ]
+}

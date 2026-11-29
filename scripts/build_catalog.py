@@ -2636,6 +2636,64 @@ def build_catalog():
                     "basis": "academic_year", "condition": "全日制或兼读"}]},
     ]
     catalog["programs"].append(mech)
+    hkust_mech_lifs = load("hkust-mech-lifs-admissions-20261129.json")
+    catalog["sources"].extend(hkust_mech_lifs["sources"])
+    mech_dates_ref, lifs_dates_ref = (source["id"] for source in hkust_mech_lifs["sources"])
+    fytgs_docs_ref = "hkust-fytgs-documents-20261129"
+    mech.update(
+        selection={
+            "text": "经港科大霍英东研究生院网申，滚动审理。香港博士奖学金另有 RGC 与港科大两步申请。",
+            "sourceIds": [mech_dates_ref, mech_department, mech_apply],
+        },
+        deadlines=[
+            deadline("秋季非本地申请截止", "2027-06-01", [mech_dates_ref]),
+            deadline("秋季本地申请截止", "2027-07-15", [mech_dates_ref]),
+            deadline("HKPFS 第一步：研究资助局", "2026-12-01", [mech_dates_ref], clock="12:00", degree="PhD", route="HKPFS"),
+            deadline("HKPFS 第二步：港科大", "2026-12-01", [mech_dates_ref], clock="23:59", degree="PhD", route="HKPFS"),
+        ],
+        evidenceNote="2026/27 春季入学另列，不能使用本卡的秋季截止日期；持学生签证或入境许可的非本地研究生不可兼读。",
+    )
+    mech["requirements"].append({
+        "label": "申请材料与学术推荐",
+        "text": "网申扫描上传身份证明、完整高等教育成绩单与学位证、学校评分制度说明、英语证明、研究计划与过往研究经历，并提名 2 至 5 位学术推荐人在线填报。申请阶段无须邮寄纸质正本，除非项目办公室另行要求。",
+        "action": "按霍英东研究生院材料清单准备扫描件并提前联系 2 至 5 位推荐人。",
+        "sourceIds": [fytgs_docs_ref, mech_apply],
+    })
+    mech["finances"].insert(0, {
+        "id": "hkust-mech-application-fee-2027", "kind": "application_fee", "label": "申请费",
+        "text": "180 港元。", "action": "在申请系统核对付款。",
+        "sourceIds": [mech_dates_ref],
+        "rates": [{"value": 180, "currency": "HKD", "unit": "application", "basis": "intake", "cycle": CYCLE, "condition": "经网申缴付"}],
+    })
+    mech["sourceIds"] = list(dict.fromkeys(mech["sourceIds"] + [mech_dates_ref, fytgs_docs_ref]))
+
+    lifs = next(row for row in catalog["programs"] if row["id"] == "hkust-life-science-rpg-2027")
+    lifs.update(
+        deadlines=[
+            deadline("秋季非本地申请截止", "2027-06-01", [lifs_dates_ref]),
+            deadline("秋季本地申请截止", "2027-07-15", [lifs_dates_ref]),
+            deadline("HKPFS 第一步：研究资助局", "2026-12-01", [lifs_dates_ref], clock="12:00", degree="PhD", route="HKPFS"),
+            deadline("HKPFS 第二步：港科大", "2026-12-01", [lifs_dates_ref], clock="23:59", degree="PhD", route="HKPFS"),
+        ],
+        evidenceNote="研究学位滚动审理，2026/27 春季入学另列；申请 Life Science - Scientific Computation Concentration 须在网申系统选对应项目选项，不套用授课型项目或广州校区要求。",
+    )
+    lifs["requirements"].append({
+        "label": "申请材料与学术推荐",
+        "text": "网申扫描上传身份证明、完整高等教育成绩单与学位证、学校评分制度说明、英语证明、研究计划与过往研究经历，并提名 2 至 5 位学术推荐人在线填报。申请阶段无须邮寄纸质正本，除非项目办公室另行要求。",
+        "action": "按霍英东研究生院材料清单准备扫描件并提前联系 2 至 5 位推荐人。",
+        "sourceIds": [fytgs_docs_ref],
+    })
+    lifs["finances"] = [
+        {"id": "hkust-life-science-application-fee", "kind": "application_fee", "label": "申请费",
+         "text": "180 港元。", "action": "在申请系统核对付款。",
+         "sourceIds": ["hkust-life-science-programme-20261111", lifs_dates_ref],
+         "rates": [{"value": 180, "currency": "HKD", "unit": "application", "basis": "intake", "cycle": CYCLE, "condition": "经网申缴付"}]},
+        {"id": "hkust-life-science-tuition", "kind": "tuition", "label": "学费",
+         "text": "2027/28 学年每年 49,500 港元，全日制及兼读适用。", "action": "按入学学年核对教务处费率。",
+         "sourceIds": [mech_tuition],
+         "rates": [{"value": 49500, "currency": "HKD", "unit": "academic_year", "basis": "academic_year", "cycle": CYCLE, "condition": "全日制或兼读"}]},
+    ]
+    lifs["sourceIds"] = list(dict.fromkeys(lifs["sourceIds"] + [lifs_dates_ref, fytgs_docs_ref, mech_tuition]))
     sds_affiliated = load("cuhksz-sds-affiliated-20261124.json")
     catalog["sources"].extend(sds_affiliated["sources"])
     catalog["directories"].append(sds_affiliated["directory"])
@@ -2742,6 +2800,15 @@ def validate(catalog):
     sources = {s["id"]: s for s in catalog["sources"]}
     assert len(sources) == len(catalog["sources"]) and len(sources) >= 34
     programmes = {p["id"]: p for p in catalog["programs"]}
+    assert len(programmes) == len(catalog["programs"]), "Duplicate programme id in catalog"
+    shared_multi_program_entry_urls = {"https://pcc.hkust-gz.edu.cn/postgraduate/program-catalog"}
+    seen_entry_urls = {}
+    for programme in catalog["programs"]:
+        entry_url = programme.get("entryUrl")
+        if entry_url and entry_url not in shared_multi_program_entry_urls:
+            key = (programme["universityId"], entry_url)
+            assert key not in seen_entry_urls, f"Duplicate programme entryUrl {key}: {seen_entry_urls[key]} vs {programme['id']}"
+            seen_entry_urls[key] = programme["id"]
     for pid, route in catalog.get("directApplicationRoutes", {}).items():
         programme = programmes[pid]
         assert route["cycle"] == programme["cycle"]

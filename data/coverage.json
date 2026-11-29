@@ -5,7 +5,7 @@
     "universities": 7,
     "programs": 108,
     "faculty": 2623,
-    "sources": 5132,
+    "sources": 5134,
     "funding": 1,
     "degreeRoutes": 183,
     "facultyByUniversity": {
@@ -18,11 +18,11 @@
       "cuhksz": 398
     },
     "unknownRecruitment": 2614,
-    "dateOnlyDeadlines": 126,
+    "dateOnlyDeadlines": 128,
     "programsWithRequirements": 107,
-    "requirementItems": 420,
+    "requirementItems": 422,
     "programsWithFinances": 104,
-    "financeItems": 205,
+    "financeItems": 207,
     "officialDirectories": 152,
     "directoriesByUniversity": {
       "hku": 35,
