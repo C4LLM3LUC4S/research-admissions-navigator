@@ -3097,6 +3097,75 @@ def build_catalog():
              "action": "核对网申缴费金额。"},
         ]
         catalog["programs"].append(med_prog)
+
+    cuhk_ba = load("cuhk-business-admissions-20261130.json")
+    catalog["sources"].extend(cuhk_ba["sources"])
+    for pid, title, src, phd_only, scope_text in (
+        ("cuhk-dot-rpg-2027", "决策、运营与科技研究学位", cuhk_ba["sources"][0], False,
+         "香港中文大学商学院决策、运营与科技学系。方向涵盖商业经济、管理信息系统、运营管理及量化方法（博弈论、计量与机器学习）。2027/28 研究学位。"),
+        ("cuhk-finance-rpg-2027", "金融学研究学位（MPhil 暂停直接申请）", cuhk_ba["sources"][1], True,
+         "香港中文大学商学院金融学系。方向涵盖行为金融、公司金融、衍生品、实证资产定价及金融市场与机构。项目页注明 MPhil 当前不接受入学申请。"),
+        ("cuhk-accountancy-rpg-2027", "会计学研究学位（MPhil 暂停直接申请）", cuhk_ba["sources"][2], True,
+         "香港中文大学商学院会计学院。方向涵盖财务会计、管理会计与信息系统、审计及国际与中国会计。项目页注明 MPhil 当前不接受入学申请。"),
+        ("cuhk-management-rpg-2027", "管理学研究学位", cuhk_ba["sources"][3], False,
+         "香港中文大学商学院管理学系。方向涵盖组织行为学、人力资源管理、战略管理、国际商务及创业学。2027/28 研究学位。"),
+        ("cuhk-marketing-rpg-2027", "市场学研究学位", cuhk_ba["sources"][4], False,
+         "香港中文大学商学院市场学系。方向涵盖消费者行为、结构计量与机器学习实证建模、博弈与实验分析建模。2027/28 研究学位。"),
+    ):
+        sid = src["id"]
+        ba_note = ("研究院项目页备注 MPhil Stream 当前不接受入学申请，仅开放博士直接申请；普通轮次仅注明日期。"
+                   if phd_only else "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。")
+        ba_prog = program(
+            pid, "cuhk", title, ["MPhil", "PhD"], scope_text,
+            "unknown", "每位学生入读后由院系教师直接指导；申请前是否须先联系导师请核对商学院硕博项目网站。", [sid],
+            "除港中文研究院一般要求外，须满足商学院规定的入学条件并完成书面资格考与论文答辩。", [sid, "cuhk-gs-requirements"],
+            [
+                deadline("常规主轮截止", "2026-12-01", [sid]),
+                deadline("清理轮截止，须仍有学额", "2027-03-31", [sid]),
+                deadline("HKPFS 向 RGC 初步申请", "2026-12-01", [sid], clock="12:00", degree="PhD", route="HKPFS"),
+                deadline("HKPFS 向港中文提交完整申请", "2026-12-01", [sid], clock="23:59", degree="PhD", route="HKPFS"),
+            ],
+            [sid, "cuhk-gs-requirements", "cuhk-gs-documents", "cuhk-gs-fees"],
+            ba_note,
+        )
+        ba_prog["entryUrl"] = src["url"]
+        ba_reqs = []
+        if not phd_only:
+            ba_reqs.append({"label": "MPhil 学历", "degrees": ["MPhil"],
+                            "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+                            "action": "核对硕士路线的学历资格及商学院补充要求。", "sourceIds": ["cuhk-gs-requirements", sid]})
+        ba_reqs.extend([
+            {"label": "PhD 学历", "degrees": ["PhD"],
+             "text": "按研究院 MPhil–PhD 项目的博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+             "action": "核对博士路线的学历资格及商学院补充要求。", "sourceIds": ["cuhk-gs-requirements", sid]},
+            {"label": "商学院特定入学要求",
+             "text": "除研究院一般条件外，须满足港中文商学院设定的具体入学要求（如标准化考试及背景材料，详见商学院项目网站）。",
+             "action": "核对商学院官网公布的具体考试与材料细则。", "sourceIds": [sid]},
+            {"label": "英语及申请材料",
+             "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+             "action": "打开研究院当期材料和英语要求，按学位准备。", "sourceIds": ["cuhk-gs-requirements", "cuhk-gs-documents"]},
+        ])
+        ba_prog["requirements"] = ba_reqs
+        ba_prog["finances"] = [
+            {"id": f"{pid}-tuition", "kind": "tuition", "label": "2027/28 学费",
+             "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+             "sourceIds": [sid],
+             "rates": [{"value": 49500, "currency": "HKD", "unit": "year", "cycle": CYCLE, "basis": "academic_year", "condition": "2027/28 学年"}],
+             "action": "确认学习模式和实际费用。"},
+            {"id": f"{pid}-application", "kind": "application_fee", "label": "网申申请费",
+             "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+             "sourceIds": ["cuhk-gs-fees"],
+             "rates": [{"value": 500, "currency": "HKD", "unit": "application", "cycle": None, "basis": "page_reference", "condition": "按网申系统确认"}],
+             "action": "核对网申缴费金额。"},
+        ]
+        catalog["programs"].append(ba_prog)
+        if phd_only:
+            catalog["directApplicationRoutes"][pid] = {
+                "cycle": CYCLE,
+                "degrees": ["PhD"],
+                "sourceId": sid,
+                "checkedAt": "2026-11-30",
+            }
     sds_affiliated = load("cuhksz-sds-affiliated-20261124.json")
     catalog["sources"].extend(sds_affiliated["sources"])
     catalog["directories"].append(sds_affiliated["directory"])
