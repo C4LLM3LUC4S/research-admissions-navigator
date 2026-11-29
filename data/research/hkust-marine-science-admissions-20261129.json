@@ -1,0 +1,75 @@
+{
+  "sources": [
+    {
+      "id": "hkust-oces-admissions-catalogue-20261129",
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-mes",
+      "title": "港科大 2027/28 海洋环境科学研究学位",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "香港校区海洋科学系，MPhil 及 PhD 标准修读年限、学历语言门槛、申请费，以及秋季、春季和博士奖学金申请窗口。",
+      "claims": [
+        "标准修读年限：MPhil 全日制 2 年、兼读 4 年；PhD 具相关研究硕士全日制 3 年、其余 4 年，兼读 6 年。",
+        "2027/28 秋季常规申请，非本地 2027 年 6 月 1 日、本地 7 月 15 日，目录未标时刻；滚动审理。",
+        "香港博士奖学金（仅限博士）2026 年 12 月 1 日 12:00 为 RGC 第一步截止，23:59 为港科大第二步截止。",
+        "2026/27 春季另列，本地截止 2026 年 12 月 15 日，非本地 11 月 1 日。两者与 2027/28 秋季分开。",
+        "页列申请费 180 港元、校级英语（含单次成绩与不接受居家考要求）及分学位最低学历要求；持学生签证或入境许可的非本地研究生不可兼读。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hkust-oces-admissions-mphil-20261129",
+      "url": "https://oces.hkust.edu.hk/programs/master-philosophy-marine-environmental-science-mphil-mes",
+      "title": "港科大海洋科学系 · 海洋环境科学硕士",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "MPhil 系级培养介绍，指向霍英东研究生院办理申请。",
+      "claims": [
+        "院系内容以培养与选课为主，未另列先联系导师或当期余位要求。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hkust-oces-admissions-phd-20261129",
+      "url": "https://oces.hkust.edu.hk/programs/doctor-philosophy-marine-environmental-science-phd-mes",
+      "title": "港科大海洋科学系 · 海洋环境科学博士",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "PhD 系级培养介绍，指向霍英东研究生院办理申请。",
+      "claims": [
+        "博士资格考试前的论文计划属于培养环节，非额外网申门槛。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hkust-oces-admissions-page-20261129",
+      "url": "https://oces.hkust.edu.hk/admissions",
+      "title": "港科大海洋科学系 · 招生入口",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "海洋科学系招生总页中面向研究生申请者的指引。",
+      "claims": [
+        "研究生入学要求与申请流程统一指向霍英东研究生院（FYTGS）官网，并单列香港博士奖学金（HKPFS）入口。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hkust-fytgs-documents-20261129",
+      "url": "https://fytgs.hkust.edu.hk/admissions/Admission-to-Hong-Kong-Campus/submitting-an-application/documents-required",
+      "title": "港科大霍英东研究生院 · 申请材料与学术推荐",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "香港校区研究型研究生网申所需扫描材料与在线推荐人要求。",
+      "claims": [
+        "网申阶段扫描上传：身份证明、完整高等教育成绩单与学位证书、学校评分制度说明、英语能力证明、研究计划与过往研究经历；除非项目办公室要求，申请阶段无须邮寄纸质正本。",
+        "须提名 2 至 5 位学术推荐人，由系统邮件邀请在线填写推荐报告。",
+        "指定格式附加研究计划仅适用于人文、社科、IIP 及 TIE 项目，不涉及海洋环境科学。"
+      ],
+      "knownIssues": []
+    }
+  ]
+}

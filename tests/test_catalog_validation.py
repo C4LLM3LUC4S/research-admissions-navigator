@@ -390,5 +390,16 @@ class AccessResponseChecks(unittest.TestCase):
             builder.validate(catalog)
 
 
+class ProgrammeUniquenessChecks(unittest.TestCase):
+    def test_duplicate_programme_entry_url_within_same_university_is_rejected(self):
+        catalog = builder.build_catalog()
+        existing = next(p for p in catalog['programs'] if p['id'] == 'hkust-mes-rpg-2027')
+        duplicate = copy.deepcopy(existing)
+        duplicate['id'] = 'hkust-mes-rpg-2027-duplicate'
+        catalog['programs'].append(duplicate)
+        with self.assertRaisesRegex(AssertionError, 'Duplicate programme entryUrl'):
+            builder.validate(catalog)
+
+
 if __name__ == "__main__":
     unittest.main()

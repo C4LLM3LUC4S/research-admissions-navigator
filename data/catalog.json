@@ -2789,7 +2789,9 @@
         "polyu-fcms-ama-general-programme-20261027",
         "polyu-faq",
         "polyu-calendar",
-        "polyu-rpg-requirements"
+        "polyu-rpg-requirements",
+        "polyu-eee-20261111-fee",
+        "polyu-eee-20261111-tuition"
       ],
       "requirements": [
         {
@@ -2886,8 +2888,65 @@
             "polyu-fcms-ama-general-programme-20261027"
           ],
           "rates": []
+        },
+        {
+          "id": "polyu-ama-rpg-application-fee-2027",
+          "kind": "application_fee",
+          "label": "申请费",
+          "text": "2027/28 申请费为 600 港元，提交网申时支付。",
+          "action": "提交网申时核对当期申请费。",
+          "sourceIds": [
+            "polyu-eee-20261111-fee"
+          ],
+          "rates": [
+            {
+              "value": 600,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "intake",
+              "cycle": "2027/28",
+              "condition": "提交申请时缴付"
+            }
+          ]
+        },
+        {
+          "id": "polyu-ama-rpg-tuition-2027",
+          "kind": "tuition",
+          "label": "学费",
+          "text": "2027/28 全日制无助学金每年 99,000 港元，有助学金每年 49,500 港元；兼读每年 49,500 港元。录取后另有注册费及抵扣安排。",
+          "action": "按资助类别和修读模式核对校级学费。",
+          "sourceIds": [
+            "polyu-eee-20261111-tuition"
+          ],
+          "rates": [
+            {
+              "value": 99000,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "全日制无助学金"
+            },
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "全日制有助学金"
+            },
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "兼读"
+            }
+          ]
         }
-      ]
+      ],
+      "entryUrl": "https://www.polyu.edu.hk/study/pg/rpg/2027/ama"
     },
     {
       "id": "polyu-dsai-rpg",
@@ -2943,7 +3002,9 @@
         "polyu-fcms-dsai-general-programme-20261027",
         "polyu-faq",
         "polyu-calendar",
-        "polyu-rpg-requirements"
+        "polyu-rpg-requirements",
+        "polyu-eee-20261111-fee",
+        "polyu-eee-20261111-tuition"
       ],
       "requirements": [
         {
@@ -3029,8 +3090,65 @@
             "polyu-fcms-dsai-general-programme-20261027"
           ],
           "rates": []
+        },
+        {
+          "id": "polyu-dsai-rpg-application-fee-2027",
+          "kind": "application_fee",
+          "label": "申请费",
+          "text": "2027/28 申请费为 600 港元，提交网申时支付。",
+          "action": "提交网申时核对当期申请费。",
+          "sourceIds": [
+            "polyu-eee-20261111-fee"
+          ],
+          "rates": [
+            {
+              "value": 600,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "intake",
+              "cycle": "2027/28",
+              "condition": "提交申请时缴付"
+            }
+          ]
+        },
+        {
+          "id": "polyu-dsai-rpg-tuition-2027",
+          "kind": "tuition",
+          "label": "学费",
+          "text": "2027/28 全日制无助学金每年 99,000 港元，有助学金每年 49,500 港元；兼读每年 49,500 港元。录取后另有注册费及抵扣安排。",
+          "action": "按资助类别和修读模式核对校级学费。",
+          "sourceIds": [
+            "polyu-eee-20261111-tuition"
+          ],
+          "rates": [
+            {
+              "value": 99000,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "全日制无助学金"
+            },
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "全日制有助学金"
+            },
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "兼读"
+            }
+          ]
         }
-      ]
+      ],
+      "entryUrl": "https://www.polyu.edu.hk/study/pg/rpg/2027/dsai"
     },
     {
       "id": "hkust-cbme-rpg",
@@ -5202,7 +5320,9 @@
         "bme-rpg-entry-20261028",
         "bme-requirements-2027-28",
         "seem-central-requirements",
-        "seem-central-documents"
+        "seem-central-documents",
+        "cuhk-bme-gs-2027-20261129",
+        "cuhk-gs-fees"
       ],
       "evidenceNote": "PDF有明确2027/28文件名及2026/2027日期。院系较早安排和材料要求保留；旧页面资助数额不补成当期保证。",
       "deadlines": [
@@ -5317,6 +5437,14 @@
             "seem-central-documents",
             "seem-central-requirements"
           ]
+        },
+        {
+          "label": "研究院项目页建议补充材料",
+          "text": "研究院项目页另列建议或须备材料：个人简历（CV）、研究成果、约 500 词研究兴趣或学习目的陈述、获奖及证书复印件、班级排名。",
+          "action": "在研究院网申系统中核对并补充上传上述材料。",
+          "sourceIds": [
+            "cuhk-bme-gs-2027-20261129"
+          ]
         }
       ],
       "finances": [
@@ -5331,8 +5459,49 @@
             "bme-rpg-entry-20261028"
           ],
           "rates": []
+        },
+        {
+          "id": "cuhk-bme-2027-tuition",
+          "kind": "tuition",
+          "label": "学费",
+          "text": "研究院项目页列 2027/28 学年学费每年 49,500 港元，不区分修读模式。",
+          "action": "按入学学年核对港中文研究院学费标准。",
+          "sourceIds": [
+            "cuhk-bme-gs-2027-20261129"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ]
+        },
+        {
+          "id": "cuhk-bme-application-fee",
+          "kind": "application_fee",
+          "label": "申请费",
+          "text": "研究院费用页列每项目 500 港元，该金额行未单独注明轮次。",
+          "action": "在网申系统核对当期申请费实付金额。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统核对当期金额"
+            }
+          ]
         }
-      ]
+      ],
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/engineering/mphil-phd-biomedical-engineering"
     },
     {
       "id": "hkust-chemistry-rpg",
@@ -9959,18 +10128,22 @@
         "PhD"
       ],
       "cycle": "2027/28",
-      "scope": "香港校区，2027/28秋季。方向包括海洋生态、海洋学与海洋技术；全日制和兼读分开核对。",
+      "scope": "香港校区海洋科学系，2027/28 秋季；全日制和兼读分开核对。持学生签证或入境许可的非本地学生不可兼读。",
       "contact": {
         "status": "unknown",
-        "text": "先查看项目要求与相关教师研究方向。",
+        "text": "海洋科学系培养页与招生页均引向霍英东研究生院网申，未另列申请前必须先联系导师或当期余位要求。",
         "sourceIds": [
-          "hkust-oces-20261111-programme"
+          "hkust-oces-admissions-catalogue-20261129",
+          "hkust-oces-admissions-mphil-20261129",
+          "hkust-oces-admissions-phd-20261129",
+          "hkust-oces-admissions-page-20261129"
         ]
       },
       "selection": {
-        "text": "MPhil须具认可学士或同等资格；PhD可凭表现优异学士，或满足原页规定的研究生学习经历申请。",
+        "text": "经港科大霍英东研究生院网申，滚动审理。香港博士奖学金另有 RGC 与港科大两步申请。",
         "sourceIds": [
-          "hkust-oces-20261111-programme"
+          "hkust-oces-admissions-catalogue-20261129",
+          "hkust-oces-admissions-page-20261129"
         ]
       },
       "deadlines": [
@@ -9982,7 +10155,7 @@
           "route": "常规申请",
           "cycle": "2027/28",
           "sourceIds": [
-            "hkust-oces-20261111-programme"
+            "hkust-oces-admissions-catalogue-20261129"
           ]
         },
         {
@@ -9993,38 +10166,89 @@
           "route": "常规申请",
           "cycle": "2027/28",
           "sourceIds": [
-            "hkust-oces-20261111-programme"
+            "hkust-oces-admissions-catalogue-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 第一步：研究资助局：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "hkust-oces-admissions-catalogue-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 第二步：港科大：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "hkust-oces-admissions-catalogue-20261129"
           ]
         }
       ],
       "sourceIds": [
-        "hkust-oces-20261111-programme"
+        "hkust-oces-20261111-programme",
+        "hkust-oces-admissions-catalogue-20261129",
+        "hkust-oces-admissions-mphil-20261129",
+        "hkust-oces-admissions-phd-20261129",
+        "hkust-oces-admissions-page-20261129",
+        "hkust-fytgs-documents-20261129",
+        "hkust-amc-2027-tuition"
       ],
-      "evidenceNote": "研究学位与联合博士培养分开；不套用授课型项目或广州校区要求。",
+      "evidenceNote": "研究学位与联合博士培养分开，2026/27 春季入学另列，不能使用本卡的秋季截止日期；不套用授课型项目或广州校区要求。",
       "entryUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-mes",
       "requirements": [
         {
-          "label": "学历背景",
-          "text": "MPhil须具认可学士或同等资格。PhD须具表现优异学士，或已完成至少一年全日制或两年兼读研究生学习并表现合格。",
-          "action": "对照研究院原页核对学历条件。",
+          "label": "MPhil 学历与学制",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "认可院校学士学位或同等资格。标准修读年限为全日制 2 年、兼读 4 年。",
+          "action": "准备学历与成绩证明并核对修读模式。",
           "sourceIds": [
-            "hkust-oces-20261111-programme"
+            "hkust-oces-admissions-catalogue-20261129"
           ]
         },
         {
-          "label": "语言成绩",
-          "text": "IELTS学术类总分6.5、各项5.5。TOEFL iBT在2026年1月21日前考试须80分，此日起须4.5分。须单次成绩，不接受居家考试；英语母语或英语授课学士豁免另核。",
-          "action": "按实际考试日期和考试类型核对，不自行换算。",
+          "label": "PhD 学历与学制",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "认可院校学士且成绩优异，或在研究生阶段全日制至少一年、兼读至少两年并表现合格。具相关研究硕士通常全日制 3 年、其余 4 年；兼读 6 年。",
+          "action": "按自己适用的学历路径准备证明并核对学制。",
           "sourceIds": [
-            "hkust-oces-20261111-programme"
+            "hkust-oces-admissions-catalogue-20261129"
           ]
         },
         {
-          "label": "兼读与身份",
+          "label": "英语成绩",
+          "text": "IELTS 学术类总分至少 6.5、各项至少 5.5。TOEFL iBT 在 2026 年 1 月 21 日前考试须 80 分，自该日起须 4.5 分（亦列 pBT 550 / 修订纸笔 60）。须单次成绩且不接受居家考试；英语母语或英语授课学士豁免另核。",
+          "action": "按实际考试日期、考试类型与适用豁免核对。",
+          "sourceIds": [
+            "hkust-oces-admissions-catalogue-20261129"
+          ]
+        },
+        {
+          "label": "申请材料与学术推荐",
+          "text": "网申扫描上传身份证明、完整高等教育成绩单与学位证、学校评分制度说明、英语证明、研究计划与过往研究经历，并提名 2 至 5 位学术推荐人在线填报。申请阶段无须邮寄纸质正本，除非项目办公室另行要求。",
+          "action": "按霍英东研究生院材料清单准备扫描件并提前联系 2 至 5 位推荐人。",
+          "sourceIds": [
+            "hkust-fytgs-documents-20261129",
+            "hkust-oces-admissions-page-20261129"
+          ]
+        },
+        {
+          "label": "兼读与签证身份",
           "text": "本地与非本地的截止日期分别列出；持学生签证或入境许可的非本地学生不能在香港修读兼读研究学位。",
           "action": "按签证身份与修读模式核对申请安排。",
           "sourceIds": [
-            "hkust-oces-20261111-programme"
+            "hkust-oces-admissions-catalogue-20261129"
           ]
         }
       ],
@@ -10033,12 +10257,41 @@
           "id": "hkust-mes-application-fee",
           "kind": "application_fee",
           "label": "申请费",
-          "text": "研究学位申请费180港元。",
-          "action": "在正式系统查看付款安排。",
+          "text": "180 港元。",
+          "action": "在申请系统核对付款。",
           "sourceIds": [
-            "hkust-oces-20261111-programme"
+            "hkust-oces-admissions-catalogue-20261129"
           ],
-          "rates": []
+          "rates": [
+            {
+              "value": 180,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "intake",
+              "cycle": "2027/28",
+              "condition": "经网申缴付"
+            }
+          ]
+        },
+        {
+          "id": "hkust-mes-tuition",
+          "kind": "tuition",
+          "label": "学费",
+          "text": "2027/28 学年每年 49,500 港元，全日制及兼读适用。",
+          "action": "按入学学年核对教务处费率。",
+          "sourceIds": [
+            "hkust-amc-2027-tuition"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "全日制或兼读"
+            }
+          ]
         }
       ]
     },
@@ -10216,7 +10469,7 @@
           "route": "常规申请",
           "cycle": "2027/28",
           "sourceIds": [
-            "hkust-life-science-programme-20261111"
+            "hkust-lifs-catalogue-deadlines-20261129"
           ]
         },
         {
@@ -10227,15 +10480,40 @@
           "route": "常规申请",
           "cycle": "2027/28",
           "sourceIds": [
-            "hkust-life-science-programme-20261111"
+            "hkust-lifs-catalogue-deadlines-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 第一步：研究资助局：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "hkust-lifs-catalogue-deadlines-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 第二步：港科大：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "hkust-lifs-catalogue-deadlines-20261129"
           ]
         }
       ],
       "sourceIds": [
         "hkust-life-science-programme-20261111",
-        "hkust-life-science-admission-20261111"
+        "hkust-life-science-admission-20261111",
+        "hkust-lifs-catalogue-deadlines-20261129",
+        "hkust-fytgs-documents-20261129",
+        "hkust-amc-2027-tuition"
       ],
-      "evidenceNote": "分子医学、科学计算是培养方向；联合博士路线另看对应项目。",
+      "evidenceNote": "研究学位滚动审理，2026/27 春季入学另列；申请 Life Science - Scientific Computation Concentration 须在网申系统选对应项目选项，不套用授课型项目或广州校区要求。",
       "entryUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-lifs",
       "requirements": [
         {
@@ -10283,6 +10561,14 @@
           "sourceIds": [
             "hkust-life-science-programme-20261111"
           ]
+        },
+        {
+          "label": "申请材料与学术推荐",
+          "text": "网申扫描上传身份证明、完整高等教育成绩单与学位证、学校评分制度说明、英语证明、研究计划与过往研究经历，并提名 2 至 5 位学术推荐人在线填报。申请阶段无须邮寄纸质正本，除非项目办公室另行要求。",
+          "action": "按霍英东研究生院材料清单准备扫描件并提前联系 2 至 5 位推荐人。",
+          "sourceIds": [
+            "hkust-fytgs-documents-20261129"
+          ]
         }
       ],
       "finances": [
@@ -10290,12 +10576,42 @@
           "id": "hkust-life-science-application-fee",
           "kind": "application_fee",
           "label": "申请费",
-          "text": "研究学位申请费180港元。",
-          "action": "在正式申请系统查看付款安排。",
+          "text": "180 港元。",
+          "action": "在申请系统核对付款。",
           "sourceIds": [
-            "hkust-life-science-programme-20261111"
+            "hkust-life-science-programme-20261111",
+            "hkust-lifs-catalogue-deadlines-20261129"
           ],
-          "rates": []
+          "rates": [
+            {
+              "value": 180,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "intake",
+              "cycle": "2027/28",
+              "condition": "经网申缴付"
+            }
+          ]
+        },
+        {
+          "id": "hkust-life-science-tuition",
+          "kind": "tuition",
+          "label": "学费",
+          "text": "2027/28 学年每年 49,500 港元，全日制及兼读适用。",
+          "action": "按入学学年核对教务处费率。",
+          "sourceIds": [
+            "hkust-amc-2027-tuition"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "全日制或兼读"
+            }
+          ]
         }
       ]
     },
@@ -11655,6 +11971,325 @@
           "sourceIds": [
             "hku-dase-2027-fees",
             "hku-chemistry-fees-20261129"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "全日制"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hku-physics-rpg-2027",
+      "universityId": "hku",
+      "name": "物理学研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港大学理学院物理学系 MPhil 与 PhD，涵盖天体物理、原子光学与量子物理、凝聚态与材料物理及核与粒子物理；采用研究院 2027/28 校级申请轮次。",
+      "contact": {
+        "status": "recommended",
+        "text": "物理学系鼓励申请者直接联系意向导师了解具体研究项目，并欢迎参观实验室。",
+        "sourceIds": [
+          "hku-physics-rpg-20261129"
+        ]
+      },
+      "selection": {
+        "text": "经港大研究院（Graduate School）统一网申并按研究院与学系流程审核。",
+        "sourceIds": [
+          "hku-physics-rpg-20261129",
+          "HKU-CENTRAL-PERIOD"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "校级主轮截止：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "HKU-CENTRAL-PERIOD"
+          ]
+        },
+        {
+          "label": "校级第一轮补录截止（视余位）：2027-04-30 23:59（UTC+8）",
+          "date": "2027-04-30",
+          "at": "2027-04-30T23:59:00+08:00",
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "HKU-CENTRAL-PERIOD"
+          ]
+        },
+        {
+          "label": "校级第二轮补录截止（视余位）：2027-08-31 23:59（UTC+8）",
+          "date": "2027-08-31",
+          "at": "2027-08-31T23:59:00+08:00",
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "HKU-CENTRAL-PERIOD"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hku-physics-rpg-20261129",
+        "HKU-CENTRAL-PERIOD",
+        "hku-dase-2027-fees",
+        "hku-central-language",
+        "hku-dase-2027-mphil",
+        "hku-dase-2027-phd-3",
+        "hku-dase-2027-phd-4"
+      ],
+      "evidenceNote": "系页所列 2026/27 项目册与奖学金参考标准不能直接套用为 2027/28 必获待遇；补录视主轮后学额。",
+      "entryUrl": "https://www.physics.hku.hk/graduate_studies/for_prospective_students/research_postgraduate_program/",
+      "requirements": [
+        {
+          "label": "MPhil 学历",
+          "text": "校级要求为认可大学的荣誉学士或同等资格。",
+          "action": "检查学位证明与同等资格说明。",
+          "sourceIds": [
+            "hku-dase-2027-mphil"
+          ],
+          "degrees": [
+            "MPhil"
+          ]
+        },
+        {
+          "label": "PhD 学历",
+          "text": "三年制通常要求荣誉学士及研究型硕士或同等资格；四年制可凭荣誉学士加授课型硕士（或同等资格），也可凭一等荣誉学士或同等资格。",
+          "action": "按申请学制准备学历与成绩证明。",
+          "sourceIds": [
+            "hku-dase-2027-phd-3",
+            "hku-dase-2027-phd-4"
+          ],
+          "degrees": [
+            "PhD"
+          ]
+        },
+        {
+          "label": "语言成绩",
+          "text": "适用英语证明要求时，IELTS Academic 总分至少 6.5、各项至少 6；TOEFL iBT 2026 年 1 月 21 日前至少 85，从该日开始至少 4.5。两年内一次考试，按校方要求由考试机构送分。",
+          "action": "核考试日期、成绩有效期及送分要求。",
+          "sourceIds": [
+            "hku-central-language"
+          ]
+        },
+        {
+          "label": "学系研讨会与具体要求",
+          "text": "物理学系要求参与并在学术研讨会上作报告，以及其他学系具体培养要求。",
+          "action": "申请前联系意向导师并核对物理学系与研究院最新说明。",
+          "sourceIds": [
+            "hku-physics-rpg-20261129"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "hku-physics-2027-application-fee",
+          "kind": "application_fee",
+          "label": "申请费",
+          "text": "研究院费用页现列 780 港元，由网申系统收取。",
+          "action": "提交前核对网申实际金额。",
+          "sourceIds": [
+            "hku-dase-2027-fees"
+          ],
+          "rates": [
+            {
+              "value": 780,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "page_reference",
+              "cycle": null,
+              "condition": "校级费用页当前列示"
+            }
+          ]
+        },
+        {
+          "id": "hku-physics-2027-tuition",
+          "kind": "tuition",
+          "label": "学费",
+          "text": "2027/28 学年全日制每年 49,500 港元，符合条件的本地全日制学生可获豁免。兼读请向研究院核当期费率。",
+          "action": "按学年、学习模式及资格核算学费。",
+          "sourceIds": [
+            "hku-dase-2027-fees"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "全日制"
+            }
+          ]
+        },
+        {
+          "id": "hku-physics-pgs-reference",
+          "kind": "studentship",
+          "label": "研究生奖学金参考（旧年度口径）",
+          "text": "系页在 2026/27 说明中提及，具二级甲等荣誉或以上学士的全日制 MPhil/PhD 通常可获考虑研究生奖学金（页面列 19,135 港元/月）；2027/28 实际标准与获批资格以研究院审核为准。",
+          "action": "在港大研究院官网核对 2027/28 奖学金标准与条件。",
+          "sourceIds": [
+            "hku-physics-rpg-20261129"
+          ],
+          "rates": []
+        }
+      ]
+    },
+    {
+      "id": "hku-biosciences-rpg-2027",
+      "universityId": "hku",
+      "name": "生物科学研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港大学理学院生物科学学院 MPhil（2 年）与 PhD（3 或 4 年），分生态与生物多样性、分子与细胞生物学两大方向；采用研究院 2027/28 校级申请轮次。",
+      "contact": {
+        "status": "recommended",
+        "text": "学院强烈建议先浏览各研究方向教师页面并电邮联系意向导师，确认当年是否招收新生及匹配度，再共同拟定研究课题。",
+        "sourceIds": [
+          "hku-biosch-rpg-20261129"
+        ]
+      },
+      "selection": {
+        "text": "经港大研究院统一网申并按研究院与学院流程审核。",
+        "sourceIds": [
+          "hku-biosch-rpg-20261129",
+          "HKU-CENTRAL-PERIOD"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "校级主轮截止：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "HKU-CENTRAL-PERIOD"
+          ]
+        },
+        {
+          "label": "校级第一轮补录截止（视余位）：2027-04-30 23:59（UTC+8）",
+          "date": "2027-04-30",
+          "at": "2027-04-30T23:59:00+08:00",
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "HKU-CENTRAL-PERIOD"
+          ]
+        },
+        {
+          "label": "校级第二轮补录截止（视余位）：2027-08-31 23:59（UTC+8）",
+          "date": "2027-08-31",
+          "at": "2027-08-31T23:59:00+08:00",
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "HKU-CENTRAL-PERIOD"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hku-biosch-rpg-20261129",
+        "HKU-CENTRAL-PERIOD",
+        "hku-dase-2027-fees",
+        "hku-central-language",
+        "hku-dase-2027-mphil",
+        "hku-dase-2027-phd-3",
+        "hku-dase-2027-phd-4"
+      ],
+      "evidenceNote": "学院页未单列 2027/28 截止日期与收费，采用港大研究院校级轮次及费用口径；补录视主轮后学额。",
+      "entryUrl": "https://www.biosch.hku.hk/teaching/research-postgraduate-programmes/",
+      "requirements": [
+        {
+          "label": "MPhil 学历",
+          "text": "校级要求为认可大学的荣誉学士或同等资格。",
+          "action": "检查学位证明与同等资格说明。",
+          "sourceIds": [
+            "hku-dase-2027-mphil"
+          ],
+          "degrees": [
+            "MPhil"
+          ]
+        },
+        {
+          "label": "PhD 学历",
+          "text": "三年制通常要求荣誉学士及研究型硕士或同等资格；四年制可凭荣誉学士加授课型硕士（或同等资格），也可凭一等荣誉学士或同等资格。",
+          "action": "按申请学制准备学历与成绩证明。",
+          "sourceIds": [
+            "hku-dase-2027-phd-3",
+            "hku-dase-2027-phd-4"
+          ],
+          "degrees": [
+            "PhD"
+          ]
+        },
+        {
+          "label": "语言成绩",
+          "text": "适用英语证明要求时，IELTS Academic 总分至少 6.5、各项至少 6；TOEFL iBT 2026 年 1 月 21 日前至少 85，从该日开始至少 4.5。两年内一次考试，按校方要求由考试机构送分。",
+          "action": "核考试日期、成绩有效期及送分要求。",
+          "sourceIds": [
+            "hku-central-language"
+          ]
+        },
+        {
+          "label": "学院课程与研讨会要求",
+          "text": "须修读两门必修课与两门选修课，参与并在研讨会上作报告（MPhil 亦含指导学习）。",
+          "action": "先电邮联系意向导师拟定课题，再按港大研究院网申清单准备材料。",
+          "sourceIds": [
+            "hku-biosch-rpg-20261129"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "hku-biosciences-2027-application-fee",
+          "kind": "application_fee",
+          "label": "申请费",
+          "text": "研究院费用页现列 780 港元，由网申系统收取。",
+          "action": "提交前核对网申实际金额。",
+          "sourceIds": [
+            "hku-dase-2027-fees"
+          ],
+          "rates": [
+            {
+              "value": 780,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "page_reference",
+              "cycle": null,
+              "condition": "校级费用页当前列示"
+            }
+          ]
+        },
+        {
+          "id": "hku-biosciences-2027-tuition",
+          "kind": "tuition",
+          "label": "学费",
+          "text": "2027/28 学年全日制每年 49,500 港元，符合条件的本地全日制学生可获豁免。兼读请向研究院核当期费率。",
+          "action": "按学年、学习模式及资格核算学费。",
+          "sourceIds": [
+            "hku-dase-2027-fees"
           ],
           "rates": [
             {
@@ -14633,20 +15268,68 @@
         ]
       },
       "selection": {
-        "text": "经香港校区网申。常规截止请核对学系或研究院的当期通知。",
+        "text": "经港科大霍英东研究生院网申，滚动审理。香港博士奖学金另有 RGC 与港科大两步申请。",
         "sourceIds": [
+          "hkust-mech-catalogue-deadlines-20261129",
           "hkust-mech-dept-admissions-20261124",
           "hkust-mech-online-application-20261124"
         ]
       },
-      "deadlines": [],
+      "deadlines": [
+        {
+          "label": "秋季非本地申请截止：2027-06-01（官网未说明具体时间）",
+          "date": "2027-06-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "hkust-mech-catalogue-deadlines-20261129"
+          ]
+        },
+        {
+          "label": "秋季本地申请截止：2027-07-15（官网未说明具体时间）",
+          "date": "2027-07-15",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "hkust-mech-catalogue-deadlines-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 第一步：研究资助局：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "hkust-mech-catalogue-deadlines-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 第二步：港科大：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "hkust-mech-catalogue-deadlines-20261129"
+          ]
+        }
+      ],
       "sourceIds": [
         "hkust-mech-catalog-20261124",
         "hkust-mech-dept-admissions-20261124",
         "hkust-mech-online-application-20261124",
-        "hkust-amc-2027-tuition"
+        "hkust-amc-2027-tuition",
+        "hkust-mech-catalogue-deadlines-20261129",
+        "hkust-fytgs-documents-20261129"
       ],
-      "evidenceNote": "课程目录已列 2027/28 学位和资格；常规截止日期仍待核对。",
+      "evidenceNote": "2026/27 春季入学另列，不能使用本卡的秋季截止日期；持学生签证或入境许可的非本地研究生不可兼读。",
       "entryUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-mech",
       "requirements": [
         {
@@ -14688,9 +15371,38 @@
             "hkust-mech-online-application-20261124",
             "hkust-mech-dept-admissions-20261124"
           ]
+        },
+        {
+          "label": "申请材料与学术推荐",
+          "text": "网申扫描上传身份证明、完整高等教育成绩单与学位证、学校评分制度说明、英语证明、研究计划与过往研究经历，并提名 2 至 5 位学术推荐人在线填报。申请阶段无须邮寄纸质正本，除非项目办公室另行要求。",
+          "action": "按霍英东研究生院材料清单准备扫描件并提前联系 2 至 5 位推荐人。",
+          "sourceIds": [
+            "hkust-fytgs-documents-20261129",
+            "hkust-mech-online-application-20261124"
+          ]
         }
       ],
       "finances": [
+        {
+          "id": "hkust-mech-application-fee-2027",
+          "kind": "application_fee",
+          "label": "申请费",
+          "text": "180 港元。",
+          "action": "在申请系统核对付款。",
+          "sourceIds": [
+            "hkust-mech-catalogue-deadlines-20261129"
+          ],
+          "rates": [
+            {
+              "value": 180,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "intake",
+              "cycle": "2027/28",
+              "condition": "经网申缴付"
+            }
+          ]
+        },
         {
           "id": "hkust-mech-tuition-2027",
           "kind": "tuition",
@@ -14710,6 +15422,996 @@
               "condition": "全日制或兼读"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "hkust-aes-rpg-2027",
+      "universityId": "hkust",
+      "name": "大气环境科学研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港校区环境及可持续发展学部，2027/28 秋季；涵盖大气环境科学研究。全日制与兼读分开核对，持学生签证或入境许可的非本地学生不可兼读。",
+      "contact": {
+        "status": "unknown",
+        "text": "课程目录未注明申请前必须先联系导师，请按学部主页与研究院网申指引核对。",
+        "sourceIds": [
+          "hkust-aes-catalogue-20261129"
+        ]
+      },
+      "selection": {
+        "text": "经港科大霍英东研究生院网申，滚动审理。香港博士奖学金另有 RGC 与港科大两步申请。",
+        "sourceIds": [
+          "hkust-aes-catalogue-20261129"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "秋季非本地申请截止：2027-06-01（官网未说明具体时间）",
+          "date": "2027-06-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "hkust-aes-catalogue-20261129"
+          ]
+        },
+        {
+          "label": "秋季本地申请截止：2027-07-15（官网未说明具体时间）",
+          "date": "2027-07-15",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "hkust-aes-catalogue-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 第一步：研究资助局：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "hkust-aes-catalogue-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 第二步：港科大：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "hkust-aes-catalogue-20261129"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hkust-aes-catalogue-20261129",
+        "hkust-fytgs-documents-20261129",
+        "hkust-amc-2027-tuition"
+      ],
+      "evidenceNote": "2026/27 春季入学另列，不能使用本卡的秋季截止日期；不套用授课型项目或广州校区要求。",
+      "entryUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-aes",
+      "requirements": [
+        {
+          "label": "MPhil 学历与学制",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "认可院校学士学位或同等资格。标准修读年限为全日制 2 年、兼读 4 年。",
+          "action": "准备学历与成绩证明并核对修读模式。",
+          "sourceIds": [
+            "hkust-aes-catalogue-20261129"
+          ]
+        },
+        {
+          "label": "PhD 学历与学制",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "认可院校学士且成绩优异，或在研究生阶段全日制至少一年、兼读至少两年并表现合格。具相关研究硕士通常全日制 3 年、其余 4 年；兼读 6 年。",
+          "action": "按自己适用的学历路径准备证明并核对学制。",
+          "sourceIds": [
+            "hkust-aes-catalogue-20261129"
+          ]
+        },
+        {
+          "label": "英语成绩",
+          "text": "IELTS 学术类总分至少 6.5、各项至少 5.5。TOEFL iBT 在 2026 年 1 月 21 日前考试须 80 分，自该日起须 4.5 分（亦列 pBT 550 / 修订纸笔 60）。须单次成绩且不接受居家考试；英语母语或英语授课学士豁免另核。",
+          "action": "按实际考试日期、考试类型与适用豁免核对。",
+          "sourceIds": [
+            "hkust-aes-catalogue-20261129"
+          ]
+        },
+        {
+          "label": "申请材料与学术推荐",
+          "text": "网申扫描上传身份证明、完整高等教育成绩单与学位证、学校评分制度说明、英语证明、研究计划与过往研究经历，并提名 2 至 5 位学术推荐人在线填报。申请阶段无须邮寄纸质正本，除非项目办公室另行要求。",
+          "action": "按霍英东研究生院材料清单准备扫描件并提前联系 2 至 5 位推荐人。",
+          "sourceIds": [
+            "hkust-fytgs-documents-20261129"
+          ]
+        },
+        {
+          "label": "兼读与签证身份",
+          "text": "本地与非本地的截止日期分别列出；持学生签证或入境许可的非本地学生不能在香港修读兼读研究学位。",
+          "action": "按签证身份与修读模式核对申请安排。",
+          "sourceIds": [
+            "hkust-aes-catalogue-20261129"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "hkust-aes-rpg-2027-application-fee",
+          "kind": "application_fee",
+          "label": "申请费",
+          "text": "180 港元。",
+          "action": "在申请系统核对付款。",
+          "sourceIds": [
+            "hkust-aes-catalogue-20261129"
+          ],
+          "rates": [
+            {
+              "value": 180,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "intake",
+              "cycle": "2027/28",
+              "condition": "经网申缴付"
+            }
+          ]
+        },
+        {
+          "id": "hkust-aes-rpg-2027-tuition",
+          "kind": "tuition",
+          "label": "学费",
+          "text": "2027/28 学年每年 49,500 港元，全日制及兼读适用。",
+          "action": "按入学学年核对教务处费率。",
+          "sourceIds": [
+            "hkust-amc-2027-tuition"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "全日制或兼读"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hkust-espm-rpg-2027",
+      "universityId": "hkust",
+      "name": "环境科学、政策与管理研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港校区环境及可持续发展学部，2027/28 秋季；跨学科环境科学、政策与管理研究。全日制与兼读分开核对，持学生签证或入境许可的非本地学生不可兼读。",
+      "contact": {
+        "status": "unknown",
+        "text": "课程目录未注明申请前必须先联系导师，请按学部主页与研究院网申指引核对。",
+        "sourceIds": [
+          "hkust-espm-catalogue-20261129"
+        ]
+      },
+      "selection": {
+        "text": "经港科大霍英东研究生院网申，滚动审理。香港博士奖学金另有 RGC 与港科大两步申请。",
+        "sourceIds": [
+          "hkust-espm-catalogue-20261129"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "秋季非本地申请截止：2027-06-01（官网未说明具体时间）",
+          "date": "2027-06-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "hkust-espm-catalogue-20261129"
+          ]
+        },
+        {
+          "label": "秋季本地申请截止：2027-07-15（官网未说明具体时间）",
+          "date": "2027-07-15",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "hkust-espm-catalogue-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 第一步：研究资助局：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "hkust-espm-catalogue-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 第二步：港科大：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "hkust-espm-catalogue-20261129"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hkust-espm-catalogue-20261129",
+        "hkust-fytgs-documents-20261129",
+        "hkust-amc-2027-tuition"
+      ],
+      "evidenceNote": "2026/27 春季入学另列，不能使用本卡的秋季截止日期；不套用授课型项目或广州校区要求。",
+      "entryUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-espm",
+      "requirements": [
+        {
+          "label": "MPhil 学历与学制",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "认可院校学士学位或同等资格。标准修读年限为全日制 2 年、兼读 4 年。",
+          "action": "准备学历与成绩证明并核对修读模式。",
+          "sourceIds": [
+            "hkust-espm-catalogue-20261129"
+          ]
+        },
+        {
+          "label": "PhD 学历与学制",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "认可院校学士且成绩优异，或在研究生阶段全日制至少一年、兼读至少两年并表现合格。具相关研究硕士通常全日制 3 年、其余 4 年；兼读 6 年。",
+          "action": "按自己适用的学历路径准备证明并核对学制。",
+          "sourceIds": [
+            "hkust-espm-catalogue-20261129"
+          ]
+        },
+        {
+          "label": "英语成绩",
+          "text": "IELTS 学术类总分至少 6.5、各项至少 5.5。TOEFL iBT 在 2026 年 1 月 21 日前考试须 80 分，自该日起须 4.5 分（亦列 pBT 550 / 修订纸笔 60）。须单次成绩且不接受居家考试；英语母语或英语授课学士豁免另核。",
+          "action": "按实际考试日期、考试类型与适用豁免核对。",
+          "sourceIds": [
+            "hkust-espm-catalogue-20261129"
+          ]
+        },
+        {
+          "label": "申请材料与学术推荐",
+          "text": "网申扫描上传身份证明、完整高等教育成绩单与学位证、学校评分制度说明、英语证明、研究计划与过往研究经历，并提名 2 至 5 位学术推荐人在线填报。申请阶段无须邮寄纸质正本，除非项目办公室另行要求。",
+          "action": "按霍英东研究生院材料清单准备扫描件并提前联系 2 至 5 位推荐人。",
+          "sourceIds": [
+            "hkust-fytgs-documents-20261129"
+          ]
+        },
+        {
+          "label": "兼读与签证身份",
+          "text": "本地与非本地的截止日期分别列出；持学生签证或入境许可的非本地学生不能在香港修读兼读研究学位。",
+          "action": "按签证身份与修读模式核对申请安排。",
+          "sourceIds": [
+            "hkust-espm-catalogue-20261129"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "hkust-espm-rpg-2027-application-fee",
+          "kind": "application_fee",
+          "label": "申请费",
+          "text": "180 港元。",
+          "action": "在申请系统核对付款。",
+          "sourceIds": [
+            "hkust-espm-catalogue-20261129"
+          ],
+          "rates": [
+            {
+              "value": 180,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "intake",
+              "cycle": "2027/28",
+              "condition": "经网申缴付"
+            }
+          ]
+        },
+        {
+          "id": "hkust-espm-rpg-2027-tuition",
+          "kind": "tuition",
+          "label": "学费",
+          "text": "2027/28 学年每年 49,500 港元，全日制及兼读适用。",
+          "action": "按入学学年核对教务处费率。",
+          "sourceIds": [
+            "hkust-amc-2027-tuition"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "basis": "academic_year",
+              "cycle": "2027/28",
+              "condition": "全日制或兼读"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cuhk-biochemistry-rpg-2027",
+      "universityId": "cuhk",
+      "name": "生物化学研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港中文大学理学院生命科学学部生物化学。方向包括癌症与细胞免疫、蛋白质与分子生物学、神经与内分泌及食品与中医药。2027/28 研究学位。",
+      "contact": {
+        "status": "recommended",
+        "text": "项目页建议申请者在提交申请前先联系意向导师讨论研究兴趣。",
+        "sourceIds": [
+          "cuhk-biochem-gs-2027-20261129"
+        ]
+      },
+      "selection": {
+        "text": "按港中文研究院要求在线提交申请，须完成课程、学位论文及口试。",
+        "sourceIds": [
+          "cuhk-biochem-gs-2027-20261129",
+          "cuhk-gs-requirements"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "常规主轮截止：2026-12-01（官网未说明具体时间）",
+          "date": "2026-12-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-biochem-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "清理轮截止，须仍有学额：2027-03-31（官网未说明具体时间）",
+          "date": "2027-03-31",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-biochem-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-biochem-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 向港中文提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-biochem-gs-2027-20261129"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cuhk-biochem-gs-2027-20261129",
+        "cuhk-gs-requirements",
+        "cuhk-gs-documents",
+        "cuhk-gs-fees"
+      ],
+      "evidenceNote": "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/science/mphil-phd-biochemistry",
+      "requirements": [
+        {
+          "label": "MPhil 学历",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+          "action": "核对学历和本项目对相关专业的要求。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-biochem-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "PhD 学历",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "按研究院 MPhil–PhD 项目的博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+          "action": "核对博士路线的学历资格，再查项目对相关专业的要求。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-biochem-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "本项目学科背景",
+          "text": "项目页要求具备生物化学、生物学、化学或相关领域的认可大学学位。",
+          "action": "申请前联系意向导师并核对项目官网要求。",
+          "sourceIds": [
+            "cuhk-biochem-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "英语及申请材料",
+          "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+          "action": "打开研究院当期材料和英语要求，按学位准备。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-gs-documents"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cuhk-biochemistry-rpg-2027-tuition",
+          "kind": "tuition",
+          "label": "2027/28 学费",
+          "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+          "sourceIds": [
+            "cuhk-biochem-gs-2027-20261129"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ],
+          "action": "确认学习模式和实际费用。"
+        },
+        {
+          "id": "cuhk-biochemistry-rpg-2027-application",
+          "kind": "application_fee",
+          "label": "网申申请费",
+          "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统确认"
+            }
+          ],
+          "action": "核对网申缴费金额。"
+        }
+      ]
+    },
+    {
+      "id": "cuhk-biology-rpg-2027",
+      "universityId": "cuhk",
+      "name": "生物学研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港中文大学理学院生命科学学部生物学。方向包括细胞与分子生物学、动植物及微生物生物技术、生理发育及海洋与环境科学。2027/28 研究学位。",
+      "contact": {
+        "status": "recommended",
+        "text": "项目页建议申请者在提交申请前先联系意向导师讨论研究兴趣。",
+        "sourceIds": [
+          "cuhk-biology-gs-2027-20261129"
+        ]
+      },
+      "selection": {
+        "text": "按港中文研究院要求在线提交申请，须完成课程、学位论文及口试。",
+        "sourceIds": [
+          "cuhk-biology-gs-2027-20261129",
+          "cuhk-gs-requirements"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "常规主轮截止：2026-12-01（官网未说明具体时间）",
+          "date": "2026-12-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-biology-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "清理轮截止，须仍有学额：2027-03-31（官网未说明具体时间）",
+          "date": "2027-03-31",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-biology-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-biology-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 向港中文提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-biology-gs-2027-20261129"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cuhk-biology-gs-2027-20261129",
+        "cuhk-gs-requirements",
+        "cuhk-gs-documents",
+        "cuhk-gs-fees"
+      ],
+      "evidenceNote": "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/science/mphil-phd-biology",
+      "requirements": [
+        {
+          "label": "MPhil 学历",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+          "action": "核对学历和本项目对相关专业的要求。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-biology-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "PhD 学历",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "按研究院 MPhil–PhD 项目的博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+          "action": "核对博士路线的学历资格，再查项目对相关专业的要求。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-biology-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "本项目学科背景",
+          "text": "项目页要求具备生物学或相关领域的认可大学学位。",
+          "action": "申请前联系意向导师并核对项目官网要求。",
+          "sourceIds": [
+            "cuhk-biology-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "英语及申请材料",
+          "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+          "action": "打开研究院当期材料和英语要求，按学位准备。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-gs-documents"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cuhk-biology-rpg-2027-tuition",
+          "kind": "tuition",
+          "label": "2027/28 学费",
+          "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+          "sourceIds": [
+            "cuhk-biology-gs-2027-20261129"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ],
+          "action": "确认学习模式和实际费用。"
+        },
+        {
+          "id": "cuhk-biology-rpg-2027-application",
+          "kind": "application_fee",
+          "label": "网申申请费",
+          "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统确认"
+            }
+          ],
+          "action": "核对网申缴费金额。"
+        }
+      ]
+    },
+    {
+      "id": "cuhk-cmb-rpg-2027",
+      "universityId": "cuhk",
+      "name": "细胞及分子生物学研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港中文大学理学院生命科学学部细胞及分子生物学。方向包括干细胞、神经细胞、发育生物学、细胞结构与功能及生物信息学。2027/28 研究学位。",
+      "contact": {
+        "status": "recommended",
+        "text": "项目页建议申请者在提交申请前先联系意向导师讨论研究兴趣。",
+        "sourceIds": [
+          "cuhk-cmb-gs-2027-20261129"
+        ]
+      },
+      "selection": {
+        "text": "按港中文研究院要求在线提交申请，须完成课程、学位论文及口试。",
+        "sourceIds": [
+          "cuhk-cmb-gs-2027-20261129",
+          "cuhk-gs-requirements"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "常规主轮截止：2026-12-01（官网未说明具体时间）",
+          "date": "2026-12-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-cmb-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "清理轮截止，须仍有学额：2027-03-31（官网未说明具体时间）",
+          "date": "2027-03-31",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-cmb-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-cmb-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 向港中文提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-cmb-gs-2027-20261129"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cuhk-cmb-gs-2027-20261129",
+        "cuhk-gs-requirements",
+        "cuhk-gs-documents",
+        "cuhk-gs-fees"
+      ],
+      "evidenceNote": "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/science/mphil-phd-cell-and-molecular-biology",
+      "requirements": [
+        {
+          "label": "MPhil 学历",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+          "action": "核对学历和本项目对相关专业的要求。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-cmb-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "PhD 学历",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "按研究院 MPhil–PhD 项目的博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+          "action": "核对博士路线的学历资格，再查项目对相关专业的要求。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-cmb-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "本项目学科背景",
+          "text": "项目页要求具备细胞及分子生物学或相关领域的认可大学学位。",
+          "action": "申请前联系意向导师并核对项目官网要求。",
+          "sourceIds": [
+            "cuhk-cmb-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "英语及申请材料",
+          "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+          "action": "打开研究院当期材料和英语要求，按学位准备。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-gs-documents"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cuhk-cmb-rpg-2027-tuition",
+          "kind": "tuition",
+          "label": "2027/28 学费",
+          "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+          "sourceIds": [
+            "cuhk-cmb-gs-2027-20261129"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ],
+          "action": "确认学习模式和实际费用。"
+        },
+        {
+          "id": "cuhk-cmb-rpg-2027-application",
+          "kind": "application_fee",
+          "label": "网申申请费",
+          "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统确认"
+            }
+          ],
+          "action": "核对网申缴费金额。"
+        }
+      ]
+    },
+    {
+      "id": "cuhk-envsci-rpg-2027",
+      "universityId": "cuhk",
+      "name": "环境科学研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港中文大学理学院生命科学学部环境科学。方向包括环境与分子毒理学、环境生物与化学、环境影响评价、海洋生态污染及废物处理。2027/28 研究学位。",
+      "contact": {
+        "status": "recommended",
+        "text": "项目页建议申请者在提交申请前先联系意向导师讨论研究兴趣。",
+        "sourceIds": [
+          "cuhk-envsci-gs-2027-20261129"
+        ]
+      },
+      "selection": {
+        "text": "按港中文研究院要求在线提交申请，须完成课程、学位论文及口试。",
+        "sourceIds": [
+          "cuhk-envsci-gs-2027-20261129",
+          "cuhk-gs-requirements"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "常规主轮截止：2026-12-01（官网未说明具体时间）",
+          "date": "2026-12-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-envsci-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "清理轮截止，须仍有学额：2027-03-31（官网未说明具体时间）",
+          "date": "2027-03-31",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-envsci-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-envsci-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "HKPFS 向港中文提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-envsci-gs-2027-20261129"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cuhk-envsci-gs-2027-20261129",
+        "cuhk-gs-requirements",
+        "cuhk-gs-documents",
+        "cuhk-gs-fees"
+      ],
+      "evidenceNote": "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/science/mphil-phd-environmental-science",
+      "requirements": [
+        {
+          "label": "MPhil 学历",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+          "action": "核对学历和本项目对相关专业的要求。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-envsci-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "PhD 学历",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "按研究院 MPhil–PhD 项目的博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+          "action": "核对博士路线的学历资格，再查项目对相关专业的要求。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-envsci-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "本项目学科背景",
+          "text": "项目页要求具备环境科学、生物化学、生物学、化学或相关领域的认可大学学位。",
+          "action": "申请前联系意向导师并核对项目官网要求。",
+          "sourceIds": [
+            "cuhk-envsci-gs-2027-20261129"
+          ]
+        },
+        {
+          "label": "英语及申请材料",
+          "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+          "action": "打开研究院当期材料和英语要求，按学位准备。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-gs-documents"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cuhk-envsci-rpg-2027-tuition",
+          "kind": "tuition",
+          "label": "2027/28 学费",
+          "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+          "sourceIds": [
+            "cuhk-envsci-gs-2027-20261129"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ],
+          "action": "确认学习模式和实际费用。"
+        },
+        {
+          "id": "cuhk-envsci-rpg-2027-application",
+          "kind": "application_fee",
+          "label": "网申申请费",
+          "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统确认"
+            }
+          ],
+          "action": "核对网申缴费金额。"
         }
       ]
     },
@@ -282556,6 +284258,143 @@
       ]
     },
     {
+      "id": "hku-physics-rpg-20261129",
+      "url": "https://www.physics.hku.hk/graduate_studies/for_prospective_students/research_postgraduate_program/",
+      "title": "港大物理学系 · 研究型研究生项目",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "物理学系研究方向、鼓励联系意向导师、研讨会要求及指向港大研究院办理网申。",
+      "claims": [
+        "主要研究方向涵盖天体物理、原子光学与量子物理、实验与理论凝聚态及材料物理、实验核与粒子物理。",
+        "系页鼓励申请者直接联系意向导师了解具体研究项目，并欢迎参观实验室；网申及表格经港大研究院提交。",
+        "学系培养要求包含参与并在研讨会上作报告及其他学系具体要求。"
+      ],
+      "knownIssues": [
+        "系页所列 2026/27 项目册与每月 19,135 港元研究生奖学金说明属 2026/27 口径，2027/28 申请请以港大研究院当期通知为准。"
+      ]
+    },
+    {
+      "id": "hku-biosch-rpg-20261129",
+      "url": "https://www.biosch.hku.hk/teaching/research-postgraduate-programmes/",
+      "title": "港大生物科学学院 · 研究型研究生项目",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "生物科学学院 MPhil/PhD 学制、强烈建议先电邮联系导师及学院课程研讨会要求。",
+      "claims": [
+        "提供 MPhil（2 年）与 PhD（3 或 4 年），覆盖生态与生物多样性、分子与细胞生物学两大方向。",
+        "学院强烈建议先浏览各研究方向教师页面并电邮联系意向导师，确认当年是否有招生意向及匹配度，再共同拟定研究课题。",
+        "研究型研究生须修读两门必修课与两门选修课，并参与及在研讨会上作报告（MPhil 亦含指导学习）。"
+      ],
+      "knownIssues": [
+        "学院页未单列 2027/28 截止日期与收费，采用港大研究院校级轮次及费用口径。"
+      ]
+    },
+    {
+      "id": "hkust-aes-catalogue-20261129",
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-aes",
+      "title": "港科大 2027/28 大气环境科学研究学位",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "香港校区环境及可持续发展学部大气环境科学 MPhil/PhD 2027/28 学制、入学门槛、申请费及常规/HKPFS/春季截止。",
+      "claims": [
+        "标准修读年限：MPhil 全日制 2 年、兼读 4 年；PhD 具相关研究硕士全日制 3 年、其余 4 年，兼读 6 年。",
+        "申请费 180 港元；滚动审理。2027/28 秋季常规截止：非本地 2027 年 6 月 1 日、本地 7 月 15 日，官网未标时刻。",
+        "香港博士奖学金（仅限博士）2026 年 12 月 1 日 12:00 为 RGC 第一步截止，23:59 为港科大第二步截止。",
+        "2026/27 春季另列（非本地 2026 年 11 月 1 日、本地 12 月 15 日）；持学生签证或入境许可的非本地研究生不可兼读。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hkust-espm-catalogue-20261129",
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-espm",
+      "title": "港科大 2027/28 环境科学、政策与管理研究学位",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "香港校区环境及可持续发展学部环境科学、政策与管理 MPhil/PhD 2027/28 学制、入学门槛、申请费及常规/HKPFS/春季截止。",
+      "claims": [
+        "标准修读年限：MPhil 全日制 2 年、兼读 4 年；PhD 具相关研究硕士全日制 3 年、其余 4 年，兼读 6 年。",
+        "申请费 180 港元；滚动审理。2027/28 秋季常规截止：非本地 2027 年 6 月 1 日、本地 7 月 15 日，官网未标时刻。",
+        "香港博士奖学金（仅限博士）2026 年 12 月 1 日 12:00 为 RGC 第一步截止，23:59 为港科大第二步截止。",
+        "2026/27 春季另列（非本地 2026 年 11 月 1 日、本地 12 月 15 日）；持学生签证或入境许可的非本地研究生不可兼读。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hkust-oces-admissions-catalogue-20261129",
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-mes",
+      "title": "港科大 2027/28 海洋环境科学研究学位",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "香港校区海洋科学系，MPhil 及 PhD 标准修读年限、学历语言门槛、申请费，以及秋季、春季和博士奖学金申请窗口。",
+      "claims": [
+        "标准修读年限：MPhil 全日制 2 年、兼读 4 年；PhD 具相关研究硕士全日制 3 年、其余 4 年，兼读 6 年。",
+        "2027/28 秋季常规申请，非本地 2027 年 6 月 1 日、本地 7 月 15 日，目录未标时刻；滚动审理。",
+        "香港博士奖学金（仅限博士）2026 年 12 月 1 日 12:00 为 RGC 第一步截止，23:59 为港科大第二步截止。",
+        "2026/27 春季另列，本地截止 2026 年 12 月 15 日，非本地 11 月 1 日。两者与 2027/28 秋季分开。",
+        "页列申请费 180 港元、校级英语（含单次成绩与不接受居家考要求）及分学位最低学历要求；持学生签证或入境许可的非本地研究生不可兼读。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hkust-oces-admissions-mphil-20261129",
+      "url": "https://oces.hkust.edu.hk/programs/master-philosophy-marine-environmental-science-mphil-mes",
+      "title": "港科大海洋科学系 · 海洋环境科学硕士",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "MPhil 系级培养介绍，指向霍英东研究生院办理申请。",
+      "claims": [
+        "院系内容以培养与选课为主，未另列先联系导师或当期余位要求。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hkust-oces-admissions-phd-20261129",
+      "url": "https://oces.hkust.edu.hk/programs/doctor-philosophy-marine-environmental-science-phd-mes",
+      "title": "港科大海洋科学系 · 海洋环境科学博士",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "PhD 系级培养介绍，指向霍英东研究生院办理申请。",
+      "claims": [
+        "博士资格考试前的论文计划属于培养环节，非额外网申门槛。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hkust-oces-admissions-page-20261129",
+      "url": "https://oces.hkust.edu.hk/admissions",
+      "title": "港科大海洋科学系 · 招生入口",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "海洋科学系招生总页中面向研究生申请者的指引。",
+      "claims": [
+        "研究生入学要求与申请流程统一指向霍英东研究生院（FYTGS）官网，并单列香港博士奖学金（HKPFS）入口。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hkust-fytgs-documents-20261129",
+      "url": "https://fytgs.hkust.edu.hk/admissions/Admission-to-Hong-Kong-Campus/submitting-an-application/documents-required",
+      "title": "港科大霍英东研究生院 · 申请材料与学术推荐",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "香港校区研究型研究生网申所需扫描材料与在线推荐人要求。",
+      "claims": [
+        "网申阶段扫描上传：身份证明、完整高等教育成绩单与学位证书、学校评分制度说明、英语能力证明、研究计划与过往研究经历；除非项目办公室要求，申请阶段无须邮寄纸质正本。",
+        "须提名 2 至 5 位学术推荐人，由系统邮件邀请在线填写推荐报告。",
+        "指定格式附加研究计划仅适用于人文、社科、IIP 及 TIE 项目，不涉及海洋环境科学。"
+      ],
+      "knownIssues": []
+    },
+    {
       "id": "hku-ece-rap-directory-20261122",
       "url": "https://ece.hku.hk/people/",
       "title": "港大电机与计算机工程系 · 研究助理教授",
@@ -288359,6 +290198,117 @@
       "checkedAt": "2026-11-24",
       "evidenceLevel": "official_verified_page_scoped",
       "readMethod": "web_tool_actual_body",
+      "knownIssues": []
+    },
+    {
+      "id": "hkust-mech-catalogue-deadlines-20261129",
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-mech",
+      "title": "港科大 2027/28 机械工程研究学位 · 截止日期与申请费",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "香港校区机械及航空航天工程学系 MPhil/PhD 2027/28 秋季常规截止、博士 HKPFS 两步截止、申请费与修读限制。",
+      "claims": [
+        "申请费 180 港元；滚动审理。",
+        "2027/28 秋季常规申请，非本地 2027 年 6 月 1 日、本地 7 月 15 日，官网未标具体时刻。",
+        "香港博士奖学金（仅限博士）2026 年 12 月 1 日 12:00 为 RGC 第一步截止，23:59 为港科大第二步截止。",
+        "2026/27 春季另列，非本地截止 2026 年 11 月 1 日，本地 12 月 15 日；持学生签证或入境许可的非本地研究生不可兼读。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hkust-lifs-catalogue-deadlines-20261129",
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-lifs",
+      "title": "港科大 2027/28 生命科学研究学位 · 截止日期与申请费",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "香港校区生命科学部 MPhil/PhD 2027/28 秋季常规截止、博士 HKPFS 两步截止、申请费、科学计算方向选报提示与修读限制。",
+      "claims": [
+        "申请费 180 港元；滚动审理。",
+        "2027/28 秋季常规申请，非本地 2027 年 6 月 1 日、本地 7 月 15 日，官网未标具体时刻。",
+        "香港博士奖学金（仅限博士）2026 年 12 月 1 日 12:00 为 RGC 第一步截止，23:59 为港科大第二步截止。",
+        "申请 Life Science - Scientific Computation Concentration 须在网申系统选择对应项目选项；2026/27 春季另列；持学生签证或入境许可的非本地研究生不可兼读。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-bme-gs-2027-20261129",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/mphil-phd-biomedical-engineering",
+      "title": "港中文研究院 · 生物医学工程 MPhil/PhD",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "研究院 2027/28 生物医学工程 MPhil/PhD 学费、建议提交材料与主轮/清理轮/HKPFS 截止日期。",
+      "claims": [
+        "2027/28 学年学费每年 49,500 港元，不区分修读模式。",
+        "除研究院一般要求外，建议或须准备：个人简历（CV）、研究成果、约 500 词研究兴趣/学习目的陈述、获奖与证书复印件及班级排名。",
+        "主轮截止 2026 年 12 月 1 日，清理轮 2027 年 3 月 31 日（视余位）；博士 HKPFS 第一步 RGC 2026 年 12 月 1 日 12:00，第二步港中文 23:59。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-biochem-gs-2027-20261129",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/science/mphil-phd-biochemistry",
+      "title": "港中文研究院 · 生物化学 MPhil/PhD",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "生命科学学院生物化学 2027/28 MPhil/PhD 研究方向、学费、学科背景、联系导师建议与截止日期。",
+      "claims": [
+        "研究方向涵盖癌症/细胞生物学/免疫与微生物、蛋白质科学与分子生物学、神经科学与内分泌、食品科学与中医药。",
+        "2027/28 学年学费每年 49,500 港元，不区分修读模式。",
+        "除研究院一般要求外，须具生物化学、生物学、化学或相关领域学位；建议申请前联系意向导师讨论研究兴趣。",
+        "主轮截止 2026 年 12 月 1 日，清理轮 2027 年 3 月 31 日（视余位）；博士 HKPFS 为 2026 年 12 月 1 日 12:00（RGC）与 23:59（港中文）。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-biology-gs-2027-20261129",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/science/mphil-phd-biology",
+      "title": "港中文研究院 · 生物学 MPhil/PhD",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "生命科学学院生物学 2027/28 MPhil/PhD 研究方向、学费、学科背景、联系导师建议与截止日期。",
+      "claims": [
+        "研究方向涵盖细胞与分子生物学、动植物及微生物生物技术、生理与发育生物学、海洋与环境科学。",
+        "2027/28 学年学费每年 49,500 港元，不区分修读模式。",
+        "除研究院一般要求外，须具生物学或相关领域学位；建议申请前联系意向导师讨论研究兴趣。",
+        "主轮截止 2026 年 12 月 1 日，清理轮 2027 年 3 月 31 日（视余位）；博士 HKPFS 为 2026 年 12 月 1 日 12:00（RGC）与 23:59（港中文）。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-cmb-gs-2027-20261129",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/science/mphil-phd-cell-and-molecular-biology",
+      "title": "港中文研究院 · 细胞及分子生物学 MPhil/PhD",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "生命科学学院细胞及分子生物学 2027/28 MPhil/PhD 研究方向、学费、学科背景、联系导师建议与截止日期。",
+      "claims": [
+        "研究方向涵盖干细胞生物学、神经细胞生物学、发育生物学、细胞结构与功能及生物信息学。",
+        "2027/28 学年学费每年 49,500 港元，不区分修读模式。",
+        "除研究院一般要求外，须具细胞及分子生物学或相关领域学位；建议申请前联系意向导师讨论研究兴趣。",
+        "主轮截止 2026 年 12 月 1 日，清理轮 2027 年 3 月 31 日（视余位）；博士 HKPFS 为 2026 年 12 月 1 日 12:00（RGC）与 23:59（港中文）。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-envsci-gs-2027-20261129",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/science/mphil-phd-environmental-science",
+      "title": "港中文研究院 · 环境科学 MPhil/PhD",
+      "checkedAt": "2026-11-29",
+      "readMethod": "web_tool_actual_body",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "生命科学学院环境科学 2027/28 MPhil/PhD 研究方向、学费、学科背景、联系导师建议与截止日期。",
+      "claims": [
+        "研究方向涵盖环境/生化/水生/分子毒理学、环境生物学与微生物、环境化学与健康、环境影响评价、海洋生态污染及废物处理。",
+        "2027/28 学年学费每年 49,500 港元，不区分修读模式。",
+        "除研究院一般要求外，须具环境科学、生物化学、生物学、化学或相关领域学位；建议申请前联系意向导师讨论研究兴趣。",
+        "主轮截止 2026 年 12 月 1 日，清理轮 2027 年 3 月 31 日（视余位）；博士 HKPFS 为 2026 年 12 月 1 日 12:00（RGC）与 23:59（港中文）。"
+      ],
       "knownIssues": []
     },
     {
@@ -372393,5 +374343,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:84ce6d3484ce82c5fb174d48f0e432deabbfd378070f98c19f2e9857d503d4a3"
+  "snapshotId": "sha256:6f9a6757b9e7a6af0169e59086232132c39358498dd516a1b75d6928455166dd"
 }
