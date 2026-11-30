@@ -6,11 +6,11 @@
   <meta name="color-scheme" content="light">
   <title>研向 · 看清要求，找到方向</title>
   <link rel="stylesheet" href="styles.css?v=cd4348fc9126f63e">
-  <link rel="stylesheet" href="discovery.css?v=ba2246a21b4c7948">
-  <script defer src="logic.js?v=60c3ccc67e725655"></script>
+  <link rel="stylesheet" href="discovery.css?v=80db1e42cc471932">
+  <script defer src="logic.js?v=268ca26214af5a1f"></script>
   <script defer src="startup-search.js?v=7161410e118c0b97"></script>
   <script defer src="catalog-loader.js?v=e9011acdcf4409dd"></script>
-  <script defer src="app.js?v=af627ca468e847ba"></script>
+  <script defer src="app.js?v=774509bad60f0c21"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">跳到主要内容</a>
@@ -56,6 +56,16 @@
           <div class="results-toolbar"><div class="segmented" aria-label="查看内容"><button type="button" id="show-programs" aria-pressed="true">看项目要求</button><button type="button" id="show-faculty" aria-pressed="false">找相关老师</button><button type="button" id="show-directories" aria-pressed="false">看院系目录</button></div><span id="result-count" class="quiet-count" aria-live="polite"></span></div>
           <p id="filter-note" class="results-note"></p>
           <p id="preparation-note" class="evidence-note" hidden></p>
+          <fieldset id="program-controls" class="program-controls" hidden>
+            <legend>筛选与排序</legend>
+            <label for="program-sort">项目排序</label>
+            <select id="program-sort"><option value="default">默认顺序</option><option value="deadline">最近截止优先</option></select>
+            <label><input id="program-upcoming" type="checkbox" aria-describedby="program-deadline-help"> 仅看有未过截止的项目</label>
+            <label><input id="program-exam" type="checkbox"> 涉及 GMAT / GRE</label>
+            <label><input id="program-english" type="checkbox"> 英语要求高于校级</label>
+            <label><input id="program-contact" type="checkbox"> 无须提前联系导师</label>
+            <p id="program-deadline-help" class="field-help">日期按香港时间判断。补录是否开放及当天的具体截止时间，请查项目官网。</p>
+          </fieldset>
           <section id="academic-coverage" class="academic-coverage" aria-label="学院与院系目录" hidden></section>
           <div id="results" class="card-list"></div>
           <button id="show-more-faculty" type="button" class="button secondary full-width" hidden>再看一些老师</button>

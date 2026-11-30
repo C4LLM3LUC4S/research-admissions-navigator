@@ -63,8 +63,8 @@
     if(note)body.append(node('p',note,'evidence-note'));
     const list=node('ul');[...new Set(ids||[])].forEach(id=>{const s=C.sources.find(x=>x.id===id);if(!s)return;const li=node('li');append(li,verifiedLink(s.title,L.sourceUrl(C,s)),node('div','适用范围：'+(s.scope||'待核实')),node('div','核查日期：'+(s.checkedAt||'未知')));(s.knownIssues||[]).forEach(x=>li.append(node('div','待留意：'+x)));list.append(li);});body.append(list);if(!list.childElementCount)body.append(node('p','这条信息暂缺可核对来源，请先查看项目官方入口。'));return details;
   }
-  function deadlineCard(d, cycle) {
-    const status=L.deadlineState(d,cycle),box=node('div',null,'deadline'+(status.code==='expired'?' expired':'')+(status.code==='out_of_scope'?' out-of-scope':''));
+  function deadlineCard(d, cycle, now) {
+    const status=L.deadlineState(d,cycle,now),box=node('div',null,'deadline'+(status.code==='expired'?' expired':'')+(status.code==='out_of_scope'?' out-of-scope':''));
     const label=(d.label||'申请日期').replace(/[:：]\s*\d{4}-\d\d-\d\d(?:\s+\d\d:\d\d)?(?:（UTC\+8）|（官网未说明具体时间）)?\s*$/,'').replace(/（官网未说明具体时间）$/,'');
     append(box,node('span',label),node('strong',(d.at||d.date)?formatDate(d.at||d.date):'请查看当期招生页'));
     if(!['dated','date_only'].includes(status.code))box.append(node('span',status.code==='unknown'?'请确认申请年份和截止时间。':status.text,'deadline-state'));
@@ -95,14 +95,36 @@
       append(box,evidence(item.sourceIds),button('把这一步加入待办 ＋',()=>taskForRequirement(p,item),'subtle-button'));body.append(box);
     });section.append(body);return section;
   }
-  function programCard(p) {
+  const contactLabels = {
+    required:'提交申请前须联系意向导师。',
+    recommended:'建议联系意向导师，接收安排见申请流程。',
+    not_required:'无须提前联系导师，按项目流程准备申请。',
+    after_admission:'不鼓励申请前联系导师。获录取后，可填报意向导师。'
+  };
+  const deadlineLabels = {upcoming:'有未过截止',late:'仅余补录或晚轮',expired:'本轮截止已过',unknown:'日期待核'};
+  function programBadges(row, degrees) {
+    const badges = node('div',null,'program-status');
+    const {deadline,exams,higherEnglish} = row;
+    const urgency = deadline.urgency === 'today' ? '今天截止' : deadline.urgency === 'soon' ? '7 天内截止' : '';
+    const label = deadline.code === 'upcoming' && urgency ? urgency : deadlineLabels[deadline.code];
+    badges.append(node('span',label,'small-tag '+(urgency||deadline.code==='late'?'deadline-alert':'neutral')));
+    if (deadline.code === 'late' && urgency) badges.append(node('span',urgency,'small-tag deadline-alert'));
+    if (degrees.length === 1) badges.append(node('span','仅 '+degrees[0]+' 可直申','small-tag neutral'));
+    if (exams.length) badges.append(node('span','涉及 GMAT / GRE','small-tag neutral'));
+    if (higherEnglish) badges.append(node('span','英语要求高于校级','small-tag neutral'));
+    return badges;
+  }
+  function programCard(row, now) {
+    const p = row.program;
     const u=university(p.universityId),card=node('article',null,'result-card');append(card,topLine(u,p.cycleVerified===false?'入学轮次待核':L.cycleLabel(state.profile.cycle||p.cycle)),node('h3',p.name));const tags=node('div',null,'degree-line');L.applicationDegrees(C,p).forEach(d=>tags.append(node('span',d==='MPhil'?'MPhil · 研究型硕士':'PhD · 博士','small-tag')));card.append(tags);card.append(node('p',p.scope||'具体适用范围待核实','scope-text'));if(p.cycleVerified===false)card.append(node('p','入学年份未注明，请先查看项目当前招生安排。','evidence-note'));else if(state.profile.cycle&&state.profile.cycle!==p.cycle)card.append(node('p','你选择了另一入学轮次，请核对这一轮的申请流程。','evidence-note'));
-    const contactStatus=(p.contact||{}).status,contactLabel=contactStatus==='required'?'提交申请前须联系意向导师。':contactStatus==='recommended'?'建议联系意向导师，接收安排见申请流程。':contactStatus==='not_required'?'无须提前联系导师，按项目流程准备申请。':'导师联系要求待确认，请先查看项目招生页。';card.append(node('p',contactLabel,'contact-next-step'));const process=node('details',null,'source-details application-process');process.append(node('summary','联系导师与申请流程'));const questions=node('div',null,'question-grid');[['申请前要不要先联系导师',p.contact&&p.contact.text],['谁参与审核',p.selection&&p.selection.text]].forEach(([heading,text])=>{const part=node('div');append(part,node('h4',heading),node('p',text||'请向项目办公室确认具体流程。'));questions.append(part);});process.append(questions);card.append(process);
+    card.append(programBadges(row,L.applicationDegrees(C,p)));
+    card.append(node('p',contactLabels[p.contact?.status]||'导师联系要求待确认，请先查看项目招生页。','contact-next-step'));
+    const process=node('details',null,'source-details application-process');process.append(node('summary','联系导师与申请流程'));const questions=node('div',null,'question-grid');[['申请前要不要先联系导师',p.contact&&p.contact.text],['谁参与审核',p.selection&&p.selection.text]].forEach(([heading,text])=>{const part=node('div');append(part,node('h4',heading),node('p',text||'请向项目办公室确认具体流程。'));questions.append(part);});process.append(questions);card.append(process);
     const items=L.requirementsFor(p,state.profile);
     if(items.length){const requirements=node('details',null,'source-details');requirements.append(node('summary','申请材料与准备事项'));const body=node('div',null,'source-details-body');body.append(node('p','按下面各项准备，完整材料清单可从项目官网查看。','evidence-note'));items.forEach(item=>{append(body,node('h4',item.label),node('p',item.text));if(item.url)body.append(link('打开这一步的官方入口 ↗',item.url));body.append(evidence(item.sourceIds));if(item.action)body.append(button('把这一步加入待办 ＋',()=>taskForRequirement(p,item),'subtle-button'));});requirements.append(body);card.append(requirements);}
     else card.append(node('p','请在项目官网查看学历、语言和材料要求。','evidence-note'));
     card.append(financeSection(p));
-    const dates=node('div',null,'deadlines'),visible=L.deadlinesFor(p,state.profile,u);visible.forEach(d=>dates.append(deadlineCard({...d,cycle:d.cycle||p.cycle},state.profile.cycle)));if(!visible.length)dates.append(deadlineCard({label:p.cycleVerified===false?'当期申请时间待核':'本轮申请时间',at:null,cycle:p.cycleVerified===false?null:state.profile.cycle||p.cycle},state.profile.cycle));card.append(dates);
+    const dates=node('div',null,'deadlines'),visible=L.deadlinesFor(p,state.profile,u);visible.forEach(d=>dates.append(deadlineCard({...d,cycle:d.cycle||p.cycle},state.profile.cycle,now)));if(!visible.length)dates.append(deadlineCard({label:p.cycleVerified===false?'当期申请时间待核':'本轮申请时间',at:null,cycle:p.cycleVerified===false?null:state.profile.cycle||p.cycle},state.profile.cycle,now));card.append(dates);
     const primary=(p.sourceIds||[]).map(id=>C.sources.find(s=>s.id===id)).find(s=>s&&L.officialUrl(s.url));
     const bottom=node('div',null,'card-bottom');append(bottom,link('打开官方原页 ↗',p.entryUrl||(primary&&primary.url)||(u&&u.entryUrl)),button('加入准备清单 ＋',()=>taskForProgram(p),'subtle-button'));card.append(bottom);card.append(evidence([...(p.sourceIds||[]),...((p.contact||{}).sourceIds||[]),...((p.selection||{}).sourceIds||[]),...visible.flatMap(d=>d.sourceIds||[])],p.evidenceNote));return card;
   }
@@ -395,6 +417,7 @@
     return {panel:append(node('div'),message,list),message,showResearch};
   }
   function renderResults() {
+    $('program-controls').hidden=mode!=='programs';
     const sequence = ++resultSequence;
     let matches = indexedFacultyMatches();
     const needsIndex = window.APP_LOAD_FACULTY_INDEX && !matches &&
@@ -460,11 +483,17 @@
     renderLoadedResults();
   }
   function renderLoadedResults() {
-    const target=$('results');clear(target);resultCards=[];resultBookmarkButtons.clear();const items=mode==='programs'?L.programsFor(C,state.profile):mode==='directories'?L.directoriesFor(C,state.profile):L.facultyFor(C,state.profile);
+    const target=$('results');clear(target);resultCards=[];resultBookmarkButtons.clear();
+    const now=Date.now();
+    const controls={
+      sort:$('program-sort').value,upcoming:$('program-upcoming').checked,exam:$('program-exam').checked,
+      higherEnglish:$('program-english').checked,noContact:$('program-contact').checked
+    };
+    const items=mode==='programs'?L.programResults(C,state.profile,controls,now):mode==='directories'?L.directoriesFor(C,state.profile):L.facultyFor(C,state.profile);
     $('result-count').textContent=mode==='faculty'?'找到 '+items.length+' 位老师（已整理研究方向）':items.length+(mode==='directories'?' 个目录':' 条项目路线');$('results-jump').textContent='查看筛选结果（'+items.length+'）';
     $('filter-note').textContent=mode==='programs'?'按学校、学位和入学轮次查看项目，再把材料和日期加入清单。':mode==='directories'?'选学院，再打开相关院系和师资目录。':'按研究词找老师，打开主页了解近期工作，再加入自己的清单。';
     const preparation=L.preparationNote(state.profile);$('preparation-note').textContent=preparation;$('preparation-note').hidden=!preparation||mode!=='programs';
-    const shown=mode==='faculty'?items.slice(0,facultyLimit):items;shown.forEach(item=>{const card=mode==='programs'?programCard(item):mode==='directories'?directoryCard(item):facultyCard(item,true);resultCards.push(card);target.append(card);});
+    const shown=mode==='faculty'?items.slice(0,facultyLimit):items;shown.forEach(item=>{const card=mode==='programs'?programCard(item,now):mode==='directories'?directoryCard(item):facultyCard(item,true);resultCards.push(card);target.append(card);});
     $('show-more-faculty').hidden=mode!=='faculty'||shown.length>=items.length;$('show-more-faculty').textContent='再看一些老师（已显示 '+shown.length+' / '+items.length+'）';
     if(!items.length)empty(target,'这组条件下暂时没有已核到的资料。','可以清除部分筛选，或查看院系目录。未收录不等于没有项目、没有导师或不招生。');renderAcademicCoverage();renderFunding();
   }
@@ -550,6 +579,7 @@
   document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));
   $('source-query').addEventListener('input',filterSources);
   $('show-more-sources').addEventListener('click',()=>appendSourcePage(true));
+  ['program-sort','program-upcoming','program-exam','program-english','program-contact'].forEach(id=>$(id).addEventListener('change',renderResults));
   $('profile-form').addEventListener('input',event=>{readProfile();facultyLimit=24;if(event.target.id==='research-query')chooseMode('faculty');else renderResults();});$('profile-form').addEventListener('submit',event=>{event.preventDefault();readProfile();if(persist(true))notify('已保存在这个浏览器中。备份到文件后，才能换设备恢复。');});
   [['show-programs','programs'],['show-faculty','faculty'],['show-directories','directories']].forEach(([id,value])=>$(id).addEventListener('click',()=>chooseMode(value)));
   $('show-more-faculty').addEventListener('click',()=>{const previous=facultyLimit;facultyLimit+=24;renderResults();if(resultCards[previous])resultCards[previous].focus();});
