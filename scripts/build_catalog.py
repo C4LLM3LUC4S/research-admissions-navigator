@@ -3533,6 +3533,229 @@ def build_catalog():
              "rates": fh_rates},
         ]
         catalog["programs"].append(fh_prog)
+
+    relay11 = load("hku-faculties-cuhk-law-socsci-admissions-20261130.json")
+    catalog["sources"].extend(relay11["sources"])
+    r11 = {src["id"]: src for src in relay11["sources"]}
+
+    # HKU Business School PhD (PhD-only, GMAT/GRE, higher English bar)
+    hku_bus_sid = "hku-business-phd-2027-20261130"
+    hku_bus = program(
+        "hku-business-phd-2027", "hku", "经管学院博士", ["PhD"],
+        "香港大学经管学院（HKU Business School）全日制 3 年/4 年制 PhD，覆盖六个商科与经济研究领域。2027/28 学年仅秋季入学。",
+        "unknown", "学院招生页未强制要求提前联系导师，须直接经港大研究院网申系统递交。", [hku_bus_sid],
+        "经港大研究院网申并于 2026 年 12 月 1 日前缴齐 GMAT/GRE、研究计划与两份学术推荐；逾期仅视主轮后余位考虑。",
+        [hku_bus_sid],
+        [
+            deadline("经管学院主轮截止", "2026-12-01", [hku_bus_sid], degree="PhD"),
+            deadline("HKPFS 向 RGC 初步申请", "2026-12-01", [hku_bus_sid], clock="12:00", degree="PhD", route="HKPFS"),
+        ],
+        [hku_bus_sid, fees_source, phd3_source, phd4_source],
+        "主轮 2026-12-01 仅注明日期，逾期仅视余位考虑；英语要求高于港大校级标准，且须提交 5 年内有效 GMAT/GRE。",
+    )
+    hku_bus["entryUrl"] = r11[hku_bus_sid]["url"]
+    hku_bus["requirements"] = [
+        {"label": "PhD 学历条件", "degrees": ["PhD"],
+         "text": "须具认可大学一等荣誉学士学位（或同等资格），或荣誉学士加硕士学位；无研究型硕士者按 4 年制考虑，具研究型硕士者按 3 年制考虑。",
+         "action": "按是否具研究型硕士核对 3 年/4 年制路径。", "sourceIds": [hku_bus_sid]},
+        {"label": "GMAT 或 GRE（5 年内有效）", "degrees": ["PhD"],
+         "text": "所有申请者须提交 5 年内有效的 GMAT（代码 FS2-WL-48）或 GRE（代码 2482）官方成绩并上传副本。",
+         "action": "按代码 GRE 2482 / GMAT FS2-WL-48 安排官方送分并上传报告。", "sourceIds": [hku_bus_sid]},
+        {"label": "经管学院英语要求（高于校级）", "degrees": ["PhD"],
+         "text": "非英语授课境外高校毕业生须提交 2 年内有效成绩：TOEFL iBT ≥ 85（2026-01-21 前）或 ≥ 4.5（2026-01-21 起，院校码 9671 / 系码 99）；或 IELTS Academic ≥ 6.5 且单项 ≥ 6.0。",
+         "action": "注意单项 ≥ 6.0 / TOEFL ≥ 85 均高于港大校级一般要求。", "sourceIds": [hku_bus_sid]},
+        {"label": "申请材料", "degrees": ["PhD"],
+         "text": "于主轮截止前提交完整网申、本硕成绩单与毕业证、研究计划、GMAT/GRE 与语言成绩及两份由推荐人直交的学术推荐报告。",
+         "action": "提前确认两位学术推荐人能在 12 月 1 日前直交推荐报告。", "sourceIds": [hku_bus_sid]},
+    ]
+    hku_bus["finances"] = [{**item, "id": item["id"].replace("hku-dase-", "hku-business-")} for item in hku_common_finances]
+    catalog["programs"].append(hku_bus)
+
+    # HKU Faculty of Law (separate MPhil & PhD, Nov 15 Main Round ONLY, after_admission supervisor matching, higher English preference)
+    for pid, title, deg, sid, deg_req, scope_text in (
+        ("hku-law-mphil-2027", "法学研究型硕士", "MPhil", "hku-law-mphil-2027-20261130",
+         "须具认可大学荣誉 LLB 或同等法学基础学历；全日制标准学制 2 年，须修读 1 门必修与 2 门选修研究方法课。",
+         "香港大学法学院全日制 2 年 MPhil；2027/28 仅设主轮（2026 年 11 月 15 日已截止），委员会集体评审，不鼓励提前联系导师。"),
+        ("hku-law-phd-2027", "法学博士", "PhD", "hku-law-phd-2027-20261130",
+         "3 年制须荣誉 LLB 加法学研究型硕士；4 年制须荣誉 LLB 加法学授课型硕士，或一等荣誉 LLB/同等资格，并须具法学基础训练。",
+         "香港大学法学院全日制 3/4 年 PhD；2027/28 仅设主轮（2026 年 11 月 15 日已截止），委员会集体评审，不鼓励提前联系导师。"),
+    ):
+        law_prog = program(
+            pid, "hku", title, [deg], scope_text,
+            "after_admission", "法学院由委员会集体评审，明确不鼓励申请前联系导师，亦不做预评估；获录取后再填报意向导师。", [sid],
+            "须经港大研究院平台直申（禁止中介代申），于法学院专属主轮截止日前提交英文研究计划、简明简历及班级排名（如有）。", [sid],
+            [deadline("法学院主轮截止（仅此一轮，已过）", "2026-11-15", [sid], clock="23:59", degree=deg)],
+            [sid, fees_source],
+            "法学院明确 2027/28 仅在主轮（2026-11-15 23:59 HKT）审理，不设补录；此处如实保留已过主轮日期。",
+        )
+        law_prog["entryUrl"] = r11[sid]["url"]
+        law_prog["requirements"] = [
+            {"label": f"{deg} 法学学历与学制", "degrees": [deg], "text": deg_req,
+             "action": "核对荣誉法学学位与基础法学训练要求。", "sourceIds": [sid]},
+            {"label": "法学院优先英语门槛", "degrees": [deg],
+             "text": "非英语授课境外学历申请者除满足校级外，学院优先考虑 TOEFL iBT ≥ 97（2026-01-21 前）或 ≥ 5（2026-01-21 起），或 IELTS Academic ≥ 7.0 且单项 ≥ 6.5（两年有效）。",
+             "action": "按 TOEFL 97/5 或 IELTS 7.0（6.5）准备语言成绩。", "sourceIds": [sid]},
+            {"label": "法学院指定材料", "degrees": [deg],
+             "text": "除研究院材料外，须以英文提交研究计划、简明简历，以及官方班级排名证明（如有）。",
+             "action": "备齐英文研究计划、CV 与排名证明，留意下一学年 11 月中旬主轮。", "sourceIds": [sid]},
+        ]
+        law_prog["finances"] = [{**item, "id": item["id"].replace("hku-dase-", f"{pid}-")} for item in hku_common_finances]
+        catalog["programs"].append(law_prog)
+
+    # HKU remaining 6 faculties (Medicine, Social Sciences, Education, Architecture, Dentistry, Arts)
+    for pid, title, sid, scope_text, contact_status, contact_text, extra_req, note_text in (
+        ("hku-medicine-rpg-2027", "医学院研究学位", "hku-medicine-rpg-2027-20261130",
+         "香港大学李嘉诚医学院（HKUMed）MPhil 与 PhD，覆盖生物医学、生医工、中医药、临床医学、护理、公共卫生及药理药剂等学院与学系。",
+         "unknown", "医学院下设多学院与临床学系，申请前联系导师安排请按具体学院/研究组页面核对。",
+         {"label": "医学院研究领域与单位", "text": "重点研究包括癌症、干细胞与再生医学、炎症与免疫、AI/数据科学/生物医学工程、公共卫生与传染病等，经各学院/学系及研究中心培养。",
+          "action": "先在 HKUMed 学院/学系列表确认目标研究方向与导师。", "sourceIds": ["hku-medicine-rpg-2027-20261130"]},
+         "医学院总览页未另列 2027/28 专属截止与收费，采用港大研究院校级轮次及费用口径；补录视主轮后学额。"),
+        ("hku-socsc-rpg-2027", "社会科学学院研究学位", "hku-socsc-rpg-2027-20261130",
+         "香港大学社会科学学院 MPhil 与 PhD，聚焦人口福祉、城市治理、文化公平及 AI 社会动态四大主题，涵盖地理、政治、心理、社工、社会学等学系。",
+         "unknown", "学院总览页按各学系列出招生顾问（Admissions Advisor），可按目标学系核对导师与联系要求。",
+         {"label": "社科院下属学系与联合博士", "text": "涵盖地理、政治与公共行政、心理、社会工作及社会行政、社会学等学系，另设与马普人口研究所联合博士路径。",
+          "action": "按目标学系专页核对额外写作样本或研究计划要求。", "sourceIds": ["hku-socsc-rpg-2027-20261130"]},
+         "学院页未另列 2027/28 专属截止与收费，采用港大研究院校级轮次及费用口径；补录视主轮后学额。"),
+        ("hku-education-rpg-2027", "教育学院研究学位", "hku-education-rpg-2027-20261130",
+         "香港大学教育学院全日制与兼读 MPhil 及 3/4 年制 PhD，涵盖语言读写、人类沟通与学习发展、数理科技及教育政策四大学部。",
+         "unknown", "学院页未注明强制提前联系导师，请结合四大学部师资与申请文件指引核对。",
+         {"label": "学制分流说明", "text": "无研究型硕士者按 MPhil 或 4 年制 PhD 考虑；具研究型硕士者按 3 年制 PhD 考虑，均提供全日制与兼读模式。",
+          "action": "对照既有学历选择 MPhil / 3 年或 4 年 PhD 路径。", "sourceIds": ["hku-education-rpg-2027-20261130"]},
+         "采用港大研究院 2027/28 校级申请轮次与费用口径；补录视主轮后学额。"),
+        ("hku-architecture-rpg-2027", "建筑学院研究学位", "hku-architecture-rpg-2027-20261130",
+         "香港大学建筑学院 MPhil 与 PhD，涵盖建筑系、房地产及建设系、城市规划及设计系、园境建筑学部及 Design+。",
+         "unknown", "学院下设多个学系与实验室，申请前联系导师与作品集/计划细则请按目标学系专页核对。",
+         {"label": "学院下属系所范围", "text": "涵盖建筑、房地产及建设、城市规划及设计、园境建筑及 Design+ 的 MPhil/PhD 研究路线。",
+          "action": "进入对应学系 MPhil/PhD 专页核对研究方向与申请材料。", "sourceIds": ["hku-architecture-rpg-2027-20261130"]},
+         "采用港大研究院 2027/28 校级申请轮次与费用口径；补录视主轮后学额。"),
+        ("hku-dentistry-rpg-2027", "牙医学院研究学位", "hku-dentistry-rpg-2027-20261130",
+         "香港大学牙医学院 MPhil 与 PhD，向各学科毕业生开放，涵盖五大跨学科研究主题，另设伦敦国王学院/深圳湾实验室联合博士。",
+         "recommended", "学院页明确强烈鼓励申请者直接联系意向导师讨论课题与申请机会。",
+         {"label": "跨学科背景与 2027/28 课题组奖学金", "text": "向任意学科毕业生开放；页面注明获 2026 年 GRF/ECS 资助的导师面向 2027/28 学年提供奖学金机会（须核对对应课题组背景偏好）。",
+          "action": "先浏览五大研究主题并直接电邮意向导师沟通课题。", "sourceIds": ["hku-dentistry-rpg-2027-20261130"]},
+         "采用港大研究院 2027/28 校级申请轮次与费用口径；联合博士另按合作项目核对。"),
+        ("hku-arts-rpg-2027", "文学院研究学位", "hku-arts-rpg-2027-20261130",
+         "香港大学文学院（HKUArts）MPhil 与 PhD，覆盖中文学院、英文学院、人文学院及现代语言与文化学院多学科方向。",
+         "unknown", "文学院下设四大学院多学科方向，联系导师与各系写作样本要求请按具体学科页面核对。",
+         {"label": "学科范围与奖学金自动参评", "text": "涵盖中文、翻译、英文与应用语言学、历史、哲学、语言学、音乐、比较文学及区域研究等；全日制 PhD 申请者自动参评 HKU-PS。",
+          "action": "在目标学院/学科页面确认研究方向与写作样本要求。", "sourceIds": ["hku-arts-rpg-2027-20261130"]},
+         "文学院页面所列日期仍为 2026/27 示例，本卡 2027/28 轮次与费用严格采用港大研究院校级官方口径。"),
+    ):
+        hf_prog = program(
+            pid, "hku", title, ["MPhil", "PhD"], scope_text,
+            contact_status, contact_text, [sid],
+            "经港大研究院（Graduate School）统一网申并按研究院与学院流程审核。", [sid, *chem_period],
+            hku_central_deadlines,
+            [sid, *chem_period, fees_source, *language, mphil_source, phd3_source, phd4_source],
+            note_text,
+        )
+        hf_prog["entryUrl"] = r11[sid]["url"]
+        hf_prog["requirements"] = [*hku_science_base_reqs, extra_req]
+        hf_prog["finances"] = [{**item, "id": item["id"].replace("hku-dase-", f"{pid}-")} for item in hku_common_finances]
+        catalog["programs"].append(hf_prog)
+
+    # CUHK Law (separate MPhil & PhD with higher English bar IELTS 7.5 / TOEFL 100) + CUHK GPA, Social Welfare, Linguistics
+    for pid, title, degs, sid, scope_text, contact_text, sel_text, custom_eng, extra_reqs, note_text in (
+        ("cuhk-law-mphil-2027", "法律研究型硕士", ["MPhil"], "cuhk-law-mphil-2027-20261130",
+         "香港中文大学法律学院 2027/28 法律研究型硕士（MPhil in Laws）。英语门槛显著高于校级一般标准（IELTS 7.5 / TOEFL 100）。",
+         "项目页未注明强制提前联系导师，可结合法律学院官网核对研究领域与师资。",
+         "须提交不超过 3,000 词研究计划、不超过 1,500 词个人陈述及简明简历。",
+         "法学院专属高标准：须持英语授课/香港或英语国家学位，或 2 年内有效 IELTS ≥ 7.5，或 TOEFL iBT（含居家版）≥ 100/120 或 5/6。",
+         [{"label": "法学 MPhil 学历与材料", "degrees": ["MPhil"],
+           "text": "须具一等或二级甲等荣誉 LLB、累计 GPA ≥ 3.0 的 JD/LLM，或同等学历（含非法学）；须交 ≤ 3,000 词研究计划（含文献综述与方法）、≤ 1,500 词个人陈述及简历。",
+           "action": "核对 IELTS 7.5 / TOEFL 100 并撰写 ≤ 3,000 词法学研究计划。", "sourceIds": ["cuhk-law-mphil-2027-20261130"]}],
+         "仅列 MPhil 学位；普通轮次仅注明日期，英语要求高于港中文校级一般标准。"),
+        ("cuhk-law-phd-2027", "法律博士", ["PhD"], "cuhk-law-phd-2027-20261130",
+         "香港中文大学法律学院 2027/28 法律博士（PhD in Laws）。英语门槛显著高于校级一般标准（IELTS 7.5 / TOEFL 100）。",
+         "项目页未注明强制提前联系导师，可结合法律学院官网核对研究领域与师资。",
+         "须提交不超过 5,000 词研究计划、不超过 1,500 词个人陈述及简明简历。",
+         "法学院专属高标准：须持英语授课/香港或英语国家学位，或 2 年内有效 IELTS ≥ 7.5，或 TOEFL iBT（含居家版）≥ 100/120 或 5/6。",
+         [{"label": "法学 PhD 学历与材料", "degrees": ["PhD"],
+           "text": "须具累计 GPA ≥ 3.0 的 JD/LLM 或同等学历（含非法学）；须交 ≤ 5,000 词研究计划（含文献综述、方法与预期贡献）、≤ 1,500 词个人陈述及简历。",
+           "action": "核对 IELTS 7.5 / TOEFL 100 并撰写 ≤ 5,000 词博士研究计划。", "sourceIds": ["cuhk-law-phd-2027-20261130"]}],
+         "仅列 PhD 学位；普通轮次仅注明日期，HKPFS 时间仅适用于博士奖学金，英语要求高于校级一般标准。"),
+        ("cuhk-gpa-rpg-2027", "政治与行政学研究学位", ["MPhil", "PhD"], "cuhk-gpa-gs-2027-20261130",
+         "香港中文大学社会科学院政治与行政学系。涵盖大中华研究、比较政治、公共行政、国际关系与政治理论。2027/28 研究学位。",
+         "项目页要求在 2–3 页目的陈述中明确列出意向导师（identify potential supervisors）。",
+         "所有申请者须提交 2–3 页目的陈述与研究计划；PhD 另须提交写作样本（硕士论文或研究论文）。",
+         None,
+         [{"label": "目的陈述与研究计划",
+           "text": "MPhil 与 PhD 均须提交 2–3 页目的陈述（阐明研究兴趣并注明意向导师）及含研究问题与设计的研究计划。",
+           "action": "在 2–3 页目的陈述中明确写出意向导师并附上研究计划。", "sourceIds": ["cuhk-gpa-gs-2027-20261130"]},
+          {"label": "PhD 写作样本", "degrees": ["PhD"],
+           "text": "PhD 申请者须另行提交硕士论文或研究论文作为写作样本，以证明研究与写作能力。",
+           "action": "整理硕士论文或代表性研究论文随网申上传。", "sourceIds": ["cuhk-gpa-gs-2027-20261130"]}],
+         "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。"),
+        ("cuhk-swk-rpg-2027", "社会福利研究学位", ["MPhil", "PhD"], "cuhk-swk-gs-2027-20261130",
+         "香港中文大学社会科学院社会工作学系。涵盖儿童青少年、长者服务、心理健康、社会政策与保障、中国社会福利及博士 CSS 专修。2027/28 研究学位。",
+         "项目页未注明强制提前联系导师，拟申博士 CSS 专修须在入学前提出。",
+         "通常须社工或相关学位，须在线提交英文个人陈述与研究计划。",
+         None,
+         [{"label": "学科背景与申请材料",
+           "text": "通常须具社会工作或相关领域学位，并在网申系统提交英文个人陈述及研究计划。",
+           "action": "准备英文个人陈述与研究计划后上传网申。", "sourceIds": ["cuhk-swk-gs-2027-20261130"]}],
+         "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。"),
+        ("cuhk-linguistics-rpg-2027", "语言学研究学位", ["MPhil", "PhD"], "cuhk-ling-gs-2027-20261130",
+         "香港中文大学文学院语言学及现代语言系。涵盖理论语言学、汉语语言学、语言习得、手语语言学与语言认知神经科学。2027/28 研究学位。",
+         "项目页未注明强制提前联系导师，入围者须参加面试及笔试。",
+         "分学位提交限页英文研究计划与两份写作样本；入围申请者须参加面试与笔试。",
+         None,
+         [{"label": "MPhil 限 5 页计划与 2 份写作样本", "degrees": ["MPhil"],
+           "text": "须交申请目的陈述、不超过 5 页单倍行距英文研究计划，以及 2 份写作样本（如课程论文或项目报告）。",
+           "action": "控制英文研究计划在 5 页内并备齐 2 份写作样本。", "sourceIds": ["cuhk-ling-gs-2027-20261130"]},
+          {"label": "PhD 限 10 页计划与 2 份写作样本", "degrees": ["PhD"],
+           "text": "须交申请目的陈述、不超过 10 页单倍行距英文研究计划，以及 2 份写作样本（如硕士论文与代表性研究论文）；入围须面试与笔试。",
+           "action": "控制英文研究计划在 10 页内，备齐两份写作样本并准备笔面试。", "sourceIds": ["cuhk-ling-gs-2027-20261130"]}],
+         "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。"),
+    ):
+        c11_dls = [
+            deadline("常规主轮截止", "2026-12-01", [sid]),
+            deadline("清理轮截止，须仍有学额", "2027-03-31", [sid]),
+        ]
+        if "PhD" in degs:
+            c11_dls.extend([
+                deadline("HKPFS 向 RGC 初步申请", "2026-12-01", [sid], clock="12:00", degree="PhD", route="HKPFS"),
+                deadline("HKPFS 向港中文提交完整申请", "2026-12-01", [sid], clock="23:59", degree="PhD", route="HKPFS"),
+            ])
+        c11_prog = program(
+            pid, "cuhk", title, degs, scope_text,
+            "unknown", contact_text, [sid], sel_text, [sid, "cuhk-gs-requirements"],
+            c11_dls, [sid, "cuhk-gs-requirements", "cuhk-gs-documents", "cuhk-gs-fees"], note_text,
+        )
+        c11_prog["entryUrl"] = r11[sid]["url"]
+        c11_reqs = []
+        if not custom_eng:
+            if "MPhil" in degs:
+                c11_reqs.append({"label": "MPhil 学历", "degrees": ["MPhil"],
+                                 "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+                                 "action": "核对硕士路线的学历资格。", "sourceIds": ["cuhk-gs-requirements", sid]})
+            if "PhD" in degs:
+                c11_reqs.append({"label": "PhD 学历", "degrees": ["PhD"],
+                                 "text": "按研究院博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+                                 "action": "核对博士路线的学历资格。", "sourceIds": ["cuhk-gs-requirements", sid]})
+        c11_reqs.extend(extra_reqs)
+        c11_reqs.append({
+            "label": "法学院英语与推荐材料" if custom_eng else "英语及申请材料",
+            "text": (custom_eng + (" 另按研究院准备学历成绩文件与两份推荐。" if degs == ["MPhil"] else " 另按研究院准备学历成绩文件与三份推荐。")
+                     if custom_eng else
+                     "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。"),
+            "action": "打开项目与研究院当期材料和英语要求，按学位准备。",
+            "sourceIds": [sid, "cuhk-gs-requirements", "cuhk-gs-documents"] if custom_eng else ["cuhk-gs-requirements", "cuhk-gs-documents"],
+        })
+        c11_prog["requirements"] = c11_reqs
+        c11_prog["finances"] = [
+            {"id": f"{pid}-tuition", "kind": "tuition", "label": "2027/28 学费",
+             "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+             "sourceIds": [sid],
+             "rates": [{"value": 49500, "currency": "HKD", "unit": "year", "cycle": CYCLE, "basis": "academic_year", "condition": "2027/28 学年"}],
+             "action": "确认学习模式和实际费用。"},
+            {"id": f"{pid}-application", "kind": "application_fee", "label": "网申申请费",
+             "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+             "sourceIds": ["cuhk-gs-fees"],
+             "rates": [{"value": 500, "currency": "HKD", "unit": "application", "cycle": None, "basis": "page_reference", "condition": "按网申系统确认"}],
+             "action": "核对网申缴费金额。"},
+        ]
+        catalog["programs"].append(c11_prog)
     sds_affiliated = load("cuhksz-sds-affiliated-20261124.json")
     catalog["sources"].extend(sds_affiliated["sources"])
     catalog["directories"].append(sds_affiliated["directory"])

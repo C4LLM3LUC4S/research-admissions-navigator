@@ -1,0 +1,252 @@
+{
+  "sources": [
+    {
+      "id": "hku-business-phd-2027-20261130",
+      "url": "https://phd.hkubs.hku.hk/admissions/admission-application-and-tuition-fee/",
+      "originalUrl": "https://phd.hkubs.hku.hk/admissions/admission-application-and-tuition-fee/",
+      "retrievedUrl": "https://phd.hkubs.hku.hk/admissions/admission-application-and-tuition-fee/",
+      "title": "港大经管学院（HKU Business School）· 2027/28 博士招生与要求",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "52e7a6c7ac957208e054e86a7909af076aac2acef341f1f3f81102cb212c03cc",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港大经管学院 2027/28 全日制 PhD 招生时间、GMAT/GRE 要求、较校级更高的英语分数线及材料清单。",
+      "claims": [
+        "仅开放全日制 3 年/4 年制 PhD（六个研究领域）；2027/28 主轮申请期 2026 年 9 月 1 日至 12 月 1 日（逾期除非主轮仍有余位通常不予考虑）；HKPFS 须于 2026 年 12 月 1 日 12:00 前向 RGC 提交初申。",
+        "须提交 5 年内有效 GMAT（代码 FS2-WL-48）或 GRE（代码 2482）成绩，并交成绩单、学位证、研究计划、语言成绩与两份学术推荐报告。",
+        "英语门槛高于校级常规：TOEFL iBT ≥ 85（2026-01-21 前）或 ≥ 4.5（2026-01-21 起，院校码 9671 / 系码 99），或 IELTS Academic ≥ 6.5 且单项 ≥ 6.0（两年有效）。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hku-law-mphil-2027-20261130",
+      "url": "https://www.law.hku.hk/prospective-students/research-programmes-mphil-2/",
+      "originalUrl": "https://www.law.hku.hk/prospective-students/research-programmes-mphil-2/",
+      "retrievedUrl": "https://www.law.hku.hk/prospective-students/research-programmes-mphil-2/",
+      "title": "港大法学院 · 2027/28 法学研究型硕士（MPhil）",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f36671db9b3583d1ad1aa61907c03cdb89941a8440c7c5c718973ca9ca2a49e6",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港大法学院 2027/28 全日制 2 年 MPhil 学历、优先英语门槛、仅主轮 11 月 15 日截止及不鼓励提前联系导师政策。",
+      "claims": [
+        "2027/28 入学仅设主轮且法学院截止为 2026 年 11 月 15 日 23:59（HKT），该轮已过，不设补录。",
+        "学院委员会集体评审，明确不鼓励申请前寻找或联系导师（录取后再填报意向导师）；须具法学基础训练及荣誉 LLB 或同等学历。",
+        "优先考虑 TOEFL iBT ≥ 97（2026-01-21 前）或 ≥ 5（2026-01-21 起）或 IELTS Academic ≥ 7.0（单项 ≥ 6.5）；须交英文研究计划、简明简历及班级排名证明（如有）。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hku-law-phd-2027-20261130",
+      "url": "https://www.law.hku.hk/prospective-students/research-programmes-phd-2/",
+      "originalUrl": "https://www.law.hku.hk/prospective-students/research-programmes-phd-2/",
+      "retrievedUrl": "https://www.law.hku.hk/prospective-students/research-programmes-phd-2/",
+      "title": "港大法学院 · 2027/28 法学博士（PhD）",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1507e3d34d29a2ef9c53b48b176f72b39b24821e9775801c434d4b1653c3afb9",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港大法学院 2027/28 全日制 3/4 年 PhD 学历、优先英语门槛、仅主轮 11 月 15 日截止及不鼓励提前联系导师政策。",
+      "claims": [
+        "2027/28 入学仅设主轮且法学院截止为 2026 年 11 月 15 日 23:59（HKT），该轮已过；申请委员会集体评审，不鼓励提前联系导师（录取后填报意向导师）。",
+        "3 年制须荣誉 LLB 加法学研究型硕士；4 年制须荣誉 LLB 加法学授课型硕士，或一等荣誉 LLB/同等资格，并须具法学基础训练。",
+        "优先考虑 TOEFL iBT ≥ 97（2026-01-21 前）或 ≥ 5（2026-01-21 起）或 IELTS Academic ≥ 7.0（单项 ≥ 6.5）；须交英文研究计划、简明简历及班级排名证明（如有）。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hku-medicine-rpg-2027-20261130",
+      "url": "https://www.med.hku.hk/en/teaching-and-learning/postgraduate/rpg",
+      "originalUrl": "https://www.med.hku.hk/en/teaching-and-learning/postgraduate/rpg",
+      "retrievedUrl": "https://www.med.hku.hk/en/teaching-and-learning/postgraduate/rpg",
+      "title": "港大李嘉诚医学院（HKUMed）· 研究型研究生招生",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6690798c5cc0e35ce571689d273e060d294ce4bbb4a990cef47f3a92108af56e",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港大医学院下属各学院/学系研究型硕博领域（肿瘤、干细胞与再生医学、免疫、AI/生物医学工程、公共卫生与传染病等）。",
+      "claims": [
+        "涵盖生物医学学院、生物医学工程学院、中医药学院、临床医学学院（14 临床学系）、护理学院、公共卫生学院及药理及药剂学系等。",
+        "重点研究领域包括癌症、干细胞与再生医学、炎症与免疫、AI/数据科学/生物医学工程、公共卫生及传染病等；2027/28 轮次与收费依港大研究院统一口径。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hku-socsc-rpg-2027-20261130",
+      "url": "https://web.socsc.hku.hk/mphil-phd/",
+      "originalUrl": "https://web.socsc.hku.hk/mphil-phd/",
+      "retrievedUrl": "https://web.socsc.hku.hk/mphil-phd/",
+      "title": "港大社会科学学院 · MPhil/PhD 招生总览",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6e86578fa2d2dda2a76897ed465c902dea8aa80846042147ef4173c287e0492b",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港大社会科学学院 MPhil/PhD 四大战略研究主题及下属各系招生顾问入口。",
+      "claims": [
+        "聚焦人口福祉与人类行为、城市化可持续与治理、文化公平与社区发展、AI 与社会动态四大战略研究主题，覆盖地理、政治与公共行政、心理、社工、社会学及新闻传媒等学系。",
+        "页面另列与马普人口研究所联合博士路径；常规 MPhil/PhD 轮次与收费依港大研究院 2027/28 校级标准。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hku-education-rpg-2027-20261130",
+      "url": "https://web.edu.hku.hk/programme/mphil-phd",
+      "originalUrl": "https://web.edu.hku.hk/programme/mphil-phd",
+      "retrievedUrl": "https://web.edu.hku.hk/programme/mphil-phd",
+      "title": "港大教育学院 · MPhil 与 PhD 研究学位",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8d459dc53480278817d54abe5202163398c12f0fa44e48635e7e694c7832bb1e",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港大教育学院全日制与兼读 MPhil 及 3/4 年 PhD 学位说明与四大学部方向。",
+      "claims": [
+        "提供全日制及兼读 MPhil 与 3 年/4 年制 PhD（无研究型硕士者考虑 MPhil 或 4 年制 PhD，具研究型硕士者考虑 3 年制 PhD）。",
+        "涵盖语言与读写教育、人类沟通学习与发展、数学科学与技术及教育社会背景与政策等学部；2027/28 轮次与收费依港大研究院统一标准。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hku-architecture-rpg-2027-20261130",
+      "url": "https://www.arch.hku.hk/research/rpg/",
+      "originalUrl": "https://www.arch.hku.hk/research/rpg/",
+      "retrievedUrl": "https://www.arch.hku.hk/research/rpg/",
+      "title": "港大建筑学院 · 研究型研究生（MPhil/PhD）",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f0363f53917ab1bb494168e21d4f332840265194f69efc2a384e031085baa535",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港大建筑学院下属建筑、房地产及建设、城市规划及设计、园境建筑与 Design+ 的 MPhil/PhD 研究入口。",
+      "claims": [
+        "涵盖建筑系、房地产及建设系、城市规划及设计系、园境建筑学部及 Design+ 的 MPhil 与 PhD 研究学位。",
+        "2027/28 申请轮次与收费采用港大研究院校级口径。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hku-dentistry-rpg-2027-20261130",
+      "url": "https://facdent.hku.hk/learning/research-postgraduate.php",
+      "originalUrl": "https://facdent.hku.hk/learning/research-postgraduate-programmes.html",
+      "retrievedUrl": "https://facdent.hku.hk/learning/research-postgraduate.php",
+      "title": "港大牙医学院 · 2027/28 研究型研究生（MPhil/PhD）",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5570f623d1af09f1550095ba1cf66caa7ff281a060efc0060ac612ae95247af1",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港大牙医学院跨学科 MPhil/PhD 学制、强烈建议直接联系导师说明及 2027/28 GRF/ECS 课题组奖学金提示。",
+      "claims": [
+        "向各学科毕业生开放全日制/兼读 MPhil（2/3 年）与 PhD（无研究硕士 4/6 年），围绕五大跨学科研究主题培养，另设伦敦国王学院/深圳湾实验室联合博士。",
+        "页面明确强烈鼓励申请者直接联系意向导师讨论课题（strongly encouraged to contact potential supervisors directly），并注明获 2026 年 GRF/ECS 的导师面向 2027/28 学年提供奖学金名额。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "hku-arts-rpg-2027-20261130",
+      "url": "https://arts.hku.hk/admissions/research-postgraduate-admissions/research-postgraduate/",
+      "originalUrl": "https://arts.hku.hk/admissions/research-postgraduate-admissions/research-postgraduate/",
+      "retrievedUrl": "https://arts.hku.hk/admissions/research-postgraduate-admissions/research-postgraduate/",
+      "title": "港大文学院（HKUArts）· 研究型研究生招生",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4e8788569d57cf14228cd8c96ecba786184c210c871d3ee6503400d255dc1950",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港大文学院中文、英文、人文及现代语言与文化四学院 MPhil/PhD 方向与奖学金说明。",
+      "claims": [
+        "覆盖中文学院、英文学院、人文学院与现代语言及文化学院的 MPhil（全日制 2 年/兼读 3 年）与 PhD 方向，全职 PhD 自动参评 HKU-PS。",
+        "文学院页面所列日期仍为 2026/27 示例，2027/28 实际申请轮次与收费依港大研究院校级口径执行。"
+      ],
+      "knownIssues": [
+        "文学院专页时间示例仍停留在 2026/27，2027/28 日期须以港大研究院校级时间表为准。"
+      ]
+    },
+    {
+      "id": "cuhk-law-mphil-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/law/mphil-laws",
+      "originalUrl": "https://www.gs.cuhk.edu.hk/programmes/law/mphil-laws",
+      "retrievedUrl": "https://www.gs.cuhk.edu.hk/programmes/law/mphil-laws",
+      "title": "港中文研究院 · 法律研究型硕士（MPhil in Laws）",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7e1c89a7159aabb5d460ea2dd5143a33d39ee8b867cb8933bd2c074d42a9607d",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港中文法学院 2027/28 MPhil in Laws 较高英语门槛（IELTS 7.5 / TOEFL 100）、3,000 词研究计划与截止日期。",
+      "claims": [
+        "仅列 MPhil 学位；须具一等或二级甲等荣誉 LLB、GPA ≥ 3.0 的 JD/LLM，或同等学历（含非法学）。",
+        "英语门槛显著高于校级常规：须 IELTS 7.5 或 TOEFL iBT / Home Edition 100/120 或 5/6（两年有效），或英语授课学位；须交不超过 3,000 词研究计划、不超过 1,500 词个人陈述及简历。",
+        "2027/28 学费每年 49,500 港元；主轮截止 2026 年 12 月 1 日，清理轮 2027 年 3 月 31 日（视余位）。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-law-phd-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/law/phd-laws",
+      "originalUrl": "https://www.gs.cuhk.edu.hk/programmes/law/phd-laws",
+      "retrievedUrl": "https://www.gs.cuhk.edu.hk/programmes/law/phd-laws",
+      "title": "港中文研究院 · 法律博士（PhD in Laws）",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cc7c53e2c7a7bb291dec2ee9890421f53e8aab2738461d3457594a33316993b1",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港中文法学院 2027/28 PhD in Laws 较高英语门槛（IELTS 7.5 / TOEFL 100）、5,000 词研究计划与截止日期。",
+      "claims": [
+        "仅列 PhD 学位；须具 GPA ≥ 3.0 的 JD/LLM 或同等学历（含非法学）。",
+        "英语门槛显著高于校级常规：须 IELTS 7.5 或 TOEFL iBT / Home Edition 100/120 或 5/6（两年有效），或英语授课学位；须交不超过 5,000 词研究计划、不超过 1,500 词个人陈述及简历。",
+        "2027/28 学费每年 49,500 港元；主轮截止 2026 年 12 月 1 日，清理轮 2027 年 3 月 31 日（视余位）；博士 HKPFS 为 2026 年 12 月 1 日 12:00（RGC）与 23:59（港中文）。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-gpa-gs-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-government-and-public-administration",
+      "originalUrl": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-government-and-public-administration",
+      "retrievedUrl": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-government-and-public-administration",
+      "title": "港中文研究院 · 政治与行政学 MPhil/PhD",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8d8b349273c2e3e711bca8d0e93b9b2c98d87c372983f5ebc6569a37b2fdbc6f",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港中文社科院政治与行政学系 2027/28 MPhil/PhD 方向、SOP 与写作样本要求、学费与截止日期。",
+      "claims": [
+        "研究方向涵盖大中华研究、比较政治、公共行政、国际关系与政治理论。",
+        "所有申请者须提交 2–3 页目的陈述（阐明研究兴趣并列出意向导师）及研究计划；PhD 另须提交写作样本（硕士论文或研究论文）。",
+        "2027/28 学费每年 49,500 港元；主轮 2026 年 12 月 1 日，清理轮 2027 年 3 月 31 日（视余位），博士 HKPFS 为 2026 年 12 月 1 日 12:00 / 23:59。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-swk-gs-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-social-welfare",
+      "originalUrl": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-social-welfare",
+      "retrievedUrl": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-social-welfare",
+      "title": "港中文研究院 · 社会福利 MPhil/PhD",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "341386c3eeb7212385c4dbac9fe361a98240ce33d66d9b3722ef9e08fc18deda",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港中文社科院社会工作学系 2027/28 社会福利 MPhil/PhD 方向、CSS 专修、学费与截止日期。",
+      "claims": [
+        "方向涵盖儿童青少年发展、长者服务、心理健康、社会政策与保障、中国社会福利发展及社工介入方法，博士方向另设 CSS 专修。",
+        "通常须社工或相关学位，并提交英文个人陈述与研究计划；2027/28 学费每年 49,500 港元。",
+        "主轮 2026 年 12 月 1 日，清理轮 2027 年 3 月 31 日（视余位），博士 HKPFS 为 2026 年 12 月 1 日 12:00 / 23:59。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-ling-gs-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-linguistics",
+      "originalUrl": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-linguistics",
+      "retrievedUrl": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-linguistics",
+      "title": "港中文研究院 · 语言学 MPhil/PhD",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9014869872f1de671be3f3580888b967fdec2afc3f5a3179540539f872d9d2ac",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港中文文学院语言学及现代语言系 2027/28 MPhil/PhD 分学位页数限制、写作样本、面试笔试与截止日期。",
+      "claims": [
+        "研究方向涵盖理论语言学、汉语语言学、语言习得、手语语言学与语言认知神经科学。",
+        "MPhil 须交目的陈述、不超过 5 页单倍行距英文研究计划及 2 份写作样本；PhD 须交目的陈述、不超过 10 页单倍行距英文研究计划及 2 份写作样本（如硕士论文与代表作）；入围者须参加面试与笔试。",
+        "2027/28 学费每年 49,500 港元；主轮 2026 年 12 月 1 日，清理轮 2027 年 3 月 31 日（视余位），博士 HKPFS 为 2026 年 12 月 1 日 12:00 / 23:59。"
+      ],
+      "knownIssues": []
+    }
+  ]
+}

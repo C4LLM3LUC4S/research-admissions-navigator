@@ -3,11 +3,11 @@
   "checkedDate": "2026-11-30",
   "counts": {
     "universities": 7,
-    "programs": 153,
+    "programs": 167,
     "faculty": 2623,
-    "sources": 5180,
+    "sources": 5194,
     "funding": 1,
-    "degreeRoutes": 261,
+    "degreeRoutes": 284,
     "facultyByUniversity": {
       "hku": 379,
       "cuhk": 313,
@@ -18,11 +18,11 @@
       "cuhksz": 398
     },
     "unknownRecruitment": 2614,
-    "dateOnlyDeadlines": 196,
-    "programsWithRequirements": 152,
-    "requirementItems": 617,
-    "programsWithFinances": 149,
-    "financeItems": 304,
+    "dateOnlyDeadlines": 207,
+    "programsWithRequirements": 166,
+    "requirementItems": 669,
+    "programsWithFinances": 163,
+    "financeItems": 332,
     "officialDirectories": 152,
     "directoriesByUniversity": {
       "hku": 35,
