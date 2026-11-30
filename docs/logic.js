@@ -579,6 +579,14 @@
     if(profile.english==='exemption')parts.push('准备走英语授课学历等替代路径时，先核对项目接受哪种证明，再向学校确认。');
     return parts.join(' ');
   }
+  const hongKongDateFormat = new Intl.DateTimeFormat('en-CA',{
+    timeZone:'Asia/Hong_Kong',year:'numeric',month:'2-digit',day:'2-digit'
+  });
+  function hongKongDay(stamp) {
+    const parts = hongKongDateFormat.formatToParts(stamp);
+    const pick = kind => parts.find(part => part.type === kind).value;
+    return pick('year')+'-'+pick('month')+'-'+pick('day');
+  }
   function deadlineState(deadline, selectedCycle, now) {
     if (deadline.cycle && selectedCycle && deadline.cycle !== selectedCycle) return {code:'out_of_scope',text:'其他入学轮次，不适用本次筛选'};
     const value=deadline.at || deadline.date;
@@ -587,10 +595,7 @@
     const current = now === undefined ? Date.now() : +new Date(now);
     if (/^\d{4}-\d\d-\d\d$/.test(value)) {
       if (!Number.isFinite(current)||!Number.isFinite(Date.parse(value))||new Date(value).toISOString().slice(0,10)!==value) return {code:'unknown',text:'日期待核实'};
-      const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Hong_Kong',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(current);
-      const pick=kind=>parts.find(part=>part.type===kind).value;
-      const today=pick('year')+'-'+pick('month')+'-'+pick('day');
-      return value<today ? {code:'expired',text:'这个日期已过，请查下一轮安排'} : {code:'date_only',text:'官网只写了日期，具体几点截止还需核对'};
+      return value<hongKongDay(current) ? {code:'expired',text:'这个日期已过，请查下一轮安排'} : {code:'date_only',text:'官网只写了日期，具体几点截止还需核对'};
     }
     const stamp = Date.parse(value);
     if (!Number.isFinite(stamp) || !Number.isFinite(current)) return {code:'unknown',text:'时间待核实'};
@@ -610,6 +615,50 @@
   function deadlinesFor(program, profile, university) {
     return (program.deadlines||[]).filter(d=>(!d.degree || d.degree===profile.degree) && (!profile.cycle||(d.cycle||program.cycle)===profile.cycle) &&
       (!/hkpfs/i.test([d.route,d.label].join(' ')) || (profile.degree==='PhD' && university && isHongKongUniversity(university))));
+  }
+  function programDeadline(program, profile, university, now = Date.now()) {
+    const dates = deadlinesFor(program,profile,university);
+    const fellowship = d => /HKPFS/i.test(d.route+' '+d.label);
+    const application = dates.filter(d => !fellowship(d) && d.route !== '系内面试批次');
+    const applicable = dates.length && dates.every(fellowship) ? dates : application;
+    const deadlines = applicable.map(d => ({
+      deadline:d,
+      state:deadlineState({...d,cycle:d.cycle||program.cycle},profile.cycle,now).code
+    }));
+    const upcoming = deadlines.filter(d => ['dated','date_only'].includes(d.state));
+    if (!upcoming.length) {
+      const expired = deadlines.length && deadlines.every(d => d.state === 'expired');
+      return {code:expired?'expired':'unknown',nearest:null,urgency:null};
+    }
+    const late = upcoming.every(({deadline:d}) => /补录|清理轮|晚轮|余位|视学额|仍有学额/.test(d.route+' '+d.label));
+    const next = Math.min(...upcoming.map(({deadline:d,state}) => {
+      const value = d.at || d.date;
+      // A date without a time sorts after timed entries on that day.
+      return Date.parse(state === 'date_only' ? value+'T23:59:59.999+08:00' : value);
+    }));
+    const dayMillis = 86400000;
+    const days = (Date.parse(hongKongDay(next))-Date.parse(hongKongDay(+new Date(now))))/dayMillis;
+    return {code:late?'late':'upcoming',nearest:next,urgency:days===0?'today':days<=7?'soon':null};
+  }
+  function programRequirementFlags(program, profile) {
+    const items = requirementsFor(program,profile);
+    const exams = items.filter(item => /\b(?:GMAT|GRE)\b/i.test(item.label+' '+item.text));
+    const higherEnglish = items.some(item => /高于校级|高于研究院|法学院专属高标准|新闻与传播学院高标准/.test(item.label+' '+item.text) &&
+      /英语|IELTS|TOEFL/i.test(item.label+' '+item.text));
+    return {exams,higherEnglish};
+  }
+  function programResults(catalog, profile, controls = {}, now = Date.now()) {
+    const rows = programsFor(catalog,profile).map(program => {
+      const university = catalog.universities.find(u => u.id === program.universityId);
+      return {program,deadline:programDeadline(program,profile,university,now),...programRequirementFlags(program,profile)};
+    }).filter(row => (!controls.upcoming || row.deadline.nearest !== null) &&
+      (!controls.exam || row.exams.length) &&
+      (!controls.noContact || ['not_required','after_admission'].includes(row.program.contact?.status)) &&
+      (!controls.higherEnglish || row.higherEnglish));
+    if (controls.sort === 'deadline') {
+      rows.sort((a,b) => (a.deadline.nearest ?? Infinity) - (b.deadline.nearest ?? Infinity) || 0);
+    }
+    return rows;
   }
   function availabilityText(faculty) {
     const availability=faculty.availability || {};
@@ -715,5 +764,5 @@
     let value;try { value=JSON.parse(raw); } catch (_) { throw new Error('JSON 文件不完整或格式有误，请换回完整备份。'); }
     return validatePortable(value,catalog);
   }
-  return {academicChineseName,academicLabel,INTERESTS,officialUrl,sourceUrl,facultyLinks,facultyLinkSections,observedProfileUrl,directoryResearchSource,defaultProfile,cyclesFor,cycleLabel,matchedTopics,matchedResearchTerms,facultySearch,applicationDegrees,programsFor,facultyFor,directoriesFor,reviewedForDirectory,requirementsFor,financesFor,financeRates,financeRateText,preparationNote,deadlineState,isHongKongUniversity,fundingFor,deadlinesFor,availabilityText,portable,researchOptions,searchResearchOptions,sharedSchoolRead,validatePortable,parsePortable};
+  return {academicChineseName,academicLabel,INTERESTS,officialUrl,sourceUrl,facultyLinks,facultyLinkSections,observedProfileUrl,directoryResearchSource,defaultProfile,cyclesFor,cycleLabel,matchedTopics,matchedResearchTerms,facultySearch,applicationDegrees,programsFor,programResults,programDeadline,facultyFor,directoriesFor,reviewedForDirectory,requirementsFor,financesFor,financeRates,financeRateText,preparationNote,deadlineState,isHongKongUniversity,fundingFor,deadlinesFor,availabilityText,portable,researchOptions,searchResearchOptions,sharedSchoolRead,validatePortable,parsePortable};
 }));

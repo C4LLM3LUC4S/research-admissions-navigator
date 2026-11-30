@@ -6,6 +6,41 @@ const C=JSON.parse(fs.readFileSync(path.join(__dirname,'../data/catalog.json'),'
 const html=fs.readFileSync(path.join(__dirname,'../dist/index.html'),'utf8');
 const script=fs.readFileSync(path.join(__dirname,'../dist/app.js'),'utf8');
 
+test('project controls sort and filter cards, show closed routes, and stay out of the backup',async()=>{
+ const fixedDate=class extends Date {static now(){return Date.parse('2026-12-01T14:00:00+08:00');}};
+ const h=harness(undefined,{date:fixedDate}), el=id=>h.byId.get(id);
+ const headings=()=>el('results').children.map(c=>c.children.find(n=>n.tagName==='h3')?.textContent);
+ const card=id=>el('results').children.find(c=>c.children.some(n=>n.tagName==='h3'&&n.textContent===C.programs.find(p=>p.id===id).name));
+ h.select('hku','PhD',[]);
+ await el('profile-form').emit('input');
+ assert.equal(el('program-controls').hidden,false);
+ assert.match(card('hku-law-phd-2027').textContent,/本轮截止已过.*仅 PhD 可直申.*不鼓励申请前联系导师.*获录取后/);
+ assert.match(card('hku-cs-rpg').textContent,/今天截止/);
+ const original=headings();
+ el('program-sort').value='deadline';
+ await el('program-sort').emit('change');
+ assert.notDeepEqual(headings(),original);
+ assert.ok(headings().indexOf('法学博士')>headings().indexOf('计算机科学研究学位'));
+ el('program-upcoming').checked=true;
+ await el('program-upcoming').emit('change');
+ assert.equal(card('hku-law-phd-2027'),undefined);
+ el('program-exam').checked=true;
+ await el('program-exam').emit('change');
+ assert.match(card('hku-business-phd-2027').textContent,/涉及 GMAT \/ GRE.*所有申请者须提交/);
+ assert.equal(card('hku-cs-rpg'),undefined);
+ el('program-contact').checked=true;
+ await el('program-contact').emit('change');
+ assert.match(el('result-count').textContent,/^0 /);
+ await el('show-faculty').emit('click');
+ assert.equal(el('program-controls').hidden,true);
+ await el('show-programs').emit('click');
+ assert.equal(el('program-contact').checked,true);
+ await el('export-local').emit('click');
+ const backup=JSON.parse(await h.downloads.at(-1).blob.text());
+ assert.equal(backup.schemaVersion,3);
+ assert.deepEqual(Object.keys(backup.profile).sort(),Object.keys(L.defaultProfile(C)).sort());
+});
+
 test('a shared department navbar is not presented as the teacher personal homepage',async()=>{
  const h=harness(),el=id=>h.byId.get(id);h.select('hku','PhD',[]);el('research-query').value='模块化建筑';
  await el('profile-form').emit('input');await el('show-faculty').emit('click');
@@ -550,6 +585,7 @@ function harness(initialStorage,options={}) {
   const context={window:{APP_LOGIC:L,APP_CATALOG:options.catalog||C},document:{getElementById:id=>{assert.ok(byId.has(id),id);return byId.get(id);},createElement:tag=>new Element(tag),querySelectorAll:query,body},localStorage:{getItem:key=>saved.get(key)||null,setItem:(key,value)=>{if(options.storageWriteFails)throw Error('synthetic storage failure');saved.set(key,value);},removeItem:key=>saved.delete(key)},structuredClone,Intl,Date,Math,Blob,URL:TestURL,FormData:TestFormData,Option:function(label,value){const option=new Element('option');option.textContent=label;option.value=value;return option;},history:{replaceState(){}},location:{hash:''},setTimeout:()=>1,clearTimeout(){},console,fetch(){networkCalls++;throw Error('No outbound network allowed in this local task');}};
   // This is a hang guard, not a startup-speed requirement; locale cold starts vary on shared runners.
   Object.assign(context.window,options.window||{});
+  if(options.date)context.Date=options.date;
   vm.runInNewContext(script,context,{timeout:10000});
   const walk=(element)=>[element,...element.children.flatMap(walk)];
   const button=(parent,text)=>{const found=walk(byId.get(parent)).find(x=>x.tagName==='button'&&x.textContent.includes(text));assert.ok(found,text);return found;};

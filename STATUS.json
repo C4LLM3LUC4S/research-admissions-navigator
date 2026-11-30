@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a34",
-  "stage": "post_alpha34_hkust_physics_nsnt",
+  "version": "0.1.0a35",
+  "stage": "alpha35_programme_filters",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-11-30",
   "working_name": "研向",
@@ -492,11 +492,11 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "补充港大物理系和港科广机器人与自主系统研究档案，保留原收藏编号。",
-    "新增港中文急症医学教研单位及港科大材料科学与工程系相关入口。",
-    "信息来源可按关键词搜索和分批浏览；收藏老师时保留展开的依据。"
+    "项目支持按最近截止排序，以及按未过截止、GMAT/GRE、英语要求和导师联系安排筛选。",
+    "项目卡片显示当日截止、七天内截止、补录、已过期或日期待核，并提示单学位直申限制。",
+    "港大法学院的研究型硕士和博士卡片说明获录取后可填报意向导师。"
   ],
-  "catalogue_snapshot": "sha256:c400dbe76f8406d35137e263ec46fec8a7b2b932e5434e31c05663762d9f4684",
+  "catalogue_snapshot": "sha256:1d7043ff6afca20659e8209348d36d0c2195df7ff2054582dee2b613ef7185e9",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,

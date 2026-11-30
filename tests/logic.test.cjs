@@ -32,6 +32,51 @@ test('actual sources retain the official or explicitly linked teacher-page polic
 test('the actual Shenzhen AI and CIE spring deadlines remain distinct from their autumn dates',()=>{const actual=JSON.parse(fs.readFileSync(path.join(__dirname,'../data/catalog.json'),'utf8'));const profile={...L.defaultProfile(actual),universityIds:['cuhksz'],cycle:'2026/27 Spring'};const entries=L.programsFor(actual,profile);const ai=entries.find(p=>p.id==='cuhksz-ai-rpg'),cie=entries.find(p=>p.id==='cuhksz-sse-cie');assert.ok(ai&&cie);assert.deepEqual(L.deadlinesFor(ai,profile).map(d=>d.date),['2026-10-31']);assert.deepEqual(L.deadlinesFor(cie,profile).map(d=>d.date),['2026-10-15']);assert.equal(L.deadlineState(L.deadlinesFor(cie,profile)[0],profile.cycle,'2026-10-26T09:00:00+08:00').code,'expired');});
 test('Hong Kong spring routes do not inherit a later academic-year fellowship call',()=>{const actual=JSON.parse(fs.readFileSync(path.join(__dirname,'../data/catalog.json'),'utf8'));const profile={...L.defaultProfile(actual),degree:'PhD',universityIds:['hkust'],cycle:'2026/27 Spring'};assert.deepEqual(L.programsFor(actual,profile).filter(p=>p.cycle!==null).map(p=>p.id).sort(),['hkust-hk-cse-rpg','hkust-hk-ece-rpg','hkust-math-rpg','hkust-cbme-rpg','hkust-bien-rpg','hkust-chemistry-rpg','hkust-ieda-rpg','hkust-civl-rpg','hkust-evng-rpg'].sort());assert.equal(L.fundingFor(actual,profile).length,0);for(const p of L.programsFor(actual,profile)){const expected=p.cycle===null?[]:['hkust-math-rpg','hkust-cbme-rpg','hkust-bien-rpg','hkust-chemistry-rpg','hkust-ieda-rpg','hkust-civl-rpg','hkust-evng-rpg'].includes(p.id)?['2026-11-01','2026-12-15']:['2026-11-01'];assert.deepEqual(L.deadlinesFor(p,profile,actual.universities.find(u=>u.id==='hkust')).map(d=>d.date),expected);}});
 function backup(){return L.portable(C,{profile:{...L.defaultProfile(),gpaNote:'<img src=x onerror=alert(1)> 中文'},shortlist:['f1'],sourceIds:['s1'],tasks:[{id:'task-a',text:'<script>bad()</script>',done:false,programId:'both',facultyId:null}]});}
+test('project deadline follows Hong Kong dates and distinguishes secondary rounds', () => {
+  const profile={degree:'PhD',cycle:'2027/28'};
+  const hk=C.universities[0];
+  const main={date:'2026-12-01',route:'常规申请',cycle:profile.cycle};
+  const late={date:'2027-03-31',label:'清理轮截止，须仍有学额',cycle:profile.cycle};
+  const award={at:'2026-12-01T12:00:00+08:00',route:'HKPFS',cycle:profile.cycle};
+  const interview={date:'2027-01-12',route:'系内面试批次',cycle:profile.cycle};
+  const read=(deadlines,now)=>L.programDeadline({deadlines},profile,hk,now);
+  assert.deepEqual(read([main,late,award,interview],'2026-12-01T15:59:59Z'),
+    {code:'upcoming',nearest:Date.parse('2026-12-01T23:59:59.999+08:00'),urgency:'today'});
+  assert.deepEqual(read([main,late,award,interview],'2026-12-01T16:00:00Z'),
+    {code:'late',nearest:Date.parse('2027-03-31T23:59:59.999+08:00'),urgency:null});
+  assert.equal(read([main,interview],'2026-12-02T00:00:00+08:00').code,'expired');
+  const timed={...main,at:'2026-12-01T23:59:00+08:00'};
+  assert.equal(read([timed],timed.at).code,'upcoming');
+  assert.equal(read([timed],'2026-12-01T23:59:01+08:00').code,'expired');
+  assert.equal(read([],timed.at).code,'unknown');
+  assert.equal(read([main,{...late,date:null}],'2026-12-02T00:00:00+08:00').code,'unknown');
+});
+
+test('project sorting keeps equal, expired and undated entries in catalogue order', () => {
+  const cycle='2027/28', profile={...L.defaultProfile(),cycle,degree:'PhD'};
+  const program=(id,date,fields={})=>({id,universityId:'hkust',cycle,degrees:['PhD'],
+    deadlines:date?[{date,cycle}]:[],...fields});
+  const catalog={...C,programs:[
+    program('expired','2026-11-15'),program('tie-one','2026-12-04'),program('undated',null),
+    program('today','2026-12-01'),program('tie-two','2026-12-04')
+  ]};
+  const now='2026-12-01T12:00:00+08:00';
+  const ids=controls=>L.programResults(catalog,profile,controls,now).map(row=>row.program.id);
+  assert.deepEqual(ids(),catalog.programs.map(p=>p.id));
+  assert.deepEqual(ids({sort:'deadline'}),['today','tie-one','tie-two','expired','undated']);
+  assert.deepEqual(ids({sort:'deadline',upcoming:true}),['today','tie-one','tie-two']);
+});
+
+test('quick filters use recorded requirements for the selected degree and include after-admission contact', () => {
+  const actual=require('../data/catalog.json'), profile={...L.defaultProfile(actual),degree:'PhD'};
+  const rows=controls=>L.programResults(actual,profile,controls,'2026-12-01T14:00:00+08:00');
+  assert.ok(rows({noContact:true}).some(row=>row.program.id==='hku-law-phd-2027'&&row.deadline.code==='expired'));
+  assert.ok(!rows({noContact:true,upcoming:true}).some(row=>row.program.id==='hku-law-phd-2027'));
+  const exam=rows({exam:true}).find(row=>row.program.id==='cuhk-ee-rpg-2027');
+  assert.ok(exam.exams.some(item=>item.text.includes('强烈建议')));
+  assert.ok(rows({higherEnglish:true}).some(row=>row.program.id==='cuhk-law-phd-2027'));
+  assert.ok(!rows({higherEnglish:true}).some(row=>row.program.id==='hku-law-phd-2027'));
+});
 test('portable JSON roundtrip preserves notes as text and validates all referenced ids',()=>{const value=backup();assert.deepEqual(L.parsePortable(JSON.stringify(value),C),value);for(const change of [v=>v.shortlist=['missing'],v=>v.profile.universityIds=['hkust-other'],v=>v.sourceIds=['wrong'],v=>v.tasks[0].programId='wrong',v=>v.tasks[0].facultyId='wrong',v=>v.schemaVersion=4]){const altered=structuredClone(value);change(altered);assert.throws(()=>L.validatePortable(altered,C));}});
 test('restore enforces byte size, proper JSON, unique task ids and enum contracts',()=>{assert.throws(()=>L.parsePortable('你'.repeat(400000),C),/1 MiB/);assert.throws(()=>L.parsePortable('{',C),/JSON/);const value=backup();value.tasks.push({...value.tasks[0]});assert.throws(()=>L.validatePortable(value,C));const other=backup();other.profile.degree='MSc';assert.throws(()=>L.validatePortable(other,C));});
 test('old notes without an intake stay unspecified while unsupported intake ids are rejected',()=>{const old=backup();delete old.profile.cycle;assert.equal(L.validatePortable(old,C).profile.cycle,'');const unknown=backup();unknown.profile.cycle='2099/00';assert.throws(()=>L.validatePortable(unknown,C),/入学轮次/);});
