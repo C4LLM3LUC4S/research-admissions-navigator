@@ -24273,6 +24273,1450 @@
       ]
     },
     {
+      "id": "cuhk-comm-mphil-2027",
+      "universityId": "cuhk",
+      "name": "传播学研究型硕士",
+      "degrees": [
+        "MPhil"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港中文大学社会科学院新闻与传播学院 2027/28 两年制传播学 MPhil（须修至少 21 学分与论文）。英语门槛高于校级（TOEFL 92 / IELTS 7.0）。",
+      "contact": {
+        "status": "unknown",
+        "text": "项目页未注明强制提前联系导师，建议结合新闻与传播学院师资研究方向准备申请。",
+        "sourceIds": [
+          "cuhk-comm-mphil-2027-20261130"
+        ]
+      },
+      "selection": {
+        "text": "不限专业背景（优先具社科基础与明确传播研究兴趣），须提交研究计划、三份学术推荐信及良好本科成绩记录。",
+        "sourceIds": [
+          "cuhk-comm-mphil-2027-20261130",
+          "cuhk-gs-requirements"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "常规主轮截止：2026-12-01（官网未说明具体时间）",
+          "date": "2026-12-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-comm-mphil-2027-20261130"
+          ]
+        },
+        {
+          "label": "清理轮截止，须仍有学额：2027-03-31（官网未说明具体时间）",
+          "date": "2027-03-31",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-comm-mphil-2027-20261130"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cuhk-comm-mphil-2027-20261130",
+        "cuhk-gs-requirements",
+        "cuhk-gs-documents",
+        "cuhk-gs-fees"
+      ],
+      "evidenceNote": "仅列 MPhil 学位；普通轮次仅注明日期，英语要求与推荐信份数均高于港中文校级一般标准。",
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-communication",
+      "requirements": [
+        {
+          "label": "MPhil 学历",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+          "action": "核对硕士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-comm-mphil-2027-20261130"
+          ]
+        },
+        {
+          "label": "传播学 MPhil 材料与三份推荐",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "须提交研究计划、三份学术推荐信（高于研究院 MPhil 默认两份）及良好本科成绩记录。",
+          "action": "提前联系三位学术推荐人并备妥研究计划及 TOEFL 92 / IELTS 7.0 成绩。",
+          "sourceIds": [
+            "cuhk-comm-mphil-2027-20261130"
+          ]
+        },
+        {
+          "label": "学院英语与推荐材料",
+          "text": "新闻与传播学院高标准：所有申请者须达 TOEFL ≥ 92/120 或 5/6（iBT/居家版），或 IELTS Academic ≥ 7.0（考点/在线版）。 另按研究院准备学历成绩文件与三份学术推荐。",
+          "action": "打开项目与研究院当期材料和英语要求，按学位准备。",
+          "sourceIds": [
+            "cuhk-comm-mphil-2027-20261130",
+            "cuhk-gs-requirements",
+            "cuhk-gs-documents"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cuhk-comm-mphil-2027-tuition",
+          "kind": "tuition",
+          "label": "2027/28 学费",
+          "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+          "sourceIds": [
+            "cuhk-comm-mphil-2027-20261130"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ],
+          "action": "确认学习模式和实际费用。"
+        },
+        {
+          "id": "cuhk-comm-mphil-2027-application",
+          "kind": "application_fee",
+          "label": "网申申请费",
+          "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统确认"
+            }
+          ],
+          "action": "核对网申缴费金额。"
+        }
+      ]
+    },
+    {
+      "id": "cuhk-comm-phd-2027",
+      "universityId": "cuhk",
+      "name": "传播学博士",
+      "degrees": [
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港中文大学社会科学院新闻与传播学院 2027/28 传播学 PhD（含计算社会科学 CSS 专修）。英语门槛高于校级（TOEFL 92 / IELTS 7.0）。",
+      "contact": {
+        "status": "unknown",
+        "text": "项目页未注明强制提前联系导师；拟报计算社会科学（CSS）专修者须在入学前申请。",
+        "sourceIds": [
+          "cuhk-comm-phd-2027-20261130"
+        ]
+      },
+      "selection": {
+        "text": "须具传播/媒介或相关人文社科硕士学位，提交研究计划、硕士论文（如有）或期刊/会议发表、三份学术推荐信及本硕成绩单。",
+        "sourceIds": [
+          "cuhk-comm-phd-2027-20261130",
+          "cuhk-gs-requirements"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "常规主轮截止：2026-12-01（官网未说明具体时间）",
+          "date": "2026-12-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-comm-phd-2027-20261130"
+          ]
+        },
+        {
+          "label": "清理轮截止，须仍有学额：2027-03-31（官网未说明具体时间）",
+          "date": "2027-03-31",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-comm-phd-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-comm-phd-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向港中文提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-comm-phd-2027-20261130"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cuhk-comm-phd-2027-20261130",
+        "cuhk-gs-requirements",
+        "cuhk-gs-documents",
+        "cuhk-gs-fees"
+      ],
+      "evidenceNote": "仅列 PhD 学位；普通轮次仅注明日期，HKPFS 时间仅适用于博士奖学金，英语要求高于港中文校级一般标准。",
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/social-science/phd-communication",
+      "requirements": [
+        {
+          "label": "传播学 PhD 学历、论文与发表材料",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "须具传播/媒介或相关人文社科硕士学位；须提交研究计划、硕士论文（如有）及/或学术会议期刊发表代表作、三份学术推荐信及本硕成绩单。",
+          "action": "整理硕士论文或代表作与研究计划，按 TOEFL 92 / IELTS 7.0 核对语言成绩。",
+          "sourceIds": [
+            "cuhk-comm-phd-2027-20261130"
+          ]
+        },
+        {
+          "label": "学院英语与推荐材料",
+          "text": "新闻与传播学院高标准：所有申请者须达 TOEFL ≥ 92/120 或 5/6（iBT/居家版），或 IELTS Academic ≥ 7.0（考点/在线版）。 另按研究院准备学历成绩文件与三份学术推荐。",
+          "action": "打开项目与研究院当期材料和英语要求，按学位准备。",
+          "sourceIds": [
+            "cuhk-comm-phd-2027-20261130",
+            "cuhk-gs-requirements",
+            "cuhk-gs-documents"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cuhk-comm-phd-2027-tuition",
+          "kind": "tuition",
+          "label": "2027/28 学费",
+          "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+          "sourceIds": [
+            "cuhk-comm-phd-2027-20261130"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ],
+          "action": "确认学习模式和实际费用。"
+        },
+        {
+          "id": "cuhk-comm-phd-2027-application",
+          "kind": "application_fee",
+          "label": "网申申请费",
+          "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统确认"
+            }
+          ],
+          "action": "核对网申缴费金额。"
+        }
+      ]
+    },
+    {
+      "id": "cuhk-gdrs-rpg-2027",
+      "universityId": "cuhk",
+      "name": "性别研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港中文大学跨学院性别研究 2027/28 MPhil–PhD。由性别研究与申请者拟属学系（如人类学、传播、文化、历史、心理、社会学等）联合评审。",
+      "contact": {
+        "status": "unknown",
+        "text": "通常由挂靠学系教授级教师指导，申请表须注明拟属学科方向。",
+        "sourceIds": [
+          "cuhk-gdrs-gs-2027-20261130"
+        ]
+      },
+      "selection": {
+        "text": "须具一定性别研究基础与拟属学科背景，研究计划须用对应学科方法探讨性别议题，由两单位联合审核。",
+        "sourceIds": [
+          "cuhk-gdrs-gs-2027-20261130",
+          "cuhk-gs-requirements"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "常规主轮截止：2026-12-01（官网未说明具体时间）",
+          "date": "2026-12-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-gdrs-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "清理轮截止，须仍有学额：2027-03-31（官网未说明具体时间）",
+          "date": "2027-03-31",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-gdrs-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-gdrs-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向港中文提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-gdrs-gs-2027-20261130"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cuhk-gdrs-gs-2027-20261130",
+        "cuhk-gs-requirements",
+        "cuhk-gs-documents",
+        "cuhk-gs-fees"
+      ],
+      "evidenceNote": "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/inter-faculty/mphil-phd-gender-studies",
+      "requirements": [
+        {
+          "label": "MPhil 学历",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+          "action": "核对硕士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-gdrs-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "PhD 学历",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "按研究院博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+          "action": "核对博士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-gdrs-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "跨学院挂靠学科与研究计划",
+          "text": "申请表必须注明拟考虑的学科方向；研究计划须说明研究主题、目标与方法，并运用拟属学科的学术方法探讨性别议题。",
+          "action": "在网申中选定拟挂靠学系并按该学科范式撰写研究计划。",
+          "sourceIds": [
+            "cuhk-gdrs-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "英语及申请材料",
+          "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+          "action": "打开项目与研究院当期材料和英语要求，按学位准备。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-gs-documents"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cuhk-gdrs-rpg-2027-tuition",
+          "kind": "tuition",
+          "label": "2027/28 学费",
+          "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+          "sourceIds": [
+            "cuhk-gdrs-gs-2027-20261130"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ],
+          "action": "确认学习模式和实际费用。"
+        },
+        {
+          "id": "cuhk-gdrs-rpg-2027-application",
+          "kind": "application_fee",
+          "label": "网申申请费",
+          "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统确认"
+            }
+          ],
+          "action": "核对网申缴费金额。"
+        }
+      ]
+    },
+    {
+      "id": "cuhk-iop-phd-2027",
+      "universityId": "cuhk",
+      "name": "工业与组织心理学博士（兼读制）",
+      "degrees": [
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港中文大学社会科学院心理学系工业与组织心理学 2027/28 PhD（正文仅列兼读制，至少 42 学分课程、资格考与论文口试）。",
+      "contact": {
+        "status": "unknown",
+        "text": "项目页未注明强制提前联系导师；含保密推荐信在内的全部材料须于截止日或之前送达学部。",
+        "sourceIds": [
+          "cuhk-iop-gs-2027-20261130"
+        ]
+      },
+      "selection": {
+        "text": "须具心理学学士或同等学历、GPA ≥ 3.5（或二级甲等荣誉）、独立指导研究论文及 8 门先修课，并交英文计划与职业陈述。",
+        "sourceIds": [
+          "cuhk-iop-gs-2027-20261130",
+          "cuhk-gs-requirements"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "常规主轮截止：2026-12-01（官网未说明具体时间）",
+          "date": "2026-12-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-iop-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "清理轮截止，须仍有学额：2027-03-31（官网未说明具体时间）",
+          "date": "2027-03-31",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-iop-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-iop-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向港中文提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-iop-gs-2027-20261130"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cuhk-iop-gs-2027-20261130",
+        "cuhk-gs-requirements",
+        "cuhk-gs-documents",
+        "cuhk-gs-fees"
+      ],
+      "evidenceNote": "项目原名含 MPhil-PhD，但 2027/28 官方正文仅列兼读制 PhD Stream 与对应要求；普通轮次仅注明日期，HKPFS 仅适用于博士奖学金。",
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-industrial-organizational-psychology",
+      "requirements": [
+        {
+          "label": "心理学学历、GPA 3.5 与 8 门先修课",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "须具心理学学士或同等学历、总 GPA ≥ 3.5 或二级甲等荣誉以上、完成独立指导研究论文，并修毕 PSYC5510/6520/6530/6540/6550/6560/6570/6580 等 8 门先修课或同等课程。",
+          "action": "逐项核对 8 门先修课程等效证明及研究论文记录。",
+          "sourceIds": [
+            "cuhk-iop-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "2,500 词计划、750 词陈述与推荐信截止",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "须交不少于 2,500 词英文研究计划及 750 词英文职业志向与研究兴趣陈述；含保密推荐信在内的全部支持材料须于截止日或之前送达学部。",
+          "action": "备妥 2,500 词计划与 750 词陈述并提醒推荐人在截止日前送达。",
+          "sourceIds": [
+            "cuhk-iop-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "英语及申请材料",
+          "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+          "action": "打开项目与研究院当期材料和英语要求，按学位准备。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-gs-documents"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cuhk-iop-phd-2027-tuition",
+          "kind": "tuition",
+          "label": "2027/28 学费",
+          "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+          "sourceIds": [
+            "cuhk-iop-gs-2027-20261130"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ],
+          "action": "确认学习模式和实际费用。"
+        },
+        {
+          "id": "cuhk-iop-phd-2027-application",
+          "kind": "application_fee",
+          "label": "网申申请费",
+          "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统确认"
+            }
+          ],
+          "action": "核对网申缴费金额。"
+        }
+      ]
+    },
+    {
+      "id": "cuhk-clinpsy-phd-2027",
+      "universityId": "cuhk",
+      "name": "临床心理学博士",
+      "degrees": [
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港中文大学社会科学院心理学系 2027/28 临床心理学 PhD（全日制及兼读制），面向硕士级临床心理学家。",
+      "contact": {
+        "status": "unknown",
+        "text": "项目页未注明强制提前联系导师，须满足临床心理学专业执业/会员资格及粤语中文授课要求。",
+        "sourceIds": [
+          "cuhk-clinpsy-gs-2027-20261130"
+        ]
+      },
+      "selection": {
+        "text": "须具临床心理学硕士、香港心理学会临床心理学组会员资格、粤语口语与中文书面能力，并交 2,500 词以上英文论文计划。",
+        "sourceIds": [
+          "cuhk-clinpsy-gs-2027-20261130",
+          "cuhk-gs-requirements"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "常规主轮截止：2026-12-01（官网未说明具体时间）",
+          "date": "2026-12-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-clinpsy-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "清理轮截止，须仍有学额：2027-03-31（官网未说明具体时间）",
+          "date": "2027-03-31",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-clinpsy-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-clinpsy-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向港中文提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-clinpsy-gs-2027-20261130"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cuhk-clinpsy-gs-2027-20261130",
+        "cuhk-gs-requirements",
+        "cuhk-gs-documents",
+        "cuhk-gs-fees"
+      ],
+      "evidenceNote": "仅列 PhD 学位；普通轮次仅注明日期，HKPFS 时间仅适用于博士奖学金。",
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/social-science/phd-clinical-psychology",
+      "requirements": [
+        {
+          "label": "临床心理学硕士、会员资格与粤语要求",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "须具临床心理学硕士学位及香港心理学会临床心理学组会员资格，并掌握粤语口语与中文书面语（课程以粤语及英语授课）。",
+          "action": "核对临床心理学硕士资格、学会会员资格及粤语授课要求。",
+          "sourceIds": [
+            "cuhk-clinpsy-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "2,500 词以上英文论文计划",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "所有申请者须提交不少于 2,500 词的英文论文计划（thesis proposal）。",
+          "action": "撰写不少于 2,500 词英文论文计划随网申上传。",
+          "sourceIds": [
+            "cuhk-clinpsy-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "英语及申请材料",
+          "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+          "action": "打开项目与研究院当期材料和英语要求，按学位准备。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-gs-documents"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cuhk-clinpsy-phd-2027-tuition",
+          "kind": "tuition",
+          "label": "2027/28 学费",
+          "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+          "sourceIds": [
+            "cuhk-clinpsy-gs-2027-20261130"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ],
+          "action": "确认学习模式和实际费用。"
+        },
+        {
+          "id": "cuhk-clinpsy-phd-2027-application",
+          "kind": "application_fee",
+          "label": "网申申请费",
+          "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统确认"
+            }
+          ],
+          "action": "核对网申缴费金额。"
+        }
+      ]
+    },
+    {
+      "id": "cuhk-culs-rpg-2027",
+      "universityId": "cuhk",
+      "name": "文化研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港中文大学文学院文化研究 2027/28 MPhil–PhD。涵盖当代文化、创意产业、文化政治、数字人文新媒体、电影、性别、STS 与视觉文化。",
+      "contact": {
+        "status": "unknown",
+        "text": "项目页未注明强制提前联系导师，入围申请者须参加面试。",
+        "sourceIds": [
+          "cuhk-culs-gs-2027-20261130"
+        ]
+      },
+      "selection": {
+        "text": "须具相关领域良好荣誉学位，按学位提交研究计划与写作样本；入围者须面试。",
+        "sourceIds": [
+          "cuhk-culs-gs-2027-20261130",
+          "cuhk-gs-requirements"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "常规主轮截止：2026-12-01（官网未说明具体时间）",
+          "date": "2026-12-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-culs-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "清理轮截止，须仍有学额：2027-03-31（官网未说明具体时间）",
+          "date": "2027-03-31",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-culs-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-culs-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向港中文提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-culs-gs-2027-20261130"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cuhk-culs-gs-2027-20261130",
+        "cuhk-gs-requirements",
+        "cuhk-gs-documents",
+        "cuhk-gs-fees"
+      ],
+      "evidenceNote": "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-cultural-studies",
+      "requirements": [
+        {
+          "label": "MPhil 学历",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+          "action": "核对硕士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-culs-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "PhD 学历",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "按研究院博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+          "action": "核对博士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-culs-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "MPhil 研究计划与写作样本",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "须提交研究计划及写作样本（优先研究论文，本科课程论文亦可接受）；入围须面试。",
+          "action": "备妥研究计划与代表性论文并留意面试通知。",
+          "sourceIds": [
+            "cuhk-culs-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "PhD 研究计划与写作样本",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "须提交研究计划及写作样本（如硕士论文或代表性研究论文）；入围须面试。",
+          "action": "备妥博士研究计划与硕士论文/代表作并准备面试。",
+          "sourceIds": [
+            "cuhk-culs-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "英语及申请材料",
+          "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+          "action": "打开项目与研究院当期材料和英语要求，按学位准备。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-gs-documents"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cuhk-culs-rpg-2027-tuition",
+          "kind": "tuition",
+          "label": "2027/28 学费",
+          "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+          "sourceIds": [
+            "cuhk-culs-gs-2027-20261130"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ],
+          "action": "确认学习模式和实际费用。"
+        },
+        {
+          "id": "cuhk-culs-rpg-2027-application",
+          "kind": "application_fee",
+          "label": "网申申请费",
+          "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统确认"
+            }
+          ],
+          "action": "核对网申缴费金额。"
+        }
+      ]
+    },
+    {
+      "id": "cuhk-rels-rpg-2027",
+      "universityId": "cuhk",
+      "name": "宗教研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港中文大学文学院宗教研究 2027/28 MPhil–PhD。涵盖中国宗教、佛学、道教、圣经、基督教、伊斯兰及宗教教育与社会。",
+      "contact": {
+        "status": "unknown",
+        "text": "项目页未注明强制提前联系导师，建议结合宗教学系师资方向准备研究计划。",
+        "sourceIds": [
+          "cuhk-rels-gs-2027-20261130"
+        ]
+      },
+      "selection": {
+        "text": "须具宗教或神学主修学士（相关领域个案考虑），MPhil 交附参考文献计划，PhD 另交中英文学术论文。",
+        "sourceIds": [
+          "cuhk-rels-gs-2027-20261130",
+          "cuhk-gs-requirements"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "常规主轮截止：2026-12-01（官网未说明具体时间）",
+          "date": "2026-12-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-rels-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "清理轮截止，须仍有学额：2027-03-31（官网未说明具体时间）",
+          "date": "2027-03-31",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-rels-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-rels-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向港中文提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-rels-gs-2027-20261130"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cuhk-rels-gs-2027-20261130",
+        "cuhk-gs-requirements",
+        "cuhk-gs-documents",
+        "cuhk-gs-fees"
+      ],
+      "evidenceNote": "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-religious-studies",
+      "requirements": [
+        {
+          "label": "MPhil 学历",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+          "action": "核对硕士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-rels-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "PhD 学历",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "按研究院博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+          "action": "核对博士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-rels-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "MPhil 附参考文献研究计划",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "须具宗教或神学主修学士（相关专业个案考虑），并提交附充分参考文献的研究计划。",
+          "action": "撰写带完整参考文献书目的研究计划。",
+          "sourceIds": [
+            "cuhk-rels-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "PhD 计划与中/英文学术论文",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "须提交附充分参考文献的研究计划，以及一篇英文或中文学术论文。",
+          "action": "备妥附参考文献研究计划及一篇中/英文学术论文。",
+          "sourceIds": [
+            "cuhk-rels-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "英语及申请材料",
+          "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+          "action": "打开项目与研究院当期材料和英语要求，按学位准备。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-gs-documents"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cuhk-rels-rpg-2027-tuition",
+          "kind": "tuition",
+          "label": "2027/28 学费",
+          "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+          "sourceIds": [
+            "cuhk-rels-gs-2027-20261130"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ],
+          "action": "确认学习模式和实际费用。"
+        },
+        {
+          "id": "cuhk-rels-rpg-2027-application",
+          "kind": "application_fee",
+          "label": "网申申请费",
+          "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统确认"
+            }
+          ],
+          "action": "核对网申缴费金额。"
+        }
+      ]
+    },
+    {
+      "id": "cuhk-chart-rpg-2027",
+      "universityId": "cuhk",
+      "name": "中国艺术研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港中文大学文学院艺术系中国艺术 2027/28 MPhil–PhD（博士分艺术史专修与艺术创作专修）。",
+      "contact": {
+        "status": "unknown",
+        "text": "项目页未注明强制提前联系导师，请按艺术史或艺术创作专修核对材料清单。",
+        "sourceIds": [
+          "cuhk-chart-gs-2027-20261130"
+        ]
+      },
+      "selection": {
+        "text": "MPhil 交 1,000 词以上学习计划；PhD 交约 3,000 词计划与 5,000 词以上写作样本/硕士论文，创作专修另交作品集 PDF。",
+        "sourceIds": [
+          "cuhk-chart-gs-2027-20261130",
+          "cuhk-gs-requirements"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "常规主轮截止：2026-12-01（官网未说明具体时间）",
+          "date": "2026-12-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-chart-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "清理轮截止，须仍有学额：2027-03-31（官网未说明具体时间）",
+          "date": "2027-03-31",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-chart-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-chart-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向港中文提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-chart-gs-2027-20261130"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cuhk-chart-gs-2027-20261130",
+        "cuhk-gs-requirements",
+        "cuhk-gs-documents",
+        "cuhk-gs-fees"
+      ],
+      "evidenceNote": "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-chinese-art",
+      "requirements": [
+        {
+          "label": "MPhil 学历",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+          "action": "核对硕士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-chart-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "PhD 学历",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "按研究院博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+          "action": "核对博士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-chart-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "MPhil 学习计划（≥1,000 词）",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "MPhil 申请者须提交不少于 1,000 词的学习计划（study plan）。",
+          "action": "撰写不少于 1,000 词学习计划随网申提交。",
+          "sourceIds": [
+            "cuhk-chart-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "PhD 计划、5,000 词样本及创作作品集（≤5MB）",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "艺术史与艺术创作两专修均须交约 3,000 词博士研究计划及 ≥5,000 词写作样本（或硕士论文）；艺术创作专修另须交 ≤5 个艺术项目记录或 15–20 张原创作品集（单个 PDF ≤5 MB）。",
+          "action": "按所选专修准备计划、论文样本及不超过 5 MB 的单文件作品集 PDF。",
+          "sourceIds": [
+            "cuhk-chart-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "英语及申请材料",
+          "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+          "action": "打开项目与研究院当期材料和英语要求，按学位准备。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-gs-documents"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cuhk-chart-rpg-2027-tuition",
+          "kind": "tuition",
+          "label": "2027/28 学费",
+          "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+          "sourceIds": [
+            "cuhk-chart-gs-2027-20261130"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ],
+          "action": "确认学习模式和实际费用。"
+        },
+        {
+          "id": "cuhk-chart-rpg-2027-application",
+          "kind": "application_fee",
+          "label": "网申申请费",
+          "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统确认"
+            }
+          ],
+          "action": "核对网申缴费金额。"
+        }
+      ]
+    },
+    {
+      "id": "cuhk-jpn-rpg-2027",
+      "universityId": "cuhk",
+      "name": "日本研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港中文大学文学院日本研究 2027/28 MPhil–PhD，聚焦中日关系的历史与社会文化研究，主要面向以攻读博士为目标者。",
+      "contact": {
+        "status": "unknown",
+        "text": "项目页未注明强制提前联系导师，申请者或须参加面试；日语要求由委员会按研究方向审定。",
+        "sourceIds": [
+          "cuhk-jpn-gs-2027-20261130"
+        ]
+      },
+      "selection": {
+        "text": "须提交 5 页英文研究计划（含选题、摘要、前人研究、方法与参考文献），鼓励附 1–2 份英/中/日文写作样本。",
+        "sourceIds": [
+          "cuhk-jpn-gs-2027-20261130",
+          "cuhk-gs-requirements"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "常规主轮截止：2026-12-01（官网未说明具体时间）",
+          "date": "2026-12-01",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-jpn-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "清理轮截止，须仍有学额：2027-03-31（官网未说明具体时间）",
+          "date": "2027-03-31",
+          "at": null,
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-jpn-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-jpn-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "HKPFS 向港中文提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cuhk-jpn-gs-2027-20261130"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cuhk-jpn-gs-2027-20261130",
+        "cuhk-gs-requirements",
+        "cuhk-gs-documents",
+        "cuhk-gs-fees"
+      ],
+      "evidenceNote": "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。",
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-japanese-studies",
+      "requirements": [
+        {
+          "label": "MPhil 学历",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+          "action": "核对硕士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-jpn-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "PhD 学历",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "按研究院博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+          "action": "核对博士路线的学历资格。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-jpn-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "5 页英文研究计划与日语/写作样本",
+          "text": "须交 5 页英文研究计划（含选题、摘要、前人研究、方法与参考文献），或须面试；日语能力由委员会依方向与计划审定；鼓励提交 1–2 份英/中/日文学术写作样本。",
+          "action": "撰写 5 页英文研究计划并整理 1–2 份英/中/日文写作样本。",
+          "sourceIds": [
+            "cuhk-jpn-gs-2027-20261130"
+          ]
+        },
+        {
+          "label": "英语及申请材料",
+          "text": "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。",
+          "action": "打开项目与研究院当期材料和英语要求，按学位准备。",
+          "sourceIds": [
+            "cuhk-gs-requirements",
+            "cuhk-gs-documents"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cuhk-jpn-rpg-2027-tuition",
+          "kind": "tuition",
+          "label": "2027/28 学费",
+          "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+          "sourceIds": [
+            "cuhk-jpn-gs-2027-20261130"
+          ],
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "2027/28 学年"
+            }
+          ],
+          "action": "确认学习模式和实际费用。"
+        },
+        {
+          "id": "cuhk-jpn-rpg-2027-application",
+          "kind": "application_fee",
+          "label": "网申申请费",
+          "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+          "sourceIds": [
+            "cuhk-gs-fees"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "按网申系统确认"
+            }
+          ],
+          "action": "核对网申缴费金额。"
+        }
+      ]
+    },
+    {
       "id": "cuhksz-sds-ds-rpg-2027",
       "universityId": "cuhksz",
       "name": "数据科学研究学位",
@@ -299037,6 +300481,168 @@
       "knownIssues": []
     },
     {
+      "id": "cuhk-comm-mphil-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-communication",
+      "originalUrl": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-communication",
+      "retrievedUrl": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-communication",
+      "title": "港中文社会科学院 · 2027/28 传播学研究型硕士（MPhil）",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2c696010f8de2fa0b7f747266edb4270f08505b1be548b34fb7075fd156e3a37",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港中文新闻与传播学院 2027/28 两年制传播学 MPhil 研究方向、高于校级的英语分数线、三份学术推荐信及学费轮次。",
+      "claims": [
+        "两年制研究型硕士，须修满至少 21 学分并完成学位论文；涵盖政治传播、新闻学、媒介与科技、文化研究、公关与战略传播、广告及健康传播方向。",
+        "高于校级的英语门槛：所有申请者须达 TOEFL ≥ 92/120 或 5/6（iBT/居家版），或 IELTS Academic ≥ 7.0（考点/在线版）。",
+        "须提交研究计划、三份学术推荐信及良好本科成绩记录；2027/28 学费港币 49,500；主轮 2026-12-01、清理轮 2027-03-31（视余位）。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-comm-phd-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/social-science/phd-communication",
+      "originalUrl": "https://www.gs.cuhk.edu.hk/programmes/social-science/phd-communication",
+      "retrievedUrl": "https://www.gs.cuhk.edu.hk/programmes/social-science/phd-communication",
+      "title": "港中文社会科学院 · 2027/28 传播学博士（PhD）",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "65eb55c6a7f1c56fbf1cfe4453535d7fb86b784fd7f2241135487b957c210c20",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港中文新闻与传播学院 2027/28 传播学 PhD（含计算社会科学 CSS 专修）、高于校级英语要求、硕士论文/发表材料与 HKPFS 截止。",
+      "claims": [
+        "涵盖政治传播、新闻、媒介科技、文化研究、公关、广告与健康传播，并设面向入学前申请的计算社会科学（CSS）专修。",
+        "须具传播/媒介或相关人文社科硕士学位，并达 TOEFL ≥ 92/120 或 5/6（iBT/居家版）或 IELTS Academic ≥ 7.0（考点/在线版）。",
+        "须交研究计划、硕士论文（如有）及/或会议期刊发表代表作、三份学术推荐信及本硕成绩单；2027/28 学费港币 49,500；主轮 2026-12-01、清理轮 2027-03-31、HKPFS 2026-12-01 12:00/23:59。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-gdrs-gs-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/inter-faculty/mphil-phd-gender-studies",
+      "originalUrl": "https://www.gs.cuhk.edu.hk/programmes/inter-faculty/mphil-phd-gender-studies",
+      "retrievedUrl": "https://www.gs.cuhk.edu.hk/programmes/inter-faculty/mphil-phd-gender-studies",
+      "title": "港中文跨学院 · 2027/28 性别研究（MPhil–PhD）",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "486858cc76b46e9d3d02bfd9507711e45cb64d355663df2b1ab436ab8604fa39",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港中文跨学院性别研究 2027/28 硕博联合评审机制、拟属学系申报与研究计划要求、学费与截止日期。",
+      "claims": [
+        "跨学院项目，MPhil 须修至少 15 学分、PhD 须修至少 19.5 学分并满足挂靠学系要求，通常由对应学系教授级教师指导。",
+        "申请表须注明拟考虑的学科方向（如人类学、传播、文化研究、历史、心理、社会学、社工等），研究计划须采用该学科方法探讨性别议题，由性别研究与对应学系联合评审。",
+        "2027/28 学费港币 49,500；主轮 2026-12-01、清理轮 2027-03-31、PhD HKPFS 2026-12-01 12:00/23:59。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-iop-gs-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-industrial-organizational-psychology",
+      "originalUrl": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-industrial-organizational-psychology",
+      "retrievedUrl": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-industrial-organizational-psychology",
+      "title": "港中文社会科学院 · 2027/28 工业与组织心理学博士（PhD，兼读制）",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "430e8af1e0589d900b417068d027efcaa4de4b0bf0b369ee5a9d69a0db01ccd3",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港中文心理学系工业与组织心理学 2027/28 兼读制博士路径、8 门先修课程要求、2,500 词计划与 750 词职业陈述及推荐信截止。",
+      "claims": [
+        "页面项目名称含 MPhil-PhD，但 2027/28 正文仅列兼读制 PhD Stream（至少 42 学分课程、资格考与论文口试），未单列 MPhil 招生要求。",
+        "PhD 须具心理学学士或同等学历、GPA ≥ 3.5 或二级甲等荣誉以上、完成独立指导研究论文，并修毕 PSYC5510/6520/6530/6540/6550/6560/6570/6580 等 8 门先修课或同等课程。",
+        "须交不少于 2,500 词英文研究计划与 750 词英文职业志向及研究兴趣陈述，含保密推荐信在内的全部材料须于截止日或之前送达学部；2027/28 学费港币 49,500；主轮 2026-12-01、清理轮 2027-03-31、HKPFS 2026-12-01 12:00/23:59。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-clinpsy-gs-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/social-science/phd-clinical-psychology",
+      "originalUrl": "https://www.gs.cuhk.edu.hk/programmes/social-science/phd-clinical-psychology",
+      "retrievedUrl": "https://www.gs.cuhk.edu.hk/programmes/social-science/phd-clinical-psychology",
+      "title": "港中文社会科学院 · 2027/28 临床心理学博士（PhD）",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c90c104713d9f63f35ec2cfef428ffd7fe042602cbc0e2c35d49e208d9281c80",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港中文心理学系 2027/28 全日制/兼读制临床心理学 PhD 学历、香港心理学会临床心理学组会员资格、粤语与中文要求及 2,500 词论文计划。",
+      "claims": [
+        "提供全日制及兼读制，面向硕士级临床心理学家提供进阶研究与临床训练。",
+        "须具临床心理学硕士学位、具备香港心理学会临床心理学组会员资格，并掌握粤语口语及中文书面语（课程以粤语及英语授课）。",
+        "须提交不少于 2,500 词英文论文计划；2027/28 学费港币 49,500；主轮 2026-12-01、清理轮 2027-03-31、HKPFS 2026-12-01 12:00/23:59。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-culs-gs-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-cultural-studies",
+      "originalUrl": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-cultural-studies",
+      "retrievedUrl": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-cultural-studies",
+      "title": "港中文文学院 · 2027/28 文化研究（MPhil–PhD）",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1a3ba4c06bd7338273203ef74adafd4c386a6637c557d97018b710ac782905df",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港中文文学院文化研究 2027/28 硕博八大方向、研究计划与写作样本分学位要求、入围面试及学费轮次。",
+      "claims": [
+        "方向涵盖当代文化、创意产业与文化管理、文化政治、数字人文与新媒体、电影与银幕研究、性别与性、科技与社会研究（STS）及视觉文化研究。",
+        "须具相关领域良好荣誉学位；MPhil 交研究计划及写作样本（研究论文或本科课程论文），PhD 交研究计划及写作样本（如硕士论文或代表作）；入围申请者须参加面试。",
+        "2027/28 学费港币 49,500；主轮 2026-12-01、清理轮 2027-03-31、PhD HKPFS 2026-12-01 12:00/23:59。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-rels-gs-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-religious-studies",
+      "originalUrl": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-religious-studies",
+      "retrievedUrl": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-religious-studies",
+      "title": "港中文文学院 · 2027/28 宗教研究（MPhil–PhD）",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a70bb9044fc8dd52dcff7e3c58605f6feac463bc9fab5ae6fa93e2f90f7e2334",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港中文文学院宗教研究 2027/28 硕博七大方向、学历要求、分学位附参考文献研究计划与中英文学术论文要求。",
+      "claims": [
+        "涵盖中国宗教、佛学、道教、圣经研究、基督教/中国基督教、伊斯兰研究及宗教教育与社会七大方向；硕博均须修至少 15 学分课程与研讨课。",
+        "须具宗教或神学主修学士学位（相关专业按个案考虑）；MPhil 须交附充分参考文献的研究计划，PhD 须交附参考文献的研究计划及一篇英文或中文学术论文。",
+        "2027/28 学费港币 49,500；主轮 2026-12-01、清理轮 2027-03-31、PhD HKPFS 2026-12-01 12:00/23:59。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-chart-gs-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-chinese-art",
+      "originalUrl": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-chinese-art",
+      "retrievedUrl": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-chinese-art",
+      "title": "港中文文学院艺术系 · 2027/28 中国艺术（MPhil–PhD）",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c342d5b3717055f682f08af7f3ebc81876233e167de2e81c4a7116e3b1cbe77c",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港中文艺术系中国艺术 2027/28 MPhil 与 PhD（艺术史 / 艺术创作双专修）字数要求、写作样本及创作作品集（≤5MB 单 PDF）规定。",
+      "claims": [
+        "MPhil 须交不少于 1,000 词的学习计划。",
+        "PhD 分艺术史专修（须交约 3,000 词博士研究计划及不少于 5,000 词写作样本或硕士论文）与艺术创作专修（另须提交不超过 5 个艺术项目记录或 15–20 张原创作品图片，合并为单个不超过 5 MB 的 PDF）。",
+        "2027/28 学费港币 49,500；主轮 2026-12-01、清理轮 2027-03-31、PhD HKPFS 2026-12-01 12:00/23:59。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-jpn-gs-2027-20261130",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-japanese-studies",
+      "originalUrl": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-japanese-studies",
+      "retrievedUrl": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-japanese-studies",
+      "title": "港中文文学院 · 2027/28 日本研究（MPhil–PhD）",
+      "checkedAt": "2026-11-30",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "66d4fc4a7d7412b595ff880d594935b485dfe4c2f7b0ab7aebe3055a05393051",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "港中文文学院日本研究 2027/28 硕博定位、5 页英文研究计划、日语能力按方向审定、写作样本建议与学费轮次。",
+      "claims": [
+        "聚焦中日关系的历史与社会文化研究，主要面向以攻读博士学位为最终目标的申请者（MPhil 首年成绩优异可申请转博）。",
+        "须提交 5 页英文研究计划（含选题、摘要、前人研究、方法论与参考文献），或须参加面试；日语能力要求由研究生委员会按研究方向与计划内容审定；鼓励附 1–2 份英/中/日文学术写作样本。",
+        "2027/28 学费港币 49,500；主轮 2026-12-01、清理轮 2027-03-31、PhD HKPFS 2026-12-01 12:00/23:59。"
+      ],
+      "knownIssues": []
+    },
+    {
       "id": "cuhksz-sds-affiliated-roster-20261124",
       "url": "https://sds.cuhk.edu.cn/en/teacher-honorary",
       "title": "港中文（深圳）数据科学学院 · 礼聘与兼任",
@@ -383124,5 +384730,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:8643aa40e0642efc22d4af96aed49850975ecaea1a39c8902bd4c17015b5198c"
+  "snapshotId": "sha256:1d7043ff6afca20659e8209348d36d0c2195df7ff2054582dee2b613ef7185e9"
 }

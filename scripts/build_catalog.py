@@ -3756,6 +3756,155 @@ def build_catalog():
              "action": "核对网申缴费金额。"},
         ]
         catalog["programs"].append(c11_prog)
+
+    relay12 = load("cuhk-socsci-arts-admissions-20261130.json")
+    catalog["sources"].extend(relay12["sources"])
+    r12 = {src["id"]: src for src in relay12["sources"]}
+    for pid, title, degs, sid, scope_text, contact_text, sel_text, custom_eng, extra_reqs, note_text in (
+        ("cuhk-comm-mphil-2027", "传播学研究型硕士", ["MPhil"], "cuhk-comm-mphil-2027-20261130",
+         "香港中文大学社会科学院新闻与传播学院 2027/28 两年制传播学 MPhil（须修至少 21 学分与论文）。英语门槛高于校级（TOEFL 92 / IELTS 7.0）。",
+         "项目页未注明强制提前联系导师，建议结合新闻与传播学院师资研究方向准备申请。",
+         "不限专业背景（优先具社科基础与明确传播研究兴趣），须提交研究计划、三份学术推荐信及良好本科成绩记录。",
+         "新闻与传播学院高标准：所有申请者须达 TOEFL ≥ 92/120 或 5/6（iBT/居家版），或 IELTS Academic ≥ 7.0（考点/在线版）。",
+         [{"label": "传播学 MPhil 材料与三份推荐", "degrees": ["MPhil"],
+           "text": "须提交研究计划、三份学术推荐信（高于研究院 MPhil 默认两份）及良好本科成绩记录。",
+           "action": "提前联系三位学术推荐人并备妥研究计划及 TOEFL 92 / IELTS 7.0 成绩。", "sourceIds": ["cuhk-comm-mphil-2027-20261130"]}],
+         "仅列 MPhil 学位；普通轮次仅注明日期，英语要求与推荐信份数均高于港中文校级一般标准。"),
+        ("cuhk-comm-phd-2027", "传播学博士", ["PhD"], "cuhk-comm-phd-2027-20261130",
+         "香港中文大学社会科学院新闻与传播学院 2027/28 传播学 PhD（含计算社会科学 CSS 专修）。英语门槛高于校级（TOEFL 92 / IELTS 7.0）。",
+         "项目页未注明强制提前联系导师；拟报计算社会科学（CSS）专修者须在入学前申请。",
+         "须具传播/媒介或相关人文社科硕士学位，提交研究计划、硕士论文（如有）或期刊/会议发表、三份学术推荐信及本硕成绩单。",
+         "新闻与传播学院高标准：所有申请者须达 TOEFL ≥ 92/120 或 5/6（iBT/居家版），或 IELTS Academic ≥ 7.0（考点/在线版）。",
+         [{"label": "传播学 PhD 学历、论文与发表材料", "degrees": ["PhD"],
+           "text": "须具传播/媒介或相关人文社科硕士学位；须提交研究计划、硕士论文（如有）及/或学术会议期刊发表代表作、三份学术推荐信及本硕成绩单。",
+           "action": "整理硕士论文或代表作与研究计划，按 TOEFL 92 / IELTS 7.0 核对语言成绩。", "sourceIds": ["cuhk-comm-phd-2027-20261130"]}],
+         "仅列 PhD 学位；普通轮次仅注明日期，HKPFS 时间仅适用于博士奖学金，英语要求高于港中文校级一般标准。"),
+        ("cuhk-gdrs-rpg-2027", "性别研究学位", ["MPhil", "PhD"], "cuhk-gdrs-gs-2027-20261130",
+         "香港中文大学跨学院性别研究 2027/28 MPhil–PhD。由性别研究与申请者拟属学系（如人类学、传播、文化、历史、心理、社会学等）联合评审。",
+         "通常由挂靠学系教授级教师指导，申请表须注明拟属学科方向。",
+         "须具一定性别研究基础与拟属学科背景，研究计划须用对应学科方法探讨性别议题，由两单位联合审核。",
+         None,
+         [{"label": "跨学院挂靠学科与研究计划",
+           "text": "申请表必须注明拟考虑的学科方向；研究计划须说明研究主题、目标与方法，并运用拟属学科的学术方法探讨性别议题。",
+           "action": "在网申中选定拟挂靠学系并按该学科范式撰写研究计划。", "sourceIds": ["cuhk-gdrs-gs-2027-20261130"]}],
+         "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。"),
+        ("cuhk-iop-phd-2027", "工业与组织心理学博士（兼读制）", ["PhD"], "cuhk-iop-gs-2027-20261130",
+         "香港中文大学社会科学院心理学系工业与组织心理学 2027/28 PhD（正文仅列兼读制，至少 42 学分课程、资格考与论文口试）。",
+         "项目页未注明强制提前联系导师；含保密推荐信在内的全部材料须于截止日或之前送达学部。",
+         "须具心理学学士或同等学历、GPA ≥ 3.5（或二级甲等荣誉）、独立指导研究论文及 8 门先修课，并交英文计划与职业陈述。",
+         None,
+         [{"label": "心理学学历、GPA 3.5 与 8 门先修课", "degrees": ["PhD"],
+           "text": "须具心理学学士或同等学历、总 GPA ≥ 3.5 或二级甲等荣誉以上、完成独立指导研究论文，并修毕 PSYC5510/6520/6530/6540/6550/6560/6570/6580 等 8 门先修课或同等课程。",
+           "action": "逐项核对 8 门先修课程等效证明及研究论文记录。", "sourceIds": ["cuhk-iop-gs-2027-20261130"]},
+          {"label": "2,500 词计划、750 词陈述与推荐信截止", "degrees": ["PhD"],
+           "text": "须交不少于 2,500 词英文研究计划及 750 词英文职业志向与研究兴趣陈述；含保密推荐信在内的全部支持材料须于截止日或之前送达学部。",
+           "action": "备妥 2,500 词计划与 750 词陈述并提醒推荐人在截止日前送达。", "sourceIds": ["cuhk-iop-gs-2027-20261130"]}],
+         "项目原名含 MPhil-PhD，但 2027/28 官方正文仅列兼读制 PhD Stream 与对应要求；普通轮次仅注明日期，HKPFS 仅适用于博士奖学金。"),
+        ("cuhk-clinpsy-phd-2027", "临床心理学博士", ["PhD"], "cuhk-clinpsy-gs-2027-20261130",
+         "香港中文大学社会科学院心理学系 2027/28 临床心理学 PhD（全日制及兼读制），面向硕士级临床心理学家。",
+         "项目页未注明强制提前联系导师，须满足临床心理学专业执业/会员资格及粤语中文授课要求。",
+         "须具临床心理学硕士、香港心理学会临床心理学组会员资格、粤语口语与中文书面能力，并交 2,500 词以上英文论文计划。",
+         None,
+         [{"label": "临床心理学硕士、会员资格与粤语要求", "degrees": ["PhD"],
+           "text": "须具临床心理学硕士学位及香港心理学会临床心理学组会员资格，并掌握粤语口语与中文书面语（课程以粤语及英语授课）。",
+           "action": "核对临床心理学硕士资格、学会会员资格及粤语授课要求。", "sourceIds": ["cuhk-clinpsy-gs-2027-20261130"]},
+          {"label": "2,500 词以上英文论文计划", "degrees": ["PhD"],
+           "text": "所有申请者须提交不少于 2,500 词的英文论文计划（thesis proposal）。",
+           "action": "撰写不少于 2,500 词英文论文计划随网申上传。", "sourceIds": ["cuhk-clinpsy-gs-2027-20261130"]}],
+         "仅列 PhD 学位；普通轮次仅注明日期，HKPFS 时间仅适用于博士奖学金。"),
+        ("cuhk-culs-rpg-2027", "文化研究学位", ["MPhil", "PhD"], "cuhk-culs-gs-2027-20261130",
+         "香港中文大学文学院文化研究 2027/28 MPhil–PhD。涵盖当代文化、创意产业、文化政治、数字人文新媒体、电影、性别、STS 与视觉文化。",
+         "项目页未注明强制提前联系导师，入围申请者须参加面试。",
+         "须具相关领域良好荣誉学位，按学位提交研究计划与写作样本；入围者须面试。",
+         None,
+         [{"label": "MPhil 研究计划与写作样本", "degrees": ["MPhil"],
+           "text": "须提交研究计划及写作样本（优先研究论文，本科课程论文亦可接受）；入围须面试。",
+           "action": "备妥研究计划与代表性论文并留意面试通知。", "sourceIds": ["cuhk-culs-gs-2027-20261130"]},
+          {"label": "PhD 研究计划与写作样本", "degrees": ["PhD"],
+           "text": "须提交研究计划及写作样本（如硕士论文或代表性研究论文）；入围须面试。",
+           "action": "备妥博士研究计划与硕士论文/代表作并准备面试。", "sourceIds": ["cuhk-culs-gs-2027-20261130"]}],
+         "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。"),
+        ("cuhk-rels-rpg-2027", "宗教研究学位", ["MPhil", "PhD"], "cuhk-rels-gs-2027-20261130",
+         "香港中文大学文学院宗教研究 2027/28 MPhil–PhD。涵盖中国宗教、佛学、道教、圣经、基督教、伊斯兰及宗教教育与社会。",
+         "项目页未注明强制提前联系导师，建议结合宗教学系师资方向准备研究计划。",
+         "须具宗教或神学主修学士（相关领域个案考虑），MPhil 交附参考文献计划，PhD 另交中英文学术论文。",
+         None,
+         [{"label": "MPhil 附参考文献研究计划", "degrees": ["MPhil"],
+           "text": "须具宗教或神学主修学士（相关专业个案考虑），并提交附充分参考文献的研究计划。",
+           "action": "撰写带完整参考文献书目的研究计划。", "sourceIds": ["cuhk-rels-gs-2027-20261130"]},
+          {"label": "PhD 计划与中/英文学术论文", "degrees": ["PhD"],
+           "text": "须提交附充分参考文献的研究计划，以及一篇英文或中文学术论文。",
+           "action": "备妥附参考文献研究计划及一篇中/英文学术论文。", "sourceIds": ["cuhk-rels-gs-2027-20261130"]}],
+         "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。"),
+        ("cuhk-chart-rpg-2027", "中国艺术研究学位", ["MPhil", "PhD"], "cuhk-chart-gs-2027-20261130",
+         "香港中文大学文学院艺术系中国艺术 2027/28 MPhil–PhD（博士分艺术史专修与艺术创作专修）。",
+         "项目页未注明强制提前联系导师，请按艺术史或艺术创作专修核对材料清单。",
+         "MPhil 交 1,000 词以上学习计划；PhD 交约 3,000 词计划与 5,000 词以上写作样本/硕士论文，创作专修另交作品集 PDF。",
+         None,
+         [{"label": "MPhil 学习计划（≥1,000 词）", "degrees": ["MPhil"],
+           "text": "MPhil 申请者须提交不少于 1,000 词的学习计划（study plan）。",
+           "action": "撰写不少于 1,000 词学习计划随网申提交。", "sourceIds": ["cuhk-chart-gs-2027-20261130"]},
+          {"label": "PhD 计划、5,000 词样本及创作作品集（≤5MB）", "degrees": ["PhD"],
+           "text": "艺术史与艺术创作两专修均须交约 3,000 词博士研究计划及 ≥5,000 词写作样本（或硕士论文）；艺术创作专修另须交 ≤5 个艺术项目记录或 15–20 张原创作品集（单个 PDF ≤5 MB）。",
+           "action": "按所选专修准备计划、论文样本及不超过 5 MB 的单文件作品集 PDF。", "sourceIds": ["cuhk-chart-gs-2027-20261130"]}],
+         "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。"),
+        ("cuhk-jpn-rpg-2027", "日本研究学位", ["MPhil", "PhD"], "cuhk-jpn-gs-2027-20261130",
+         "香港中文大学文学院日本研究 2027/28 MPhil–PhD，聚焦中日关系的历史与社会文化研究，主要面向以攻读博士为目标者。",
+         "项目页未注明强制提前联系导师，申请者或须参加面试；日语要求由委员会按研究方向审定。",
+         "须提交 5 页英文研究计划（含选题、摘要、前人研究、方法与参考文献），鼓励附 1–2 份英/中/日文写作样本。",
+         None,
+         [{"label": "5 页英文研究计划与日语/写作样本",
+           "text": "须交 5 页英文研究计划（含选题、摘要、前人研究、方法与参考文献），或须面试；日语能力由委员会依方向与计划审定；鼓励提交 1–2 份英/中/日文学术写作样本。",
+           "action": "撰写 5 页英文研究计划并整理 1–2 份英/中/日文写作样本。", "sourceIds": ["cuhk-jpn-gs-2027-20261130"]}],
+         "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。"),
+    ):
+        c12_dls = [
+            deadline("常规主轮截止", "2026-12-01", [sid]),
+            deadline("清理轮截止，须仍有学额", "2027-03-31", [sid]),
+        ]
+        if "PhD" in degs:
+            c12_dls.extend([
+                deadline("HKPFS 向 RGC 初步申请", "2026-12-01", [sid], clock="12:00", degree="PhD", route="HKPFS"),
+                deadline("HKPFS 向港中文提交完整申请", "2026-12-01", [sid], clock="23:59", degree="PhD", route="HKPFS"),
+            ])
+        c12_prog = program(
+            pid, "cuhk", title, degs, scope_text,
+            "unknown", contact_text, [sid], sel_text, [sid, "cuhk-gs-requirements"],
+            c12_dls, [sid, "cuhk-gs-requirements", "cuhk-gs-documents", "cuhk-gs-fees"], note_text,
+        )
+        c12_prog["entryUrl"] = r12[sid]["url"]
+        c12_reqs = []
+        if "MPhil" in degs:
+            c12_reqs.append({"label": "MPhil 学历", "degrees": ["MPhil"],
+                             "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
+                             "action": "核对硕士路线的学历资格。", "sourceIds": ["cuhk-gs-requirements", sid]})
+        if "PhD" in degs and pid not in ("cuhk-comm-phd-2027", "cuhk-iop-phd-2027", "cuhk-clinpsy-phd-2027"):
+            c12_reqs.append({"label": "PhD 学历", "degrees": ["PhD"],
+                             "text": "按研究院博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
+                             "action": "核对博士路线的学历资格。", "sourceIds": ["cuhk-gs-requirements", sid]})
+        c12_reqs.extend(extra_reqs)
+        c12_reqs.append({
+            "label": "学院英语与推荐材料" if custom_eng else "英语及申请材料",
+            "text": (custom_eng + " 另按研究院准备学历成绩文件与三份学术推荐。"
+                     if custom_eng else
+                     "研究院列英语授课学历等途径，另有 IELTS Academic 6.5、TOEFL 79/120 或 4.5/6。准备学历和成绩文件；MPhil 两份推荐、PhD 三份。"),
+            "action": "打开项目与研究院当期材料和英语要求，按学位准备。",
+            "sourceIds": [sid, "cuhk-gs-requirements", "cuhk-gs-documents"] if custom_eng else ["cuhk-gs-requirements", "cuhk-gs-documents"],
+        })
+        c12_prog["requirements"] = c12_reqs
+        c12_prog["finances"] = [
+            {"id": f"{pid}-tuition", "kind": "tuition", "label": "2027/28 学费",
+             "text": "项目页列 2027/28 学年学费港币 49,500，适用于所列修读模式。",
+             "sourceIds": [sid],
+             "rates": [{"value": 49500, "currency": "HKD", "unit": "year", "cycle": CYCLE, "basis": "academic_year", "condition": "2027/28 学年"}],
+             "action": "确认学习模式和实际费用。"},
+            {"id": f"{pid}-application", "kind": "application_fee", "label": "网申申请费",
+             "text": "研究院费用页列每项目港币 500，金额行未注明学年。",
+             "sourceIds": ["cuhk-gs-fees"],
+             "rates": [{"value": 500, "currency": "HKD", "unit": "application", "cycle": None, "basis": "page_reference", "condition": "按网申系统确认"}],
+             "action": "核对网申缴费金额。"},
+        ]
+        catalog["programs"].append(c12_prog)
     sds_affiliated = load("cuhksz-sds-affiliated-20261124.json")
     catalog["sources"].extend(sds_affiliated["sources"])
     catalog["directories"].append(sds_affiliated["directory"])
