@@ -1,4 +1,5 @@
 'use strict';
+const {assertProgrammeHistory,assertProgrammeListHistory}=require('./helpers/catalog-history.cjs');
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const old = require('../data/snapshots/d2ac868c05949351cd5d7a8a261280bafa6458830af7de00e9b21a9dbbcdfd0d.json');
@@ -26,7 +27,7 @@ test('reviewed SSE profiles link the applicant to official evidence and keep unk
   for (const field of ['profileUrl', 'availability', 'role', 'name']) assert.deepEqual(existing[field], prior[field]);
   assert.deepEqual(current.faculty.filter(person => person.id !== prior.id).slice(0, old.faculty.length - 1),
     old.faculty.filter(person => person.id !== prior.id));
-  assert.deepEqual(current.programs, old.programs);
+  assertProgrammeListHistory(current.programs, old.programs);
   assert.deepEqual(current.directories, old.directories);
   assert.equal(current.faculty.length, old.faculty.length + 16);
   assert.ok(pack.heldOut.every(item => !reviewed.some(lead => lead.url === item.url)));

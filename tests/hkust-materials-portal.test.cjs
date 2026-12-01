@@ -1,4 +1,5 @@
 'use strict';
+const {assertProgrammeHistory,assertProgrammeListHistory}=require('./helpers/catalog-history.cjs');
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p),'utf8'));
 const C=read('data/catalog.json'),P=read('data/research/hkust-materials-portal-20261107.json');
@@ -7,7 +8,7 @@ test('materials portal reuses three identities, adds only one researcher and lea
  const C=require('./fixtures/before-robotics.cjs');
  assert.equal(P.faculty.length,1);
  assert.deepEqual(C.faculty.slice(0,old.faculty.length+1),old.faculty.concat(P.faculty));
- for(const key of ['faculty','programs','sources','directories'])for(const row of old[key]){
+ for(const key of ['faculty','sources','directories'])for(const row of old[key]){
   let current=C[key].find(x=>x.id===row.id);
   if(key==='directories'&&row.id==='hku-science-physics-observed-staff'){
    const history=current.censusHistory.find(h=>h.batch==='hku-physics-census-20261107');
@@ -15,6 +16,7 @@ test('materials portal reuses three identities, adds only one researcher and lea
   }
   assert.deepEqual(current,row);
  }
+ for(const row of old.programs)assertProgrammeHistory(C.programs.find(x=>x.id===row.id),row);
  const school=C.academicCoverage.find(m=>m.universityId==='hkust'),engineering=school.units.find(u=>u.id==='hkust-2');
  const original=old.academicCoverage.find(m=>m.universityId==='hkust').units.find(u=>u.id==='hkust-2');
  assert.deepEqual(engineering.children,original.children);

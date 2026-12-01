@@ -1,0 +1,104 @@
+{
+  "sources": [
+    {
+      "id": "cityu-rpg-introduction-20261201",
+      "url": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/introduction",
+      "title": "CityUHK Research Degree Programmes : Introduction",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "Research MPhil/PhD programme structure, university-wide overview and route into official research areas. Read in Edge.",
+      "claims": [
+        "CityUHK lists MPhil and PhD as research degrees. Its overview describes coursework and independent research culminating in a thesis.",
+        "MPhil students must complete 7 credit units; PhD students must complete 14 credit units, including the stated research methodology and ethics requirements, plus SG8001 and research integrity training. Units may set higher requirements."
+      ],
+      "knownIssues": [
+        "This overview is not a complete university organization chart, programme-specific teacher inventory, supervisor-eligibility list or current recruitment list."
+      ],
+      "retrievalMethods": ["Microsoft Edge accessibility tree"]
+    },
+    {
+      "id": "cityu-rpg-research-areas-20261201",
+      "url": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/research-areas",
+      "title": "CityUHK Research Degree Programmes : Research Areas",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "Research areas and subunit names directly listed on the official research degree page. Does not establish complete university-wide organizational coverage or faculty headcount.",
+      "claims": [
+        "The page directly lists 11 academic colleges, schools or units, including CityUHK Academy of Innovation.",
+        "The College of Engineering text says it has six academic units but names five departments. The mismatch is retained without inferring a sixth department.",
+        "The Academy of Innovation describes a PhD by Innovation option within regular PhD application routes and says academic processes are supported by the Chief Supervisor's home department."
+      ],
+      "knownIssues": [
+        "This research areas page is not presented as the central university organization chart. A listed department or research area is not evidence of an available supervisor or place."
+      ],
+      "retrievalMethods": ["Microsoft Edge accessibility tree", "Page links observed in Edge"]
+    },
+    {
+      "id": "cityu-rpg-entrance-20261201",
+      "url": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/entrance-requirements",
+      "title": "CityUHK Research Degree Programmes : Entrance Requirements",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "University-wide minimum MPhil/PhD academic eligibility and English proficiency. Individual colleges and schools may set higher or additional requirements.",
+      "claims": [
+        "MPhil normally requires a relevant bachelor's degree with first or second class honours, or an equivalent qualification.",
+        "PhD lists alternative routes: current CityUHK MPhil seeking transfer, a recognized higher degree by research, a recognized master's degree, or a first-class honours bachelor's degree.",
+        "Where the prior qualification was obtained at an institution with a non-English medium of instruction, the university-wide minima include IELTS overall 6.5, TOEFL iBT 79 before 21 January 2026 or 4.5 from that date, or an equivalent qualification. Tests must remain valid at application and individual colleges and schools may set higher requirements."
+      ],
+      "knownIssues": [
+        "The TOEFL scale changes by test date. The general IELTS/TOEFL figures are not a substitute for discipline-specific thresholds or exemptions."
+      ],
+      "retrievalMethods": ["Microsoft Edge accessibility tree", "Firecrawl live scrape, HTTP 200"]
+    },
+    {
+      "id": "cityu-rpg-steps-20261201",
+      "url": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/steps-and-procedures",
+      "title": "CityUHK Research Degree Programmes : Steps and Procedures",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "University-wide 2027/28 application period and main-round deadline. Post-deadline processing depends on remaining places.",
+      "claims": [
+        "For 2027/28, the listed main-round deadline is 1 December 2026 at 11:59 p.m. Hong Kong time (GMT+8). The opening column describes year-round acceptance and gives no opening date.",
+        "Applications are accepted throughout the year. Applications received after the listed deadline may be considered subject to the availability of student places. The page lists results announcement in March 2027.",
+        "The online application steps include supporting documents, an academic referee report, fee payment and submission before the applicable deadline."
+      ],
+      "knownIssues": [
+        "The main-round date is a same-day deadline. Post-deadline review is conditional on places and is not evidence that a programme is still accepting applications or that a place is available."
+      ],
+      "retrievalMethods": ["Microsoft Edge accessibility tree", "Firecrawl live scrape, HTTP 200"]
+    },
+    {
+      "id": "cityu-rpg-fees-20261201",
+      "url": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/scholarships-financial-aid-and-fees",
+      "title": "CityUHK Research Degree Programmes : Scholarships, Financial Aid & Fees",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "Observed year labels, scholarship eligibility, 2026/27 studentship rates and the annual tuition table. Does not confirm 2027/28 rates.",
+      "claims": [
+        "The tuition and continuation fee table is explicitly labelled 2026-27 and normally adjusts in September each year.",
+        "The page labels the 2026/27 government-funded studentship Basic Rate as HK$19,100 per month and the Advance Rate as HK$19,600 per month. The Advance Rate applies to PhD students who passed the QE, subject to the stated terms.",
+        "Eligible full-time government-funded new students are considered for studentship as part of admission without a separate application. The page also describes a research tuition scholarship that exempts one year's tuition when awarded."
+      ],
+      "knownIssues": [
+        "These tuition and studentship figures are for 2026/27 and are not represented as 2027/28 amounts. Different fee-table rows have different study modes and charging bases."
+      ],
+      "retrievalMethods": ["Microsoft Edge accessibility tree", "Firecrawl live scrape, HTTP 200"]
+    },
+    {
+      "id": "cityu-rpg-apply-fee-20261201",
+      "url": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/apply-now",
+      "title": "CityUHK Research Degree Programmes : Apply Now",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "Application fee period label and supporting document guidance on the official research degree apply page.",
+      "claims": [
+        "The apply page lists a non-refundable, non-transferable HK$500 online application fee for 2026-27 research degree entry. Separate applications are required for multiple programmes.",
+        "The page lists official academic certificates and transcripts and supporting-document requirements. It identifies a research proposal or statement for the colleges and schools specified on that page."
+      ],
+      "knownIssues": [
+        "The application-fee label is 2026-27 and does not establish a 2027/28 application fee. The proposal requirement depends on the page's stated colleges and schools."
+      ],
+      "retrievalMethods": ["Microsoft Edge accessibility tree", "Firecrawl live scrape, HTTP 200"]
+    }
+  ]
+}

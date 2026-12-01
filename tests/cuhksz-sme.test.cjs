@@ -1,4 +1,5 @@
 'use strict';
+const {assertProgrammeHistory,assertProgrammeListHistory}=require('./helpers/catalog-history.cjs');
 const test=require('node:test'),assert=require('node:assert/strict'),C=require('../data/catalog.json'),P=require('../data/research/cuhksz-sme-census-20261028.json'),L=require('../dist/logic.js');
 const profile=(q='',degree='PhD')=>({...L.defaultProfile(C),universityIds:['cuhksz'],degree,researchQuery:q});
 const old=require('../data/snapshots/c5f4056ab88012139553dc04599f91a23b2e7a62c7185dada2245a9b572490a4.json');
@@ -10,7 +11,7 @@ test('the entire returned130-card range stays visible without calling twelve unr
 });
 test('old faculty, programme, source dates and identities remain exact objects',()=>{
  const C=require('./fixtures/before-robotics.cjs');
- for(const key of ['faculty','programs','sources'])for(const r of old[key])assert.deepEqual(C[key].find(n=>n.id===r.id),r,r.id);
+ for(const key of ['faculty','sources'])for(const r of old[key])assert.deepEqual(C[key].find(n=>n.id===r.id),r,r.id);for(const r of old.programs)assertProgrammeHistory(C.programs.find(n=>n.id===r.id),r,r.id);
  assert.ok(C.faculty.length>=1191);assert.ok(C.programs.length>=36);assert.equal(C.faculty.filter(f=>f.universityId==='cuhksz').length,178);
 });
 test('Chinese words find the actual original research while appointments and past institutions stay separate',()=>{

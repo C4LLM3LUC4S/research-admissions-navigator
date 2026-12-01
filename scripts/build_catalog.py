@@ -14,7 +14,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-CHECKED = "2026-11-30"
+CHECKED = "2026-12-01"
 BASE_SOURCE_DATE = "2026-10-26"
 CYCLE = "2027/28"
 TAGS = ("人工智能", "机器学习", "计算机视觉", "自然语言处理", "机器人与控制", "数据挖掘", "网络与系统", "理论与优化", "数学与统计", "金融与精算", "生物医学与健康", "软件工程与编程语言", "网络安全", "人机交互", "数据库与数据系统", "计算机图形学", "计算机音乐与音频", "环境与可持续发展", "物理与化学", "材料与能源", "土木与机械工程", "经济与管理", "人文与社会科学", "教育学", "设计与创意", "旅游与酒店管理", "电子与集成电路", "生命科学与生物工程", "化学工程")
@@ -37,7 +37,7 @@ UNIVERSITIES = [
     {"id": "cuhk", "name": "香港中文大学", "short": "港中文（香港）", "en": "The Chinese University of Hong Kong", "region": "香港", "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/engineering/mphil-phd-computer-science-and-engineering"},
     {"id": "hkust", "name": "香港科技大学", "short": "港科大（香港）", "en": "The Hong Kong University of Science and Technology", "region": "香港", "entryUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-cse"},
     {"id": "polyu", "name": "香港理工大学", "short": "港理工", "en": "The Hong Kong Polytechnic University", "region": "香港", "entryUrl": "https://www.polyu.edu.hk/study/pg/research-postgraduate"},
-    {"id": "cityu", "name": "香港城市大学", "short": "港城大", "en": "City University of Hong Kong", "region": "香港", "entryUrl": "https://www.cs.cityu.edu.hk/en/academic-programmes/master-philosophy-doctor-philosophy/admissions"},
+    {"id": "cityu", "name": "香港城市大学", "short": "港城大", "en": "City University of Hong Kong", "region": "香港", "entryUrl": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/introduction"},
     {"id": "cuhksz", "name": "香港中文大学（深圳）", "short": "港中文（深圳）", "en": "The Chinese University of Hong Kong, Shenzhen", "region": "深圳", "entryUrl": "https://gs.cuhk.edu.cn/page/144"},
     {"id": "hkustgz", "name": "香港科技大学（广州）", "short": "港科大（广州）", "en": "The Hong Kong University of Science and Technology (Guangzhou)", "region": "广州", "entryUrl": "https://fytgs.hkust-gz.edu.cn/admissions/apply-now"},
 ]
@@ -225,7 +225,8 @@ def build_faculty(hk, ust, other, sources):
 
 def build_catalog():
     hk, ust, other = [load(name) for name in ("hku-cuhk.json", "hkust.json", "polyu-cityu-cuhksz.json")]
-    sources = normalize_sources((hk, ust, other))
+    cityu_rpg = load("cityu-rpg-admissions-20261201.json")
+    sources = normalize_sources((hk, ust, other)) + cityu_rpg["sources"]
     extra = load("faculty-expansion-20261026.json")
     extra_terms = {"polyu-wenhua-chen": ["高级控制", "自主飞行器", "传感融合", "计算机视觉"],
                    "cuhksz-xiaoqiang-ji": ["智能控制系统", "具身智能", "控制理论与AI"]}
@@ -3983,6 +3984,53 @@ def build_catalog():
                      retrievedUrl=source["retrievedUrl"], bodySha256=source["bodySha256"],
                      readMethod=source["readMethod"],
                      sourceIds=list(dict.fromkeys([*child.get("sourceIds", []), source["id"]])))
+    source_by_id = {source["id"]: source for source in catalog["sources"]}
+    active_programs = {project["id"]: project for project in catalog["programs"]}
+    for programme_id, source_id in load("programme-entry-sources-20261201.json").items():
+        project = active_programs[programme_id]
+        assert not project.get("entryUrl"), f"Entry URL already supplied: {programme_id}"
+        project["entryUrl"] = source_by_id[source_id]["url"]
+        if source_id not in project["sourceIds"]:
+            project["sourceIds"].append(source_id)
+
+    for project in catalog["programs"]:
+        if project["universityId"] != "cityu":
+            continue
+        refs = ["cityu-rpg-steps-20261201", "cityu-rpg-entrance-20261201",
+                "cityu-rpg-apply-fee-20261201", "cityu-rpg-fees-20261201"]
+        project["sourceIds"] = list(dict.fromkeys(project["sourceIds"] + refs))
+        project.setdefault("requirements", []).extend([
+            {"label": "校级学历要求", "degrees": [degree], "text": text,
+             "action": action, "sourceIds": ["cityu-rpg-entrance-20261201"]}
+            for degree, text, action in [
+                ("MPhil", "研究院列相关本科学位，通常须一等或二等荣誉或认可等同资格。院系可另设要求。",
+                 "按本人学历路径核对学系附加条件。"),
+                ("PhD", "研究院列校内 MPhil 转读、研究型高等学位、硕士学位或一等荣誉学士等申请路径，按对应学历证明。院系可另设要求。",
+                 "确认本人符合的博士学历路径，并核对学系附加条件。"),
+            ] if degree in project["degrees"]
+        ] + [
+            {"label": "校级英语最低要求", "text": "适用英语成绩要求时，校级列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5，或认可等同资格。成绩须在申请时仍有效，院系可提高门槛。",
+             "action": "按考试日期和目标院系复核英语门槛、成绩有效期及豁免。",
+             "sourceIds": ["cityu-rpg-entrance-20261201"]},
+            {"label": "2027/28 校级申请轮次", "text": "校级主轮截止列为 2026-12-01 香港时间 23:59。全年接受申请，主轮后只在有学额时考虑。该校级日期不代表院系余位。",
+             "action": "立即查看目标院系及申请系统当前状态。",
+             "sourceIds": ["cityu-rpg-steps-20261201"]},
+            {"label": "支持文件", "text": "网申步骤要求支持文件并提名学术推荐人、提交推荐报告。具体学历、成绩单、研究计划和语言证明以申请页面及目标院系清单为准。",
+             "action": "按目标院系清单整理材料并提前联系推荐人。",
+             "sourceIds": ["cityu-rpg-steps-20261201", "cityu-rpg-apply-fee-20261201"]},
+        ])
+        project.setdefault("finances", []).extend([
+            {"id": project["id"] + "-application-fee-reference-2026-27", "kind": "application_fee",
+             "label": "申请费参考（2026/27）", "text": "网申页列研究学位 2026/27 申请费为 HK$500；该学年金额不确认 2027/28 收费。",
+             "action": "提交前在网申系统确认本轮收费。", "sourceIds": ["cityu-rpg-apply-fee-20261201"],
+             "rates": [{"value": 500, "currency": "HKD", "unit": "application", "basis": "page_reference",
+                        "cycle": None, "condition": "2026/27 研究学位网申；2027/28 金额待核"}]},
+            {"id": project["id"] + "-tuition-reference-2026-27", "kind": "tuition",
+             "label": "学费参考（2026/27）", "text": "研究院学费表标为 2026/27，按学位、资助类别和修读模式分列。官网未在本次读取中确认 2027/28 金额。",
+             "action": "按入学学年、资助类别和修读模式向研究院确认学费。",
+             "sourceIds": ["cityu-rpg-fees-20261201"], "rates": []},
+        ])
+
     return catalog
 
 
@@ -4012,11 +4060,14 @@ def validate(catalog):
     assert len(sources) == len(catalog["sources"]) and len(sources) >= 34
     programmes = {p["id"]: p for p in catalog["programs"]}
     assert len(programmes) == len(catalog["programs"]), "Duplicate programme id in catalog"
-    shared_multi_program_entry_urls = {"https://pcc.hkust-gz.edu.cn/postgraduate/program-catalog"}
+    shared_multi_program_entry_urls = {
+        "https://pcc.hkust-gz.edu.cn/postgraduate/program-catalog",
+    }
     seen_entry_urls = {}
     for programme in catalog["programs"]:
         entry_url = programme.get("entryUrl")
-        if entry_url and entry_url not in shared_multi_program_entry_urls:
+        assert entry_url and entry_url.startswith("https://"), f"Missing official entry URL: {programme['id']}"
+        if entry_url not in shared_multi_program_entry_urls:
             key = (programme["universityId"], entry_url)
             assert key not in seen_entry_urls, f"Duplicate programme entryUrl {key}: {seen_entry_urls[key]} vs {programme['id']}"
             seen_entry_urls[key] = programme["id"]
@@ -4558,17 +4609,13 @@ def asset_versioned_html(html, assets):
 
 
 def startup_project_html(catalog):
-    sources = {source["id"]: source for source in catalog["sources"]}
     groups = []
     for school in catalog["universities"]:
         projects = []
         for project in catalog["programs"]:
             if project["universityId"] != school["id"]:
                 continue
-            url = project.get("entryUrl") or next(
-                sources[sid]["url"] for sid in project["sourceIds"]
-                if sources[sid]["url"].startswith("https://")
-            )
+            url = project["entryUrl"]
             assert url.startswith("https://")
             cycle = "入学轮次待核" if project.get("cycleVerified") is False else project["cycle"]
             projects.append(

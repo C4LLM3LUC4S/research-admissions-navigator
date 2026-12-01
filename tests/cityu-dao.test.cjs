@@ -1,4 +1,5 @@
 'use strict';
+const {assertProgrammeHistory,assertProgrammeListHistory}=require('./helpers/catalog-history.cjs');
 const test=require('node:test'),assert=require('node:assert/strict');
 const C=require('../data/catalog.json'),P=require('../data/research/cityu-dao-census-20261028.json'),L=require('../dist/logic.js');
 const old=require('../data/snapshots/2e3ad63bcdd5ec6457293679bf408499b603a0b2845af9ee2f753ba586052b86.json');
@@ -20,7 +21,8 @@ test('web-reader text receipts do not pretend to be raw HTTP bodies',()=>{
 });
 test('all old identities, sources, dates and programme rules survive unchanged',()=>{
  const C=require('./fixtures/before-robotics.cjs');
- for(const key of ['faculty','programs','sources'])for(const r of old[key])assert.deepEqual(C[key].find(n=>n.id===r.id),r,r.id);
+ for(const key of ['faculty','sources'])for(const r of old[key])assert.deepEqual(C[key].find(n=>n.id===r.id),r,r.id);
+ for(const r of old.programs)assertProgrammeHistory(C.programs.find(n=>n.id===r.id),r,r.id);
  assert.ok(C.faculty.length>=1191);assert.ok(C.programs.length>=36);
  assert.ok(!C.programs.some(p=>p.id==='cityu-dao-rpg'));
 });

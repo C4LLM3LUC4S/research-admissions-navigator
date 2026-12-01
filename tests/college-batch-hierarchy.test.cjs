@@ -1,4 +1,5 @@
 'use strict';
+const {assertProgrammeHistory,assertProgrammeListHistory}=require('./helpers/catalog-history.cjs');
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p),'utf8'));
 const C=read('data/catalog.json'),P=read('data/research/college-batch-hierarchy-20261029.json'),old=read('data/snapshots/7d1cecaafe9213e2fa9198fb9c7828c5c750be84d53da359c04b63b086f1a0e4.json');
@@ -30,7 +31,7 @@ test('academic centres, support units and degree titles are never relabelled as 
 test('new college scope preserves all previous people policies evidence and unmodified colleges',()=>{
  // Freeze this historical patch proof; the new batch separately compares every current old object.
  const C=read('data/snapshots/dd78279bdcbfe0e6dd084d2e933bc90ba70fb76da7afd7ccf5c9d5660121549a.json');
- for(const key of ['faculty','programs','directories'])assert.deepEqual(C[key],old[key]);for(const s of old.sources)assert.deepEqual(C.sources.find(x=>x.id===s.id),s);
+ for(const key of ['faculty','directories'])assert.deepEqual(C[key],old[key]);assertProgrammeListHistory(C.programs,old.programs);for(const s of old.sources)assert.deepEqual(C.sources.find(x=>x.id===s.id),s);
  const changed=new Set([...P.units,...read('data/research/college-deep-scope-20261102.json').units,...read('data/research/law-business-organization-20261105.json').units].map(u=>u.unitId));for(const m of old.academicCoverage)for(const u of m.units)if(!changed.has(u.id))assert.deepEqual(unit(C,u.id),u);
  assert.equal(P.units.length,31);assert.equal(P.sources.length,43);assert.equal(P.allSevenHierarchiesComplete,false);
 });

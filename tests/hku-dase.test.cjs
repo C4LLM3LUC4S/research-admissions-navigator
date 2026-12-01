@@ -1,4 +1,5 @@
 'use strict';
+const {assertProgrammeHistory,assertProgrammeListHistory}=require('./helpers/catalog-history.cjs');
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p),'utf8'));
 const C=read('data/catalog.json'),P=read('data/research/hku-dase-census-20261028.json'),L=require('../dist/logic.js');
@@ -8,7 +9,7 @@ const profile=q=>({...L.defaultProfile(C),degree:'PhD',universityIds:['hku'],res
 test('DASE preserves the prior959 records, one existing ID and the limits of both staff lists',()=>{
  const C=require('./fixtures/before-robotics.cjs');
  for(const f of old.faculty)assert.deepEqual(C.faculty.find(x=>x.id===f.id),f);
- for(const p of old.programs)assert.deepEqual(C.programs.find(x=>x.id===p.id),p);
+ for(const p of old.programs)assertProgrammeHistory(C.programs.find(x=>x.id===p.id),p);
  assert.equal(P.faculty.length,21);assert.equal(P.staffEntries[0].profileLeads.length,22);
  assert.equal(P.staffEntries[0].profileLeads.find(x=>x.name==='N. Xi').facultyId,'wide-hku-ning-xi');
  assert.equal(C.faculty.filter(x=>x.profileUrl==='https://www.dase.hku.hk/people/n-xi').length,1);

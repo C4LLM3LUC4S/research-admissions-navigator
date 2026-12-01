@@ -1,4 +1,5 @@
 'use strict';
+const {assertProgrammeHistory,assertProgrammeListHistory}=require('./helpers/catalog-history.cjs');
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p),'utf8'));
 const C=read('data/catalog.json'),P=read('data/research/hku-physics-census-20261107.json');
@@ -14,7 +15,8 @@ test('physics retains the entire original named list and prior census rather tha
  const projection=e=>[e.name,e.directoryPosition,e.profileUrl,e.providedLinks];
  assert.deepEqual(D.census.entries.map(projection),before.census.entries.map(projection));
  assert.equal(D.coverageComplete,false);
- for(const k of ['faculty','sources','programs'])for(const row of old[k])assert.deepEqual(C[k].find(x=>x.id===row.id),row);
+ for(const k of ['faculty','sources'])for(const row of old[k])assert.deepEqual(C[k].find(x=>x.id===row.id),row);
+ for(const row of old.programs)assertProgrammeHistory(C.programs.find(x=>x.id===row.id),row);
  for(const d of old.directories.filter(d=>d.id!==D.id))assert.deepEqual(C.directories.find(x=>x.id===d.id),d);
  for(const m of old.academicCoverage)for(const u of m.units)assert.deepEqual(C.academicCoverage.find(x=>x.universityId===m.universityId).units.find(x=>x.id===u.id).children,u.children);
 });
@@ -49,7 +51,7 @@ test('each profile has its own read receipt and unsuccessful or non-personal sup
 test('the departmental 2026/27 programme remains dated navigation and does not fabricate a current admission route',()=>{
  const source=P.sources.find(s=>s.id==='hku-physics-rpg-scope-20261107');
  assert.match(source.scope,/2026\/27/);assert.match(P.reviewedNavigation[0].label,/2026\/27/);
- assert.deepEqual(require('./fixtures/before-robotics.cjs').programs,old.programs);
+ assertProgrammeListHistory(require('./fixtures/before-robotics.cjs').programs,old.programs);
  assert.equal(P.counts.allSevenComplete,false);
  const science=C.academicCoverage.find(m=>m.universityId==='hku').units.find(u=>u.id==='hku-9');
  assert.ok(science.reviewedNavigation.some(n=>n.sourceId===source.id));

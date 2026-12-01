@@ -1,4 +1,5 @@
 'use strict';
+const {assertProgrammeHistory,assertProgrammeListHistory}=require('./helpers/catalog-history.cjs');
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p),'utf8'));
 const C=read('data/catalog.json'),P=read('data/research/hku-mechanical-census-20261029.json'),L=require('../dist/logic.js');
@@ -8,7 +9,7 @@ const person=i=>P.faculty.find(f=>f.id==='hku-mechanical-'+String(i).padStart(2,
 
 test('mechanical extends exact old records and binds current counts to the actual catalogue',()=>{
  const baseline=require('./fixtures/before-robotics.cjs');
- for(const key of ['faculty','programs','sources'])for(const row of old[key])assert.deepEqual(baseline[key].find(x=>x.id===row.id),row);
+ for(const key of ['faculty','sources'])for(const row of old[key])assert.deepEqual(baseline[key].find(x=>x.id===row.id),row);for(const row of old.programs)assertProgrammeHistory(baseline.programs.find(x=>x.id===row.id),row);
  assert.equal(P.faculty.length,55);assert.equal(P.sources.length,95);assert.equal(P.existingIdentityEvidence[0].id,'wide-hku-peng-lu');
  assert.ok(!P.faculty.some(f=>f.id==='wide-hku-peng-lu'));assert.ok(C.faculty.length>=old.faculty.length+55);
  const status=read('STATUS.json'),quality=read('data/coverage.json').counts;

@@ -98,6 +98,29 @@ class SourceDateChecks(unittest.TestCase):
         self.assertTrue(all(s['checkedAt'] == '2026-10-26' for s in rgc))
         self.assertEqual(self.catalog['checkedDate'], builder.CHECKED)
 
+    def test_all_programme_cards_have_an_explicit_source_backed_entry_url(self):
+        entry_sources = builder.load('programme-entry-sources-20261201.json')
+        sources = {source['id']: source['url'] for source in self.catalog['sources']}
+        self.assertTrue(all(p.get('entryUrl') for p in self.catalog['programs']))
+        for project in self.catalog['programs']:
+            if project['id'] in entry_sources:
+                source_id = entry_sources[project['id']]
+                self.assertIn(source_id, project['sourceIds'])
+                self.assertEqual(project['entryUrl'], sources[source_id])
+
+    def test_cityu_requirements_keep_university_scope_and_202627_fee_year(self):
+        entrance = next(s for s in self.catalog['sources'] if s['id'] == 'cityu-rpg-entrance-20261201')
+        steps = next(s for s in self.catalog['sources'] if s['id'] == 'cityu-rpg-steps-20261201')
+        fee = next(s for s in self.catalog['sources'] if s['id'] == 'cityu-rpg-apply-fee-20261201')
+        self.assertEqual(entrance['checkedAt'], '2026-12-01')
+        self.assertIn('discipline-specific thresholds', entrance['knownIssues'][0])
+        self.assertIn('2027/28', steps['scope'])
+        self.assertIn('2026-27', fee['claims'][0])
+        cityu_phd = next(p for p in self.catalog['programs'] if p['id'] == 'cityu-ds-phd-2027')
+        entry_requirement = next(r for r in cityu_phd['requirements'] if r['label'] == '校级学历要求')
+        self.assertEqual(entry_requirement['degrees'], ['PhD'])
+        self.assertTrue(any(f['label'] == '申请费参考（2026/27）' for f in cityu_phd['finances']))
+
     def test_web_reader_receipt_cannot_be_relabeled_as_raw_http(self):
         row = next(s for s in self.catalog['sources'] if s['id'].startswith('cityu-dao-profile-'))
         row['bodySha256'] = row['readReceiptSha256']

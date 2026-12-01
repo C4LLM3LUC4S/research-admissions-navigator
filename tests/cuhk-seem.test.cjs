@@ -1,4 +1,5 @@
 'use strict';
+const {assertProgrammeHistory,assertProgrammeListHistory}=require('./helpers/catalog-history.cjs');
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p),'utf8'));
 const C=read('data/catalog.json'),P=read('data/research/cuhk-seem-census-20261028.json'),L=require('../dist/logic.js');
@@ -8,7 +9,7 @@ const profile=(q,degree='PhD')=>({...L.defaultProfile(C),degree,universityIds:['
 test('SEEM keeps980 prior records, cross-department IDs and the person without a research statement',()=>{
  const C=require('./fixtures/before-robotics.cjs');
  for(const f of old.faculty)assert.deepEqual(C.faculty.find(x=>x.id===f.id),f);
- for(const p of old.programs)assert.deepEqual(C.programs.find(x=>x.id===p.id),p);
+ for(const p of old.programs)assertProgrammeHistory(C.programs.find(x=>x.id===p.id),p);
  assert.equal(P.faculty.length,33);assert.deepEqual(P.staffEntries.map(x=>x.profileLeads.length),[24,1,11]);
  const all=P.staffEntries.flatMap(x=>x.profileLeads);
  assert.equal(all.find(x=>x.name.includes('CHENG, Hong')).facultyId,'cuhk-cse-census-004');
