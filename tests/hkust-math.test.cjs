@@ -42,7 +42,10 @@ test('specific STEM queries preserve a next action and an existing saved identit
 });
 
 test('new research inventory does not convert old departmental English or funding wording into new admissions promises',()=>{
- assert.deepEqual(C.programs.find(x=>x.id==='hkust-math-rpg'),old.programs.find(x=>x.id==='hkust-math-rpg'));
+ const {entryUrl, ...admissions}=C.programs.find(x=>x.id==='hkust-math-rpg');
+ const previous=old.programs.find(x=>x.id==='hkust-math-rpg');
+ assert.equal(entryUrl,old.sources.find(source=>source.id==='hkust-math-2027').url);
+ assert.deepEqual(admissions,previous);
  assert.deepEqual(P.programmeUpdates,[]);assert.ok(!P.faculty.some(x=>x.availability.state!=='unknown'));
  assert.ok(P.faculty.every(x=>!x.researchKeywords.some(k=>k.includes('document.title'))));
 });

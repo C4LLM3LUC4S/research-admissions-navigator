@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedDate": "2026-11-30",
+  "checkedDate": "2026-12-01",
   "cycle": "2027/28",
   "universities": [
     {
@@ -41,7 +41,7 @@
       "short": "港城大",
       "en": "City University of Hong Kong",
       "region": "香港",
-      "entryUrl": "https://www.cs.cityu.edu.hk/en/academic-programmes/master-philosophy-doctor-philosophy/admissions"
+      "entryUrl": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/introduction"
     },
     {
       "id": "cuhksz",
@@ -189,7 +189,8 @@
             }
           ]
         }
-      ]
+      ],
+      "entryUrl": "https://www.cds.hku.hk/prospective-students/postgraduate/"
     },
     {
       "id": "hku-cds-early-2027",
@@ -231,7 +232,8 @@
         "HKU-EARLY-2027",
         "HKU-EARLY-CONTACT-FAQ"
       ],
-      "evidenceNote": "原文写2027入学，本目录与2027/28秋季对齐；明确截止日已过，遗留横幅不代表仍可申请。"
+      "evidenceNote": "原文写2027入学，本目录与2027/28秋季对齐；明确截止日已过，遗留横幅不代表仍可申请。",
+      "entryUrl": "https://i.cs.hku.hk/~gradappl/index.html"
     },
     {
       "id": "cuhk-cse-rpg",
@@ -462,7 +464,8 @@
             }
           ]
         }
-      ]
+      ],
+      "entryUrl": "https://www.gs.cuhk.edu.hk/programmes/engineering/mphil-phd-computer-science-and-engineering"
     },
     {
       "id": "hkust-hk-cse-rpg",
@@ -614,7 +617,8 @@
             }
           ]
         }
-      ]
+      ],
+      "entryUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-cse"
     },
     {
       "id": "hkust-hk-ece-rpg",
@@ -766,7 +770,8 @@
             }
           ]
         }
-      ]
+      ],
+      "entryUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-ece"
     },
     {
       "id": "hkust-gz-rbm",
@@ -952,7 +957,8 @@
             }
           ]
         }
-      ]
+      ],
+      "entryUrl": "https://cft.hkust-gz.edu.cn/RBM%20Program/Admission/"
     },
     {
       "id": "hkust-gz-phd-entry",
@@ -1138,7 +1144,8 @@
             }
           ]
         }
-      ]
+      ],
+      "entryUrl": "https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application/admission-timeline"
     },
     {
       "id": "polyu-computing-rpg",
@@ -1327,7 +1334,8 @@
             }
           ]
         }
-      ]
+      ],
+      "entryUrl": "https://www.polyu.edu.hk/study/pg/rpg/2027/comp"
     },
     {
       "id": "cityu-cs-rpg",
@@ -1369,7 +1377,11 @@
       ],
       "sourceIds": [
         "cityu-cs",
-        "cityu-steps"
+        "cityu-steps",
+        "cityu-rpg-steps-20261201",
+        "cityu-rpg-entrance-20261201",
+        "cityu-rpg-apply-fee-20261201",
+        "cityu-rpg-fees-20261201"
       ],
       "evidenceNote": "中央主域曾403；用可读官方步骤与院系页核对，院系独立日程仍需确认。",
       "requirements": [
@@ -1402,6 +1414,87 @@
           "sourceIds": [
             "cityu-cs"
           ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "研究院列相关本科学位，通常须一等或二等荣誉或认可等同资格。院系可另设要求。",
+          "action": "按本人学历路径核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "研究院列校内 MPhil 转读、研究型高等学位、硕士学位或一等荣誉学士等申请路径，按对应学历证明。院系可另设要求。",
+          "action": "确认本人符合的博士学历路径，并核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级英语最低要求",
+          "text": "适用英语成绩要求时，校级列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5，或认可等同资格。成绩须在申请时仍有效，院系可提高门槛。",
+          "action": "按考试日期和目标院系复核英语门槛、成绩有效期及豁免。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "2027/28 校级申请轮次",
+          "text": "校级主轮截止列为 2026-12-01 香港时间 23:59。全年接受申请，主轮后只在有学额时考虑。该校级日期不代表院系余位。",
+          "action": "立即查看目标院系及申请系统当前状态。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        },
+        {
+          "label": "支持文件",
+          "text": "网申步骤要求支持文件并提名学术推荐人、提交推荐报告。具体学历、成绩单、研究计划和语言证明以申请页面及目标院系清单为准。",
+          "action": "按目标院系清单整理材料并提前联系推荐人。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201",
+            "cityu-rpg-apply-fee-20261201"
+          ]
+        }
+      ],
+      "entryUrl": "https://www.cs.cityu.edu.hk/en/academic-programmes/master-philosophy-doctor-philosophy/admissions",
+      "finances": [
+        {
+          "id": "cityu-cs-rpg-application-fee-reference-2026-27",
+          "kind": "application_fee",
+          "label": "申请费参考（2026/27）",
+          "text": "网申页列研究学位 2026/27 申请费为 HK$500；该学年金额不确认 2027/28 收费。",
+          "action": "提交前在网申系统确认本轮收费。",
+          "sourceIds": [
+            "cityu-rpg-apply-fee-20261201"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "page_reference",
+              "cycle": null,
+              "condition": "2026/27 研究学位网申；2027/28 金额待核"
+            }
+          ]
+        },
+        {
+          "id": "cityu-cs-rpg-tuition-reference-2026-27",
+          "kind": "tuition",
+          "label": "学费参考（2026/27）",
+          "text": "研究院学费表标为 2026/27，按学位、资助类别和修读模式分列。官网未在本次读取中确认 2027/28 金额。",
+          "action": "按入学学年、资助类别和修读模式向研究院确认学费。",
+          "sourceIds": [
+            "cityu-rpg-fees-20261201"
+          ],
+          "rates": []
         }
       ]
     },
@@ -1447,7 +1540,11 @@
         "cityu-steps",
         "cityu-ee-rpg-admissions-20261029",
         "cityu-ee-rpg-application-20261029",
-        "cityu-ee-application-checklist-20261128"
+        "cityu-ee-application-checklist-20261128",
+        "cityu-rpg-steps-20261201",
+        "cityu-rpg-entrance-20261201",
+        "cityu-rpg-apply-fee-20261201",
+        "cityu-rpg-fees-20261201"
       ],
       "evidenceNote": "中央主域曾403；用可读官方步骤与院系页核对，院系独立日程仍需确认。",
       "requirements": [
@@ -1494,6 +1591,76 @@
           "degrees": [
             "PhD"
           ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "研究院列校内 MPhil 转读、研究型高等学位、硕士学位或一等荣誉学士等申请路径，按对应学历证明。院系可另设要求。",
+          "action": "确认本人符合的博士学历路径，并核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级英语最低要求",
+          "text": "适用英语成绩要求时，校级列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5，或认可等同资格。成绩须在申请时仍有效，院系可提高门槛。",
+          "action": "按考试日期和目标院系复核英语门槛、成绩有效期及豁免。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "2027/28 校级申请轮次",
+          "text": "校级主轮截止列为 2026-12-01 香港时间 23:59。全年接受申请，主轮后只在有学额时考虑。该校级日期不代表院系余位。",
+          "action": "立即查看目标院系及申请系统当前状态。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        },
+        {
+          "label": "支持文件",
+          "text": "网申步骤要求支持文件并提名学术推荐人、提交推荐报告。具体学历、成绩单、研究计划和语言证明以申请页面及目标院系清单为准。",
+          "action": "按目标院系清单整理材料并提前联系推荐人。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201",
+            "cityu-rpg-apply-fee-20261201"
+          ]
+        }
+      ],
+      "entryUrl": "https://www.ee.cityu.edu.hk/current_students/research_degree/application",
+      "finances": [
+        {
+          "id": "cityu-ee-phd-route-application-fee-reference-2026-27",
+          "kind": "application_fee",
+          "label": "申请费参考（2026/27）",
+          "text": "网申页列研究学位 2026/27 申请费为 HK$500；该学年金额不确认 2027/28 收费。",
+          "action": "提交前在网申系统确认本轮收费。",
+          "sourceIds": [
+            "cityu-rpg-apply-fee-20261201"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "page_reference",
+              "cycle": null,
+              "condition": "2026/27 研究学位网申；2027/28 金额待核"
+            }
+          ]
+        },
+        {
+          "id": "cityu-ee-phd-route-tuition-reference-2026-27",
+          "kind": "tuition",
+          "label": "学费参考（2026/27）",
+          "text": "研究院学费表标为 2026/27，按学位、资助类别和修读模式分列。官网未在本次读取中确认 2027/28 金额。",
+          "action": "按入学学年、资助类别和修读模式向研究院确认学费。",
+          "sourceIds": [
+            "cityu-rpg-fees-20261201"
+          ],
+          "rates": []
         }
       ]
     },
@@ -1619,7 +1786,8 @@
             }
           ]
         }
-      ]
+      ],
+      "entryUrl": "https://sse-mphil-phd.cuhk.edu.cn/en/program/CIE"
     },
     {
       "id": "cuhksz-ai-rpg",
@@ -1767,7 +1935,8 @@
           "url": "https://sai.cuhk.edu.cn/en/node/35",
           "rates": []
         }
-      ]
+      ],
+      "entryUrl": "https://sai.cuhk.edu.cn/en/node/35"
     },
     {
       "id": "hkust-math-rpg",
@@ -1881,7 +2050,8 @@
             }
           ]
         }
-      ]
+      ],
+      "entryUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-math"
     },
     {
       "id": "hkust-fina-rpg",
@@ -1989,7 +2159,8 @@
             }
           ]
         }
-      ]
+      ],
+      "entryUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-fina"
     },
     {
       "id": "hkust-is-rpg",
@@ -2097,7 +2268,8 @@
             }
           ]
         }
-      ]
+      ],
+      "entryUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-is"
     },
     {
       "id": "cuhk-statistics-rpg",
@@ -2221,7 +2393,8 @@
             }
           ]
         }
-      ]
+      ],
+      "entryUrl": "https://www.sta.cuhk.edu.hk/programmes/m-phil-ph-d-in-statistics/"
     },
     {
       "id": "hkustgz-function-amat-phd",
@@ -2317,7 +2490,8 @@
           ]
         }
       ],
-      "evidenceNote": "先分清学位名称与申请渠道：这张卡是PhD。目录中MPhil链接指向红鸟统一申请，不把博士截止日套给MPhil；红鸟按自己的日期申请，入学后再探索学域。招生名额、导师接收和博士评审权重仍未知。"
+      "evidenceNote": "先分清学位名称与申请渠道：这张卡是PhD。目录中MPhil链接指向红鸟统一申请，不把博士截止日套给MPhil；红鸟按自己的日期申请，入学后再探索学域。招生名额、导师接收和博士评审权重仍未知。",
+      "entryUrl": "https://pcc.hkust-gz.edu.cn/postgraduate/program-catalog"
     },
     {
       "id": "hkustgz-function-eoas-phd",
@@ -2413,7 +2587,8 @@
           ]
         }
       ],
-      "evidenceNote": "先分清学位名称与申请渠道：这张卡是PhD。目录中MPhil链接指向红鸟统一申请，不把博士截止日套给MPhil；红鸟按自己的日期申请，入学后再探索学域。招生名额、导师接收和博士评审权重仍未知。"
+      "evidenceNote": "先分清学位名称与申请渠道：这张卡是PhD。目录中MPhil链接指向红鸟统一申请，不把博士截止日套给MPhil；红鸟按自己的日期申请，入学后再探索学域。招生名额、导师接收和博士评审权重仍未知。",
+      "entryUrl": "https://pcc.hkust-gz.edu.cn/postgraduate/program-catalog"
     },
     {
       "id": "hkustgz-function-mics-phd",
@@ -2509,7 +2684,8 @@
           ]
         }
       ],
-      "evidenceNote": "先分清学位名称与申请渠道：这张卡是PhD。目录中MPhil链接指向红鸟统一申请，不把博士截止日套给MPhil；红鸟按自己的日期申请，入学后再探索学域。招生名额、导师接收和博士评审权重仍未知。"
+      "evidenceNote": "先分清学位名称与申请渠道：这张卡是PhD。目录中MPhil链接指向红鸟统一申请，不把博士截止日套给MPhil；红鸟按自己的日期申请，入学后再探索学域。招生名额、导师接收和博士评审权重仍未知。",
+      "entryUrl": "https://pcc.hkust-gz.edu.cn/postgraduate/program-catalog"
     },
     {
       "id": "hkustgz-function-see-phd",
@@ -2605,7 +2781,8 @@
           ]
         }
       ],
-      "evidenceNote": "先分清学位名称与申请渠道：这张卡是PhD。目录中MPhil链接指向红鸟统一申请，不把博士截止日套给MPhil；红鸟按自己的日期申请，入学后再探索学域。招生名额、导师接收和博士评审权重仍未知。"
+      "evidenceNote": "先分清学位名称与申请渠道：这张卡是PhD。目录中MPhil链接指向红鸟统一申请，不把博士截止日套给MPhil；红鸟按自己的日期申请，入学后再探索学域。招生名额、导师接收和博士评审权重仍未知。",
+      "entryUrl": "https://pcc.hkust-gz.edu.cn/postgraduate/program-catalog"
     },
     {
       "id": "hku-saas-rpg",
@@ -3305,7 +3482,8 @@
         "hkust-cbe-cbme-overview-20261027",
         "hkust-cbe-pg-overview-20261027"
       ],
-      "evidenceNote": "普通截止只有日期，HKPFS另有时刻且仅PhD；RGC初申请在全局奖学金卡片另看。"
+      "evidenceNote": "普通截止只有日期，HKPFS另有时刻且仅PhD；RGC初申请在全局奖学金卡片另看。",
+      "entryUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-cbme"
     },
     {
       "id": "hkust-bien-rpg",
@@ -3470,7 +3648,8 @@
         "hkust-cbe-bien-overview-20261027",
         "hkust-cbe-pg-overview-20261027"
       ],
-      "evidenceNote": "普通截止只有日期，HKPFS另有时刻且仅PhD；RGC初申请在全局奖学金卡片另看。"
+      "evidenceNote": "普通截止只有日期，HKPFS另有时刻且仅PhD；RGC初申请在全局奖学金卡片另看。",
+      "entryUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-bien"
     },
     {
       "id": "cuhksz-sme-finance-phd",
@@ -3660,7 +3839,8 @@
       "sourceIds": [
         "cuhksz-sme-finance-phd-2027"
       ],
-      "evidenceNote": "要求依据该项目招生页整理。"
+      "evidenceNote": "要求依据该项目招生页整理。",
+      "entryUrl": "https://sme.cuhk.edu.cn/page/1958"
     },
     {
       "id": "cuhksz-sme-economics-phd",
@@ -3850,7 +4030,8 @@
       "sourceIds": [
         "cuhksz-sme-economics-phd-2027"
       ],
-      "evidenceNote": "要求依据该项目招生页整理。"
+      "evidenceNote": "要求依据该项目招生页整理。",
+      "entryUrl": "https://sme.cuhk.edu.cn/page/1957"
     },
     {
       "id": "cuhksz-sme-accounting-phd",
@@ -4040,7 +4221,8 @@
       "sourceIds": [
         "cuhksz-sme-accounting-phd-2027"
       ],
-      "evidenceNote": "要求依据该项目招生页整理。"
+      "evidenceNote": "要求依据该项目招生页整理。",
+      "entryUrl": "https://sme.cuhk.edu.cn/page/1959"
     },
     {
       "id": "cuhksz-sme-marketing-phd",
@@ -4230,7 +4412,8 @@
       "sourceIds": [
         "cuhksz-sme-marketing-phd-2027"
       ],
-      "evidenceNote": "要求依据该项目招生页整理。"
+      "evidenceNote": "要求依据该项目招生页整理。",
+      "entryUrl": "https://sme.cuhk.edu.cn/page/2098"
     },
     {
       "id": "cuhksz-sme-management-phd",
@@ -4420,7 +4603,8 @@
       "sourceIds": [
         "cuhksz-sme-management-phd-2027"
       ],
-      "evidenceNote": "要求依据该项目招生页整理。"
+      "evidenceNote": "要求依据该项目招生页整理。",
+      "entryUrl": "https://sme.cuhk.edu.cn/page/3255"
     },
     {
       "id": "cuhksz-sme-imba-phd",
@@ -4773,7 +4957,8 @@
             "hku-dase-rpg-overview-20261028"
           ]
         }
-      ]
+      ],
+      "entryUrl": "https://www.dase.hku.hk/teaching-and-learning/prospective-students/mphil-phd"
     },
     {
       "id": "cuhk-seem-rpg",
@@ -4981,7 +5166,8 @@
           ],
           "action": "按适用年度与正式通知核对，费用和助学金分开预算。"
         }
-      ]
+      ],
+      "entryUrl": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/"
     },
     {
       "id": "hkust-physics-rpg",
@@ -5688,7 +5874,8 @@
         "chemistry-programme-mphil-20261028",
         "chemistry-programme-phd-20261028"
       ],
-      "evidenceNote": "HKPFS只适用于PhD：RGC初申请12月1日中午与大学23:59分开；普通日期不补午夜。培养导师安排不等于导师接收制度。"
+      "evidenceNote": "HKPFS只适用于PhD：RGC初申请12月1日中午与大学23:59分开；普通日期不补午夜。培养导师安排不等于导师接收制度。",
+      "entryUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-chem"
     },
     {
       "id": "hku-mechanical-rpg",
@@ -5847,7 +6034,8 @@
             }
           ]
         }
-      ]
+      ],
+      "entryUrl": "https://mech.hku.hk/research-postgraduate/"
     },
     {
       "id": "cityu-ee-mphil-route",
@@ -5878,7 +6066,11 @@
         "cityu-ee-rpg-admissions-20261029",
         "cityu-ee-rpg-aims-20261029",
         "cityu-ee-rpg-application-20261029",
-        "cityu-ee-application-checklist-20261128"
+        "cityu-ee-application-checklist-20261128",
+        "cityu-rpg-steps-20261201",
+        "cityu-rpg-entrance-20261201",
+        "cityu-rpg-apply-fee-20261201",
+        "cityu-rpg-fees-20261201"
       ],
       "requirements": [
         {
@@ -5921,9 +6113,78 @@
           "sourceIds": [
             "cityu-ee-application-checklist-20261128"
           ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "研究院列相关本科学位，通常须一等或二等荣誉或认可等同资格。院系可另设要求。",
+          "action": "按本人学历路径核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级英语最低要求",
+          "text": "适用英语成绩要求时，校级列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5，或认可等同资格。成绩须在申请时仍有效，院系可提高门槛。",
+          "action": "按考试日期和目标院系复核英语门槛、成绩有效期及豁免。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "2027/28 校级申请轮次",
+          "text": "校级主轮截止列为 2026-12-01 香港时间 23:59。全年接受申请，主轮后只在有学额时考虑。该校级日期不代表院系余位。",
+          "action": "立即查看目标院系及申请系统当前状态。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        },
+        {
+          "label": "支持文件",
+          "text": "网申步骤要求支持文件并提名学术推荐人、提交推荐报告。具体学历、成绩单、研究计划和语言证明以申请页面及目标院系清单为准。",
+          "action": "按目标院系清单整理材料并提前联系推荐人。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201",
+            "cityu-rpg-apply-fee-20261201"
+          ]
         }
       ],
-      "evidenceNote": "已核实系方参考资格及其提供的材料清单。当期 MPhil 截止、完整材料、费用和资助待核。"
+      "evidenceNote": "已核实系方参考资格及其提供的材料清单。当期 MPhil 截止、完整材料、费用和资助待核。",
+      "finances": [
+        {
+          "id": "cityu-ee-mphil-route-application-fee-reference-2026-27",
+          "kind": "application_fee",
+          "label": "申请费参考（2026/27）",
+          "text": "网申页列研究学位 2026/27 申请费为 HK$500；该学年金额不确认 2027/28 收费。",
+          "action": "提交前在网申系统确认本轮收费。",
+          "sourceIds": [
+            "cityu-rpg-apply-fee-20261201"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "page_reference",
+              "cycle": null,
+              "condition": "2026/27 研究学位网申；2027/28 金额待核"
+            }
+          ]
+        },
+        {
+          "id": "cityu-ee-mphil-route-tuition-reference-2026-27",
+          "kind": "tuition",
+          "label": "学费参考（2026/27）",
+          "text": "研究院学费表标为 2026/27，按学位、资助类别和修读模式分列。官网未在本次读取中确认 2027/28 金额。",
+          "action": "按入学学年、资助类别和修读模式向研究院确认学费。",
+          "sourceIds": [
+            "cityu-rpg-fees-20261201"
+          ],
+          "rates": []
+        }
+      ]
     },
     {
       "id": "polyu-cee-rpg-route",
@@ -12769,7 +13030,11 @@
       ],
       "sourceIds": [
         "cityu-ds-phd-2027-catalogue",
-        "cityu-steps"
+        "cityu-steps",
+        "cityu-rpg-steps-20261201",
+        "cityu-rpg-entrance-20261201",
+        "cityu-rpg-apply-fee-20261201",
+        "cityu-rpg-fees-20261201"
       ],
       "evidenceNote": "校级主轮后视余位受理。学系网站列有HKPFS说明，费用表仍标2026/27。",
       "entryUrl": "https://www.ds.cityu.edu.hk/programmes/postgraduate-programmes/phd-programme-data-science",
@@ -12797,6 +13062,42 @@
           "sourceIds": [
             "cityu-ds-phd-2027-catalogue"
           ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "研究院列校内 MPhil 转读、研究型高等学位、硕士学位或一等荣誉学士等申请路径，按对应学历证明。院系可另设要求。",
+          "action": "确认本人符合的博士学历路径，并核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级英语最低要求",
+          "text": "适用英语成绩要求时，校级列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5，或认可等同资格。成绩须在申请时仍有效，院系可提高门槛。",
+          "action": "按考试日期和目标院系复核英语门槛、成绩有效期及豁免。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "2027/28 校级申请轮次",
+          "text": "校级主轮截止列为 2026-12-01 香港时间 23:59。全年接受申请，主轮后只在有学额时考虑。该校级日期不代表院系余位。",
+          "action": "立即查看目标院系及申请系统当前状态。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        },
+        {
+          "label": "支持文件",
+          "text": "网申步骤要求支持文件并提名学术推荐人、提交推荐报告。具体学历、成绩单、研究计划和语言证明以申请页面及目标院系清单为准。",
+          "action": "按目标院系清单整理材料并提前联系推荐人。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201",
+            "cityu-rpg-apply-fee-20261201"
+          ]
         }
       ],
       "finances": [
@@ -12819,6 +13120,37 @@
               "condition": "HKPFS获奖者"
             }
           ]
+        },
+        {
+          "id": "cityu-ds-phd-2027-application-fee-reference-2026-27",
+          "kind": "application_fee",
+          "label": "申请费参考（2026/27）",
+          "text": "网申页列研究学位 2026/27 申请费为 HK$500；该学年金额不确认 2027/28 收费。",
+          "action": "提交前在网申系统确认本轮收费。",
+          "sourceIds": [
+            "cityu-rpg-apply-fee-20261201"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "page_reference",
+              "cycle": null,
+              "condition": "2026/27 研究学位网申；2027/28 金额待核"
+            }
+          ]
+        },
+        {
+          "id": "cityu-ds-phd-2027-tuition-reference-2026-27",
+          "kind": "tuition",
+          "label": "学费参考（2026/27）",
+          "text": "研究院学费表标为 2026/27，按学位、资助类别和修读模式分列。官网未在本次读取中确认 2027/28 金额。",
+          "action": "按入学学年、资助类别和修读模式向研究院确认学费。",
+          "sourceIds": [
+            "cityu-rpg-fees-20261201"
+          ],
+          "rates": []
         }
       ]
     },
@@ -161593,6 +161925,123 @@
       ],
       "knownIssues": [
         "不能从香港同名大学向深圳或广州继承资助资格。"
+      ]
+    },
+    {
+      "id": "cityu-rpg-introduction-20261201",
+      "url": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/introduction",
+      "title": "CityUHK Research Degree Programmes : Introduction",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "Research MPhil/PhD programme structure, university-wide overview and route into official research areas. Read in Edge.",
+      "claims": [
+        "CityUHK lists MPhil and PhD as research degrees. Its overview describes coursework and independent research culminating in a thesis.",
+        "MPhil students must complete 7 credit units; PhD students must complete 14 credit units, including the stated research methodology and ethics requirements, plus SG8001 and research integrity training. Units may set higher requirements."
+      ],
+      "knownIssues": [
+        "This overview is not a complete university organization chart, programme-specific teacher inventory, supervisor-eligibility list or current recruitment list."
+      ],
+      "retrievalMethods": [
+        "Microsoft Edge accessibility tree"
+      ]
+    },
+    {
+      "id": "cityu-rpg-research-areas-20261201",
+      "url": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/research-areas",
+      "title": "CityUHK Research Degree Programmes : Research Areas",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "Research areas and subunit names directly listed on the official research degree page. Does not establish complete university-wide organizational coverage or faculty headcount.",
+      "claims": [
+        "The page directly lists 11 academic colleges, schools or units, including CityUHK Academy of Innovation.",
+        "The College of Engineering text says it has six academic units but names five departments. The mismatch is retained without inferring a sixth department.",
+        "The Academy of Innovation describes a PhD by Innovation option within regular PhD application routes and says academic processes are supported by the Chief Supervisor's home department."
+      ],
+      "knownIssues": [
+        "This research areas page is not presented as the central university organization chart. A listed department or research area is not evidence of an available supervisor or place."
+      ],
+      "retrievalMethods": [
+        "Microsoft Edge accessibility tree",
+        "Page links observed in Edge"
+      ]
+    },
+    {
+      "id": "cityu-rpg-entrance-20261201",
+      "url": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/entrance-requirements",
+      "title": "CityUHK Research Degree Programmes : Entrance Requirements",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "University-wide minimum MPhil/PhD academic eligibility and English proficiency. Individual colleges and schools may set higher or additional requirements.",
+      "claims": [
+        "MPhil normally requires a relevant bachelor's degree with first or second class honours, or an equivalent qualification.",
+        "PhD lists alternative routes: current CityUHK MPhil seeking transfer, a recognized higher degree by research, a recognized master's degree, or a first-class honours bachelor's degree.",
+        "Where the prior qualification was obtained at an institution with a non-English medium of instruction, the university-wide minima include IELTS overall 6.5, TOEFL iBT 79 before 21 January 2026 or 4.5 from that date, or an equivalent qualification. Tests must remain valid at application and individual colleges and schools may set higher requirements."
+      ],
+      "knownIssues": [
+        "The TOEFL scale changes by test date. The general IELTS/TOEFL figures are not a substitute for discipline-specific thresholds or exemptions."
+      ],
+      "retrievalMethods": [
+        "Microsoft Edge accessibility tree",
+        "Firecrawl live scrape, HTTP 200"
+      ]
+    },
+    {
+      "id": "cityu-rpg-steps-20261201",
+      "url": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/steps-and-procedures",
+      "title": "CityUHK Research Degree Programmes : Steps and Procedures",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "University-wide 2027/28 application period and main-round deadline. Post-deadline processing depends on remaining places.",
+      "claims": [
+        "For 2027/28, the listed main-round deadline is 1 December 2026 at 11:59 p.m. Hong Kong time (GMT+8). The opening column describes year-round acceptance and gives no opening date.",
+        "Applications are accepted throughout the year. Applications received after the listed deadline may be considered subject to the availability of student places. The page lists results announcement in March 2027.",
+        "The online application steps include supporting documents, an academic referee report, fee payment and submission before the applicable deadline."
+      ],
+      "knownIssues": [
+        "The main-round date is a same-day deadline. Post-deadline review is conditional on places and is not evidence that a programme is still accepting applications or that a place is available."
+      ],
+      "retrievalMethods": [
+        "Microsoft Edge accessibility tree",
+        "Firecrawl live scrape, HTTP 200"
+      ]
+    },
+    {
+      "id": "cityu-rpg-fees-20261201",
+      "url": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/scholarships-financial-aid-and-fees",
+      "title": "CityUHK Research Degree Programmes : Scholarships, Financial Aid & Fees",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "Observed year labels, scholarship eligibility, 2026/27 studentship rates and the annual tuition table. Does not confirm 2027/28 rates.",
+      "claims": [
+        "The tuition and continuation fee table is explicitly labelled 2026-27 and normally adjusts in September each year.",
+        "The page labels the 2026/27 government-funded studentship Basic Rate as HK$19,100 per month and the Advance Rate as HK$19,600 per month. The Advance Rate applies to PhD students who passed the QE, subject to the stated terms.",
+        "Eligible full-time government-funded new students are considered for studentship as part of admission without a separate application. The page also describes a research tuition scholarship that exempts one year's tuition when awarded."
+      ],
+      "knownIssues": [
+        "These tuition and studentship figures are for 2026/27 and are not represented as 2027/28 amounts. Different fee-table rows have different study modes and charging bases."
+      ],
+      "retrievalMethods": [
+        "Microsoft Edge accessibility tree",
+        "Firecrawl live scrape, HTTP 200"
+      ]
+    },
+    {
+      "id": "cityu-rpg-apply-fee-20261201",
+      "url": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/apply-now",
+      "title": "CityUHK Research Degree Programmes : Apply Now",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "Application fee period label and supporting document guidance on the official research degree apply page.",
+      "claims": [
+        "The apply page lists a non-refundable, non-transferable HK$500 online application fee for 2026-27 research degree entry. Separate applications are required for multiple programmes.",
+        "The page lists official academic certificates and transcripts and supporting-document requirements. It identifies a research proposal or statement for the colleges and schools specified on that page."
+      ],
+      "knownIssues": [
+        "The application-fee label is 2026-27 and does not establish a 2027/28 application fee. The proposal requirement depends on the page's stated colleges and schools."
+      ],
+      "retrievalMethods": [
+        "Microsoft Edge accessibility tree",
+        "Firecrawl live scrape, HTTP 200"
       ]
     },
     {
@@ -384730,5 +385179,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:1d7043ff6afca20659e8209348d36d0c2195df7ff2054582dee2b613ef7185e9"
+  "snapshotId": "sha256:1d16e9627fb56b1d66755b2a10a7b79ae84ea6a00f6fee09d9e0e1cca3f373e9"
 }
