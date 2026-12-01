@@ -1,4 +1,5 @@
 'use strict';
+const {assertProgrammeHistory,assertProgrammeListHistory}=require('./helpers/catalog-history.cjs');
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p),'utf8'));
 const C=read('data/catalog.json'),P=read('data/research/organization-scope-20261029.json'),unit=id=>C.academicCoverage.flatMap(m=>m.units).find(u=>u.id===id);
@@ -15,6 +16,6 @@ test('sixteen hub thrusts, education supports and college components keep separa
 });
 test('organization scope preserves all prior people, programmes, directories and evidence',()=>{
  const C=require('./fixtures/before-robotics.cjs');
- const old=read('data/snapshots/c14b4c6262c0cc8343c9781b4be5302b44dce456512b7f094f6e3ad7c714eec3.json');for(const key of ['faculty','programs','directories'])assert.deepEqual(C[key].slice(0,old[key].length),old[key]);for(const row of old.sources)assert.deepEqual(C.sources.find(s=>s.id===row.id),row);
+ const old=read('data/snapshots/c14b4c6262c0cc8343c9781b4be5302b44dce456512b7f094f6e3ad7c714eec3.json');for(const key of ['faculty','directories'])assert.deepEqual(C[key].slice(0,old[key].length),old[key]);assertProgrammeListHistory(C.programs.slice(0,old.programs.length),old.programs);for(const row of old.sources)assert.deepEqual(C.sources.find(s=>s.id===row.id),row);
  assert.equal(P.units.length,9);assert.equal(P.allSevenHierarchiesComplete,false);assert.ok(P.units.every(u=>!u.organizationReview.organizationComplete&&!u.organizationReview.facultyComplete));
 });

@@ -1,4 +1,5 @@
 'use strict';
+const {assertProgrammeHistory,assertProgrammeListHistory}=require('./helpers/catalog-history.cjs');
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p),'utf8'));
 const C=read('data/catalog.json'),P=read('data/research/child-unit-inventory-20261029.json');
@@ -18,7 +19,7 @@ test('divisions, teaching departments and academic areas retain their real categ
 });
 test('child navigation changes preserve every original teacher, programme, source and college identity',()=>{
  const C=require('./fixtures/before-robotics.cjs');
- const old=read('data/snapshots/0baa903e0ba3b9d12cdf0debd9331e409945152404b70615470cdf9073044e04.json');for(const key of ['faculty','programs','directories'])assert.deepEqual(C[key].slice(0,old[key].length),old[key]);for(const s of old.sources)assert.deepEqual(C.sources.find(r=>r.id===s.id),s);
+ const old=read('data/snapshots/0baa903e0ba3b9d12cdf0debd9331e409945152404b70615470cdf9073044e04.json');for(const key of ['faculty','directories'])assert.deepEqual(C[key].slice(0,old[key].length),old[key]);assertProgrammeListHistory(C.programs.slice(0,old.programs.length),old.programs);for(const s of old.sources)assert.deepEqual(C.sources.find(r=>r.id===s.id),s);
  assert.deepEqual(C.academicCoverage.map(m=>m.units.map(u=>u.id)),old.academicCoverage.map(m=>m.units.map(u=>u.id)));for(const m of C.academicCoverage)assert.equal(m.listReview.wholeUniversityHierarchyComplete,false);
 });
 

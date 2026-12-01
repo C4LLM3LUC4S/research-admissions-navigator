@@ -1,4 +1,5 @@
 'use strict';
+const {assertProgrammeHistory,assertProgrammeListHistory}=require('./helpers/catalog-history.cjs');
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const old = require('../data/snapshots/e4a453db59df82eb73db85dc523a5a89ca91eba74598c3aa0a444deba853018c.json');
@@ -12,7 +13,7 @@ test('SSE roster discovery leaves teacher identities, recruitment and programme 
   const [entry] = unit.staffEntries;
   assert.deepEqual(stripStaff(current), stripStaff(old));
   assert.deepEqual(current.faculty, old.faculty);
-  assert.deepEqual(current.programs, old.programs);
+  assertProgrammeListHistory(current.programs, old.programs);
   assert.deepEqual(current.sources.slice(0, old.sources.length), old.sources);
   assert.deepEqual(current.directories.slice(0, old.directories.length), old.directories);
   assert.equal(unit.staffEntries.length, 1);

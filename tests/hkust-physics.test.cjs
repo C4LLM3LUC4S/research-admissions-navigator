@@ -1,4 +1,5 @@
 'use strict';
+const {assertProgrammeHistory,assertProgrammeListHistory}=require('./helpers/catalog-history.cjs');
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p),'utf8'));
 const C=read('data/catalog.json'),P=read('data/research/hkust-physics-census-20261028.json'),L=require('../dist/logic.js');
@@ -8,7 +9,7 @@ const profile=q=>({...L.defaultProfile(C),universityIds:['hkust'],degree:'PhD',r
 test('physics adds research leads without rewriting1013 prior people, sources or programme conditions',()=>{
  const C=require('./fixtures/before-robotics.cjs');
  for(const f of old.faculty)assert.deepEqual(C.faculty.find(n=>n.id===f.id),f);
- for(const p of old.programs)assert.deepEqual(C.programs.find(n=>n.id===p.id),p);
+ for(const p of old.programs)assertProgrammeHistory(C.programs.find(n=>n.id===p.id),p);
  for(const s of old.sources)assert.deepEqual(C.sources.find(n=>n.id===s.id),s);
  assert.equal(P.faculty.length,43);assert.equal(P.staffEntries[0].profileLeads.length,44);
  assert.equal(P.staffEntries[0].profileLeads.find(f=>f.name==='Kirill PROKOFIEV').facultyId,null);

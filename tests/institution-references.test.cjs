@@ -1,4 +1,5 @@
 'use strict';
+const {assertProgrammeHistory,assertProgrammeListHistory}=require('./helpers/catalog-history.cjs');
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p),'utf8'));
 test('university references keep all earlier institutions, units, inputs and read receipts intact',()=>{
@@ -7,7 +8,7 @@ test('university references keep all earlier institutions, units, inputs and rea
    const current=latest.academicCoverage.find(r=>r.universityId===row.universityId).institutionalReferences;
    assert.deepEqual(current.slice(0,row.institutionalReferences.length),row.institutionalReferences);
  }
- for(const key of ['faculty','programs','directories','funding'])assert.deepEqual(c[key],old[key]);
+ for(const key of ['faculty','directories','funding'])assert.deepEqual(c[key],old[key]);assertProgrammeListHistory(c.programs,old.programs);
  const pack=read('data/research/institution-references-20261104.json');assert.deepEqual(c.sources.slice(0,old.sources.length),old.sources);assert.deepEqual(c.sources.slice(old.sources.length,old.sources.length+2),pack.sources);
  for(const row of c.academicCoverage){const {institutionalReferences,...prior}=row;assert.deepEqual(prior,old.academicCoverage.find(r=>r.universityId===row.universityId));if(!['hkust','hkustgz'].includes(row.universityId))assert.equal(institutionalReferences,undefined);}
  const hk=c.academicCoverage.find(r=>r.universityId==='hkust').institutionalReferences[0],gz=c.academicCoverage.find(r=>r.universityId==='hkustgz').institutionalReferences[0];
