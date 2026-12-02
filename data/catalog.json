@@ -93861,7 +93861,7 @@
       "department": "电机工程系 · Faculty",
       "profileUrl": "https://www.cityu.edu.hk/stfprofile/chaoltan.htm",
       "directoryRole": "Faculty · Associate Professor",
-      "identityNote": "研究方向按院系名录整理；本轮未读到可核个人研究正文，保留原入口和具体原因，不把访问检查、跳转壳或空页当本人研究。岗位与所选学位指导资格、实时余位分开。",
+      "identityNote": "研究方向按院系名录整理；本轮未读到可核个人研究正文，保留原入口和具体原因，不把访问检查、跳转壳或空页当本人研究。岗位与所选学位指导资格、实时余位分开。 生物医学工程学系与电机工程学系名录均列同一官网个人页。",
       "summary": "研究二维材料、微电子器件与电路、光子学、纳米器件、生物材料及纳米医学。",
       "researchKeywords": [
         "二维材料、微电子器件与电路、光子学、纳米器件、生物材料及纳米医学",
@@ -93872,23 +93872,34 @@
         "Photonics",
         "Nanotechnology and Nanodevices",
         "Biomaterials",
-        "Nanomedicine"
+        "Nanomedicine",
+        "2D materials",
+        "Electronics",
+        "Optoelectronics",
+        "电子学",
+        "光电子",
+        "生物材料"
       ],
       "topics": [
         "电子与集成电路",
         "生物医学与健康"
       ],
       "sourceIds": [
-        "cityu-ee-directory-faculty-20261029"
+        "cityu-ee-directory-faculty-20261029",
+        "cityu-bme-profile-chaoliang-tan-20261202",
+        "cityu-bme-academic-20261202"
       ],
       "keywordSourceIds": [
-        "cityu-ee-directory-faculty-20261029"
+        "cityu-ee-directory-faculty-20261029",
+        "cityu-bme-profile-chaoliang-tan-20261202"
       ],
       "directorySourceIds": [
-        "cityu-ee-directory-faculty-20261029"
+        "cityu-ee-directory-faculty-20261029",
+        "cityu-bme-academic-20261202"
       ],
       "academicUnitIds": [
-        "cityu-4"
+        "cityu-4",
+        "cityu-1"
       ],
       "researchBasis": "official_directory",
       "profileBodyStatus": "access_failed",
@@ -101361,6 +101372,837 @@
         "text": "当前指导资格及当期名额待核。",
         "sourceIds": [
           "cityu-bme-profile-chia-hung-chen-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-peng-shi",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "SHI, Peng",
+      "department": "生物医学工程学系名录列名",
+      "profileUrl": "https://www.cityu.edu.hk/bme/pengshi/",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/bme/pengshi/",
+      "directoryRole": "Professors",
+      "identityNote": "由生物医学工程学系名录的本人链接核对。",
+      "summary": "研究神经工程、柔性生物电子、传感与单细胞分析。",
+      "researchKeywords": [
+        "Neural engineering",
+        "Bioelectronics",
+        "Biosensing",
+        "Single-cell analysis",
+        "神经工程",
+        "柔性生物电子",
+        "传感",
+        "单细胞分析"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-peng-shi-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-peng-shi-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-peng-shi-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-chenjie-xu",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "XU, Chenjie",
+      "department": "生物医学工程学系名录列名",
+      "profileUrl": "https://www.cityu.edu.hk/bme/chenjixu/",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/stfprofile/chenjie.xu.htm",
+      "directoryRole": "Professors",
+      "identityNote": "由生物医学工程学系名录的本人链接核对。",
+      "summary": "研究经皮药物递送、微针器件和生物医学材料。",
+      "researchKeywords": [
+        "Transdermal drug delivery",
+        "Microneedles",
+        "Biomedical materials",
+        "经皮药物递送",
+        "微针器件",
+        "生物医学材料"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-chenjie-xu-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-chenjie-xu-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-chenjie-xu-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-xinge-yu",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "YU, Xinge",
+      "department": "生物医学工程学系名录列名",
+      "profileUrl": "https://www.cityu.edu.hk/stfprofile/xingeyu.htm",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/stfprofile/xingeyu.htm",
+      "directoryRole": "Professors",
+      "identityNote": "由生物医学工程学系名录的本人链接核对。",
+      "summary": "研究柔性生物电子、无线健康传感和触觉界面。",
+      "researchKeywords": [
+        "Flexible electronics",
+        "Wireless healthcare sensing",
+        "Haptic interface",
+        "柔性生物电子",
+        "无线健康传感",
+        "触觉界面"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "生物医学与健康",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-xinge-yu-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-xinge-yu-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-xinge-yu-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-haijiao-liu",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "LIU, Haijiao",
+      "department": "生物医学工程学系名录列名",
+      "profileUrl": "https://www.cityu.edu.hk/bme/haijiao.liu/",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/stfprofile/haijiao.liu.htm",
+      "directoryRole": "Assistant Professors",
+      "identityNote": "由生物医学工程学系名录的本人链接核对。",
+      "summary": "研究微生理系统、组织工程和生物力学。",
+      "researchKeywords": [
+        "Microphysiological systems",
+        "Tissue engineering",
+        "Biomechanics",
+        "微生理系统",
+        "组织工程",
+        "生物力学"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-haijiao-liu-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-haijiao-liu-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-haijiao-liu-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-king-lai",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "LAI, W. C., King",
+      "department": "生物医学工程学系名录列名",
+      "profileUrl": "https://www.cityu.edu.hk/bme/kinglai/",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/bme/kinglai/",
+      "directoryRole": "Associate Professors",
+      "identityNote": "由生物医学工程学系名录的本人链接核对。",
+      "summary": "研究扫描探针显微、微纳操控、纳米电子器件和光伏。",
+      "researchKeywords": [
+        "Scanning probe microscopy",
+        "Micro/nano manipulation",
+        "Nanoelectronics",
+        "Photovoltaics",
+        "扫描探针显微",
+        "微纳操控",
+        "纳米电子器件",
+        "光伏"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-king-lai-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-king-lai-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-king-lai-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-isaiah-arkin",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "Isaiah Tuvia ARKIN",
+      "department": "生物医学工程学系名录列名",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/itarkin",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/itarkin/",
+      "directoryRole": "Headship and Chair Professors",
+      "identityNote": "生物医学工程学系名录列名。研究方向来自 CityUHK Scholars 的研究主题索引。",
+      "summary": "研究膜蛋白结构、膜生物物理和光谱学。",
+      "researchKeywords": [
+        "Membrane proteins",
+        "Membrane biophysics",
+        "Spectroscopy",
+        "膜蛋白结构",
+        "膜生物物理",
+        "光谱学"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-isaiah-arkin-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-isaiah-arkin-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-isaiah-arkin-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-paul-chu",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1",
+        "cityu-4"
+      ],
+      "name": "Paul K. H. CHU",
+      "department": "材料科学与工程学系；生物医学工程学系名录有列名",
+      "profileUrl": "https://www.cityu.edu.hk/phy/appkchu/plasma/Paul%20Chu/paul_chu.htm",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/phy/appkchu/plasma/Paul%20Chu/paul_chu.htm",
+      "directoryRole": "Headship and Chair Professors",
+      "identityNote": "生物医学工程学系名录列名，所给个人页列材料科学与工程学系职务。",
+      "summary": "研究材料工程、等离子体表面改性和材料表征。",
+      "researchKeywords": [
+        "Materials engineering",
+        "Plasma surface modification",
+        "Materials characterization",
+        "材料工程",
+        "等离子体表面改性",
+        "材料表征"
+      ],
+      "topics": [
+        "材料与能源",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-paul-chu-20261202",
+        "cityu-bme-academic-20261202",
+        "cityu-bme-plasma-lab-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-paul-chu-20261202"
+      ],
+      "extraLinks": [
+        {
+          "url": "https://www.cityu.edu.hk/phy/appkchu/plasma/default.htm",
+          "label": "Plasma Laboratory",
+          "parentSourceId": "cityu-bme-profile-paul-chu-20261202",
+          "sourceId": "cityu-bme-plasma-lab-20261202",
+          "bodyStatus": "body_read"
+        }
+      ],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-paul-chu-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-shuaicheng-li",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "Shuaicheng LI",
+      "department": "生物医学工程学系名录列名",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/shuaicheng-li(04c5b0fa-682a-4ccb-b14c-59bcb0d3d7b9).html",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/shuaicli/",
+      "directoryRole": "Professors",
+      "identityNote": "生物医学工程学系名录列名，研究方向来自 CityUHK Scholars。",
+      "summary": "研究生物信息学、机器学习和算法。",
+      "researchKeywords": [
+        "Bioinformatics",
+        "Machine learning",
+        "Algorithms",
+        "生物信息学",
+        "机器学习",
+        "算法"
+      ],
+      "topics": [
+        "机器学习",
+        "理论与优化",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-shuaicheng-li-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-shuaicheng-li-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-shuaicheng-li-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-ting-hsuan-chen",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "CHEN Ting-Hsuan（陳定璿）",
+      "department": "生物医学工程学系名录列名",
+      "profileUrl": "https://www.cityu.edu.hk/stfprofile/thchen.htm",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/stfprofile/thchen.htm",
+      "directoryRole": "Associate Professors",
+      "identityNote": "由生物医学工程学系名录的本人链接核对。",
+      "summary": "研究细胞力学、组织形态发生、生物传感和微纳技术。",
+      "researchKeywords": [
+        "Cell mechanics",
+        "Tissue morphogenesis",
+        "Biosensing",
+        "Micro/nanotechnology",
+        "细胞力学",
+        "组织形态发生",
+        "生物传感",
+        "微纳技术"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-ting-hsuan-chen-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-ting-hsuan-chen-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-ting-hsuan-chen-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-bee-luan-khoo",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "KHOO Bee Luan（邱美孌）",
+      "department": "生物医学工程学系名录列名",
+      "profileUrl": "https://www.cityu.edu.hk/stfprofile/khoobl.htm",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/stfprofile/khoobl.htm",
+      "directoryRole": "Associate Professors",
+      "identityNote": "由生物医学工程学系名录的本人链接核对。",
+      "summary": "研究疾病检测微系统、肿瘤微环境及预后研究。",
+      "researchKeywords": [
+        "Integrated microsystems",
+        "Disease detection",
+        "Tumor microenvironment",
+        "疾病检测微系统",
+        "肿瘤微环境",
+        "预后研究"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-bee-luan-khoo-20261202",
+        "cityu-bme-academic-20261202",
+        "cityu-bme-khoo-lab-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-bee-luan-khoo-20261202"
+      ],
+      "extraLinks": [
+        {
+          "url": "https://khoobeeluan.wixsite.com/khoosresearch",
+          "label": "Microsystems for Personalised Medicine",
+          "parentSourceId": "cityu-bme-profile-bee-luan-khoo-20261202",
+          "sourceId": "cityu-bme-khoo-lab-20261202",
+          "bodyStatus": "body_read"
+        }
+      ],
+      "applicationNotes": [
+        {
+          "kind": "teacher_statement",
+          "label": "个人页招聘信息",
+          "text": "官方个人页列有研究岗位说明，需另核岗位类别、适用时间和是否与学位申请相关。",
+          "sourceIds": [
+            "cityu-bme-profile-bee-luan-khoo-20261202"
+          ]
+        }
+      ],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-bee-luan-khoo-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-chung-tin",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "TIN Chung（田翀）",
+      "department": "生物医学工程学系名录列名",
+      "profileUrl": "https://www.cityu.edu.hk/stfprofile/chungtin.htm",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/stfprofile/chungtin.htm",
+      "directoryRole": "Associate Professors",
+      "identityNote": "由生物医学工程学系名录的本人链接核对。",
+      "summary": "研究神经解码、神经调控、机器学习和脑机接口。",
+      "researchKeywords": [
+        "Neural decoding",
+        "Neuromodulation",
+        "Machine learning",
+        "Brain-computer interface",
+        "神经解码",
+        "神经调控",
+        "机器学习",
+        "脑机接口"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "机器学习",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-chung-tin-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-chung-tin-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-chung-tin-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-jiachen-zhang",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "ZHANG Jiachen（張甲晨）",
+      "department": "生物医学工程学系名录列名",
+      "profileUrl": "https://www.cityu.edu.hk/stfprofile/jzhang.htm",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/stfprofile/jzhang.htm",
+      "directoryRole": "Associate Professors",
+      "identityNote": "由生物医学工程学系名录的本人链接核对。",
+      "summary": "研究微型机器人、软体与医疗机器人、生物医学仪器。",
+      "researchKeywords": [
+        "Microrobotics",
+        "Soft robotics",
+        "Medical robotics",
+        "Biomedical instrumentation",
+        "微型机器人",
+        "软体",
+        "医疗机器人",
+        "生物医学仪器"
+      ],
+      "topics": [
+        "机器人与控制",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-jiachen-zhang-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-jiachen-zhang-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-jiachen-zhang-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-alejandro-carnicer-lombarte",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "Alejandro CARNICER LOMBARTE",
+      "department": "生物医学工程学系名录列名",
+      "profileUrl": "https://www.cityu.edu.hk/bme/acarnice/",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/stfprofile/acarnice.htm",
+      "directoryRole": "Assistant Professors",
+      "identityNote": "由生物医学工程学系名录的本人链接核对。",
+      "summary": "研究生物电子、植入式神经技术和神经接口。",
+      "researchKeywords": [
+        "Bioelectronics",
+        "Implantable neurotechnology",
+        "Nerve interfaces",
+        "生物电子",
+        "植入式神经技术",
+        "神经接口"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-alejandro-carnicer-lombarte-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-alejandro-carnicer-lombarte-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-alejandro-carnicer-lombarte-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-bing-fu",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "FU Bing（傅冰）",
+      "department": "生物医学工程学系名录列名",
+      "profileUrl": "https://www.cityu.edu.hk/bme/bingfu/",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/stfprofile/bingfu.htm",
+      "directoryRole": "Assistant Professors",
+      "identityNote": "由生物医学工程学系名录的本人链接核对。",
+      "summary": "研究生物成像、超分辨荧光显微和生物物理。",
+      "researchKeywords": [
+        "Bioimaging",
+        "Super-resolution fluorescence microscopy",
+        "Biophysics",
+        "生物成像",
+        "超分辨荧光显微",
+        "生物物理"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-bing-fu-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-bing-fu-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-bing-fu-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-xin-song",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "SONG Xin（宋昕）",
+      "department": "生物医学工程学系名录列名",
+      "profileUrl": "https://www.cityu.edu.hk/bme/xinsong/",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/stfprofile/xinsong.htm",
+      "directoryRole": "Assistant Professors",
+      "identityNote": "由生物医学工程学系名录的本人链接核对。",
+      "summary": "研究生物材料、血液净化、微纳机器人和药物递送。",
+      "researchKeywords": [
+        "Biomaterials",
+        "Blood purification",
+        "Micro/nano robotics",
+        "Drug delivery",
+        "生物材料",
+        "血液净化",
+        "微纳机器人",
+        "药物递送"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "机器人与控制",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-xin-song-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-xin-song-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-xin-song-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-yu-song",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "SONG Yu（宋宇）",
+      "department": "生物医学工程学系名录列名",
+      "profileUrl": "https://www.cityu.edu.hk/bme/yusong/",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/stfprofile/yusong.htm",
+      "directoryRole": "Assistant Professors",
+      "identityNote": "由生物医学工程学系名录的本人链接核对。",
+      "summary": "研究生物电子、可穿戴生物传感、人机交互和先进制造。",
+      "researchKeywords": [
+        "Bioelectronics",
+        "Wearable biosensors",
+        "Human-machine interaction",
+        "Advanced manufacturing",
+        "生物电子",
+        "可穿戴生物传感",
+        "人机交互",
+        "先进制造"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "生物医学与健康",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-yu-song-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-yu-song-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-yu-song-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-qinrong-zhang",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "ZHANG Qinrong（張沁榕）",
+      "department": "生物医学工程学系名录列名",
+      "profileUrl": "https://www.cityu.edu.hk/stfprofile/qzhan32.htm",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/stfprofile/qzhan32.htm",
+      "directoryRole": "Assistant Professors",
+      "identityNote": "由生物医学工程学系名录的本人链接核对。",
+      "summary": "研究活体成像、自适应光学、荧光显微与学习型成像方法。",
+      "researchKeywords": [
+        "In vivo imaging",
+        "Adaptive optics",
+        "Fluorescence microscopy",
+        "Deep-learning-based imaging",
+        "活体成像",
+        "自适应光学",
+        "荧光显微",
+        "学习型成像方法"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "物理与化学",
+        "计算机视觉"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-qinrong-zhang-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-qinrong-zhang-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-qinrong-zhang-20261202"
         ]
       }
     },
@@ -257729,6 +258571,312 @@
       ]
     },
     {
+      "id": "cityu-bme-profile-peng-shi-20261202",
+      "url": "https://www.cityu.edu.hk/bme/pengshi/",
+      "listedUrl": "https://www.cityu.edu.hk/bme/pengshi/",
+      "title": "CityUHK · SHI, Peng 官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学工程学系名录的本人链接核对。",
+      "claims": [
+        "研究方向包括神经工程、柔性生物电子、传感与单细胞分析。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-chenjie-xu-20261202",
+      "url": "https://www.cityu.edu.hk/stfprofile/chenjie.xu.htm",
+      "listedUrl": "https://www.cityu.edu.hk/bme/chenjixu/",
+      "title": "CityUHK · XU, Chenjie 官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学工程学系名录的本人链接核对。",
+      "claims": [
+        "研究方向包括经皮药物递送、微针器件和生物医学材料。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-xinge-yu-20261202",
+      "url": "https://www.cityu.edu.hk/stfprofile/xingeyu.htm",
+      "listedUrl": "https://www.cityu.edu.hk/stfprofile/xingeyu.htm",
+      "title": "CityUHK · YU, Xinge 官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学工程学系名录的本人链接核对。",
+      "claims": [
+        "研究方向包括柔性生物电子、无线健康传感和触觉界面。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-haijiao-liu-20261202",
+      "url": "https://www.cityu.edu.hk/stfprofile/haijiao.liu.htm",
+      "listedUrl": "https://www.cityu.edu.hk/bme/haijiao.liu/",
+      "title": "CityUHK · LIU, Haijiao 官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学工程学系名录的本人链接核对。",
+      "claims": [
+        "研究方向包括微生理系统、组织工程和生物力学。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-king-lai-20261202",
+      "url": "https://www.cityu.edu.hk/bme/kinglai/",
+      "listedUrl": "https://www.cityu.edu.hk/bme/kinglai/",
+      "title": "CityUHK · LAI, W. C., King 官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学工程学系名录的本人链接核对。",
+      "claims": [
+        "研究方向包括扫描探针显微、微纳操控、纳米电子器件和光伏。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-chaoliang-tan-20261202",
+      "url": "https://www.cityu.edu.hk/stfprofile/chaoltan.htm",
+      "listedUrl": "https://www.cityu.edu.hk/stfprofile/chaoltan.htm",
+      "title": "CityUHK · TAN, Chaoliang 官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "生物医学工程学系与电机工程学系名录均列同一官网个人页。",
+      "claims": [
+        "研究方向包括二维材料、电子学、光电子和生物材料。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-isaiah-arkin-20261202",
+      "url": "https://scholars.cityu.edu.hk/en/persons/itarkin/",
+      "listedUrl": "https://scholars.cityu.edu.hk/en/persons/itarkin",
+      "title": "CityUHK · Isaiah Tuvia ARKIN 官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "生物医学工程学系名录列名。研究方向来自 CityUHK Scholars 的研究主题索引。",
+      "claims": [
+        "研究方向包括膜蛋白结构、膜生物物理和光谱学。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-paul-chu-20261202",
+      "url": "https://www.cityu.edu.hk/phy/appkchu/plasma/Paul%20Chu/paul_chu.htm",
+      "listedUrl": "https://www.cityu.edu.hk/phy/appkchu/plasma/Paul%20Chu/paul_chu.htm",
+      "title": "CityUHK · Paul K. H. CHU 官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "生物医学工程学系名录列名，所给个人页列材料科学与工程学系职务。",
+      "claims": [
+        "研究方向包括材料工程、等离子体表面改性和材料表征。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/phy/appkchu/plasma/default.htm"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-shuaicheng-li-20261202",
+      "url": "https://scholars.cityu.edu.hk/en/persons/shuaicli/",
+      "listedUrl": "https://scholars.cityu.edu.hk/en/persons/shuaicheng-li(04c5b0fa-682a-4ccb-b14c-59bcb0d3d7b9).html",
+      "title": "CityUHK · Shuaicheng LI 官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "生物医学工程学系名录列名，研究方向来自 CityUHK Scholars。",
+      "claims": [
+        "研究方向包括生物信息学、机器学习和算法。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-ting-hsuan-chen-20261202",
+      "url": "https://www.cityu.edu.hk/stfprofile/thchen.htm",
+      "listedUrl": "https://www.cityu.edu.hk/stfprofile/thchen.htm",
+      "title": "CityUHK · CHEN Ting-Hsuan（陳定璿） 官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学工程学系名录的本人链接核对。",
+      "claims": [
+        "研究方向包括细胞力学、组织形态发生、生物传感和微纳技术。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-bee-luan-khoo-20261202",
+      "url": "https://www.cityu.edu.hk/stfprofile/khoobl.htm",
+      "listedUrl": "https://www.cityu.edu.hk/stfprofile/khoobl.htm",
+      "title": "CityUHK · KHOO Bee Luan（邱美孌） 官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学工程学系名录的本人链接核对。",
+      "claims": [
+        "研究方向包括疾病检测微系统、肿瘤微环境及预后研究。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ],
+      "discoveredLinks": [
+        "https://khoobeeluan.wixsite.com/khoosresearch"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-chung-tin-20261202",
+      "url": "https://www.cityu.edu.hk/stfprofile/chungtin.htm",
+      "listedUrl": "https://www.cityu.edu.hk/stfprofile/chungtin.htm",
+      "title": "CityUHK · TIN Chung（田翀） 官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学工程学系名录的本人链接核对。",
+      "claims": [
+        "研究方向包括神经解码、神经调控、机器学习和脑机接口。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-jiachen-zhang-20261202",
+      "url": "https://www.cityu.edu.hk/stfprofile/jzhang.htm",
+      "listedUrl": "https://www.cityu.edu.hk/stfprofile/jzhang.htm",
+      "title": "CityUHK · ZHANG Jiachen（張甲晨） 官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学工程学系名录的本人链接核对。",
+      "claims": [
+        "研究方向包括微型机器人、软体与医疗机器人、生物医学仪器。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-alejandro-carnicer-lombarte-20261202",
+      "url": "https://www.cityu.edu.hk/stfprofile/acarnice.htm",
+      "listedUrl": "https://www.cityu.edu.hk/bme/acarnice/",
+      "title": "CityUHK · Alejandro CARNICER LOMBARTE 官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学工程学系名录的本人链接核对。",
+      "claims": [
+        "研究方向包括生物电子、植入式神经技术和神经接口。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-bing-fu-20261202",
+      "url": "https://www.cityu.edu.hk/stfprofile/bingfu.htm",
+      "listedUrl": "https://www.cityu.edu.hk/bme/bingfu/",
+      "title": "CityUHK · FU Bing（傅冰） 官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学工程学系名录的本人链接核对。",
+      "claims": [
+        "研究方向包括生物成像、超分辨荧光显微和生物物理。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-xin-song-20261202",
+      "url": "https://www.cityu.edu.hk/stfprofile/xinsong.htm",
+      "listedUrl": "https://www.cityu.edu.hk/bme/xinsong/",
+      "title": "CityUHK · SONG Xin（宋昕） 官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学工程学系名录的本人链接核对。",
+      "claims": [
+        "研究方向包括生物材料、血液净化、微纳机器人和药物递送。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-yu-song-20261202",
+      "url": "https://www.cityu.edu.hk/stfprofile/yusong.htm",
+      "listedUrl": "https://www.cityu.edu.hk/bme/yusong/",
+      "title": "CityUHK · SONG Yu（宋宇） 官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学工程学系名录的本人链接核对。",
+      "claims": [
+        "研究方向包括生物电子、可穿戴生物传感、人机交互和先进制造。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-qinrong-zhang-20261202",
+      "url": "https://www.cityu.edu.hk/stfprofile/qzhan32.htm",
+      "listedUrl": "https://www.cityu.edu.hk/stfprofile/qzhan32.htm",
+      "title": "CityUHK · ZHANG Qinrong（張沁榕） 官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学工程学系名录的本人链接核对。",
+      "claims": [
+        "研究方向包括活体成像、自适应光学、荧光显微与学习型成像方法。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-plasma-lab-20261202",
+      "url": "https://www.cityu.edu.hk/phy/appkchu/plasma/default.htm",
+      "title": "Plasma Laboratory",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "teacher_page_linked_from_official_profile",
+      "parentSourceId": "cityu-bme-profile-paul-chu-20261202",
+      "scope": "校方个人页提供的实验室入口，正文介绍等离子体科学和材料研究。",
+      "claims": [
+        "校方个人页提供的实验室入口，正文介绍等离子体科学和材料研究。"
+      ],
+      "knownIssues": [
+        "该页仅用于核对研究范围。"
+      ]
+    },
+    {
+      "id": "cityu-bme-khoo-lab-20261202",
+      "url": "https://khoobeeluan.wixsite.com/khoosresearch",
+      "title": "Microsystems for Personalised Medicine",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "teacher_page_linked_from_official_profile",
+      "parentSourceId": "cityu-bme-profile-bee-luan-khoo-20261202",
+      "scope": "个人课题组自述的疾病检测微系统研究。当前主页显示迁移提示，未确认新网址。",
+      "claims": [
+        "个人课题组自述的疾病检测微系统研究。当前主页显示迁移提示，未确认新网址。"
+      ],
+      "knownIssues": [
+        "该页仅用于核对研究范围。"
+      ]
+    },
+    {
       "id": "cuhksz-sse-autumn-notice-20261106",
       "url": "https://sse-mphil-phd.cuhk.edu.cn/en/article/304",
       "title": "港中深理工学院研究型硕博春秋招生总通知",
@@ -318083,8 +319231,8 @@
       "profileLinksObserved": 28,
       "census": {
         "observedTotal": 28,
-        "profilesRead": 9,
-        "profilesFailed": 19,
+        "profilesRead": 27,
+        "profilesFailed": 1,
         "entries": [
           {
             "name": "Prof. ZHANG, Yong",
@@ -318111,16 +319259,20 @@
             "directoryPosition": "Headship and Chair Professors",
             "profileUrl": "https://scholars.cityu.edu.hk/en/persons/itarkin",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-isaiah-arkin-20261202",
+            "facultyId": "cityu-bme-isaiah-arkin"
           },
           {
             "name": "Prof. CHU, K. H., Paul",
             "directoryPosition": "Headship and Chair Professors",
             "profileUrl": "https://www.cityu.edu.hk/phy/appkchu/plasma/Paul%20Chu/paul_chu.htm",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-paul-chu-20261202",
+            "facultyId": "cityu-bme-paul-chu"
           },
           {
             "name": "Prof. FENG, G., Gary",
@@ -318188,8 +319340,10 @@
             "directoryPosition": "Professors",
             "profileUrl": "https://scholars.cityu.edu.hk/en/persons/shuaicheng-li(04c5b0fa-682a-4ccb-b14c-59bcb0d3d7b9).html",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-shuaicheng-li-20261202",
+            "facultyId": "cityu-bme-shuaicheng-li"
           },
           {
             "name": "Prof. LIU, Lu",
@@ -318206,8 +319360,10 @@
             "directoryPosition": "Professors",
             "profileUrl": "https://www.cityu.edu.hk/bme/pengshi/",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-peng-shi-20261202",
+            "facultyId": "cityu-bme-peng-shi"
           },
           {
             "name": "Prof. WANG, Lidai",
@@ -318224,116 +319380,143 @@
             "directoryPosition": "Professors",
             "profileUrl": "https://www.cityu.edu.hk/bme/chenjixu/",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-chenjie-xu-20261202",
+            "facultyId": "cityu-bme-chenjie-xu"
           },
           {
             "name": "Prof. YU, Xinge",
             "directoryPosition": "Professors",
             "profileUrl": "https://www.cityu.edu.hk/stfprofile/xingeyu.htm",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-xinge-yu-20261202",
+            "facultyId": "cityu-bme-xinge-yu"
           },
           {
             "name": "Prof. CHEN, T. H.",
             "directoryPosition": "Associate Professors",
             "profileUrl": "https://www.cityu.edu.hk/stfprofile/thchen.htm",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-ting-hsuan-chen-20261202",
+            "facultyId": "cityu-bme-ting-hsuan-chen"
           },
           {
             "name": "Prof. KHOO, Bee Luan",
             "directoryPosition": "Associate Professors",
             "profileUrl": "https://www.cityu.edu.hk/stfprofile/khoobl.htm",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-bee-luan-khoo-20261202",
+            "facultyId": "cityu-bme-bee-luan-khoo"
           },
           {
             "name": "Prof. LAI, W. C., King",
             "directoryPosition": "Associate Professors",
             "profileUrl": "https://www.cityu.edu.hk/bme/kinglai/",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-king-lai-20261202",
+            "facultyId": "cityu-bme-king-lai"
           },
           {
             "name": "Prof. TAN, Chaoliang",
             "directoryPosition": "Associate Professors",
             "profileUrl": "https://www.cityu.edu.hk/stfprofile/chaoltan.htm",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-chaoliang-tan-20261202",
+            "facultyId": "cityu-ee-34"
           },
           {
             "name": "Prof. TIN, Chung",
             "directoryPosition": "Associate Professors",
             "profileUrl": "https://www.cityu.edu.hk/stfprofile/chungtin.htm",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-chung-tin-20261202",
+            "facultyId": "cityu-bme-chung-tin"
           },
           {
             "name": "Prof. ZHANG, Jiachen",
             "directoryPosition": "Associate Professors",
             "profileUrl": "https://www.cityu.edu.hk/stfprofile/jzhang.htm",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-jiachen-zhang-20261202",
+            "facultyId": "cityu-bme-jiachen-zhang"
           },
           {
             "name": "Prof. Alejandro CARNICER LOMBARTE",
             "directoryPosition": "Assistant Professors",
             "profileUrl": "https://www.cityu.edu.hk/bme/acarnice/",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-alejandro-carnicer-lombarte-20261202",
+            "facultyId": "cityu-bme-alejandro-carnicer-lombarte"
           },
           {
             "name": "Prof. FU, Bing",
             "directoryPosition": "Assistant Professors",
             "profileUrl": "https://www.cityu.edu.hk/bme/bingfu/",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-bing-fu-20261202",
+            "facultyId": "cityu-bme-bing-fu"
           },
           {
             "name": "Prof. LIU, Haijiao",
             "directoryPosition": "Assistant Professors",
             "profileUrl": "https://www.cityu.edu.hk/bme/haijiao.liu/",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-haijiao-liu-20261202",
+            "facultyId": "cityu-bme-haijiao-liu"
           },
           {
             "name": "Prof. SONG, Xin",
             "directoryPosition": "Assistant Professors",
             "profileUrl": "https://www.cityu.edu.hk/bme/xinsong/",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-xin-song-20261202",
+            "facultyId": "cityu-bme-xin-song"
           },
           {
             "name": "Prof. SONG, Yu",
             "directoryPosition": "Assistant Professors",
             "profileUrl": "https://www.cityu.edu.hk/bme/yusong/",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-yu-song-20261202",
+            "facultyId": "cityu-bme-yu-song"
           },
           {
             "name": "Prof. ZHANG, Qinrong",
             "directoryPosition": "Assistant Professors",
             "profileUrl": "https://www.cityu.edu.hk/stfprofile/qzhan32.htm",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-qinrong-zhang-20261202",
+            "facultyId": "cityu-bme-qinrong-zhang"
           }
         ],
         "pendingReasonCounts": {
-          "not_read": 18,
           "access_failed": 1
         }
       },
@@ -388315,5 +389498,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:35fdc3f10b60b59c671376ff6b22469d935435e437476e528c9774c24c2ec655"
+  "snapshotId": "sha256:9906387d3b7c2604700b3eae5b05b629a61a88f792ee81bab3a40f993f94d2d8"
 }

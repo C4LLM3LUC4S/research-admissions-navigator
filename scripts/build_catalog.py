@@ -681,25 +681,26 @@ def build_catalog():
         dict(entry, enumerationComplete=False, teacherProfilesTotal=None, profileLeads=[])
         for entry in cityu_bme["staffEntries"]
     )
-    cityu_bme_followup = load("cityu-bme-faculty-followup-20261202.json")
-    catalog["sources"].extend(cityu_bme_followup["sources"])
-    catalog["faculty"].extend(cityu_bme_followup["faculty"])
     bme_census = cityu_bme["directories"][0]["census"]
     bme_rows = {row["profileUrl"]: row for row in bme_census["entries"]}
-    for update in cityu_bme_followup["rosterUpdates"]:
-        bme_rows[update["profileUrl"]].update(update)
+    for filename in ("cityu-bme-faculty-followup-20261202.json", "cityu-bme-faculty-academic-remaining-20261202.json"):
+        followup = load(filename)
+        catalog["sources"].extend(followup["sources"])
+        catalog["faculty"].extend(followup["faculty"])
+        for update in followup["rosterUpdates"]:
+            bme_rows[update["profileUrl"]].update(update)
+        existing_update = followup["existingFacultyUpdate"]
+        existing = next(record for record in catalog["faculty"] if record["id"] == existing_update["id"])
+        assert existing["profileUrl"] == existing_update["sameIdentity"]
+        for field in ("sourceIds", "directorySourceIds", "keywordSourceIds", "academicUnitIds", "researchKeywords"):
+            existing[field] = list(dict.fromkeys(existing.get(field, []) + existing_update[field]))
+        existing["identityNote"] = " ".join(filter(None, (existing.get("identityNote"), existing_update["identityNote"])))
     pending = Counter(row["reviewStatus"] for row in bme_rows.values() if not row["profileRead"])
     bme_census.update(
         profilesRead=sum(row["profileRead"] for row in bme_rows.values()),
         profilesFailed=sum(pending.values()),
         pendingReasonCounts=dict(pending),
     )
-    jian_lu_update = cityu_bme_followup["existingFacultyUpdate"]
-    jian_lu = next(record for record in catalog["faculty"] if record["id"] == jian_lu_update["id"])
-    assert jian_lu["profileUrl"] == jian_lu_update["sameIdentity"]
-    for field in ("sourceIds", "directorySourceIds", "keywordSourceIds", "academicUnitIds", "researchKeywords"):
-        jian_lu[field] = list(dict.fromkeys(jian_lu.get(field, []) + jian_lu_update[field]))
-    jian_lu["identityNote"] = " ".join(filter(None, (jian_lu.get("identityNote"), jian_lu_update["identityNote"])))
     sse_routes = load("cuhksz-sse-research-routes-20261106.json")
     catalog["sources"].extend(sse_routes["sources"])
     catalog["programs"].extend(sse_routes["programmes"])
