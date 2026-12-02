@@ -68,6 +68,34 @@ def program(pid, uid, name, degrees, scope, status, contact, contact_ids, select
             "deadlines": deadlines, "sourceIds": source_ids, "evidenceNote": note}
 
 
+def add_cityu_college_entrances(catalog, overview, batch):
+    unit = next(row for row in overview["units"] if row["id"] == batch["collegeUnitId"])
+    homepage = batch["sources"][0]
+    catalog["sources"].extend(batch["sources"])
+    unit.update(url=homepage["url"], entryBodyStatus="body_read", readMethod=homepage["readMethod"])
+    unit.pop("accessNote", None)
+    unit["sourceIds"].append(homepage["id"])
+    department_urls = {row["url"]: row["retrievedUrl"] for row in batch["departmentFollowups"]}
+    assert set(department_urls) == {child["url"] for child in unit["children"]}
+    for child in unit["children"]:
+        child["inventorySourceIds"] = [homepage["id"]]
+        child["inventoryListing"] = dict(
+            name=child["name"], url=department_urls[child["url"]], sourceIds=child["inventorySourceIds"],
+        )
+        child["supervisionEligibility"] = child["availability"] = "unknown"
+    unit["organizationReview"] = dict(
+        status="listed_children_matched", checkedAt=homepage["checkedAt"],
+        listedChildren=len(unit["children"]), sourceIds=[homepage["id"]],
+        summary=homepage["claims"][0], organizationComplete=False, facultyComplete=False,
+    )
+    unit["relatedNavigationGroups"] = [dict(
+        kind="research_degree_navigation", title="三个学系的研究学位入口",
+        note=batch.get("researchNavigationNote", "这些入口来自生物医学院首页。点击进入对应学系，核对当期申请要求。"),
+        sourceIds=[batch.get("researchNavigationSourceId", homepage["id"])], entries=batch["researchEntrances"],
+    )]
+    catalog["academicEntryFollowups"].extend(batch["departmentFollowups"])
+
+
 def normalize_sources(packs):
     result = []
     for pack in packs:
@@ -677,32 +705,9 @@ def build_catalog():
     for field in ("sources", "faculty", "directories"):
         catalog[field].extend(cityu_bme[field])
     cityu_cbm = next(unit for unit in cityu_overview["units"] if unit["id"] == "cityu-1")
-    cbm_entrances = load("cityu-cbm-entrances-20261203.json")
-    college_homepage = cbm_entrances["sources"][0]
-    catalog["sources"].extend(cbm_entrances["sources"])
-    assert cbm_entrances["collegeUnitId"] == cityu_cbm["id"]
-    cityu_cbm.update(url=college_homepage["url"], entryBodyStatus="body_read", readMethod=college_homepage["readMethod"])
-    cityu_cbm.pop("accessNote", None)
-    cityu_cbm["sourceIds"].append(college_homepage["id"])
-    cbm_homepages = {row["url"]: row["retrievedUrl"] for row in cbm_entrances["departmentFollowups"]}
-    assert set(cbm_homepages) == {child["url"] for child in cityu_cbm["children"]}
-    for child in cityu_cbm["children"]:
-        child["inventorySourceIds"] = [college_homepage["id"]]
-        child["inventoryListing"] = dict(
-            name=child["name"], url=cbm_homepages[child["url"]], sourceIds=child["inventorySourceIds"],
-        )
-        child["supervisionEligibility"] = child["availability"] = "unknown"
-    cityu_cbm["organizationReview"] = dict(
-        status="listed_children_matched", checkedAt=college_homepage["checkedAt"],
-        listedChildren=len(cityu_cbm["children"]), sourceIds=[college_homepage["id"]],
-        summary=college_homepage["claims"][0], organizationComplete=False, facultyComplete=False,
-    )
-    cityu_cbm["relatedNavigationGroups"] = [dict(
-        kind="research_degree_navigation", title="三个学系的研究学位入口",
-        note="这些入口来自生物医学院首页。点击进入对应学系，核对当期申请要求。",
-        sourceIds=[college_homepage["id"]], entries=cbm_entrances["researchEntrances"],
-    )]
-    catalog["academicEntryFollowups"].extend(cbm_entrances["departmentFollowups"])
+    add_cityu_college_entrances(catalog, cityu_overview, load("cityu-cbm-entrances-20261203.json"))
+    computing_entrances = load("cityu-computing-entrances-20261203.json")
+    add_cityu_college_entrances(catalog, cityu_overview, computing_entrances)
     cityu_cbm["staffEntries"].extend(
         dict(entry, enumerationComplete=False, teacherProfilesTotal=None, profileLeads=[])
         for entry in cityu_bme["staffEntries"]
@@ -4326,6 +4331,29 @@ def build_catalog():
     )
     neuro_program.update(entryUrl=neuro_page["url"], cycleVerified=False)
     catalog["programs"].append(neuro_program)
+
+    computing_admission_id = computing_entrances["researchNavigationSourceId"]
+    bios_page = next(source for source in computing_entrances["sources"] if source["id"] == "cityu-bios-rpg-20261203")
+    bios_program = program(
+        "cityu-bios-rpg", "cityu", "生物统计学研究学位", ["MPhil", "PhD"],
+        "生物统计学系 MPhil 和 PhD。全日制学制分别为 2 年和 4 年，兼读制分别为 4 年和 8 年。",
+        "unknown", "学系页提供研究学位联络和研究生院入口，申请前是否必须联络导师待核。", [bios_page["id"]],
+        "博士生入学后须在全日制 10–24 个月或兼读制 20–48 个月内通过资格考试。", [bios_page["id"]],
+        [], [bios_page["id"]],
+        "学系官网列学位和培养安排，当期申请轮次、截止及具体材料待核。",
+        cycle=None,
+    )
+    bios_program.update(entryUrl=bios_page["url"], cycleVerified=False)
+    catalog["programs"].append(bios_program)
+    for project in catalog["programs"]:
+        if project["id"] in {"cityu-cs-rpg", "cityu-ds-phd-2027", bios_program["id"]}:
+            project["sourceIds"].append(computing_admission_id)
+            project.setdefault("requirements", []).append({
+                "label": "计算学院英语与六级适用范围",
+                "text": "学院列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5。托福和雅思成绩在提交时须仍处于两年有效期内。常规申请可个案考虑 CET-6 490，香港博士研究生奖学金计划不接受 CET。",
+                "action": "按考试日期与申请途径核对成绩，使用六级成绩前向学院确认适用条件。",
+                "sourceIds": [computing_admission_id],
+            })
 
     for project in catalog["programs"]:
         if project["universityId"] != "cityu" or project.get("cycleVerified") is False:

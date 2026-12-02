@@ -1378,6 +1378,7 @@
       "sourceIds": [
         "cityu-cs",
         "cityu-steps",
+        "cityu-cc-admission-overview-20261203",
         "cityu-rpg-steps-20261201",
         "cityu-rpg-entrance-20261201",
         "cityu-rpg-apply-fee-20261201",
@@ -1413,6 +1414,14 @@
           "action": "进一步核实港城大CS当期校级及学院英语分数、考试形式和有效期",
           "sourceIds": [
             "cityu-cs"
+          ]
+        },
+        {
+          "label": "计算学院英语与六级适用范围",
+          "text": "学院列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5。托福和雅思成绩在提交时须仍处于两年有效期内。常规申请可个案考虑 CET-6 490，香港博士研究生奖学金计划不接受 CET。",
+          "action": "按考试日期与申请途径核对成绩，使用六级成绩前向学院确认适用条件。",
+          "sourceIds": [
+            "cityu-cc-admission-overview-20261203"
           ]
         },
         {
@@ -12958,6 +12967,7 @@
       "sourceIds": [
         "cityu-ds-phd-2027-catalogue",
         "cityu-steps",
+        "cityu-cc-admission-overview-20261203",
         "cityu-rpg-steps-20261201",
         "cityu-rpg-entrance-20261201",
         "cityu-rpg-apply-fee-20261201",
@@ -12988,6 +12998,14 @@
           "action": "核对推荐和中英文材料，再提交网申。",
           "sourceIds": [
             "cityu-ds-phd-2027-catalogue"
+          ]
+        },
+        {
+          "label": "计算学院英语与六级适用范围",
+          "text": "学院列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5。托福和雅思成绩在提交时须仍处于两年有效期内。常规申请可个案考虑 CET-6 490，香港博士研究生奖学金计划不接受 CET。",
+          "action": "按考试日期与申请途径核对成绩，使用六级成绩前向学院确认适用条件。",
+          "sourceIds": [
+            "cityu-cc-admission-overview-20261203"
           ]
         },
         {
@@ -27858,6 +27876,48 @@
       "evidenceNote": "学系页列学位名称，入学轮次、截止和附加申请条件待核。",
       "entryUrl": "https://www.cityu.edu.hk/neuro/edu/rpg.htm",
       "cycleVerified": false
+    },
+    {
+      "id": "cityu-bios-rpg",
+      "universityId": "cityu",
+      "name": "生物统计学研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": null,
+      "scope": "生物统计学系 MPhil 和 PhD。全日制学制分别为 2 年和 4 年，兼读制分别为 4 年和 8 年。",
+      "contact": {
+        "status": "unknown",
+        "text": "学系页提供研究学位联络和研究生院入口，申请前是否必须联络导师待核。",
+        "sourceIds": [
+          "cityu-bios-rpg-20261203"
+        ]
+      },
+      "selection": {
+        "text": "博士生入学后须在全日制 10–24 个月或兼读制 20–48 个月内通过资格考试。",
+        "sourceIds": [
+          "cityu-bios-rpg-20261203"
+        ]
+      },
+      "deadlines": [],
+      "sourceIds": [
+        "cityu-bios-rpg-20261203",
+        "cityu-cc-admission-overview-20261203"
+      ],
+      "evidenceNote": "学系官网列学位和培养安排，当期申请轮次、截止及具体材料待核。",
+      "entryUrl": "https://www.cityu.edu.hk/bios/pg/research.htm",
+      "cycleVerified": false,
+      "requirements": [
+        {
+          "label": "计算学院英语与六级适用范围",
+          "text": "学院列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5。托福和雅思成绩在提交时须仍处于两年有效期内。常规申请可个案考虑 CET-6 490，香港博士研究生奖学金计划不接受 CET。",
+          "action": "按考试日期与申请途径核对成绩，使用六级成绩前向学院确认适用条件。",
+          "sourceIds": [
+            "cityu-cc-admission-overview-20261203"
+          ]
+        }
+      ]
     }
   ],
   "faculty": [
@@ -260859,6 +260919,206 @@
       "providedBySourceId": "cityu-cbm-college-homepage-20261203"
     },
     {
+      "id": "cityu-cc-college-homepage-20261203",
+      "url": "https://www.cityu.edu.hk/cc/about-us/about-college",
+      "originalUrl": "https://www.cityu.edu.hk/cc/about-us/about-college",
+      "retrievedUrl": "https://www.cityu.edu.hk/cc/about-us/about-college",
+      "title": "About the College | College of Computing",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "f64a5b1d507f9d1f78144a378c1bc3c09fe1507b56297be821f17277ebbc2791",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学院介绍页的直属学系。",
+      "claims": [
+        "学院介绍列生物统计、计算机科学和数据科学三个直属学系。"
+      ],
+      "knownIssues": [
+        "入学时间、指导资格和实际名额另核。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/bios/",
+        "https://www.cs.cityu.edu.hk/",
+        "https://www.ds.cityu.edu.hk/"
+      ],
+      "listedNames": [
+        "Department of Biostatistics",
+        "Department of Computer Science",
+        "Department of Data Science"
+      ]
+    },
+    {
+      "id": "cityu-cc-admission-overview-20261203",
+      "url": "https://www.cityu.edu.hk/cc/programmes/research-degree-programmes/admission-overview",
+      "originalUrl": "https://www.cityu.edu.hk/cc/programmes/research-degree-programmes/admission-overview",
+      "retrievedUrl": "https://www.cityu.edu.hk/cc/programmes/research-degree-programmes/admission-overview",
+      "title": "Admission Overview | College of Computing",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "f64a5b1d507f9d1f78144a378c1bc3c09fe1507b56297be821f17277ebbc2791",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "研究学位项目链接及英语要求。",
+      "claims": [
+        "学院招生页列生物统计和计算机科学 MPhil 与 PhD，以及数据科学 PhD。",
+        "常规轮可个案考虑 CET-6 490。香港博士研究生奖学金计划不接受 CET。"
+      ],
+      "knownIssues": [
+        "入学时间、指导资格和实际名额另核。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/bios/pg/research.htm#Research%20Postgraduate%20Programme",
+        "https://www.cs.cityu.edu.hk/academic-programmes/master-philosophy-doctor-philosophy/admissions",
+        "https://www.ds.cityu.edu.hk/programmes/postgraduate-programmes/phd-programme-data-science"
+      ],
+      "listedResearchDegrees": [
+        {
+          "name": "Department of Biostatistics",
+          "degrees": [
+            "MPhil",
+            "PhD"
+          ]
+        },
+        {
+          "name": "Department of Computer Science",
+          "degrees": [
+            "MPhil",
+            "PhD"
+          ]
+        },
+        {
+          "name": "Department of Data Science",
+          "degrees": [
+            "PhD"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cityu-cc-bios-homepage-20261203",
+      "url": "https://www.cityu.edu.hk/bios/",
+      "originalUrl": "https://www.cityu.edu.hk/bios/",
+      "retrievedUrl": "https://www.cityu.edu.hk/bios/",
+      "title": "Department of Biostatistics | City University of Hong Kong",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "ee81646dbd6e9535018bf89f2a19529d1edc928c410ce7cded8b721b0a6e0a02",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学系首页与实际列出的人员栏目。",
+      "claims": [
+        "生物统计学系首页已读，可查看该系人员栏目。"
+      ],
+      "knownIssues": [
+        "入学时间、指导资格和实际名额另核。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/bios/people/index.htm#AcademicStaff",
+        "https://www.cityu.edu.hk/bios/people/index.htm#DistinguishedVisitingProfessor",
+        "https://www.cityu.edu.hk/bios/people/index.htm#AffiliateMember",
+        "https://www.cityu.edu.hk/bios/people/index.htm#ResearchStudents"
+      ],
+      "providedBySourceId": "cityu-cc-college-homepage-20261203"
+    },
+    {
+      "id": "cityu-cc-cs-homepage-20261203",
+      "url": "https://www.cs.cityu.edu.hk/",
+      "originalUrl": "http://www.cs.cityu.edu.hk/",
+      "retrievedUrl": "https://www.cs.cityu.edu.hk/",
+      "title": "Department of Computer Science",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "ee81646dbd6e9535018bf89f2a19529d1edc928c410ce7cded8b721b0a6e0a02",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学系首页与实际列出的人员栏目。",
+      "claims": [
+        "计算机科学系首页已读，可查看该系人员栏目。"
+      ],
+      "knownIssues": [
+        "入学时间、指导资格和实际名额另核。"
+      ],
+      "discoveredLinks": [
+        "https://www.cs.cityu.edu.hk/en/people/academic-staff",
+        "https://www.cs.cityu.edu.hk/en/people/research-professors",
+        "https://www.cs.cityu.edu.hk/en/people/emeritus-professor",
+        "https://www.cs.cityu.edu.hk/en/people/honorary-professors",
+        "https://www.cs.cityu.edu.hk/en/people/adjunct-professors",
+        "https://www.cs.cityu.edu.hk/en/people/affiliate-faculty",
+        "https://www.cs.cityu.edu.hk/en/people/teaching-staff",
+        "https://www.cs.cityu.edu.hk/en/people/research-staff",
+        "https://www.cs.cityu.edu.hk/en/people/research-students",
+        "https://www.cs.cityu.edu.hk/en/people/support-staff",
+        "https://www.cs.cityu.edu.hk/en/people/visitors"
+      ],
+      "providedBySourceId": "cityu-cc-college-homepage-20261203"
+    },
+    {
+      "id": "cityu-cc-ds-homepage-20261203",
+      "url": "https://www.ds.cityu.edu.hk/",
+      "originalUrl": "https://www.cityu.edu.hk/sdsc/",
+      "retrievedUrl": "https://www.ds.cityu.edu.hk/",
+      "title": "Department of Data Science",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "ee81646dbd6e9535018bf89f2a19529d1edc928c410ce7cded8b721b0a6e0a02",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学系首页与实际列出的人员栏目。",
+      "claims": [
+        "数据科学系首页已读，可查看该系人员栏目。"
+      ],
+      "knownIssues": [
+        "入学时间、指导资格和实际名额另核。"
+      ],
+      "discoveredLinks": [
+        "https://www.ds.cityu.edu.hk/en/people/academic-staff",
+        "https://www.ds.cityu.edu.hk/en/people/research-professors",
+        "https://www.ds.cityu.edu.hk/en/people/distinguished-visiting-professors",
+        "https://www.ds.cityu.edu.hk/en/people/professor-practice",
+        "https://www.ds.cityu.edu.hk/en/people/adjunct-professors",
+        "https://www.ds.cityu.edu.hk/en/people/affiliate-members",
+        "https://www.ds.cityu.edu.hk/en/people/honorary-professors",
+        "https://www.ds.cityu.edu.hk/en/people/lecturers",
+        "https://www.ds.cityu.edu.hk/en/people/administrative-staff",
+        "https://www.ds.cityu.edu.hk/en/people/it-technical-staff",
+        "https://www.ds.cityu.edu.hk/en/people/phd-students"
+      ],
+      "providedBySourceId": "cityu-cc-college-homepage-20261203"
+    },
+    {
+      "id": "cityu-bios-rpg-20261203",
+      "url": "https://www.cityu.edu.hk/bios/pg/research.htm",
+      "originalUrl": "https://www.cityu.edu.hk/bios/pg/research.htm",
+      "retrievedUrl": "https://www.cityu.edu.hk/bios/pg/research.htm",
+      "title": "Department of Biostatistics | City University of Hong Kong",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "9219de296787319aa9bbef5938a5274a851efbeb31e17797f9e5dfd73e8469e6",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "生物统计学 MPhil 和 PhD 学制、课程与资格考。",
+      "claims": [
+        "学系列生物统计 MPhil 与 PhD，典型全日制分别 2 年与 4 年，兼读制分别 4 年与 8 年。",
+        "PhD 资格考在入学后全日制 10–24 个月或兼读制 20–48 个月内通过。"
+      ],
+      "knownIssues": [
+        "入学时间、指导资格和实际名额另核。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/pg/research-degree-programmes/apply-now",
+        "https://www.cityu.edu.hk/pg/research-degree-programmes/entrance-requirements",
+        "https://www.cityu.edu.hk/sgs/files/prospective/rpg/Admissions_Handbook.pdf",
+        "https://www.cityu.edu.hk/pg/research-degree-programmes"
+      ]
+    },
+    {
       "id": "cityu-bme-profile-yong-zhang-20261202",
       "url": "https://www.cityu.edu.hk/bme/yozhang/",
       "listedUrl": "https://www.cityu.edu.hk/bme/yozhang/",
@@ -378510,12 +378770,13 @@
           "id": "cityu-3",
           "name": "College of Computing",
           "kind": "college",
-          "url": null,
-          "entryBodyStatus": "not_read",
-          "readMethod": null,
+          "url": "https://www.cityu.edu.hk/cc/about-us/about-college",
+          "entryBodyStatus": "body_read",
+          "readMethod": "web_reader",
           "sourceIds": [
             "academic-map-cityu-unit-names",
-            "academic-map-cityu-research-areas"
+            "academic-map-cityu-research-areas",
+            "cityu-cc-college-homepage-20261203"
           ],
           "teacherProfilesTotal": null,
           "teacherReviewStatus": "pending",
@@ -378535,7 +378796,19 @@
               "staffRoutes": [],
               "failure": "入口返回网站访问检查页，尚未读到院系正文；保留原链接待核，不以HTTP200计作正文。",
               "responseKind": "access_challenge",
-              "classificationReviewedAt": "2026-10-27"
+              "classificationReviewedAt": "2026-10-27",
+              "inventorySourceIds": [
+                "cityu-cc-college-homepage-20261203"
+              ],
+              "inventoryListing": {
+                "name": "Department of Biostatistics",
+                "url": "https://www.cityu.edu.hk/bios/",
+                "sourceIds": [
+                  "cityu-cc-college-homepage-20261203"
+                ]
+              },
+              "supervisionEligibility": "unknown",
+              "availability": "unknown"
             },
             {
               "name": "Department of Computer Science",
@@ -378587,7 +378860,19 @@
                   "completeFacultyEnumeration": false
                 }
               ],
-              "failure": null
+              "failure": null,
+              "inventorySourceIds": [
+                "cityu-cc-college-homepage-20261203"
+              ],
+              "inventoryListing": {
+                "name": "Department of Computer Science",
+                "url": "https://www.cs.cityu.edu.hk/",
+                "sourceIds": [
+                  "cityu-cc-college-homepage-20261203"
+                ]
+              },
+              "supervisionEligibility": "unknown",
+              "availability": "unknown"
             },
             {
               "name": "Department of Data Science",
@@ -378604,11 +378889,92 @@
               "staffRoutes": [],
               "failure": "入口返回网站访问检查页，尚未读到院系正文；保留原链接待核，不以HTTP200计作正文。",
               "responseKind": "access_challenge",
-              "classificationReviewedAt": "2026-10-27"
+              "classificationReviewedAt": "2026-10-27",
+              "inventorySourceIds": [
+                "cityu-cc-college-homepage-20261203"
+              ],
+              "inventoryListing": {
+                "name": "Department of Data Science",
+                "url": "https://www.ds.cityu.edu.hk/",
+                "sourceIds": [
+                  "cityu-cc-college-homepage-20261203"
+                ]
+              },
+              "supervisionEligibility": "unknown",
+              "availability": "unknown"
             }
           ],
           "staffEntries": [],
-          "accessNote": "学院名称和下属学系已在官方研究学位页面核到；独立学院/学系入口、完整教师名单和分页继续核查。"
+          "organizationReview": {
+            "status": "listed_children_matched",
+            "checkedAt": "2026-12-03",
+            "listedChildren": 3,
+            "sourceIds": [
+              "cityu-cc-college-homepage-20261203"
+            ],
+            "summary": "学院介绍列生物统计、计算机科学和数据科学三个直属学系。",
+            "organizationComplete": false,
+            "facultyComplete": false
+          },
+          "relatedNavigationGroups": [
+            {
+              "kind": "research_degree_navigation",
+              "title": "三个学系的研究学位入口",
+              "note": "学院招生页按学系列出生物统计及计算机科学 MPhil/PhD 和数据科学 PhD，并说明各申请途径的英语成绩规则。",
+              "sourceIds": [
+                "cityu-cc-admission-overview-20261203"
+              ],
+              "entries": [
+                {
+                  "name": "生物统计学系 · 研究学位",
+                  "observedName": "Department of Biostatistics",
+                  "kind": "research_degree_navigation",
+                  "url": "https://www.cityu.edu.hk/bios/pg/research.htm#Research%20Postgraduate%20Programme",
+                  "offeredDegrees": [
+                    "MPhil",
+                    "PhD"
+                  ],
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown",
+                  "sourceIds": [
+                    "cityu-cc-admission-overview-20261203"
+                  ]
+                },
+                {
+                  "name": "计算机科学系 · 研究学位",
+                  "observedName": "Department of Computer Science",
+                  "kind": "research_degree_navigation",
+                  "url": "https://www.cs.cityu.edu.hk/academic-programmes/master-philosophy-doctor-philosophy/admissions",
+                  "offeredDegrees": [
+                    "MPhil",
+                    "PhD"
+                  ],
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown",
+                  "sourceIds": [
+                    "cityu-cc-admission-overview-20261203"
+                  ]
+                },
+                {
+                  "name": "数据科学系 · 研究学位",
+                  "observedName": "Department of Data Science",
+                  "kind": "research_degree_navigation",
+                  "url": "https://www.ds.cityu.edu.hk/programmes/postgraduate-programmes/phd-programme-data-science",
+                  "offeredDegrees": [
+                    "PhD"
+                  ],
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown",
+                  "sourceIds": [
+                    "cityu-cc-admission-overview-20261203"
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "cityu-4",
@@ -393378,6 +393744,57 @@
       "organizationComplete": false,
       "facultyComplete": false,
       "nextEntries": []
+    },
+    {
+      "url": "https://www.cityu.edu.hk/bios/",
+      "retrievedUrl": "https://www.cityu.edu.hk/bios/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "sourceIds": [
+        "cityu-cc-bios-homepage-20261203"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "ee81646dbd6e9535018bf89f2a19529d1edc928c410ce7cded8b721b0a6e0a02",
+      "summary": "生物统计学系首页已核读。学院官网提供该 HTTPS 地址，学系首页设有按任职类别区分的人员栏目。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": []
+    },
+    {
+      "url": "http://www.cs.cityu.edu.hk/",
+      "retrievedUrl": "https://www.cs.cityu.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "sourceIds": [
+        "cityu-cc-cs-homepage-20261203"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "ee81646dbd6e9535018bf89f2a19529d1edc928c410ce7cded8b721b0a6e0a02",
+      "summary": "计算机科学系首页已核读。学院官网提供该 HTTPS 地址，学系首页设有按任职类别区分的人员栏目。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": []
+    },
+    {
+      "url": "https://www.cityu.edu.hk/sdsc/",
+      "retrievedUrl": "https://www.ds.cityu.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "sourceIds": [
+        "cityu-cc-ds-homepage-20261203"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "ee81646dbd6e9535018bf89f2a19529d1edc928c410ce7cded8b721b0a6e0a02",
+      "summary": "数据科学系首页已核读。学院官网提供该 HTTPS 地址，学系首页设有按任职类别区分的人员栏目。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": []
     }
   ],
   "academicUnitNotes": [
@@ -393623,5 +394040,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:c3825761dbba07a79dcdd7b45ed2d52850503faec24482e4254da049f92b876e"
+  "snapshotId": "sha256:cc6c2c66a7e48bd72ee93fd3b44a6a1ce4ac3dffe09517af0d5cbc09149958ac"
 }
