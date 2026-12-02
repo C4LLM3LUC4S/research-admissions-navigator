@@ -1,0 +1,456 @@
+[
+  {
+    "collegeUnitId": "cityu-6",
+    "sources": [
+      {
+        "id": "cityu-science-college-homepage-20261203",
+        "url": "https://www.cityu.edu.hk/csci/about-us/academic-units",
+        "originalUrl": "https://www.cityu.edu.hk/csci/about-us/academic-units",
+        "retrievedUrl": "https://www.cityu.edu.hk/csci/about-us/academic-units",
+        "title": "Academic Units | College of Science",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "691a46adcc885bb332ad68cca3b1db5485d62beb65cd08420c82e2c31ff5c5cb",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学院官方学系导航。",
+        "claims": [
+          "理学院官网学术单位页明确列化学、数学和物理三个学系。"
+        ],
+        "knownIssues": [
+          "该页核读范围是学院导航或对应学系首页。教师主页与当期招生安排需另核。"
+        ],
+        "discoveredLinks": [
+          "https://www.cityu.edu.hk/chem/",
+          "https://www.cityu.edu.hk/ma/",
+          "https://www.cityu.edu.hk/phy/"
+        ],
+        "listedNames": [
+          "Department of Chemistry",
+          "Department of Mathematics",
+          "Department of Physics"
+        ]
+      },
+      {
+        "id": "cityu-chem-department-homepage-20261203",
+        "url": "https://www.cityu.edu.hk/chem/",
+        "originalUrl": "http://www.cityu.edu.hk/chem/",
+        "retrievedUrl": "https://www.cityu.edu.hk/chem/",
+        "title": "Department of Chemistry",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "691a46adcc885bb332ad68cca3b1db5485d62beb65cd08420c82e2c31ff5c5cb",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及页面列出的人事和研究学位入口。",
+        "claims": [
+          "化学系首页已核读。"
+        ],
+        "knownIssues": [
+          "该页核读范围是学院导航或对应学系首页。教师主页与当期招生安排需另核。"
+        ],
+        "discoveredLinks": [
+          "https://www.cityu.edu.hk/en/chem/people/academic-staff",
+          "https://www.cityu.edu.hk/en/chem/people/administrative-staff",
+          "https://www.cityu.edu.hk/en/chem/people/technical-staff",
+          "https://www.cityu.edu.hk/en/chem/people/research-staff",
+          "https://www.cityu.edu.hk/en/chem/people/research-students"
+        ],
+        "providedBySourceId": "cityu-science-college-homepage-20261203"
+      },
+      {
+        "id": "cityu-ma-department-homepage-20261203",
+        "url": "https://www.cityu.edu.hk/ma/",
+        "originalUrl": "http://www6.cityu.edu.hk/ma/",
+        "retrievedUrl": "https://www.cityu.edu.hk/ma/",
+        "title": "Department of Mathematics",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "691a46adcc885bb332ad68cca3b1db5485d62beb65cd08420c82e2c31ff5c5cb",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及页面列出的人事和研究学位入口。",
+        "claims": [
+          "数学系首页已核读。"
+        ],
+        "knownIssues": [
+          "该页核读范围是学院导航或对应学系首页。教师主页与当期招生安排需另核。"
+        ],
+        "discoveredLinks": [
+          "https://www.cityu.edu.hk/en/ma/about-us/ma-academic-faculty",
+          "https://www.cityu.edu.hk/en/ma/programmes/postgraduate/master-of-philosophy-mphil",
+          "https://www.cityu.edu.hk/en/ma/programmes/postgraduate/master-of-philosophy-mphil/cross-institutional-enrolment-scheme",
+          "https://www.cityu.edu.hk/en/ma/programmes/postgraduate/master-of-philosophy-mphil/research-graduates",
+          "https://www.cityu.edu.hk/ma/programmes/postgraduate/master-of-philosophy-mphil",
+          "https://www.cityu.edu.hk/ma/about-us/ma-academic-faculty"
+        ],
+        "providedBySourceId": "cityu-science-college-homepage-20261203"
+      },
+      {
+        "id": "cityu-phy-department-homepage-20261203",
+        "url": "https://www.cityu.edu.hk/phy/",
+        "originalUrl": "http://www.phy.cityu.edu.hk/home.aspx",
+        "retrievedUrl": "https://www.cityu.edu.hk/phy/",
+        "title": "Home | Department of Physics",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "691a46adcc885bb332ad68cca3b1db5485d62beb65cd08420c82e2c31ff5c5cb",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及页面列出的人事和研究学位入口。",
+        "claims": [
+          "物理学系首页已核读。"
+        ],
+        "knownIssues": [
+          "该页核读范围是学院导航或对应学系首页。教师主页与当期招生安排需另核。"
+        ],
+        "discoveredLinks": [
+          "https://www.cityu.edu.hk/en/phy/research-degree",
+          "https://www.cityu.edu.hk/en/phy/faculty",
+          "https://www.cityu.edu.hk/en/phy/stafflan/documents",
+          "https://www.cityu.edu.hk/phy/research-degree"
+        ],
+        "providedBySourceId": "cityu-science-college-homepage-20261203"
+      }
+    ],
+    "departmentFollowups": [
+      {
+        "url": "http://www.cityu.edu.hk/chem/",
+        "retrievedUrl": "https://www.cityu.edu.hk/chem/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-chem-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "691a46adcc885bb332ad68cca3b1db5485d62beb65cd08420c82e2c31ff5c5cb",
+        "summary": "化学系首页已核读，链接由学院官网提供。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": []
+      },
+      {
+        "url": "http://www6.cityu.edu.hk/ma/",
+        "retrievedUrl": "https://www.cityu.edu.hk/ma/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-ma-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "691a46adcc885bb332ad68cca3b1db5485d62beb65cd08420c82e2c31ff5c5cb",
+        "summary": "数学系首页已核读，链接由学院官网提供。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": []
+      },
+      {
+        "url": "http://www.phy.cityu.edu.hk/home.aspx",
+        "retrievedUrl": "https://www.cityu.edu.hk/phy/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-phy-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "691a46adcc885bb332ad68cca3b1db5485d62beb65cd08420c82e2c31ff5c5cb",
+        "summary": "物理学系首页已核读，链接由学院官网提供。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": []
+      }
+    ]
+  },
+  {
+    "collegeUnitId": "cityu-4",
+    "sources": [
+      {
+        "id": "cityu-engineering-college-homepage-20261203",
+        "url": "https://www.cityu.edu.hk/ceng/programmes/research-degree-programmes",
+        "originalUrl": "https://www.cityu.edu.hk/ceng/programmes/research-degree-programmes",
+        "retrievedUrl": "https://www.cityu.edu.hk/ceng/programmes/research-degree-programmes",
+        "title": "Research Degree Programmes | College of Engineering",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "d915071ed345457ac482a60249de03bedb10da8a35105f4cc7f122be1def8539",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学院官方学系导航。",
+        "claims": [
+          "工程学院研究学位页列出建筑学及土木工程、电机工程、材料科学与工程、机械工程及系统工程五个学系。校级研究方向页的数字差异保留在原记录中。"
+        ],
+        "knownIssues": [
+          "该页核读范围是学院导航或对应学系首页。教师主页与当期招生安排需另核。"
+        ],
+        "discoveredLinks": [
+          "https://www.cityu.edu.hk/ace/",
+          "https://www.ee.cityu.edu.hk/",
+          "https://www.cityu.edu.hk/mse/",
+          "https://www.cityu.edu.hk/mne/",
+          "https://www.cityu.edu.hk/sye/"
+        ],
+        "listedNames": [
+          "Department of Architecture and Civil Engineering",
+          "Department of Electrical Engineering",
+          "Department of Materials Science and Engineering",
+          "Department of Mechanical Engineering",
+          "Department of Systems Engineering"
+        ]
+      },
+      {
+        "id": "cityu-ace-department-homepage-20261203",
+        "url": "https://www.cityu.edu.hk/ace/",
+        "originalUrl": "https://www.cityu.edu.hk/ace/",
+        "retrievedUrl": "https://www.cityu.edu.hk/ace/",
+        "title": "Department of Architecture and Civil Engineering | City University of Hong Kong",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "d915071ed345457ac482a60249de03bedb10da8a35105f4cc7f122be1def8539",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及页面列出的人事和研究学位入口。",
+        "claims": [
+          "建筑学及土木工程学系首页已核读。"
+        ],
+        "knownIssues": [
+          "该页核读范围是学院导航或对应学系首页。教师主页与当期招生安排需另核。"
+        ],
+        "discoveredLinks": [
+          "https://www.cityu.edu.hk/en/ace/programmes-admissions/research-degree-programmes",
+          "https://www.cityu.edu.hk/en/ace/people/academic-staff",
+          "https://www.cityu.edu.hk/en/ace/people/departmental-advisory-committee-members",
+          "https://www.cityu.edu.hk/en/ace/people/administrative-staff",
+          "https://www.cityu.edu.hk/en/ace/people/technical-staff"
+        ],
+        "providedBySourceId": "cityu-engineering-college-homepage-20261203"
+      },
+      {
+        "id": "cityu-ee-department-homepage-20261203",
+        "url": "https://www.ee.cityu.edu.hk/",
+        "originalUrl": "http://www.ee.cityu.edu.hk/home/",
+        "retrievedUrl": "https://www.ee.cityu.edu.hk/",
+        "title": "Department of Electrical Engineering",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "d915071ed345457ac482a60249de03bedb10da8a35105f4cc7f122be1def8539",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及页面列出的人事和研究学位入口。",
+        "claims": [
+          "电机工程系首页已核读。"
+        ],
+        "knownIssues": [
+          "该页核读范围是学院导航或对应学系首页。教师主页与当期招生安排需另核。"
+        ],
+        "discoveredLinks": [
+          "https://www.ee.cityu.edu.hk/en/people/academic_staff/faculty",
+          "https://www.ee.cityu.edu.hk/en/people/academic_staff/adjunct_professors",
+          "https://www.ee.cityu.edu.hk/en/people/academic_staff/honorary_professors",
+          "https://www.ee.cityu.edu.hk/en/people/academic_staff/emeritus_professors",
+          "https://www.ee.cityu.edu.hk/en/people/administrative_staff",
+          "https://www.ee.cityu.edu.hk/en/people/technical_staff",
+          "https://www.ee.cityu.edu.hk/en/people/people_dac",
+          "https://www.ee.cityu.edu.hk/en/news_and_award/faculty_awards/2026",
+          "https://www.ee.cityu.edu.hk/en/news_and_award/faculty_awards/2025",
+          "https://www.ee.cityu.edu.hk/en/news_and_award/faculty_awards/2024",
+          "https://www.ee.cityu.edu.hk/en/news_and_award/faculty_awards/2023",
+          "https://www.ee.cityu.edu.hk/en/news_and_award/faculty_awards/2022",
+          "https://www.ee.cityu.edu.hk/en/news_and_award/faculty_awards/2021",
+          "https://www.ee.cityu.edu.hk/en/news_and_award/faculty_awards/2020"
+        ],
+        "providedBySourceId": "cityu-engineering-college-homepage-20261203"
+      },
+      {
+        "id": "cityu-mse-department-homepage-20261203",
+        "url": "https://www.cityu.edu.hk/mse/",
+        "originalUrl": "http://www.cityu.edu.hk/mse/",
+        "retrievedUrl": "https://www.cityu.edu.hk/mse/",
+        "title": "Home | Department of Materials Science and Engineering",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "d915071ed345457ac482a60249de03bedb10da8a35105f4cc7f122be1def8539",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及页面列出的人事和研究学位入口。",
+        "claims": [
+          "材料科学与工程学系首页已核读。"
+        ],
+        "knownIssues": [
+          "该页核读范围是学院导航或对应学系首页。教师主页与当期招生安排需另核。"
+        ],
+        "discoveredLinks": [
+          "https://www.cityu.edu.hk/en/mse/people/faculty",
+          "https://www.cityu.edu.hk/en/mse/people/administrative",
+          "https://www.cityu.edu.hk/en/mse/people/technical",
+          "https://www.cityu.edu.hk/en/mse/people/academicians",
+          "https://www.cityu.edu.hk/en/mse/people/highly-cited-researchers",
+          "https://www.cityu.edu.hk/en/mse/people/fellows-conferred-by-esteemed-societies",
+          "https://www.cityu.edu.hk/en/mse/people/distinguished-visiting-professors",
+          "https://www.cityu.edu.hk/en/mse/people/past-head",
+          "https://www.cityu.edu.hk/en/mse/prospective-students/admission/research-degree",
+          "https://www.cityu.edu.hk/en/mse/current-students/research-degree/curriculum",
+          "https://www.cityu.edu.hk/en/mse/news-and-awards/news/all-news/2026/11/20/11-mse-faculty-members-honoured-as-the-highly-cited-researchers-hici-2026",
+          "https://www.cityu.edu.hk/mse/people/past-head",
+          "https://www.cityu.edu.hk/mse/people/faculty"
+        ],
+        "providedBySourceId": "cityu-engineering-college-homepage-20261203"
+      },
+      {
+        "id": "cityu-mne-department-homepage-20261203",
+        "url": "https://www.cityu.edu.hk/mne/",
+        "originalUrl": "http://www.cityu.edu.hk/mne/",
+        "retrievedUrl": "https://www.cityu.edu.hk/mne/",
+        "title": "MNE | Department of Mechanical Engineering",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "d915071ed345457ac482a60249de03bedb10da8a35105f4cc7f122be1def8539",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及页面列出的人事和研究学位入口。",
+        "claims": [
+          "机械工程学系首页已核读。"
+        ],
+        "knownIssues": [
+          "该页核读范围是学院导航或对应学系首页。教师主页与当期招生安排需另核。"
+        ],
+        "discoveredLinks": [
+          "https://www.cityu.edu.hk/en/mne/people",
+          "https://www.cityu.edu.hk/en/mne/people/academic-staff",
+          "https://www.cityu.edu.hk/en/mne/people/administrative-staff",
+          "https://www.cityu.edu.hk/en/mne/people/technical-staff",
+          "https://www.cityu.edu.hk/en/mne/people/adjunct-professor",
+          "https://www.cityu.edu.hk/en/mne/programmes/doctor-philosophy-phd-and-master-philosophy-mphil"
+        ],
+        "providedBySourceId": "cityu-engineering-college-homepage-20261203"
+      },
+      {
+        "id": "cityu-sye-department-homepage-20261203",
+        "url": "https://www.cityu.edu.hk/sye/",
+        "originalUrl": "http://www.cityu.edu.hk/sye/",
+        "retrievedUrl": "https://www.cityu.edu.hk/sye/",
+        "title": "Department of Systems Engineering (SYE) | Department of Systems Engineering | City University of Hong Kong",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "d915071ed345457ac482a60249de03bedb10da8a35105f4cc7f122be1def8539",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及页面列出的人事和研究学位入口。",
+        "claims": [
+          "系统工程学系首页已核读。"
+        ],
+        "knownIssues": [
+          "该页核读范围是学院导航或对应学系首页。教师主页与当期招生安排需另核。"
+        ],
+        "discoveredLinks": [
+          "https://www.cityu.edu.hk/sye/stafflist.htm",
+          "https://www.cityu.edu.hk/sye/staffittechnical.htm",
+          "https://www.cityu.edu.hk/sye/phdmphil.htm"
+        ],
+        "providedBySourceId": "cityu-engineering-college-homepage-20261203"
+      }
+    ],
+    "departmentFollowups": [
+      {
+        "url": "https://www.cityu.edu.hk/ace/",
+        "retrievedUrl": "https://www.cityu.edu.hk/ace/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-ace-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "d915071ed345457ac482a60249de03bedb10da8a35105f4cc7f122be1def8539",
+        "summary": "建筑学及土木工程学系首页已核读，链接由学院官网提供。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": []
+      },
+      {
+        "url": "http://www.ee.cityu.edu.hk/home/",
+        "retrievedUrl": "https://www.ee.cityu.edu.hk/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-ee-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "d915071ed345457ac482a60249de03bedb10da8a35105f4cc7f122be1def8539",
+        "summary": "电机工程系首页已核读，链接由学院官网提供。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": []
+      },
+      {
+        "url": "http://www.cityu.edu.hk/mse/",
+        "retrievedUrl": "https://www.cityu.edu.hk/mse/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-mse-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "d915071ed345457ac482a60249de03bedb10da8a35105f4cc7f122be1def8539",
+        "summary": "材料科学与工程学系首页已核读，链接由学院官网提供。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": []
+      },
+      {
+        "url": "http://www.cityu.edu.hk/mne/",
+        "retrievedUrl": "https://www.cityu.edu.hk/mne/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-mne-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "d915071ed345457ac482a60249de03bedb10da8a35105f4cc7f122be1def8539",
+        "summary": "机械工程学系首页已核读，链接由学院官网提供。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": []
+      },
+      {
+        "url": "http://www.cityu.edu.hk/sye/",
+        "retrievedUrl": "https://www.cityu.edu.hk/sye/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-sye-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "d915071ed345457ac482a60249de03bedb10da8a35105f4cc7f122be1def8539",
+        "summary": "系统工程学系首页已核读，链接由学院官网提供。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": []
+      }
+    ]
+  }
+]

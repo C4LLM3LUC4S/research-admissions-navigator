@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a50",
-  "stage": "alpha50_cityu_computing_entrances",
+  "version": "0.1.0a51",
+  "stage": "alpha51_cityu_engineering_science_entrances",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -10,14 +10,14 @@
     "programme_or_route_cards": 188,
     "degree_routes": 321,
     "faculty": 2691,
-    "official_sources": 4388,
+    "official_sources": 4398,
     "programmes_with_partial_requirements": 186,
     "requirement_items": 782,
     "programmes_with_partial_finances": 184,
     "finance_items": 380,
     "official_directory_entries": 158,
     "teacher_linked_sources": 963,
-    "total_sources": 5327,
+    "total_sources": 5337,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -501,10 +501,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "接入港城大计算学院与生物统计、计算机科学、数据科学三个学系的当前官网。",
-    "新增生物统计研究学位卡，核对计算学院不同申请途径的英语成绩规则。"
+    "接入港城大理学院和工程学院的官网导航，核对八个直属学系的当前首页。",
+    "工程学院页面具名列出五个学系。校级研究方向页的数字差异保留在原记录中。"
   ],
-  "catalogue_snapshot": "sha256:da1d23bfa35dca54f2de4310b868a2bc8e09fba55c5159aa68ae1e51c7f54705",
+  "catalogue_snapshot": "sha256:01823106d6e019f59e2e3581df4c84274a2308d892e3a0ee6d9013020fcc90e0",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
