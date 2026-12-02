@@ -1,0 +1,114 @@
+{
+  "sources": [
+    {
+      "id": "cityu-cbm-bme-research-20261203",
+      "url": "https://www.cityu.edu.hk/cbm/research-programmes-bme.htm",
+      "title": "Research Programmes (BME) | College of Biomedicine | City University of Hong Kong",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "b84f8db599b71aa82a882fb86a343429e4a96c9d4cb49e5c0d5388a7f10de735",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学院研究学位入口正文与学系链接。",
+      "claims": [
+        "学院列出四组生物医学工程研究方向，提供学系 MPhil/PhD 主页。"
+      ],
+      "knownIssues": [
+        "学院导航说明研究范围；申请条件以对应的学系和研究生院页面为准。"
+      ]
+    },
+    {
+      "id": "cityu-cbm-bms-research-20261203",
+      "url": "https://www.cityu.edu.hk/cbm/research-programmes-bms.htm",
+      "title": "Research Programmes (BMS) | College of Biomedicine | City University of Hong Kong",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "b84f8db599b71aa82a882fb86a343429e4a96c9d4cb49e5c0d5388a7f10de735",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学院研究学位入口正文与学系链接。",
+      "claims": [
+        "学院说明生物医学科学系的研究方向，提供学系研究学位主页。"
+      ],
+      "knownIssues": [
+        "学院导航说明研究范围；申请条件以对应的学系和研究生院页面为准。"
+      ]
+    },
+    {
+      "id": "cityu-cbm-neuro-research-20261203",
+      "url": "https://www.cityu.edu.hk/cbm/research-programmes-ns.htm",
+      "title": "Research Programmes (NS) | College of Biomedicine | City University of Hong Kong",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "b84f8db599b71aa82a882fb86a343429e4a96c9d4cb49e5c0d5388a7f10de735",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学院研究学位入口正文与学系链接。",
+      "claims": [
+        "学院说明神经科学系的研究方向，提供学系研究学位主页。"
+      ],
+      "knownIssues": [
+        "学院导航说明研究范围；申请条件以对应的学系和研究生院页面为准。"
+      ]
+    },
+    {
+      "id": "cityu-bms-phd-20261203",
+      "url": "https://www.cityu.edu.hk/bms/pg/rpg.htm",
+      "title": "PhD | CityUHK BMS",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "b84f8db599b71aa82a882fb86a343429e4a96c9d4cb49e5c0d5388a7f10de735",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学系研究学位页面正文。",
+      "claims": [
+        "学系招生页显示生物医学科学 PhD。主轮截至 2026-12-01 23:59，逾期申请按剩余名额考虑。",
+        "页面另列在读 MPhil 课程文件。"
+      ],
+      "knownIssues": [
+        "本条招生记录的核实范围为 PhD。逾期是否受理及余位须以网申状态为准。"
+      ]
+    },
+    {
+      "id": "cityu-neuro-rpg-20261203",
+      "url": "https://www.cityu.edu.hk/neuro/edu/rpg.htm",
+      "title": "MPhil/PhD | CityUHK Neuroscience",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "b84f8db599b71aa82a882fb86a343429e4a96c9d4cb49e5c0d5388a7f10de735",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学系研究学位页面正文。",
+      "claims": [
+        "学系页明确列 MPhil/PhD，可访问课程目录、师资名录及研究生院。"
+      ],
+      "knownIssues": [
+        "项目页未注明当期申请轮次、时间或学系附加材料。"
+      ]
+    },
+    {
+      "id": "cityu-bms-phd-checksheet-20261203",
+      "url": "https://www.cityu.edu.hk/bms/doc/pg/rpg/adm-checksheet.pdf",
+      "title": "Check Sheet for PhD Application | CityU BMS",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "da0d67a07d1484fbdf2e39f70f501096a3e9cb9115caff17e801ff41904da997",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学系博士申请清单正文。",
+      "claims": [
+        "BMS2/P 博士申请者须上传清单和意向导师同意邮件，并安排两份学术推荐报告。",
+        "HKPFS 申请者还要向推荐人发送推荐报告表。"
+      ],
+      "knownIssues": [
+        "清单为 BMS2/P 博士网申材料，不作为录取结果或实时名额依据。"
+      ]
+    }
+  ]
+}
