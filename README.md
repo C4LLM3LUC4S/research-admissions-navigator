@@ -2,7 +2,7 @@
 
 想申请研究型硕士或博士，却不知道从哪里查起？这个工具先帮你看清项目要求，找到值得进一步了解的老师，再把申请准备整理成能继续推进的清单。
 
-可以查港大、港中文、港科大、港理工、港城大、港中文（深圳）和港科大（广州）。当前整理了 1487 份教师研究与任职资料、76 个院系或人员目录入口，覆盖计算机、AI、控制、机械、材料、能源、数学统计等方向。先看[学院和学系清单](ACADEMIC_COVERAGE.md)找单位，再按研究词找老师；想了解各校还缺哪些资料，可看[覆盖说明](COVERAGE.md)。
+可以查港大、港中文、港科大、港理工、港城大、港中文（深圳）和港科大（广州）。先看[学院和学系清单](ACADEMIC_COVERAGE.md)找单位，再按研究词找老师。当前项目、教师档案和目录入口的数量见[版本状态表](STATUS.json)，核读范围见[覆盖说明](COVERAGE.md)。
 
 ## 打开方式
 
@@ -33,7 +33,7 @@ python -m unittest discover -s tests -p test_catalog_validation.py
 5. 教师卡片先显示最多六个简短研究词，其他词可展开；简介中的长句不再重复成标签。检索仍使用完整已核关键词，折叠不会减少搜索范围。教师卡片可展开“继续看个人主页与研究档案”。链接来自院系页面，已读正文和仍待整理分开标明；个人网站不是学校招生政策。对感兴趣的老师，打开研究依据、收藏或加入跟进待办。先读主页与近期工作，核对对应的申请项目、学位和轮次，再决定是否联系。方向相关只意味着值得继续了解，当前名额另外确认。
 6. 在“我的清单”导出完整备份，并保留这一版目录。换设备或隔天使用时载入；原文件不会修改，研究关键词和旧资料版本线索保存在历史中，页面使用当前目录。
 
-“看院系目录”中，已做完整枚举的分类会列出每个人的进度。例如港科大CSE Regular本轮列出53个不同主页，读到38个，15个网络超时。它只是这组目录的整理进度，不是导师名额或全校覆盖率。
+在“看院系目录”可查看各组名录的主页核读进度。展开卡片可核对逐人状态及官网来源。名额和指导资格请按申请项目及入学轮次确认。
 
 “目前的学习阶段”和“英语准备情况”只提供准备提醒，不判定资格、换算GPA或给录取概率。不同项目可能接受不同考试形式：不要把一家学校的规则复制到另一家。
 
@@ -60,7 +60,7 @@ python -m unittest discover -s tests -p test_catalog_validation.py
 
 ## English
 
-An early alpha for research-degree applicants to explore official programme rules, faculty research and practical next steps, online or from an offline download. Current partial coverage includes 1378 faculty research records, 68 official directory entries and 40 programme/application routes across seven institutions. The academic map lists schools and departments still to review; these counts do not describe all potential supervisors. Some MPhil degrees belong to integrated MPhil-PhD schemes and are not standalone application routes; each card explains its own conditions. Concrete research keywords, follow-up tasks and portable backups help applicants continue investigating. Programme, degree, campus and intake remain separate. Research overlap does not establish recruitment availability or admission probability. Personal notes stay in the browser; there is no public experience-submission backend.
+Yanxiang helps research-degree applicants find official application requirements, faculty research and academic directories across seven institutions. Use the web or offline edition to search research topics, save faculty profiles and track application tasks. See [version status](STATUS.json) for current counts and the [academic map](ACADEMIC_COVERAGE.md) for review progress. Check the official programme information for eligibility, supervision and availability. Personal notes stay in the browser and can be exported as a backup.
 
 
 先在“看院系目录”查看[七校学院与师资整理进度](ACADEMIC_COVERAGE.md)，再进入具体学院和下属学系。学校架构、待核个人页与已整理研究方向的人数分别显示，不把当前收录量当作全部老师。
@@ -68,11 +68,7 @@ An early alpha for research-degree applicants to explore official programme rule
 新增的生命科学与生物工程、化学工程分类只帮助找研究线索，不是对申请资格的自动判断。备份使用这些新分类时，请用本版或更新版本继续整理；旧版无法识别的新分类不应手工删掉后强行载入。
 
 
-港科大理学院本批接续物理与纳米研究学位入口，并补充43份明确研究资料；学校总档案缺研究说明的条目会另核学系页。教学、研究、访问和荣休身份不自动证明可指导资格；个人网站未注明年度的正面或负面提示保留原范围。五个学系入口已列出，其他专业和系内其他人员分类仍在核查，不能把当前人数当全集。
-
-理工科资料继续优先补齐：逐校核理学院与工程学院，再沿学系的全部师资类别、分页和个人主页整理。数学系本批新增52份研究、4位沿用原编号；教学和附属等身份不当导师资格，未收录不等于不能申请。
-
-院系名录有研究介绍、但没有提供个人主页时，卡片会明确说明，并链接到该名录中的研究原文。可以照常检索、收藏和保存备份；指导资格、可申请学位和实时余位仍需核实。旧备份格式保持，含本次新增编号的备份请用本版或更新版打开；旧版没有这些资料，不能凭空恢复它们。
+院系名录有研究介绍时，可从卡片打开官网原文并收藏。卡片会标出名录提供的个人主页和任职类别。备份中含有新版档案时，请用同版或更新版本打开。
 
 
 ### 搜索专业、院系和研究方向
