@@ -714,6 +714,27 @@ def build_catalog():
     for field in ("sourceIds", "directorySourceIds", "academicUnitIds"):
         bms_existing[field] = list(dict.fromkeys(bms_existing.get(field, []) + bms_existing_update[field]))
     bms_existing["identityNote"] = " ".join(filter(None, (bms_existing.get("identityNote"), bms_existing_update["identityNote"])))
+    bms_census = cityu_bms["directories"][0]["census"]
+    bms_rows = {row["profileUrl"]: row for row in bms_census["entries"]}
+    bms_followup = load("cityu-bms-faculty-followup-20261202.json")
+    catalog["sources"].extend(bms_followup["sources"])
+    catalog["faculty"].extend(bms_followup["faculty"])
+    for update in bms_followup["rosterUpdates"]:
+        bms_rows[update["profileUrl"]].update(update)
+    for existing_update in bms_followup["existingFacultyUpdates"]:
+        existing = next(record for record in catalog["faculty"] if record["id"] == existing_update["id"])
+        assert existing["profileUrl"] == existing_update["sameIdentity"]
+        for field in ("sourceIds", "directorySourceIds", "keywordSourceIds", "academicUnitIds", "researchKeywords", "topics"):
+            existing[field] = list(dict.fromkeys(existing.get(field, []) + existing_update[field]))
+        for field in ("profileUrl", "reviewedProfileUrl", "department", "summary", "researchBasis", "profileBodyStatus", "availability"):
+            existing[field] = existing_update[field]
+        existing["identityNote"] = " ".join(filter(None, (existing.get("identityNote"), existing_update["identityNote"])))
+    bms_pending = Counter(row["reviewStatus"] for row in bms_rows.values() if not row["profileRead"])
+    bms_census.update(
+        profilesRead=sum(row["profileRead"] for row in bms_rows.values()),
+        profilesFailed=sum(bms_pending.values()),
+        pendingReasonCounts=dict(bms_pending),
+    )
     sse_routes = load("cuhksz-sse-research-routes-20261106.json")
     catalog["sources"].extend(sse_routes["sources"])
     catalog["programs"].extend(sse_routes["programmes"])
