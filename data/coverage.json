@@ -4,8 +4,8 @@
   "counts": {
     "universities": 7,
     "programs": 185,
-    "faculty": 2632,
-    "sources": 5239,
+    "faculty": 2649,
+    "sources": 5259,
     "funding": 1,
     "degreeRoutes": 316,
     "facultyByUniversity": {
@@ -14,10 +14,10 @@
       "hkust": 536,
       "hkustgz": 241,
       "polyu": 603,
-      "cityu": 162,
+      "cityu": 179,
       "cuhksz": 398
     },
-    "unknownRecruitment": 2623,
+    "unknownRecruitment": 2640,
     "dateOnlyDeadlines": 225,
     "programsWithRequirements": 184,
     "requirementItems": 777,
