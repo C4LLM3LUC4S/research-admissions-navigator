@@ -426,7 +426,7 @@ class ProgrammeUniquenessChecks(unittest.TestCase):
     def test_cityu_stem_energy_bme_programmes_keep_department_differences_and_2027_scope(self):
         catalog = builder.build_catalog()
         by_id = {p['id']: p for p in catalog['programs']}
-        self.assertEqual(len([p for p in catalog['programs'] if p['universityId'] == 'cityu']), 15)
+        self.assertEqual(len([p for p in catalog['programs'] if p['universityId'] == 'cityu']), 16)
         sye = by_id['cityu-sye-rpg-2027']
         see = by_id['cityu-see-rpg-2027']
         ma = by_id['cityu-ma-rpg-2027']
@@ -444,6 +444,14 @@ class ProgrammeUniquenessChecks(unittest.TestCase):
         self.assertFalse(neuroscience['cycleVerified'])
         self.assertIsNone(neuroscience['cycle'])
         self.assertEqual(neuroscience['deadlines'], [])
+        bios = by_id['cityu-bios-rpg']
+        self.assertEqual(bios['degrees'], ['MPhil', 'PhD'])
+        self.assertFalse(bios['cycleVerified'])
+        for pid in ('cityu-bios-rpg', 'cityu-cs-rpg', 'cityu-ds-phd-2027'):
+            college_req = next(req for req in by_id[pid]['requirements'] if req['label'] == '计算学院英语与六级适用范围')
+            self.assertIn('个案考虑 CET-6 490', college_req['text'])
+            self.assertIn('香港博士研究生奖学金计划不接受 CET', college_req['text'])
+        self.assertEqual(by_id['cityu-ds-phd-2027']['degrees'], ['PhD'])
 
 
 if __name__ == "__main__":
