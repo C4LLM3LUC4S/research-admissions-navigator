@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a44",
-  "stage": "alpha44_cityu_bms_directory_complete",
+  "version": "0.1.0a45",
+  "stage": "alpha45_cityu_neuroscience_roster",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-02",
   "working_name": "研向",
@@ -10,14 +10,14 @@
     "programme_or_route_cards": 185,
     "degree_routes": 316,
     "faculty": 2677,
-    "official_sources": 4357,
+    "official_sources": 4358,
     "programmes_with_partial_requirements": 184,
     "requirement_items": 777,
     "programmes_with_partial_finances": 184,
     "finance_items": 380,
-    "official_directory_entries": 156,
+    "official_directory_entries": 158,
     "teacher_linked_sources": 963,
-    "total_sources": 5296,
+    "total_sources": 5297,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -37,6 +37,11 @@
     "cityu_bms_observed_profiles": 30,
     "cityu_bms_profiles_read": 30,
     "cityu_bms_profiles_pending": 0,
+    "cityu_neuro_academic_observed": 16,
+    "cityu_neuro_academic_profiles_read": 3,
+    "cityu_neuro_academic_profiles_pending": 13,
+    "cityu_neuro_visiting_observed": 1,
+    "cityu_neuro_visiting_profiles_pending": 1,
     "gz_robotics": {
       "current_observed_cards": 25,
       "profiles_read": 25,
@@ -495,11 +500,11 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "完成港城大生物医学科学系 Faculty 名录余下 12 份官方个人页核读，30 个名录入口现已全部正文核读。",
-    "新增 12 条研究档案；跨神经科学系、跨生物医学科学系的任职保持明确，名录列名不当作导师资格或当期名额。",
-    "三处 PhD 或岗位机会单独标为教师自述，不取代学校正式招生要求，也不推断实时余位、申请资格或录取结果。"
+    "补入港城大神经科学系官网名录：16 名 Academic Faculty 与 1 名 Distinguished Visiting Professor 分开保存。",
+    "复用賀菊方、李嬰、陳㬢三份已核官方个人页和既有身份，不重复生成研究档案；其余 14 份个人正文保留待核。",
+    "Adjunct Professor(s) 区的 yyy zzz、xxx.htm 与省略号联系方式判定为页面模板占位符，不计为真实人员。"
   ],
-  "catalogue_snapshot": "sha256:9506009e0b02c14c1b804241868f3ad4101d36140cceb87d24336b71b8dc7572",
+  "catalogue_snapshot": "sha256:87ff02823a7d234ea2b6b08d87f8380ac862c0e806aa55c655a1e6e439cdd2aa",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,

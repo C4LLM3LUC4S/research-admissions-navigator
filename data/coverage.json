@@ -5,7 +5,7 @@
     "universities": 7,
     "programs": 185,
     "faculty": 2677,
-    "sources": 5296,
+    "sources": 5297,
     "funding": 1,
     "degreeRoutes": 316,
     "facultyByUniversity": {
@@ -23,7 +23,7 @@
     "requirementItems": 777,
     "programsWithFinances": 184,
     "financeItems": 380,
-    "officialDirectories": 156,
+    "officialDirectories": 158,
     "directoriesByUniversity": {
       "hku": 35,
       "cuhk": 23,
@@ -31,7 +31,7 @@
       "hkustgz": 15,
       "cuhksz": 10,
       "polyu": 33,
-      "cityu": 14
+      "cityu": 16
     },
     "academicUnitRows": 66,
     "listedChildUnits": 235
