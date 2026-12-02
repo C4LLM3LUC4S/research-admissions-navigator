@@ -701,6 +701,19 @@ def build_catalog():
         profilesFailed=sum(pending.values()),
         pendingReasonCounts=dict(pending),
     )
+    cityu_bms = load("cityu-bms-faculty-20261202.json")
+    for field in ("sources", "faculty", "directories"):
+        catalog[field].extend(cityu_bms[field])
+    cityu_cbm["staffEntries"].extend(
+        dict(entry, enumerationComplete=False, teacherProfilesTotal=None, profileLeads=[])
+        for entry in cityu_bms["staffEntries"]
+    )
+    bms_existing_update = cityu_bms["existingFacultyUpdate"]
+    bms_existing = next(record for record in catalog["faculty"] if record["id"] == bms_existing_update["id"])
+    assert bms_existing["profileUrl"] == bms_existing_update["sameIdentity"]
+    for field in ("sourceIds", "directorySourceIds", "academicUnitIds"):
+        bms_existing[field] = list(dict.fromkeys(bms_existing.get(field, []) + bms_existing_update[field]))
+    bms_existing["identityNote"] = " ".join(filter(None, (bms_existing.get("identityNote"), bms_existing_update["identityNote"])))
     sse_routes = load("cuhksz-sse-research-routes-20261106.json")
     catalog["sources"].extend(sse_routes["sources"])
     catalog["programs"].extend(sse_routes["programmes"])
