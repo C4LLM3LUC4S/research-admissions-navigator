@@ -1496,3 +1496,15 @@ test('cross-school backup import loads the complete ID set before replacing or e
  const restored=JSON.parse(await h.downloads.at(-1).blob.text());
  assert.equal('facultySchools' in restored,false);assert.deepEqual(restored.shortlist,savedIds);assert.deepEqual(restored.sourceIds,backup.sourceIds);
 });
+test('CityU engineering, science, energy and BME cards preserve distinct contact and requirement rules',async()=>{
+ const h=harness(),el=id=>h.byId.get(id);h.select('cityu','PhD',[]);await el('profile-form').emit('input');await el('show-programs').emit('click');
+ const see=el('results').children.find(c=>h.walk(c).some(n=>n.tagName==='h3'&&n.textContent==='能源及环境研究学位'));
+ const sye=el('results').children.find(c=>h.walk(c).some(n=>n.tagName==='h3'&&n.textContent==='系统工程研究学位'));
+ const mne=el('results').children.find(c=>h.walk(c).some(n=>n.tagName==='h3'&&n.textContent==='机械工程研究学位'));
+ assert.ok(see && sye && mne);
+ assert.match(see.textContent,/必须联系|一页研究计划|28,700/);
+ assert.match(sye.textContent,/16 学分|非强制/);
+ assert.match(mne.textContent,/强烈建议/);
+ await h.walk(see).find(n=>n.tagName==='button'&&n.textContent==='把这一步加入待办 ＋').emit('click');
+ assert.match(el('tasks').textContent,/能源及环境研究学位/);
+});
