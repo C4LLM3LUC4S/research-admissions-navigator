@@ -673,6 +673,14 @@ def build_catalog():
     cityu_central = load("cityu-central-academic-list-20261202.json")
     catalog["sources"].extend(cityu_central["sources"])
     cityu_overview["centralListReview"] = cityu_central["centralList"]
+    cityu_bme = load("cityu-bme-faculty-20261202.json")
+    for field in ("sources", "faculty", "directories"):
+        catalog[field].extend(cityu_bme[field])
+    cityu_cbm = next(unit for unit in cityu_overview["units"] if unit["id"] == "cityu-1")
+    cityu_cbm["staffEntries"].extend(
+        dict(entry, enumerationComplete=False, teacherProfilesTotal=None, profileLeads=[])
+        for entry in cityu_bme["staffEntries"]
+    )
     sse_routes = load("cuhksz-sse-research-routes-20261106.json")
     catalog["sources"].extend(sse_routes["sources"])
     catalog["programs"].extend(sse_routes["programmes"])
