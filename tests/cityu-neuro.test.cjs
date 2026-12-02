@@ -42,8 +42,33 @@ test('three body-read cross-department identities are reused without duplicates'
   }
 });
 
-test('roster-only batch adds no unreviewed research profile', () => {
+test('initial roster adds no unreviewed research profile', () => {
   assert.equal(batch.faculty, undefined);
   assert.equal(catalog.directories.filter(row => row.id === 'cityu-neuro-faculty').length, 1);
   assert.equal(catalog.directories.filter(row => row.id === 'cityu-neuro-visiting').length, 1);
+});
+
+test('follow-up links all reviewed pages and scopes recruitment claims', () => {
+  const followup = JSON.parse(fs.readFileSync(path.join(root, 'data/research/cityu-neuro-faculty-remaining-20261202.json'), 'utf8'));
+  assert.equal(followup.sources.length, 14);
+  assert.equal(new Set(followup.rosterUpdates.map(row => row.profileUrl)).size, 14);
+  for (const [id, total] of [['cityu-neuro-faculty', 16], ['cityu-neuro-visiting', 1]]) {
+    const {census} = catalog.directories.find(row => row.id === id);
+    assert.equal(census.profilesRead, total);
+    assert.equal(census.profilesFailed, 0);
+    assert.deepEqual(census.pendingReasonCounts, {});
+    for (const entry of census.entries) {
+      const faculty = catalog.faculty.find(row => row.id === entry.facultyId);
+      assert.ok(faculty.sourceIds.includes(entry.linkedSourceId));
+      assert.equal(faculty.availability.state, 'unknown');
+    }
+  }
+  assert.equal(followup.faculty.filter(row => row.applicationNotes.length > 0).length, 9);
+  for (const record of followup.faculty) {
+    assert.equal(catalog.faculty.filter(row => row.reviewedProfileUrl === record.profileUrl).length, 1);
+    assert.ok(record.applicationNotes.every(note => note.kind === 'teacher_statement'));
+  }
+  for (const id of ['cityu-neuro-sungchil-yang', 'cityu-neuro-xiaowei-zhu']) {
+    assert.equal(followup.faculty.find(row => row.id === id).applicationNotes[0].degrees, undefined);
+  }
 });

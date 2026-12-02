@@ -751,6 +751,32 @@ def build_catalog():
         existing["identityNote"] = " ".join(
             filter(None, (existing.get("identityNote"), existing_update["identityNote"]))
         )
+    neuro_followup = load("cityu-neuro-faculty-remaining-20261202.json")
+    catalog["sources"].extend(neuro_followup["sources"])
+    catalog["faculty"].extend(neuro_followup["faculty"])
+    neuro_directories = {row["id"]: row for row in cityu_neuro["directories"]}
+    for update in neuro_followup["rosterUpdates"]:
+        directory = neuro_directories[update["directoryId"]]
+        entry = next(row for row in directory["census"]["entries"] if row["profileUrl"] == update["profileUrl"])
+        assert entry["reviewStatus"] == "not_read"
+        entry.update({key: value for key, value in update.items() if key != "directoryId"})
+    for directory in neuro_directories.values():
+        census = directory["census"]
+        pending = Counter(row["reviewStatus"] for row in census["entries"] if not row["profileRead"])
+        census.update(
+            profilesRead=sum(row["profileRead"] for row in census["entries"]),
+            profilesFailed=sum(pending.values()),
+            pendingReasonCounts=dict(pending),
+        )
+    neuro_directories["cityu-neuro-faculty"]["coverageNotes"] = (
+        "同页 16 名 Academic Faculty 已完整列入并全部正文核读；三份跨系既有档案复用，其余十三份新增研究档案。"
+    )
+    neuro_directories["cityu-neuro-visiting"]["coverageNotes"] = (
+        "访问教授与 Academic Faculty 分开；本页一名 Distinguished Visiting Professor 已正文核读。"
+    )
+    next(entry for entry in cityu_cbm["staffEntries"] if entry["label"] == "神经科学系 · Academic Faculty")[
+        "scopeNote"
+    ] = neuro_directories["cityu-neuro-faculty"]["coverageNotes"]
     sse_routes = load("cuhksz-sse-research-routes-20261106.json")
     catalog["sources"].extend(sse_routes["sources"])
     catalog["programs"].extend(sse_routes["programmes"])
