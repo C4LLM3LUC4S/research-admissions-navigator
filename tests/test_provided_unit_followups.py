@@ -12,9 +12,17 @@ class ProvidedFollowupTests(unittest.TestCase):
         with self.assertRaisesRegex(AssertionError,'provided by the actual unit body'):b.validate(c)
 
     def test_a_supplied_entry_cannot_borrow_another_body_or_date(self):
-        for field,value in [('bodySha256','0'*64),('checkedAt','2026-11-06')]:
-            with self.subTest(field=field):
-                c=b.build_catalog();row=next(e for e in c['academicEntryFollowups'] if '/department-of-architecture/' in e['url']);row[field]=value
-                with self.assertRaisesRegex(AssertionError,'retain its actual body and date'):b.validate(c)
+        cases = [
+            ("https://www.arch.hku.hk/departments-and-divisions/department-of-architecture/", "bodySha256", "0" * 64),
+            ("https://www.arch.hku.hk/departments-and-divisions/department-of-architecture/", "checkedAt", "2026-11-06"),
+            ("http://www.cityu.edu.hk/bme/", "readReceiptSha256", "0" * 64),
+        ]
+        for url, field, value in cases:
+            with self.subTest(field=field, url=url):
+                catalog = b.build_catalog()
+                followup = next(entry for entry in catalog["academicEntryFollowups"] if entry["url"] == url)
+                followup[field] = value
+                with self.assertRaisesRegex(AssertionError, "retain its actual receipt and date"):
+                    b.validate(catalog)
 
 if __name__=='__main__':unittest.main()

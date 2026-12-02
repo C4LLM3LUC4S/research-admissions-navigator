@@ -1,8 +1,8 @@
 {
-  "version": "0.1.0a47",
-  "stage": "alpha47_directory_progress",
+  "version": "0.1.0a48",
+  "stage": "alpha48_cityu_cbm_entrances",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
-  "checked_date": "2026-12-02",
+  "checked_date": "2026-12-03",
   "working_name": "研向",
   "scope": "七校研究型硕博申请导航；逐校列学院与学系，整理部分教师研究方向及项目要求，持续扩充专业。不是完整导师库。",
   "counts": {
@@ -10,14 +10,14 @@
     "programme_or_route_cards": 185,
     "degree_routes": 316,
     "faculty": 2691,
-    "official_sources": 4372,
+    "official_sources": 4376,
     "programmes_with_partial_requirements": 184,
     "requirement_items": 777,
     "programmes_with_partial_finances": 184,
     "finance_items": 380,
     "official_directory_entries": 158,
     "teacher_linked_sources": 963,
-    "total_sources": 5311,
+    "total_sources": 5315,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -501,9 +501,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "院系目录卡片直接显示主页核读进度，展开卡片可查看逐人名单与资料来源。"
+    "港城大生物医学院及下属三个学系的官网首页均已核读，并从院系目录接入。",
+    "学院卡片列出三个学系的研究学位入口。各入口的当期申请要求还待核对。"
   ],
-  "catalogue_snapshot": "sha256:d9fbbcffd30c6bf319aa1b376827167a197b1a6e61dd7e9a27593e319c013d1e",
+  "catalogue_snapshot": "sha256:b48f40142452d89a6a2a8b1183c18120d27ba4e30642691a258495d8c931af5c",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,

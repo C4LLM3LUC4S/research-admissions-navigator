@@ -14,7 +14,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-CHECKED = "2026-12-02"
+CHECKED = "2026-12-03"
 BASE_SOURCE_DATE = "2026-10-26"
 CYCLE = "2027/28"
 TAGS = ("人工智能", "机器学习", "计算机视觉", "自然语言处理", "机器人与控制", "数据挖掘", "网络与系统", "理论与优化", "数学与统计", "金融与精算", "生物医学与健康", "软件工程与编程语言", "网络安全", "人机交互", "数据库与数据系统", "计算机图形学", "计算机音乐与音频", "环境与可持续发展", "物理与化学", "材料与能源", "土木与机械工程", "经济与管理", "人文与社会科学", "教育学", "设计与创意", "旅游与酒店管理", "电子与集成电路", "生命科学与生物工程", "化学工程")
@@ -677,6 +677,32 @@ def build_catalog():
     for field in ("sources", "faculty", "directories"):
         catalog[field].extend(cityu_bme[field])
     cityu_cbm = next(unit for unit in cityu_overview["units"] if unit["id"] == "cityu-1")
+    cbm_entrances = load("cityu-cbm-entrances-20261203.json")
+    college_homepage = cbm_entrances["sources"][0]
+    catalog["sources"].extend(cbm_entrances["sources"])
+    assert cbm_entrances["collegeUnitId"] == cityu_cbm["id"]
+    cityu_cbm.update(url=college_homepage["url"], entryBodyStatus="body_read", readMethod=college_homepage["readMethod"])
+    cityu_cbm.pop("accessNote", None)
+    cityu_cbm["sourceIds"].append(college_homepage["id"])
+    cbm_homepages = {row["url"]: row["retrievedUrl"] for row in cbm_entrances["departmentFollowups"]}
+    assert set(cbm_homepages) == {child["url"] for child in cityu_cbm["children"]}
+    for child in cityu_cbm["children"]:
+        child["inventorySourceIds"] = [college_homepage["id"]]
+        child["inventoryListing"] = dict(
+            name=child["name"], url=cbm_homepages[child["url"]], sourceIds=child["inventorySourceIds"],
+        )
+        child["supervisionEligibility"] = child["availability"] = "unknown"
+    cityu_cbm["organizationReview"] = dict(
+        status="listed_children_matched", checkedAt=college_homepage["checkedAt"],
+        listedChildren=len(cityu_cbm["children"]), sourceIds=[college_homepage["id"]],
+        summary=college_homepage["claims"][0], organizationComplete=False, facultyComplete=False,
+    )
+    cityu_cbm["relatedNavigationGroups"] = [dict(
+        kind="research_degree_navigation", title="三个学系的研究学位入口",
+        note="这些入口来自生物医学院首页。点击进入对应学系，核对当期申请要求。",
+        sourceIds=[college_homepage["id"]], entries=cbm_entrances["researchEntrances"],
+    )]
+    catalog["academicEntryFollowups"].extend(cbm_entrances["departmentFollowups"])
     cityu_cbm["staffEntries"].extend(
         dict(entry, enumerationComplete=False, teacherProfilesTotal=None, profileLeads=[])
         for entry in cityu_bme["staffEntries"]
@@ -4544,12 +4570,16 @@ def validate(catalog):
             assert "bodySha256" not in followup, "Failed handshake has no response body receipt"
             continue
         assert followup["bodyStatus"] == "body_read"
+        validate_read_receipt(followup)
+        receipt_key = "readReceiptSha256" if "readReceiptSha256" in followup else "bodySha256"
         refs(followup["sourceIds"])
         for sid in followup["sourceIds"]:
             source = sources[sid]
             validate_read_receipt(source)
             assert source["originalUrl"] == followup["url"] and source["retrievedUrl"] == followup["retrievedUrl"], "Unit follow-up must bind its own original and actual URL"
-            assert source["bodySha256"] == followup["bodySha256"] and source["checkedAt"] == followup["checkedAt"], "Unit follow-up must retain its actual body and date"
+            assert source.get(receipt_key) == followup[receipt_key] and source["checkedAt"] == followup["checkedAt"], "Unit follow-up must retain its actual receipt and date"
+            if provider_id := source.get("providedBySourceId"):
+                assert provider_id in sources and source["retrievedUrl"] in sources[provider_id]["discoveredLinks"]
         chain = followup.get("unitNavigationChain", [])
         if chain:
             assert sources[chain[0]["sourceId"]]["originalUrl"] == followup["url"]

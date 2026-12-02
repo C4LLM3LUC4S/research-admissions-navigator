@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedDate": "2026-12-02",
+  "checkedDate": "2026-12-03",
   "cycle": "2027/28",
   "universities": [
     {
@@ -260651,6 +260651,115 @@
       ]
     },
     {
+      "id": "cityu-cbm-college-homepage-20261203",
+      "url": "https://www.cityu.edu.hk/cbm/",
+      "originalUrl": "https://www.cityu.edu.hk/cbm/",
+      "retrievedUrl": "https://www.cityu.edu.hk/cbm/",
+      "title": "Home | College of Biomedicine | City University of Hong Kong",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "9f782b651fb8e17da0d311ac71534cb9666cbb138062da821112ec06da668a5e",
+      "scope": "学院首页所列学系及各系研究学位入口。",
+      "claims": [
+        "学院首页列出生物医学工程学系、生物医学科学系及神经科学系，并分别提供研究学位入口。"
+      ],
+      "knownIssues": [
+        "研究学位入口的当期要求另核。"
+      ],
+      "listedNames": [
+        "Department of Biomedical Engineering",
+        "Department of Biomedical Sciences",
+        "Department of Neuroscience"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/bme/",
+        "https://www.cityu.edu.hk/bms/",
+        "https://www.cityu.edu.hk/neuro/",
+        "https://www.cityu.edu.hk/cbm/research-programmes-bme.htm",
+        "https://www.cityu.edu.hk/cbm/research-programmes-bms.htm",
+        "https://www.cityu.edu.hk/cbm/research-programmes-ns.htm"
+      ]
+    },
+    {
+      "id": "cityu-cbm-bme-homepage-20261203",
+      "url": "https://www.cityu.edu.hk/bme/",
+      "originalUrl": "http://www.cityu.edu.hk/bme/",
+      "retrievedUrl": "https://www.cityu.edu.hk/bme/",
+      "title": "What's New | Department of Biomedical Engineering | City University of Hong Kong",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "9f782b651fb8e17da0d311ac71534cb9666cbb138062da821112ec06da668a5e",
+      "scope": "学系首页及人员栏目入口。",
+      "claims": [
+        "生物医学工程学系官网首页可查看学系信息和人员栏目。"
+      ],
+      "knownIssues": [
+        "常规 HTTP 客户端返回访问检查页。正文核查使用网页读取工具。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/bme/staff-acad.htm",
+        "https://www.cityu.edu.hk/bme/staff-adjunct.htm",
+        "https://www.cityu.edu.hk/bme/staff-distinguished.htm"
+      ],
+      "providedBySourceId": "cityu-cbm-college-homepage-20261203"
+    },
+    {
+      "id": "cityu-cbm-bms-homepage-20261203",
+      "url": "https://www.cityu.edu.hk/bms/",
+      "originalUrl": "http://www.cityu.edu.hk/bms/",
+      "retrievedUrl": "https://www.cityu.edu.hk/bms/",
+      "title": "CityUHK BMS | Department of Biomedical Sciences, City University of Hong Kong",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "9f782b651fb8e17da0d311ac71534cb9666cbb138062da821112ec06da668a5e",
+      "scope": "学系首页及人员栏目入口。",
+      "claims": [
+        "生物医学科学系官网首页可查看学系信息和人员栏目。"
+      ],
+      "knownIssues": [
+        "常规 HTTP 客户端返回访问检查页。正文核查使用网页读取工具。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/bms/about/overview.htm",
+        "https://www.cityu.edu.hk/bms/people/faculty.htm"
+      ],
+      "providedBySourceId": "cityu-cbm-college-homepage-20261203"
+    },
+    {
+      "id": "cityu-cbm-neuro-homepage-20261203",
+      "url": "https://www.cityu.edu.hk/neuro/",
+      "originalUrl": "https://www.cityu.edu.hk/neuro/",
+      "retrievedUrl": "https://www.cityu.edu.hk/neuro/",
+      "title": "Department of Neuroscience | City University of Hong Kong",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "9f782b651fb8e17da0d311ac71534cb9666cbb138062da821112ec06da668a5e",
+      "scope": "学系首页及人员栏目入口。",
+      "claims": [
+        "神经科学系官网首页可查看学系信息和人员栏目。"
+      ],
+      "knownIssues": [
+        "常规 HTTP 客户端返回访问检查页。正文核查使用网页读取工具。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/neuro/about/overview.htm",
+        "https://www.cityu.edu.hk/neuro/people/faculty.htm"
+      ],
+      "providedBySourceId": "cityu-cbm-college-homepage-20261203"
+    },
+    {
       "id": "cityu-bme-profile-yong-zhang-20261202",
       "url": "https://www.cityu.edu.hk/bme/yozhang/",
       "listedUrl": "https://www.cityu.edu.hk/bme/yozhang/",
@@ -376617,12 +376726,13 @@
           "id": "cityu-1",
           "name": "College of Biomedicine",
           "kind": "college",
-          "url": null,
-          "entryBodyStatus": "not_read",
-          "readMethod": null,
+          "url": "https://www.cityu.edu.hk/cbm/",
+          "entryBodyStatus": "body_read",
+          "readMethod": "web_reader",
           "sourceIds": [
             "academic-map-cityu-unit-names",
-            "academic-map-cityu-research-areas"
+            "academic-map-cityu-research-areas",
+            "cityu-cbm-college-homepage-20261203"
           ],
           "teacherProfilesTotal": null,
           "teacherReviewStatus": "pending",
@@ -376640,7 +376750,19 @@
               "staffRoutes": [],
               "failure": "入口返回网站访问检查页，尚未读到院系正文；保留原链接待核，不以HTTP200计作正文。",
               "responseKind": "access_challenge",
-              "classificationReviewedAt": "2026-10-27"
+              "classificationReviewedAt": "2026-10-27",
+              "inventorySourceIds": [
+                "cityu-cbm-college-homepage-20261203"
+              ],
+              "inventoryListing": {
+                "name": "Department of Biomedical Engineering",
+                "url": "https://www.cityu.edu.hk/bme/",
+                "sourceIds": [
+                  "cityu-cbm-college-homepage-20261203"
+                ]
+              },
+              "supervisionEligibility": "unknown",
+              "availability": "unknown"
             },
             {
               "name": "Department of Biomedical Sciences",
@@ -376655,7 +376777,19 @@
               "staffRoutes": [],
               "failure": "入口返回网站访问检查页，尚未读到院系正文；保留原链接待核，不以HTTP200计作正文。",
               "responseKind": "access_challenge",
-              "classificationReviewedAt": "2026-10-27"
+              "classificationReviewedAt": "2026-10-27",
+              "inventorySourceIds": [
+                "cityu-cbm-college-homepage-20261203"
+              ],
+              "inventoryListing": {
+                "name": "Department of Biomedical Sciences",
+                "url": "https://www.cityu.edu.hk/bms/",
+                "sourceIds": [
+                  "cityu-cbm-college-homepage-20261203"
+                ]
+              },
+              "supervisionEligibility": "unknown",
+              "availability": "unknown"
             },
             {
               "name": "Department of Neuroscience",
@@ -376672,7 +376806,19 @@
               "staffRoutes": [],
               "failure": "入口返回网站访问检查页，尚未读到院系正文；保留原链接待核，不以HTTP200计作正文。",
               "responseKind": "access_challenge",
-              "classificationReviewedAt": "2026-10-27"
+              "classificationReviewedAt": "2026-10-27",
+              "inventorySourceIds": [
+                "cityu-cbm-college-homepage-20261203"
+              ],
+              "inventoryListing": {
+                "name": "Department of Neuroscience",
+                "url": "https://www.cityu.edu.hk/neuro/",
+                "sourceIds": [
+                  "cityu-cbm-college-homepage-20261203"
+                ]
+              },
+              "supervisionEligibility": "unknown",
+              "availability": "unknown"
             }
           ],
           "staffEntries": [
@@ -376845,7 +376991,65 @@
               "profileLeads": []
             }
           ],
-          "accessNote": "学院名称和下属学系已在官方研究学位页面核到；独立学院/学系入口、完整教师名单和分页继续核查。"
+          "organizationReview": {
+            "status": "listed_children_matched",
+            "checkedAt": "2026-12-03",
+            "listedChildren": 3,
+            "sourceIds": [
+              "cityu-cbm-college-homepage-20261203"
+            ],
+            "summary": "学院首页列出生物医学工程学系、生物医学科学系及神经科学系，并分别提供研究学位入口。",
+            "organizationComplete": false,
+            "facultyComplete": false
+          },
+          "relatedNavigationGroups": [
+            {
+              "kind": "research_degree_navigation",
+              "title": "三个学系的研究学位入口",
+              "note": "这些入口来自生物医学院首页。点击进入对应学系，核对当期申请要求。",
+              "sourceIds": [
+                "cityu-cbm-college-homepage-20261203"
+              ],
+              "entries": [
+                {
+                  "name": "生物医学工程学系 · 研究学位",
+                  "observedName": "Department of Biomedical Engineering",
+                  "kind": "research_degree_navigation",
+                  "url": "https://www.cityu.edu.hk/cbm/research-programmes-bme.htm",
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown",
+                  "sourceIds": [
+                    "cityu-cbm-college-homepage-20261203"
+                  ]
+                },
+                {
+                  "name": "生物医学科学系 · 研究学位",
+                  "observedName": "Department of Biomedical Sciences",
+                  "kind": "research_degree_navigation",
+                  "url": "https://www.cityu.edu.hk/cbm/research-programmes-bms.htm",
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown",
+                  "sourceIds": [
+                    "cityu-cbm-college-homepage-20261203"
+                  ]
+                },
+                {
+                  "name": "神经科学系 · 研究学位",
+                  "observedName": "Department of Neuroscience",
+                  "kind": "research_degree_navigation",
+                  "url": "https://www.cityu.edu.hk/cbm/research-programmes-ns.htm",
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown",
+                  "sourceIds": [
+                    "cityu-cbm-college-homepage-20261203"
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "cityu-2",
@@ -392893,6 +393097,57 @@
           "availability": "unknown"
         }
       ]
+    },
+    {
+      "url": "http://www.cityu.edu.hk/bme/",
+      "retrievedUrl": "https://www.cityu.edu.hk/bme/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "sourceIds": [
+        "cityu-cbm-bme-homepage-20261203"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "9f782b651fb8e17da0d311ac71534cb9666cbb138062da821112ec06da668a5e",
+      "summary": "生物医学工程学系首页已核读。学院首页提供当前官网地址，学系首页设有人员栏目。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": []
+    },
+    {
+      "url": "http://www.cityu.edu.hk/bms/",
+      "retrievedUrl": "https://www.cityu.edu.hk/bms/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "sourceIds": [
+        "cityu-cbm-bms-homepage-20261203"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "9f782b651fb8e17da0d311ac71534cb9666cbb138062da821112ec06da668a5e",
+      "summary": "生物医学科学系首页已核读。学院首页提供当前官网地址，学系首页设有人员栏目。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": []
+    },
+    {
+      "url": "https://www.cityu.edu.hk/neuro/",
+      "retrievedUrl": "https://www.cityu.edu.hk/neuro/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "sourceIds": [
+        "cityu-cbm-neuro-homepage-20261203"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "9f782b651fb8e17da0d311ac71534cb9666cbb138062da821112ec06da668a5e",
+      "summary": "神经科学系首页已核读。学院首页提供当前官网地址，学系首页设有人员栏目。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": []
     }
   ],
   "academicUnitNotes": [
@@ -393138,5 +393393,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:02597956cb49680b9db3a361452431241181a869e2645370ea30f16a7139bdc6"
+  "snapshotId": "sha256:d4d81e60ad7509ac6a754112c52adb5cd2641c0778dc99c3579e99fa3ffed56b"
 }
