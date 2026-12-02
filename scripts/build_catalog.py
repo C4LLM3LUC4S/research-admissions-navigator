@@ -4274,8 +4274,61 @@ def build_catalog():
             c15_prog["finances"] = list(extra_fin)
         catalog["programs"].append(c15_prog)
 
+    cbm_research_degrees = load("cityu-cbm-research-degrees-20261203.json")
+    catalog["sources"].extend(cbm_research_degrees["sources"])
+    programme_pages = {source["url"]: source for source in cbm_research_degrees["sources"]}
+    research_navigation = next(group for group in cityu_cbm["relatedNavigationGroups"]
+                               if group["kind"] == "research_degree_navigation")
+    for entry in research_navigation["entries"]:
+        source = programme_pages[entry["url"]]
+        research_navigation["sourceIds"].append(source["id"])
+        entry["sourceIds"].append(source["id"])
+        entry.update(
+            entryBodyStatus="body_read", retrievedUrl=source["url"],
+            **{key: source[key] for key in ("readMethod", "receiptKind", "receiptScope", "readReceiptSha256")},
+        )
+    research_navigation["note"] = "三个学院入口均已核读。学位、材料和申请轮次可在对应项目卡查看。"
+    bms_page = programme_pages["https://www.cityu.edu.hk/bms/pg/rpg.htm"]
+    bms_checklist = programme_pages["https://www.cityu.edu.hk/bms/doc/pg/rpg/adm-checksheet.pdf"]
+    bms_sources = [bms_page["id"], bms_checklist["id"]]
+    bms_phd = program(
+        "cityu-bms-phd-2027", "cityu", "生物医学科学博士", ["PhD"],
+        "生物医学科学系博士（BMS2/P），涵盖癌症生物学、基因组学、代谢与再生生物学及感染与免疫。",
+        "required", "博士申请清单要求上传意向导师的同意邮件。", [bms_checklist["id"]],
+        "提交学系申请清单、支持文件及两份学术推荐报告。", [bms_checklist["id"]],
+        [deadline("学系博士主轮截止", "2026-12-01", [bms_page["id"]], clock="23:59", degree="PhD")],
+        bms_sources,
+        "学系页面列有全年不同开学时间。主轮已过，逾期申请视剩余名额考虑。",
+    )
+    bms_phd["entryUrl"] = bms_page["url"]
+    bms_phd["requirements"] = [
+        {"label": "博士申请清单与导师同意邮件", "degrees": ["PhD"],
+         "text": "填写 BMS2/P 清单，将意向导师的同意邮件、清单和适用支持文件传到网申系统。",
+         "action": "打开学系清单，联系意向导师并取得同意邮件。",
+         "url": bms_checklist["url"], "sourceIds": [bms_checklist["id"]]},
+        {"label": "两份学术推荐报告", "degrees": ["PhD"],
+         "text": "在网申列两位学术推荐人。经香港博士研究生奖学金计划申请者，还须把推荐报告表发给推荐人。",
+         "action": "确认两位学术推荐人，并按对应申请途径准备推荐报告。",
+         "sourceIds": [bms_checklist["id"]]},
+    ]
+    catalog["programs"].append(bms_phd)
+
+    neuro_page = programme_pages["https://www.cityu.edu.hk/neuro/edu/rpg.htm"]
+    neuro_research = programme_pages["https://www.cityu.edu.hk/cbm/research-programmes-ns.htm"]
+    neuro_program = program(
+        "cityu-neuro-rpg", "cityu", "神经科学研究学位", ["MPhil", "PhD"],
+        "神经科学系设 MPhil 和 PhD。方向涵盖记忆与学习、感觉知觉、神经回路及神经损伤等。",
+        "unknown", "学系研究学位页列有师资入口。申请前是否必须联系导师仍待核对。", [neuro_page["id"]],
+        "该页提供课程、师资和研究生院入口。具体要求请核对当期网申。", [neuro_page["id"]],
+        [], [neuro_page["id"], neuro_research["id"]],
+        "学系页列学位名称，入学轮次、截止和附加申请条件待核。",
+        cycle=None,
+    )
+    neuro_program.update(entryUrl=neuro_page["url"], cycleVerified=False)
+    catalog["programs"].append(neuro_program)
+
     for project in catalog["programs"]:
-        if project["universityId"] != "cityu":
+        if project["universityId"] != "cityu" or project.get("cycleVerified") is False:
             continue
         refs = ["cityu-rpg-steps-20261201", "cityu-rpg-entrance-20261201",
                 "cityu-rpg-apply-fee-20261201", "cityu-rpg-fees-20261201"]

@@ -6066,11 +6066,7 @@
         "cityu-ee-rpg-admissions-20261029",
         "cityu-ee-rpg-aims-20261029",
         "cityu-ee-rpg-application-20261029",
-        "cityu-ee-application-checklist-20261128",
-        "cityu-rpg-steps-20261201",
-        "cityu-rpg-entrance-20261201",
-        "cityu-rpg-apply-fee-20261201",
-        "cityu-rpg-fees-20261201"
+        "cityu-ee-application-checklist-20261128"
       ],
       "requirements": [
         {
@@ -6113,78 +6109,9 @@
           "sourceIds": [
             "cityu-ee-application-checklist-20261128"
           ]
-        },
-        {
-          "label": "校级学历要求",
-          "degrees": [
-            "MPhil"
-          ],
-          "text": "研究院列相关本科学位，通常须一等或二等荣誉或认可等同资格。院系可另设要求。",
-          "action": "按本人学历路径核对学系附加条件。",
-          "sourceIds": [
-            "cityu-rpg-entrance-20261201"
-          ]
-        },
-        {
-          "label": "校级英语最低要求",
-          "text": "适用英语成绩要求时，校级列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5，或认可等同资格。成绩须在申请时仍有效，院系可提高门槛。",
-          "action": "按考试日期和目标院系复核英语门槛、成绩有效期及豁免。",
-          "sourceIds": [
-            "cityu-rpg-entrance-20261201"
-          ]
-        },
-        {
-          "label": "2027/28 校级申请轮次",
-          "text": "校级主轮截止列为 2026-12-01 香港时间 23:59。全年接受申请，主轮后只在有学额时考虑。该校级日期不代表院系余位。",
-          "action": "立即查看目标院系及申请系统当前状态。",
-          "sourceIds": [
-            "cityu-rpg-steps-20261201"
-          ]
-        },
-        {
-          "label": "支持文件",
-          "text": "网申步骤要求支持文件并提名学术推荐人、提交推荐报告。具体学历、成绩单、研究计划和语言证明以申请页面及目标院系清单为准。",
-          "action": "按目标院系清单整理材料并提前联系推荐人。",
-          "sourceIds": [
-            "cityu-rpg-steps-20261201",
-            "cityu-rpg-apply-fee-20261201"
-          ]
         }
       ],
-      "evidenceNote": "已核实系方参考资格及其提供的材料清单。当期 MPhil 截止、完整材料、费用和资助待核。",
-      "finances": [
-        {
-          "id": "cityu-ee-mphil-route-application-fee-reference-2026-27",
-          "kind": "application_fee",
-          "label": "申请费参考（2026/27）",
-          "text": "网申页列研究学位 2026/27 申请费为 HK$500；该学年金额不确认 2027/28 收费。",
-          "action": "提交前在网申系统确认本轮收费。",
-          "sourceIds": [
-            "cityu-rpg-apply-fee-20261201"
-          ],
-          "rates": [
-            {
-              "value": 500,
-              "currency": "HKD",
-              "unit": "application",
-              "basis": "page_reference",
-              "cycle": null,
-              "condition": "2026/27 研究学位网申；2027/28 金额待核"
-            }
-          ]
-        },
-        {
-          "id": "cityu-ee-mphil-route-tuition-reference-2026-27",
-          "kind": "tuition",
-          "label": "学费参考（2026/27）",
-          "text": "研究院学费表标为 2026/27，按学位、资助类别和修读模式分列。官网未在本次读取中确认 2027/28 金额。",
-          "action": "按入学学年、资助类别和修读模式向研究院确认学费。",
-          "sourceIds": [
-            "cityu-rpg-fees-20261201"
-          ],
-          "rates": []
-        }
-      ]
+      "evidenceNote": "已核实系方参考资格及其提供的材料清单。当期 MPhil 截止、完整材料、费用和资助待核。"
     },
     {
       "id": "polyu-cee-rpg-route",
@@ -27759,6 +27686,178 @@
           "rates": []
         }
       ]
+    },
+    {
+      "id": "cityu-bms-phd-2027",
+      "universityId": "cityu",
+      "name": "生物医学科学博士",
+      "degrees": [
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "生物医学科学系博士（BMS2/P），涵盖癌症生物学、基因组学、代谢与再生生物学及感染与免疫。",
+      "contact": {
+        "status": "required",
+        "text": "博士申请清单要求上传意向导师的同意邮件。",
+        "sourceIds": [
+          "cityu-bms-phd-checksheet-20261203"
+        ]
+      },
+      "selection": {
+        "text": "提交学系申请清单、支持文件及两份学术推荐报告。",
+        "sourceIds": [
+          "cityu-bms-phd-checksheet-20261203"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "学系博士主轮截止：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cityu-bms-phd-20261203"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cityu-bms-phd-20261203",
+        "cityu-bms-phd-checksheet-20261203",
+        "cityu-rpg-steps-20261201",
+        "cityu-rpg-entrance-20261201",
+        "cityu-rpg-apply-fee-20261201",
+        "cityu-rpg-fees-20261201"
+      ],
+      "evidenceNote": "学系页面列有全年不同开学时间。主轮已过，逾期申请视剩余名额考虑。",
+      "entryUrl": "https://www.cityu.edu.hk/bms/pg/rpg.htm",
+      "requirements": [
+        {
+          "label": "博士申请清单与导师同意邮件",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "填写 BMS2/P 清单，将意向导师的同意邮件、清单和适用支持文件传到网申系统。",
+          "action": "打开学系清单，联系意向导师并取得同意邮件。",
+          "url": "https://www.cityu.edu.hk/bms/doc/pg/rpg/adm-checksheet.pdf",
+          "sourceIds": [
+            "cityu-bms-phd-checksheet-20261203"
+          ]
+        },
+        {
+          "label": "两份学术推荐报告",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "在网申列两位学术推荐人。经香港博士研究生奖学金计划申请者，还须把推荐报告表发给推荐人。",
+          "action": "确认两位学术推荐人，并按对应申请途径准备推荐报告。",
+          "sourceIds": [
+            "cityu-bms-phd-checksheet-20261203"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "研究院列校内 MPhil 转读、研究型高等学位、硕士学位或一等荣誉学士等申请路径，按对应学历证明。院系可另设要求。",
+          "action": "确认本人符合的博士学历路径，并核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级英语最低要求",
+          "text": "适用英语成绩要求时，校级列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5，或认可等同资格。成绩须在申请时仍有效，院系可提高门槛。",
+          "action": "按考试日期和目标院系复核英语门槛、成绩有效期及豁免。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "2027/28 校级申请轮次",
+          "text": "校级主轮截止列为 2026-12-01 香港时间 23:59。全年接受申请，主轮后只在有学额时考虑。该校级日期不代表院系余位。",
+          "action": "立即查看目标院系及申请系统当前状态。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        },
+        {
+          "label": "支持文件",
+          "text": "网申步骤要求支持文件并提名学术推荐人、提交推荐报告。具体学历、成绩单、研究计划和语言证明以申请页面及目标院系清单为准。",
+          "action": "按目标院系清单整理材料并提前联系推荐人。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201",
+            "cityu-rpg-apply-fee-20261201"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cityu-bms-phd-2027-application-fee-reference-2026-27",
+          "kind": "application_fee",
+          "label": "申请费参考（2026/27）",
+          "text": "网申页列研究学位 2026/27 申请费为 HK$500；该学年金额不确认 2027/28 收费。",
+          "action": "提交前在网申系统确认本轮收费。",
+          "sourceIds": [
+            "cityu-rpg-apply-fee-20261201"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "page_reference",
+              "cycle": null,
+              "condition": "2026/27 研究学位网申；2027/28 金额待核"
+            }
+          ]
+        },
+        {
+          "id": "cityu-bms-phd-2027-tuition-reference-2026-27",
+          "kind": "tuition",
+          "label": "学费参考（2026/27）",
+          "text": "研究院学费表标为 2026/27，按学位、资助类别和修读模式分列。官网未在本次读取中确认 2027/28 金额。",
+          "action": "按入学学年、资助类别和修读模式向研究院确认学费。",
+          "sourceIds": [
+            "cityu-rpg-fees-20261201"
+          ],
+          "rates": []
+        }
+      ]
+    },
+    {
+      "id": "cityu-neuro-rpg",
+      "universityId": "cityu",
+      "name": "神经科学研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": null,
+      "scope": "神经科学系设 MPhil 和 PhD。方向涵盖记忆与学习、感觉知觉、神经回路及神经损伤等。",
+      "contact": {
+        "status": "unknown",
+        "text": "学系研究学位页列有师资入口。申请前是否必须联系导师仍待核对。",
+        "sourceIds": [
+          "cityu-neuro-rpg-20261203"
+        ]
+      },
+      "selection": {
+        "text": "该页提供课程、师资和研究生院入口。具体要求请核对当期网申。",
+        "sourceIds": [
+          "cityu-neuro-rpg-20261203"
+        ]
+      },
+      "deadlines": [],
+      "sourceIds": [
+        "cityu-neuro-rpg-20261203",
+        "cityu-cbm-neuro-research-20261203"
+      ],
+      "evidenceNote": "学系页列学位名称，入学轮次、截止和附加申请条件待核。",
+      "entryUrl": "https://www.cityu.edu.hk/neuro/edu/rpg.htm",
+      "cycleVerified": false
     }
   ],
   "faculty": [
@@ -308674,6 +308773,116 @@
       "knownIssues": [
         "学系页英语栏未更新 2026 年 1 月起托福 4.5 新分制，学费表仍为 2026-27 学年参考。"
       ]
+    },
+    {
+      "id": "cityu-cbm-bme-research-20261203",
+      "url": "https://www.cityu.edu.hk/cbm/research-programmes-bme.htm",
+      "title": "Research Programmes (BME) | College of Biomedicine | City University of Hong Kong",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "b84f8db599b71aa82a882fb86a343429e4a96c9d4cb49e5c0d5388a7f10de735",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学院研究学位入口正文与学系链接。",
+      "claims": [
+        "学院列出四组生物医学工程研究方向，提供学系 MPhil/PhD 主页。"
+      ],
+      "knownIssues": [
+        "学院导航说明研究范围；申请条件以对应的学系和研究生院页面为准。"
+      ]
+    },
+    {
+      "id": "cityu-cbm-bms-research-20261203",
+      "url": "https://www.cityu.edu.hk/cbm/research-programmes-bms.htm",
+      "title": "Research Programmes (BMS) | College of Biomedicine | City University of Hong Kong",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "b84f8db599b71aa82a882fb86a343429e4a96c9d4cb49e5c0d5388a7f10de735",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学院研究学位入口正文与学系链接。",
+      "claims": [
+        "学院说明生物医学科学系的研究方向，提供学系研究学位主页。"
+      ],
+      "knownIssues": [
+        "学院导航说明研究范围；申请条件以对应的学系和研究生院页面为准。"
+      ]
+    },
+    {
+      "id": "cityu-cbm-neuro-research-20261203",
+      "url": "https://www.cityu.edu.hk/cbm/research-programmes-ns.htm",
+      "title": "Research Programmes (NS) | College of Biomedicine | City University of Hong Kong",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "b84f8db599b71aa82a882fb86a343429e4a96c9d4cb49e5c0d5388a7f10de735",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学院研究学位入口正文与学系链接。",
+      "claims": [
+        "学院说明神经科学系的研究方向，提供学系研究学位主页。"
+      ],
+      "knownIssues": [
+        "学院导航说明研究范围；申请条件以对应的学系和研究生院页面为准。"
+      ]
+    },
+    {
+      "id": "cityu-bms-phd-20261203",
+      "url": "https://www.cityu.edu.hk/bms/pg/rpg.htm",
+      "title": "PhD | CityUHK BMS",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "b84f8db599b71aa82a882fb86a343429e4a96c9d4cb49e5c0d5388a7f10de735",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学系研究学位页面正文。",
+      "claims": [
+        "学系招生页显示生物医学科学 PhD。主轮截至 2026-12-01 23:59，逾期申请按剩余名额考虑。",
+        "页面另列在读 MPhil 课程文件。"
+      ],
+      "knownIssues": [
+        "本条招生记录的核实范围为 PhD。逾期是否受理及余位须以网申状态为准。"
+      ]
+    },
+    {
+      "id": "cityu-neuro-rpg-20261203",
+      "url": "https://www.cityu.edu.hk/neuro/edu/rpg.htm",
+      "title": "MPhil/PhD | CityUHK Neuroscience",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "b84f8db599b71aa82a882fb86a343429e4a96c9d4cb49e5c0d5388a7f10de735",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学系研究学位页面正文。",
+      "claims": [
+        "学系页明确列 MPhil/PhD，可访问课程目录、师资名录及研究生院。"
+      ],
+      "knownIssues": [
+        "项目页未注明当期申请轮次、时间或学系附加材料。"
+      ]
+    },
+    {
+      "id": "cityu-bms-phd-checksheet-20261203",
+      "url": "https://www.cityu.edu.hk/bms/doc/pg/rpg/adm-checksheet.pdf",
+      "title": "Check Sheet for PhD Application | CityU BMS",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "da0d67a07d1484fbdf2e39f70f501096a3e9cb9115caff17e801ff41904da997",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学系博士申请清单正文。",
+      "claims": [
+        "BMS2/P 博士申请者须上传清单和意向导师同意邮件，并安排两份学术推荐报告。",
+        "HKPFS 申请者还要向推荐人发送推荐报告表。"
+      ],
+      "knownIssues": [
+        "清单为 BMS2/P 博士网申材料，不作为录取结果或实时名额依据。"
+      ]
     }
   ],
   "funding": [
@@ -377006,9 +377215,12 @@
             {
               "kind": "research_degree_navigation",
               "title": "三个学系的研究学位入口",
-              "note": "这些入口来自生物医学院首页。点击进入对应学系，核对当期申请要求。",
+              "note": "三个学院入口均已核读。学位、材料和申请轮次可在对应项目卡查看。",
               "sourceIds": [
-                "cityu-cbm-college-homepage-20261203"
+                "cityu-cbm-college-homepage-20261203",
+                "cityu-cbm-bme-research-20261203",
+                "cityu-cbm-bms-research-20261203",
+                "cityu-cbm-neuro-research-20261203"
               ],
               "entries": [
                 {
@@ -377016,36 +377228,54 @@
                   "observedName": "Department of Biomedical Engineering",
                   "kind": "research_degree_navigation",
                   "url": "https://www.cityu.edu.hk/cbm/research-programmes-bme.htm",
-                  "entryBodyStatus": "not_read",
+                  "entryBodyStatus": "body_read",
                   "availability": "unknown",
                   "supervisionEligibility": "unknown",
                   "sourceIds": [
-                    "cityu-cbm-college-homepage-20261203"
-                  ]
+                    "cityu-cbm-college-homepage-20261203",
+                    "cityu-cbm-bme-research-20261203"
+                  ],
+                  "retrievedUrl": "https://www.cityu.edu.hk/cbm/research-programmes-bme.htm",
+                  "readMethod": "web_reader",
+                  "receiptKind": "web_reader_returned_text",
+                  "receiptScope": "batched_tool_response",
+                  "readReceiptSha256": "b84f8db599b71aa82a882fb86a343429e4a96c9d4cb49e5c0d5388a7f10de735"
                 },
                 {
                   "name": "生物医学科学系 · 研究学位",
                   "observedName": "Department of Biomedical Sciences",
                   "kind": "research_degree_navigation",
                   "url": "https://www.cityu.edu.hk/cbm/research-programmes-bms.htm",
-                  "entryBodyStatus": "not_read",
+                  "entryBodyStatus": "body_read",
                   "availability": "unknown",
                   "supervisionEligibility": "unknown",
                   "sourceIds": [
-                    "cityu-cbm-college-homepage-20261203"
-                  ]
+                    "cityu-cbm-college-homepage-20261203",
+                    "cityu-cbm-bms-research-20261203"
+                  ],
+                  "retrievedUrl": "https://www.cityu.edu.hk/cbm/research-programmes-bms.htm",
+                  "readMethod": "web_reader",
+                  "receiptKind": "web_reader_returned_text",
+                  "receiptScope": "batched_tool_response",
+                  "readReceiptSha256": "b84f8db599b71aa82a882fb86a343429e4a96c9d4cb49e5c0d5388a7f10de735"
                 },
                 {
                   "name": "神经科学系 · 研究学位",
                   "observedName": "Department of Neuroscience",
                   "kind": "research_degree_navigation",
                   "url": "https://www.cityu.edu.hk/cbm/research-programmes-ns.htm",
-                  "entryBodyStatus": "not_read",
+                  "entryBodyStatus": "body_read",
                   "availability": "unknown",
                   "supervisionEligibility": "unknown",
                   "sourceIds": [
-                    "cityu-cbm-college-homepage-20261203"
-                  ]
+                    "cityu-cbm-college-homepage-20261203",
+                    "cityu-cbm-neuro-research-20261203"
+                  ],
+                  "retrievedUrl": "https://www.cityu.edu.hk/cbm/research-programmes-ns.htm",
+                  "readMethod": "web_reader",
+                  "receiptKind": "web_reader_returned_text",
+                  "receiptScope": "batched_tool_response",
+                  "readReceiptSha256": "b84f8db599b71aa82a882fb86a343429e4a96c9d4cb49e5c0d5388a7f10de735"
                 }
               ]
             }
@@ -393393,5 +393623,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:d4d81e60ad7509ac6a754112c52adb5cd2641c0778dc99c3579e99fa3ffed56b"
+  "snapshotId": "sha256:c3825761dbba07a79dcdd7b45ed2d52850503faec24482e4254da049f92b876e"
 }
