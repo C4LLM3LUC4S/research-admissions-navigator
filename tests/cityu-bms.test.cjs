@@ -5,6 +5,7 @@ const path = require('node:path');
 
 const root = path.join(__dirname, '..');
 const batch = JSON.parse(fs.readFileSync(path.join(root, 'data/research/cityu-bms-faculty-20261202.json'), 'utf8'));
+const followup = JSON.parse(fs.readFileSync(path.join(root, 'data/research/cityu-bms-faculty-followup-20261202.json'), 'utf8'));
 const catalog = JSON.parse(fs.readFileSync(path.join(root, 'data/catalog.json'), 'utf8'));
 
 test('CityUHK BMS faculty directory keeps the complete named roster boundary', () => {
@@ -38,4 +39,28 @@ test('reviewed BMS profiles and cross-department identity are present in the bui
   assert.ok(jianLu.directorySourceIds.includes('cityu-bms-faculty-20261202'));
   assert.match(jianLu.identityNote, /生物医学科学系/);
   assert.equal(catalog.directories.filter(row => row.id === 'cityu-bms-faculty').length, 1);
+});
+
+test('BMS follow-up adds twelve reviewed profiles without duplicating Katie Chan', () => {
+  assert.equal(followup.sources.length, 12);
+  assert.equal(followup.faculty.length, 11);
+  assert.equal(followup.rosterUpdates.length, 12);
+  const directory = catalog.directories.find(row => row.id === 'cityu-bms-faculty');
+  assert.equal(directory.census.observedTotal, 30);
+  assert.equal(directory.census.profilesRead, 18);
+  assert.equal(directory.census.profilesFailed, 12);
+  assert.deepEqual(directory.census.pendingReasonCounts, {not_read: 12});
+
+  for (const record of followup.faculty) {
+    const built = catalog.faculty.find(row => row.id === record.id);
+    assert.ok(built, record.id);
+    assert.equal(built.reviewedProfileUrl, record.reviewedProfileUrl);
+    assert.equal(built.availability.state, 'unknown');
+  }
+  const katie = catalog.faculty.filter(row => row.id === 'cityu-ee-26');
+  assert.equal(katie.length, 1);
+  assert.equal(katie[0].reviewedProfileUrl, 'https://www.cityu.edu.hk/bms/profile/katiechan.htm');
+  assert.ok(katie[0].academicUnitIds.includes('cityu-1'));
+  assert.ok(katie[0].directorySourceIds.includes('cityu-bms-faculty-20261202'));
+  assert.equal(catalog.faculty.filter(row => /katiechan\.htm$/.test(row.reviewedProfileUrl || '')).length, 1);
 });
