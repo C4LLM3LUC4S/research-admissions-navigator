@@ -41590,26 +41590,35 @@
         "Residual stress",
         "Mechanical properties of metallic and ceramic materials",
         "Metallurgy",
-        "4D printing"
+        "4D printing",
+        "实验力学",
+        "残余应力",
+        "4D 打印"
       ],
       "keywordSourceIds": [
-        "cityu-ds-card-2fa7b7a4caa531"
+        "cityu-ds-card-2fa7b7a4caa531",
+        "cityu-bme-profile-jian-lu-20261202"
       ],
       "sourceIds": [
         "cityu-ds-staff-cards-20261026",
-        "cityu-ds-card-2fa7b7a4caa531"
+        "cityu-ds-card-2fa7b7a4caa531",
+        "cityu-bme-profile-jian-lu-20261202",
+        "cityu-bme-academic-20261202"
       ],
       "topics": [
         "材料与能源",
         "土木与机械工程"
       ],
       "directoryRole": "Chair Professor of Mechanical Engineering",
-      "identityNote": "这是院系公开目录中的原职位，研究方向和任职不等于当前有指导名额。",
+      "identityNote": "这是院系公开目录中的原职位，研究方向和任职不等于当前有指导名额。 生物医学工程学系名单有列名；机械工程学系官方个人页链接到同一 CityUHK Scholars 档案，保留现有编号。",
       "directorySourceIds": [
-        "cityu-ds-staff-cards-20261026"
+        "cityu-ds-staff-cards-20261026",
+        "cityu-bme-academic-20261202"
       ],
       "academicUnitIds": [
-        "cityu-3"
+        "cityu-3",
+        "cityu-1",
+        "cityu-4"
       ],
       "universityId": "cityu",
       "name": "Jian LU",
@@ -101101,6 +101110,257 @@
         "text": "当前指导资格及当期名额待核。",
         "sourceIds": [
           "cityu-bme-profile-lu-liu-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-yong-zhang",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "ZHANG, Yong",
+      "department": "生物医学工程学系",
+      "profileUrl": "https://www.cityu.edu.hk/bme/yozhang/",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/bme/yozhang/",
+      "directoryRole": "Headship and Chair Professors",
+      "identityNote": "生物医学工程学系主任及讲座教授。",
+      "summary": "研究纳米材料、智能材料、微流控器件及可穿戴生物医学器件。",
+      "researchKeywords": [
+        "Nanomaterials",
+        "Smart materials",
+        "Microfluidic devices",
+        "Wearable devices",
+        "纳米材料",
+        "智能材料",
+        "微流控器件",
+        "可穿戴器件"
+      ],
+      "topics": [
+        "材料与能源",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-yong-zhang-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-yong-zhang-20261202"
+      ],
+      "extraLinks": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-yong-zhang-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-gang-feng",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1",
+        "cityu-4"
+      ],
+      "name": "FENG Gang（馮剛）",
+      "department": "机械工程学系；生物医学工程学系名录有列名",
+      "profileUrl": "https://www.cityu.edu.hk/bme/megfeng/",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/mne/people/academic-staff/mne-faculty/prof-feng-gang",
+      "directoryRole": "Headship and Chair Professors",
+      "identityNote": "生物医学工程学系名录列名，链接转至机械工程学系的机电工程讲座教授个人页。",
+      "summary": "研究智能系统与控制、网络化控制系统及多智能体控制。",
+      "researchKeywords": [
+        "Intelligent systems and control",
+        "Networked control systems",
+        "Multi-agent systems and control",
+        "智能系统与控制",
+        "网络化控制",
+        "多智能体控制"
+      ],
+      "topics": [
+        "机器人与控制",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-gang-feng-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-gang-feng-20261202"
+      ],
+      "extraLinks": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-gang-feng-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-dong-sun",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "SUN, Dong",
+      "department": "生物医学工程学系",
+      "profileUrl": "https://www.cityu.edu.hk/bme/medsun/",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/bme/medsun/",
+      "directoryRole": "Headship and Chair Professors",
+      "identityNote": "院系名录及所给个人页列生物医学工程讲座教授，当前指导安排待核。",
+      "summary": "研究微型机器人、医疗机器人、机器人控制和机电一体化。",
+      "researchKeywords": [
+        "Microrobotics",
+        "Medical robotics",
+        "Robot control",
+        "Mechatronics",
+        "微型机器人",
+        "医疗机器人",
+        "机器人控制",
+        "机电一体化"
+      ],
+      "topics": [
+        "机器人与控制",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-dong-sun-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-dong-sun-20261202"
+      ],
+      "extraLinks": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-dong-sun-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-kannie-chan",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "CHAN, W. Y., Kannie",
+      "department": "生物医学工程学系",
+      "profileUrl": "https://www.cityu.edu.hk/bme/wycha5/",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/bme/wycha5/",
+      "directoryRole": "Professors",
+      "identityNote": "院系名录及官方个人页列教授。",
+      "summary": "研究磁共振成像、生物材料及分子影像。",
+      "researchKeywords": [
+        "MRI",
+        "CEST-MRI",
+        "Biomaterials",
+        "Molecular imaging",
+        "磁共振成像",
+        "生物材料",
+        "分子影像"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-kannie-chan-20261202",
+        "cityu-bme-academic-20261202",
+        "cityu-bme-kannielab-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-kannie-chan-20261202"
+      ],
+      "extraLinks": [
+        {
+          "url": "https://sites.google.com/site/kannienicelab",
+          "label": "NICE-Lab",
+          "parentSourceId": "cityu-bme-profile-kannie-chan-20261202",
+          "sourceId": "cityu-bme-kannielab-20261202",
+          "bodyStatus": "body_read"
+        }
+      ],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-kannie-chan-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-chia-hung-chen",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "CHEN, Chia-Hung",
+      "department": "生物医学工程学系",
+      "profileUrl": "https://www.cityu.edu.hk/bme/chiachen/",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/bme/chiachen/",
+      "directoryRole": "Professors",
+      "identityNote": "院系名录及官方个人页列教授。",
+      "summary": "研究液滴微流控、单细胞分析、智能水凝胶及定量生物工程。",
+      "researchKeywords": [
+        "Microfluidic droplets",
+        "Single-cell analysis",
+        "Smart hydrogels",
+        "Quantitative biology",
+        "液滴微流控",
+        "单细胞分析",
+        "智能水凝胶",
+        "定量生物工程"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-chia-hung-chen-20261202",
+        "cityu-bme-academic-20261202",
+        "cityu-bme-chenlab-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-chia-hung-chen-20261202"
+      ],
+      "extraLinks": [
+        {
+          "url": "https://imb-cch.com/",
+          "label": "C. H. Chen’s Lab",
+          "parentSourceId": "cityu-bme-profile-chia-hung-chen-20261202",
+          "sourceId": "cityu-bme-chenlab-20261202",
+          "bodyStatus": "body_read"
+        }
+      ],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-chia-hung-chen-20261202"
         ]
       }
     },
@@ -257335,6 +257595,140 @@
       ]
     },
     {
+      "id": "cityu-bme-profile-yong-zhang-20261202",
+      "url": "https://www.cityu.edu.hk/bme/yozhang/",
+      "listedUrl": "https://www.cityu.edu.hk/bme/yozhang/",
+      "title": "CityUHK · ZHANG, Yong 官方个人页",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的任职及研究方向。",
+      "claims": [
+        "生物医学工程学系主任及讲座教授。",
+        "研究纳米材料、智能材料、微流控器件及可穿戴生物医学器件。"
+      ],
+      "knownIssues": [
+        "当期指导资格和名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-gang-feng-20261202",
+      "url": "https://www.cityu.edu.hk/mne/people/academic-staff/mne-faculty/prof-feng-gang",
+      "listedUrl": "https://www.cityu.edu.hk/bme/megfeng/",
+      "title": "CityUHK · FENG Gang（馮剛） 官方个人页",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的任职及研究方向。",
+      "claims": [
+        "生物医学工程学系名录列名，链接转至机械工程学系的机电工程讲座教授个人页。",
+        "研究智能系统与控制、网络化控制系统及多智能体控制。"
+      ],
+      "knownIssues": [
+        "当期指导资格和名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-dong-sun-20261202",
+      "url": "https://www.cityu.edu.hk/bme/medsun/",
+      "listedUrl": "https://www.cityu.edu.hk/bme/medsun/",
+      "title": "CityUHK · SUN, Dong 官方个人页",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的任职及研究方向。",
+      "claims": [
+        "院系名录及所给个人页列生物医学工程讲座教授，当前指导安排待核。",
+        "研究微型机器人、医疗机器人、机器人控制和机电一体化。"
+      ],
+      "knownIssues": [
+        "当期指导资格和名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-kannie-chan-20261202",
+      "url": "https://www.cityu.edu.hk/bme/wycha5/",
+      "listedUrl": "https://www.cityu.edu.hk/bme/wycha5/",
+      "title": "CityUHK · CHAN, W. Y., Kannie 官方个人页",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的任职及研究方向。",
+      "claims": [
+        "院系名录及官方个人页列教授。",
+        "研究磁共振成像、生物材料及分子影像。"
+      ],
+      "knownIssues": [
+        "当期指导资格和名额待核。"
+      ],
+      "discoveredLinks": [
+        "https://sites.google.com/site/kannienicelab"
+      ]
+    },
+    {
+      "id": "cityu-bme-kannielab-20261202",
+      "url": "https://sites.google.com/site/kannienicelab",
+      "title": "NICE-Lab",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "teacher_page_linked_from_official_profile",
+      "parentSourceId": "cityu-bme-profile-kannie-chan-20261202",
+      "scope": "实验室自述的医学成像和生物材料研究。",
+      "claims": [
+        "实验室自述的医学成像和生物材料研究。"
+      ],
+      "knownIssues": [
+        "属于个人课题组自述，其方向和招生安排以官方项目页为准。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-chia-hung-chen-20261202",
+      "url": "https://www.cityu.edu.hk/bme/chiachen/",
+      "listedUrl": "https://www.cityu.edu.hk/bme/chiachen/",
+      "title": "CityUHK · CHEN, Chia-Hung 官方个人页",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的任职及研究方向。",
+      "claims": [
+        "院系名录及官方个人页列教授。",
+        "研究液滴微流控、单细胞分析、智能水凝胶及定量生物工程。"
+      ],
+      "knownIssues": [
+        "当期指导资格和名额待核。"
+      ],
+      "discoveredLinks": [
+        "https://imb-cch.com/"
+      ]
+    },
+    {
+      "id": "cityu-bme-chenlab-20261202",
+      "url": "https://imb-cch.com/",
+      "title": "C. H. Chen’s Lab",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "teacher_page_linked_from_official_profile",
+      "parentSourceId": "cityu-bme-profile-chia-hung-chen-20261202",
+      "scope": "实验室自述的微流控和诊断技术研究。",
+      "claims": [
+        "实验室自述的微流控和诊断技术研究。"
+      ],
+      "knownIssues": [
+        "属于个人课题组自述，其方向和招生安排以官方项目页为准。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-jian-lu-20261202",
+      "url": "https://www.cityu.edu.hk/mne/people/academic-staff/mne-faculty/prof-lu-jian",
+      "title": "CityUHK 机械工程学系 · LU Jian 官方个人页",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "机械工程学系同名教师个人页链接到既有 CityUHK Scholars 档案，确认相同身份。",
+      "claims": [
+        "机械工程学系列为机械工程讲座教授，研究实验力学、残余应力、材料力学与 4D 打印。",
+        "页面提供与既有 Jian LU 档案相同的 CityUHK Scholars 链接。"
+      ],
+      "discoveredLinks": [
+        "https://scholars.cityu.edu.hk/en/persons/jianlu/"
+      ],
+      "knownIssues": [
+        "生物医学工程学系名单中的旧个人链接返回校方 404，保留原链接并另附核读到的机械工程学系现行页。"
+      ]
+    },
+    {
       "id": "cuhksz-sse-autumn-notice-20261106",
       "url": "https://sse-mphil-phd.cuhk.edu.cn/en/article/304",
       "title": "港中深理工学院研究型硕博春秋招生总通知",
@@ -317689,16 +318083,18 @@
       "profileLinksObserved": 28,
       "census": {
         "observedTotal": 28,
-        "profilesRead": 4,
-        "profilesFailed": 24,
+        "profilesRead": 9,
+        "profilesFailed": 19,
         "entries": [
           {
             "name": "Prof. ZHANG, Yong",
             "directoryPosition": "Headship and Chair Professors",
             "profileUrl": "https://www.cityu.edu.hk/bme/yozhang/",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-yong-zhang-20261202",
+            "facultyId": "cityu-bme-yong-zhang"
           },
           {
             "name": "Prof. LAM, H. W., Raymond",
@@ -317731,8 +318127,10 @@
             "directoryPosition": "Headship and Chair Professors",
             "profileUrl": "https://www.cityu.edu.hk/bme/megfeng/",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-gang-feng-20261202",
+            "facultyId": "cityu-bme-gang-feng"
           },
           {
             "name": "Prof. LU, Jian",
@@ -317740,31 +318138,40 @@
             "profileUrl": "https://www.cityu.edu.hk/mne/jianlu/",
             "providedLinks": [],
             "profileRead": false,
-            "reviewStatus": "not_read"
+            "reviewStatus": "access_failed",
+            "reviewNote": "名录旧入口返回 404。已核读机械工程学系现行页，并通过同一 CityUHK Scholars 主页对应既有档案。",
+            "linkedSourceId": "cityu-bme-profile-jian-lu-20261202",
+            "facultyId": "cityu-ds-2fa7b7a4caa531"
           },
           {
             "name": "Prof. SUN, Dong",
             "directoryPosition": "Headship and Chair Professors",
             "profileUrl": "https://www.cityu.edu.hk/bme/medsun/",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-dong-sun-20261202",
+            "facultyId": "cityu-bme-dong-sun"
           },
           {
             "name": "Prof. CHAN, W. Y., Kannie",
             "directoryPosition": "Professors",
             "profileUrl": "https://www.cityu.edu.hk/bme/wycha5/",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-kannie-chan-20261202",
+            "facultyId": "cityu-bme-kannie-chan"
           },
           {
             "name": "Prof. CHEN, Chia-Hung",
             "directoryPosition": "Professors",
             "profileUrl": "https://www.cityu.edu.hk/bme/chiachen/",
             "providedLinks": [],
-            "profileRead": false,
-            "reviewStatus": "not_read"
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-chia-hung-chen-20261202",
+            "facultyId": "cityu-bme-chia-hung-chen"
           },
           {
             "name": "Prof. DONG, Lixin",
@@ -317926,7 +318333,8 @@
           }
         ],
         "pendingReasonCounts": {
-          "not_read": 24
+          "not_read": 18,
+          "access_failed": 1
         }
       },
       "observedNamedCards": 28,
@@ -387907,5 +388315,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:5308ac8ce46d713266d3e5aa63d49e99c3df22534991a71b605e19d0ad59b546"
+  "snapshotId": "sha256:35fdc3f10b60b59c671376ff6b22469d935435e437476e528c9774c24c2ec655"
 }

@@ -1208,7 +1208,12 @@ test('CityU biomedical engineering shows named categories and finds an evidenced
  const bme=el('results').children.filter(card=>h.walk(card).some(node=>node.tagName==='h3'&&node.textContent.includes('生物医学工程学系')));
  assert.equal(bme.length,3);
  const academic=bme.find(card=>h.walk(card).some(node=>node.tagName==='h3'&&node.textContent.includes('学术人员')));
- assert.match(academic.textContent,/28 张人员卡.*已读 4 个，待核 24 个/);
+ assert.match(academic.textContent,/28 张人员卡.*已读 9 个，待核 19 个/);
+ assert.match(academic.textContent,/名录旧入口返回 404/);
+ assert.ok(h.walk(academic).some(node=>node.href==='https://www.cityu.edu.hk/mne/people/academic-staff/mne-faculty/prof-lu-jian'));
+ const jian=C.faculty.find(person=>person.id==='cityu-ds-2fa7b7a4caa531');
+ assert.equal(jian.profileUrl,'https://scholars.cityu.edu.hk/en/persons/jianlu/');
+ assert.ok(jian.directorySourceIds.includes('cityu-bme-academic-20261202'));
  assert.ok(bme.some(card=>card.textContent.includes('兼任教授')));
  assert.ok(bme.some(card=>card.textContent.includes('特聘访问教授')));
  el('research-query').value='光声成像';
