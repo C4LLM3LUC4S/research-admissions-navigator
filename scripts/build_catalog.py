@@ -14,7 +14,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-CHECKED = "2026-12-01"
+CHECKED = "2026-12-02"
 BASE_SOURCE_DATE = "2026-10-26"
 CYCLE = "2027/28"
 TAGS = ("人工智能", "机器学习", "计算机视觉", "自然语言处理", "机器人与控制", "数据挖掘", "网络与系统", "理论与优化", "数学与统计", "金融与精算", "生物医学与健康", "软件工程与编程语言", "网络安全", "人机交互", "数据库与数据系统", "计算机图形学", "计算机音乐与音频", "环境与可持续发展", "物理与化学", "材料与能源", "土木与机械工程", "经济与管理", "人文与社会科学", "教育学", "设计与创意", "旅游与酒店管理", "电子与集成电路", "生命科学与生物工程", "化学工程")
@@ -670,6 +670,9 @@ def build_catalog():
     catalog["sources"].extend(cityu_report["sources"])
     cityu_overview = next(row for row in catalog["academicCoverage"] if row["universityId"] == "cityu")
     cityu_overview.setdefault("institutionalReferences", []).extend(cityu_report["references"])
+    cityu_central = load("cityu-central-academic-list-20261202.json")
+    catalog["sources"].extend(cityu_central["sources"])
+    cityu_overview["centralListReview"] = cityu_central["centralList"]
     sse_routes = load("cuhksz-sse-research-routes-20261106.json")
     catalog["sources"].extend(sse_routes["sources"])
     catalog["programs"].extend(sse_routes["programmes"])
@@ -4563,6 +4566,24 @@ def validate(catalog):
         assert support_ids == {u["id"] for u in overview["units"] if u["kind"] in {"graduate_school", "undergraduate_college"}}
         assert review["departmentInventoryStatus"] == review["facultyInventoryStatus"] == "pending"
         assert review["wholeUniversityHierarchyComplete"] is False, "A matched top-level list does not finish departments or teachers"
+        if central_list := overview.get("centralListReview"):
+            refs(central_list["sourceIds"])
+            for sid in central_list["sourceIds"]:
+                assert sources[sid]["checkedAt"] == central_list["checkedAt"]
+            units = {unit["id"]: unit for unit in overview["units"]}
+            listed_ids = {entry["unitId"] for entry in central_list["entries"]}
+            additional_ids = set(central_list["additionalResearchUnitIds"])
+            assert len(listed_ids) == len(central_list["entries"])
+            assert not listed_ids & additional_ids and listed_ids | additional_ids == units.keys()
+            for entry in central_list["entries"]:
+                unit = units[entry["unitId"]]
+                assert entry["name"] == unit["name"]
+                listed_departments = {department["name"] for department in entry["departments"]}
+                assert len(listed_departments) == len(entry["departments"])
+                assert listed_departments <= {child["name"] for child in unit["children"]}
+            for entry in central_list["relatedEntries"]:
+                assert entry["parent"] in {unit["name"] for unit in units.values()}
+                assert entry["name"] not in {child["name"] for unit in units.values() for child in unit["children"]}
         for count in overview["reportedCounts"]:
             assert count["label"] and type(count["value"]) is int and count["value"] > 0
         for unit in overview["units"]:

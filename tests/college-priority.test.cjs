@@ -17,3 +17,16 @@ test('CityU research inventory includes the named academy and keeps its scope se
  assert.match(m.note,/包含创新学院/);assert.match(m.note,/校级完整架构仍未核实/);
  assert.equal(C.sources.find(s=>s.id==='college-priority-cuhksz-20261029').bodySha256,undefined);
 });
+test('CityU central directory keeps its academic, support and research-only units distinct',()=>{
+ const cityu=C.academicCoverage.find(row=>row.universityId==='cityu');
+ const central=cityu.centralListReview;
+ const academic=central.entries.filter(entry=>!cityu.listReview.supportUnitIds.includes(entry.unitId));
+ assert.equal(academic.length,10);
+ assert.equal(academic.flatMap(entry=>entry.departments).length,28);
+ assert.deepEqual(central.additionalResearchUnitIds,['cityu-innovation']);
+ assert.equal(central.relatedEntries[0].kind,'language_centre');
+ assert.equal(central.relatedEntries[0].parent,'College of Liberal Arts and Social Sciences');
+ assert.equal(C.sources.find(source=>source.id===central.sourceIds[0]).checkedAt,'2026-12-02');
+ assert.equal(cityu.listReview.facultyInventoryStatus,'pending');
+ assert.equal(cityu.coverageComplete,false);
+});

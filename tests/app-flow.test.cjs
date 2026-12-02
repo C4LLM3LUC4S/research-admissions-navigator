@@ -297,7 +297,10 @@ test('CityU annual report is a dated reference and preserves the scope of the cu
  assert.match(report.textContent,/完整学系名单仍待核/);
  assert.doesNotMatch(report.textContent,/下列入口正文待核/);
  assert.ok(h.walk(report).some(n=>n.href==='https://www.cityu.edu.hk/annual-report/2024-25/assets/pdf/CityUAR_2025.pdf'));
- assert.match(el('academic-coverage').textContent,/校级完整架构仍待核/);
+ const summary=nodes.find(n=>n.className==='source-details school-information');
+ assert.match(summary.textContent,/10 个学院及学术学校、28 个直属学系/);
+ assert.match(summary.textContent,/教师按院系逐步核对/);
+ assert.ok(h.walk(summary).some(n=>n.href==='https://www.cityu.edu.hk/academic/colleges-schools-and-departments'));
  assert.equal(h.networkCalls(),0);
 });
 
@@ -400,7 +403,7 @@ test('official unit entry points distinguish staff and degree links from verifie
  const departments=h.walk(reference.children.find(n=>n.tagName==='ul')).filter(n=>n.tagName==='a').map(n=>n.href);
  assert.deepEqual(departments,['https://www.cityu.edu.hk/bme/','https://www.cityu.edu.hk/bms/','https://www.cityu.edu.hk/neuro/']);
  assert.match(reference.textContent,/下列入口正文待核/);
- assert.match(el('academic-coverage').textContent,/校级完整架构仍待核/);
+ assert.match(el('academic-coverage').textContent,/10 个学院及学术学校、28 个直属学系/);
  assert.equal(h.networkCalls(),0);
 });
 
@@ -1190,9 +1193,11 @@ test('CEE doctoral reader sees a scoped 2027 advertisement and both separate HKP
  await el('show-programs').emit('click');const p=el('results').children.find(c=>h.walk(c).some(n=>n.tagName==='h3'&&n.textContent==='土木与环境工程：2027/28 HKPFS博士申请'));assert.ok(p);assert.match(p.textContent,/12:00/);assert.match(p.textContent,/23:59/);assert.match(p.textContent,/不是两个不同学位或两次大学缴费/);assert.equal(h.networkCalls(),0);
 });
 
-test('college-first view separates matched list from unfinished departments and faculty',async()=>{
+test('CityU college-first view separates the central list, research directory and faculty review',async()=>{
  const h=harness(),el=id=>h.byId.get(id);h.select('cityu','PhD',[]);await el('profile-form').emit('input');await el('show-directories').emit('click');const text=el('academic-coverage').textContent;
- assert.match(text,/按学院和院系找老师/);assert.match(text,/研究学位名单共11个学术单位；研究生院另列/);assert.match(text,/包含创新学院/);assert.match(text,/学院名单：已逐项核对研究学位页/);assert.match(text,/下属院系：尚未核齐；教师：按院逐步核对/);assert.match(text,/打开学院官网，查看下属单位和师资/);assert.doesNotMatch(text,/全校教师已收齐/);assert.equal(h.networkCalls(),0);
+ assert.match(text,/按学院和院系找老师/);assert.match(text,/10 个学院及学术学校、28 个直属学系/);
+ assert.match(text,/研究生院单列/);assert.match(text,/研究学位目录另列 .*创新学院/);
+ assert.match(text,/教师按院系逐步核对/);assert.doesNotMatch(text,/全校教师已收齐/);assert.equal(h.networkCalls(),0);
 });
 
 test('child-unit reader sees affiliated schools and separate teaching entries while an exact old homepage read remains scoped',async()=>{
