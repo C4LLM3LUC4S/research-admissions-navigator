@@ -1,0 +1,230 @@
+{
+  "sources": [
+    {
+      "id": "cityu-bms-profile-jufang-he-20261202", "url": "https://www.cityu.edu.hk/neuro/profile/jufanghe.htm",
+      "title": "CityUHK · HE, Jufang（賀菊方）官方个人页", "checkedAt": "2026-12-02", "evidenceLevel": "official_profile_body_read",
+      "scope": "BMS Faculty 名录列名，个人页由神经科学系维护；提取明确职务及宽泛研究方向。",
+      "claims": ["神经科学系主任及讲座教授；研究听觉、学习、记忆、注意、神经可塑性及脑疾病药物开发。"],
+      "knownIssues": ["名录列名与跨系任职不自动证明所选学位的指导资格或当期名额。"]
+    },
+    {
+      "id": "cityu-bms-profile-ying-li-20261202", "url": "https://www.cityu.edu.hk/neuro/profile/yingli.htm",
+      "title": "CityUHK · LI, Ying（李嬰）官方个人页", "checkedAt": "2026-12-02", "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的跨系任职及宽泛研究方向。",
+      "claims": ["神经科学系与生物医学科学系讲座教授；研究慢性疼痛、联想学习与记忆、星形胶质细胞、髓鞘可塑性及决策。"],
+      "knownIssues": ["指导资格与当期名额待核。"]
+    },
+    {
+      "id": "cityu-bms-profile-wenjun-xiong-20261202", "url": "https://www.cityu.edu.hk/bms/profile/wenjunxiong.htm",
+      "title": "CityUHK · XIONG, Wenjun（熊文君）官方个人页", "checkedAt": "2026-12-02", "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的任职、宽泛研究方向及公开机会表述。",
+      "claims": ["副教授；研究感光细胞、视网膜退行性疾病、基因与再生治疗及高度近视。", "个人页列 PhD 及其他岗位机会。"],
+      "knownIssues": ["教师自述不等于已确认的当期名额、申请资格或录取结果。"]
+    },
+    {
+      "id": "cityu-bms-profile-jian-yan-20261202", "url": "https://www.cityu.edu.hk/bms/profile/jianyan.htm",
+      "title": "CityUHK · YAN, Jian（嚴健）官方个人页", "checkedAt": "2026-12-02", "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的任职、宽泛研究方向及公开 PhD 表述。",
+      "claims": ["副教授；研究非编码基因组、蛋白质—核酸互作、功能基因组深度学习、RNA-RBP 互作及表观组学。", "个人页列全年 PhD 项目机会及英语最低分表述。"],
+      "knownIssues": ["教师自述不取代学校正式招生要求，也不证明实时余位或录取资格。"]
+    },
+    {
+      "id": "cityu-bms-profile-sean-yuan-20261202", "url": "https://www.cityu.edu.hk/bms/profile/seanyuan.htm",
+      "title": "CityUHK · YUAN, H. Y. Sean（阮相宇）官方个人页", "checkedAt": "2026-12-02", "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的任职及宽泛研究方向。",
+      "claims": ["副教授；研究计算生物学、数学建模、传染病流行病学、登革热传播及精准医学。"],
+      "knownIssues": ["指导资格与当期名额待核。"]
+    },
+    {
+      "id": "cityu-bms-profile-liang-zhang-20261202", "url": "https://www.cityu.edu.hk/bms/profile/liangzhang.htm",
+      "title": "CityUHK · ZHANG, Liang（張亮）官方个人页", "checkedAt": "2026-12-02", "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的任职及宽泛研究方向。",
+      "claims": ["副教授；研究蛋白质组与多组学、AI 生物医学发现、线粒体稳态、细胞外囊泡及炎症、衰老和癌症。"],
+      "knownIssues": ["指导资格与当期名额待核。"]
+    },
+    {
+      "id": "cityu-bms-profile-lingxi-chen-20261202", "url": "https://www.cityu.edu.hk/bms/profile/lingxichen.htm",
+      "title": "CityUHK · CHEN, Lingxi（陳凌曦）官方个人页", "checkedAt": "2026-12-02", "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的任职及宽泛研究方向；未把链接实验室页当作已读招生依据。",
+      "claims": ["助理教授；研究基因组结构异常、单细胞与空间组学、医疗 AI 及在线生物医学平台。"],
+      "knownIssues": ["指导资格与当期名额待核。"]
+    },
+    {
+      "id": "cityu-bms-profile-xi-chen-20261202", "url": "https://www.cityu.edu.hk/bms/profile/xichen.htm",
+      "title": "CityUHK · CHEN, Xi（陳曦）官方个人页", "checkedAt": "2026-12-02", "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的跨系任职及宽泛研究方向。",
+      "claims": ["生物医学科学系与神经科学系助理教授；研究高级皮层、感觉皮层、神经回路、先天反应及联想记忆。"],
+      "knownIssues": ["指导资格与当期名额待核。"]
+    },
+    {
+      "id": "cityu-bms-profile-peter-lidsky-20261202", "url": "https://www.cityu.edu.hk/bms/profile/peterlidsky.htm",
+      "title": "CityUHK · LIDSKY, Peter V. 官方个人页", "checkedAt": "2026-12-02", "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的任职及宽泛研究方向。",
+      "claims": ["助理教授；研究衰老、进化、病毒学、细胞衰老及果蝇模型。"],
+      "knownIssues": ["指导资格与当期名额待核。"]
+    },
+    {
+      "id": "cityu-bms-profile-li-wang-20261202", "url": "https://www.cityu.edu.hk/bms/profile/liwang.htm",
+      "title": "CityUHK · WANG, Li（王力）官方个人页", "checkedAt": "2026-12-02", "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的任职及宽泛研究方向。",
+      "claims": ["助理教授；研究血流剪切力与内皮、动脉粥样硬化、Hippo 通路、生物标志物与药物筛选及器官互作。"],
+      "knownIssues": ["指导资格与当期名额待核。"]
+    },
+    {
+      "id": "cityu-bms-profile-jingjing-wu-20261202", "url": "https://www.cityu.edu.hk/bms/profile/jingjingwu.htm",
+      "title": "CityUHK · WU, Jingjing（吳晶晶）官方个人页", "checkedAt": "2026-12-02", "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的任职及宽泛研究方向。",
+      "claims": ["校长助理教授；研究软材料、生物黏附与生物电子、抗纤维化生物界面及人机交互。"],
+      "knownIssues": ["指导资格与当期名额待核。"]
+    },
+    {
+      "id": "cityu-bms-profile-jilin-zhang-20261202", "url": "https://www.cityu.edu.hk/bms/profile/jilinzhang.htm",
+      "title": "CityUHK · ZHANG, Jilin（張繼林）官方个人页", "checkedAt": "2026-12-02", "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的任职、宽泛研究方向及公开 PhD 表述。",
+      "claims": ["助理教授；研究 RNA 结合蛋白与非编码 RNA、单细胞多组学、比较基因组及生物信息学工具。", "个人页列全年 PhD 项目机会。"],
+      "knownIssues": ["教师自述不等于已确认的当期名额、申请资格或录取结果。"]
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cityu-bms-jufang-he", "universityId": "cityu", "academicUnitIds": ["cityu-1"],
+      "name": "HE, Jufang（賀菊方）", "department": "神经科学系；生物医学科学系名录有列名", "directoryRole": "Chair Professor; home department NS",
+      "profileUrl": "https://www.cityu.edu.hk/neuro/profile/jufanghe.htm", "reviewedProfileUrl": "https://www.cityu.edu.hk/neuro/profile/jufanghe.htm",
+      "summary": "研究听觉、学习、记忆、注意、神经可塑性及脑疾病药物开发。",
+      "researchKeywords": ["Hearing", "Learning and memory", "Attention", "Neuroplasticity", "Brain disorder drug development", "听觉", "学习与记忆", "注意", "神经可塑性", "脑疾病药物开发"],
+      "topics": ["生物医学与健康", "生命科学与生物工程"],
+      "sourceIds": ["cityu-bms-profile-jufang-he-20261202", "cityu-bms-faculty-20261202"], "directorySourceIds": ["cityu-bms-faculty-20261202"], "keywordSourceIds": ["cityu-bms-profile-jufang-he-20261202"], "extraLinks": [], "applicationNotes": [],
+      "identityNote": "BMS Faculty 名录列名，个人页和主要任职由神经科学系维护。",
+      "availability": {"state": "unknown", "cycle": null, "text": "当前指导资格及当期名额待核。", "sourceIds": ["cityu-bms-profile-jufang-he-20261202"]}
+    },
+    {
+      "id": "cityu-bms-ying-li", "universityId": "cityu", "academicUnitIds": ["cityu-1"],
+      "name": "LI, Ying（李嬰）", "department": "神经科学系；生物医学科学系", "directoryRole": "Chair Professor; home department NS",
+      "profileUrl": "https://www.cityu.edu.hk/neuro/profile/yingli.htm", "reviewedProfileUrl": "https://www.cityu.edu.hk/neuro/profile/yingli.htm",
+      "summary": "研究慢性疼痛、联想学习与记忆、星形胶质细胞、髓鞘可塑性及决策。",
+      "researchKeywords": ["Chronic pain", "Anterior cingulate cortex", "Associative learning and memory", "Astrocytes", "Myelin plasticity", "Decision-making", "慢性疼痛", "联想学习与记忆", "星形胶质细胞", "髓鞘可塑性", "决策"],
+      "topics": ["生物医学与健康", "生命科学与生物工程"],
+      "sourceIds": ["cityu-bms-profile-ying-li-20261202", "cityu-bms-faculty-20261202"], "directorySourceIds": ["cityu-bms-faculty-20261202"], "keywordSourceIds": ["cityu-bms-profile-ying-li-20261202"], "extraLinks": [], "applicationNotes": [],
+      "identityNote": "官方个人页列神经科学系与生物医学科学系讲座教授。",
+      "availability": {"state": "unknown", "cycle": null, "text": "当前指导资格及当期名额待核。", "sourceIds": ["cityu-bms-profile-ying-li-20261202"]}
+    },
+    {
+      "id": "cityu-bms-wenjun-xiong", "universityId": "cityu", "academicUnitIds": ["cityu-1"],
+      "name": "XIONG, Wenjun（熊文君）", "department": "生物医学科学系", "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.cityu.edu.hk/bms/profile/wenjunxiong.htm", "reviewedProfileUrl": "https://www.cityu.edu.hk/bms/profile/wenjunxiong.htm",
+      "summary": "研究感光细胞、视网膜退行性疾病、基因与再生治疗及高度近视。",
+      "researchKeywords": ["Photoreceptor cells", "Retinal degeneration", "Gene therapy", "Regenerative medicine", "High myopia", "感光细胞", "视网膜退行性疾病", "基因治疗", "再生医学", "高度近视"],
+      "topics": ["生物医学与健康", "生命科学与生物工程"],
+      "sourceIds": ["cityu-bms-profile-wenjun-xiong-20261202", "cityu-bms-faculty-20261202"], "directorySourceIds": ["cityu-bms-faculty-20261202"], "keywordSourceIds": ["cityu-bms-profile-wenjun-xiong-20261202"], "extraLinks": [],
+      "applicationNotes": [{"kind": "teacher_statement", "label": "个人页公开 PhD 机会", "text": "个人页列 PhD 及其他岗位机会；不据此确认当期名额、申请资格或录取结果。", "degrees": ["PhD"], "sourceIds": ["cityu-bms-profile-wenjun-xiong-20261202"]}],
+      "availability": {"state": "unknown", "cycle": null, "text": "个人页有公开 PhD 机会表述，但实时余位、指导资格及录取结果仍待核。", "sourceIds": ["cityu-bms-profile-wenjun-xiong-20261202"]}
+    },
+    {
+      "id": "cityu-bms-jian-yan", "universityId": "cityu", "academicUnitIds": ["cityu-1"],
+      "name": "YAN, Jian（嚴健）", "department": "生物医学科学系", "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.cityu.edu.hk/bms/profile/jianyan.htm", "reviewedProfileUrl": "https://www.cityu.edu.hk/bms/profile/jianyan.htm",
+      "summary": "研究非编码基因组、蛋白质—核酸互作、功能基因组深度学习、RNA-RBP 互作及表观组学。",
+      "researchKeywords": ["Noncoding genome", "Protein-nucleic acid interactions", "Deep learning for functional genomics", "RNA-RBP interactions", "Epigenomics", "Epitranscriptomics", "非编码基因组", "蛋白质—核酸互作", "功能基因组深度学习", "表观组学"],
+      "topics": ["生命科学与生物工程", "人工智能", "生物医学与健康"],
+      "sourceIds": ["cityu-bms-profile-jian-yan-20261202", "cityu-bms-faculty-20261202"], "directorySourceIds": ["cityu-bms-faculty-20261202"], "keywordSourceIds": ["cityu-bms-profile-jian-yan-20261202"], "extraLinks": [],
+      "applicationNotes": [{"kind": "teacher_statement", "label": "个人页全年 PhD 表述", "text": "个人页列全年 PhD 项目机会及英语最低分；不取代学校正式招生要求，也不证明实时余位或录取资格。", "degrees": ["PhD"], "sourceIds": ["cityu-bms-profile-jian-yan-20261202"]}],
+      "availability": {"state": "unknown", "cycle": null, "text": "个人页有全年 PhD 表述，但实时余位、指导资格及录取结果仍待核。", "sourceIds": ["cityu-bms-profile-jian-yan-20261202"]}
+    },
+    {
+      "id": "cityu-bms-sean-yuan", "universityId": "cityu", "academicUnitIds": ["cityu-1"],
+      "name": "YUAN, H. Y. Sean（阮相宇）", "department": "生物医学科学系", "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.cityu.edu.hk/bms/profile/seanyuan.htm", "reviewedProfileUrl": "https://www.cityu.edu.hk/bms/profile/seanyuan.htm",
+      "summary": "研究计算生物学、数学建模、传染病流行病学、登革热传播及精准医学。",
+      "researchKeywords": ["Computational biology", "Mathematical modelling", "Infectious disease epidemiology", "Dengue transmission", "Precision medicine", "计算生物学", "数学建模", "传染病流行病学", "登革热传播", "精准医学"],
+      "topics": ["生命科学与生物工程", "数学与统计", "生物医学与健康"],
+      "sourceIds": ["cityu-bms-profile-sean-yuan-20261202", "cityu-bms-faculty-20261202"], "directorySourceIds": ["cityu-bms-faculty-20261202"], "keywordSourceIds": ["cityu-bms-profile-sean-yuan-20261202"], "extraLinks": [], "applicationNotes": [],
+      "availability": {"state": "unknown", "cycle": null, "text": "当前指导资格及当期名额待核。", "sourceIds": ["cityu-bms-profile-sean-yuan-20261202"]}
+    },
+    {
+      "id": "cityu-bms-liang-zhang", "universityId": "cityu", "academicUnitIds": ["cityu-1"],
+      "name": "ZHANG, Liang（張亮）", "department": "生物医学科学系", "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.cityu.edu.hk/bms/profile/liangzhang.htm", "reviewedProfileUrl": "https://www.cityu.edu.hk/bms/profile/liangzhang.htm",
+      "summary": "研究蛋白质组与多组学、AI 生物医学发现、线粒体稳态、细胞外囊泡及炎症、衰老和癌症。",
+      "researchKeywords": ["Proteomics and multiomics", "AI-enabled biomedical discovery", "Mitochondrial homeostasis", "Extracellular vesicles", "Inflammation, aging and cancer", "蛋白质组与多组学", "AI 生物医学发现", "线粒体稳态", "细胞外囊泡"],
+      "topics": ["生物医学与健康", "生命科学与生物工程", "人工智能"],
+      "sourceIds": ["cityu-bms-profile-liang-zhang-20261202", "cityu-bms-faculty-20261202"], "directorySourceIds": ["cityu-bms-faculty-20261202"], "keywordSourceIds": ["cityu-bms-profile-liang-zhang-20261202"], "extraLinks": [], "applicationNotes": [],
+      "availability": {"state": "unknown", "cycle": null, "text": "当前指导资格及当期名额待核。", "sourceIds": ["cityu-bms-profile-liang-zhang-20261202"]}
+    },
+    {
+      "id": "cityu-bms-lingxi-chen", "universityId": "cityu", "academicUnitIds": ["cityu-1"],
+      "name": "CHEN, Lingxi（陳凌曦）", "department": "生物医学科学系", "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.cityu.edu.hk/bms/profile/lingxichen.htm", "reviewedProfileUrl": "https://www.cityu.edu.hk/bms/profile/lingxichen.htm",
+      "summary": "研究基因组结构异常、单细胞与空间组学、医疗 AI 及在线生物医学平台。",
+      "researchKeywords": ["Genomic structural aberrations", "Single-cell and spatial omics", "AI in healthcare", "Online biomedical platforms", "基因组结构异常", "单细胞与空间组学", "医疗 AI", "在线生物医学平台"],
+      "topics": ["生物医学与健康", "生命科学与生物工程", "人工智能"],
+      "sourceIds": ["cityu-bms-profile-lingxi-chen-20261202", "cityu-bms-faculty-20261202"], "directorySourceIds": ["cityu-bms-faculty-20261202"], "keywordSourceIds": ["cityu-bms-profile-lingxi-chen-20261202"], "extraLinks": [], "applicationNotes": [],
+      "availability": {"state": "unknown", "cycle": null, "text": "当前指导资格及当期名额待核。", "sourceIds": ["cityu-bms-profile-lingxi-chen-20261202"]}
+    },
+    {
+      "id": "cityu-bms-xi-chen", "universityId": "cityu", "academicUnitIds": ["cityu-1"],
+      "name": "CHEN, Xi（陳曦）", "department": "生物医学科学系；神经科学系", "directoryRole": "Assistant Professor (BMS & NS)",
+      "profileUrl": "https://www.cityu.edu.hk/bms/profile/xichen.htm", "reviewedProfileUrl": "https://www.cityu.edu.hk/bms/profile/xichen.htm",
+      "summary": "研究高级皮层、感觉皮层、神经回路、先天反应及联想记忆。",
+      "researchKeywords": ["Higher-order cortex", "Sensory cortex", "Neural circuits", "Innate responses", "Associative memory", "高级皮层", "感觉皮层", "神经回路", "先天反应", "联想记忆"],
+      "topics": ["生物医学与健康", "生命科学与生物工程"],
+      "sourceIds": ["cityu-bms-profile-xi-chen-20261202", "cityu-bms-faculty-20261202"], "directorySourceIds": ["cityu-bms-faculty-20261202"], "keywordSourceIds": ["cityu-bms-profile-xi-chen-20261202"], "extraLinks": [], "applicationNotes": [],
+      "identityNote": "官方个人页列生物医学科学系与神经科学系助理教授。",
+      "availability": {"state": "unknown", "cycle": null, "text": "当前指导资格及当期名额待核。", "sourceIds": ["cityu-bms-profile-xi-chen-20261202"]}
+    },
+    {
+      "id": "cityu-bms-peter-lidsky", "universityId": "cityu", "academicUnitIds": ["cityu-1"],
+      "name": "LIDSKY, Peter V.", "department": "生物医学科学系", "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.cityu.edu.hk/bms/profile/peterlidsky.htm", "reviewedProfileUrl": "https://www.cityu.edu.hk/bms/profile/peterlidsky.htm",
+      "summary": "研究衰老、进化、病毒学、细胞衰老及果蝇模型。",
+      "researchKeywords": ["Aging", "Evolution", "Virology", "Cellular senescence", "Drosophila", "衰老", "进化", "病毒学", "细胞衰老", "果蝇"],
+      "topics": ["生物医学与健康", "生命科学与生物工程"],
+      "sourceIds": ["cityu-bms-profile-peter-lidsky-20261202", "cityu-bms-faculty-20261202"], "directorySourceIds": ["cityu-bms-faculty-20261202"], "keywordSourceIds": ["cityu-bms-profile-peter-lidsky-20261202"], "extraLinks": [], "applicationNotes": [],
+      "availability": {"state": "unknown", "cycle": null, "text": "当前指导资格及当期名额待核。", "sourceIds": ["cityu-bms-profile-peter-lidsky-20261202"]}
+    },
+    {
+      "id": "cityu-bms-li-wang", "universityId": "cityu", "academicUnitIds": ["cityu-1"],
+      "name": "WANG, Li（王力）", "department": "生物医学科学系", "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.cityu.edu.hk/bms/profile/liwang.htm", "reviewedProfileUrl": "https://www.cityu.edu.hk/bms/profile/liwang.htm",
+      "summary": "研究血流剪切力与内皮、动脉粥样硬化、Hippo 通路、生物标志物与药物筛选及器官互作。",
+      "researchKeywords": ["Hemodynamic shear stress", "Endothelium", "Atherosclerosis", "Hippo pathway", "Biomarkers and drug screening", "Inter-organ crosstalk", "血流剪切力", "动脉粥样硬化", "药物筛选", "器官互作"],
+      "topics": ["生物医学与健康", "生命科学与生物工程"],
+      "sourceIds": ["cityu-bms-profile-li-wang-20261202", "cityu-bms-faculty-20261202"], "directorySourceIds": ["cityu-bms-faculty-20261202"], "keywordSourceIds": ["cityu-bms-profile-li-wang-20261202"], "extraLinks": [], "applicationNotes": [],
+      "availability": {"state": "unknown", "cycle": null, "text": "当前指导资格及当期名额待核。", "sourceIds": ["cityu-bms-profile-li-wang-20261202"]}
+    },
+    {
+      "id": "cityu-bms-jingjing-wu", "universityId": "cityu", "academicUnitIds": ["cityu-1"],
+      "name": "WU, Jingjing（吳晶晶）", "department": "生物医学科学系", "directoryRole": "Presidential Assistant Professor",
+      "profileUrl": "https://www.cityu.edu.hk/bms/profile/jingjingwu.htm", "reviewedProfileUrl": "https://www.cityu.edu.hk/bms/profile/jingjingwu.htm",
+      "summary": "研究软材料、生物黏附与生物电子、抗纤维化生物界面及人机交互。",
+      "researchKeywords": ["Soft materials", "Bioadhesives", "Bioelectronics", "Anti-fibrosis biointerface", "Human-machine interaction", "软材料", "生物黏附", "生物电子", "抗纤维化生物界面", "人机交互"],
+      "topics": ["材料与能源", "生物医学与健康", "人机交互"],
+      "sourceIds": ["cityu-bms-profile-jingjing-wu-20261202", "cityu-bms-faculty-20261202"], "directorySourceIds": ["cityu-bms-faculty-20261202"], "keywordSourceIds": ["cityu-bms-profile-jingjing-wu-20261202"], "extraLinks": [], "applicationNotes": [],
+      "availability": {"state": "unknown", "cycle": null, "text": "当前指导资格及当期名额待核。", "sourceIds": ["cityu-bms-profile-jingjing-wu-20261202"]}
+    },
+    {
+      "id": "cityu-bms-jilin-zhang", "universityId": "cityu", "academicUnitIds": ["cityu-1"],
+      "name": "ZHANG, Jilin（張繼林）", "department": "生物医学科学系", "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.cityu.edu.hk/bms/profile/jilinzhang.htm", "reviewedProfileUrl": "https://www.cityu.edu.hk/bms/profile/jilinzhang.htm",
+      "summary": "研究 RNA 结合蛋白与非编码 RNA、单细胞多组学、比较基因组及生物信息学工具。",
+      "researchKeywords": ["RNA-binding proteins", "Noncoding RNAs", "Single-cell multiomics", "Comparative genomics", "Bioinformatics tools", "RNA 结合蛋白", "非编码 RNA", "单细胞多组学", "比较基因组", "生物信息学工具"],
+      "topics": ["生命科学与生物工程", "生物医学与健康"],
+      "sourceIds": ["cityu-bms-profile-jilin-zhang-20261202", "cityu-bms-faculty-20261202"], "directorySourceIds": ["cityu-bms-faculty-20261202"], "keywordSourceIds": ["cityu-bms-profile-jilin-zhang-20261202"], "extraLinks": [],
+      "applicationNotes": [{"kind": "teacher_statement", "label": "个人页全年 PhD 表述", "text": "个人页列全年 PhD 项目机会；不据此确认实时余位、指导资格或录取结果。", "degrees": ["PhD"], "sourceIds": ["cityu-bms-profile-jilin-zhang-20261202"]}],
+      "availability": {"state": "unknown", "cycle": null, "text": "个人页有全年 PhD 表述，但实时余位、指导资格及录取结果仍待核。", "sourceIds": ["cityu-bms-profile-jilin-zhang-20261202"]}
+    }
+  ],
+  "rosterUpdates": [
+    {"profileUrl": "https://www.cityu.edu.hk/neuro/profile/jufanghe.htm", "profileRead": true, "reviewStatus": "body_read", "linkedSourceId": "cityu-bms-profile-jufang-he-20261202", "facultyId": "cityu-bms-jufang-he"},
+    {"profileUrl": "https://www.cityu.edu.hk/neuro/profile/yingli.htm", "profileRead": true, "reviewStatus": "body_read", "linkedSourceId": "cityu-bms-profile-ying-li-20261202", "facultyId": "cityu-bms-ying-li"},
+    {"profileUrl": "https://www.cityu.edu.hk/bms/profile/wenjunxiong.htm", "profileRead": true, "reviewStatus": "body_read", "linkedSourceId": "cityu-bms-profile-wenjun-xiong-20261202", "facultyId": "cityu-bms-wenjun-xiong"},
+    {"profileUrl": "https://www.cityu.edu.hk/bms/profile/jianyan.htm", "profileRead": true, "reviewStatus": "body_read", "linkedSourceId": "cityu-bms-profile-jian-yan-20261202", "facultyId": "cityu-bms-jian-yan"},
+    {"profileUrl": "https://www.cityu.edu.hk/bms/profile/seanyuan.htm", "profileRead": true, "reviewStatus": "body_read", "linkedSourceId": "cityu-bms-profile-sean-yuan-20261202", "facultyId": "cityu-bms-sean-yuan"},
+    {"profileUrl": "https://www.cityu.edu.hk/bms/profile/liangzhang.htm", "profileRead": true, "reviewStatus": "body_read", "linkedSourceId": "cityu-bms-profile-liang-zhang-20261202", "facultyId": "cityu-bms-liang-zhang"},
+    {"profileUrl": "https://www.cityu.edu.hk/bms/profile/lingxichen.htm", "profileRead": true, "reviewStatus": "body_read", "linkedSourceId": "cityu-bms-profile-lingxi-chen-20261202", "facultyId": "cityu-bms-lingxi-chen"},
+    {"profileUrl": "https://www.cityu.edu.hk/bms/profile/xichen.htm", "profileRead": true, "reviewStatus": "body_read", "linkedSourceId": "cityu-bms-profile-xi-chen-20261202", "facultyId": "cityu-bms-xi-chen"},
+    {"profileUrl": "https://www.cityu.edu.hk/bms/profile/peterlidsky.htm", "profileRead": true, "reviewStatus": "body_read", "linkedSourceId": "cityu-bms-profile-peter-lidsky-20261202", "facultyId": "cityu-bms-peter-lidsky"},
+    {"profileUrl": "https://www.cityu.edu.hk/bms/profile/liwang.htm", "profileRead": true, "reviewStatus": "body_read", "linkedSourceId": "cityu-bms-profile-li-wang-20261202", "facultyId": "cityu-bms-li-wang"},
+    {"profileUrl": "https://www.cityu.edu.hk/bms/profile/jingjingwu.htm", "profileRead": true, "reviewStatus": "body_read", "linkedSourceId": "cityu-bms-profile-jingjing-wu-20261202", "facultyId": "cityu-bms-jingjing-wu"},
+    {"profileUrl": "https://www.cityu.edu.hk/bms/profile/jilinzhang.htm", "profileRead": true, "reviewStatus": "body_read", "linkedSourceId": "cityu-bms-profile-jilin-zhang-20261202", "facultyId": "cityu-bms-jilin-zhang"}
+  ]
+}

@@ -716,19 +716,20 @@ def build_catalog():
     bms_existing["identityNote"] = " ".join(filter(None, (bms_existing.get("identityNote"), bms_existing_update["identityNote"])))
     bms_census = cityu_bms["directories"][0]["census"]
     bms_rows = {row["profileUrl"]: row for row in bms_census["entries"]}
-    bms_followup = load("cityu-bms-faculty-followup-20261202.json")
-    catalog["sources"].extend(bms_followup["sources"])
-    catalog["faculty"].extend(bms_followup["faculty"])
-    for update in bms_followup["rosterUpdates"]:
-        bms_rows[update["profileUrl"]].update(update)
-    for existing_update in bms_followup["existingFacultyUpdates"]:
-        existing = next(record for record in catalog["faculty"] if record["id"] == existing_update["id"])
-        assert existing["profileUrl"] == existing_update["sameIdentity"]
-        for field in ("sourceIds", "directorySourceIds", "keywordSourceIds", "academicUnitIds", "researchKeywords", "topics"):
-            existing[field] = list(dict.fromkeys(existing.get(field, []) + existing_update[field]))
-        for field in ("profileUrl", "reviewedProfileUrl", "department", "summary", "researchBasis", "profileBodyStatus", "availability"):
-            existing[field] = existing_update[field]
-        existing["identityNote"] = " ".join(filter(None, (existing.get("identityNote"), existing_update["identityNote"])))
+    for filename in ("cityu-bms-faculty-followup-20261202.json", "cityu-bms-faculty-remaining-20261202.json"):
+        bms_followup = load(filename)
+        catalog["sources"].extend(bms_followup["sources"])
+        catalog["faculty"].extend(bms_followup["faculty"])
+        for update in bms_followup["rosterUpdates"]:
+            bms_rows[update["profileUrl"]].update(update)
+        for existing_update in bms_followup.get("existingFacultyUpdates", []):
+            existing = next(record for record in catalog["faculty"] if record["id"] == existing_update["id"])
+            assert existing["profileUrl"] == existing_update["sameIdentity"]
+            for field in ("sourceIds", "directorySourceIds", "keywordSourceIds", "academicUnitIds", "researchKeywords", "topics"):
+                existing[field] = list(dict.fromkeys(existing.get(field, []) + existing_update[field]))
+            for field in ("profileUrl", "reviewedProfileUrl", "department", "summary", "researchBasis", "profileBodyStatus", "availability"):
+                existing[field] = existing_update[field]
+            existing["identityNote"] = " ".join(filter(None, (existing.get("identityNote"), existing_update["identityNote"])))
     bms_pending = Counter(row["reviewStatus"] for row in bms_rows.values() if not row["profileRead"])
     bms_census.update(
         profilesRead=sum(row["profileRead"] for row in bms_rows.values()),
