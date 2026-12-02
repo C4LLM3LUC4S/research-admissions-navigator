@@ -88,11 +88,12 @@ def add_cityu_college_entrances(catalog, overview, batch):
         listedChildren=len(unit["children"]), sourceIds=[homepage["id"]],
         summary=homepage["claims"][0], organizationComplete=False, facultyComplete=False,
     )
-    unit["relatedNavigationGroups"] = [dict(
-        kind="research_degree_navigation", title="三个学系的研究学位入口",
-        note=batch.get("researchNavigationNote", "这些入口来自生物医学院首页。点击进入对应学系，核对当期申请要求。"),
-        sourceIds=[batch.get("researchNavigationSourceId", homepage["id"])], entries=batch["researchEntrances"],
-    )]
+    if "researchEntrances" in batch:
+        unit["relatedNavigationGroups"] = [dict(
+            kind="research_degree_navigation", title="三个学系的研究学位入口",
+            note=batch.get("researchNavigationNote", "这些入口来自生物医学院首页。点击进入对应学系，核对当期申请要求。"),
+            sourceIds=[batch.get("researchNavigationSourceId", homepage["id"])], entries=batch["researchEntrances"],
+        )]
     catalog["academicEntryFollowups"].extend(batch["departmentFollowups"])
 
 
@@ -708,6 +709,8 @@ def build_catalog():
     add_cityu_college_entrances(catalog, cityu_overview, load("cityu-cbm-entrances-20261203.json"))
     computing_entrances = load("cityu-computing-entrances-20261203.json")
     add_cityu_college_entrances(catalog, cityu_overview, computing_entrances)
+    for college_entrances in load("cityu-engineering-science-entrances-20261203.json"):
+        add_cityu_college_entrances(catalog, cityu_overview, college_entrances)
     cityu_cbm["staffEntries"].extend(
         dict(entry, enumerationComplete=False, teacherProfilesTotal=None, profileLeads=[])
         for entry in cityu_bme["staffEntries"]
