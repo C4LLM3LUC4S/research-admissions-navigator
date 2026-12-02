@@ -1,0 +1,938 @@
+{
+  "sources": [
+    {
+      "id": "cityu-bme-academic-20261202",
+      "url": "https://www.cityu.edu.hk/bme/staff-acad.htm",
+      "title": "CityUHK 生物医学工程系 · 学术人员名录",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_directory_body_read",
+      "scope": "官网分四组列出的 28 张学术人员卡及个人入口。",
+      "claims": [
+        "官网分四组列出的 28 张学术人员卡及个人入口。"
+      ],
+      "knownIssues": [
+        "对应网页所列任职和入口；指导资格和当期名额仍待核。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/bme/yozhang/",
+        "https://www.cityu.edu.hk/stfprofile/rhwlam.htm",
+        "https://scholars.cityu.edu.hk/en/persons/itarkin",
+        "https://www.cityu.edu.hk/phy/appkchu/plasma/Paul%20Chu/paul_chu.htm",
+        "https://www.cityu.edu.hk/bme/megfeng/",
+        "https://www.cityu.edu.hk/mne/jianlu/",
+        "https://www.cityu.edu.hk/bme/medsun/",
+        "https://www.cityu.edu.hk/bme/wycha5/",
+        "https://www.cityu.edu.hk/bme/chiachen/",
+        "https://www.cityu.edu.hk/bme/lixidong/",
+        "https://scholars.cityu.edu.hk/en/persons/shuaicheng-li(04c5b0fa-682a-4ccb-b14c-59bcb0d3d7b9).html",
+        "https://www.cityu.edu.hk/bme/luliu45/",
+        "https://www.cityu.edu.hk/bme/pengshi/",
+        "https://www.cityu.edu.hk/stfprofile/lidawang.htm",
+        "https://www.cityu.edu.hk/bme/chenjixu/",
+        "https://www.cityu.edu.hk/stfprofile/xingeyu.htm",
+        "https://www.cityu.edu.hk/stfprofile/thchen.htm",
+        "https://www.cityu.edu.hk/stfprofile/khoobl.htm",
+        "https://www.cityu.edu.hk/bme/kinglai/",
+        "https://www.cityu.edu.hk/stfprofile/chaoltan.htm",
+        "https://www.cityu.edu.hk/stfprofile/chungtin.htm",
+        "https://www.cityu.edu.hk/stfprofile/jzhang.htm",
+        "https://www.cityu.edu.hk/bme/acarnice/",
+        "https://www.cityu.edu.hk/bme/bingfu/",
+        "https://www.cityu.edu.hk/bme/haijiao.liu/",
+        "https://www.cityu.edu.hk/bme/xinsong/",
+        "https://www.cityu.edu.hk/bme/yusong/",
+        "https://www.cityu.edu.hk/stfprofile/qzhan32.htm"
+      ],
+      "observedStaffCards": [
+        {
+          "name": "Prof. ZHANG, Yong",
+          "directoryPosition": "Headship and Chair Professors",
+          "profileUrl": "https://www.cityu.edu.hk/bme/yozhang/",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. LAM, H. W., Raymond",
+          "directoryPosition": "Headship and Chair Professors",
+          "profileUrl": "https://www.cityu.edu.hk/stfprofile/rhwlam.htm",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. ARKIN, Isaiah Tuvia",
+          "directoryPosition": "Headship and Chair Professors",
+          "profileUrl": "https://scholars.cityu.edu.hk/en/persons/itarkin",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. CHU, K. H., Paul",
+          "directoryPosition": "Headship and Chair Professors",
+          "profileUrl": "https://www.cityu.edu.hk/phy/appkchu/plasma/Paul%20Chu/paul_chu.htm",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. FENG, G., Gary",
+          "directoryPosition": "Headship and Chair Professors",
+          "profileUrl": "https://www.cityu.edu.hk/bme/megfeng/",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. LU, Jian",
+          "directoryPosition": "Headship and Chair Professors",
+          "profileUrl": "https://www.cityu.edu.hk/mne/jianlu/",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. SUN, Dong",
+          "directoryPosition": "Headship and Chair Professors",
+          "profileUrl": "https://www.cityu.edu.hk/bme/medsun/",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. CHAN, W. Y., Kannie",
+          "directoryPosition": "Professors",
+          "profileUrl": "https://www.cityu.edu.hk/bme/wycha5/",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. CHEN, Chia-Hung",
+          "directoryPosition": "Professors",
+          "profileUrl": "https://www.cityu.edu.hk/bme/chiachen/",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. DONG, Lixin",
+          "directoryPosition": "Professors",
+          "profileUrl": "https://www.cityu.edu.hk/bme/lixidong/",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. LI, Shuaicheng",
+          "directoryPosition": "Professors",
+          "profileUrl": "https://scholars.cityu.edu.hk/en/persons/shuaicheng-li(04c5b0fa-682a-4ccb-b14c-59bcb0d3d7b9).html",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. LIU, Lu",
+          "directoryPosition": "Professors",
+          "profileUrl": "https://www.cityu.edu.hk/bme/luliu45/",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. SHI, Peng",
+          "directoryPosition": "Professors",
+          "profileUrl": "https://www.cityu.edu.hk/bme/pengshi/",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. WANG, Lidai",
+          "directoryPosition": "Professors",
+          "profileUrl": "https://www.cityu.edu.hk/stfprofile/lidawang.htm",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. XU, Chenjie",
+          "directoryPosition": "Professors",
+          "profileUrl": "https://www.cityu.edu.hk/bme/chenjixu/",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. YU, Xinge",
+          "directoryPosition": "Professors",
+          "profileUrl": "https://www.cityu.edu.hk/stfprofile/xingeyu.htm",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. CHEN, T. H.",
+          "directoryPosition": "Associate Professors",
+          "profileUrl": "https://www.cityu.edu.hk/stfprofile/thchen.htm",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. KHOO, Bee Luan",
+          "directoryPosition": "Associate Professors",
+          "profileUrl": "https://www.cityu.edu.hk/stfprofile/khoobl.htm",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. LAI, W. C., King",
+          "directoryPosition": "Associate Professors",
+          "profileUrl": "https://www.cityu.edu.hk/bme/kinglai/",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. TAN, Chaoliang",
+          "directoryPosition": "Associate Professors",
+          "profileUrl": "https://www.cityu.edu.hk/stfprofile/chaoltan.htm",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. TIN, Chung",
+          "directoryPosition": "Associate Professors",
+          "profileUrl": "https://www.cityu.edu.hk/stfprofile/chungtin.htm",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. ZHANG, Jiachen",
+          "directoryPosition": "Associate Professors",
+          "profileUrl": "https://www.cityu.edu.hk/stfprofile/jzhang.htm",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. Alejandro CARNICER LOMBARTE",
+          "directoryPosition": "Assistant Professors",
+          "profileUrl": "https://www.cityu.edu.hk/bme/acarnice/",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. FU, Bing",
+          "directoryPosition": "Assistant Professors",
+          "profileUrl": "https://www.cityu.edu.hk/bme/bingfu/",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. LIU, Haijiao",
+          "directoryPosition": "Assistant Professors",
+          "profileUrl": "https://www.cityu.edu.hk/bme/haijiao.liu/",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. SONG, Xin",
+          "directoryPosition": "Assistant Professors",
+          "profileUrl": "https://www.cityu.edu.hk/bme/xinsong/",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. SONG, Yu",
+          "directoryPosition": "Assistant Professors",
+          "profileUrl": "https://www.cityu.edu.hk/bme/yusong/",
+          "providedLinks": []
+        },
+        {
+          "name": "Prof. ZHANG, Qinrong",
+          "directoryPosition": "Assistant Professors",
+          "profileUrl": "https://www.cityu.edu.hk/stfprofile/qzhan32.htm",
+          "providedLinks": []
+        }
+      ]
+    },
+    {
+      "id": "cityu-bme-management-20261202",
+      "url": "https://www.cityu.edu.hk/bme/staff-management.htm",
+      "title": "CityUHK 生物医学工程系 · Management",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_directory_body_read",
+      "scope": "部门职务和委员会成员，可能与师资同一人",
+      "claims": [
+        "部门职务和委员会成员，可能与师资同一人。"
+      ],
+      "knownIssues": [
+        "对应网页所列任职和入口；指导资格和当期名额仍待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-distinguished-20261202",
+      "url": "https://www.cityu.edu.hk/bme/staff-distinguished.htm",
+      "title": "CityUHK 生物医学工程系 · Distinguished Professors",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_directory_body_read",
+      "scope": "官网所列特聘访问教授",
+      "claims": [
+        "官网所列特聘访问教授。"
+      ],
+      "knownIssues": [
+        "对应网页所列任职和入口；指导资格和当期名额仍待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-adjunct-20261202",
+      "url": "https://www.cityu.edu.hk/bme/staff-adjunct.htm",
+      "title": "CityUHK 生物医学工程系 · Adjunct Professors",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_directory_body_read",
+      "scope": "三位兼任教授，只有一位列出个人入口",
+      "claims": [
+        "三位兼任教授，只有一位列出个人入口。"
+      ],
+      "knownIssues": [
+        "对应网页所列任职和入口；指导资格和当期名额仍待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-indadvisor-20261202",
+      "url": "https://www.cityu.edu.hk/bme/staff-indadvisor.htm",
+      "title": "CityUHK 生物医学工程系 · Departmental Advisory Committee and Industrial Advisors",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_directory_body_read",
+      "scope": "顾问与委员会类别，可能有内部成员重叠",
+      "claims": [
+        "顾问与委员会类别，可能有内部成员重叠。"
+      ],
+      "knownIssues": [
+        "对应网页所列任职和入口；指导资格和当期名额仍待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-admin-20261202",
+      "url": "https://www.cityu.edu.hk/bme/staff-admin.htm",
+      "title": "CityUHK 生物医学工程系 · Administrative and Clerical Staff",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_directory_body_read",
+      "scope": "行政岗位",
+      "claims": [
+        "行政岗位。"
+      ],
+      "knownIssues": [
+        "对应网页所列任职和入口；指导资格和当期名额仍待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-tech-20261202",
+      "url": "https://www.cityu.edu.hk/bme/staff-tech.htm",
+      "title": "CityUHK 生物医学工程系 · Technical Staff",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_directory_body_read",
+      "scope": "技术支持岗位",
+      "claims": [
+        "技术支持岗位。"
+      ],
+      "knownIssues": [
+        "对应网页所列任职和入口；指导资格和当期名额仍待核。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-raymond-lam-20261202",
+      "url": "https://www.cityu.edu.hk/stfprofile/rhwlam.htm",
+      "listedUrl": "https://www.cityu.edu.hk/stfprofile/rhwlam.htm",
+      "title": "CityUHK · LAM Hiu Wai Raymond（林曉維） 官方个人页",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的身份与公开研究方向。",
+      "claims": [
+        "研究微流控、细胞生物力学、生物传感和微工程。",
+        "院系名录列入系领导与讲座教授组，个人页显示副教授，系管理页列为副系主任。"
+      ],
+      "knownIssues": [
+        "任职和研究方向不能确认招生名额。"
+      ],
+      "discoveredLinks": [
+        "http://www.lamsresearch.com/"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-lixin-dong-20261202",
+      "url": "https://www.cityu.edu.hk/stfprofile/lixidong.htm",
+      "listedUrl": "https://www.cityu.edu.hk/bme/lixidong/",
+      "title": "CityUHK · DONG Lixin（董立新） 官方个人页",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的身份与公开研究方向。",
+      "claims": [
+        "研究微纳机器人、微纳机电系统、微纳制造和机电一体化。",
+        "院系名录与官方个人页均列教授。"
+      ],
+      "knownIssues": [
+        "任职和研究方向不能确认招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-lidai-wang-20261202",
+      "url": "https://www.cityu.edu.hk/stfprofile/lidawang.htm",
+      "listedUrl": "https://www.cityu.edu.hk/stfprofile/lidawang.htm",
+      "title": "CityUHK · WANG Lidai（王立代） 官方个人页",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的身份与公开研究方向。",
+      "claims": [
+        "研究光声成像、计算光学、波前工程及生物医学仪器。",
+        "系名录归入教授组，官方个人页标题仍列副教授，两个出处并列。"
+      ],
+      "knownIssues": [
+        "任职和研究方向不能确认招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-bme-profile-lu-liu-20261202",
+      "url": "https://www.cityu.edu.hk/mne/people/academic-staff/mne-faculty/prof-liu-lu",
+      "listedUrl": "https://www.cityu.edu.hk/bme/luliu45/",
+      "title": "CityUHK · LIU Lu 官方个人页",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "官网个人页列出的身份与公开研究方向。",
+      "claims": [
+        "研究网络系统与控制、多机器人系统及控制、无人系统和智能系统。",
+        "生物医学工程学系的名录链接实际跳往机械工程学系个人页；并列证据，具体指导单位与资格待核。"
+      ],
+      "knownIssues": [
+        "任职和研究方向不能确认招生名额。"
+      ]
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cityu-bme-raymond-lam",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "LAM Hiu Wai Raymond（林曉維）",
+      "department": "生物医学工程学系",
+      "profileUrl": "https://www.cityu.edu.hk/stfprofile/rhwlam.htm",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/stfprofile/rhwlam.htm",
+      "directoryRole": "Headship and Chair Professors",
+      "identityNote": "院系名录列入系领导与讲座教授组，个人页显示副教授，系管理页列为副系主任。",
+      "summary": "研究微流控、细胞生物力学、生物传感和微工程。",
+      "researchKeywords": [
+        "Microfluidics",
+        "Cell Biomechanics",
+        "Biosensors",
+        "Microengineering",
+        "微流控",
+        "细胞生物力学",
+        "生物传感",
+        "微工程"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-raymond-lam-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-raymond-lam-20261202"
+      ],
+      "extraLinks": [
+        {
+          "url": "http://www.lamsresearch.com/",
+          "label": "Laboratory of Advanced Microfluidic Systems",
+          "parentSourceId": "cityu-bme-profile-raymond-lam-20261202",
+          "bodyStatus": "not_read"
+        }
+      ],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-raymond-lam-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-lixin-dong",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "DONG Lixin（董立新）",
+      "department": "生物医学工程学系",
+      "profileUrl": "https://www.cityu.edu.hk/bme/lixidong/",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/stfprofile/lixidong.htm",
+      "directoryRole": "Professors",
+      "identityNote": "院系名录与官方个人页均列教授。",
+      "summary": "研究微纳机器人、微纳机电系统、微纳制造和机电一体化。",
+      "researchKeywords": [
+        "Micro-/NanoRobotics",
+        "Nanoelectromechanical Systems",
+        "Nanomanufacturing",
+        "Mechatronics",
+        "微纳机器人",
+        "微纳机电系统",
+        "微纳制造",
+        "机电一体化"
+      ],
+      "topics": [
+        "机器人与控制",
+        "电子与集成电路",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-lixin-dong-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-lixin-dong-20261202"
+      ],
+      "extraLinks": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-lixin-dong-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-lidai-wang",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "WANG Lidai（王立代）",
+      "department": "生物医学工程学系",
+      "profileUrl": "https://www.cityu.edu.hk/stfprofile/lidawang.htm",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/stfprofile/lidawang.htm",
+      "directoryRole": "Professors",
+      "identityNote": "系名录归入教授组，官方个人页标题仍列副教授，两个出处并列。",
+      "summary": "研究光声成像、计算光学、波前工程及生物医学仪器。",
+      "researchKeywords": [
+        "Photoacoustic imaging",
+        "Computational optics",
+        "Wavefront engineering",
+        "Biomedical instrumentation",
+        "光声成像",
+        "计算光学",
+        "波前工程",
+        "生物医学仪器"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-lidai-wang-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-lidai-wang-20261202"
+      ],
+      "extraLinks": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-lidai-wang-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bme-lu-liu",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1",
+        "cityu-4"
+      ],
+      "name": "LIU Lu",
+      "department": "机械工程学系；生物医学工程学系名录有列名",
+      "profileUrl": "https://www.cityu.edu.hk/bme/luliu45/",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/mne/people/academic-staff/mne-faculty/prof-liu-lu",
+      "directoryRole": "Professors",
+      "identityNote": "生物医学工程学系的名录链接实际跳往机械工程学系个人页；并列证据，具体指导单位与资格待核。",
+      "summary": "研究网络系统与控制、多机器人系统及控制、无人系统和智能系统。",
+      "researchKeywords": [
+        "Networked Systems and Control",
+        "Multi-Robot Systems and Control",
+        "Unmanned Systems",
+        "Intelligent Systems",
+        "网络系统与控制",
+        "多机器人系统",
+        "无人系统",
+        "智能系统"
+      ],
+      "topics": [
+        "机器人与控制",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cityu-bme-profile-lu-liu-20261202",
+        "cityu-bme-academic-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bme-profile-lu-liu-20261202"
+      ],
+      "extraLinks": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bme-profile-lu-liu-20261202"
+        ]
+      }
+    }
+  ],
+  "directories": [
+    {
+      "id": "cityu-bme-academic",
+      "universityId": "cityu",
+      "unit": "生物医学工程学系 · 学术人员",
+      "url": "https://www.cityu.edu.hk/bme/staff-acad.htm",
+      "sourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网按系领导与讲座教授、教授、副教授、助理教授分组。访问与兼任有各自目录。管理、顾问、行政及技术岗位只保留分类来源。",
+      "profileLinksObserved": 28,
+      "census": {
+        "observedTotal": 28,
+        "profilesRead": 4,
+        "profilesFailed": 24,
+        "entries": [
+          {
+            "name": "Prof. ZHANG, Yong",
+            "directoryPosition": "Headship and Chair Professors",
+            "profileUrl": "https://www.cityu.edu.hk/bme/yozhang/",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. LAM, H. W., Raymond",
+            "directoryPosition": "Headship and Chair Professors",
+            "profileUrl": "https://www.cityu.edu.hk/stfprofile/rhwlam.htm",
+            "providedLinks": [],
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-raymond-lam-20261202",
+            "facultyId": "cityu-bme-raymond-lam"
+          },
+          {
+            "name": "Prof. ARKIN, Isaiah Tuvia",
+            "directoryPosition": "Headship and Chair Professors",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/itarkin",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. CHU, K. H., Paul",
+            "directoryPosition": "Headship and Chair Professors",
+            "profileUrl": "https://www.cityu.edu.hk/phy/appkchu/plasma/Paul%20Chu/paul_chu.htm",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. FENG, G., Gary",
+            "directoryPosition": "Headship and Chair Professors",
+            "profileUrl": "https://www.cityu.edu.hk/bme/megfeng/",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. LU, Jian",
+            "directoryPosition": "Headship and Chair Professors",
+            "profileUrl": "https://www.cityu.edu.hk/mne/jianlu/",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. SUN, Dong",
+            "directoryPosition": "Headship and Chair Professors",
+            "profileUrl": "https://www.cityu.edu.hk/bme/medsun/",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. CHAN, W. Y., Kannie",
+            "directoryPosition": "Professors",
+            "profileUrl": "https://www.cityu.edu.hk/bme/wycha5/",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. CHEN, Chia-Hung",
+            "directoryPosition": "Professors",
+            "profileUrl": "https://www.cityu.edu.hk/bme/chiachen/",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. DONG, Lixin",
+            "directoryPosition": "Professors",
+            "profileUrl": "https://www.cityu.edu.hk/bme/lixidong/",
+            "providedLinks": [],
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-lixin-dong-20261202",
+            "facultyId": "cityu-bme-lixin-dong"
+          },
+          {
+            "name": "Prof. LI, Shuaicheng",
+            "directoryPosition": "Professors",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/shuaicheng-li(04c5b0fa-682a-4ccb-b14c-59bcb0d3d7b9).html",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. LIU, Lu",
+            "directoryPosition": "Professors",
+            "profileUrl": "https://www.cityu.edu.hk/bme/luliu45/",
+            "providedLinks": [],
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-lu-liu-20261202",
+            "facultyId": "cityu-bme-lu-liu"
+          },
+          {
+            "name": "Prof. SHI, Peng",
+            "directoryPosition": "Professors",
+            "profileUrl": "https://www.cityu.edu.hk/bme/pengshi/",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. WANG, Lidai",
+            "directoryPosition": "Professors",
+            "profileUrl": "https://www.cityu.edu.hk/stfprofile/lidawang.htm",
+            "providedLinks": [],
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bme-profile-lidai-wang-20261202",
+            "facultyId": "cityu-bme-lidai-wang"
+          },
+          {
+            "name": "Prof. XU, Chenjie",
+            "directoryPosition": "Professors",
+            "profileUrl": "https://www.cityu.edu.hk/bme/chenjixu/",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. YU, Xinge",
+            "directoryPosition": "Professors",
+            "profileUrl": "https://www.cityu.edu.hk/stfprofile/xingeyu.htm",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. CHEN, T. H.",
+            "directoryPosition": "Associate Professors",
+            "profileUrl": "https://www.cityu.edu.hk/stfprofile/thchen.htm",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. KHOO, Bee Luan",
+            "directoryPosition": "Associate Professors",
+            "profileUrl": "https://www.cityu.edu.hk/stfprofile/khoobl.htm",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. LAI, W. C., King",
+            "directoryPosition": "Associate Professors",
+            "profileUrl": "https://www.cityu.edu.hk/bme/kinglai/",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. TAN, Chaoliang",
+            "directoryPosition": "Associate Professors",
+            "profileUrl": "https://www.cityu.edu.hk/stfprofile/chaoltan.htm",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. TIN, Chung",
+            "directoryPosition": "Associate Professors",
+            "profileUrl": "https://www.cityu.edu.hk/stfprofile/chungtin.htm",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. ZHANG, Jiachen",
+            "directoryPosition": "Associate Professors",
+            "profileUrl": "https://www.cityu.edu.hk/stfprofile/jzhang.htm",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. Alejandro CARNICER LOMBARTE",
+            "directoryPosition": "Assistant Professors",
+            "profileUrl": "https://www.cityu.edu.hk/bme/acarnice/",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. FU, Bing",
+            "directoryPosition": "Assistant Professors",
+            "profileUrl": "https://www.cityu.edu.hk/bme/bingfu/",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. LIU, Haijiao",
+            "directoryPosition": "Assistant Professors",
+            "profileUrl": "https://www.cityu.edu.hk/bme/haijiao.liu/",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. SONG, Xin",
+            "directoryPosition": "Assistant Professors",
+            "profileUrl": "https://www.cityu.edu.hk/bme/xinsong/",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. SONG, Yu",
+            "directoryPosition": "Assistant Professors",
+            "profileUrl": "https://www.cityu.edu.hk/bme/yusong/",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Prof. ZHANG, Qinrong",
+            "directoryPosition": "Assistant Professors",
+            "profileUrl": "https://www.cityu.edu.hk/stfprofile/qzhan32.htm",
+            "providedLinks": [],
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          }
+        ],
+        "pendingReasonCounts": {
+          "not_read": 24
+        }
+      },
+      "observedNamedCards": 28,
+      "enumerationScope": "saved_body_cards_only",
+      "reviewSourceIds": [
+        "cityu-bme-management-20261202",
+        "cityu-bme-indadvisor-20261202",
+        "cityu-bme-admin-20261202",
+        "cityu-bme-tech-20261202"
+      ]
+    },
+    {
+      "id": "cityu-bme-adjunct",
+      "universityId": "cityu",
+      "unit": "生物医学工程学系 · 兼任教授",
+      "url": "https://www.cityu.edu.hk/bme/staff-adjunct.htm",
+      "sourceIds": [
+        "cityu-bme-adjunct-20261202"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "兼任身份按院系目录单独保存，指导资格待核。",
+      "profileLinksObserved": 1,
+      "census": {
+        "observedTotal": 1,
+        "profilesRead": 0,
+        "profilesFailed": 1,
+        "entries": [
+          {
+            "name": "Ir Prof. LAM, Hiu Fung, JP",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.cityu.edu.hk/stfprofile/AlanLam.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          }
+        ],
+        "unlinkedEntries": [
+          {
+            "name": "Ir. Prof. LOCK, Hung Kee",
+            "directoryPosition": "Adjunct Professor",
+            "reason": "本名录未给独立个人主页。"
+          },
+          {
+            "name": "Ir. Prof. MOK, John K L",
+            "directoryPosition": "Adjunct Professor",
+            "reason": "本名录未给独立个人主页。"
+          }
+        ],
+        "pendingReasonCounts": {
+          "not_read": 1
+        }
+      }
+    },
+    {
+      "id": "cityu-bme-distinguished",
+      "universityId": "cityu",
+      "unit": "生物医学工程学系 · 特聘访问教授",
+      "url": "https://www.cityu.edu.hk/bme/staff-distinguished.htm",
+      "sourceIds": [
+        "cityu-bme-distinguished-20261202"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "三位访问教授传略在院系名录同页列出，指导资格待核。",
+      "profileLinksObserved": 0,
+      "census": {
+        "observedTotal": 0,
+        "profilesRead": 0,
+        "profilesFailed": 0,
+        "entries": [],
+        "unlinkedEntries": [
+          {
+            "name": "Prof. Dean HO",
+            "directoryPosition": "Distinguished Visiting Professor",
+            "reason": "官网在名录同页列传略，未给独立个人主页。"
+          },
+          {
+            "name": "Prof. Zhanfeng Cui",
+            "directoryPosition": "Distinguished Visiting Professor",
+            "reason": "官网在名录同页列传略，未给独立个人主页。"
+          },
+          {
+            "name": "Prof. LIM Chwee Teck",
+            "directoryPosition": "Distinguished Visiting Professor",
+            "reason": "官网在名录同页列传略，未给独立个人主页。"
+          }
+        ],
+        "pendingReasonCounts": {}
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "生物医学工程学系 · 学术人员",
+      "url": "https://www.cityu.edu.hk/bme/staff-acad.htm",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cityu-bme-academic-20261202"
+      ],
+      "scopeNote": "官网按系领导与讲座教授、教授、副教授、助理教授分组。访问与兼任有各自目录。管理、顾问、行政及技术岗位只保留分类来源。"
+    },
+    {
+      "label": "生物医学工程学系 · 兼任教授",
+      "url": "https://www.cityu.edu.hk/bme/staff-adjunct.htm",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cityu-bme-adjunct-20261202"
+      ],
+      "scopeNote": "兼任身份按院系目录单独保存，指导资格待核。"
+    },
+    {
+      "label": "生物医学工程学系 · 特聘访问教授",
+      "url": "https://www.cityu.edu.hk/bme/staff-distinguished.htm",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cityu-bme-distinguished-20261202"
+      ],
+      "scopeNote": "三位访问教授传略在院系名录同页列出，指导资格待核。"
+    }
+  ]
+}

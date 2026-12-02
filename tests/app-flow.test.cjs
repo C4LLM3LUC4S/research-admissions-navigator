@@ -1200,6 +1200,25 @@ test('CityU college-first view separates the central list, research directory an
  assert.match(text,/教师按院系逐步核对/);assert.doesNotMatch(text,/全校教师已收齐/);assert.equal(h.networkCalls(),0);
 });
 
+test('CityU biomedical engineering shows named categories and finds an evidenced researcher',async()=>{
+ const h=harness(),el=id=>h.byId.get(id);
+ h.select('cityu','PhD',[]);
+ await el('profile-form').emit('input');
+ await el('show-directories').emit('click');
+ const bme=el('results').children.filter(card=>h.walk(card).some(node=>node.tagName==='h3'&&node.textContent.includes('生物医学工程学系')));
+ assert.equal(bme.length,3);
+ const academic=bme.find(card=>h.walk(card).some(node=>node.tagName==='h3'&&node.textContent.includes('学术人员')));
+ assert.match(academic.textContent,/28 张人员卡.*已读 4 个，待核 24 个/);
+ assert.ok(bme.some(card=>card.textContent.includes('兼任教授')));
+ assert.ok(bme.some(card=>card.textContent.includes('特聘访问教授')));
+ el('research-query').value='光声成像';
+ await el('profile-form').emit('input',{target:el('research-query')});
+ const wang=el('results').children.find(card=>card.textContent.includes('王立代'));
+ assert.ok(wang);
+ assert.ok(h.walk(wang).some(node=>node.href==='https://www.cityu.edu.hk/stfprofile/lidawang.htm'));
+ assert.match(wang.textContent,/指导资格及当期名额待核/);
+});
+
 test('child-unit reader sees affiliated schools and separate teaching entries while an exact old homepage read remains scoped',async()=>{
  const h=harness(),el=id=>h.byId.get(id);h.select('hku','PhD',[]);await el('profile-form').emit('input');await el('show-directories').emit('click');
  const science=h.walk(el('academic-coverage')).find(n=>n.tagName==='details'&&n.className==='academic-unit'&&n.children[0]?.textContent.includes('Faculty of Science'));assert.ok(science);
