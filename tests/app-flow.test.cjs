@@ -141,7 +141,9 @@ test('robotics applicant can keep reading evidence after bookmarking and restore
  await el('show-directories').emit('click');
  const directory=el('results').children.find(n=>h.walk(n).some(x=>x.tagName==='h3'&&x.textContent==='系统枢纽 · 机器人与自主系统学域'));
  assert.ok(directory);
- assert.match(directory.textContent,/25 个主页：25 个已读/);
+ const directoryStatus=directory.children.find(n=>n.className==='coverage-status');
+ assert.match(directoryStatus?.textContent||'',/25 个主页：25 个已读/);
+ assert.ok(!directory.children.find(n=>n.tagName==='details').open);
  assert.ok(h.walk(directory).some(n=>n.tagName==='a'&&n.textContent.includes('研究学位申请指南')&&n.href.includes('/admission-and-application/')));
  await el('export-local').emit('click');
  const raw=await h.downloads.at(-1).blob.text(),fresh=harness();
@@ -1008,7 +1010,7 @@ test('concrete research discovery follows the teacher to evidence, follow-up, di
   assert.equal(parsed.profile.researchQuery,'自然语言处理');assert.equal(parsed.tasks[0].facultyId,'wide-hkust-junxian-he');
   await pick('查这所学校的院系目录').emit('click');
   assert.equal(el('results').childElementCount,L.directoriesFor(C,parsed.profile).length);
-  assert.match(el('results').textContent,/从院系官网查看老师、研究方向和个人主页/);
+  assert.ok(el('results').children.every(row=>row.children.some(n=>n.className==='coverage-status'&&n.textContent.length>0)));
   await el('reset-local').emit('click');el('import-local').files=[{size:Buffer.byteLength(raw),text:async()=>raw}];await el('import-local').emit('change');
   assert.equal(el('research-query').value,'自然语言处理');assert.match(el('saved-faculty').textContent,/Junxian He/);
   const restarted=harness([...h.saved]);assert.equal(restarted.byId.get('research-query').value,'自然语言处理');

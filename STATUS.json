@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a46",
-  "stage": "alpha46_cityu_neuroscience_profile_review",
+  "version": "0.1.0a47",
+  "stage": "alpha47_directory_progress",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-02",
   "working_name": "研向",
@@ -501,9 +501,7 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "核读港城大神经科学系余下 14 份官方个人页。学术人员 16 份、访问教授 1 份均已读。",
-    "新增 14 条可按姓名和研究方向查找的档案。访问教授保留官网任职类别。",
-    "9 份主页公开了教师招募陈述。实际名额与指导资格仍待核实。"
+    "院系目录卡片直接显示主页核读进度，展开卡片可查看逐人名单与资料来源。"
   ],
   "catalogue_snapshot": "sha256:d9fbbcffd30c6bf319aa1b376827167a197b1a6e61dd7e9a27593e319c013d1e",
   "sse_remaining_profiles_20261111": {

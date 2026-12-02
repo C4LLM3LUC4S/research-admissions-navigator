@@ -216,12 +216,12 @@
   function directoryCard(d) {
     const card=node('article',null,'result-card'),u=university(d.universityId),count=L.reviewedForDirectory(C,d),census=d.census;
     const status=d.observedNamedCards!==undefined?'本页已核对 '+d.observedNamedCards+' 张人员卡。'+(census.observedTotal?'其中 '+census.observedTotal+' 个给出个人主页，已读 '+census.profilesRead+' 个，待核 '+census.profilesFailed+' 个。':'所给网站与逐人核查进度见下方；暂未归类不等于没有个人主页。'):census?directoryCensusProgress(census):count?'已整理其中 '+count+' 位老师的研究方向，仍有其他老师尚未收录。':'这个院系的个人页还没整理好，可以先从官网继续找。';
-    append(card,topLine(u),academicTitle('h3',d.unit),node('p','从院系官网查看老师、研究方向和个人主页。','coverage-status'),link('查看官方师资目录 ↗',d.url));
+    append(card,topLine(u),academicTitle('h3',d.unit),node('p',status,'coverage-status'),link('查看官方师资目录 ↗',d.url));
     if(d.applicationGuideSourceId){
       const guide=C.sources.find(s=>s.id===d.applicationGuideSourceId);
       if(guide&&d.sourceIds.includes(guide.id))card.append(append(node('p'),link('查看研究学位申请指南 ↗',guide.url)));
     }
-    const progress=node('details',null,'source-details');append(progress,node('summary',census?'展开老师名单与资料详情':'查看目录与资料详情'),node('p',status,'field-help'),node('p',d.coverageNotes,'evidence-note'));
+    const progress=node('details',null,'source-details');append(progress,node('summary',census?'展开老师名单与资料详情':'查看目录与资料详情'),node('p',d.coverageNotes,'evidence-note'));
     function appendReviewedSource(row,entry) {
       const source=entry.linkedSourceId&&C.sources.find(item=>item.id===entry.linkedSourceId);
       const destination=source&&L.sourceUrl(C,source);
