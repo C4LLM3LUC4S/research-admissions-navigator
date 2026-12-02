@@ -423,6 +423,19 @@ class ProgrammeUniquenessChecks(unittest.TestCase):
         with self.assertRaisesRegex(AssertionError, 'Duplicate programme entryUrl'):
             builder.validate(catalog)
 
+    def test_cityu_stem_energy_bme_programmes_keep_department_differences_and_2027_scope(self):
+        catalog = builder.build_catalog()
+        by_id = {p['id']: p for p in catalog['programs']}
+        self.assertEqual(len([p for p in catalog['programs'] if p['universityId'] == 'cityu']), 13)
+        sye = by_id['cityu-sye-rpg-2027']
+        see = by_id['cityu-see-rpg-2027']
+        ma = by_id['cityu-ma-rpg-2027']
+        self.assertEqual(see['contact']['status'], 'required')
+        self.assertIn('16 学分', sye['scope'])
+        self.assertTrue(any(f['label'] == '2027/28 HKPFS 资助（SEE 专页）' for f in see['finances']))
+        self.assertTrue(any(d['route'] == 'HKPFS' and d['at'] == '2026-12-01T12:00:00+08:00' for d in ma['deadlines']))
+        self.assertTrue(any(r['label'] == '校级学历要求' for r in by_id['cityu-mne-rpg-2027']['requirements']))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -26343,6 +26343,1422 @@
           "rates": []
         }
       ]
+    },
+    {
+      "id": "cityu-mne-rpg-2027",
+      "universityId": "cityu",
+      "name": "机械工程研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港城市大学工学院机械工程学系 MPhil（全日制 2 年/兼读制 4 年）与 PhD（全日制 4 年/兼读制 8 年）。",
+      "contact": {
+        "status": "recommended",
+        "text": "学系页强烈建议提交完整网申前先直接联系对应研究方向老师讨论课题与资助支持。",
+        "sourceIds": [
+          "cityu-mne-rpg-20261201"
+        ]
+      },
+      "selection": {
+        "text": "须具研究潜质，并须在网申经由意向导师支持后交学院及研究生院研究学位委员会按学业、名额与经费决定。",
+        "sourceIds": [
+          "cityu-mne-rpg-20261201"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "校级常规主轮截止：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cityu-mne-rpg-20261201",
+        "cityu-rpg-steps-20261201",
+        "cityu-rpg-entrance-20261201",
+        "cityu-rpg-apply-fee-20261201",
+        "cityu-rpg-fees-20261201"
+      ],
+      "evidenceNote": "学系页含 2026-08-12 修订；保留系页英语（含 CET-6 490 栏）与 2027/28 校级托福新分制并列核对。",
+      "entryUrl": "https://www.cityu.edu.hk/mne/programmes/doctor-philosophy-phd-and-master-philosophy-mphil",
+      "requirements": [
+        {
+          "label": "MNE 培养学分与考核",
+          "text": "MPhil 修 7 学分；PhD 修 14 学分加 SG8001 与 CITI 诚信培训，全日制 12 个月内交 Qualifying Report 并于 10–24 个月内通过资格考（最多两次）。",
+          "action": "在“看院系目录”或“找相关老师”查看城大机械工程老师主页，先联系意向导师。",
+          "sourceIds": [
+            "cityu-mne-rpg-20261201"
+          ]
+        },
+        {
+          "label": "MNE 英语栏说明（含 CET-6 490）",
+          "text": "系页列非英语授课政府资助名额一般须 TOEFL 550 PBT / 213 CBT / 79 iBT、IELTS 6.5 或 CET-6 490（成绩须于申请期开始前两年内）。HKPFS 等以校级与学院最新细则为准。",
+          "action": "同时核对校级 2026-01-21 起 TOEFL 4.5 新尺度及考试有效日期。",
+          "sourceIds": [
+            "cityu-mne-rpg-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "研究院列相关本科学位，通常须一等或二等荣誉或认可等同资格。院系可另设要求。",
+          "action": "按本人学历路径核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "研究院列校内 MPhil 转读、研究型高等学位、硕士学位或一等荣誉学士等申请路径，按对应学历证明。院系可另设要求。",
+          "action": "确认本人符合的博士学历路径，并核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级英语最低要求",
+          "text": "适用英语成绩要求时，校级列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5，或认可等同资格。成绩须在申请时仍有效，院系可提高门槛。",
+          "action": "按考试日期和目标院系复核英语门槛、成绩有效期及豁免。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "2027/28 校级申请轮次",
+          "text": "校级主轮截止列为 2026-12-01 香港时间 23:59。全年接受申请，主轮后只在有学额时考虑。该校级日期不代表院系余位。",
+          "action": "立即查看目标院系及申请系统当前状态。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        },
+        {
+          "label": "支持文件",
+          "text": "网申步骤要求支持文件并提名学术推荐人、提交推荐报告。具体学历、成绩单、研究计划和语言证明以申请页面及目标院系清单为准。",
+          "action": "按目标院系清单整理材料并提前联系推荐人。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201",
+            "cityu-rpg-apply-fee-20261201"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cityu-mne-rpg-2027-application-fee-reference-2026-27",
+          "kind": "application_fee",
+          "label": "申请费参考（2026/27）",
+          "text": "网申页列研究学位 2026/27 申请费为 HK$500；该学年金额不确认 2027/28 收费。",
+          "action": "提交前在网申系统确认本轮收费。",
+          "sourceIds": [
+            "cityu-rpg-apply-fee-20261201"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "page_reference",
+              "cycle": null,
+              "condition": "2026/27 研究学位网申；2027/28 金额待核"
+            }
+          ]
+        },
+        {
+          "id": "cityu-mne-rpg-2027-tuition-reference-2026-27",
+          "kind": "tuition",
+          "label": "学费参考（2026/27）",
+          "text": "研究院学费表标为 2026/27，按学位、资助类别和修读模式分列。官网未在本次读取中确认 2027/28 金额。",
+          "action": "按入学学年、资助类别和修读模式向研究院确认学费。",
+          "sourceIds": [
+            "cityu-rpg-fees-20261201"
+          ],
+          "rates": []
+        }
+      ]
+    },
+    {
+      "id": "cityu-mse-rpg-2027",
+      "universityId": "cityu",
+      "name": "材料科学与工程研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港城市大学工学院材料科学与工程学系 MPhil（全日制 2 年/兼读制 3 年）与 PhD（全日制 4 年/兼读制 6 年），涵计算/功能/结构材料与表征四方向。",
+      "contact": {
+        "status": "unknown",
+        "text": "学系专页未说明强制前置联系导师，研究领域页列系内研究学位协调人 Prof. ZHANG Qichun（qiczhang@cityu.edu.hk）。",
+        "sourceIds": [
+          "cityu-mse-rpg-20261201"
+        ]
+      },
+      "selection": {
+        "text": "按研究生院统一网申与院系评估，名额与资助依学业与经费情况审定；分政府资助（UGC）与自费路径。",
+        "sourceIds": [
+          "cityu-mse-rpg-20261201"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "校级常规主轮截止：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cityu-mse-rpg-20261201",
+        "cityu-rpg-research-areas-20261201",
+        "cityu-rpg-steps-20261201",
+        "cityu-rpg-entrance-20261201",
+        "cityu-rpg-apply-fee-20261201",
+        "cityu-rpg-fees-20261201"
+      ],
+      "evidenceNote": "系网未单列推荐信份数与独立截止日期，日常流程与日期参照研究生院 2027/28 统一入口。",
+      "entryUrl": "https://www.cityu.edu.hk/mse/prospective-students/admission/research-degree",
+      "requirements": [
+        {
+          "label": "MSE 研究集群与资助身份区分",
+          "text": "涵计算材料（DFT/MD）、功能材料、结构材料及先进表征四集群；网申须选择政府资助或自费意向，自费生不可申政府基金研究生津贴或会议补助。",
+          "action": "按目标集群浏览 MSE 教师页面，并确认政府资助或自费申报类别。",
+          "sourceIds": [
+            "cityu-mse-rpg-20261201",
+            "cityu-rpg-research-areas-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "研究院列相关本科学位，通常须一等或二等荣誉或认可等同资格。院系可另设要求。",
+          "action": "按本人学历路径核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "研究院列校内 MPhil 转读、研究型高等学位、硕士学位或一等荣誉学士等申请路径，按对应学历证明。院系可另设要求。",
+          "action": "确认本人符合的博士学历路径，并核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级英语最低要求",
+          "text": "适用英语成绩要求时，校级列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5，或认可等同资格。成绩须在申请时仍有效，院系可提高门槛。",
+          "action": "按考试日期和目标院系复核英语门槛、成绩有效期及豁免。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "2027/28 校级申请轮次",
+          "text": "校级主轮截止列为 2026-12-01 香港时间 23:59。全年接受申请，主轮后只在有学额时考虑。该校级日期不代表院系余位。",
+          "action": "立即查看目标院系及申请系统当前状态。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        },
+        {
+          "label": "支持文件",
+          "text": "网申步骤要求支持文件并提名学术推荐人、提交推荐报告。具体学历、成绩单、研究计划和语言证明以申请页面及目标院系清单为准。",
+          "action": "按目标院系清单整理材料并提前联系推荐人。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201",
+            "cityu-rpg-apply-fee-20261201"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cityu-mse-rpg-2027-application-fee-reference-2026-27",
+          "kind": "application_fee",
+          "label": "申请费参考（2026/27）",
+          "text": "网申页列研究学位 2026/27 申请费为 HK$500；该学年金额不确认 2027/28 收费。",
+          "action": "提交前在网申系统确认本轮收费。",
+          "sourceIds": [
+            "cityu-rpg-apply-fee-20261201"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "page_reference",
+              "cycle": null,
+              "condition": "2026/27 研究学位网申；2027/28 金额待核"
+            }
+          ]
+        },
+        {
+          "id": "cityu-mse-rpg-2027-tuition-reference-2026-27",
+          "kind": "tuition",
+          "label": "学费参考（2026/27）",
+          "text": "研究院学费表标为 2026/27，按学位、资助类别和修读模式分列。官网未在本次读取中确认 2027/28 金额。",
+          "action": "按入学学年、资助类别和修读模式向研究院确认学费。",
+          "sourceIds": [
+            "cityu-rpg-fees-20261201"
+          ],
+          "rates": []
+        }
+      ]
+    },
+    {
+      "id": "cityu-ace-rpg-2027",
+      "universityId": "cityu",
+      "name": "建筑学及土木工程研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港城市大学工学院建筑学及土木工程学系 MPhil 与 PhD，涵土木工程、建筑工程、建筑学与测量及城市规划四方向。",
+      "contact": {
+        "status": "unknown",
+        "text": "系页未单列前置联系导师规定，研究领域页列系内研究学位协调人 Prof. HUANG Gongsheng（gonhuang@cityu.edu.hk）。",
+        "sourceIds": [
+          "cityu-ace-rpg-20261201"
+        ]
+      },
+      "selection": {
+        "text": "经周亦卿研究生院统一系统申请并由学系及学院评审；详情可电邮 acedept@cityu.edu.hk。",
+        "sourceIds": [
+          "cityu-ace-rpg-20261201"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "校级常规主轮截止：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cityu-ace-rpg-20261201",
+        "cityu-rpg-research-areas-20261201",
+        "cityu-rpg-steps-20261201",
+        "cityu-rpg-entrance-20261201",
+        "cityu-rpg-apply-fee-20261201",
+        "cityu-rpg-fees-20261201"
+      ],
+      "evidenceNote": "学系研究学位专页指向周亦卿研究生院统一入口，材料、英语与截止日期均按校级及系内确认。",
+      "entryUrl": "https://www.cityu.edu.hk/ace/programmes-admissions/research-degree-programmes",
+      "requirements": [
+        {
+          "label": "ACE 研究集群方向",
+          "text": "涵盖土木工程（结构/岩土/交通/智能建造）、建筑工程（低碳建筑/消防）、建筑设计与历史、测量与城市气候等集群。",
+          "action": "联系 acedept@cityu.edu.hk 或研究学位协调人确认细分方向与导师空缺。",
+          "sourceIds": [
+            "cityu-ace-rpg-20261201",
+            "cityu-rpg-research-areas-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "研究院列相关本科学位，通常须一等或二等荣誉或认可等同资格。院系可另设要求。",
+          "action": "按本人学历路径核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "研究院列校内 MPhil 转读、研究型高等学位、硕士学位或一等荣誉学士等申请路径，按对应学历证明。院系可另设要求。",
+          "action": "确认本人符合的博士学历路径，并核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级英语最低要求",
+          "text": "适用英语成绩要求时，校级列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5，或认可等同资格。成绩须在申请时仍有效，院系可提高门槛。",
+          "action": "按考试日期和目标院系复核英语门槛、成绩有效期及豁免。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "2027/28 校级申请轮次",
+          "text": "校级主轮截止列为 2026-12-01 香港时间 23:59。全年接受申请，主轮后只在有学额时考虑。该校级日期不代表院系余位。",
+          "action": "立即查看目标院系及申请系统当前状态。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        },
+        {
+          "label": "支持文件",
+          "text": "网申步骤要求支持文件并提名学术推荐人、提交推荐报告。具体学历、成绩单、研究计划和语言证明以申请页面及目标院系清单为准。",
+          "action": "按目标院系清单整理材料并提前联系推荐人。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201",
+            "cityu-rpg-apply-fee-20261201"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cityu-ace-rpg-2027-application-fee-reference-2026-27",
+          "kind": "application_fee",
+          "label": "申请费参考（2026/27）",
+          "text": "网申页列研究学位 2026/27 申请费为 HK$500；该学年金额不确认 2027/28 收费。",
+          "action": "提交前在网申系统确认本轮收费。",
+          "sourceIds": [
+            "cityu-rpg-apply-fee-20261201"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "page_reference",
+              "cycle": null,
+              "condition": "2026/27 研究学位网申；2027/28 金额待核"
+            }
+          ]
+        },
+        {
+          "id": "cityu-ace-rpg-2027-tuition-reference-2026-27",
+          "kind": "tuition",
+          "label": "学费参考（2026/27）",
+          "text": "研究院学费表标为 2026/27，按学位、资助类别和修读模式分列。官网未在本次读取中确认 2027/28 金额。",
+          "action": "按入学学年、资助类别和修读模式向研究院确认学费。",
+          "sourceIds": [
+            "cityu-rpg-fees-20261201"
+          ],
+          "rates": []
+        }
+      ]
+    },
+    {
+      "id": "cityu-sye-rpg-2027",
+      "universityId": "cityu",
+      "name": "系统工程研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港城市大学工学院系统工程学系 MPhil（7 学分）与 PhD（16 学分），涵智能制造、半导体制造、运筹、可靠性、供应链与人因工程。",
+      "contact": {
+        "status": "recommended",
+        "text": "学系页 Contact Us 明确鼓励申请前联系意向导师但非强制（How to Apply 段同时建议联系并征得同意）；协调人 Prof. Min XIE。",
+        "sourceIds": [
+          "cityu-sye-rpg-20261201"
+        ]
+      },
+      "selection": {
+        "text": "评审综合考虑学术成绩、研究能力与潜质、文化多元性、沟通及领导力；须交 2 份学术推荐报告与研究计划。",
+        "sourceIds": [
+          "cityu-sye-rpg-20261201"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "校级常规主轮截止：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cityu-sye-rpg-20261201",
+        "cityu-rpg-steps-20261201",
+        "cityu-rpg-entrance-20261201",
+        "cityu-rpg-apply-fee-20261201",
+        "cityu-rpg-fees-20261201"
+      ],
+      "evidenceNote": "2026-10-30 更新；注意 PhD 须修 16 学分（高于常见 14 学分），明确拒收在线/居家语言考及 HKPFS 拒认 CET。",
+      "entryUrl": "https://www.cityu.edu.hk/sye/phdmphil.htm",
+      "requirements": [
+        {
+          "label": "SYE 必交材料与内地学历认证",
+          "text": "须交 2 份学术推荐报告、中英文官方成绩单与毕业学位证（内地学历须备学信网在线学籍/OVRD/OVRT/备案表或留服认证）、CV、个人陈述、研究计划、英语证明及绩点说明。",
+          "action": "按 SYE 表格准备全套 PDF 与学信网/CSSD 中英文验证报告。",
+          "sourceIds": [
+            "cityu-sye-rpg-20261201"
+          ]
+        },
+        {
+          "label": "SYE 英语限制与 PhD 16 学分",
+          "text": "TOEFL iBT 79（2026-01-21 前）/ 4.5（自该日起）或 IELTS 6.5；明确不认 TOEFL Home Edition/MyBest、IELTS Indicator/OSR/Online；HKPFS 不认 CET；PhD 须修 16 学分。",
+          "action": "确认持有线下正式托福或雅思成绩，并留意 PhD 16 学分课程要求。",
+          "sourceIds": [
+            "cityu-sye-rpg-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "研究院列相关本科学位，通常须一等或二等荣誉或认可等同资格。院系可另设要求。",
+          "action": "按本人学历路径核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "研究院列校内 MPhil 转读、研究型高等学位、硕士学位或一等荣誉学士等申请路径，按对应学历证明。院系可另设要求。",
+          "action": "确认本人符合的博士学历路径，并核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级英语最低要求",
+          "text": "适用英语成绩要求时，校级列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5，或认可等同资格。成绩须在申请时仍有效，院系可提高门槛。",
+          "action": "按考试日期和目标院系复核英语门槛、成绩有效期及豁免。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "2027/28 校级申请轮次",
+          "text": "校级主轮截止列为 2026-12-01 香港时间 23:59。全年接受申请，主轮后只在有学额时考虑。该校级日期不代表院系余位。",
+          "action": "立即查看目标院系及申请系统当前状态。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        },
+        {
+          "label": "支持文件",
+          "text": "网申步骤要求支持文件并提名学术推荐人、提交推荐报告。具体学历、成绩单、研究计划和语言证明以申请页面及目标院系清单为准。",
+          "action": "按目标院系清单整理材料并提前联系推荐人。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201",
+            "cityu-rpg-apply-fee-20261201"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cityu-sye-tuition-table-ref",
+          "kind": "tuition",
+          "label": "SYE 学费表参考",
+          "text": "系页列全日制 UGC 学费 HK$46,992/年，非本地自费直接申请全日制 HK$190,000/年、兼读制 HK$95,000/年（注明适用 2026/27 及后续自费新生口径）。",
+          "sourceIds": [
+            "cityu-sye-rpg-20261201"
+          ],
+          "rates": [
+            {
+              "value": 46992,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "UGC 资助全日制；每年 9 月可能调整"
+            },
+            {
+              "value": 190000,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "非本地自费直接申请全日制"
+            }
+          ],
+          "action": "结合城大研究生院当年公布费率确认具体入学学费。"
+        },
+        {
+          "id": "cityu-sye-rpg-2027-application-fee-reference-2026-27",
+          "kind": "application_fee",
+          "label": "申请费参考（2026/27）",
+          "text": "网申页列研究学位 2026/27 申请费为 HK$500；该学年金额不确认 2027/28 收费。",
+          "action": "提交前在网申系统确认本轮收费。",
+          "sourceIds": [
+            "cityu-rpg-apply-fee-20261201"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "page_reference",
+              "cycle": null,
+              "condition": "2026/27 研究学位网申；2027/28 金额待核"
+            }
+          ]
+        },
+        {
+          "id": "cityu-sye-rpg-2027-tuition-reference-2026-27",
+          "kind": "tuition",
+          "label": "学费参考（2026/27）",
+          "text": "研究院学费表标为 2026/27，按学位、资助类别和修读模式分列。官网未在本次读取中确认 2027/28 金额。",
+          "action": "按入学学年、资助类别和修读模式向研究院确认学费。",
+          "sourceIds": [
+            "cityu-rpg-fees-20261201"
+          ],
+          "rates": []
+        }
+      ]
+    },
+    {
+      "id": "cityu-phy-rpg-2027",
+      "universityId": "cityu",
+      "name": "物理学研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港城市大学理学院物理学系 PhD（4 年 FT/6 年 PT）与 MPhil（2 年 FT/3 年 PT），覆盖量子材料、AMO、计算物理、软物质与天体物理。",
+      "contact": {
+        "status": "recommended",
+        "text": "学系页明确建议申请前先联系意向导师并取得其同意（研究学位协调人 Prof. LI Haixing）。",
+        "sourceIds": [
+          "cityu-phy-rpg-20261201"
+        ]
+      },
+      "selection": {
+        "text": "综合审核科研经历与学历背景；2023/24 起入学之 PhD 毕业前须有至少 1 篇发表/录用/在审论文证明。",
+        "sourceIds": [
+          "cityu-phy-rpg-20261201"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "校级常规主轮截止：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cityu-phy-rpg-20261201",
+        "cityu-rpg-steps-20261201",
+        "cityu-rpg-entrance-20261201",
+        "cityu-rpg-apply-fee-20261201",
+        "cityu-rpg-fees-20261201"
+      ],
+      "evidenceNote": "系页列 2025/26 学年津贴作参考；英语列 TOEFL 79/4.5、IELTS 6.5 或 CET-6 490，仍受学院及 HKPFS 具体规定约束。",
+      "entryUrl": "https://www.cityu.edu.hk/phy/research-degree/phd-physics",
+      "requirements": [
+        {
+          "label": "PHY PhD 毕业发表与 14 学分",
+          "text": "2019/20 起 PhD 须修 14 学分（含 9 核心 + 5 研究方法与伦理）加 SG8001 与 CITI、10–24 个月内通过 QE；2023/24 起入学之 PhD 毕业须有 ≥1 篇发表/录用/在审论文。",
+          "action": "核对理学院英语细节与毕业发表门槛。",
+          "sourceIds": [
+            "cityu-phy-rpg-20261201"
+          ]
+        },
+        {
+          "label": "PHY 英语选项（含 CET-6 490）",
+          "text": "非英语授课背景列 TOEFL 79（2026-01-21 前）/ 4.5（自该日起）、IELTS 6.5 或 CET-6 490；须同时满足大学及理学院要求。",
+          "action": "以理学院及 HKPFS 规则核对 CET-6 适用范围。",
+          "sourceIds": [
+            "cityu-phy-rpg-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "研究院列相关本科学位，通常须一等或二等荣誉或认可等同资格。院系可另设要求。",
+          "action": "按本人学历路径核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "研究院列校内 MPhil 转读、研究型高等学位、硕士学位或一等荣誉学士等申请路径，按对应学历证明。院系可另设要求。",
+          "action": "确认本人符合的博士学历路径，并核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级英语最低要求",
+          "text": "适用英语成绩要求时，校级列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5，或认可等同资格。成绩须在申请时仍有效，院系可提高门槛。",
+          "action": "按考试日期和目标院系复核英语门槛、成绩有效期及豁免。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "2027/28 校级申请轮次",
+          "text": "校级主轮截止列为 2026-12-01 香港时间 23:59。全年接受申请，主轮后只在有学额时考虑。该校级日期不代表院系余位。",
+          "action": "立即查看目标院系及申请系统当前状态。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        },
+        {
+          "label": "支持文件",
+          "text": "网申步骤要求支持文件并提名学术推荐人、提交推荐报告。具体学历、成绩单、研究计划和语言证明以申请页面及目标院系清单为准。",
+          "action": "按目标院系清单整理材料并提前联系推荐人。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201",
+            "cityu-rpg-apply-fee-20261201"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cityu-phy-studentship-2025-26-ref",
+          "kind": "studentship",
+          "label": "PHY 津贴参考（2025/26）",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "系页列 2025/26 政府资助全职研究生月津贴 Basic Rate HK$19,100、Advance Rate（通过 QE 后）HK$19,600（研究生院页 2026/27 口径相同；每年 9 月调整）。",
+          "sourceIds": [
+            "cityu-phy-rpg-20261201"
+          ],
+          "rates": [
+            {
+              "value": 19100,
+              "currency": "HKD",
+              "unit": "month",
+              "cycle": "2025/26",
+              "basis": "academic_year",
+              "condition": "2025/26 学年基础月津贴"
+            },
+            {
+              "value": 19600,
+              "currency": "HKD",
+              "unit": "month",
+              "cycle": "2025/26",
+              "basis": "academic_year",
+              "condition": "2025/26 学年通过资格考后月津贴"
+            }
+          ],
+          "action": "结合当年入学资助标准与每周最多 10 小时教研支持职责确认。"
+        },
+        {
+          "id": "cityu-phy-rpg-2027-application-fee-reference-2026-27",
+          "kind": "application_fee",
+          "label": "申请费参考（2026/27）",
+          "text": "网申页列研究学位 2026/27 申请费为 HK$500；该学年金额不确认 2027/28 收费。",
+          "action": "提交前在网申系统确认本轮收费。",
+          "sourceIds": [
+            "cityu-rpg-apply-fee-20261201"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "page_reference",
+              "cycle": null,
+              "condition": "2026/27 研究学位网申；2027/28 金额待核"
+            }
+          ]
+        },
+        {
+          "id": "cityu-phy-rpg-2027-tuition-reference-2026-27",
+          "kind": "tuition",
+          "label": "学费参考（2026/27）",
+          "text": "研究院学费表标为 2026/27，按学位、资助类别和修读模式分列。官网未在本次读取中确认 2027/28 金额。",
+          "action": "按入学学年、资助类别和修读模式向研究院确认学费。",
+          "sourceIds": [
+            "cityu-rpg-fees-20261201"
+          ],
+          "rates": []
+        }
+      ]
+    },
+    {
+      "id": "cityu-chem-rpg-2027",
+      "universityId": "cityu",
+      "name": "化学研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港城市大学理学院化学系 MPhil（全日制 2 年/兼读制 4 年）与 PhD（全日制 4 年/兼读制 8 年），涵合成、材料、生物、计算与环境化学。",
+      "contact": {
+        "status": "unknown",
+        "text": "专页附化学系师资名录供选择意向导师，但未明写是否强制提前取得导师同意；协调人 Prof. Guangyu ZHU。",
+        "sourceIds": [
+          "cityu-chem-rpg-20261201"
+        ]
+      },
+      "selection": {
+        "text": "按城大 MPhil/PhD 门槛及课程/资格考考核；2023/24 起入学之 CHEM PhD 毕业须至少 1 篇第一作者或共同第一作者论文证明。",
+        "sourceIds": [
+          "cityu-chem-rpg-20261201"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "校级常规主轮截止：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cityu-chem-rpg-20261201",
+        "cityu-rpg-research-areas-20261201",
+        "cityu-rpg-steps-20261201",
+        "cityu-rpg-entrance-20261201",
+        "cityu-rpg-apply-fee-20261201",
+        "cityu-rpg-fees-20261201"
+      ],
+      "evidenceNote": "专页重点列培养要求与一作发表门槛；英语分数、申请费及主轮日期参照城大研究生院统一页。",
+      "entryUrl": "https://www.cityu.edu.hk/chem/programmes/research-postgraduate-programme",
+      "requirements": [
+        {
+          "label": "CHEM 学分与 PhD 一作发表门槛",
+          "text": "MPhil 修 7 学分；PhD 修 14 学分（含 9 核心 + 2 方法伦理）加 SG8001、CITI 与书面 QE；2023/24 起入学之 PhD 毕业须 ≥1 篇第一或共同第一作者论文。",
+          "action": "在化学系教师页确认导师方向并核对毕业一作论文规定。",
+          "sourceIds": [
+            "cityu-chem-rpg-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "研究院列相关本科学位，通常须一等或二等荣誉或认可等同资格。院系可另设要求。",
+          "action": "按本人学历路径核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "研究院列校内 MPhil 转读、研究型高等学位、硕士学位或一等荣誉学士等申请路径，按对应学历证明。院系可另设要求。",
+          "action": "确认本人符合的博士学历路径，并核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级英语最低要求",
+          "text": "适用英语成绩要求时，校级列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5，或认可等同资格。成绩须在申请时仍有效，院系可提高门槛。",
+          "action": "按考试日期和目标院系复核英语门槛、成绩有效期及豁免。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "2027/28 校级申请轮次",
+          "text": "校级主轮截止列为 2026-12-01 香港时间 23:59。全年接受申请，主轮后只在有学额时考虑。该校级日期不代表院系余位。",
+          "action": "立即查看目标院系及申请系统当前状态。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        },
+        {
+          "label": "支持文件",
+          "text": "网申步骤要求支持文件并提名学术推荐人、提交推荐报告。具体学历、成绩单、研究计划和语言证明以申请页面及目标院系清单为准。",
+          "action": "按目标院系清单整理材料并提前联系推荐人。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201",
+            "cityu-rpg-apply-fee-20261201"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cityu-chem-rpg-2027-application-fee-reference-2026-27",
+          "kind": "application_fee",
+          "label": "申请费参考（2026/27）",
+          "text": "网申页列研究学位 2026/27 申请费为 HK$500；该学年金额不确认 2027/28 收费。",
+          "action": "提交前在网申系统确认本轮收费。",
+          "sourceIds": [
+            "cityu-rpg-apply-fee-20261201"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "page_reference",
+              "cycle": null,
+              "condition": "2026/27 研究学位网申；2027/28 金额待核"
+            }
+          ]
+        },
+        {
+          "id": "cityu-chem-rpg-2027-tuition-reference-2026-27",
+          "kind": "tuition",
+          "label": "学费参考（2026/27）",
+          "text": "研究院学费表标为 2026/27，按学位、资助类别和修读模式分列。官网未在本次读取中确认 2027/28 金额。",
+          "action": "按入学学年、资助类别和修读模式向研究院确认学费。",
+          "sourceIds": [
+            "cityu-rpg-fees-20261201"
+          ],
+          "rates": []
+        }
+      ]
+    },
+    {
+      "id": "cityu-ma-rpg-2027",
+      "universityId": "cityu",
+      "name": "数学研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港城市大学理学院数学系 MPhil（2 年 FT/3 年 PT）与 PhD（4 年 FT/6 年 PT），2027 应用数学博士简章涵分析、计算数学、建模与概率统计。",
+      "contact": {
+        "status": "unknown",
+        "text": "系页及 2027 简章未写明强制前置联系导师，简章列研究学位协调人 Prof. Shun ZHANG 及各方向 30 位教员研究专长（marpgs@cityu.edu.hk）。",
+        "sourceIds": [
+          "cityu-ma-rpg-20261201"
+        ]
+      },
+      "selection": {
+        "text": "须完成规定学分且累计 GPA ≥ 3.0；获城大提名且获录取之 HKPFS 申请者即使未中奖学金仍可获常规津贴录取。",
+        "sourceIds": [
+          "cityu-ma-rpg-20261201"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "校级常规主轮截止：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cityu-ma-rpg-20261201",
+            "cityu-ma-phd-leaflet-2027-20261201"
+          ]
+        },
+        {
+          "label": "HKPFS 向城大提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cityu-ma-rpg-20261201",
+            "cityu-ma-phd-leaflet-2027-20261201"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cityu-ma-rpg-20261201",
+        "cityu-ma-phd-leaflet-2027-20261201",
+        "cityu-rpg-steps-20261201",
+        "cityu-rpg-entrance-20261201",
+        "cityu-rpg-apply-fee-20261201",
+        "cityu-rpg-fees-20261201"
+      ],
+      "evidenceNote": "兼含网页总览与 2026-10 版《2027 Entry》博士简章；简章仅写 2027/28 HKPFS 截止与英语，常规轮仍用校级日期。",
+      "entryUrl": "https://www.cityu.edu.hk/ma/programmes/postgraduate/master-of-philosophy-mphil",
+      "requirements": [
+        {
+          "label": "MA 2027 方向、3.0 GPA 与英语",
+          "text": "2027 简章覆盖应用分析、计算数学、数学建模与概率统计，毕业累计 GPA 须 ≥3.0；英语列 TOEFL iBT 79（读听写三项之和）、IELTS 6.5 或 CET-6 490（请同步核对新分制 4.5）。",
+          "action": "查看 2027 简章中对应导师专长并核对个人英语考试有效分制。",
+          "sourceIds": [
+            "cityu-ma-rpg-20261201",
+            "cityu-ma-phd-leaflet-2027-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "研究院列相关本科学位，通常须一等或二等荣誉或认可等同资格。院系可另设要求。",
+          "action": "按本人学历路径核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "研究院列校内 MPhil 转读、研究型高等学位、硕士学位或一等荣誉学士等申请路径，按对应学历证明。院系可另设要求。",
+          "action": "确认本人符合的博士学历路径，并核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级英语最低要求",
+          "text": "适用英语成绩要求时，校级列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5，或认可等同资格。成绩须在申请时仍有效，院系可提高门槛。",
+          "action": "按考试日期和目标院系复核英语门槛、成绩有效期及豁免。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "2027/28 校级申请轮次",
+          "text": "校级主轮截止列为 2026-12-01 香港时间 23:59。全年接受申请，主轮后只在有学额时考虑。该校级日期不代表院系余位。",
+          "action": "立即查看目标院系及申请系统当前状态。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        },
+        {
+          "label": "支持文件",
+          "text": "网申步骤要求支持文件并提名学术推荐人、提交推荐报告。具体学历、成绩单、研究计划和语言证明以申请页面及目标院系清单为准。",
+          "action": "按目标院系清单整理材料并提前联系推荐人。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201",
+            "cityu-rpg-apply-fee-20261201"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cityu-ma-hkpfs-2027",
+          "kind": "studentship",
+          "label": "2027/28 HKPFS 资助（数学简章）",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "2027 入学简章列 HKPFS 月津贴 HK$28,700（最多 3 年 + 第四年城大同级月津贴）、年度会议差旅 HK$14,400 及周亦卿入学奖学金 HK$111,300（首年学费与住宿）。",
+          "sourceIds": [
+            "cityu-ma-phd-leaflet-2027-20261201"
+          ],
+          "rates": [
+            {
+              "value": 28700,
+              "currency": "HKD",
+              "unit": "month",
+              "cycle": "2027/28",
+              "basis": "intake",
+              "condition": "2027/28 HKPFS 得奖者月津贴（含第 4 年校方同级续拨）"
+            },
+            {
+              "value": 14400,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "intake",
+              "condition": "2027/28 HKPFS 年度会议及科研差旅补助"
+            }
+          ],
+          "action": "核对 HKPFS 截止及常规津贴保底录取条款。"
+        },
+        {
+          "id": "cityu-ma-rpg-2027-application-fee-reference-2026-27",
+          "kind": "application_fee",
+          "label": "申请费参考（2026/27）",
+          "text": "网申页列研究学位 2026/27 申请费为 HK$500；该学年金额不确认 2027/28 收费。",
+          "action": "提交前在网申系统确认本轮收费。",
+          "sourceIds": [
+            "cityu-rpg-apply-fee-20261201"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "page_reference",
+              "cycle": null,
+              "condition": "2026/27 研究学位网申；2027/28 金额待核"
+            }
+          ]
+        },
+        {
+          "id": "cityu-ma-rpg-2027-tuition-reference-2026-27",
+          "kind": "tuition",
+          "label": "学费参考（2026/27）",
+          "text": "研究院学费表标为 2026/27，按学位、资助类别和修读模式分列。官网未在本次读取中确认 2027/28 金额。",
+          "action": "按入学学年、资助类别和修读模式向研究院确认学费。",
+          "sourceIds": [
+            "cityu-rpg-fees-20261201"
+          ],
+          "rates": []
+        }
+      ]
+    },
+    {
+      "id": "cityu-see-rpg-2027",
+      "universityId": "cityu",
+      "name": "能源及环境研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港城市大学能源及环境学院 MPhil（7 学分）与 PhD（14 学分），涵能源、环境、可持续发展与气候科学方向；列明 2027-28 HKPFS。",
+      "contact": {
+        "status": "required",
+        "text": "学院页明文要求申请前联系 SEE 对应方向教师讨论课题，且必须在网申表填写拟任导师姓名。",
+        "sourceIds": [
+          "cityu-see-rpg-20261201"
+        ]
+      },
+      "selection": {
+        "text": "须随网申提交一页研究计划（one-page research proposal）并填报拟任导师；博士须于 10–24 个月内通过书面 QE（最多两次）。",
+        "sourceIds": [
+          "cityu-see-rpg-20261201"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "校级常规主轮截止：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        },
+        {
+          "label": "HKPFS 向 RGC 初步申请：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cityu-see-rpg-20261201"
+          ]
+        },
+        {
+          "label": "HKPFS 向城大提交完整申请：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cityu-see-rpg-20261201"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cityu-see-rpg-20261201",
+        "cityu-rpg-steps-20261201",
+        "cityu-rpg-entrance-20261201",
+        "cityu-rpg-apply-fee-20261201",
+        "cityu-rpg-fees-20261201"
+      ],
+      "evidenceNote": "宣传折页与官网招生页对研究计划页数表述不同，本目录采官网招生正文页“一页研究计划”要求。",
+      "entryUrl": "https://www.cityu.edu.hk/see/programmes/research-degree-programme",
+      "requirements": [
+        {
+          "label": "SEE 一页计划、英语禁网考与流别核心课",
+          "text": "随网申必交一页研究计划并填报拟任导师；英语 TOEFL 79/4.5 或 IELTS 6.5，不接受 TOEFL Home Edition 与 IELTS Indicator；PhD 须修 SEE8003/8212、所属流别 6 学分核心课及 SG8001。",
+          "action": "提交前先与 SEE 教师确认课题并完成一页研究计划。",
+          "sourceIds": [
+            "cityu-see-rpg-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "研究院列相关本科学位，通常须一等或二等荣誉或认可等同资格。院系可另设要求。",
+          "action": "按本人学历路径核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "研究院列校内 MPhil 转读、研究型高等学位、硕士学位或一等荣誉学士等申请路径，按对应学历证明。院系可另设要求。",
+          "action": "确认本人符合的博士学历路径，并核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级英语最低要求",
+          "text": "适用英语成绩要求时，校级列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5，或认可等同资格。成绩须在申请时仍有效，院系可提高门槛。",
+          "action": "按考试日期和目标院系复核英语门槛、成绩有效期及豁免。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "2027/28 校级申请轮次",
+          "text": "校级主轮截止列为 2026-12-01 香港时间 23:59。全年接受申请，主轮后只在有学额时考虑。该校级日期不代表院系余位。",
+          "action": "立即查看目标院系及申请系统当前状态。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        },
+        {
+          "label": "支持文件",
+          "text": "网申步骤要求支持文件并提名学术推荐人、提交推荐报告。具体学历、成绩单、研究计划和语言证明以申请页面及目标院系清单为准。",
+          "action": "按目标院系清单整理材料并提前联系推荐人。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201",
+            "cityu-rpg-apply-fee-20261201"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cityu-see-hkpfs-2027-28",
+          "kind": "studentship",
+          "label": "2027/28 HKPFS 资助（SEE 专页）",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "学院页 2027-2028 HKPFS 段列月津贴 HK$28,700（最多 3 年 + 第四年城大同级月津贴）及入学奖学金约 HK$108,000（首年全日制学费与校内住宿）。",
+          "sourceIds": [
+            "cityu-see-rpg-20261201"
+          ],
+          "rates": [
+            {
+              "value": 28700,
+              "currency": "HKD",
+              "unit": "month",
+              "cycle": "2027/28",
+              "basis": "intake",
+              "condition": "2027/28 能源及环境 HKPFS 月津贴"
+            }
+          ],
+          "action": "先与 SEE 意向导师对齐选题后再递交 HKPFS 与城大申请。"
+        },
+        {
+          "id": "cityu-see-rpg-2027-application-fee-reference-2026-27",
+          "kind": "application_fee",
+          "label": "申请费参考（2026/27）",
+          "text": "网申页列研究学位 2026/27 申请费为 HK$500；该学年金额不确认 2027/28 收费。",
+          "action": "提交前在网申系统确认本轮收费。",
+          "sourceIds": [
+            "cityu-rpg-apply-fee-20261201"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "page_reference",
+              "cycle": null,
+              "condition": "2026/27 研究学位网申；2027/28 金额待核"
+            }
+          ]
+        },
+        {
+          "id": "cityu-see-rpg-2027-tuition-reference-2026-27",
+          "kind": "tuition",
+          "label": "学费参考（2026/27）",
+          "text": "研究院学费表标为 2026/27，按学位、资助类别和修读模式分列。官网未在本次读取中确认 2027/28 金额。",
+          "action": "按入学学年、资助类别和修读模式向研究院确认学费。",
+          "sourceIds": [
+            "cityu-rpg-fees-20261201"
+          ],
+          "rates": []
+        }
+      ]
+    },
+    {
+      "id": "cityu-bme-rpg-2027",
+      "universityId": "cityu",
+      "name": "生物医学工程研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港城市大学生物医学院生物医学工程学系 MPhil（2 年 FT/3 年 PT）与 PhD（4 年 FT/6 年 PT），涵成像仪器、细胞组织工程、生物医用机器人 AI 与生物传感。",
+      "contact": {
+        "status": "recommended",
+        "text": "系页明确建议递交完整网申前先联系对应方向教师讨论课题与经费（研究学位协调人 Prof. DONG Lixin）。",
+        "sourceIds": [
+          "cityu-bme-rpg-20261201"
+        ]
+      },
+      "selection": {
+        "text": "由拟任导师推荐后经学院及研究生院研究学位委员会审定，须提交 12 个月 Qualifying Report 并于 10–24 月（FT）/ 20–48 月（PT）通过 QE。",
+        "sourceIds": [
+          "cityu-bme-rpg-20261201"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "校级常规主轮截止：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cityu-bme-rpg-20261201",
+        "cityu-rpg-research-areas-20261201",
+        "cityu-rpg-steps-20261201",
+        "cityu-rpg-entrance-20261201",
+        "cityu-rpg-apply-fee-20261201",
+        "cityu-rpg-fees-20261201"
+      ],
+      "evidenceNote": "学系专页更新于 2026-06-15；学费表标为 2026-27，英语栏未单列托福 4.5 新分制，已并接 2027/28 校级细则。",
+      "entryUrl": "https://www.cityu.edu.hk/bme/prg-phdmphil.htm",
+      "requirements": [
+        {
+          "label": "BME 四大方向与 QE 时限",
+          "text": "覆盖成像与仪器、细胞组织工程、医用机器人 AI 与生物传感信息学；全日制 12 个月交 Qualifying Report，PhD 资格考 FT 10–24 月 / PT 20–48 月（最多两次）。",
+          "action": "在 BME 师资页选择方向并联系导师后再递交网申。",
+          "sourceIds": [
+            "cityu-bme-rpg-20261201",
+            "cityu-rpg-research-areas-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "研究院列相关本科学位，通常须一等或二等荣誉或认可等同资格。院系可另设要求。",
+          "action": "按本人学历路径核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "研究院列校内 MPhil 转读、研究型高等学位、硕士学位或一等荣誉学士等申请路径，按对应学历证明。院系可另设要求。",
+          "action": "确认本人符合的博士学历路径，并核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级英语最低要求",
+          "text": "适用英语成绩要求时，校级列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5，或认可等同资格。成绩须在申请时仍有效，院系可提高门槛。",
+          "action": "按考试日期和目标院系复核英语门槛、成绩有效期及豁免。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "2027/28 校级申请轮次",
+          "text": "校级主轮截止列为 2026-12-01 香港时间 23:59。全年接受申请，主轮后只在有学额时考虑。该校级日期不代表院系余位。",
+          "action": "立即查看目标院系及申请系统当前状态。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        },
+        {
+          "label": "支持文件",
+          "text": "网申步骤要求支持文件并提名学术推荐人、提交推荐报告。具体学历、成绩单、研究计划和语言证明以申请页面及目标院系清单为准。",
+          "action": "按目标院系清单整理材料并提前联系推荐人。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201",
+            "cityu-rpg-apply-fee-20261201"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cityu-bme-rpg-2027-application-fee-reference-2026-27",
+          "kind": "application_fee",
+          "label": "申请费参考（2026/27）",
+          "text": "网申页列研究学位 2026/27 申请费为 HK$500；该学年金额不确认 2027/28 收费。",
+          "action": "提交前在网申系统确认本轮收费。",
+          "sourceIds": [
+            "cityu-rpg-apply-fee-20261201"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "page_reference",
+              "cycle": null,
+              "condition": "2026/27 研究学位网申；2027/28 金额待核"
+            }
+          ]
+        },
+        {
+          "id": "cityu-bme-rpg-2027-tuition-reference-2026-27",
+          "kind": "tuition",
+          "label": "学费参考（2026/27）",
+          "text": "研究院学费表标为 2026/27，按学位、资助类别和修读模式分列。官网未在本次读取中确认 2027/28 金额。",
+          "action": "按入学学年、资助类别和修读模式向研究院确认学费。",
+          "sourceIds": [
+            "cityu-rpg-fees-20261201"
+          ],
+          "rates": []
+        }
+      ]
     }
   ],
   "faculty": [
@@ -301860,6 +303276,162 @@
         "硕博学费每年人民币 162,000 元，页面另说明 2027/28 博士资助安排。"
       ],
       "knownIssues": []
+    },
+    {
+      "id": "cityu-mne-rpg-20261201",
+      "url": "https://www.cityu.edu.hk/mne/programmes/doctor-philosophy-phd-and-master-philosophy-mphil",
+      "title": "Doctor of Philosophy (PhD) and Master of Philosophy (MPhil) | Department of Mechanical Engineering",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "城大机械工程学系（MNE）官方 MPhil 与 PhD 研究学位介绍、学制、课程学分、资格考、英语标准与导师联系说明（网页标 Last modified on 12 AUG 2026）。",
+      "claims": [
+        "MPhil 学制全日制 2 年、兼读制 4 年，须修 7 学分；PhD 学制全日制 4 年、兼读制 8 年，须修 14 学分及 SG8001、CITI，12 个月内交 Qualifying Report 并于 10–24 个月通过资格考。",
+        "强烈建议申请人在提交完整网申前直接联系学系对应方向教师讨论课题与资助支持（研究学位协调人 Prof. LIU Lu）。",
+        "非英语授课院校毕业生申请政府资助名额一般须 TOEFL 550 PBT / 213 CBT / 79 iBT、IELTS 6.5 或 CET-6 490；托福/雅思成绩须为申请期开始前两年内考获；全年收件但建议留意每年 12 月主轮截止。"
+      ],
+      "knownIssues": [
+        "学系页英语栏未单列 2026 年 1 月起托福 4.5 新分制，需结合城大 2027/28 校级入学页一起核对。"
+      ]
+    },
+    {
+      "id": "cityu-mse-rpg-20261201",
+      "url": "https://www.cityu.edu.hk/mse/prospective-students/admission/research-degree",
+      "title": "Introduction to Research Degree Programmes | Department of Materials Science and Engineering",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "城大材料科学与工程学系（MSE）官方研究学位介绍、四大研究领域、学制及政府资助与自费路径说明。",
+      "claims": [
+        "设计算材料、功能材料、结构材料及材料表征技术四大方向，培养 MPhil（全日制 2 年 / 兼读制 3 年）与 PhD（全日制 4 年 / 兼读制 6 年）。",
+        "区分政府资助（UGC，可考虑研究生津贴）与自费（Self-financing，学费较高且不可申政府基金津贴或会议补助）两类修读身份，具体申请流程指向周亦卿研究生院 steps-and-procedures。"
+      ],
+      "knownIssues": [
+        "学系专页未单列推荐信数量或独立截止日期，亦未说明是否强制提前联系导师。"
+      ]
+    },
+    {
+      "id": "cityu-ace-rpg-20261201",
+      "url": "https://www.cityu.edu.hk/ace/programmes-admissions/research-degree-programmes",
+      "title": "Research Degree Programmes | Department of Architecture and Civil Engineering",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "城大建筑学及土木工程学系（ACE）官方研究学位入口与联系信息；结合研究领域页所列四大研究集群。",
+      "claims": [
+        "学系开办 PhD 与 MPhil 研究学位，研究涵盖土木工程、建筑工程、建筑学、测量与城市规划四方向，具体申请规则链接至周亦卿研究生院统一页（sgs/student/rpg/）。",
+        "系内查询邮箱 acedept@cityu.edu.hk，研究学位协调人 Prof. HUANG Gongsheng。"
+      ],
+      "knownIssues": [
+        "系内专页未单列独立材料清单或额外英语门槛，具体材料与截止按研究生院当期要求核对。"
+      ]
+    },
+    {
+      "id": "cityu-sye-rpg-20261201",
+      "url": "https://www.cityu.edu.hk/sye/phdmphil.htm",
+      "title": "Degrees of PhD and MPhil by Research | Department of Systems Engineering",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "城大系统工程学系（SYE）官方 MPhil 与 PhD 招生与培养页（网页标 Last modified on 30 October, 2026），含英语、材料、16 学分及学费表。",
+      "claims": [
+        "英语须 TOEFL iBT 79（2026-01-21 前）/ 4.5（自该日起）或 IELTS 6.5；明确不接受 TOEFL iBT Home Edition、MyBest Score、IELTS Indicator、One Skill Retake 及 IELTS Online；HKPFS 不接受 CET 成绩。",
+        "须交 2 份学术推荐报告、中英文成绩单与证书（内地学历列学信网学籍/OVRD/OVRT/备案表或留服认证）、CV、个人陈述、研究计划、英语证明与绩点说明。",
+        "MPhil 须修 7 学分，PhD 须修 16 学分及 SG8001/CITI；鼓励申请前联系导师但非强制；页面另列 UGC 全日制 HK$46,992 及非本地自费 HK$190,000 学费表（注明适用 2026/27 及后续自费批次规则）。"
+      ],
+      "knownIssues": [
+        "How to Apply 段落写联系导师并征得同意，而 Contact Us 段落写鼓励联系但非强制；两处措辞一并保留提醒申请者。"
+      ]
+    },
+    {
+      "id": "cityu-phy-rpg-20261201",
+      "url": "https://www.cityu.edu.hk/phy/research-degree/phd-physics",
+      "title": "Doctor of Philosophy (PhD) & Master of Philosophy (MPhil) | Department of Physics",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "城大物理学系（PHY）官方 PhD 与 MPhil 招生页面，含研究方向、联系导师建议、论文发表要求、英语及 2025/26 津贴参考。",
+      "claims": [
+        "覆盖理论与计算物理、光谱与成像、原子分子光学、量子材料、软物质与生物物理、天体与粒子物理；同时开放 PhD（2024/25 起 4 年 FT / 6 年 PT）与 MPhil（2 年 FT / 3 年 PT）。",
+        "建议申请前联系潜在导师并取得其同意；2023/24 起入学之 PhD 毕业须有至少 1 篇发表/录用/在审论文证明。",
+        "英语列 TOEFL iBT 79（2026-01-21 前）/ 4.5（自该日起）、IELTS 6.5 或 CET-6 490；页内附 2025/26 津贴参考（Basic HK$19,100/月、Advance HK$19,600/月）及 HKPFS 说明。"
+      ],
+      "knownIssues": [
+        "学系页津贴数字标注 2025/26 学年（研究生院费用页标 2026/27 HK$19,100 / HK$19,600），均保留各自原学年标注不推作 2027/28 定额。"
+      ]
+    },
+    {
+      "id": "cityu-chem-rpg-20261201",
+      "url": "https://www.cityu.edu.hk/chem/programmes/research-postgraduate-programme",
+      "title": "Research Postgraduate Programme | Department of Chemistry",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "城大化学系（CHEM）官方研究学位专页，含 MPhil/PhD 学制、课程、资格考与一作论文发表要求。",
+      "claims": [
+        "开设合成化学、材料化学、化学生物学、计算化学与环境化学研究；MPhil 全日制 2 年 / 兼读制 4 年（7 学分），PhD 全日制 4 年 / 兼读制 8 年（14 学分 + SG8001 + CITI + QE）。",
+        "2023/24 及以后入学之 CHEM PhD 毕业须有至少 1 篇第一作者或共同第一作者论文发表/录用/送审证明。"
+      ],
+      "knownIssues": [
+        "化学系专页未单列系级英语额外分数或截止日，同时附师资页链接供选择意向导师，是否须提前获导师同意仍待核。"
+      ]
+    },
+    {
+      "id": "cityu-ma-rpg-20261201",
+      "url": "https://www.cityu.edu.hk/ma/programmes/postgraduate/master-of-philosophy-mphil",
+      "title": "Doctor of Philosophy (PhD) / Master of Philosophy (MPhil) | Department of Mathematics",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "城大数学系（MA）官方 PhD / MPhil 总览页，含学制、学分、3.0 毕业绩点要求及 2027 入学宣传册入口。",
+      "claims": [
+        "开办 MPhil（2 年 FT / 3 年 PT，7 学分）与 PhD（4 年 FT / 6 年 PT，14 学分 + SG8001 + CITI + 10–24 个月 FT / 20–48 个月 PT 资格考），毕业累计 GPA 须达 3.0 及以上。",
+        "页内附 2027 Entry 研究生手册与数学系 2027 博士招生简章链接，系内查询 marpgs@cityu.edu.hk。"
+      ],
+      "knownIssues": [
+        "网页未说明申请前是否强制联系导师。"
+      ]
+    },
+    {
+      "id": "cityu-ma-phd-leaflet-2027-20261201",
+      "url": "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf",
+      "title": "Applied Mathematics PhD (2027 Entry) | CityUHK Department of Mathematics",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "城大数学系 2027 入学应用数学 PhD 官方 PDF 简章（2026 年 10 月版），含 2027/28 HKPFS 日程、奖助金额、英语与研究方向。",
+      "claims": [
+        "2027 入学明列 HKPFS 截止：RGC 初申请 2026-12-01 12:00（HKT），城大网申 2026-12-01 23:59（HKT），2027 年 3 月放榜；获城大提名且获录取者即使未中 HKPFS 亦获常规研究生津贴录取。",
+        "简章写明 HKPFS 资助为月津贴 HK$28,700（最多三年，城大提供第四年同级津贴）+ 年度会议差旅 HK$14,400 + 周亦卿研究生院入学奖学金 HK$111,300（首年全额学费与住宿）。",
+        "英语列 TOEFL iBT 79（阅读、听力、写作三项之和，未单列 4.5 新尺度）、IELTS 6.5 或 CET-6 490；覆盖应用分析、计算数学、数学建模及概率统计四大方向与师资专长。"
+      ],
+      "knownIssues": [
+        "PDF 主体面向 2027 入学应用数学 PhD，MPhil 具体日期仍参照系网与研究生院统一日程。"
+      ]
+    },
+    {
+      "id": "cityu-see-rpg-20261201",
+      "url": "https://www.cityu.edu.hk/see/programmes/research-degree-programme",
+      "title": "Research Degree Programme | School of Energy and Environment",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "城大能源及环境学院（SEE）官方 MPhil 与 PhD 招生与培养页，含前置联系导师要求、1 页研究计划、2027-28 HKPFS 与课程要求。",
+      "claims": [
+        "申请前须先联系学院相关学科教师讨论拟研究课题，网申时须填写拟任导师姓名，并随申请提交一页（one-page）研究计划。",
+        "页面明列 Hong Kong PhD Fellowship Scheme 2027-2028：月津贴 HK$28,700（最多 3 年 + 第四年城大同级津贴）+ 入学奖学金约 HK$108,000（首年全日制学费与校内住宿）。",
+        "英语须 TOEFL 79（2026-01-21 前）/ 4.5（自该日起）或 IELTS 6.5，不接受 TOEFL iBT Home Edition 与 IELTS Indicator；MPhil 修 7 学分，PhD 修 14 学分加 SG8001 及 10–24 个月内书面 QE。"
+      ],
+      "knownIssues": [
+        "学院另有一份宣传折页版本对研究陈述页数口径略有差异，本目录采用当前官网招生正文页的一页研究计划要求。"
+      ]
+    },
+    {
+      "id": "cityu-bme-rpg-20261201",
+      "url": "https://www.cityu.edu.hk/bme/prg-phdmphil.htm",
+      "title": "Research Degree Programmes | Department of Biomedical Engineering",
+      "checkedAt": "2026-12-01",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "城大生物医学工程学系（BME，隶属生物医学院）官方 MPhil 与 PhD 招生页（网页标 Last modified on 15 June 2026）。",
+      "claims": [
+        "开办 MPhil（全日制 2 年 / 兼读制 3 年）与 PhD（全日制 4 年 / 兼读制 6 年），PhD 须于 12 个月内交 Qualifying Report 并于 10–24 个月（FT）/ 20–48 个月（PT）通过资格考。",
+        "明确建议提交完整网申前先联系对应方向教员讨论研究计划与经费支持（研究学位负责人 Prof. DONG Lixin）。",
+        "英语栏列政府资助名额一般须 TOEFL iBT 79 或 IELTS 6.5；页尾单列 2026-27 学年学费与延续费标准（UGC 全日制 HK$46,992、非本地自费 HK$190,000）。"
+      ],
+      "knownIssues": [
+        "学系页英语栏未更新 2026 年 1 月起托福 4.5 新分制，学费表仍为 2026-27 学年参考。"
+      ]
     }
   ],
   "funding": [
@@ -385179,5 +386751,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:1d16e9627fb56b1d66755b2a10a7b79ae84ea6a00f6fee09d9e0e1cca3f373e9"
+  "snapshotId": "sha256:756fb16c6c1ed68cf055c5924f61facdcbbcd463fa8d46ef1d350a7fb97f08ef"
 }
