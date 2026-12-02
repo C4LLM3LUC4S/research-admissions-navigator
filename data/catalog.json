@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedDate": "2026-12-01",
+  "checkedDate": "2026-12-02",
   "cycle": "2027/28",
   "universities": [
     {
@@ -256759,6 +256759,20 @@
       "readReceiptSha256": "a0a303e90c7564c3f7d117fa4aedc88d4fab3f6eaa32a473d2447052ba4bc5dd"
     },
     {
+      "id": "cityu-central-academic-list-20261202",
+      "url": "https://www.cityu.edu.hk/academic/colleges-schools-and-departments",
+      "title": "CityUHK · Colleges, Schools and Departments",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_structure_list_scoped",
+      "scope": "港城大校级总览所列学院、学校及其明确列名的学系。",
+      "claims": [
+        "校级总览列出 10 个学院及学术学校、28 个直属学系，并另列研究生院和语言中心。"
+      ],
+      "knownIssues": [
+        "创新学院在研究学位研究领域页另有来源，校级总览没有列名。此页不核对教师、指导资格或招生名额。"
+      ]
+    },
+    {
       "id": "cuhksz-sse-autumn-notice-20261106",
       "url": "https://sse-mphil-phd.cuhk.edu.cn/en/article/304",
       "title": "港中深理工学院研究型硕博春秋招生总通知",
@@ -373487,7 +373501,211 @@
           "organizationComplete": false,
           "facultyComplete": false
         }
-      ]
+      ],
+      "centralListReview": {
+        "sourceIds": [
+          "cityu-central-academic-list-20261202"
+        ],
+        "checkedAt": "2026-12-02",
+        "entries": [
+          {
+            "unitId": "cityu-1",
+            "name": "College of Biomedicine",
+            "anchor": "https://www.cityu.edu.hk/academic/colleges-schools-and-departments#directories-0",
+            "departments": [
+              {
+                "name": "Department of Biomedical Engineering",
+                "listedUrl": "http://www.cityu.edu.hk/bme/"
+              },
+              {
+                "name": "Department of Biomedical Sciences",
+                "listedUrl": "http://www.cityu.edu.hk/bms/"
+              },
+              {
+                "name": "Department of Neuroscience",
+                "listedUrl": "http://www.cityu.edu.hk/neuro/"
+              }
+            ]
+          },
+          {
+            "unitId": "cityu-2",
+            "name": "College of Business",
+            "anchor": "https://www.cityu.edu.hk/academic/colleges-schools-and-departments#directories-1",
+            "departments": [
+              {
+                "name": "Department of Accountancy",
+                "listedUrl": "http://www.cityu.edu.hk/ac/"
+              },
+              {
+                "name": "Department of Decision Analytics and Operations",
+                "listedUrl": "http://www.cityu.edu.hk/dao/"
+              },
+              {
+                "name": "Department of Economics and Finance",
+                "listedUrl": "http://www.cityu.edu.hk/ef/"
+              },
+              {
+                "name": "Department of Information Systems",
+                "listedUrl": "http://www.cityu.edu.hk/is/"
+              },
+              {
+                "name": "Department of Management",
+                "listedUrl": "http://www.cityu.edu.hk/mgt/"
+              },
+              {
+                "name": "Department of Marketing",
+                "listedUrl": "http://www.cityu.edu.hk/mkt/"
+              }
+            ]
+          },
+          {
+            "unitId": "cityu-3",
+            "name": "College of Computing",
+            "anchor": "https://www.cityu.edu.hk/academic/colleges-schools-and-departments#directories-2",
+            "departments": [
+              {
+                "name": "Department of Biostatistics",
+                "listedUrl": "https://www.cityu.edu.hk/bios/"
+              },
+              {
+                "name": "Department of Computer Science",
+                "listedUrl": "http://www.cityu.edu.hk/cs/"
+              },
+              {
+                "name": "Department of Data Science",
+                "listedUrl": "http://www.cityu.edu.hk/ds/"
+              }
+            ]
+          },
+          {
+            "unitId": "cityu-4",
+            "name": "College of Engineering",
+            "anchor": "https://www.cityu.edu.hk/academic/colleges-schools-and-departments#directories-3",
+            "departments": [
+              {
+                "name": "Department of Architecture and Civil Engineering",
+                "listedUrl": "http://www.cityu.edu.hk/ace/"
+              },
+              {
+                "name": "Department of Electrical Engineering",
+                "listedUrl": "https://www.ee.cityu.edu.hk/"
+              },
+              {
+                "name": "Department of Mechanical Engineering",
+                "listedUrl": "http://www.cityu.edu.hk/mne/"
+              },
+              {
+                "name": "Department of Materials Science and Engineering",
+                "listedUrl": "http://www.cityu.edu.hk/mse/"
+              },
+              {
+                "name": "Department of Systems Engineering",
+                "listedUrl": "http://www.cityu.edu.hk/sye/"
+              }
+            ]
+          },
+          {
+            "unitId": "cityu-5",
+            "name": "College of Liberal Arts and Social Sciences",
+            "anchor": "https://www.cityu.edu.hk/academic/colleges-schools-and-departments#directories-4",
+            "departments": [
+              {
+                "name": "Department of Chinese and History",
+                "listedUrl": "http://www.cityu.edu.hk/cah/"
+              },
+              {
+                "name": "Department of Media and Communication",
+                "listedUrl": "http://www.cityu.edu.hk/com/"
+              },
+              {
+                "name": "Department of English",
+                "listedUrl": "https://www.en.cityu.edu.hk/"
+              },
+              {
+                "name": "Department of Linguistics and Translation",
+                "listedUrl": "http://www.cityu.edu.hk/lt/"
+              },
+              {
+                "name": "Department of Public and International Affairs",
+                "listedUrl": "http://www.cityu.edu.hk/pia/"
+              },
+              {
+                "name": "Department of Social and Behavioural Sciences",
+                "listedUrl": "http://www.cityu.edu.hk/ss/"
+              }
+            ]
+          },
+          {
+            "unitId": "cityu-6",
+            "name": "College of Science",
+            "anchor": "https://www.cityu.edu.hk/academic/colleges-schools-and-departments#directories-5",
+            "departments": [
+              {
+                "name": "Department of Chemistry",
+                "listedUrl": "http://www.cityu.edu.hk/chem/"
+              },
+              {
+                "name": "Department of Mathematics",
+                "listedUrl": "http://www.cityu.edu.hk/ma/"
+              },
+              {
+                "name": "Department of Physics",
+                "listedUrl": "http://www.cityu.edu.hk/phy/"
+              }
+            ]
+          },
+          {
+            "unitId": "cityu-7",
+            "name": "Jockey Club College of Veterinary Medicine and Life Sciences",
+            "anchor": "https://www.cityu.edu.hk/academic/colleges-schools-and-departments#directories-6",
+            "departments": [
+              {
+                "name": "Department of Infectious Diseases and Public Health",
+                "listedUrl": "http://www.cityu.edu.hk/ph/"
+              },
+              {
+                "name": "Department of Veterinary Clinical Sciences",
+                "listedUrl": "https://www.cityu.edu.hk/vcs/"
+              }
+            ]
+          },
+          {
+            "unitId": "cityu-8",
+            "name": "School of Creative Media",
+            "anchor": "https://www.cityu.edu.hk/academic/colleges-schools-and-departments#directories-7",
+            "departments": []
+          },
+          {
+            "unitId": "cityu-9",
+            "name": "School of Energy and Environment",
+            "anchor": "https://www.cityu.edu.hk/academic/colleges-schools-and-departments#directories-8",
+            "departments": []
+          },
+          {
+            "unitId": "cityu-10",
+            "name": "School of Law",
+            "anchor": "https://www.cityu.edu.hk/academic/colleges-schools-and-departments#directories-9",
+            "departments": []
+          },
+          {
+            "unitId": "cityu-gs",
+            "name": "Chow Yei Ching School of Graduate Studies",
+            "anchor": "https://www.cityu.edu.hk/academic/colleges-schools-and-departments#directories-10",
+            "departments": []
+          }
+        ],
+        "relatedEntries": [
+          {
+            "name": "Chan Feng Men-ling Chan Shuk-lin Language Centre",
+            "parent": "College of Liberal Arts and Social Sciences",
+            "listedUrl": "http://www.cityu.edu.hk/lc/",
+            "kind": "language_centre"
+          }
+        ],
+        "additionalResearchUnitIds": [
+          "cityu-innovation"
+        ]
+      }
     },
     {
       "universityId": "cuhksz",
@@ -386751,5 +386969,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:756fb16c6c1ed68cf055c5924f61facdcbbcd463fa8d46ef1d350a7fb97f08ef"
+  "snapshotId": "sha256:5aa1b5fb2feb23fbc0d605293232e35728253d4321ca82e4557624430fc1732a"
 }

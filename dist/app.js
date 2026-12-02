@@ -239,9 +239,23 @@
     const selected=state.profile.universityIds||[];
     (C.academicCoverage||[]).filter(row=>!selected.length||selected.includes(row.universityId)).forEach(row=>{
       const school=node('details',null,'school-coverage'),u=university(row.universityId);
-      const review=row.listReview;
-      const schoolInfo=node('details',null,'source-details school-information');append(school,node('summary',(u.short||u.name)+' · 学院与院系'));append(schoolInfo,node('summary','院系名单与更新说明'),node('p',review?review.summary:row.reportedCounts.map(c=>c.value+' '+c.label).join('；'),'field-help'),node('p',row.note,'evidence-note'));school.append(schoolInfo);
-      if(review)append(schoolInfo,node('p','学院名单：'+(review.status==='research_degree_list_matched'?'已逐项核对研究学位页的名单；校级完整架构仍待核。':'已逐项核对所引校级名单。')+' 核查：'+review.checkedAt,'field-help'),node('p','下属院系：尚未核齐；教师：按院逐步核对。','field-help'),node('p',review.next,'field-help'),evidence(review.sourceIds));
+      const review=row.listReview, central=row.centralListReview;
+      const schoolInfo=node('details',null,'source-details school-information');
+      append(school,node('summary',(u.short||u.name)+' · 学院与院系'),schoolInfo);
+      schoolInfo.append(node('summary','院系名单与更新说明'));
+      if(central){
+        const supportIds=new Set(review.supportUnitIds);
+        const academicCount=central.entries.filter(entry=>!supportIds.has(entry.unitId)).length;
+        const departmentCount=central.entries.reduce((count,entry)=>count+entry.departments.length,0);
+        const additional=row.units.filter(unit=>central.additionalResearchUnitIds.includes(unit.id));
+        append(schoolInfo,node('p','已逐项核对校级总览所列 '+academicCount+' 个学院及学术学校、'+departmentCount+' 个直属学系。核查：'+central.checkedAt,'field-help'),
+          node('p','研究生院单列。'+central.relatedEntries.map(entry=>L.academicLabel(entry.name)).join('、')+'作为相关单位单列。','field-help'),
+          node('p','研究学位目录另列 '+additional.map(unit=>L.academicLabel(unit.name)).join('、')+'。教师按院系逐步核对。','field-help'),
+          evidence([...central.sourceIds,...review.sourceIds]));
+      }else{
+        append(schoolInfo,node('p',review?review.summary:row.reportedCounts.map(c=>c.value+' '+c.label).join('；'),'field-help'),node('p',row.note,'evidence-note'));
+        if(review)append(schoolInfo,node('p','学院名单：'+(review.status==='research_degree_list_matched'?'已逐项核对研究学位页的名单；校级完整架构仍待核。':'已逐项核对所引校级名单。')+' 核查：'+review.checkedAt,'field-help'),node('p','下属院系：尚未核齐；教师：按院逐步核对。','field-help'),node('p',review.next,'field-help'),evidence(review.sourceIds));
+      }
       (row.institutionalReferences||[]).forEach(reference=>{
         const panel=node('details',null,'source-details institutional-reference'),source=C.sources.find(s=>s.id===reference.sourceId);
         const receipt = reference.entries.length ? '介绍或名录正文核查：'+reference.checkedAt+'；下列入口正文待核。' : '资料核查：'+reference.checkedAt+'。';
