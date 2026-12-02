@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a41",
-  "stage": "alpha41_cityu_bme_academic_roster",
+  "version": "0.1.0a42",
+  "stage": "alpha42_cityu_bms_and_mobile_navigation",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-02",
   "working_name": "研向",
@@ -9,15 +9,15 @@
     "universities": 7,
     "programme_or_route_cards": 185,
     "degree_routes": 316,
-    "faculty": 2649,
-    "official_sources": 4320,
+    "faculty": 2654,
+    "official_sources": 4333,
     "programmes_with_partial_requirements": 184,
     "requirement_items": 777,
     "programmes_with_partial_finances": 184,
     "finance_items": 380,
-    "official_directory_entries": 155,
+    "official_directory_entries": 156,
     "teacher_linked_sources": 939,
-    "total_sources": 5259,
+    "total_sources": 5272,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -29,8 +29,8 @@
     "reviewed_new_profiles": 165,
     "reviewed_existing_updates": 5,
     "profile_bodies_read": 2033,
-    "cityu_new_profiles": 23,
-    "cityu_existing_updates": 5,
+    "cityu_new_profiles": 28,
+    "cityu_existing_updates": 6,
     "cityu_deferred_profiles": 4,
     "observed_profile_links": 2210,
     "pending_research_review": 312,
@@ -484,7 +484,7 @@
     "项目卡片直接显示下一步和截止日期，具体申请流程、材料、资助和来源可展开查看。",
     "港中文护理及公共卫生学院接上官网入口。港科大环境及可持续发展学部增加学部主任介绍。"
   ],
-  "current_catalogue_snapshot": "sha256:1d16e9627fb56b1d66755b2a10a7b79ae84ea6a00f6fee09d9e0e1cca3f373e9",
+  "current_catalogue_snapshot": "sha256:68ac2aad293420cda79f080f5932605f7eadce6a1f5926f022cc694c609d63a1",
   "latest_data_batch": "data/research/cityu-ds-phd-20261117.json",
   "released_changes_a30": [
     "机械工程系已列人员、任职和研究资料可按方向查看。",
@@ -492,9 +492,9 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "项目支持按最近截止排序，以及按未过截止、GMAT/GRE、英语要求和导师联系安排筛选。",
-    "项目卡片显示当日截止、七天内截止、补录、已过期或日期待核，并提示单学位直申限制。",
-    "港大法学院的研究型硕士和博士卡片说明获录取后可填报意向导师。"
+    "港城大生物医学科学系 Faculty 页的 30 张人员卡完整列入目录，荣休、教学、兼任、访问、研究、技术、行政与学生分类保持分开。",
+    "逐页读取 5 份生物医学科学系个人档案；Jian LU 复用已有跨院系实体，指导资格和当期名额保持未知。",
+    "手机端四个主导航固定等宽显示，筛选区的结果入口保持可见，结果切换栏在长列表中保持可达；桌面筛选栏在常见宽屏下可粘附并独立滚动。"
   ],
   "catalogue_snapshot": "sha256:1d7043ff6afca20659e8209348d36d0c2195df7ff2054582dee2b613ef7185e9",
   "sse_remaining_profiles_20261111": {

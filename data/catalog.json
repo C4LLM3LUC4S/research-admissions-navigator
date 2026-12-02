@@ -41603,17 +41603,19 @@
         "cityu-ds-staff-cards-20261026",
         "cityu-ds-card-2fa7b7a4caa531",
         "cityu-bme-profile-jian-lu-20261202",
-        "cityu-bme-academic-20261202"
+        "cityu-bme-academic-20261202",
+        "cityu-bms-faculty-20261202"
       ],
       "topics": [
         "材料与能源",
         "土木与机械工程"
       ],
       "directoryRole": "Chair Professor of Mechanical Engineering",
-      "identityNote": "这是院系公开目录中的原职位，研究方向和任职不等于当前有指导名额。 生物医学工程学系名单有列名；机械工程学系官方个人页链接到同一 CityUHK Scholars 档案，保留现有编号。",
+      "identityNote": "这是院系公开目录中的原职位，研究方向和任职不等于当前有指导名额。 生物医学工程学系名单有列名；机械工程学系官方个人页链接到同一 CityUHK Scholars 档案，保留现有编号。 生物医学科学系 Faculty 名录同时列名，名录注明主属机械工程学系。",
       "directorySourceIds": [
         "cityu-ds-staff-cards-20261026",
-        "cityu-bme-academic-20261202"
+        "cityu-bme-academic-20261202",
+        "cityu-bms-faculty-20261202"
       ],
       "academicUnitIds": [
         "cityu-3",
@@ -102203,6 +102205,250 @@
         "text": "当前指导资格及当期名额待核。",
         "sourceIds": [
           "cityu-bme-profile-qinrong-zhang-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bms-yu-huang",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "HUANG, Yu（黃聿）",
+      "department": "生物医学科学系",
+      "profileUrl": "https://www.cityu.edu.hk/bms/profile/yuhuang.htm",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/bms/profile/yuhuang.htm",
+      "directoryRole": "Head; Chair Professor",
+      "summary": "研究血管与代谢生物学、动脉粥样硬化、力学生物学及运动健康。",
+      "researchKeywords": [
+        "Vascular and Metabolic Biology",
+        "Atherosclerosis",
+        "Mechanobiology",
+        "Exercise and Health Benefits",
+        "血管与代谢生物学",
+        "动脉粥样硬化",
+        "力学生物学",
+        "运动健康"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cityu-bms-profile-yu-huang-20261202",
+        "cityu-bms-faculty-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bms-faculty-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bms-profile-yu-huang-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bms-profile-yu-huang-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bms-xi-yao",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "YAO, Xi（姚希）",
+      "department": "生物医学科学系",
+      "profileUrl": "https://www.cityu.edu.hk/bms/profile/xiyao.htm",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/bms/profile/xiyao.htm",
+      "directoryRole": "Associate Head; Professor",
+      "summary": "研究仿生材料、生物功能高分子、生物电子及生物纳米技术。",
+      "researchKeywords": [
+        "Bioinspired material",
+        "Biofunctional polymer",
+        "Bioelectronics",
+        "Bionanotechnology",
+        "仿生材料",
+        "生物功能高分子",
+        "生物电子",
+        "生物纳米技术"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cityu-bms-profile-xi-yao-20261202",
+        "cityu-bms-faculty-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bms-faculty-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bms-profile-xi-yao-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bms-profile-xi-yao-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bms-mengsu-yang",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "YANG, Mengsu (Michael)（楊夢甦）",
+      "department": "生物医学科学系",
+      "profileUrl": "https://www.cityu.edu.hk/bms/profile/michaelyang.htm",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/bms/profile/michaelyang.htm",
+      "directoryRole": "Chair Professor",
+      "summary": "研究癌症生物学、微流控技术和纳米医学。",
+      "researchKeywords": [
+        "Cancer Biology",
+        "Microfluidic Technology",
+        "Nanomedicine",
+        "癌症生物学",
+        "微流控技术",
+        "纳米医学"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cityu-bms-profile-mengsu-yang-20261202",
+        "cityu-bms-faculty-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bms-faculty-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bms-profile-mengsu-yang-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bms-profile-mengsu-yang-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bms-xin-deng",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "DENG, Xin（鄧新）",
+      "department": "生物医学科学系",
+      "profileUrl": "https://www.cityu.edu.hk/bms/profile/xindeng.htm",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/bms/profile/xindeng.htm",
+      "directoryRole": "Professor",
+      "summary": "研究致病菌毒力调控、抗生素耐药、宿主与病原体相互作用及 RNA 表观遗传。",
+      "researchKeywords": [
+        "Bacterial virulence",
+        "Antibiotic resistance",
+        "Host-pathogen interactions",
+        "RNA epigenetics",
+        "细菌毒力",
+        "抗生素耐药",
+        "宿主病原体相互作用",
+        "RNA 表观遗传"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cityu-bms-profile-xin-deng-20261202",
+        "cityu-bms-faculty-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bms-faculty-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bms-profile-xin-deng-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bms-profile-xin-deng-20261202"
+        ]
+      }
+    },
+    {
+      "id": "cityu-bms-mingliang-he",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-1"
+      ],
+      "name": "HE, Mingliang（何明亮）",
+      "department": "生物医学科学系",
+      "profileUrl": "https://www.cityu.edu.hk/bms/profile/minglianghe.htm",
+      "reviewedProfileUrl": "https://www.cityu.edu.hk/bms/profile/minglianghe.htm",
+      "directoryRole": "Professor",
+      "summary": "研究分子病毒学、宿主与病毒相互作用、先天免疫、信号转导及靶向药物开发。",
+      "researchKeywords": [
+        "Molecular Virology",
+        "Host-Virus Interaction",
+        "Innate Immunity",
+        "Signal Transduction",
+        "Target-specific Drug Development",
+        "分子病毒学",
+        "宿主病毒相互作用",
+        "先天免疫",
+        "信号转导",
+        "靶向药物开发"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cityu-bms-profile-mingliang-he-20261202",
+        "cityu-bms-faculty-20261202"
+      ],
+      "directorySourceIds": [
+        "cityu-bms-faculty-20261202"
+      ],
+      "keywordSourceIds": [
+        "cityu-bms-profile-mingliang-he-20261202"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [
+        {
+          "kind": "teacher_statement",
+          "label": "个人页申请说明",
+          "text": "个人页列有申请说明，实际资格、项目路径和当期名额须向院系确认。",
+          "sourceIds": [
+            "cityu-bms-profile-mingliang-he-20261202"
+          ]
+        }
+      ],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-bms-profile-mingliang-he-20261202"
         ]
       }
     },
@@ -258877,6 +259123,225 @@
       ]
     },
     {
+      "id": "cityu-bms-faculty-20261202",
+      "url": "https://www.cityu.edu.hk/bms/people/faculty.htm",
+      "title": "CityUHK 生物医学科学系 · Faculty",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_directory_body_read",
+      "scope": "官网 Faculty 页的 Portraits 与 Alphabetical List 为同一批人员的两种视图，按 30 张人员卡去重。",
+      "claims": [
+        "官网列出 30 名 Faculty，并给出 30 个个人入口。"
+      ],
+      "knownIssues": [
+        "名录列名不等于已确认研究生指导资格或当期名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/bms/profile/yuhuang.htm",
+        "https://www.cityu.edu.hk/bms/profile/xiyao.htm",
+        "https://www.cityu.edu.hk/neuro/profile/jufanghe.htm",
+        "https://www.cityu.edu.hk/neuro/profile/yingli.htm",
+        "https://www.cityu.edu.hk/mne/people/academic-staff/mne-faculty/prof-lu-jian",
+        "https://www.cityu.edu.hk/bms/profile/michaelyang.htm",
+        "https://www.cityu.edu.hk/bms/profile/xindeng.htm",
+        "https://www.cityu.edu.hk/bms/profile/minglianghe.htm",
+        "https://www.cityu.edu.hk/bms/profile/terrencelau.htm",
+        "https://www.cityu.edu.hk/bms/profile/gigilo.htm",
+        "https://www.cityu.edu.hk/bms/profile/huiyongyin.htm",
+        "https://www.cityu.edu.hk/bms/profile/zonglizheng.htm",
+        "https://www.cityu.edu.hk/bms/profile/kiwonban.htm",
+        "https://www.cityu.edu.hk/bms/profile/katiechan.htm",
+        "https://www.cityu.edu.hk/bms/profile/mingchan.htm",
+        "https://www.cityu.edu.hk/bms/profile/kwanchow.htm",
+        "https://www.cityu.edu.hk/bms/profile/rebeccachin.htm",
+        "https://www.cityu.edu.hk/bms/profile/jinyoungkim.htm",
+        "https://www.cityu.edu.hk/bms/profile/xiangqianlao.htm",
+        "https://www.cityu.edu.hk/bms/profile/kingstonmak.htm",
+        "https://www.cityu.edu.hk/bms/profile/wenjunxiong.htm",
+        "https://www.cityu.edu.hk/bms/profile/jianyan.htm",
+        "https://www.cityu.edu.hk/bms/profile/seanyuan.htm",
+        "https://www.cityu.edu.hk/bms/profile/liangzhang.htm",
+        "https://www.cityu.edu.hk/bms/profile/lingxichen.htm",
+        "https://www.cityu.edu.hk/bms/profile/xichen.htm",
+        "https://www.cityu.edu.hk/bms/profile/peterlidsky.htm",
+        "https://www.cityu.edu.hk/bms/profile/liwang.htm",
+        "https://www.cityu.edu.hk/bms/profile/jingjingwu.htm",
+        "https://www.cityu.edu.hk/bms/profile/jilinzhang.htm"
+      ]
+    },
+    {
+      "id": "cityu-bms-emeritus-20261202",
+      "url": "https://www.cityu.edu.hk/bms/people/emeritus.htm",
+      "title": "CityUHK 生物医学科学系 · Emeritus Professor",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_directory_body_read",
+      "scope": "荣休教授单独分类，正文列 1 人。",
+      "claims": [
+        "官网荣休教授页列出 CHENG, Shuk Han。"
+      ],
+      "knownIssues": [
+        "荣休身份与当期指导资格、名额须分别确认。"
+      ]
+    },
+    {
+      "id": "cityu-bms-teaching-20261202",
+      "url": "https://www.cityu.edu.hk/bms/people/teach.htm",
+      "title": "CityUHK 生物医学科学系 · Teaching Staff",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_directory_body_read",
+      "scope": "教学岗位单独分类，正文列 4 人且未给独立个人入口。",
+      "claims": [
+        "教学人员未混入 Faculty 名录。"
+      ],
+      "knownIssues": [
+        "教学岗位不用于推断研究生指导资格。"
+      ]
+    },
+    {
+      "id": "cityu-bms-adjunct-20261202",
+      "url": "https://www.cityu.edu.hk/bms/people/visit.htm",
+      "title": "CityUHK 生物医学科学系 · Adjunct Professors and Visiting Staff",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_directory_body_read",
+      "scope": "兼任教授与访问人员单独分类，正文列 12 名兼任教授和 1 名访问人员。",
+      "claims": [
+        "兼任与访问人员未混入 Faculty 名录。"
+      ],
+      "knownIssues": [
+        "该页未给独立个人入口，指导资格与名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bms-research-team-20261202",
+      "url": "https://www.cityu.edu.hk/bms/people/research.htm",
+      "title": "CityUHK 生物医学科学系 · Research Team",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_directory_body_read",
+      "scope": "研究团队为官网另列岗位分类，本批未纳入 Faculty 名单。",
+      "claims": [
+        "研究团队与 Faculty 分类分开。"
+      ],
+      "knownIssues": [
+        "须按岗位逐项核对，不据此推断教师身份。"
+      ]
+    },
+    {
+      "id": "cityu-bms-technical-team-20261202",
+      "url": "https://www.cityu.edu.hk/bms/people/tech.htm",
+      "title": "CityUHK 生物医学科学系 · Technical Team",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_directory_body_read",
+      "scope": "技术团队为官网另列岗位分类，本批未纳入 Faculty 名单。",
+      "claims": [
+        "技术团队与 Faculty 分类分开。"
+      ],
+      "knownIssues": [
+        "不据此推断教师身份。"
+      ]
+    },
+    {
+      "id": "cityu-bms-administrative-team-20261202",
+      "url": "https://www.cityu.edu.hk/bms/people/admin.htm",
+      "title": "CityUHK 生物医学科学系 · Administrative Team",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_directory_body_read",
+      "scope": "行政团队为官网另列岗位分类，本批未纳入 Faculty 名单。",
+      "claims": [
+        "行政团队与 Faculty 分类分开。"
+      ],
+      "knownIssues": [
+        "不据此推断教师身份。"
+      ]
+    },
+    {
+      "id": "cityu-bms-research-students-20261202",
+      "url": "https://www.cityu.edu.hk/bms/people/student.htm",
+      "title": "CityUHK 生物医学科学系 · Research Students",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_directory_body_read",
+      "scope": "研究学生为官网另列分类，本批未纳入人员检索。",
+      "claims": [
+        "研究学生与 Faculty 分类分开。"
+      ],
+      "knownIssues": [
+        "不收录学生个人信息。"
+      ]
+    },
+    {
+      "id": "cityu-bms-profile-yu-huang-20261202",
+      "url": "https://www.cityu.edu.hk/bms/profile/yuhuang.htm",
+      "listedUrl": "https://www.cityu.edu.hk/bms/profile/yuhuang.htm",
+      "title": "CityUHK · HUANG, Yu（黃聿）官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学科学系 Faculty 名录进入并读取正文。",
+      "claims": [
+        "研究方向包括血管与代谢生物学、动脉粥样硬化、力学生物学及运动健康。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bms-profile-xi-yao-20261202",
+      "url": "https://www.cityu.edu.hk/bms/profile/xiyao.htm",
+      "listedUrl": "https://www.cityu.edu.hk/bms/profile/xiyao.htm",
+      "title": "CityUHK · YAO, Xi（姚希）官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学科学系 Faculty 名录进入并读取正文。",
+      "claims": [
+        "研究方向包括仿生材料、生物功能高分子、生物电子及生物纳米技术。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bms-profile-mengsu-yang-20261202",
+      "url": "https://www.cityu.edu.hk/bms/profile/michaelyang.htm",
+      "listedUrl": "https://www.cityu.edu.hk/bms/profile/michaelyang.htm",
+      "title": "CityUHK · YANG, Mengsu（楊夢甦）官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学科学系 Faculty 名录进入并读取正文。",
+      "claims": [
+        "研究方向包括癌症生物学、微流控技术和纳米医学。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bms-profile-xin-deng-20261202",
+      "url": "https://www.cityu.edu.hk/bms/profile/xindeng.htm",
+      "listedUrl": "https://www.cityu.edu.hk/bms/profile/xindeng.htm",
+      "title": "CityUHK · DENG, Xin（鄧新）官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学科学系 Faculty 名录进入并读取正文。",
+      "claims": [
+        "研究方向包括致病菌毒力调控、抗生素耐药、宿主与病原体相互作用及 RNA 表观遗传。"
+      ],
+      "knownIssues": [
+        "当前指导资格及当期名额待核。"
+      ]
+    },
+    {
+      "id": "cityu-bms-profile-mingliang-he-20261202",
+      "url": "https://www.cityu.edu.hk/bms/profile/minglianghe.htm",
+      "listedUrl": "https://www.cityu.edu.hk/bms/profile/minglianghe.htm",
+      "title": "CityUHK · HE, Mingliang（何明亮）官方档案",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_profile_body_read",
+      "scope": "由生物医学科学系 Faculty 名录进入并读取正文。",
+      "claims": [
+        "研究方向包括分子病毒学、宿主与病毒相互作用、先天免疫、信号转导及靶向药物开发。"
+      ],
+      "knownIssues": [
+        "个人页列有申请说明，实际资格、项目路径和当期名额仍须向院系确认。"
+      ]
+    },
+    {
       "id": "cuhksz-sse-autumn-notice-20261106",
       "url": "https://sse-mphil-phd.cuhk.edu.cn/en/article/304",
       "title": "港中深理工学院研究型硕博春秋招生总通知",
@@ -319607,6 +320072,259 @@
       }
     },
     {
+      "id": "cityu-bms-faculty",
+      "universityId": "cityu",
+      "unit": "生物医学科学系 · Faculty",
+      "url": "https://www.cityu.edu.hk/bms/people/faculty.htm",
+      "sourceIds": [
+        "cityu-bms-faculty-20261202"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "Faculty 页 30 张卡已完整列入目录；本批逐页读取 5 份个人档案，Jian LU 与已有跨院系实体核为同一人。荣休、教学、兼任、访问、研究、技术、行政和学生分类保持分开。",
+      "profileLinksObserved": 30,
+      "census": {
+        "observedTotal": 30,
+        "profilesRead": 6,
+        "profilesFailed": 24,
+        "entries": [
+          {
+            "name": "HUANG, Yu（黃聿）",
+            "directoryPosition": "Head; Chair Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/yuhuang.htm",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bms-profile-yu-huang-20261202",
+            "facultyId": "cityu-bms-yu-huang"
+          },
+          {
+            "name": "YAO, Xi（姚希）",
+            "directoryPosition": "Associate Head; Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/xiyao.htm",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bms-profile-xi-yao-20261202",
+            "facultyId": "cityu-bms-xi-yao"
+          },
+          {
+            "name": "HE, Jufang（賀菊方）",
+            "directoryPosition": "Chair Professor; home department NS",
+            "profileUrl": "https://www.cityu.edu.hk/neuro/profile/jufanghe.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "LI, Ying（李嬰）",
+            "directoryPosition": "Chair Professor; home department NS",
+            "profileUrl": "https://www.cityu.edu.hk/neuro/profile/yingli.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "LU, Jian（呂堅）",
+            "directoryPosition": "Chair Professor; home department MNE",
+            "profileUrl": "https://www.cityu.edu.hk/mne/people/academic-staff/mne-faculty/prof-lu-jian",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bms-faculty-20261202",
+            "facultyId": "cityu-ds-2fa7b7a4caa531"
+          },
+          {
+            "name": "YANG, Mengsu (Michael)（楊夢甦）",
+            "directoryPosition": "Chair Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/michaelyang.htm",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bms-profile-mengsu-yang-20261202",
+            "facultyId": "cityu-bms-mengsu-yang"
+          },
+          {
+            "name": "DENG, Xin（鄧新）",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/xindeng.htm",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bms-profile-xin-deng-20261202",
+            "facultyId": "cityu-bms-xin-deng"
+          },
+          {
+            "name": "HE, Mingliang（何明亮）",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/minglianghe.htm",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bms-profile-mingliang-he-20261202",
+            "facultyId": "cityu-bms-mingliang-he"
+          },
+          {
+            "name": "LAU, C. K. Terrence（劉智剛）",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/terrencelau.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "LO, P. C. Gigi（盧沛芝）",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/gigilo.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "YIN, Huiyong（尹慧勇）",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/huiyongyin.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "ZHENG, Zongli（鄭宗立）",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/zonglizheng.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "BAN, Kiwon（潘基沅）",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/kiwonban.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "CHAN, K. H. Katie（陳紀行）",
+            "directoryPosition": "Associate Professor (BMS & EE)",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/katiechan.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "CHAN, Kui Ming（陳居明）",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/mingchan.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "CHOW, Kwan Ting（周筠庭）",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/kwanchow.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "CHIN, Y. M. Rebecca（錢玥明）",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/rebeccachin.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "KIM, Jin Young（金眞英）",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/jinyoungkim.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "LAO, Xiangqian（勞向前）",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/xiangqianlao.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "MAK, K. L. Kingston（麥經綸）",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/kingstonmak.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "XIONG, Wenjun（熊文君）",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/wenjunxiong.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "YAN, Jian（嚴健）",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/jianyan.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "YUAN, H. Y. Sean（阮相宇）",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/seanyuan.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "ZHANG, Liang（張亮）",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/liangzhang.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "CHEN, Lingxi（陳凌曦）",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/lingxichen.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "CHEN, Xi（陳曦）",
+            "directoryPosition": "Assistant Professor (BMS & NS)",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/xichen.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "LIDSKY, Peter V.",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/peterlidsky.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "WANG, Li（王力）",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/liwang.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "WU, Jingjing（吳晶晶）",
+            "directoryPosition": "Presidential Assistant Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/jingjingwu.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "ZHANG, Jilin（張繼林）",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/jilinzhang.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          }
+        ],
+        "pendingReasonCounts": {
+          "not_read": 24
+        }
+      },
+      "reviewSourceIds": [
+        "cityu-bms-emeritus-20261202",
+        "cityu-bms-teaching-20261202",
+        "cityu-bms-adjunct-20261202",
+        "cityu-bms-research-team-20261202",
+        "cityu-bms-technical-team-20261202",
+        "cityu-bms-administrative-team-20261202",
+        "cityu-bms-research-students-20261202"
+      ]
+    },
+    {
       "id": "polyu-me-academic-census",
       "universityId": "polyu",
       "unit": "机械工程系 · 学术与教学人员",
@@ -373203,6 +373921,102 @@
               "enumerationComplete": false,
               "teacherProfilesTotal": null,
               "profileLeads": []
+            },
+            {
+              "label": "生物医学科学系 · Faculty",
+              "url": "https://www.cityu.edu.hk/bms/people/faculty.htm",
+              "entryBodyStatus": "body_read",
+              "sourceIds": [
+                "cityu-bms-faculty-20261202"
+              ],
+              "scopeNote": "30 张 Faculty 卡已完整列入；5 份个人档案已逐页读取，1 名跨院系人员复用已有实体。",
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
+            },
+            {
+              "label": "生物医学科学系 · 荣休教授",
+              "url": "https://www.cityu.edu.hk/bms/people/emeritus.htm",
+              "entryBodyStatus": "body_read",
+              "sourceIds": [
+                "cityu-bms-emeritus-20261202"
+              ],
+              "scopeNote": "荣休教授保持单独分类。",
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
+            },
+            {
+              "label": "生物医学科学系 · 教学人员",
+              "url": "https://www.cityu.edu.hk/bms/people/teach.htm",
+              "entryBodyStatus": "body_read",
+              "sourceIds": [
+                "cityu-bms-teaching-20261202"
+              ],
+              "scopeNote": "教学岗位不混入 Faculty。",
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
+            },
+            {
+              "label": "生物医学科学系 · 兼任与访问人员",
+              "url": "https://www.cityu.edu.hk/bms/people/visit.htm",
+              "entryBodyStatus": "body_read",
+              "sourceIds": [
+                "cityu-bms-adjunct-20261202"
+              ],
+              "scopeNote": "12 名兼任教授与 1 名访问人员保持单独分类。",
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
+            },
+            {
+              "label": "生物医学科学系 · 研究团队",
+              "url": "https://www.cityu.edu.hk/bms/people/research.htm",
+              "entryBodyStatus": "body_read",
+              "sourceIds": [
+                "cityu-bms-research-team-20261202"
+              ],
+              "scopeNote": "研究团队岗位待逐项核对，未混入 Faculty。",
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
+            },
+            {
+              "label": "生物医学科学系 · 技术团队",
+              "url": "https://www.cityu.edu.hk/bms/people/tech.htm",
+              "entryBodyStatus": "body_read",
+              "sourceIds": [
+                "cityu-bms-technical-team-20261202"
+              ],
+              "scopeNote": "技术岗位不混入 Faculty。",
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
+            },
+            {
+              "label": "生物医学科学系 · 行政团队",
+              "url": "https://www.cityu.edu.hk/bms/people/admin.htm",
+              "entryBodyStatus": "body_read",
+              "sourceIds": [
+                "cityu-bms-administrative-team-20261202"
+              ],
+              "scopeNote": "行政岗位不混入 Faculty。",
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
+            },
+            {
+              "label": "生物医学科学系 · 研究学生",
+              "url": "https://www.cityu.edu.hk/bms/people/student.htm",
+              "entryBodyStatus": "body_read",
+              "sourceIds": [
+                "cityu-bms-research-students-20261202"
+              ],
+              "scopeNote": "不收录学生个人信息。",
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
             }
           ],
           "accessNote": "学院名称和下属学系已在官方研究学位页面核到；独立学院/学系入口、完整教师名单和分页继续核查。"
@@ -389498,5 +390312,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:9906387d3b7c2604700b3eae5b05b629a61a88f792ee81bab3a40f993f94d2d8"
+  "snapshotId": "sha256:68ac2aad293420cda79f080f5932605f7eadce6a1f5926f022cc694c609d63a1"
 }
