@@ -103044,17 +103044,19 @@
       ],
       "sourceIds": [
         "cityu-bms-profile-jufang-he-20261202",
-        "cityu-bms-faculty-20261202"
+        "cityu-bms-faculty-20261202",
+        "cityu-neuro-faculty-20261202"
       ],
       "directorySourceIds": [
-        "cityu-bms-faculty-20261202"
+        "cityu-bms-faculty-20261202",
+        "cityu-neuro-faculty-20261202"
       ],
       "keywordSourceIds": [
         "cityu-bms-profile-jufang-he-20261202"
       ],
       "extraLinks": [],
       "applicationNotes": [],
-      "identityNote": "BMS Faculty 名录列名，个人页和主要任职由神经科学系维护。",
+      "identityNote": "BMS Faculty 名录列名，个人页和主要任职由神经科学系维护。 神经科学系 Academic Faculty 名录列名并注明主属神经科学系；名录旧入口与已核现行个人页对应。",
       "availability": {
         "state": "unknown",
         "cycle": null,
@@ -103095,17 +103097,19 @@
       ],
       "sourceIds": [
         "cityu-bms-profile-ying-li-20261202",
-        "cityu-bms-faculty-20261202"
+        "cityu-bms-faculty-20261202",
+        "cityu-neuro-faculty-20261202"
       ],
       "directorySourceIds": [
-        "cityu-bms-faculty-20261202"
+        "cityu-bms-faculty-20261202",
+        "cityu-neuro-faculty-20261202"
       ],
       "keywordSourceIds": [
         "cityu-bms-profile-ying-li-20261202"
       ],
       "extraLinks": [],
       "applicationNotes": [],
-      "identityNote": "官方个人页列神经科学系与生物医学科学系讲座教授。",
+      "identityNote": "官方个人页列神经科学系与生物医学科学系讲座教授。 神经科学系 Academic Faculty 名录列名并注明主属神经科学系。",
       "availability": {
         "state": "unknown",
         "cycle": null,
@@ -103415,17 +103419,19 @@
       ],
       "sourceIds": [
         "cityu-bms-profile-xi-chen-20261202",
-        "cityu-bms-faculty-20261202"
+        "cityu-bms-faculty-20261202",
+        "cityu-neuro-faculty-20261202"
       ],
       "directorySourceIds": [
-        "cityu-bms-faculty-20261202"
+        "cityu-bms-faculty-20261202",
+        "cityu-neuro-faculty-20261202"
       ],
       "keywordSourceIds": [
         "cityu-bms-profile-xi-chen-20261202"
       ],
       "extraLinks": [],
       "applicationNotes": [],
-      "identityNote": "官方个人页列生物医学科学系与神经科学系助理教授。",
+      "identityNote": "官方个人页列生物医学科学系与神经科学系助理教授。 神经科学系 Academic Faculty 名录列名并注明主属生物医学科学系。",
       "availability": {
         "state": "unknown",
         "cycle": null,
@@ -260876,6 +260882,41 @@
       ]
     },
     {
+      "id": "cityu-neuro-faculty-20261202",
+      "url": "https://www.cityu.edu.hk/neuro/people/faculty.htm",
+      "title": "CityUHK 神经科学系 · Faculty",
+      "checkedAt": "2026-12-02",
+      "evidenceLevel": "official_directory_body_read",
+      "scope": "Portraits 与 Alphabetical List 为同页两种视图，按 16 名 Academic Faculty 和 1 名 Distinguished Visiting Professor 去重；访问教授单列。",
+      "claims": [
+        "官网 Academic Faculty 区列 16 名学术人员并给出 16 个个人入口。",
+        "Visiting Professor(s) 区另列 1 名 Distinguished Visiting Professor。"
+      ],
+      "knownIssues": [
+        "Adjunct Professor(s) 区显示 yyy zzz、xxx.htm 及省略号联系方式，属于模板占位符，不作为真实人员。",
+        "名录列名不证明研究生指导资格、当期名额或招生承诺。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/neuro/jufanghe.htm",
+        "https://www.cityu.edu.hk/neuro/profile/sungchilyang.htm",
+        "https://www.cityu.edu.hk/neuro/profile/yingli.htm",
+        "https://www.cityu.edu.hk/neuro/profile/winghoyung.htm",
+        "https://www.cityu.edu.hk/neuro/profile/eddiema.htm",
+        "https://www.cityu.edu.hk/neuro/profile/zhitaohu.htm",
+        "https://www.cityu.edu.hk/neuro/profile/christyhung.htm",
+        "https://www.cityu.edu.hk/neuro/profile/kwokonlai.htm",
+        "https://www.cityu.edu.hk/neuro/profile/geoffreylau.htm",
+        "https://www.cityu.edu.hk/neuro/profile/youngjinlee.htm",
+        "https://www.cityu.edu.hk/bms/profile/xichen.htm",
+        "https://www.cityu.edu.hk/neuro/profile/alanfung.htm",
+        "https://www.cityu.edu.hk/neuro/profile/jessicaliu.htm",
+        "https://www.cityu.edu.hk/neuro/profile/qiangliu.htm",
+        "https://www.cityu.edu.hk/neuro/profile/qihonglu.htm",
+        "https://www.cityu.edu.hk/neuro/profile/xiaoweizhu.htm",
+        "https://www.cityu.edu.hk/neuro/profile/heesupshin.htm"
+      ]
+    },
+    {
       "id": "cuhksz-sse-autumn-notice-20261106",
       "url": "https://sse-mphil-phd.cuhk.edu.cn/en/article/304",
       "title": "港中深理工学院研究型硕博春秋招生总通知",
@@ -321905,6 +321946,176 @@
       ]
     },
     {
+      "id": "cityu-neuro-faculty",
+      "universityId": "cityu",
+      "unit": "神经科学系 · Academic Faculty",
+      "url": "https://www.cityu.edu.hk/neuro/people/faculty.htm",
+      "sourceIds": [
+        "cityu-neuro-faculty-20261202"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "同页 16 名 Academic Faculty 已完整列入；3 份跨 BMS/NS 的个人正文复用已核证据，其余 13 份待逐页核读。访问教授单列，模板占位符不计为人员。",
+      "profileLinksObserved": 16,
+      "census": {
+        "observedTotal": 16,
+        "profilesRead": 3,
+        "profilesFailed": 13,
+        "pendingReasonCounts": {
+          "not_read": 13
+        },
+        "entries": [
+          {
+            "name": "HE, Jufang（賀菊方）",
+            "directoryPosition": "Head; Chair Professor of Neuroscience (NS & BMS); home department NS",
+            "profileUrl": "https://www.cityu.edu.hk/neuro/jufanghe.htm",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "reviewedProfileUrl": "https://www.cityu.edu.hk/neuro/profile/jufanghe.htm",
+            "linkedSourceId": "cityu-bms-profile-jufang-he-20261202",
+            "facultyId": "cityu-bms-jufang-he"
+          },
+          {
+            "name": "YANG, Sungchil（楊聖七）",
+            "directoryPosition": "Associate Head; Associate Professor",
+            "profileUrl": "https://www.cityu.edu.hk/neuro/profile/sungchilyang.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "LI, Ying（李嬰）",
+            "directoryPosition": "Chair Professor (NS & BMS); home department NS",
+            "profileUrl": "https://www.cityu.edu.hk/neuro/profile/yingli.htm",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bms-profile-ying-li-20261202",
+            "facultyId": "cityu-bms-ying-li"
+          },
+          {
+            "name": "YUNG, Wing Ho（容永豪）",
+            "directoryPosition": "Chair Professor of Cognitive Neuroscience; Chair Professor",
+            "profileUrl": "https://www.cityu.edu.hk/neuro/profile/winghoyung.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "MA, C. H. Eddie（馬智謙）",
+            "directoryPosition": "Professor; Director (LARU)",
+            "profileUrl": "https://www.cityu.edu.hk/neuro/profile/eddiema.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "HU, Zhitao（胡志濤）",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.cityu.edu.hk/neuro/profile/zhitaohu.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "HUNG, Christy O. Y.（洪藹楹）",
+            "directoryPosition": "Herbalgy Presidential Associate Professor",
+            "profileUrl": "https://www.cityu.edu.hk/neuro/profile/christyhung.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "LAI, Kwok On（黎國安）",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.cityu.edu.hk/neuro/profile/kwokonlai.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "LAU, Geoffrey C. Y.（劉俊宇）",
+            "directoryPosition": "Associate Professor; Associate Dean (Postgraduate Education), CBM",
+            "profileUrl": "https://www.cityu.edu.hk/neuro/profile/geoffreylau.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "LEE, Youngjin（李永鎮）",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.cityu.edu.hk/neuro/profile/youngjinlee.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "CHEN, Xi（陳㬢）",
+            "directoryPosition": "Assistant Professor (BMS & NS); home department BMS",
+            "profileUrl": "https://www.cityu.edu.hk/bms/profile/xichen.htm",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-bms-profile-xi-chen-20261202",
+            "facultyId": "cityu-bms-xi-chen"
+          },
+          {
+            "name": "FUNG, Alan C. C.（馮志聰）",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.cityu.edu.hk/neuro/profile/alanfung.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "LIU, Jessica A.（劉艾佳）",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.cityu.edu.hk/neuro/profile/jessicaliu.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "LIU, Qiang（劉强）",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.cityu.edu.hk/neuro/profile/qiangliu.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "LU, Qihong（呂其鴻）",
+            "directoryPosition": "Presidential Assistant Professor",
+            "profileUrl": "https://www.cityu.edu.hk/neuro/profile/qihonglu.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "ZHU, Xiaowei（朱曉維）",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.cityu.edu.hk/neuro/profile/xiaoweizhu.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cityu-neuro-visiting",
+      "universityId": "cityu",
+      "unit": "神经科学系 · Visiting Professor(s)",
+      "url": "https://www.cityu.edu.hk/neuro/people/faculty.htm",
+      "sourceIds": [
+        "cityu-neuro-faculty-20261202"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "访问教授与 Academic Faculty 分开；本页列 1 名 Distinguished Visiting Professor，个人正文待核。",
+      "profileLinksObserved": 1,
+      "census": {
+        "observedTotal": 1,
+        "profilesRead": 0,
+        "profilesFailed": 1,
+        "pendingReasonCounts": {
+          "not_read": 1
+        },
+        "entries": [
+          {
+            "name": "SHIN, Hee-Sup",
+            "directoryPosition": "Distinguished Visiting Professor",
+            "profileUrl": "https://www.cityu.edu.hk/neuro/profile/heesupshin.htm",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          }
+        ]
+      }
+    },
+    {
       "id": "polyu-me-academic-census",
       "universityId": "polyu",
       "unit": "机械工程系 · 学术与教学人员",
@@ -375597,6 +375808,42 @@
               "enumerationComplete": false,
               "teacherProfilesTotal": null,
               "profileLeads": []
+            },
+            {
+              "label": "神经科学系 · Academic Faculty",
+              "url": "https://www.cityu.edu.hk/neuro/people/faculty.htm",
+              "entryBodyStatus": "body_read",
+              "sourceIds": [
+                "cityu-neuro-faculty-20261202"
+              ],
+              "scopeNote": "16 名 Academic Faculty 已完整列入；3 份个人正文复用已核证据，13 份待逐页核读。",
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
+            },
+            {
+              "label": "神经科学系 · Visiting Professor(s)",
+              "url": "https://www.cityu.edu.hk/neuro/people/faculty.htm",
+              "entryBodyStatus": "body_read",
+              "sourceIds": [
+                "cityu-neuro-faculty-20261202"
+              ],
+              "scopeNote": "1 名 Distinguished Visiting Professor 单列，不混入 Academic Faculty。",
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
+            },
+            {
+              "label": "神经科学系 · Adjunct Professor(s)",
+              "url": "https://www.cityu.edu.hk/neuro/people/faculty.htm",
+              "entryBodyStatus": "body_read",
+              "sourceIds": [
+                "cityu-neuro-faculty-20261202"
+              ],
+              "scopeNote": "页面仅显示 yyy zzz、xxx.htm 及省略号联系方式的模板占位符；不作为真实人员。",
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
             }
           ],
           "accessNote": "学院名称和下属学系已在官方研究学位页面核到；独立学院/学系入口、完整教师名单和分页继续核查。"
@@ -391892,5 +392139,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:0fe5963e6b47d07db3aedcef74cb70b99b2438c8416fe7bbe88143a41b7dcb7a"
+  "snapshotId": "sha256:5676088faae72a8e34ffb836d6230909fd4b62602649fcf4029bf65e497e8e0e"
 }
