@@ -5492,7 +5492,7 @@ def browser_catalog_script(catalog):
 
     count_strings(catalog)
     strings = [value for value, count in counts.items()
-               if count > 1 and len(value.encode("utf-8")) > 24]
+               if count > 1 and len(value.encode("utf-8")) > 14]
     indices = {value: index for index, value in enumerate(strings)}
 
     def encode(value):
