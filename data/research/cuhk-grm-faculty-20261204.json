@@ -1,0 +1,2227 @@
+{
+  "collegeUnitId": "cuhk-8",
+  "sources": [
+    {
+      "id": "cuhk-grm-dir-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/people/academic-staff/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/people/academic-staff/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/people/academic-staff/",
+      "title": "港中文社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）· 官方教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "99dd7af716c270f66bbfc8cb49bcff845b09094fd54541660d280f74bef710cd",
+      "scope": "官网英文版教职名录全部 31 位教职个人页原始 HTTP 正文已逐页核读（已过滤研究生与行政条目）。",
+      "claims": [
+        "官网英文版教职名录共含 31 位教职人员。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.grm.cuhk.edu.hk/en/profile/dr-hou-ying-chun-nancy/",
+        "https://www.grm.cuhk.edu.hk/en/profile/prof-law-wai-pan-stephen/",
+        "https://www.grm.cuhk.edu.hk/en/profile/prof-thompson-benjamin-s/",
+        "https://www.grm.cuhk.edu.hk/en/profile/professor-sajjad-muhammad/",
+        "https://www.grm.cuhk.edu.hk/en/profile/prof-wu-zherong/",
+        "https://www.grm.cuhk.edu.hk/en/profile/prof-liu-yan/",
+        "https://www.grm.cuhk.edu.hk/en/profile/prof-henry-yeung-wai-chung/",
+        "https://www.grm.cuhk.edu.hk/en/profile/prof-harris-jack-l/",
+        "https://www.grm.cuhk.edu.hk/en/profile/prof-zheng-qiming/",
+        "https://www.grm.cuhk.edu.hk/en/profile/prof-li-jianfeng/",
+        "https://www.grm.cuhk.edu.hk/en/profile/prof-jin-ting-scarlett/",
+        "https://www.grm.cuhk.edu.hk/en/profile/dr-ng-kit-ying-angel/",
+        "https://www.grm.cuhk.edu.hk/en/profile/prof-nina-lam-siu-ngan/",
+        "https://www.grm.cuhk.edu.hk/en/profile/prof-liu-kam-biu/",
+        "https://www.grm.cuhk.edu.hk/en/profile/dr-sampson-wong/",
+        "https://www.grm.cuhk.edu.hk/en/profile/prof-ma-peifeng/",
+        "https://www.grm.cuhk.edu.hk/en/profile/prof-lu-xingcheng/",
+        "https://www.grm.cuhk.edu.hk/en/profile/prof-kan-zihan/",
+        "https://www.grm.cuhk.edu.hk/en/profile/yxu/",
+        "https://www.grm.cuhk.edu.hk/en/profile/jxu/",
+        "https://www.grm.cuhk.edu.hk/en/profile/fkkwong/",
+        "https://www.grm.cuhk.edu.hk/en/profile/jshen/",
+        "https://www.grm.cuhk.edu.hk/en/profile/vjli/",
+        "https://www.grm.cuhk.edu.hk/en/profile/jwylee/",
+        "https://www.grm.cuhk.edu.hk/en/profile/hflee/",
+        "https://www.grm.cuhk.edu.hk/en/profile/dyflai/",
+        "https://www.grm.cuhk.edu.hk/en/profile/mpkwan/",
+        "https://www.grm.cuhk.edu.hk/en/profile/syhe/",
+        "https://www.grm.cuhk.edu.hk/en/profile/cklchung/",
+        "https://www.grm.cuhk.edu.hk/en/profile/dychen/",
+        "https://www.grm.cuhk.edu.hk/en/profile/jcschan/"
+      ]
+    },
+    {
+      "id": "cuhk-grm-dr-hou-ying-chun-nancy-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/dr-hou-ying-chun-nancy/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/dr-hou-ying-chun-nancy/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/dr-hou-ying-chun-nancy/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · HOU Ying Chun, Nancy 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c9818be539751ce349828cb47914023f5f859298706ee94b833d99d8b8e91603",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Urban Politics and Governance Communities and Everyday Urbanism Planning Theory and Knowledge Emotions, Feelings and Sense of Places Services/ Posts"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-prof-law-wai-pan-stephen-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/prof-law-wai-pan-stephen/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-law-wai-pan-stephen/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-law-wai-pan-stephen/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · LAW Wai Pan, Stephen 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "80834f4e660f64601dc26add98c2d0a25414b91d412d68882d4f86bf4bc22a03",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Associate Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-prof-thompson-benjamin-s-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/prof-thompson-benjamin-s/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-thompson-benjamin-s/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-thompson-benjamin-s/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · Benjamin S. THOMPSON 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a185dd5cc51efa2a0072b501698d615b6bfc3b1a9a6e0b47b725463f1e909a17",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Associate Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-professor-sajjad-muhammad-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/professor-sajjad-muhammad/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/professor-sajjad-muhammad/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/professor-sajjad-muhammad/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · Muhammad SAJJAD 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b997a22d6f5f18c323eadfccd3b7c5091f5abd65e5241746cea5ccf99a6bf7d8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Research Assistant Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-prof-wu-zherong-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/prof-wu-zherong/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-wu-zherong/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-wu-zherong/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · WU Zherong 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1af24ede2ab413b05d5b70fff8af812b1b4ad1012447cc8772aa7e9a39dee9b7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Assistant Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-prof-liu-yan-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/prof-liu-yan/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-liu-yan/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-liu-yan/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · LIU Yan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9073e36119a2b508d0bf541234f9c89904ac5272d914336fc41d9581fb3d1554",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-prof-henry-yeung-wai-chung-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/prof-henry-yeung-wai-chung/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-henry-yeung-wai-chung/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-henry-yeung-wai-chung/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · Henry YEUNG Wai-Chung 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "45725959884421477b9d97f9fc7d8326be017a8447f907914ceb744cedf3372f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Henry Wai-chung Yeung received his BA (1 st Class) from the National University of Singapore in 1992 and PhD from the University of Manchester in 1995. He was Distinguished Professor (and Professor of Economic Geography "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-prof-harris-jack-l-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/prof-harris-jack-l/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-harris-jack-l/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-harris-jack-l/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · Jack L. HARRIS 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5c75d142acb537d27eb25ac75f4a10e6f18f72f95492023a623410b9e39e8dd5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Assistant Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-prof-zheng-qiming-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/prof-zheng-qiming/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-zheng-qiming/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-zheng-qiming/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · ZHENG Qiming 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f6557bfa0d4df3a127da3c5039c08d9f691513c02b4372bc4e83f9fb8ff269f7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Assistant Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-prof-li-jianfeng-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/prof-li-jianfeng/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-li-jianfeng/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-li-jianfeng/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · Li Jianfeng 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6f56ec441ece2a4de47d9376bcd7d7d4193a96fab79c4952cb5f43cb6666cbec",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Associate Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-prof-jin-ting-scarlett-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/prof-jin-ting-scarlett/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-jin-ting-scarlett/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-jin-ting-scarlett/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · JIN Ting, Scarlett 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7e04f783f21f259860f4b5fa7a4fb15c25fa5bbf765e301e438e639c15abc481",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Shared Mobility<"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-dr-ng-kit-ying-angel-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/dr-ng-kit-ying-angel/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/dr-ng-kit-ying-angel/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/dr-ng-kit-ying-angel/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · NG Kit-ying, Angel 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "133a86f529eb3c25e2c2d5c7bd21bb4c3702e529622c096cbf85feb5de111e2d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-prof-nina-lam-siu-ngan-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/prof-nina-lam-siu-ngan/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-nina-lam-siu-ngan/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-nina-lam-siu-ngan/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · Nina LAM Siu-Ngan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "37fc4a2b3f2caf0c0d60844f2052973d411a4024a6b1e71ee91456acbf52093a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-prof-liu-kam-biu-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/prof-liu-kam-biu/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-liu-kam-biu/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-liu-kam-biu/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · LIU Kam-biu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "504447b3fd50ad3bf0deb6722b6c87f2005e4bfe50a752dd92f0090388c1dcec",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-dr-sampson-wong-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/dr-sampson-wong/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/dr-sampson-wong/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/dr-sampson-wong/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · Sampson WONG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8a1da5f79b4496bfeb11b62af40ee0ce9354f83a2a7bda9c098fd893c6354a55",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Contemporary urban practices, especially creative interventions Hong Kong urban culture Art and the city Public space General Enquiry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-prof-ma-peifeng-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/prof-ma-peifeng/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-ma-peifeng/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-ma-peifeng/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · MA Peifeng 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "94d4a89fa9825e1e0e1dec57091278842406f148fda88c82eb1117912b842257",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Associate Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-prof-lu-xingcheng-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/prof-lu-xingcheng/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-lu-xingcheng/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-lu-xingcheng/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · LU Xingcheng 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2e976e4aa0bb50a37f4c89a0388c3f560aeea1e86c2ce479463868be1ac4d154",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Assistant Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-prof-kan-zihan-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/prof-kan-zihan/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-kan-zihan/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-kan-zihan/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · KAN Zihan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0e1abe14919ade373d1d9e1ec75edf4131fd518435064d1738b7214b36f8c049",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Assistant Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-yxu-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/yxu/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/yxu/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/yxu/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · XU Yuan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ae95a9237444c0a50e3659ba8227595fd57796e29fa0bb9849ce2952f72fd018",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Associate Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-jxu-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/jxu/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/jxu/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/jxu/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · XU Jiang (Chairperson) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fdb2c683d242e465c32bda5f0d747abc42c4196d86bd1a0345cadea6828fb995",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-fkkwong-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/fkkwong/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/fkkwong/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/fkkwong/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · WONG Kwan Kit, Frankie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d63678218d22c893e6d260d50f8912c72a76e7d372e4c3715df06743e2c5c081",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Principal Lecturer；官网研究方向/简介：Principal Lecturer, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-jshen-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/jshen/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/jshen/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/jshen/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · SHEN Jianfa 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "96f4f592c81da7e2edfb877320fb1fdd264365da4f32b0dca384aee8b3d669df",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：focus on urbanization, migration, urban and regional development, urban governance and urban competitiveness with original contributions to the developments of Dual-Track Urbanization Framework, Methodology for Error Ana"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-vjli-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/vjli/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/vjli/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/vjli/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · LI Jing 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f63cdbee541dbeb3c398e3280dc74092033bb5a6caed275324e0d9ba68ce155c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-jwylee-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/jwylee/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/jwylee/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/jwylee/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · LEE Wai Ying, Joanna 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "abc90a87b5306fa187c3a678acab7fe7bab365f2659e02f4346d497baae7b3dc",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Associate Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-hflee-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/hflee/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/hflee/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/hflee/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · LEE Fung, Harry 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7734bcfeccc223190d1b3a2d0620949eba93b4576f4cb2cc8bf17a37d07ba432",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Associate Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-dyflai-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/dyflai/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/dyflai/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/dyflai/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · LAI Yuk Fo, Derrick 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "73a904b292f358ee1437ea57e8b2d7fbc17c9931f7e61f5e851615415c3a99f4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：for the full list of"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-mpkwan-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/mpkwan/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/mpkwan/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/mpkwan/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · KWAN Mei-Po 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e54fb6012221cb48b4ddd0c9cec373d1f9ca17618137cd0cc5a6ec06a6098e06",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-syhe-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/syhe/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/syhe/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/syhe/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · HE Ying, Sylvia 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a741b9a67b802de1acfa01b17db74b5dca4beb8101e50f965d4b0360d5d1711a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-cklchung-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/cklchung/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/cklchung/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/cklchung/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · CHUNG King Lam Calvin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dc913356fd5282e238f4f91a0efdc626188e47ed4fbfba1e6673e82d32d704e4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Associate Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-dychen-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/dychen/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/dychen/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/dychen/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · CHEN Yongqin, David 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "30c58bc642f5209316a841e8abb016a883d17d32c4efb151f6570b0b2de56b77",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Professor, Department of Geography and Resource Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-grm-jcschan-profile-20261204",
+      "url": "https://www.grm.cuhk.edu.hk/en/profile/jcschan/",
+      "originalUrl": "https://www.grm.cuhk.edu.hk/en/profile/jcschan/",
+      "retrievedUrl": "https://www.grm.cuhk.edu.hk/en/profile/jcschan/",
+      "title": "港中文社会科学院 · 地理与资源管理学系 · CHAN Chung Shing, Johnson 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bcc0ad232e7c61010c0e7dff3d9d5f00e65523abda94deffd937459235d02d59",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Prof. CHAN Chung Shing (Johnson) is an Assistant Professor in the Department of Geography and Resource Management at The Chinese University of Hong Kong (CUHK). He is also the Programme Director of the Master of Social S"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-grm-directory",
+      "universityId": "cuhk",
+      "unit": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）· 官方教职名录",
+      "url": "https://www.grm.cuhk.edu.hk/en/people/academic-staff/",
+      "sourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网英文版教职名录全部 31 位教职个人页已逐页核读（新增 31 位，更新 0 位）。",
+      "profileLinksObserved": 31,
+      "census": {
+        "observedTotal": 31,
+        "profilesRead": 31,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "HOU Ying Chun, Nancy",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/dr-hou-ying-chun-nancy/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-dr-hou-ying-chun-nancy-profile-20261204",
+            "facultyId": "cuhk-grm-dr-hou-ying-chun-nancy"
+          },
+          {
+            "name": "LAW Wai Pan, Stephen",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-law-wai-pan-stephen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-prof-law-wai-pan-stephen-profile-20261204",
+            "facultyId": "cuhk-grm-prof-law-wai-pan-stephen"
+          },
+          {
+            "name": "Benjamin S. THOMPSON",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-thompson-benjamin-s/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-prof-thompson-benjamin-s-profile-20261204",
+            "facultyId": "cuhk-grm-prof-thompson-benjamin-s"
+          },
+          {
+            "name": "Muhammad SAJJAD",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/professor-sajjad-muhammad/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-professor-sajjad-muhammad-profile-20261204",
+            "facultyId": "cuhk-grm-professor-sajjad-muhammad"
+          },
+          {
+            "name": "WU Zherong",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-wu-zherong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-prof-wu-zherong-profile-20261204",
+            "facultyId": "cuhk-grm-prof-wu-zherong"
+          },
+          {
+            "name": "LIU Yan",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-liu-yan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-prof-liu-yan-profile-20261204",
+            "facultyId": "cuhk-grm-prof-liu-yan"
+          },
+          {
+            "name": "Henry YEUNG Wai-Chung",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-henry-yeung-wai-chung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-prof-henry-yeung-wai-chung-profile-20261204",
+            "facultyId": "cuhk-grm-prof-henry-yeung-wai-chung"
+          },
+          {
+            "name": "Jack L. HARRIS",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-harris-jack-l/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-prof-harris-jack-l-profile-20261204",
+            "facultyId": "cuhk-grm-prof-harris-jack-l"
+          },
+          {
+            "name": "ZHENG Qiming",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-zheng-qiming/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-prof-zheng-qiming-profile-20261204",
+            "facultyId": "cuhk-grm-prof-zheng-qiming"
+          },
+          {
+            "name": "Li Jianfeng",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-li-jianfeng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-prof-li-jianfeng-profile-20261204",
+            "facultyId": "cuhk-grm-prof-li-jianfeng"
+          },
+          {
+            "name": "JIN Ting, Scarlett",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-jin-ting-scarlett/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-prof-jin-ting-scarlett-profile-20261204",
+            "facultyId": "cuhk-grm-prof-jin-ting-scarlett"
+          },
+          {
+            "name": "NG Kit-ying, Angel",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/dr-ng-kit-ying-angel/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-dr-ng-kit-ying-angel-profile-20261204",
+            "facultyId": "cuhk-grm-dr-ng-kit-ying-angel"
+          },
+          {
+            "name": "Nina LAM Siu-Ngan",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-nina-lam-siu-ngan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-prof-nina-lam-siu-ngan-profile-20261204",
+            "facultyId": "cuhk-grm-prof-nina-lam-siu-ngan"
+          },
+          {
+            "name": "LIU Kam-biu",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-liu-kam-biu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-prof-liu-kam-biu-profile-20261204",
+            "facultyId": "cuhk-grm-prof-liu-kam-biu"
+          },
+          {
+            "name": "Sampson WONG",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/dr-sampson-wong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-dr-sampson-wong-profile-20261204",
+            "facultyId": "cuhk-grm-dr-sampson-wong"
+          },
+          {
+            "name": "MA Peifeng",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-ma-peifeng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-prof-ma-peifeng-profile-20261204",
+            "facultyId": "cuhk-grm-prof-ma-peifeng"
+          },
+          {
+            "name": "LU Xingcheng",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-lu-xingcheng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-prof-lu-xingcheng-profile-20261204",
+            "facultyId": "cuhk-grm-prof-lu-xingcheng"
+          },
+          {
+            "name": "KAN Zihan",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-kan-zihan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-prof-kan-zihan-profile-20261204",
+            "facultyId": "cuhk-grm-prof-kan-zihan"
+          },
+          {
+            "name": "XU Yuan",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/yxu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-yxu-profile-20261204",
+            "facultyId": "cuhk-grm-yxu"
+          },
+          {
+            "name": "XU Jiang (Chairperson)",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/jxu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-jxu-profile-20261204",
+            "facultyId": "cuhk-grm-jxu"
+          },
+          {
+            "name": "WONG Kwan Kit, Frankie",
+            "directoryPosition": "Principal Lecturer",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/fkkwong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-fkkwong-profile-20261204",
+            "facultyId": "cuhk-grm-fkkwong"
+          },
+          {
+            "name": "SHEN Jianfa",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/jshen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-jshen-profile-20261204",
+            "facultyId": "cuhk-grm-jshen"
+          },
+          {
+            "name": "LI Jing",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/vjli/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-vjli-profile-20261204",
+            "facultyId": "cuhk-grm-vjli"
+          },
+          {
+            "name": "LEE Wai Ying, Joanna",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/jwylee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-jwylee-profile-20261204",
+            "facultyId": "cuhk-grm-jwylee"
+          },
+          {
+            "name": "LEE Fung, Harry",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/hflee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-hflee-profile-20261204",
+            "facultyId": "cuhk-grm-hflee"
+          },
+          {
+            "name": "LAI Yuk Fo, Derrick",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/dyflai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-dyflai-profile-20261204",
+            "facultyId": "cuhk-grm-dyflai"
+          },
+          {
+            "name": "KWAN Mei-Po",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/mpkwan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-mpkwan-profile-20261204",
+            "facultyId": "cuhk-grm-mpkwan"
+          },
+          {
+            "name": "HE Ying, Sylvia",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/syhe/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-syhe-profile-20261204",
+            "facultyId": "cuhk-grm-syhe"
+          },
+          {
+            "name": "CHUNG King Lam Calvin",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/cklchung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-cklchung-profile-20261204",
+            "facultyId": "cuhk-grm-cklchung"
+          },
+          {
+            "name": "CHEN Yongqin, David",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/dychen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-dychen-profile-20261204",
+            "facultyId": "cuhk-grm-dychen"
+          },
+          {
+            "name": "CHAN Chung Shing, Johnson",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/jcschan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-grm-jcschan-profile-20261204",
+            "facultyId": "cuhk-grm-jcschan"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）· 官方教职名录",
+      "url": "https://www.grm.cuhk.edu.hk/en/people/academic-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "scopeNote": "全部 31 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-grm-dr-hou-ying-chun-nancy",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "HOU Ying Chun, Nancy",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/dr-hou-ying-chun-nancy/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/dr-hou-ying-chun-nancy/",
+      "summary": "官网研究方向/简介：Urban Politics and Governance Communities and Everyday Urbanism Planning Theory and Knowledge Emotions, Feelings and Sense of Places Services/ Posts",
+      "researchKeywords": [
+        "Urban Politics",
+        "Governance Communities",
+        "Everyday Urbanism Planning Theory",
+        "Knowledge Emotions",
+        "Feelings"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-dr-hou-ying-chun-nancy-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-dr-hou-ying-chun-nancy-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-dr-hou-ying-chun-nancy-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-grm-prof-law-wai-pan-stephen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LAW Wai Pan, Stephen",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-law-wai-pan-stephen/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-law-wai-pan-stephen/",
+      "summary": "官网研究方向/简介：Associate Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Associate Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-prof-law-wai-pan-stephen-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-prof-law-wai-pan-stephen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-prof-law-wai-pan-stephen-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-prof-thompson-benjamin-s",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Benjamin S. THOMPSON",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-thompson-benjamin-s/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-thompson-benjamin-s/",
+      "summary": "官网研究方向/简介：Associate Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Associate Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-prof-thompson-benjamin-s-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-prof-thompson-benjamin-s-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-prof-thompson-benjamin-s-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-professor-sajjad-muhammad",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Muhammad SAJJAD",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/professor-sajjad-muhammad/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/professor-sajjad-muhammad/",
+      "summary": "官网研究方向/简介：Research Assistant Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Research Assistant Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-professor-sajjad-muhammad-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-professor-sajjad-muhammad-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-professor-sajjad-muhammad-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-prof-wu-zherong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "WU Zherong",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-wu-zherong/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-wu-zherong/",
+      "summary": "官网研究方向/简介：Assistant Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Assistant Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-prof-wu-zherong-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-prof-wu-zherong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-prof-wu-zherong-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-prof-liu-yan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LIU Yan",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-liu-yan/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-liu-yan/",
+      "summary": "官网研究方向/简介：Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-prof-liu-yan-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-prof-liu-yan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-prof-liu-yan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-prof-henry-yeung-wai-chung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Henry YEUNG Wai-Chung",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-henry-yeung-wai-chung/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-henry-yeung-wai-chung/",
+      "summary": "官网研究方向/简介：Henry Wai-chung Yeung received his BA (1 st Class) from the National University of Singapore in 1992 and PhD from the University of Manchester in 1995. He was Distinguished Professor (and Professor of Economic Geography since 2005) at the…",
+      "researchKeywords": [
+        "Professor of"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-prof-henry-yeung-wai-chung-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-prof-henry-yeung-wai-chung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-prof-henry-yeung-wai-chung-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-prof-harris-jack-l",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Jack L. HARRIS",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-harris-jack-l/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-harris-jack-l/",
+      "summary": "官网研究方向/简介：Assistant Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Assistant Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-prof-harris-jack-l-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-prof-harris-jack-l-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-prof-harris-jack-l-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-prof-zheng-qiming",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "ZHENG Qiming",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-zheng-qiming/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-zheng-qiming/",
+      "summary": "官网研究方向/简介：Assistant Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Assistant Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-prof-zheng-qiming-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-prof-zheng-qiming-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-prof-zheng-qiming-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-prof-li-jianfeng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Li Jianfeng",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-li-jianfeng/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-li-jianfeng/",
+      "summary": "官网研究方向/简介：Associate Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Associate Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-prof-li-jianfeng-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-prof-li-jianfeng-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-prof-li-jianfeng-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-prof-jin-ting-scarlett",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "JIN Ting, Scarlett",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-jin-ting-scarlett/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-jin-ting-scarlett/",
+      "summary": "官网研究方向/简介：Shared Mobility<",
+      "researchKeywords": [
+        "Shared Mobility<"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-prof-jin-ting-scarlett-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-prof-jin-ting-scarlett-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-prof-jin-ting-scarlett-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-dr-ng-kit-ying-angel",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "NG Kit-ying, Angel",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/dr-ng-kit-ying-angel/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/dr-ng-kit-ying-angel/",
+      "summary": "官网研究方向/简介：Lecturer, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Lecturer",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-dr-ng-kit-ying-angel-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-dr-ng-kit-ying-angel-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-dr-ng-kit-ying-angel-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-grm-prof-nina-lam-siu-ngan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Nina LAM Siu-Ngan",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-nina-lam-siu-ngan/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-nina-lam-siu-ngan/",
+      "summary": "官网研究方向/简介：Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-prof-nina-lam-siu-ngan-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-prof-nina-lam-siu-ngan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-prof-nina-lam-siu-ngan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-prof-liu-kam-biu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LIU Kam-biu",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-liu-kam-biu/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-liu-kam-biu/",
+      "summary": "官网研究方向/简介：Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-prof-liu-kam-biu-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-prof-liu-kam-biu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-prof-liu-kam-biu-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-dr-sampson-wong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Sampson WONG",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/dr-sampson-wong/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/dr-sampson-wong/",
+      "summary": "官网研究方向/简介：Contemporary urban practices, especially creative interventions Hong Kong urban culture Art and the city Public space General Enquiry",
+      "researchKeywords": [
+        "Contemporary urban practices",
+        "the city Public space General Enquiry"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-dr-sampson-wong-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-dr-sampson-wong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-dr-sampson-wong-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-grm-prof-ma-peifeng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "MA Peifeng",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-ma-peifeng/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-ma-peifeng/",
+      "summary": "官网研究方向/简介：Associate Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Associate Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-prof-ma-peifeng-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-prof-ma-peifeng-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-prof-ma-peifeng-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-prof-lu-xingcheng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LU Xingcheng",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-lu-xingcheng/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-lu-xingcheng/",
+      "summary": "官网研究方向/简介：Assistant Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Assistant Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-prof-lu-xingcheng-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-prof-lu-xingcheng-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-prof-lu-xingcheng-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-prof-kan-zihan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "KAN Zihan",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-kan-zihan/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/prof-kan-zihan/",
+      "summary": "官网研究方向/简介：Assistant Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Assistant Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-prof-kan-zihan-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-prof-kan-zihan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-prof-kan-zihan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-yxu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "XU Yuan",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/yxu/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/yxu/",
+      "summary": "官网研究方向/简介：Associate Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Associate Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-yxu-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-yxu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-yxu-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-jxu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "XU Jiang (Chairperson)",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/jxu/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/jxu/",
+      "summary": "官网研究方向/简介：Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-jxu-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-jxu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-jxu-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-fkkwong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "WONG Kwan Kit, Frankie",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Principal Lecturer",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/fkkwong/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/fkkwong/",
+      "summary": "官网研究方向/简介：Principal Lecturer, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Principal Lecturer",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-fkkwong-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-fkkwong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-fkkwong-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Principal Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-grm-jshen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "SHEN Jianfa",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/jshen/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/jshen/",
+      "summary": "官网研究方向/简介：focus on urbanization, migration, urban and regional development, urban governance and urban competitiveness with original contributions to the developments of Dual-Track Urbanization Framework, Methodology for Error Analysis of Migration…",
+      "researchKeywords": [
+        "focus on urbanization",
+        "migration",
+        "urban",
+        "regional development",
+        "urban governance"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-jshen-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-jshen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-jshen-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-vjli",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LI Jing",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/vjli/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/vjli/",
+      "summary": "官网研究方向/简介：Lecturer, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Lecturer",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-vjli-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-vjli-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-vjli-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-grm-jwylee",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LEE Wai Ying, Joanna",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/jwylee/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/jwylee/",
+      "summary": "官网研究方向/简介：Associate Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Associate Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-jwylee-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-jwylee-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-jwylee-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-hflee",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LEE Fung, Harry",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/hflee/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/hflee/",
+      "summary": "官网研究方向/简介：Associate Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Associate Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-hflee-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-hflee-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-hflee-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-dyflai",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LAI Yuk Fo, Derrick",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/dyflai/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/dyflai/",
+      "summary": "官网研究方向/简介：for the full list of",
+      "researchKeywords": [
+        "for the full list of"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-dyflai-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-dyflai-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-dyflai-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-mpkwan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "KWAN Mei-Po",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/mpkwan/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/mpkwan/",
+      "summary": "官网研究方向/简介：Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-mpkwan-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-mpkwan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-mpkwan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-syhe",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "HE Ying, Sylvia",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/syhe/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/syhe/",
+      "summary": "官网研究方向/简介：Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-syhe-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-syhe-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-syhe-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-cklchung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CHUNG King Lam Calvin",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/cklchung/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/cklchung/",
+      "summary": "官网研究方向/简介：Associate Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Associate Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-cklchung-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-cklchung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-cklchung-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-dychen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CHEN Yongqin, David",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/dychen/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/dychen/",
+      "summary": "官网研究方向/简介：Professor, Department of Geography and Resource Management",
+      "researchKeywords": [
+        "Professor",
+        "Department of Geography",
+        "Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-grm-dychen-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-dychen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-dychen-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-grm-jcschan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CHAN Chung Shing, Johnson",
+      "department": "社会科学院 · 地理与资源管理学系（Department of Geography and Resource Management）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.grm.cuhk.edu.hk/en/profile/jcschan/",
+      "reviewedProfileUrl": "https://www.grm.cuhk.edu.hk/en/profile/jcschan/",
+      "summary": "官网研究方向/简介：Prof. CHAN Chung Shing (Johnson) is an Assistant Professor in the Department of Geography and Resource Management at The Chinese University of Hong Kong (CUHK). He is also the Programme Director of the Master of Social Science in…",
+      "researchKeywords": [
+        "Department of Geography and Resource Management"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-grm-jcschan-profile-20261204",
+        "cuhk-grm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-grm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-grm-jcschan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-grm-jcschan-profile-20261204"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": []
+}

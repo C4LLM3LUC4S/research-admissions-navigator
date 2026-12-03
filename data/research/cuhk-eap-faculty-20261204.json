@@ -1,0 +1,946 @@
+{
+  "collegeUnitId": "cuhk-3",
+  "sources": [
+    {
+      "id": "cuhk-eap-dir-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/eap/academic-staffs/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staffs/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staffs/",
+      "title": "港中文教育学院 · 教育行政与政策学系（Department of Educational Administration and Policy）· 官方教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f2afda597102dc2e5de8e7a4e8c2cbad0540e60b770e3842869a5536011c8a8b",
+      "scope": "官网英文版教职名录全部 13 位教职个人页原始 HTTP 正文已逐页核读（已过滤研究生与行政条目）。",
+      "claims": [
+        "官网英文版教职名录共含 13 位教职人员。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.fed.cuhk.edu.hk/eap/academic-staff/zou-xiaoping-tracy/",
+        "https://www.fed.cuhk.edu.hk/eap/academic-staff/yang-hyunwoo/",
+        "https://www.fed.cuhk.edu.hk/eap/academic-staff/wong-lai-ngok-jocelyn/",
+        "https://www.fed.cuhk.edu.hk/eap/academic-staff/tse-kwan-choi-thomas/",
+        "https://www.fed.cuhk.edu.hk/eap/academic-staff/qian-haiyan/",
+        "https://www.fed.cuhk.edu.hk/eap/academic-staff/ou-dongshu/",
+        "https://www.fed.cuhk.edu.hk/eap/academic-staff/leung-cheuk-hang/",
+        "https://www.fed.cuhk.edu.hk/eap/academic-staff/lee-daphnee-hui-lin/",
+        "https://www.fed.cuhk.edu.hk/eap/academic-staff/lau-ngar-sze-elsa/",
+        "https://www.fed.cuhk.edu.hk/eap/academic-staff/kwok-yan-shing-henry/",
+        "https://www.fed.cuhk.edu.hk/eap/academic-staff/dai-kun/",
+        "https://www.fed.cuhk.edu.hk/eap/academic-staff/chu-kai-wing-alex/",
+        "https://www.fed.cuhk.edu.hk/eap/academic-staff/cheung-chi-keung-alan/"
+      ]
+    },
+    {
+      "id": "cuhk-eap-zou-xiaoping-tracy-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/eap/academic-staff/zou-xiaoping-tracy/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/zou-xiaoping-tracy/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/zou-xiaoping-tracy/",
+      "title": "港中文教育学院 · 教育行政与政策学系 · ZOU Xiaoping, Tracy 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "14497dd4129bbe65202984959359acba5e7eec02da25006faeaaa28b2d688ff9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Introduction Research Interests"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eap-yang-hyunwoo-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/eap/academic-staff/yang-hyunwoo/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/yang-hyunwoo/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/yang-hyunwoo/",
+      "title": "港中文教育学院 · 教育行政与政策学系 · YANG Hyunwoo 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e7be19809707affc892798316e7919b70070cd63246258165826d8c533cdfd21",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Introduction Research Interests"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eap-wong-lai-ngok-jocelyn-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/eap/academic-staff/wong-lai-ngok-jocelyn/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/wong-lai-ngok-jocelyn/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/wong-lai-ngok-jocelyn/",
+      "title": "港中文教育学院 · 教育行政与政策学系 · WONG Lai-ngok, Jocelyn 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "38371563dd052eb8759677081c30701770b65e068b63e5283c372aeb79dc24c3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Introduction Research Interests"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eap-tse-kwan-choi-thomas-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/eap/academic-staff/tse-kwan-choi-thomas/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/tse-kwan-choi-thomas/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/tse-kwan-choi-thomas/",
+      "title": "港中文教育学院 · 教育行政与政策学系 · TSE Kwan-choi, Thomas 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "16ccb6f44cd30a85e8119e1c520bc787781532b1babc58f767def9dbbb5a7422",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "lecturer；官网研究方向/简介：include moral education, civic education, family and mass media as socialization agents, and youth studies. Citizenship Education Comparative Education Education and Politics Education Marketization Education Policy Gend"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eap-qian-haiyan-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/eap/academic-staff/qian-haiyan/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/qian-haiyan/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/qian-haiyan/",
+      "title": "港中文教育学院 · 教育行政与政策学系 · QIAN Haiyan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7f0b294518373a109d553c2c79981f51b5a81013701ae99702152d620bb6962b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Introduction Research Interests"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eap-ou-dongshu-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/eap/academic-staff/ou-dongshu/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/ou-dongshu/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/ou-dongshu/",
+      "title": "港中文教育学院 · 教育行政与政策学系 · OU Dongshu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2267c9349cdc601c0c69c0745449d0db1caf903ca9ec10e75cf0ebc2b8054406",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Introduction Research Interests"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eap-leung-cheuk-hang-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/eap/academic-staff/leung-cheuk-hang/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/leung-cheuk-hang/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/leung-cheuk-hang/",
+      "title": "港中文教育学院 · 教育行政与政策学系 · LEUNG Cheuk-hang 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e36ec60b54cc34d330f9cece4e4a4340581c1a2faf552c217b093a0c421e4fb1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Introduction Research Interests"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eap-lee-daphnee-hui-lin-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/eap/academic-staff/lee-daphnee-hui-lin/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/lee-daphnee-hui-lin/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/lee-daphnee-hui-lin/",
+      "title": "港中文教育学院 · 教育行政与政策学系 · LEE Daphnee Hui Lin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "42c149fd1bab9eba9d43558add88049827b24d27fde0ca13cbf8f80a59996e1b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Introduction Research Interests"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eap-lau-ngar-sze-elsa-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/eap/academic-staff/lau-ngar-sze-elsa/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/lau-ngar-sze-elsa/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/lau-ngar-sze-elsa/",
+      "title": "港中文教育学院 · 教育行政与政策学系 · LAU Ngar-sze, Elsa 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "00b8801f5c0f11c9f67e5279b0dfb39c1d7dc9fbd655dbaca5d8b3def45490d5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Introduction Research Interests"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eap-kwok-yan-shing-henry-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/eap/academic-staff/kwok-yan-shing-henry/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/kwok-yan-shing-henry/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/kwok-yan-shing-henry/",
+      "title": "港中文教育学院 · 教育行政与政策学系 · KWOK Yan-shing, Henry 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "63e3bf34fa65a89cbaf2532971b6195140191134c2c1ecd6f4f68cbd98b7d375",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Introduction Research Interests"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eap-dai-kun-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/eap/academic-staff/dai-kun/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/dai-kun/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/dai-kun/",
+      "title": "港中文教育学院 · 教育行政与政策学系 · DAI Kun 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fc1bc44bb0bb3232de934d5219cf1623b4b1db4b4da8139a41f1b7566af23b45",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Introduction Research Interests"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eap-chu-kai-wing-alex-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/eap/academic-staff/chu-kai-wing-alex/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/chu-kai-wing-alex/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/chu-kai-wing-alex/",
+      "title": "港中文教育学院 · 教育行政与政策学系 · CHU Kai-wing, Alex 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "aedf199132596ef86b4a2236c1819e4b65206819dbaf2230283582015d262020",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Educational Administration and Policy；官网研究方向/简介：Courses Taught Introduction Introduction Research Interests"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eap-cheung-chi-keung-alan-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/eap/academic-staff/cheung-chi-keung-alan/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/cheung-chi-keung-alan/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/cheung-chi-keung-alan/",
+      "title": "港中文教育学院 · 教育行政与政策学系 · CHEUNG Chi-keung, Alan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1a0ba729cad0f54a85bc0323c1cc4fe4e8e1c27924e4ef6950ca87ac45643f28",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Dean of Education & Professor；官网研究方向/简介：include evidence-based reform, bilingual education, and educational technology. He has been involved in many large-scale randomized experiments and studies on these topics and is the author or co-author of numerous journ"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-eap-directory",
+      "universityId": "cuhk",
+      "unit": "教育学院 · 教育行政与政策学系（Department of Educational Administration and Policy）· 官方教职名录",
+      "url": "https://www.fed.cuhk.edu.hk/eap/academic-staffs/",
+      "sourceIds": [
+        "cuhk-eap-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网英文版教职名录全部 13 位教职个人页已逐页核读（新增 13 位，更新 0 位）。",
+      "profileLinksObserved": 13,
+      "census": {
+        "observedTotal": 13,
+        "profilesRead": 13,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "ZOU Xiaoping, Tracy",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/zou-xiaoping-tracy/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eap-zou-xiaoping-tracy-profile-20261204",
+            "facultyId": "cuhk-eap-zou-xiaoping-tracy"
+          },
+          {
+            "name": "YANG Hyunwoo",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/yang-hyunwoo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eap-yang-hyunwoo-profile-20261204",
+            "facultyId": "cuhk-eap-yang-hyunwoo"
+          },
+          {
+            "name": "WONG Lai-ngok, Jocelyn",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/wong-lai-ngok-jocelyn/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eap-wong-lai-ngok-jocelyn-profile-20261204",
+            "facultyId": "cuhk-eap-wong-lai-ngok-jocelyn"
+          },
+          {
+            "name": "TSE Kwan-choi, Thomas",
+            "directoryPosition": "lecturer",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/tse-kwan-choi-thomas/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eap-tse-kwan-choi-thomas-profile-20261204",
+            "facultyId": "cuhk-eap-tse-kwan-choi-thomas"
+          },
+          {
+            "name": "QIAN Haiyan",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/qian-haiyan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eap-qian-haiyan-profile-20261204",
+            "facultyId": "cuhk-eap-qian-haiyan"
+          },
+          {
+            "name": "OU Dongshu",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/ou-dongshu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eap-ou-dongshu-profile-20261204",
+            "facultyId": "cuhk-eap-ou-dongshu"
+          },
+          {
+            "name": "LEUNG Cheuk-hang",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/leung-cheuk-hang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eap-leung-cheuk-hang-profile-20261204",
+            "facultyId": "cuhk-eap-leung-cheuk-hang"
+          },
+          {
+            "name": "LEE Daphnee Hui Lin",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/lee-daphnee-hui-lin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eap-lee-daphnee-hui-lin-profile-20261204",
+            "facultyId": "cuhk-eap-lee-daphnee-hui-lin"
+          },
+          {
+            "name": "LAU Ngar-sze, Elsa",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/lau-ngar-sze-elsa/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eap-lau-ngar-sze-elsa-profile-20261204",
+            "facultyId": "cuhk-eap-lau-ngar-sze-elsa"
+          },
+          {
+            "name": "KWOK Yan-shing, Henry",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/kwok-yan-shing-henry/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eap-kwok-yan-shing-henry-profile-20261204",
+            "facultyId": "cuhk-eap-kwok-yan-shing-henry"
+          },
+          {
+            "name": "DAI Kun",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/dai-kun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eap-dai-kun-profile-20261204",
+            "facultyId": "cuhk-eap-dai-kun"
+          },
+          {
+            "name": "CHU Kai-wing, Alex",
+            "directoryPosition": "Faculty, Department of Educational Administration and Policy",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/chu-kai-wing-alex/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eap-chu-kai-wing-alex-profile-20261204",
+            "facultyId": "cuhk-eap-chu-kai-wing-alex"
+          },
+          {
+            "name": "CHEUNG Chi-keung, Alan",
+            "directoryPosition": "Dean of Education & Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/cheung-chi-keung-alan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eap-cheung-chi-keung-alan-profile-20261204",
+            "facultyId": "cuhk-eap-cheung-chi-keung-alan"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "教育学院 · 教育行政与政策学系（Department of Educational Administration and Policy）· 官方教职名录",
+      "url": "https://www.fed.cuhk.edu.hk/eap/academic-staffs/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-eap-dir-20261204"
+      ],
+      "scopeNote": "全部 13 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-eap-zou-xiaoping-tracy",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "ZOU Xiaoping, Tracy",
+      "department": "教育学院 · 教育行政与政策学系（Department of Educational Administration and Policy）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/zou-xiaoping-tracy/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/zou-xiaoping-tracy/",
+      "summary": "官网研究方向/简介：Introduction Research Interests",
+      "researchKeywords": [
+        "Introduction Research Interests"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-eap-zou-xiaoping-tracy-profile-20261204",
+        "cuhk-eap-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eap-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eap-zou-xiaoping-tracy-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eap-zou-xiaoping-tracy-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eap-yang-hyunwoo",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "YANG Hyunwoo",
+      "department": "教育学院 · 教育行政与政策学系（Department of Educational Administration and Policy）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/yang-hyunwoo/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/yang-hyunwoo/",
+      "summary": "官网研究方向/简介：Introduction Research Interests",
+      "researchKeywords": [
+        "Introduction Research Interests"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-eap-yang-hyunwoo-profile-20261204",
+        "cuhk-eap-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eap-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eap-yang-hyunwoo-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eap-yang-hyunwoo-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eap-wong-lai-ngok-jocelyn",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "WONG Lai-ngok, Jocelyn",
+      "department": "教育学院 · 教育行政与政策学系（Department of Educational Administration and Policy）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/wong-lai-ngok-jocelyn/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/wong-lai-ngok-jocelyn/",
+      "summary": "官网研究方向/简介：Introduction Research Interests",
+      "researchKeywords": [
+        "Introduction Research Interests"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-eap-wong-lai-ngok-jocelyn-profile-20261204",
+        "cuhk-eap-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eap-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eap-wong-lai-ngok-jocelyn-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eap-wong-lai-ngok-jocelyn-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eap-tse-kwan-choi-thomas",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "TSE Kwan-choi, Thomas",
+      "department": "教育学院 · 教育行政与政策学系（Department of Educational Administration and Policy）",
+      "directoryRole": "lecturer",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/tse-kwan-choi-thomas/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/tse-kwan-choi-thomas/",
+      "summary": "官网研究方向/简介：include moral education, civic education, family and mass media as socialization agents, and youth studies. Citizenship Education Comparative Education Education and Politics Education Marketization Education Policy Gender Studies…",
+      "researchKeywords": [
+        "include moral education",
+        "civic education",
+        "family",
+        "mass media as socialization agents",
+        "Politics Education Marketization E"
+      ],
+      "topics": [
+        "经济与管理",
+        "教育学",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-eap-tse-kwan-choi-thomas-profile-20261204",
+        "cuhk-eap-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eap-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eap-tse-kwan-choi-thomas-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eap-tse-kwan-choi-thomas-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eap-qian-haiyan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "QIAN Haiyan",
+      "department": "教育学院 · 教育行政与政策学系（Department of Educational Administration and Policy）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/qian-haiyan/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/qian-haiyan/",
+      "summary": "官网研究方向/简介：Introduction Research Interests",
+      "researchKeywords": [
+        "Introduction Research Interests"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-eap-qian-haiyan-profile-20261204",
+        "cuhk-eap-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eap-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eap-qian-haiyan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eap-qian-haiyan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eap-ou-dongshu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "OU Dongshu",
+      "department": "教育学院 · 教育行政与政策学系（Department of Educational Administration and Policy）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/ou-dongshu/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/ou-dongshu/",
+      "summary": "官网研究方向/简介：Introduction Research Interests",
+      "researchKeywords": [
+        "Introduction Research Interests"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-eap-ou-dongshu-profile-20261204",
+        "cuhk-eap-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eap-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eap-ou-dongshu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eap-ou-dongshu-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eap-leung-cheuk-hang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "LEUNG Cheuk-hang",
+      "department": "教育学院 · 教育行政与政策学系（Department of Educational Administration and Policy）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/leung-cheuk-hang/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/leung-cheuk-hang/",
+      "summary": "官网研究方向/简介：Introduction Research Interests",
+      "researchKeywords": [
+        "Introduction Research Interests"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-eap-leung-cheuk-hang-profile-20261204",
+        "cuhk-eap-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eap-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eap-leung-cheuk-hang-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eap-leung-cheuk-hang-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eap-lee-daphnee-hui-lin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "LEE Daphnee Hui Lin",
+      "department": "教育学院 · 教育行政与政策学系（Department of Educational Administration and Policy）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/lee-daphnee-hui-lin/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/lee-daphnee-hui-lin/",
+      "summary": "官网研究方向/简介：Introduction Research Interests",
+      "researchKeywords": [
+        "Introduction Research Interests"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-eap-lee-daphnee-hui-lin-profile-20261204",
+        "cuhk-eap-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eap-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eap-lee-daphnee-hui-lin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eap-lee-daphnee-hui-lin-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eap-lau-ngar-sze-elsa",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "LAU Ngar-sze, Elsa",
+      "department": "教育学院 · 教育行政与政策学系（Department of Educational Administration and Policy）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/lau-ngar-sze-elsa/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/lau-ngar-sze-elsa/",
+      "summary": "官网研究方向/简介：Introduction Research Interests",
+      "researchKeywords": [
+        "Introduction Research Interests"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-eap-lau-ngar-sze-elsa-profile-20261204",
+        "cuhk-eap-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eap-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eap-lau-ngar-sze-elsa-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eap-lau-ngar-sze-elsa-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eap-kwok-yan-shing-henry",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "KWOK Yan-shing, Henry",
+      "department": "教育学院 · 教育行政与政策学系（Department of Educational Administration and Policy）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/kwok-yan-shing-henry/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/kwok-yan-shing-henry/",
+      "summary": "官网研究方向/简介：Introduction Research Interests",
+      "researchKeywords": [
+        "Introduction Research Interests"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-eap-kwok-yan-shing-henry-profile-20261204",
+        "cuhk-eap-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eap-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eap-kwok-yan-shing-henry-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eap-kwok-yan-shing-henry-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eap-dai-kun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "DAI Kun",
+      "department": "教育学院 · 教育行政与政策学系（Department of Educational Administration and Policy）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/dai-kun/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/dai-kun/",
+      "summary": "官网研究方向/简介：Introduction Research Interests",
+      "researchKeywords": [
+        "Introduction Research Interests"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-eap-dai-kun-profile-20261204",
+        "cuhk-eap-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eap-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eap-dai-kun-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eap-dai-kun-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eap-chu-kai-wing-alex",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "CHU Kai-wing, Alex",
+      "department": "教育学院 · 教育行政与政策学系（Department of Educational Administration and Policy）",
+      "directoryRole": "Faculty, Department of Educational Administration and Policy",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/chu-kai-wing-alex/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/chu-kai-wing-alex/",
+      "summary": "官网研究方向/简介：Courses Taught Introduction Introduction Research Interests",
+      "researchKeywords": [
+        "Courses Taught Introduction Introduction Research Interests"
+      ],
+      "topics": [
+        "经济与管理",
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-eap-chu-kai-wing-alex-profile-20261204",
+        "cuhk-eap-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eap-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eap-chu-kai-wing-alex-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eap-chu-kai-wing-alex-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Educational Administration and Policy（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eap-cheung-chi-keung-alan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "CHEUNG Chi-keung, Alan",
+      "department": "教育学院 · 教育行政与政策学系（Department of Educational Administration and Policy）",
+      "directoryRole": "Dean of Education & Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/cheung-chi-keung-alan/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/eap/academic-staff/cheung-chi-keung-alan/",
+      "summary": "官网研究方向/简介：include evidence-based reform, bilingual education, and educational technology. He has been involved in many large-scale randomized experiments and studies on these topics and is the author or co-author of numerous journal articles, book…",
+      "researchKeywords": [
+        "include evidence-based reform",
+        "bilingual education",
+        "studies on these topics",
+        "is the author or co-auth"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-eap-cheung-chi-keung-alan-profile-20261204",
+        "cuhk-eap-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eap-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eap-cheung-chi-keung-alan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eap-cheung-chi-keung-alan-profile-20261204"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": []
+}

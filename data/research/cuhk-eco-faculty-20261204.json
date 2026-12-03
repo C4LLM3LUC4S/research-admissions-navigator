@@ -1,0 +1,3857 @@
+{
+  "collegeUnitId": "cuhk-8",
+  "sources": [
+    {
+      "id": "cuhk-eco-dir-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/",
+      "title": "港中文社会科学院 · 经济学系（Department of Economics）· 官方教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "840f4a10a394f1fd75b39114ad14b4f2388943317ee36a0c241c93e75590baf7",
+      "scope": "官网英文版教职名录全部 56 位教职个人页原始 HTTP 正文已逐页核读（已过滤研究生与行政条目）。",
+      "claims": [
+        "官网英文版教职名录共含 56 位教职人员。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/terry-yin-chi-tam/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/wei-lin/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/niccolo-lomys/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/koki-okumura/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/weidi-zhou/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/li-ming/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/james-martin/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/michael-choi/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/lee-ying-ying/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/murayama-kota/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/ilciukas-julius-2/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/cui-wei/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/huo-zhen/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/ghosh-sambuddha/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/bai-yan/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/fernando-vega-redondo/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/dr-chen-meichen-2/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-zhang-ning/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/dr-wang-xin/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-yung-chor-wing-linda/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/dr-yip-sau-leung/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-yan-wai-hin/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-woo-wai-chiu/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-mok-kai-chung-wallace/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/ms-leung-yuk-chun-priscilla/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/dr-leung-chi-ming-michael/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-ip-tak-sang-hugo/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-ho-cheuk-yin/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-chow-yan-chi-vinci/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-zhang-junsen/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-yip-chong-kee/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-sung-yun-wing/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-liu-pak-wai/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-leung-patrick/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-kwong-kai-sun-sunny/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-zhang-yifan/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-yang-xiaohan/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-shi-zhentao/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-shi-ce-matthew/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-sheng-liugang/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-ng-ka-ho-travis/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-pei-guangyu/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lu-xun/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lyu-dan/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lin-shu/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-li-zhen-merrick/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-li-duozhe/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-hup-mark/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/prof-huang-ji/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-he-wei/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-fan-qingliang/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-du-julan/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-devereux-kevin/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-chong-tai-leung-terence/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-cao-siying/",
+        "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-song-zheng-michael/"
+      ]
+    },
+    {
+      "id": "cuhk-eco-terry-yin-chi-tam-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/terry-yin-chi-tam/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/terry-yin-chi-tam/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/terry-yin-chi-tam/",
+      "title": "港中文社会科学院 · 经济学系 · TAM Yin Chi, Terry 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6799c76da5a8c0c4cf5b672bc1abca82400f756ec53a0a8cf37d224f131396aa",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Microeconomic Theory Game Theory Information Economics Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-wei-lin-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/wei-lin/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/wei-lin/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/wei-lin/",
+      "title": "港中文社会科学院 · 经济学系 · LIN Wei 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c08ae4fc984cdd07f37d68a35273f87b79311384ae1f2a6523bc87d4fb417705",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：learning and matching frictions in technology adoption, migration market, and firm-to-firm network Biography"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-niccolo-lomys-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/niccolo-lomys/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/niccolo-lomys/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/niccolo-lomys/",
+      "title": "港中文社会科学院 · 经济学系 · LOMYS Niccolò 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b16e6087f23a12b4831bb1d21f4d6227ed4c66e62c3dd3444b91f2799cc26ffe",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Microeconomic Theory Game Theory Econometrics of Games Economics & Computation Biography"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-koki-okumura-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/koki-okumura/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/koki-okumura/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/koki-okumura/",
+      "title": "港中文社会科学院 · 经济学系 · OKUMURA Koki 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bf8b19b589146c58051d30708fc0c9a3f1f2d27c35696903a1cea40d20d66ed6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Macroeconomics Economic Growth Firm Dynamics Biography"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-weidi-zhou-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/weidi-zhou/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/weidi-zhou/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/weidi-zhou/",
+      "title": "港中文社会科学院 · 经济学系 · ZHOU Weidi 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bdcfb3b62e0a2833ecdf224e3f1f1980dd99ea1c78422d8ba82c64f6cc1dd87d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Macroeconomics International Macroeconomics Biography"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-li-ming-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/li-ming/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/li-ming/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/li-ming/",
+      "title": "港中文社会科学院 · 经济学系 · LI Ming 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "baa2b7dbd24e5c482faac5f1047ed77c860e71138e9b2826b4d9802b4eee27ca",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Applied Microeconomics Political Economy Urban Economics Chinese Economy Biography"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-james-martin-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/james-martin/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/james-martin/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/james-martin/",
+      "title": "港中文社会科学院 · 经济学系 · MARTIN James 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1dc93f17851f8d97a59d8cfc23ecd95b07a50efec1104037973e16594c83a0ce",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Copula analysis Non-parametric methods Forecasting Biography"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-michael-choi-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/michael-choi/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/michael-choi/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/michael-choi/",
+      "title": "港中文社会科学院 · 经济学系 · CHOI Michael 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a2f5901e172e3b1a82b595e3dbfdf308b8a7d9619a9f79c737be0923b5b54518",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：Monetary Economics Micro Theory Search and Matching Theory CUHK MyCUHK Portal About CUHK Economics Message from our Chair"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-lee-ying-ying-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/lee-ying-ying/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/lee-ying-ying/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/lee-ying-ying/",
+      "title": "港中文社会科学院 · 经济学系 · LEE Ying Ying 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b40c8992cf5fc7fefb4cea5baab9a2ef92ddeada80c51568cbbc2e799b4c44e9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：Econometric Theory Empirical Microeconomics CUHK MyCUHK Portal About CUHK Economics Message from our Chair"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-murayama-kota-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/murayama-kota/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/murayama-kota/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/murayama-kota/",
+      "title": "港中文社会科学院 · 经济学系 · MURAYAMA Kota 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9f2f78e575d0956a2e40f1a199476d9a6de9321d0cf0eb164c68f547c993e9e5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：Microeconomic Theory Game Theory Network Economics CUHK MyCUHK Portal About CUHK Economics Message from our Chair"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-ilciukas-julius-2-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/ilciukas-julius-2/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/ilciukas-julius-2/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/ilciukas-julius-2/",
+      "title": "港中文社会科学院 · 经济学系 · ILCIUKAS Julius 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8db28171ed9552be9b4394ea24664a6152285a030d54ae184caf7cd1f6d5813a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Labor Economics Family Economics Applied Microeconometrics Biography"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-cui-wei-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/cui-wei/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/cui-wei/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/cui-wei/",
+      "title": "港中文社会科学院 · 经济学系 · CUI Wei 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6de778107908828d7ccb061e0db97e4f70bca5850af982e7256b2d4f3314bc20",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向/简介：Macroeconomics Financial Economics Biography Biography I work on the macro implications of frictional financial markets. Topics include capital reallocation, asset liquidity, monetary-fiscal interactions, and wealth ineq"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-huo-zhen-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/huo-zhen/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/huo-zhen/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/huo-zhen/",
+      "title": "港中文社会科学院 · 经济学系 · HUO Zhen 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f362d5f657b567d12c32bd9deabef7e7c9ddb55d8d8c73b208cf480c37c0f065",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：Macroeconomics CUHK MyCUHK Portal About CUHK Economics Message from our Chair"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-ghosh-sambuddha-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/ghosh-sambuddha/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/ghosh-sambuddha/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/ghosh-sambuddha/",
+      "title": "港中文社会科学院 · 经济学系 · GHOSH Sambuddha 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "670a282a5db13669672b36b9006227562b17cc9717c12eb0369cec9e8e48d0a4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：Game Theory Political Economy CUHK MyCUHK Portal About CUHK Economics Message from our Chair"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-bai-yan-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/bai-yan/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/bai-yan/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/bai-yan/",
+      "title": "港中文社会科学院 · 经济学系 · BAI Yan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6e229f806f980798f859b81dd6e550a3fcc786c45acf4b8e57c1c174c827fe2b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向/简介：International Economics Macroeconomics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-fernando-vega-redondo-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/fernando-vega-redondo/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/fernando-vega-redondo/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/fernando-vega-redondo/",
+      "title": "港中文社会科学院 · 经济学系 · VEGA-REDONDO Fernando 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5e13a023d5e2303a4d297355891aba9ed5c640b94271a5c297c41f5ae9a63058",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Game Theory Network Theory Learning, Development, Political Economy Biography"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-dr-chen-meichen-2-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/dr-chen-meichen-2/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/dr-chen-meichen-2/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/dr-chen-meichen-2/",
+      "title": "港中文社会科学院 · 经济学系 · CHEN Meichen 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "185973c9867313f0f51059164e97b0c4616fbfd6c34a83c32b094b1498e71aa8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：Industrial Organization Marketing Information Economics Game Theory Technology CUHK MyCUHK Portal About CUHK Economics Message from our Chair"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-zhang-ning-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-zhang-ning/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-zhang-ning/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-zhang-ning/",
+      "title": "港中文社会科学院 · 经济学系 · ZHANG Ning 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "abd0f655b7d30ba3fcd7d88ee507941d27b0aec0de9dd0ffc7dd095bde5cd80f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Labor Economics Applied Microeconomics Biography"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-dr-wang-xin-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/dr-wang-xin/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/dr-wang-xin/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/dr-wang-xin/",
+      "title": "港中文社会科学院 · 经济学系 · WANG Xin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8598977765eb58a00f19f633426f9ae744e463a7e0e3b5c68d5d5b40111b865c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Fellow；官网研究方向/简介：Public Economics Economic Development Applied Microeconomics Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-dr-yung-chor-wing-linda-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-yung-chor-wing-linda/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-yung-chor-wing-linda/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-yung-chor-wing-linda/",
+      "title": "港中文社会科学院 · 经济学系 · YUNG Chor Wing, Linda 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f4faa44f17b5113c1b017da75366bb5dbd7232feec78c58f001e1053931099b5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Labour Economics Industrial Organization Biography"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-dr-yip-sau-leung-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/dr-yip-sau-leung/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/dr-yip-sau-leung/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/dr-yip-sau-leung/",
+      "title": "港中文社会科学院 · 经济学系 · YIP Sau Leung 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "43312621b4c69b519dbdea276c830137cb0c41cf842931b73734d17ce1d9ba86",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：International Monetary Economics Chinese Economy Exchange Rate Systems and Exchange Rate Policies, especially in China, Singapore and Hong Kong Exchange Rate and Macroeconomic Policies Characteristics of Asset Bubbles an"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-dr-yan-wai-hin-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-yan-wai-hin/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-yan-wai-hin/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-yan-wai-hin/",
+      "title": "港中文社会科学院 · 经济学系 · YAN Wai Hin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "90bdd796fa72ace8ae2f79a700a3ff14090c536e7a58b8057ced67dd1f71a35a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Economy of Hong Kong Microeconomics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-dr-woo-wai-chiu-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-woo-wai-chiu/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-woo-wai-chiu/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-woo-wai-chiu/",
+      "title": "港中文社会科学院 · 经济学系 · WOO Wai-chiu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "345c23a30a04887ad88a2d311a6d6963223756ffc90cf5f8f0dd12bc3426bee5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Social status-seeking under imperfect market Social choice theory of paternalism Economics education Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-dr-mok-kai-chung-wallace-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-mok-kai-chung-wallace/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-mok-kai-chung-wallace/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-mok-kai-chung-wallace/",
+      "title": "港中文社会科学院 · 经济学系 · MOK Kai Chung, Wallace 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fbc6b8ca486b6a3c1e12bb784ec8ecb7b38b49b32520d5b848e117a90bf895a2",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Public Finance Labor Economics Applied Econometrics Household Surveys Design Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-ms-leung-yuk-chun-priscilla-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/ms-leung-yuk-chun-priscilla/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/ms-leung-yuk-chun-priscilla/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/ms-leung-yuk-chun-priscilla/",
+      "title": "港中文社会科学院 · 经济学系 · LEUNG Yuk Chun, Priscilla 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3ad0b1f1d66b53dd9e6602cf6d4493a498f905775cfdd52b5ea79d617cc0221b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Banking and Finance Monetary Economics Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-dr-leung-chi-ming-michael-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/dr-leung-chi-ming-michael/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/dr-leung-chi-ming-michael/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/dr-leung-chi-ming-michael/",
+      "title": "港中文社会科学院 · 经济学系 · LEUNG Chi Ming, Michael 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "921d69efff4354934ac0dd1df75abe4117c083b4b870b5e597ace7f2411960dc",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：Part-time Lecturer, Department of Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-dr-ip-tak-sang-hugo-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-ip-tak-sang-hugo/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-ip-tak-sang-hugo/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-ip-tak-sang-hugo/",
+      "title": "港中文社会科学院 · 经济学系 · IP Tak Sang, Hugo 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b9d337c7484cfce9630d75b659ae11b9e4584fcd583d4f3cb4b82e798f076341",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Financial Economics Capital Markets Investment"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-dr-ho-cheuk-yin-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-ho-cheuk-yin/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-ho-cheuk-yin/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-ho-cheuk-yin/",
+      "title": "港中文社会科学院 · 经济学系 · HO Cheuk Yin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "adeeb36915aa9e1d9610eede8707acd9018c457920d2a7efab037f6d4ea99e42",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Applied Econometrics Data Analytics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-dr-chow-yan-chi-vinci-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-chow-yan-chi-vinci/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-chow-yan-chi-vinci/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-chow-yan-chi-vinci/",
+      "title": "港中文社会科学院 · 经济学系 · CHOW Yan Chi, Vinci 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8124f7f9af2fc2f796d9ad9de95789ad8c5ca3f24800283b0ba700e9cc3cbeab",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Behavioral Economics Experimental Economics Machine Learning Biography"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-zhang-junsen-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-zhang-junsen/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-zhang-junsen/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-zhang-junsen/",
+      "title": "港中文社会科学院 · 经济学系 · ZHANG Junsen 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "507b2717277a15b0c6d75f84c385ffda5baf8133739fc83b9376320f315fe919",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Emeritus Professor；官网研究方向/简介：Labour and Family Economics Applied Econometrics Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-yip-chong-kee-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-yip-chong-kee/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-yip-chong-kee/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-yip-chong-kee/",
+      "title": "港中文社会科学院 · 经济学系 · YIP Chong Kee 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e8ec674b0482ff3537ea0e8a9f7ce1a8bcafeb43e8e8db857fba88a295f1ce02",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：Macroeconomic Theory Open Economy Macroeconomics Growth Theory Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-sung-yun-wing-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-sung-yun-wing/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-sung-yun-wing/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-sung-yun-wing/",
+      "title": "港中文社会科学院 · 经济学系 · SUNG Yun Wing 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "37b38a6b2416c76f80805ac9dec705916860316ab07c58a84254d7b14785d6f7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：Trade and Development Economy of China and Hong Kong Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-liu-pak-wai-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-liu-pak-wai/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-liu-pak-wai/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-liu-pak-wai/",
+      "title": "港中文社会科学院 · 经济学系 · LIU Pak Wai 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bcba73f770dc0674758655845ac6e05b7b4e1be54c090a597c72653796f0ca7f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Emeritus Professor；官网研究方向/简介：Labour Economics Applied Economic Theory Economy of Hong Kong CUHK MyCUHK Portal About CUHK Economics Message from our Chair"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-leung-patrick-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-leung-patrick/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-leung-patrick/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-leung-patrick/",
+      "title": "港中文社会科学院 · 经济学系 · LEUNG Patrick 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c729e2510c170fab5afb6c11e458193c8cc7803ead9a6acbc892f5ae6662e782",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：Economic History Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-kwong-kai-sun-sunny-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-kwong-kai-sun-sunny/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-kwong-kai-sun-sunny/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-kwong-kai-sun-sunny/",
+      "title": "港中文社会科学院 · 经济学系 · KWONG Kai Sun, Sunny 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8a200273b1467d4cc4236ad7b0a23ea722c0930502ea2856b5e27d21ea9ca166",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：Microeconomic Theory Financial Economics Industrial Organization Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-zhang-yifan-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-zhang-yifan/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-zhang-yifan/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-zhang-yifan/",
+      "title": "港中文社会科学院 · 经济学系 · ZHANG Yifan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "11c1a53f1b9cd204755602ec14353f67ed70acb6d4f6c1564b3226185932c226",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Chinese Economy International Trade and FDI"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-yang-xiaohan-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-yang-xiaohan/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-yang-xiaohan/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-yang-xiaohan/",
+      "title": "港中文社会科学院 · 经济学系 · YANG Xiaohan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6ba2bfc5342cef4387de86e0a6cb782159d2c49a2b98553e9637c46a7cb9570e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Development Economics Field Survey Digital Economy Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-shi-zhentao-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-shi-zhentao/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-shi-zhentao/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-shi-zhentao/",
+      "title": "港中文社会科学院 · 经济学系 · SHI Zhentao 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "97c2b0e85126c76f34ce260727bc7b36d990e55567d7c7103826fa92a0dfac41",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Econometric Theory Applied Econometrics Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-shi-ce-matthew-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-shi-ce-matthew/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-shi-ce-matthew/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-shi-ce-matthew/",
+      "title": "港中文社会科学院 · 经济学系 · SHI Ce, Matthew 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3f2076c85686ca67f67e24ecf817bf3a20575a0b7d3b91334bda06a00a0d352e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Industrial Organization Applied Microeconomics Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-sheng-liugang-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-sheng-liugang/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-sheng-liugang/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-sheng-liugang/",
+      "title": "港中文社会科学院 · 经济学系 · SHENG Liugang 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "913e5a8780ffa7f70380f069df6fb397a75bd26c7e51b46338848c0df9efa6cb",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：International Economics Development Economics Applied Econometrics Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-ng-ka-ho-travis-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-ng-ka-ho-travis/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-ng-ka-ho-travis/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-ng-ka-ho-travis/",
+      "title": "港中文社会科学院 · 经济学系 · NG Ka Ho, Travis 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5b1d99dc9b9976b95b31ea0fa18c16121e76bfd04623ffacec67ce004e993caa",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Industrial Organization Applied Economic Theory Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-pei-guangyu-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-pei-guangyu/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-pei-guangyu/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-pei-guangyu/",
+      "title": "港中文社会科学院 · 经济学系 · PEI Guangyu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5d50c902c91d1de7383232f9c1e0cb7dc01afd9691cd3f11413286afaf2760d9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Macroeconomics Business Cycles with Information Friction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-lu-xun-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lu-xun/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lu-xun/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lu-xun/",
+      "title": "港中文社会科学院 · 经济学系 · LU Xun 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "99c213742d962f8c21c345ad4002533d9172872027182f5f74d6e1727a05d6a3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Econometric Theory Applied Econometrics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-lyu-dan-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lyu-dan/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lyu-dan/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lyu-dan/",
+      "title": "港中文社会科学院 · 经济学系 · LYU Dan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "aba1781b82d39790594c5a15617b35e087714c23e960be1b1329833553650355",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：International Economics Macroeconomics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-lin-shu-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lin-shu/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lin-shu/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lin-shu/",
+      "title": "港中文社会科学院 · 经济学系 · LIN Shu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "64fe70aaf75e8e9c0f07db4cc918518e6175b417aac314e00a85d148a3452dff",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：International Finance Monetary Policy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-li-zhen-merrick-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-li-zhen-merrick/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-li-zhen-merrick/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-li-zhen-merrick/",
+      "title": "港中文社会科学院 · 经济学系 · LI Zhen Merrick 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bdc2dddb03cb3f10251a4140ad0176d8dfce88d68370789fb334af4c19243a75",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Financial Econometrics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-li-duozhe-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-li-duozhe/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-li-duozhe/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-li-duozhe/",
+      "title": "港中文社会科学院 · 经济学系 · LI Duozhe 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "99db6b6bdd48c0e0d86f33dc6ed026957b150186d803830222fa63bcce19f509",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Bargaining and Game Theory Applied Microeconomic Theory Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-hup-mark-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-hup-mark/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-hup-mark/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-hup-mark/",
+      "title": "港中文社会科学院 · 经济学系 · HUP Mark 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "87d167eaaff69d4d97a9b4bc5288b6a961c81592cecaeb0e7c934a81428a3f7a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Applied Microeconomics Economic History Public Economics Development Economics Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-huang-ji-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/prof-huang-ji/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/prof-huang-ji/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/prof-huang-ji/",
+      "title": "港中文社会科学院 · 经济学系 · HUANG Ji 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c79a4b430569f12f10a2f70147dafa58ee7d584b334b53fbecf516c470566db4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Fellow；官网研究方向/简介：Banking Macro-finance CUHK MyCUHK Portal About CUHK Economics Message from our Chair"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-he-wei-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-he-wei/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-he-wei/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-he-wei/",
+      "title": "港中文社会科学院 · 经济学系 · HE Wei 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6c9111b5dd2685d4e6a19b4b1ef53521c5249d01ff0307dda7ed120b44b2f7b9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Microeconomic Theory Game Theory Mechanism Design Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-fan-qingliang-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-fan-qingliang/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-fan-qingliang/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-fan-qingliang/",
+      "title": "港中文社会科学院 · 经济学系 · FAN Qingliang 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "373a8f583f55f1c7b00b9bb92e093031222d23723908758a4867bc4dda68c191",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Theoretical and Applied Econometrics Big Data Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-du-julan-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-du-julan/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-du-julan/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-du-julan/",
+      "title": "港中文社会科学院 · 经济学系 · DU Julan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b799e8b2f830f79abb3ad10af1608ae010de85a7d91050d1f22c9c7115fb8b73",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Financial Economics International Finance Applied Theory Development and Transition"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-devereux-kevin-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-devereux-kevin/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-devereux-kevin/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-devereux-kevin/",
+      "title": "港中文社会科学院 · 经济学系 · DEVEREUX Kevin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e9827a4b1ad96d1d016545bdf9d74b53b120611491c9672527afcdc7b2397516",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Labour Economics Health Economics Family Economics Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-chong-tai-leung-terence-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-chong-tai-leung-terence/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-chong-tai-leung-terence/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-chong-tai-leung-terence/",
+      "title": "港中文社会科学院 · 经济学系 · CHONG Tai Leung, Terence 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e24dccfa68c1102f6c7e31d8c4937ddb7a8d72703580ee45fe9140566aeaf3a9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Econometric Theory Time Series Analysis Technical Analysis of Financial Data Biography Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-cao-siying-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-cao-siying/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-cao-siying/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-cao-siying/",
+      "title": "港中文社会科学院 · 经济学系 · CAO Siying 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cd84584a7a9983599013db08f7fc7505d8a8bf266b83c95ee33d248a516786ca",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Industrial Organization Law and Economics Machine Learning Political Economy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-eco-prof-song-zheng-michael-profile-20261204",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-song-zheng-michael/",
+      "originalUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-song-zheng-michael/",
+      "retrievedUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-song-zheng-michael/",
+      "title": "港中文社会科学院 · 经济学系 · SONG Zheng, Michael 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "51be6c561af5c16962b29de2b207b5b24602e3c244b6ac84a4c23fc65f3d91c6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Professor, Department of Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-eco-directory",
+      "universityId": "cuhk",
+      "unit": "社会科学院 · 经济学系（Department of Economics）· 官方教职名录",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/",
+      "sourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网英文版教职名录全部 56 位教职个人页已逐页核读（新增 55 位，更新 1 位）。",
+      "profileLinksObserved": 56,
+      "census": {
+        "observedTotal": 56,
+        "profilesRead": 56,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "TAM Yin Chi, Terry",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/terry-yin-chi-tam/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-terry-yin-chi-tam-profile-20261204",
+            "facultyId": "cuhk-eco-terry-yin-chi-tam"
+          },
+          {
+            "name": "LIN Wei",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/wei-lin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-wei-lin-profile-20261204",
+            "facultyId": "cuhk-eco-wei-lin"
+          },
+          {
+            "name": "LOMYS Niccolò",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/niccolo-lomys/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-niccolo-lomys-profile-20261204",
+            "facultyId": "cuhk-eco-niccolo-lomys"
+          },
+          {
+            "name": "OKUMURA Koki",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/koki-okumura/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-koki-okumura-profile-20261204",
+            "facultyId": "cuhk-eco-koki-okumura"
+          },
+          {
+            "name": "ZHOU Weidi",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/weidi-zhou/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-weidi-zhou-profile-20261204",
+            "facultyId": "cuhk-eco-weidi-zhou"
+          },
+          {
+            "name": "LI Ming",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/li-ming/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-li-ming-profile-20261204",
+            "facultyId": "cuhk-eco-li-ming"
+          },
+          {
+            "name": "MARTIN James",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/james-martin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-james-martin-profile-20261204",
+            "facultyId": "cuhk-eco-james-martin"
+          },
+          {
+            "name": "CHOI Michael",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/michael-choi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-michael-choi-profile-20261204",
+            "facultyId": "cuhk-eco-michael-choi"
+          },
+          {
+            "name": "LEE Ying Ying",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/lee-ying-ying/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-lee-ying-ying-profile-20261204",
+            "facultyId": "cuhk-eco-lee-ying-ying"
+          },
+          {
+            "name": "MURAYAMA Kota",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/murayama-kota/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-murayama-kota-profile-20261204",
+            "facultyId": "cuhk-eco-murayama-kota"
+          },
+          {
+            "name": "ILCIUKAS Julius",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/ilciukas-julius-2/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-ilciukas-julius-2-profile-20261204",
+            "facultyId": "cuhk-eco-ilciukas-julius-2"
+          },
+          {
+            "name": "CUI Wei",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/cui-wei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-cui-wei-profile-20261204",
+            "facultyId": "cuhk-eco-cui-wei"
+          },
+          {
+            "name": "HUO Zhen",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/huo-zhen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-huo-zhen-profile-20261204",
+            "facultyId": "cuhk-eco-huo-zhen"
+          },
+          {
+            "name": "GHOSH Sambuddha",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/ghosh-sambuddha/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-ghosh-sambuddha-profile-20261204",
+            "facultyId": "cuhk-eco-ghosh-sambuddha"
+          },
+          {
+            "name": "BAI Yan",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/bai-yan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-bai-yan-profile-20261204",
+            "facultyId": "cuhk-eco-bai-yan"
+          },
+          {
+            "name": "VEGA-REDONDO Fernando",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/fernando-vega-redondo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-fernando-vega-redondo-profile-20261204",
+            "facultyId": "cuhk-eco-fernando-vega-redondo"
+          },
+          {
+            "name": "CHEN Meichen",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/dr-chen-meichen-2/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-dr-chen-meichen-2-profile-20261204",
+            "facultyId": "cuhk-eco-dr-chen-meichen-2"
+          },
+          {
+            "name": "ZHANG Ning",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-zhang-ning/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-zhang-ning-profile-20261204",
+            "facultyId": "cuhk-eco-prof-zhang-ning"
+          },
+          {
+            "name": "WANG Xin",
+            "directoryPosition": "Research Fellow",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/dr-wang-xin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-dr-wang-xin-profile-20261204",
+            "facultyId": "cuhk-eco-dr-wang-xin"
+          },
+          {
+            "name": "YUNG Chor Wing, Linda",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-yung-chor-wing-linda/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-dr-yung-chor-wing-linda-profile-20261204",
+            "facultyId": "cuhk-eco-dr-yung-chor-wing-linda"
+          },
+          {
+            "name": "YIP Sau Leung",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/dr-yip-sau-leung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-dr-yip-sau-leung-profile-20261204",
+            "facultyId": "cuhk-eco-dr-yip-sau-leung"
+          },
+          {
+            "name": "YAN Wai Hin",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-yan-wai-hin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-dr-yan-wai-hin-profile-20261204",
+            "facultyId": "cuhk-eco-dr-yan-wai-hin"
+          },
+          {
+            "name": "WOO Wai-chiu",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-woo-wai-chiu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-dr-woo-wai-chiu-profile-20261204",
+            "facultyId": "cuhk-eco-dr-woo-wai-chiu"
+          },
+          {
+            "name": "MOK Kai Chung, Wallace",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-mok-kai-chung-wallace/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-dr-mok-kai-chung-wallace-profile-20261204",
+            "facultyId": "cuhk-eco-dr-mok-kai-chung-wallace"
+          },
+          {
+            "name": "LEUNG Yuk Chun, Priscilla",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/ms-leung-yuk-chun-priscilla/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-ms-leung-yuk-chun-priscilla-profile-20261204",
+            "facultyId": "cuhk-eco-ms-leung-yuk-chun-priscilla"
+          },
+          {
+            "name": "LEUNG Chi Ming, Michael",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/dr-leung-chi-ming-michael/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-dr-leung-chi-ming-michael-profile-20261204",
+            "facultyId": "cuhk-eco-dr-leung-chi-ming-michael"
+          },
+          {
+            "name": "IP Tak Sang, Hugo",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-ip-tak-sang-hugo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-dr-ip-tak-sang-hugo-profile-20261204",
+            "facultyId": "cuhk-eco-dr-ip-tak-sang-hugo"
+          },
+          {
+            "name": "HO Cheuk Yin",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-ho-cheuk-yin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-dr-ho-cheuk-yin-profile-20261204",
+            "facultyId": "cuhk-eco-dr-ho-cheuk-yin"
+          },
+          {
+            "name": "CHOW Yan Chi, Vinci",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-chow-yan-chi-vinci/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-dr-chow-yan-chi-vinci-profile-20261204",
+            "facultyId": "cuhk-eco-dr-chow-yan-chi-vinci"
+          },
+          {
+            "name": "ZHANG Junsen",
+            "directoryPosition": "Emeritus Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-zhang-junsen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-zhang-junsen-profile-20261204",
+            "facultyId": "cuhk-eco-prof-zhang-junsen"
+          },
+          {
+            "name": "YIP Chong Kee",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-yip-chong-kee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-yip-chong-kee-profile-20261204",
+            "facultyId": "cuhk-eco-prof-yip-chong-kee"
+          },
+          {
+            "name": "SUNG Yun Wing",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-sung-yun-wing/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-sung-yun-wing-profile-20261204",
+            "facultyId": "cuhk-eco-prof-sung-yun-wing"
+          },
+          {
+            "name": "LIU Pak Wai",
+            "directoryPosition": "Emeritus Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-liu-pak-wai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-liu-pak-wai-profile-20261204",
+            "facultyId": "cuhk-eco-prof-liu-pak-wai"
+          },
+          {
+            "name": "LEUNG Patrick",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-leung-patrick/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-leung-patrick-profile-20261204",
+            "facultyId": "cuhk-eco-prof-leung-patrick"
+          },
+          {
+            "name": "KWONG Kai Sun, Sunny",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-kwong-kai-sun-sunny/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-kwong-kai-sun-sunny-profile-20261204",
+            "facultyId": "cuhk-eco-prof-kwong-kai-sun-sunny"
+          },
+          {
+            "name": "ZHANG Yifan",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-zhang-yifan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-zhang-yifan-profile-20261204",
+            "facultyId": "cuhk-eco-prof-zhang-yifan"
+          },
+          {
+            "name": "YANG Xiaohan",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-yang-xiaohan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-yang-xiaohan-profile-20261204",
+            "facultyId": "cuhk-eco-prof-yang-xiaohan"
+          },
+          {
+            "name": "SHI Zhentao",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-shi-zhentao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-shi-zhentao-profile-20261204",
+            "facultyId": "cuhk-bus-dot-shi-zhen-tao"
+          },
+          {
+            "name": "SHI Ce, Matthew",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-shi-ce-matthew/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-shi-ce-matthew-profile-20261204",
+            "facultyId": "cuhk-eco-prof-shi-ce-matthew"
+          },
+          {
+            "name": "SHENG Liugang",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-sheng-liugang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-sheng-liugang-profile-20261204",
+            "facultyId": "cuhk-eco-prof-sheng-liugang"
+          },
+          {
+            "name": "NG Ka Ho, Travis",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-ng-ka-ho-travis/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-ng-ka-ho-travis-profile-20261204",
+            "facultyId": "cuhk-eco-prof-ng-ka-ho-travis"
+          },
+          {
+            "name": "PEI Guangyu",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-pei-guangyu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-pei-guangyu-profile-20261204",
+            "facultyId": "cuhk-eco-prof-pei-guangyu"
+          },
+          {
+            "name": "LU Xun",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lu-xun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-lu-xun-profile-20261204",
+            "facultyId": "cuhk-eco-prof-lu-xun"
+          },
+          {
+            "name": "LYU Dan",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lyu-dan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-lyu-dan-profile-20261204",
+            "facultyId": "cuhk-eco-prof-lyu-dan"
+          },
+          {
+            "name": "LIN Shu",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lin-shu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-lin-shu-profile-20261204",
+            "facultyId": "cuhk-eco-prof-lin-shu"
+          },
+          {
+            "name": "LI Zhen Merrick",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-li-zhen-merrick/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-li-zhen-merrick-profile-20261204",
+            "facultyId": "cuhk-eco-prof-li-zhen-merrick"
+          },
+          {
+            "name": "LI Duozhe",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-li-duozhe/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-li-duozhe-profile-20261204",
+            "facultyId": "cuhk-eco-prof-li-duozhe"
+          },
+          {
+            "name": "HUP Mark",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-hup-mark/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-hup-mark-profile-20261204",
+            "facultyId": "cuhk-eco-prof-hup-mark"
+          },
+          {
+            "name": "HUANG Ji",
+            "directoryPosition": "Research Fellow",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/prof-huang-ji/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-huang-ji-profile-20261204",
+            "facultyId": "cuhk-eco-prof-huang-ji"
+          },
+          {
+            "name": "HE Wei",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-he-wei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-he-wei-profile-20261204",
+            "facultyId": "cuhk-eco-prof-he-wei"
+          },
+          {
+            "name": "FAN Qingliang",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-fan-qingliang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-fan-qingliang-profile-20261204",
+            "facultyId": "cuhk-eco-prof-fan-qingliang"
+          },
+          {
+            "name": "DU Julan",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-du-julan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-du-julan-profile-20261204",
+            "facultyId": "cuhk-eco-prof-du-julan"
+          },
+          {
+            "name": "DEVEREUX Kevin",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-devereux-kevin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-devereux-kevin-profile-20261204",
+            "facultyId": "cuhk-eco-prof-devereux-kevin"
+          },
+          {
+            "name": "CHONG Tai Leung, Terence",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-chong-tai-leung-terence/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-chong-tai-leung-terence-profile-20261204",
+            "facultyId": "cuhk-eco-prof-chong-tai-leung-terence"
+          },
+          {
+            "name": "CAO Siying",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-cao-siying/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-cao-siying-profile-20261204",
+            "facultyId": "cuhk-eco-prof-cao-siying"
+          },
+          {
+            "name": "SONG Zheng, Michael",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-song-zheng-michael/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-eco-prof-song-zheng-michael-profile-20261204",
+            "facultyId": "cuhk-eco-prof-song-zheng-michael"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "社会科学院 · 经济学系（Department of Economics）· 官方教职名录",
+      "url": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "scopeNote": "全部 56 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-eco-terry-yin-chi-tam",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "TAM Yin Chi, Terry",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/terry-yin-chi-tam/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/terry-yin-chi-tam/",
+      "summary": "官网研究方向/简介：Microeconomic Theory Game Theory Information Economics Biography Research",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-terry-yin-chi-tam-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-terry-yin-chi-tam-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-terry-yin-chi-tam-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-wei-lin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LIN Wei",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/wei-lin/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/wei-lin/",
+      "summary": "官网研究方向/简介：learning and matching frictions in technology adoption, migration market, and firm-to-firm network Biography",
+      "researchKeywords": [
+        "learning",
+        "matching frictions in technology adoption",
+        "migration market",
+        "firm-to-firm network Biography"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-wei-lin-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-wei-lin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-wei-lin-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-niccolo-lomys",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LOMYS Niccolò",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/niccolo-lomys/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/niccolo-lomys/",
+      "summary": "官网研究方向/简介：Microeconomic Theory Game Theory Econometrics of Games Economics & Computation Biography",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-niccolo-lomys-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-niccolo-lomys-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-niccolo-lomys-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-koki-okumura",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "OKUMURA Koki",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/koki-okumura/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/koki-okumura/",
+      "summary": "官网研究方向/简介：Macroeconomics Economic Growth Firm Dynamics Biography",
+      "researchKeywords": [
+        "Macroeconomics Economic Growth Firm Dynamics Biography"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-koki-okumura-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-koki-okumura-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-koki-okumura-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-weidi-zhou",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "ZHOU Weidi",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/weidi-zhou/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/weidi-zhou/",
+      "summary": "官网研究方向/简介：Macroeconomics International Macroeconomics Biography",
+      "researchKeywords": [
+        "Macroeconomics International Macroeconomics Biography"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-weidi-zhou-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-weidi-zhou-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-weidi-zhou-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-li-ming",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LI Ming",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/li-ming/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/li-ming/",
+      "summary": "官网研究方向/简介：Applied Microeconomics Political Economy Urban Economics Chinese Economy Biography",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-eco-li-ming-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-li-ming-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-li-ming-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-james-martin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "MARTIN James",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/james-martin/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/james-martin/",
+      "summary": "官网研究方向/简介：Copula analysis Non-parametric methods Forecasting Biography",
+      "researchKeywords": [
+        "Copula analysis Non-parametric methods Forecasting Biography"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-james-martin-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-james-martin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-james-martin-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-michael-choi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CHOI Michael",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/michael-choi/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/michael-choi/",
+      "summary": "官网研究方向/简介：Monetary Economics Micro Theory Search and Matching Theory CUHK MyCUHK Portal About CUHK Economics Message from our Chair",
+      "researchKeywords": [
+        "Monetary Economics Micro Theory Search"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-michael-choi-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-michael-choi-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-michael-choi-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-lee-ying-ying",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LEE Ying Ying",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/lee-ying-ying/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/lee-ying-ying/",
+      "summary": "官网研究方向/简介：Econometric Theory Empirical Microeconomics CUHK MyCUHK Portal About CUHK Economics Message from our Chair",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-lee-ying-ying-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-lee-ying-ying-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-lee-ying-ying-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-murayama-kota",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "MURAYAMA Kota",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/murayama-kota/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/murayama-kota/",
+      "summary": "官网研究方向/简介：Microeconomic Theory Game Theory Network Economics CUHK MyCUHK Portal About CUHK Economics Message from our Chair",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-murayama-kota-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-murayama-kota-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-murayama-kota-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-ilciukas-julius-2",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "ILCIUKAS Julius",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/ilciukas-julius-2/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/ilciukas-julius-2/",
+      "summary": "官网研究方向/简介：Labor Economics Family Economics Applied Microeconometrics Biography",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-ilciukas-julius-2-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-ilciukas-julius-2-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-ilciukas-julius-2-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-cui-wei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CUI Wei",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/cui-wei/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/cui-wei/",
+      "summary": "官网研究方向/简介：Macroeconomics Financial Economics Biography Biography I work on the macro implications of frictional financial markets. Topics include capital reallocation, asset liquidity, monetary-fiscal interactions, and wealth inequality. CUHK MyCUHK…",
+      "researchKeywords": [
+        "asset liquidity",
+        "monetary-fiscal interacti"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-cui-wei-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-cui-wei-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-cui-wei-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Economics（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-huo-zhen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "HUO Zhen",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/huo-zhen/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/huo-zhen/",
+      "summary": "官网研究方向/简介：Macroeconomics CUHK MyCUHK Portal About CUHK Economics Message from our Chair",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-huo-zhen-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-huo-zhen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-huo-zhen-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-ghosh-sambuddha",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "GHOSH Sambuddha",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/ghosh-sambuddha/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/ghosh-sambuddha/",
+      "summary": "官网研究方向/简介：Game Theory Political Economy CUHK MyCUHK Portal About CUHK Economics Message from our Chair",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-eco-ghosh-sambuddha-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-ghosh-sambuddha-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-ghosh-sambuddha-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-bai-yan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "BAI Yan",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/bai-yan/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/visiting-scholars/bai-yan/",
+      "summary": "官网研究方向/简介：International Economics Macroeconomics",
+      "researchKeywords": [
+        "International Economics Macroeconomics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-bai-yan-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-bai-yan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-bai-yan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Economics（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-fernando-vega-redondo",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "VEGA-REDONDO Fernando",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/fernando-vega-redondo/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/fernando-vega-redondo/",
+      "summary": "官网研究方向/简介：Game Theory Network Theory Learning, Development, Political Economy Biography",
+      "researchKeywords": [
+        "Game Theory Network Theory Learning",
+        "Development",
+        "Political Economy Biography"
+      ],
+      "topics": [
+        "经济与管理",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-eco-fernando-vega-redondo-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-fernando-vega-redondo-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-fernando-vega-redondo-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-dr-chen-meichen-2",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CHEN Meichen",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/dr-chen-meichen-2/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/dr-chen-meichen-2/",
+      "summary": "官网研究方向/简介：Industrial Organization Marketing Information Economics Game Theory Technology CUHK MyCUHK Portal About CUHK Economics Message from our Chair",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-dr-chen-meichen-2-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-dr-chen-meichen-2-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-dr-chen-meichen-2-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-prof-zhang-ning",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "ZHANG Ning",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-zhang-ning/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-zhang-ning/",
+      "summary": "官网研究方向/简介：Labor Economics Applied Microeconomics Biography",
+      "researchKeywords": [
+        "Labor Economics Applied Microeconomics Biography"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-zhang-ning-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-zhang-ning-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-zhang-ning-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-dr-wang-xin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "WANG Xin",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Research Fellow",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/dr-wang-xin/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/dr-wang-xin/",
+      "summary": "官网研究方向/简介：Public Economics Economic Development Applied Microeconomics Biography Research",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-dr-wang-xin-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-dr-wang-xin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-dr-wang-xin-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Research Fellow（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-dr-yung-chor-wing-linda",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "YUNG Chor Wing, Linda",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-yung-chor-wing-linda/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-yung-chor-wing-linda/",
+      "summary": "官网研究方向/简介：Labour Economics Industrial Organization Biography",
+      "researchKeywords": [
+        "Labour Economics Industrial Organization Biography"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-dr-yung-chor-wing-linda-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-dr-yung-chor-wing-linda-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-dr-yung-chor-wing-linda-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-dr-yip-sau-leung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "YIP Sau Leung",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/dr-yip-sau-leung/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/dr-yip-sau-leung/",
+      "summary": "官网研究方向/简介：International Monetary Economics Chinese Economy Exchange Rate Systems and Exchange Rate Policies, especially in China, Singapore and Hong Kong Exchange Rate and Macroeconomic Policies Characteristics of Asset Bubbles and Financial Crises…",
+      "researchKeywords": [
+        "Exchange Rate Policies",
+        "especially in China",
+        "Singapore",
+        "Hong Kong Exchange Rate",
+        "Macroeconomic Policies Characteristics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-dr-yip-sau-leung-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-dr-yip-sau-leung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-dr-yip-sau-leung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-dr-yan-wai-hin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "YAN Wai Hin",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-yan-wai-hin/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-yan-wai-hin/",
+      "summary": "官网研究方向/简介：Economy of Hong Kong Microeconomics",
+      "researchKeywords": [
+        "Economy of Hong Kong Microeconomics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-dr-yan-wai-hin-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-dr-yan-wai-hin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-dr-yan-wai-hin-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-dr-woo-wai-chiu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "WOO Wai-chiu",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-woo-wai-chiu/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-woo-wai-chiu/",
+      "summary": "官网研究方向/简介：Social status-seeking under imperfect market Social choice theory of paternalism Economics education Biography Research",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理",
+        "教育学",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-eco-dr-woo-wai-chiu-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-dr-woo-wai-chiu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-dr-woo-wai-chiu-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-dr-mok-kai-chung-wallace",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "MOK Kai Chung, Wallace",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-mok-kai-chung-wallace/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-mok-kai-chung-wallace/",
+      "summary": "官网研究方向/简介：Public Finance Labor Economics Applied Econometrics Household Surveys Design Biography Research",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-dr-mok-kai-chung-wallace-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-dr-mok-kai-chung-wallace-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-dr-mok-kai-chung-wallace-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-ms-leung-yuk-chun-priscilla",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LEUNG Yuk Chun, Priscilla",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/ms-leung-yuk-chun-priscilla/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/ms-leung-yuk-chun-priscilla/",
+      "summary": "官网研究方向/简介：Banking and Finance Monetary Economics Biography Research",
+      "researchKeywords": [
+        "Banking",
+        "Finance Monetary Economics Biography Research"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-ms-leung-yuk-chun-priscilla-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-ms-leung-yuk-chun-priscilla-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-ms-leung-yuk-chun-priscilla-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-dr-leung-chi-ming-michael",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LEUNG Chi Ming, Michael",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/dr-leung-chi-ming-michael/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/dr-leung-chi-ming-michael/",
+      "summary": "官网研究方向/简介：Part-time Lecturer, Department of Economics",
+      "researchKeywords": [
+        "Part-time Lecturer",
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-dr-leung-chi-ming-michael-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-dr-leung-chi-ming-michael-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-dr-leung-chi-ming-michael-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-dr-ip-tak-sang-hugo",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "IP Tak Sang, Hugo",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-ip-tak-sang-hugo/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-ip-tak-sang-hugo/",
+      "summary": "官网研究方向/简介：Financial Economics Capital Markets Investment",
+      "researchKeywords": [
+        "Financial Economics Capital Markets Investment"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-dr-ip-tak-sang-hugo-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-dr-ip-tak-sang-hugo-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-dr-ip-tak-sang-hugo-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-dr-ho-cheuk-yin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "HO Cheuk Yin",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-ho-cheuk-yin/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-ho-cheuk-yin/",
+      "summary": "官网研究方向/简介：Applied Econometrics Data Analytics",
+      "researchKeywords": [
+        "Applied Econometrics Data Analytics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-dr-ho-cheuk-yin-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-dr-ho-cheuk-yin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-dr-ho-cheuk-yin-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-dr-chow-yan-chi-vinci",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CHOW Yan Chi, Vinci",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-chow-yan-chi-vinci/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/dr-chow-yan-chi-vinci/",
+      "summary": "官网研究方向/简介：Behavioral Economics Experimental Economics Machine Learning Biography",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cuhk-eco-dr-chow-yan-chi-vinci-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-dr-chow-yan-chi-vinci-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-dr-chow-yan-chi-vinci-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-prof-zhang-junsen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "ZHANG Junsen",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Emeritus Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-zhang-junsen/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-zhang-junsen/",
+      "summary": "官网研究方向/简介：Labour and Family Economics Applied Econometrics Biography Research",
+      "researchKeywords": [
+        "Labour",
+        "Family Economics Applied Econometrics Biography Research"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-zhang-junsen-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-zhang-junsen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-zhang-junsen-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Emeritus Professor（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-prof-yip-chong-kee",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "YIP Chong Kee",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-yip-chong-kee/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-yip-chong-kee/",
+      "summary": "官网研究方向/简介：Macroeconomic Theory Open Economy Macroeconomics Growth Theory Biography Research",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-yip-chong-kee-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-yip-chong-kee-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-yip-chong-kee-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-prof-sung-yun-wing",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "SUNG Yun Wing",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-sung-yun-wing/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-sung-yun-wing/",
+      "summary": "官网研究方向/简介：Trade and Development Economy of China and Hong Kong Biography Research",
+      "researchKeywords": [
+        "Trade",
+        "Development Economy of China",
+        "Hong Kong Biography Research"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-sung-yun-wing-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-sung-yun-wing-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-sung-yun-wing-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-prof-liu-pak-wai",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LIU Pak Wai",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Emeritus Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-liu-pak-wai/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-liu-pak-wai/",
+      "summary": "官网研究方向/简介：Labour Economics Applied Economic Theory Economy of Hong Kong CUHK MyCUHK Portal About CUHK Economics Message from our Chair",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-liu-pak-wai-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-liu-pak-wai-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-liu-pak-wai-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Emeritus Professor（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-prof-leung-patrick",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LEUNG Patrick",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-leung-patrick/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-leung-patrick/",
+      "summary": "官网研究方向/简介：Economic History Research",
+      "researchKeywords": [
+        "Economic History Research"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-leung-patrick-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-leung-patrick-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-leung-patrick-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-prof-kwong-kai-sun-sunny",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "KWONG Kai Sun, Sunny",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-kwong-kai-sun-sunny/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/adjunct-professors-part-time-lecturers/prof-kwong-kai-sun-sunny/",
+      "summary": "官网研究方向/简介：Microeconomic Theory Financial Economics Industrial Organization Biography Research",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-kwong-kai-sun-sunny-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-kwong-kai-sun-sunny-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-kwong-kai-sun-sunny-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-prof-zhang-yifan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "ZHANG Yifan",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-zhang-yifan/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-zhang-yifan/",
+      "summary": "官网研究方向/简介：Chinese Economy International Trade and FDI",
+      "researchKeywords": [
+        "Chinese Economy International Trade",
+        "FDI"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-zhang-yifan-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-zhang-yifan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-zhang-yifan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-prof-yang-xiaohan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "YANG Xiaohan",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-yang-xiaohan/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-yang-xiaohan/",
+      "summary": "官网研究方向/简介：Development Economics Field Survey Digital Economy Biography Research",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-yang-xiaohan-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-yang-xiaohan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-yang-xiaohan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-prof-shi-ce-matthew",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "SHI Ce, Matthew",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-shi-ce-matthew/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-shi-ce-matthew/",
+      "summary": "官网研究方向/简介：Industrial Organization Applied Microeconomics Biography Research",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-shi-ce-matthew-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-shi-ce-matthew-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-shi-ce-matthew-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-prof-sheng-liugang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "SHENG Liugang",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-sheng-liugang/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-sheng-liugang/",
+      "summary": "官网研究方向/简介：International Economics Development Economics Applied Econometrics Biography Research",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-sheng-liugang-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-sheng-liugang-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-sheng-liugang-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-prof-ng-ka-ho-travis",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "NG Ka Ho, Travis",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-ng-ka-ho-travis/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-ng-ka-ho-travis/",
+      "summary": "官网研究方向/简介：Industrial Organization Applied Economic Theory Biography Research",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-ng-ka-ho-travis-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-ng-ka-ho-travis-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-ng-ka-ho-travis-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-prof-pei-guangyu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "PEI Guangyu",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-pei-guangyu/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-pei-guangyu/",
+      "summary": "官网研究方向/简介：Macroeconomics Business Cycles with Information Friction",
+      "researchKeywords": [
+        "Macroeconomics Business Cycles with Information Friction"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-pei-guangyu-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-pei-guangyu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-pei-guangyu-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-prof-lu-xun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LU Xun",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lu-xun/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lu-xun/",
+      "summary": "官网研究方向/简介：Econometric Theory Applied Econometrics",
+      "researchKeywords": [
+        "Econometric Theory Applied Econometrics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-lu-xun-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-lu-xun-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-lu-xun-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-prof-lyu-dan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LYU Dan",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lyu-dan/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lyu-dan/",
+      "summary": "官网研究方向/简介：International Economics Macroeconomics",
+      "researchKeywords": [
+        "International Economics Macroeconomics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-lyu-dan-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-lyu-dan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-lyu-dan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-prof-lin-shu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LIN Shu",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lin-shu/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-lin-shu/",
+      "summary": "官网研究方向/简介：International Finance Monetary Policy",
+      "researchKeywords": [
+        "International Finance Monetary Policy"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-lin-shu-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-lin-shu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-lin-shu-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-prof-li-zhen-merrick",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LI Zhen Merrick",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-li-zhen-merrick/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-li-zhen-merrick/",
+      "summary": "官网研究方向/简介：Financial Econometrics",
+      "researchKeywords": [
+        "Financial Econometrics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-li-zhen-merrick-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-li-zhen-merrick-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-li-zhen-merrick-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-prof-li-duozhe",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LI Duozhe",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-li-duozhe/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-li-duozhe/",
+      "summary": "官网研究方向/简介：Bargaining and Game Theory Applied Microeconomic Theory Biography Research",
+      "researchKeywords": [
+        "Bargaining",
+        "Game Theory Applied Microeconomic Theory Biography Research"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-li-duozhe-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-li-duozhe-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-li-duozhe-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-prof-hup-mark",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "HUP Mark",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-hup-mark/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-hup-mark/",
+      "summary": "官网研究方向/简介：Applied Microeconomics Economic History Public Economics Development Economics Biography Research",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-hup-mark-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-hup-mark-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-hup-mark-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-prof-huang-ji",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "HUANG Ji",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Research Fellow",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/prof-huang-ji/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/research-staff/prof-huang-ji/",
+      "summary": "官网研究方向/简介：Banking Macro-finance CUHK MyCUHK Portal About CUHK Economics Message from our Chair",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-huang-ji-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-huang-ji-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-huang-ji-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Research Fellow（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-eco-prof-he-wei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "HE Wei",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-he-wei/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-he-wei/",
+      "summary": "官网研究方向/简介：Microeconomic Theory Game Theory Mechanism Design Biography Research",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-he-wei-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-he-wei-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-he-wei-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-prof-fan-qingliang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "FAN Qingliang",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-fan-qingliang/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-fan-qingliang/",
+      "summary": "官网研究方向/简介：Theoretical and Applied Econometrics Big Data Biography Research",
+      "researchKeywords": [
+        "Theoretical",
+        "Applied Econometrics Big Data Biography Research"
+      ],
+      "topics": [
+        "经济与管理",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-fan-qingliang-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-fan-qingliang-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-fan-qingliang-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-prof-du-julan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "DU Julan",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-du-julan/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-du-julan/",
+      "summary": "官网研究方向/简介：Financial Economics International Finance Applied Theory Development and Transition",
+      "researchKeywords": [
+        "Transition"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-du-julan-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-du-julan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-du-julan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-prof-devereux-kevin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "DEVEREUX Kevin",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-devereux-kevin/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-devereux-kevin/",
+      "summary": "官网研究方向/简介：Labour Economics Health Economics Family Economics Biography Research",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-devereux-kevin-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-devereux-kevin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-devereux-kevin-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-prof-chong-tai-leung-terence",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CHONG Tai Leung, Terence",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-chong-tai-leung-terence/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-chong-tai-leung-terence/",
+      "summary": "官网研究方向/简介：Econometric Theory Time Series Analysis Technical Analysis of Financial Data Biography Research",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-chong-tai-leung-terence-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-chong-tai-leung-terence-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-chong-tai-leung-terence-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-prof-cao-siying",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CAO Siying",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-cao-siying/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-cao-siying/",
+      "summary": "官网研究方向/简介：Industrial Organization Law and Economics Machine Learning Political Economy",
+      "researchKeywords": [
+        "Industrial Organization Law",
+        "Economics Machine Learning Political Economy"
+      ],
+      "topics": [
+        "经济与管理",
+        "人文与社会科学",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-cao-siying-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-cao-siying-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-cao-siying-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-eco-prof-song-zheng-michael",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "SONG Zheng, Michael",
+      "department": "社会科学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-song-zheng-michael/",
+      "reviewedProfileUrl": "https://www.econ.cuhk.edu.hk/en/about/people/faculty/regular-faculty-members/prof-song-zheng-michael/",
+      "summary": "官网研究方向/简介：Professor, Department of Economics",
+      "researchKeywords": [
+        "Professor",
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-eco-prof-song-zheng-michael-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-song-zheng-michael-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-eco-prof-song-zheng-michael-profile-20261204"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "cuhk-bus-dot-shi-zhen-tao",
+      "sourceIds": [
+        "cuhk-eco-prof-shi-zhentao-profile-20261204",
+        "cuhk-eco-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-eco-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-eco-prof-shi-zhentao-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "researchKeywords": [
+        "Econometric Theory Applied Econometrics Biography Research"
+      ],
+      "topics": [
+        "经济与管理"
+      ]
+    }
+  ]
+}
