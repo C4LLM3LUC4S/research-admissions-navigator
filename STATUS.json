@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a87",
-  "stage": "港理工商学院全系收官（MM）+ 港理工英文传意（ENGL）+ 港科大广州未来技术学院（红鸟硕士基地）",
+  "version": "0.1.0a88",
+  "stage": "突破 200 份官方名录与 4,350+ 导师：港大地理系（32）+ 港科大广州社会枢纽全四学域（102）",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -9,15 +9,15 @@
     "universities": 7,
     "programme_or_route_cards": 192,
     "degree_routes": 326,
-    "faculty": 4246,
-    "official_sources": 6208,
+    "faculty": 4351,
+    "official_sources": 6327,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
-    "official_directory_entries": 198,
+    "official_directory_entries": 200,
     "teacher_linked_sources": 963,
-    "total_sources": 7147,
+    "total_sources": 7266,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,11 +502,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "港理工管理及市场学系 MM（72/144实读）入库，实现港理工商学院 3/3 全覆盖",
-    "港理工英文及传意学系 ENGL（53/56实读）入库",
-    "港科大（广州）未来技术学院 · 红鸟硕士基地（14/25实读）入库"
+    "港大地理系（Department of Geography）全部 32 位全职教职人员逐页核读入库",
+    "港科大（广州）社会枢纽全部四学域（UGOD/FTEC/CNCC/IPE，102人名录：85实读+17超时）入库，港科大广州四大枢纽与未来技术学院实现全覆盖"
   ],
-  "catalogue_snapshot": "sha256:07105c49c072bcd0b5d3574053d94b278c31557f5c5f225cc0c5c4dce56da9c6",
+  "catalogue_snapshot": "sha256:513f34b2d9c77a23275832031937f1d50db097d0c2fabef58ca1b5f98c5d777e",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
