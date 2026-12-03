@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a62",
-  "stage": "alpha62_hku_socsc_unit_entrances",
+  "version": "0.1.0a63",
+  "stage": "alpha63_hku_arts_edu_med_entrances",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -10,14 +10,14 @@
     "programme_or_route_cards": 192,
     "degree_routes": 326,
     "faculty": 2691,
-    "official_sources": 4488,
+    "official_sources": 4505,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
     "official_directory_entries": 158,
     "teacher_linked_sources": 963,
-    "total_sources": 5427,
+    "total_sources": 5444,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,10 +502,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "接通港大社会科学学院全部七个下属单位官网（地理、政治与公共行政、心理学、社会工作及社会行政、社会学、治理与政策学院、未来媒体学院）。",
-    "逐一核读七个单位官方首页并补齐师资名录及研究型研究生入口（治理与政策学院首页仅列授课型 MGP，如实保留）。"
+    "接通港大文学院四个下属学院官网（佛学研究中心官方地址已接入，匿名读取 403 留待另核）。",
+    "接通港大教育学院全部四个学术单位（LALE、HCLD、MST、SCAPE）与港大李嘉诚医学院全部七个下属学院及学系官网（生物医学工程学院复用既有核读记录）。"
   ],
-  "catalogue_snapshot": "sha256:f3543e9e49cb0e735bfbd57aa7ae7f0d37a2e167e739995abc0b81bce56ea02e",
+  "catalogue_snapshot": "sha256:657dfa957c7a31923ec2c96f27418e1c1e891bf90cf0648a50f27e000b71e661",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
