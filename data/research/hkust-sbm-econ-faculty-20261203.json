@@ -1,0 +1,3863 @@
+{
+  "collegeUnitId": "hkust-3",
+  "sources": [
+    {
+      "id": "hkust-sbm-econ-dir-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory",
+      "title": "港科大商学院经济学系（Department of Economics）· Directory 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ef4425efb4c2dbadcabf6735a583fccb4a14ed2116a51dd5fc2010a28583d540",
+      "scope": "学系官网 Directory 页面全部 57 位教职人员个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "官网 Directory 页面共列 57 位教职人员，全部官方个人页原始 HTTP 正文已实读核验。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/教学系列/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/albertpark",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/aupakhung",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/bclee",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/beihong",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/davcook",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/deanhe",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/dxie",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/dyrao",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/ecdjpegler",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/eckwsiu",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/ecyng",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/elai",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/feiding",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/fnfntlui",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/hbkim",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/jennyxu",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/jiaminghuang",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/jiangtaoli",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/jinwookim",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/jlfeng",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/jrobertpark",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/kelvinyuen",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/kkawaguchi",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/linyt",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/marcdordal",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/micdevereux",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/mrao",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/mszydlowski",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/mtakanousthk",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/myunghseo",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/panpengshan",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/pfwang",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/pkitney",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/pwang",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/rkgong",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/ruitang",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/sfleung",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/shiue",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/siruihan",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/sswang",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/szhong",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/taozhu",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/wolfgangk",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/wooyoung",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/wqg",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/wwzhang",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/wyattbrooks",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/xiaoweiz",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/xuanli",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/xxmeng",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/yanglu",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/yanyu",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/yaoli",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/yfong",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/ykche",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/zhangchen",
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory/zheshqiu"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-albertpark-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/albertpark",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/albertpark",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/albertpark",
+      "title": "港科大商学院经济学系 · Albert PARK 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9c759b8493552848fb71a34dbc3ae34a4e4a70be76c9b79e61b54c0a388e099a",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Faculty, Department of Economics, Department of Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-aupakhung-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/aupakhung",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/aupakhung",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/aupakhung",
+      "title": "港科大商学院经济学系 · Pak Hung AU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b90092e5b99ee07bf45f99d5b1b6eab5a9f44f75ec45a430e82611a400b26c7e",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Industrial Organization"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-bclee-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/bclee",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/bclee",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/bclee",
+      "title": "港科大商学院经济学系 · Byoungchan LEE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "699972545e3fbb2f3d9b1e3de9b8c43294d97ef35a0dda9a6385cd5d034d191b",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Monetary Economics Inequality Economic Growth Empirical Macroeconomics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-beihong-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/beihong",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/beihong",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/beihong",
+      "title": "港科大商学院经济学系 · Bei HONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6da3434b5f310e17e0c024b8cbdb48c4617f06c84db5f9ede93b3df0a0682286",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Economics of"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-davcook-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/davcook",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/davcook",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/davcook",
+      "title": "港科大商学院经济学系 · David E COOK 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "72b5ef0079e55c41017199dfdf1bddc953390045cd04b6c489a911116ff9d335",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：International macroeconomics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-deanhe-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/deanhe",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/deanhe",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/deanhe",
+      "title": "港科大商学院经济学系 · Dean H.K. HE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "47c77c1790f067fe99c9fee3aca48826dd9ad0445cbb6dee31bfb02ab31c8d46",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Economics of Prestige Economics of"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-dxie-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/dxie",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/dxie",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/dxie",
+      "title": "港科大商学院经济学系 · Danyang XIE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "91784b96ce7adc926b326e611b914bc8fc6b2de47bcbd82fc16f074e41b30891",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Faculty, Department of Economics, Department of Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-dyrao-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/dyrao",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/dyrao",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/dyrao",
+      "title": "港科大商学院经济学系 · Deyu RAO 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c68b2fc4dff8f101ec936e8383ed1e93568dcc286f5835bdaa4835940947db13",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Environmental and Urban Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-ecdjpegler-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ecdjpegler",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ecdjpegler",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ecdjpegler",
+      "title": "港科大商学院经济学系 · Dominic James PEGLER 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "37a86acb0afadf120dcd3701ad9b9ea8bb0074dcf4b0ef7bb570d9e287a2044e",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Faculty, Department of Economics, Department of Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-eckwsiu-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/eckwsiu",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/eckwsiu",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/eckwsiu",
+      "title": "港科大商学院经济学系 · Kam Wing SIU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ab913995bd57782650875f231b4eb44094f71715d8dff05ffba0b50a4091b0d3",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Industrial organization Health economics Chinese economy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-ecyng-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ecyng",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ecyng",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ecyng",
+      "title": "港科大商学院经济学系 · Eric C.Y. NG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8e02e63b66c457a6dd8dcf9ee466e09f141b33b9e3f628fd6a8b8f8bae1c3b7a",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Faculty, Department of Economics, Department of Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-elai-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/elai",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/elai",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/elai",
+      "title": "港科大商学院经济学系 · Edwin L.-C. LAI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9ca5736ab71c3e0abb1d345c28a1832a787c0f1ab46015aeebd166743437d0ad",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：International Economics Economic Growth and Development China Economy Innovation and Technology Policy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-feiding-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/feiding",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/feiding",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/feiding",
+      "title": "港科大商学院经济学系 · Fei DING 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "77001c713e3f985641dbe858dbcfe31a21528809c90819c420006da40410a351",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Faculty, Department of Economics, Department of Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-fnfntlui-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/fnfntlui",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/fnfntlui",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/fnfntlui",
+      "title": "港科大商学院经济学系 · Francis T LUI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9438bf4d74bed6e91caf9bcc1f5c356b7240b7bdf8da3f13745a91c2c42498e7",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Economic growth Social security Corruption Chinese economy Macroeconomics Hong Kong's economy Pupulation"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-hbkim-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/hbkim",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/hbkim",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/hbkim",
+      "title": "港科大商学院经济学系 · Hyuncheol Bryant KIM 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2c059f976ee4b40eb87594676d0f6744b1e6807d9ba940fccd51006521479eed",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Applied Empirical Microeconomics Development Economics Health Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-jennyxu-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jennyxu",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jennyxu",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jennyxu",
+      "title": "港科大商学院经济学系 · Jenny XU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f07f56a7455fbf774875dbb1ef8152712ad42a7f81eea44759e493a0cf1d2d5d",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：International Macroeconomics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-jiaminghuang-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jiaminghuang",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jiaminghuang",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jiaminghuang",
+      "title": "港科大商学院经济学系 · Jiaming HUANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9394e8e89e906bb679ff568594cfa51d711a6e9a116caef34ea74c546556feb8",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Macroeconomics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-jiangtaoli-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jiangtaoli",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jiangtaoli",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jiangtaoli",
+      "title": "港科大商学院经济学系 · Jiangtao LI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "af8724f375ed75b035b4049ba98477b7843ad49bc06020d47970f7af3de1fb76",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Mechanism Design Behavioral Economics Revealed Preference Decision Theory"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-jinwookim-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jinwookim",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jinwookim",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jinwookim",
+      "title": "港科大商学院经济学系 · Jinwoo KIM 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c67686d8ab3e7e8b2da0842154bbec74a69806dd48368d47d9190576571f6ed5",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Applied Microeconomics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-jlfeng-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jlfeng",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jlfeng",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jlfeng",
+      "title": "港科大商学院经济学系 · Junlong FENG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b600364d959ea95561bdd8618c02e44ed63f932beb6d7d2b76eae55d8a5861c3",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Applied Microeconomics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-jrobertpark-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jrobertpark",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jrobertpark",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jrobertpark",
+      "title": "港科大商学院经济学系 · Robert PARK 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "34d3f96e967b743d10b26b4e679ce35e8efb119f1507ced0667db633719f4eee",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Financial Institutions Behavioral Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-kelvinyuen-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/kelvinyuen",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/kelvinyuen",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/kelvinyuen",
+      "title": "港科大商学院经济学系 · Kelvin YUEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "98096c898fbd2c73049120050d40ca976188a332a80e2f790e826b337d670d63",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Macroeconomics Labor economics Entrepreneurship"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-kkawaguchi-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/kkawaguchi",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/kkawaguchi",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/kkawaguchi",
+      "title": "港科大商学院经济学系 · Kohei KAWAGUCHI (SUNADA) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b0b3253f49dc1d3cad160098495bb27882174e40615185a22c2915762539ec16",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Applied Microeconomics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-linyt-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/linyt",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/linyt",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/linyt",
+      "title": "港科大商学院经济学系 · Yatang LIN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0e559db21396d8c1d6559d08e83541a2cb8128db83706c8668a09f36a2fae52b",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Environmental and Urban Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-marcdordal-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/marcdordal",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/marcdordal",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/marcdordal",
+      "title": "港科大商学院经济学系 · Marc DORDAL CARRERAS 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5cb182999f08931b86bd773b9d497a6485cb6b81c9c0f4d533398cab8e5df0cc",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Monetary economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-micdevereux-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/micdevereux",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/micdevereux",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/micdevereux",
+      "title": "港科大商学院经济学系 · Michael DEVEREUX 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a27310e4394e0298309d73ca48fbdf306a3591163ba57ca9ac9e1c40f4e9c4a2",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Faculty, Department of Economics, Department of Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-mrao-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/mrao",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/mrao",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/mrao",
+      "title": "港科大商学院经济学系 · Milind RAO 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2c79f9d23290160f03f1cbed09c04cc0d370c5bcaff287967ce0d558f833d2b2",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Global economy International capital markets"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-mszydlowski-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/mszydlowski",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/mszydlowski",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/mszydlowski",
+      "title": "港科大商学院经济学系 · Martin SZYDLOWSKI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c3783aaa2e235fad436bbe4b33e026ebf3f87e62d22f939a46659e94ba782b51",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Martin Szydlowski is an associate professor of economics at the School of Business and Management, The Hong Kong University of Science and Technology. His research is in the areas of game theory, industrial organization,"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-mtakanousthk-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/mtakanousthk",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/mtakanousthk",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/mtakanousthk",
+      "title": "港科大商学院经济学系 · Masaya TAKANO 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f9b9076ec060861db0f6a239a2cd08dfe4ca47f208f3e252967ab4a301556454",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Nonparametric and semiparametric statistics Time-series Analysis Machine Learning"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-myunghseo-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/myunghseo",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/myunghseo",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/myunghseo",
+      "title": "港科大商学院经济学系 · Myung Hwan \"Matt\" SEO 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f4d66f52bb598cf465f728057a49c537f6f98080edcce41a20bde91cff92b2be",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Machine Learning"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-panpengshan-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/panpengshan",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/panpengshan",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/panpengshan",
+      "title": "港科大商学院经济学系 · Pengshan PAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8c32950a99fc9b57defd13ff501a28f1e65c02f5498f70554d851327c9abfdda",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Environmental Governance and Social Inequality Globalization, Labor and Conflict Central Asia and Afghanistan Belt and Road Initiative Demographic Surveys and Analysis"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-pfwang-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/pfwang",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/pfwang",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/pfwang",
+      "title": "港科大商学院经济学系 · Pengfei WANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "99b11b8d1e4ebe4d469d527e52347f5b53168695be4a8adb3a8eecc768d695dd",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Macroeconomics Monetary economics Financial economics International economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-pkitney-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/pkitney",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/pkitney",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/pkitney",
+      "title": "港科大商学院经济学系 · Paul M. KITNEY 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dc76e0f2e4df63e25d3e3b6967b5f16f5f4bc88aa6fcf3e5c8900215c6043d0b",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Information and Learning in Macroeconomics and Finance Monetary Economics Empirical Macroeconomics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-pwang-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/pwang",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/pwang",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/pwang",
+      "title": "港科大商学院经济学系 · Peng WANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8d1f0c3f25a145bc8b16e607c9784def8fbfda0192e53d1767b47759025abf04",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Macroeconomics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-rkgong-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/rkgong",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/rkgong",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/rkgong",
+      "title": "港科大商学院经济学系 · Robin Kaiji GONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "91fb7848b627ca196b93acdf4a29cf38edd5c9cdc7ae507fa50466cf0c3758bf",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Applied Microeconomics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-ruitang-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ruitang",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ruitang",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ruitang",
+      "title": "港科大商学院经济学系 · Rui TANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ed19f2eebebbb40bc90b08f15b9587fe478d714d6108c9db7f84310193d68f47",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Decision Theory Behavioral Economics Health Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-sfleung-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/sfleung",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/sfleung",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/sfleung",
+      "title": "港科大商学院经济学系 · Siu Fai LEUNG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2339df453be0068e113e4b9e54233c0be279549955084cfd9f7334bcdb88bca9",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Faculty, Department of Economics, Department of Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-shiue-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/shiue",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/shiue",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/shiue",
+      "title": "港科大商学院经济学系 · Carol H. SHIUE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c781777eeb90cfe906765c8438d4f24d267aa3c5db129936e4dddde46e277710",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Economic History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-siruihan-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/siruihan",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/siruihan",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/siruihan",
+      "title": "港科大商学院经济学系 · Sirui HAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "67d901a4f813cd6e9c7a57b49169946e75a519fd47d98100de4d89452881bb23",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Interdisciplinary Artificial Intelligence"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-sswang-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/sswang",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/sswang",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/sswang",
+      "title": "港科大商学院经济学系 · Susheng WANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "30994259e58d4f8190c66843171afd06a47e0a7b3db065f59e20085b17bff161",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Information Theory Agency models"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-szhong-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/szhong",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/szhong",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/szhong",
+      "title": "港科大商学院经济学系 · Songfa ZHONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3304eee148411ed17d1256ffc931f27a92d515673f41887fbb471176ad5e2fda",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Behavioral Economics Experimental Economics Genoeconomics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-taozhu-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/taozhu",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/taozhu",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/taozhu",
+      "title": "港科大商学院经济学系 · Tao ZHU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "25e07eb1cf362ed8d55c8f4d6ad6f7dc9ffabc96bf2b656d11f847004fc5c73b",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Monetary Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-wolfgangk-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wolfgangk",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wolfgangk",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wolfgangk",
+      "title": "港科大商学院经济学系 · Wolfgang KELLER 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f1b188320e47842fda783b30d6e117c3dc43d9e75256b17d2956f3b92b7804fe",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Faculty, Department of Economics, Department of Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-wooyoung-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wooyoung",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wooyoung",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wooyoung",
+      "title": "港科大商学院经济学系 · Wooyoung LIM 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e11a902ae31d25da495b5ee27c27f9fc326c5fba23bed5f888620bb39ed37fab",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Experimental and Behavioral Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-wqg-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wqg",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wqg",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wqg",
+      "title": "港科大商学院经济学系 · Qinggong WU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0c8899e6e3c55aa723e0fe77a836173b6dba2892f4ad4fb7a7d7891800e906e6",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Political Economy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-wwzhang-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wwzhang",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wwzhang",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wwzhang",
+      "title": "港科大商学院经济学系 · Wenwen ZHANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e106d24c2cc7773c9f7b11997b0107e06a07ad618277577d720700669af2c756",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Faculty, Department of Economics, Department of Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-wyattbrooks-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wyattbrooks",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wyattbrooks",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wyattbrooks",
+      "title": "港科大商学院经济学系 · Wyatt BROOKS 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "508d4a3419f8d8c6611ba52666e9204b8db5746252df39262b44cb362c64719f",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Economic Development International Trade"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-xiaoweiz-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/xiaoweiz",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/xiaoweiz",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/xiaoweiz",
+      "title": "港科大商学院经济学系 · Xiaowei ZHANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "edcbbba398cb07432d91b46b009ad07d122b1aeaef3bca0dbc8157dbef612f2a",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：AI Simulation Reinforcement Learning Stochastic Optimization Service Operations Management FinTech"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-xuanli-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/xuanli",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/xuanli",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/xuanli",
+      "title": "港科大商学院经济学系 · Xuan LI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "28d9755bd008c23233d467786aba3bcfcb225ed8f68f89519a103759103bf38b",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Labor Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-xxmeng-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/xxmeng",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/xxmeng",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/xxmeng",
+      "title": "港科大商学院经济学系 · Xiaoxuan MENG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9b9d2316ff87b2050610150ecaca00e26e4e7a805fd0b4d1ba64f7b3610badd9",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Faculty, Department of Economics, Department of Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-yanglu-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yanglu",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yanglu",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yanglu",
+      "title": "港科大商学院经济学系 · Yang LU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "640f44ee882640f0a986ab4b28f4f1d11a925eb29f197000d1141bae4805943c",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Applied theory"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-yanyu-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yanyu",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yanyu",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yanyu",
+      "title": "港科大商学院经济学系 · Yan YU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c888eec41a16a80c65626e3c79b748e2e2550700775091a4b68a731601160cca",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Faculty, Department of Economics, Department of Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-yaoli-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yaoli",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yaoli",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yaoli",
+      "title": "港科大商学院经济学系 · Yao Amber LI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "10bf4c9e9f1bbf886fbbcd0ac46c36e88a739fed38b56b3d0affdfbfc07a90f4",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：International Trade and development"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-yfong-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yfong",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yfong",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yfong",
+      "title": "港科大商学院经济学系 · Yuk Fai FONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1850dc80600a7d2c50ef344f61c852a5bd1b482bd3c991d52960cc8d068e2e69",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Microeconomic Theory"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-ykche-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ykche",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ykche",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ykche",
+      "title": "港科大商学院经济学系 · Yeon-Koo CHE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "89c0c9a65f75961099ff423ce962d20ac8f40e6dfcf42e37b8dc5a8de0f33a4c",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Faculty, Department of Economics, Department of Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-zhangchen-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/zhangchen",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/zhangchen",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/zhangchen",
+      "title": "港科大商学院经济学系 · Zhang CHEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ab579d0f87962035cf3a0e98ff7af88056838555b509829dcb1d7c75b637219d",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Macroeconomics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-zheshqiu-profile-20261203",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory/zheshqiu",
+      "originalUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/zheshqiu",
+      "retrievedUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/zheshqiu",
+      "title": "港科大商学院经济学系 · Zhesheng QIU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1f56ae9ba769e00039be63f5a40738aa6ef5841c4869a4504eae773396860498",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Economics；官网研究方向：Macroeconomics Business Cycles"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hkust-sbm-econ-directory",
+      "universityId": "hkust",
+      "unit": "商学院 · 经济学系（Department of Economics）· Directory",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory",
+      "sourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Directory 页面全部 57 位教职人员已逐页实读核验（新增 54 位，更新 3 位）。",
+      "profileLinksObserved": 57,
+      "census": {
+        "observedTotal": 57,
+        "profilesRead": 57,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Albert PARK",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/albertpark",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-albertpark-profile-20261203",
+            "facultyId": "hkust-sbm-econ-albertpark"
+          },
+          {
+            "name": "Pak Hung AU",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/aupakhung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-aupakhung-profile-20261203",
+            "facultyId": "hkust-sbm-econ-aupakhung"
+          },
+          {
+            "name": "Byoungchan LEE",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/bclee",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-bclee-profile-20261203",
+            "facultyId": "hkust-sbm-econ-bclee"
+          },
+          {
+            "name": "Bei HONG",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/beihong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-beihong-profile-20261203",
+            "facultyId": "hkust-sbm-econ-beihong"
+          },
+          {
+            "name": "David E COOK",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/davcook",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-davcook-profile-20261203",
+            "facultyId": "hkust-sbm-econ-davcook"
+          },
+          {
+            "name": "Dean H.K. HE",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/deanhe",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-deanhe-profile-20261203",
+            "facultyId": "hkust-sbm-econ-deanhe"
+          },
+          {
+            "name": "Danyang XIE",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/dxie",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-dxie-profile-20261203",
+            "facultyId": "hkust-sbm-econ-dxie"
+          },
+          {
+            "name": "Deyu RAO",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/dyrao",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-dyrao-profile-20261203",
+            "facultyId": "hkust-sbm-econ-dyrao"
+          },
+          {
+            "name": "Dominic James PEGLER",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ecdjpegler",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-ecdjpegler-profile-20261203",
+            "facultyId": "hkust-sbm-econ-ecdjpegler"
+          },
+          {
+            "name": "Kam Wing SIU",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/eckwsiu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-eckwsiu-profile-20261203",
+            "facultyId": "hkust-sbm-econ-eckwsiu"
+          },
+          {
+            "name": "Eric C.Y. NG",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ecyng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-ecyng-profile-20261203",
+            "facultyId": "hkust-sbm-econ-ecyng"
+          },
+          {
+            "name": "Edwin L.-C. LAI",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/elai",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-elai-profile-20261203",
+            "facultyId": "hkust-sbm-econ-elai"
+          },
+          {
+            "name": "Fei DING",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/feiding",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-feiding-profile-20261203",
+            "facultyId": "hkust-sbm-econ-feiding"
+          },
+          {
+            "name": "Francis T LUI",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/fnfntlui",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-fnfntlui-profile-20261203",
+            "facultyId": "hkust-sbm-econ-fnfntlui"
+          },
+          {
+            "name": "Hyuncheol Bryant KIM",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/hbkim",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-hbkim-profile-20261203",
+            "facultyId": "hkust-sbm-econ-hbkim"
+          },
+          {
+            "name": "Jenny XU",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jennyxu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-jennyxu-profile-20261203",
+            "facultyId": "hkust-sbm-econ-jennyxu"
+          },
+          {
+            "name": "Jiaming HUANG",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jiaminghuang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-jiaminghuang-profile-20261203",
+            "facultyId": "hkust-sbm-econ-jiaminghuang"
+          },
+          {
+            "name": "Jiangtao LI",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jiangtaoli",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-jiangtaoli-profile-20261203",
+            "facultyId": "hkust-sbm-econ-jiangtaoli"
+          },
+          {
+            "name": "Jinwoo KIM",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jinwookim",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-jinwookim-profile-20261203",
+            "facultyId": "hkust-sbm-econ-jinwookim"
+          },
+          {
+            "name": "Junlong FENG",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jlfeng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-jlfeng-profile-20261203",
+            "facultyId": "hkust-sbm-econ-jlfeng"
+          },
+          {
+            "name": "Robert PARK",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jrobertpark",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-jrobertpark-profile-20261203",
+            "facultyId": "hkust-sbm-econ-jrobertpark"
+          },
+          {
+            "name": "Kelvin YUEN",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/kelvinyuen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-kelvinyuen-profile-20261203",
+            "facultyId": "hkust-sbm-econ-kelvinyuen"
+          },
+          {
+            "name": "Kohei KAWAGUCHI (SUNADA)",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/kkawaguchi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-kkawaguchi-profile-20261203",
+            "facultyId": "hkust-sbm-econ-kkawaguchi"
+          },
+          {
+            "name": "Yatang LIN",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/linyt",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-linyt-profile-20261203",
+            "facultyId": "review-hkust-20ed96ac1d0a39"
+          },
+          {
+            "name": "Marc DORDAL CARRERAS",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/marcdordal",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-marcdordal-profile-20261203",
+            "facultyId": "hkust-sbm-econ-marcdordal"
+          },
+          {
+            "name": "Michael DEVEREUX",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/micdevereux",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-micdevereux-profile-20261203",
+            "facultyId": "hkust-sbm-econ-micdevereux"
+          },
+          {
+            "name": "Milind RAO",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/mrao",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-mrao-profile-20261203",
+            "facultyId": "hkust-sbm-econ-mrao"
+          },
+          {
+            "name": "Martin SZYDLOWSKI",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/mszydlowski",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-mszydlowski-profile-20261203",
+            "facultyId": "hkust-sbm-econ-mszydlowski"
+          },
+          {
+            "name": "Masaya TAKANO",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/mtakanousthk",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-mtakanousthk-profile-20261203",
+            "facultyId": "hkust-sbm-econ-mtakanousthk"
+          },
+          {
+            "name": "Myung Hwan \"Matt\" SEO",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/myunghseo",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-myunghseo-profile-20261203",
+            "facultyId": "hkust-sbm-econ-myunghseo"
+          },
+          {
+            "name": "Pengshan PAN",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/panpengshan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-panpengshan-profile-20261203",
+            "facultyId": "hkust-sbm-econ-panpengshan"
+          },
+          {
+            "name": "Pengfei WANG",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/pfwang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-pfwang-profile-20261203",
+            "facultyId": "hkust-sbm-econ-pfwang"
+          },
+          {
+            "name": "Paul M. KITNEY",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/pkitney",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-pkitney-profile-20261203",
+            "facultyId": "hkust-sbm-econ-pkitney"
+          },
+          {
+            "name": "Peng WANG",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/pwang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-pwang-profile-20261203",
+            "facultyId": "hkust-sbm-econ-pwang"
+          },
+          {
+            "name": "Robin Kaiji GONG",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/rkgong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-rkgong-profile-20261203",
+            "facultyId": "hkust-sbm-econ-rkgong"
+          },
+          {
+            "name": "Rui TANG",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ruitang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-ruitang-profile-20261203",
+            "facultyId": "hkust-sbm-econ-ruitang"
+          },
+          {
+            "name": "Siu Fai LEUNG",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/sfleung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-sfleung-profile-20261203",
+            "facultyId": "hkust-sbm-econ-sfleung"
+          },
+          {
+            "name": "Carol H. SHIUE",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/shiue",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-shiue-profile-20261203",
+            "facultyId": "hkust-sbm-econ-shiue"
+          },
+          {
+            "name": "Sirui HAN",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/siruihan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-siruihan-profile-20261203",
+            "facultyId": "review-hkust-17de14dbe57342"
+          },
+          {
+            "name": "Susheng WANG",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/sswang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-sswang-profile-20261203",
+            "facultyId": "hkust-sbm-econ-sswang"
+          },
+          {
+            "name": "Songfa ZHONG",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/szhong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-szhong-profile-20261203",
+            "facultyId": "hkust-sbm-econ-szhong"
+          },
+          {
+            "name": "Tao ZHU",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/taozhu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-taozhu-profile-20261203",
+            "facultyId": "hkust-sbm-econ-taozhu"
+          },
+          {
+            "name": "Wolfgang KELLER",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wolfgangk",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-wolfgangk-profile-20261203",
+            "facultyId": "hkust-sbm-econ-wolfgangk"
+          },
+          {
+            "name": "Wooyoung LIM",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wooyoung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-wooyoung-profile-20261203",
+            "facultyId": "hkust-sbm-econ-wooyoung"
+          },
+          {
+            "name": "Qinggong WU",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wqg",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-wqg-profile-20261203",
+            "facultyId": "hkust-sbm-econ-wqg"
+          },
+          {
+            "name": "Wenwen ZHANG",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wwzhang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-wwzhang-profile-20261203",
+            "facultyId": "hkust-sbm-econ-wwzhang"
+          },
+          {
+            "name": "Wyatt BROOKS",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wyattbrooks",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-wyattbrooks-profile-20261203",
+            "facultyId": "hkust-sbm-econ-wyattbrooks"
+          },
+          {
+            "name": "Xiaowei ZHANG",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/xiaoweiz",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-xiaoweiz-profile-20261203",
+            "facultyId": "hkust-ieda-20261109-45"
+          },
+          {
+            "name": "Xuan LI",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/xuanli",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-xuanli-profile-20261203",
+            "facultyId": "hkust-sbm-econ-xuanli"
+          },
+          {
+            "name": "Xiaoxuan MENG",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/xxmeng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-xxmeng-profile-20261203",
+            "facultyId": "hkust-sbm-econ-xxmeng"
+          },
+          {
+            "name": "Yang LU",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yanglu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-yanglu-profile-20261203",
+            "facultyId": "hkust-sbm-econ-yanglu"
+          },
+          {
+            "name": "Yan YU",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yanyu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-yanyu-profile-20261203",
+            "facultyId": "hkust-sbm-econ-yanyu"
+          },
+          {
+            "name": "Yao Amber LI",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yaoli",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-yaoli-profile-20261203",
+            "facultyId": "hkust-sbm-econ-yaoli"
+          },
+          {
+            "name": "Yuk Fai FONG",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yfong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-yfong-profile-20261203",
+            "facultyId": "hkust-sbm-econ-yfong"
+          },
+          {
+            "name": "Yeon-Koo CHE",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ykche",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-ykche-profile-20261203",
+            "facultyId": "hkust-sbm-econ-ykche"
+          },
+          {
+            "name": "Zhang CHEN",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/zhangchen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-zhangchen-profile-20261203",
+            "facultyId": "hkust-sbm-econ-zhangchen"
+          },
+          {
+            "name": "Zhesheng QIU",
+            "directoryPosition": "Faculty, Department of Economics",
+            "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/zheshqiu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-econ-zheshqiu-profile-20261203",
+            "facultyId": "hkust-sbm-econ-zheshqiu"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "商学院 · 经济学系（Department of Economics）· Directory",
+      "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "scopeNote": "全部 57 位教职人员逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hkust-sbm-econ-albertpark",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Albert PARK",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/albertpark",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/albertpark",
+      "summary": "官网研究方向：Faculty, Department of Economics, Department of Economics",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-albertpark-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-albertpark-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-albertpark-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-aupakhung",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Pak Hung AU",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/aupakhung",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/aupakhung",
+      "summary": "官网研究方向：Industrial Organization",
+      "researchKeywords": [
+        "Industrial Organization"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-aupakhung-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-aupakhung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-aupakhung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-bclee",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Byoungchan LEE",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/bclee",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/bclee",
+      "summary": "官网研究方向：Monetary Economics Inequality Economic Growth Empirical Macroeconomics",
+      "researchKeywords": [
+        "Monetary Economics Inequality Economic Growth Empirical Macroeconomics"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-bclee-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-bclee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-bclee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-beihong",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Bei HONG",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/beihong",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/beihong",
+      "summary": "官网研究方向：Economics of",
+      "researchKeywords": [
+        "Economics of"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-beihong-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-beihong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-beihong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-davcook",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "David E COOK",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/davcook",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/davcook",
+      "summary": "官网研究方向：International macroeconomics",
+      "researchKeywords": [
+        "International macroeconomics"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-davcook-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-davcook-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-davcook-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-deanhe",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Dean H.K. HE",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/deanhe",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/deanhe",
+      "summary": "官网研究方向：Economics of Prestige Economics of",
+      "researchKeywords": [
+        "Economics of Prestige Economics of"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-deanhe-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-deanhe-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-deanhe-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-dxie",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Danyang XIE",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/dxie",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/dxie",
+      "summary": "官网研究方向：Faculty, Department of Economics, Department of Economics",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-dxie-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-dxie-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-dxie-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-dyrao",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Deyu RAO",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/dyrao",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/dyrao",
+      "summary": "官网研究方向：Environmental and Urban Economics",
+      "researchKeywords": [
+        "Environmental and Urban Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-dyrao-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-dyrao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-dyrao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-ecdjpegler",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Dominic James PEGLER",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ecdjpegler",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ecdjpegler",
+      "summary": "官网研究方向：Faculty, Department of Economics, Department of Economics",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-ecdjpegler-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-ecdjpegler-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-ecdjpegler-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-eckwsiu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Kam Wing SIU",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/eckwsiu",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/eckwsiu",
+      "summary": "官网研究方向：Industrial organization Health economics Chinese economy",
+      "researchKeywords": [
+        "Industrial organization Health economics Chinese economy"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-eckwsiu-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-eckwsiu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-eckwsiu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-ecyng",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Eric C.Y. NG",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ecyng",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ecyng",
+      "summary": "官网研究方向：Faculty, Department of Economics, Department of Economics",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-ecyng-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-ecyng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-ecyng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-elai",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Edwin L.-C. LAI",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/elai",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/elai",
+      "summary": "官网研究方向：International Economics Economic Growth and Development China Economy Innovation and Technology Policy",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-elai-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-elai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-elai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-feiding",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Fei DING",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/feiding",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/feiding",
+      "summary": "官网研究方向：Faculty, Department of Economics, Department of Economics",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-feiding-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-feiding-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-feiding-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-fnfntlui",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Francis T LUI",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/fnfntlui",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/fnfntlui",
+      "summary": "官网研究方向：Economic growth Social security Corruption Chinese economy Macroeconomics Hong Kong's economy Pupulation",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-fnfntlui-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-fnfntlui-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-fnfntlui-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-hbkim",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Hyuncheol Bryant KIM",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/hbkim",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/hbkim",
+      "summary": "官网研究方向：Applied Empirical Microeconomics Development Economics Health Economics",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-hbkim-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-hbkim-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-hbkim-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-jennyxu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Jenny XU",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jennyxu",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jennyxu",
+      "summary": "官网研究方向：International Macroeconomics",
+      "researchKeywords": [
+        "International Macroeconomics"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-jennyxu-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-jennyxu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-jennyxu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-jiaminghuang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Jiaming HUANG",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jiaminghuang",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jiaminghuang",
+      "summary": "官网研究方向：Macroeconomics",
+      "researchKeywords": [
+        "Macroeconomics"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-jiaminghuang-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-jiaminghuang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-jiaminghuang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-jiangtaoli",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Jiangtao LI",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jiangtaoli",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jiangtaoli",
+      "summary": "官网研究方向：Mechanism Design Behavioral Economics Revealed Preference Decision Theory",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-jiangtaoli-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-jiangtaoli-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-jiangtaoli-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-jinwookim",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Jinwoo KIM",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jinwookim",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jinwookim",
+      "summary": "官网研究方向：Applied Microeconomics",
+      "researchKeywords": [
+        "Applied Microeconomics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-jinwookim-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-jinwookim-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-jinwookim-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-jlfeng",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Junlong FENG",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jlfeng",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jlfeng",
+      "summary": "官网研究方向：Applied Microeconomics",
+      "researchKeywords": [
+        "Applied Microeconomics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-jlfeng-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-jlfeng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-jlfeng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-jrobertpark",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Robert PARK",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jrobertpark",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/jrobertpark",
+      "summary": "官网研究方向：Financial Institutions Behavioral Finance",
+      "researchKeywords": [
+        "Financial Institutions Behavioral Finance"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-jrobertpark-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-jrobertpark-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-jrobertpark-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-kelvinyuen",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Kelvin YUEN",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/kelvinyuen",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/kelvinyuen",
+      "summary": "官网研究方向：Macroeconomics Labor economics Entrepreneurship",
+      "researchKeywords": [
+        "Macroeconomics Labor economics Entrepreneurship"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-kelvinyuen-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-kelvinyuen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-kelvinyuen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-kkawaguchi",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Kohei KAWAGUCHI (SUNADA)",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/kkawaguchi",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/kkawaguchi",
+      "summary": "官网研究方向：Applied Microeconomics",
+      "researchKeywords": [
+        "Applied Microeconomics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-kkawaguchi-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-kkawaguchi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-kkawaguchi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-marcdordal",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Marc DORDAL CARRERAS",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/marcdordal",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/marcdordal",
+      "summary": "官网研究方向：Monetary economics",
+      "researchKeywords": [
+        "Monetary economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-marcdordal-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-marcdordal-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-marcdordal-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-micdevereux",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Michael DEVEREUX",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/micdevereux",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/micdevereux",
+      "summary": "官网研究方向：Faculty, Department of Economics, Department of Economics",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-micdevereux-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-micdevereux-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-micdevereux-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-mrao",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Milind RAO",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/mrao",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/mrao",
+      "summary": "官网研究方向：Global economy International capital markets",
+      "researchKeywords": [
+        "Global economy International capital markets"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-mrao-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-mrao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-mrao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-mszydlowski",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Martin SZYDLOWSKI",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/mszydlowski",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/mszydlowski",
+      "summary": "官网研究方向：Martin Szydlowski is an associate professor of economics at the School of Business and Management, The Hong Kong University of Science and Technology. His research is in the areas of game theory, industrial organization, and finance. His re",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-mszydlowski-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-mszydlowski-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-mszydlowski-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-mtakanousthk",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Masaya TAKANO",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/mtakanousthk",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/mtakanousthk",
+      "summary": "官网研究方向：Nonparametric and semiparametric statistics Time-series Analysis Machine Learning",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "数学与统计",
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-mtakanousthk-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-mtakanousthk-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-mtakanousthk-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-myunghseo",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Myung Hwan \"Matt\" SEO",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/myunghseo",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/myunghseo",
+      "summary": "官网研究方向：Machine Learning",
+      "researchKeywords": [
+        "Machine Learning"
+      ],
+      "topics": [
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-myunghseo-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-myunghseo-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-myunghseo-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-panpengshan",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Pengshan PAN",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/panpengshan",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/panpengshan",
+      "summary": "官网研究方向：Environmental Governance and Social Inequality Globalization, Labor and Conflict Central Asia and Afghanistan Belt and Road Initiative Demographic Surveys and Analysis",
+      "researchKeywords": [
+        "Environmental Governance and Social Inequality Globalization"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-panpengshan-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-panpengshan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-panpengshan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-pfwang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Pengfei WANG",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/pfwang",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/pfwang",
+      "summary": "官网研究方向：Macroeconomics Monetary economics Financial economics International economics",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-pfwang-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-pfwang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-pfwang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-pkitney",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Paul M. KITNEY",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/pkitney",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/pkitney",
+      "summary": "官网研究方向：Information and Learning in Macroeconomics and Finance Monetary Economics Empirical Macroeconomics",
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-pkitney-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-pkitney-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-pkitney-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-pwang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Peng WANG",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/pwang",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/pwang",
+      "summary": "官网研究方向：Macroeconomics",
+      "researchKeywords": [
+        "Macroeconomics"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-pwang-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-pwang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-pwang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-rkgong",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Robin Kaiji GONG",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/rkgong",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/rkgong",
+      "summary": "官网研究方向：Applied Microeconomics",
+      "researchKeywords": [
+        "Applied Microeconomics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-rkgong-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-rkgong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-rkgong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-ruitang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Rui TANG",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ruitang",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ruitang",
+      "summary": "官网研究方向：Decision Theory Behavioral Economics Health Economics",
+      "researchKeywords": [
+        "Decision Theory Behavioral Economics Health Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-ruitang-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-ruitang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-ruitang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-sfleung",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Siu Fai LEUNG",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/sfleung",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/sfleung",
+      "summary": "官网研究方向：Faculty, Department of Economics, Department of Economics",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-sfleung-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-sfleung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-sfleung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-shiue",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Carol H. SHIUE",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/shiue",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/shiue",
+      "summary": "官网研究方向：Economic History",
+      "researchKeywords": [
+        "Economic History"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-shiue-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-shiue-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-shiue-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-sswang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Susheng WANG",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/sswang",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/sswang",
+      "summary": "官网研究方向：Information Theory Agency models",
+      "researchKeywords": [
+        "Information Theory Agency models"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-sswang-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-sswang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-sswang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-szhong",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Songfa ZHONG",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/szhong",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/szhong",
+      "summary": "官网研究方向：Behavioral Economics Experimental Economics Genoeconomics",
+      "researchKeywords": [
+        "Behavioral Economics Experimental Economics Genoeconomics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-szhong-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-szhong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-szhong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-taozhu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Tao ZHU",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/taozhu",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/taozhu",
+      "summary": "官网研究方向：Monetary Economics",
+      "researchKeywords": [
+        "Monetary Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-taozhu-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-taozhu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-taozhu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-wolfgangk",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Wolfgang KELLER",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wolfgangk",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wolfgangk",
+      "summary": "官网研究方向：Faculty, Department of Economics, Department of Economics",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-wolfgangk-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-wolfgangk-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-wolfgangk-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-wooyoung",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Wooyoung LIM",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wooyoung",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wooyoung",
+      "summary": "官网研究方向：Experimental and Behavioral Economics",
+      "researchKeywords": [
+        "Experimental and Behavioral Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-wooyoung-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-wooyoung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-wooyoung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-wqg",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Qinggong WU",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wqg",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wqg",
+      "summary": "官网研究方向：Political Economy",
+      "researchKeywords": [
+        "Political Economy"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-wqg-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-wqg-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-wqg-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-wwzhang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Wenwen ZHANG",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wwzhang",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wwzhang",
+      "summary": "官网研究方向：Faculty, Department of Economics, Department of Economics",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-wwzhang-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-wwzhang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-wwzhang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-wyattbrooks",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Wyatt BROOKS",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wyattbrooks",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/wyattbrooks",
+      "summary": "官网研究方向：Economic Development International Trade",
+      "researchKeywords": [
+        "Economic Development International Trade"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-wyattbrooks-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-wyattbrooks-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-wyattbrooks-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-xuanli",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Xuan LI",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/xuanli",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/xuanli",
+      "summary": "官网研究方向：Labor Economics",
+      "researchKeywords": [
+        "Labor Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-xuanli-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-xuanli-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-xuanli-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-xxmeng",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Xiaoxuan MENG",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/xxmeng",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/xxmeng",
+      "summary": "官网研究方向：Faculty, Department of Economics, Department of Economics",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-xxmeng-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-xxmeng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-xxmeng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-yanglu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Yang LU",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yanglu",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yanglu",
+      "summary": "官网研究方向：Applied theory",
+      "researchKeywords": [
+        "Applied theory"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-yanglu-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-yanglu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-yanglu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-yanyu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Yan YU",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yanyu",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yanyu",
+      "summary": "官网研究方向：Faculty, Department of Economics, Department of Economics",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-yanyu-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-yanyu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-yanyu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-yaoli",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Yao Amber LI",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yaoli",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yaoli",
+      "summary": "官网研究方向：International Trade and development",
+      "researchKeywords": [
+        "International Trade and development"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-yaoli-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-yaoli-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-yaoli-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-yfong",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Yuk Fai FONG",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yfong",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/yfong",
+      "summary": "官网研究方向：Microeconomic Theory",
+      "researchKeywords": [
+        "Microeconomic Theory"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-yfong-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-yfong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-yfong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-ykche",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Yeon-Koo CHE",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ykche",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/ykche",
+      "summary": "官网研究方向：Faculty, Department of Economics, Department of Economics",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-ykche-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-ykche-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-ykche-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-zhangchen",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Zhang CHEN",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/zhangchen",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/zhangchen",
+      "summary": "官网研究方向：Macroeconomics",
+      "researchKeywords": [
+        "Macroeconomics"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-zhangchen-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-zhangchen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-zhangchen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-econ-zheshqiu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Zhesheng QIU",
+      "department": "商学院 · 经济学系（Department of Economics）",
+      "directoryRole": "Faculty, Department of Economics",
+      "profileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/zheshqiu",
+      "reviewedProfileUrl": "https://econ.hkust.edu.hk/faculty-and-staff/directory/zheshqiu",
+      "summary": "官网研究方向：Macroeconomics Business Cycles",
+      "researchKeywords": [
+        "Macroeconomics Business Cycles"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-econ-zheshqiu-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-zheshqiu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-econ-zheshqiu-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "review-hkust-20ed96ac1d0a39",
+      "sourceIds": [
+        "hkust-sbm-econ-linyt-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-linyt-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "researchKeywords": [
+        "Environmental and Urban Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ]
+    },
+    {
+      "id": "review-hkust-17de14dbe57342",
+      "sourceIds": [
+        "hkust-sbm-econ-siruihan-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-siruihan-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "researchKeywords": [
+        "Interdisciplinary Artificial Intelligence"
+      ],
+      "topics": [
+        "人工智能",
+        "经济与管理"
+      ]
+    },
+    {
+      "id": "hkust-ieda-20261109-45",
+      "sourceIds": [
+        "hkust-sbm-econ-xiaoweiz-profile-20261203",
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-econ-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-econ-xiaoweiz-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "researchKeywords": [
+        "Department of Economics"
+      ],
+      "topics": [
+        "数学与统计",
+        "理论与优化",
+        "人工智能"
+      ]
+    }
+  ]
+}

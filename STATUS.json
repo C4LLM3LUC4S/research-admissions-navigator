@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a89",
-  "stage": "突破 4,600+ 导师：港中文商学院全六系（DOT / FIN / ACC / MGT / MKT / HTM）274 位教职 100% 满覆盖",
+  "version": "0.1.0a90",
+  "stage": "突破 4,790+ 导师与 210 份名录：港科大商学院 4 学系（ISOM / ECON / FINA / ACCT）187 位教职全名录补齐",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -9,15 +9,15 @@
     "universities": 7,
     "programme_or_route_cards": 192,
     "degree_routes": 326,
-    "faculty": 4617,
-    "official_sources": 6607,
+    "faculty": 4792,
+    "official_sources": 6798,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
-    "official_directory_entries": 206,
+    "official_directory_entries": 210,
     "teacher_linked_sources": 963,
-    "total_sources": 7546,
+    "total_sources": 7737,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,9 +502,9 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "港中文商学院全部 6 个学系/学院（DOT 61 + FIN 65 + ACC 40 + MGT 48 + MKT 35 + HTM 25）逐页核读入库"
+    "港科大商学院 ISOM（51/51）、ECON（57/57）、FINA（60/60）、ACCT（19/19）逐页核读入库"
   ],
-  "catalogue_snapshot": "sha256:a7fec1b9f5c5dd25738d0cc69fafe20ae2e00e99f21d7b14ef96b6aab614c9f9",
+  "catalogue_snapshot": "sha256:6e480641d1a6558dc862f722543cc5b396858fc138de66d6ca1165aa1e0f848a",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
