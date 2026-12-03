@@ -3976,8 +3976,11 @@ def build_catalog():
 
     relay12 = load("cuhk-socsci-arts-admissions-20261130.json")
     catalog["sources"].extend(relay12["sources"])
-    r12 = {src["id"]: src for src in relay12["sources"]}
-    for pid, title, degs, sid, scope_text, contact_text, sel_text, custom_eng, extra_reqs, note_text in (
+    arts_routes = load("cuhk-arts-anthropology-history-20261203.json")
+    catalog["sources"].extend(arts_routes["sources"])
+    r12 = {src["id"]: src for src in relay12["sources"] + arts_routes["sources"]}
+    arts_routes_by_id = {item["id"]: item for item in arts_routes["programmes"]}
+    relay12_programmes = (
         ("cuhk-comm-mphil-2027", "传播学研究型硕士", ["MPhil"], "cuhk-comm-mphil-2027-20261130",
          "香港中文大学社会科学院新闻与传播学院 2027/28 两年制传播学 MPhil（须修至少 21 学分与论文）。英语门槛高于校级（TOEFL 92 / IELTS 7.0）。",
          "项目页未注明强制提前联系导师，建议结合新闻与传播学院师资研究方向准备申请。",
@@ -4074,11 +4077,28 @@ def build_catalog():
            "text": "须交 5 页英文研究计划（含选题、摘要、前人研究、方法与参考文献），或须面试；日语能力由委员会依方向与计划审定；鼓励提交 1–2 份英/中/日文学术写作样本。",
            "action": "撰写 5 页英文研究计划并整理 1–2 份英/中/日文写作样本。", "sourceIds": ["cuhk-jpn-gs-2027-20261130"]}],
          "普通轮次仅注明日期。博士奖学金的两个具体时间只适用于对应奖学金申请。"),
+    )
+    arts_programmes = []
+    for item in arts_routes["programmes"]:
+        source_id = item["sourceId"]
+        arts_programmes.append((
+            item["id"], item["title"], [item["degree"]], source_id, item["scope"],
+            "请按拟研究方向查看学系资料，并向学部确认指导安排。",
+            item["materials"], None,
+            [{"label": item["label"], "degrees": [item["degree"]],
+              "text": item["scope"] + item["materials"],
+              "action": item["action"], "sourceIds": [source_id]}],
+            "清理轮按剩余名额决定是否受理。" if item["clearing"] else
+            "项目页只公布一个常规截止日期。",
+        ))
+    for pid, title, degs, sid, scope_text, contact_text, sel_text, custom_eng, extra_reqs, note_text in (
+        *relay12_programmes, *arts_programmes,
     ):
-        c12_dls = [
-            deadline("常规主轮截止", "2026-12-01", [sid]),
-            deadline("清理轮截止，须仍有学额", "2027-03-31", [sid]),
-        ]
+        has_clearing_round = arts_routes_by_id.get(pid, {}).get("clearing", True)
+        c12_dls = [deadline("常规主轮截止" if has_clearing_round else "常规申请截止",
+                            "2026-12-01", [sid])]
+        if has_clearing_round:
+            c12_dls.append(deadline("清理轮截止，须仍有学额", "2027-03-31", [sid]))
         if "PhD" in degs:
             c12_dls.extend([
                 deadline("HKPFS 向 RGC 初步申请", "2026-12-01", [sid], clock="12:00", degree="PhD", route="HKPFS"),
@@ -4095,7 +4115,9 @@ def build_catalog():
             c12_reqs.append({"label": "MPhil 学历", "degrees": ["MPhil"],
                              "text": "按研究院硕士要求核认可学士、二等荣誉或 B 平均成绩等适用条件及同等资格。",
                              "action": "核对硕士路线的学历资格。", "sourceIds": ["cuhk-gs-requirements", sid]})
-        if "PhD" in degs and pid not in ("cuhk-comm-phd-2027", "cuhk-iop-phd-2027", "cuhk-clinpsy-phd-2027"):
+        if "PhD" in degs and pid not in (
+            "cuhk-comm-phd-2027", "cuhk-iop-phd-2027", "cuhk-clinpsy-phd-2027", "cuhk-anth-phd-2027",
+        ):
             c12_reqs.append({"label": "PhD 学历", "degrees": ["PhD"],
                              "text": "按研究院博士路线核认可硕士、符合条件的荣誉学士或同等专业资格。",
                              "action": "核对博士路线的学历资格。", "sourceIds": ["cuhk-gs-requirements", sid]})

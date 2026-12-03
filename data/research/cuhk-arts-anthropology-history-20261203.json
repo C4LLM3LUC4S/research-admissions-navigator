@@ -1,0 +1,122 @@
+{
+  "sources": [
+    {
+      "id": "cuhk-anth-mphil-2027-20261203",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-anthropology",
+      "title": "港中文文学院 · 2027/28 人类学研究型硕士",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "e7d923bc6d0d58359004dcbf813c6012579cbc32debb9415f1bc398fc239e2df",
+      "scope": "港中文文学院人类学 MPhil，申请者宜修读人类学或相关专业。",
+      "claims": [
+        "交写作或发表样本，以及 2–3 页目的陈述，说明申请动机与拟开展的研究。研究涉及中文时，非中文母语申请者须提供相应中文能力证明。",
+        "2027/28 学费港币 49,500；常规截止 2026-12-01。",
+        "清理轮 2027-03-31，视剩余名额。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-anth-phd-2027-20261203",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/arts/phd-anthropology",
+      "title": "港中文文学院 · 2027/28 人类学博士",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "027dead0992d31e90b2ab79c56c7822fb77eee382888dfad4f79212dd61bc7ff",
+      "scope": "港中文文学院人类学 PhD，通常须有人类学硕士学位，其他专业背景可考虑有条件录取。",
+      "claims": [
+        "交写作或发表样本，以及 2–3 页目的陈述，说明申请动机与拟开展的研究。研究涉及中文时，非中文母语申请者须提供相应中文能力证明。",
+        "2027/28 学费港币 49,500；常规截止 2026-12-01。",
+        "清理轮 2027-03-31，视剩余名额。",
+        "HKPFS 初步申请和完整申请分别于 2026-12-01 香港时间 12:00、23:59 截止。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-hist-mphil-2027-20261203",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-history",
+      "title": "港中文文学院 · 2027/28 历史学研究型硕士",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "083dcaff76206ab85e9e4d2923a5afbdd166927c3b4377da794209dfd063e346",
+      "scope": "港中文文学院历史学 MPhil，申请者宜修读历史或相关专业，并展示研究所需的语言能力。",
+      "claims": [
+        "交中英文研究计划、以拟用论文语言撰写的不少于 1,000 词文献综述，以及中英文历史论文或学期作业。学部可能要求面试。",
+        "2027/28 学费港币 49,500；常规截止 2026-12-01。"
+      ],
+      "knownIssues": []
+    },
+    {
+      "id": "cuhk-hist-phd-2027-20261203",
+      "url": "https://www.gs.cuhk.edu.hk/programmes/arts/phd-history",
+      "title": "港中文文学院 · 2027/28 历史学博士",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "6336c1e68674b13f3077c0d6bd306c872f2a0f2c9e8af453cccfb8f54d88dce5",
+      "scope": "港中文文学院历史学 PhD，申请者宜修读历史或相关专业，并展示研究所需的语言能力。",
+      "claims": [
+        "交中英文详细研究计划、不少于 1,000 词的文献综述，以及中英文硕士论文或学术论文。另须按第一语言（中或英）和与研究方向相关的第二语言准备证明，港中文毕业生免交此项语言证明。学部可能要求面试。",
+        "2027/28 学费港币 49,500；常规截止 2026-12-01。",
+        "HKPFS 初步申请和完整申请分别于 2026-12-01 香港时间 12:00、23:59 截止。"
+      ],
+      "knownIssues": []
+    }
+  ],
+  "programmes": [
+    {
+      "id": "cuhk-anth-mphil-2027",
+      "title": "人类学研究型硕士",
+      "degree": "MPhil",
+      "sourceId": "cuhk-anth-mphil-2027-20261203",
+      "scope": "港中文文学院人类学 MPhil，申请者宜修读人类学或相关专业。",
+      "clearing": true,
+      "materials": "交写作或发表样本，以及 2–3 页目的陈述，说明申请动机与拟开展的研究。研究涉及中文时，非中文母语申请者须提供相应中文能力证明。",
+      "label": "样本、目的陈述与中文能力",
+      "action": "准备论文、项目报告或其他样本，按研究需要准备中文证明。"
+    },
+    {
+      "id": "cuhk-anth-phd-2027",
+      "title": "人类学博士",
+      "degree": "PhD",
+      "sourceId": "cuhk-anth-phd-2027-20261203",
+      "scope": "港中文文学院人类学 PhD，通常须有人类学硕士学位，其他专业背景可考虑有条件录取。",
+      "clearing": true,
+      "materials": "交写作或发表样本，以及 2–3 页目的陈述，说明申请动机与拟开展的研究。研究涉及中文时，非中文母语申请者须提供相应中文能力证明。",
+      "label": "学历、样本与目的陈述",
+      "action": "按人类学硕士或有条件录取路径核对学历，整理研究样本和目的陈述。"
+    },
+    {
+      "id": "cuhk-hist-mphil-2027",
+      "title": "历史学研究型硕士",
+      "degree": "MPhil",
+      "sourceId": "cuhk-hist-mphil-2027-20261203",
+      "scope": "港中文文学院历史学 MPhil，申请者宜修读历史或相关专业，并展示研究所需的语言能力。",
+      "clearing": false,
+      "materials": "交中英文研究计划、以拟用论文语言撰写的不少于 1,000 词文献综述，以及中英文历史论文或学期作业。学部可能要求面试。",
+      "label": "研究计划、文献综述与历史论文",
+      "action": "按拟用论文语言写综述，选好历史论文样本，查阅学部面试安排。"
+    },
+    {
+      "id": "cuhk-hist-phd-2027",
+      "title": "历史学博士",
+      "degree": "PhD",
+      "sourceId": "cuhk-hist-phd-2027-20261203",
+      "scope": "港中文文学院历史学 PhD，申请者宜修读历史或相关专业，并展示研究所需的语言能力。",
+      "clearing": false,
+      "materials": "交中英文详细研究计划、不少于 1,000 词的文献综述，以及中英文硕士论文或学术论文。另须按第一语言（中或英）和与研究方向相关的第二语言准备证明，港中文毕业生免交此项语言证明。学部可能要求面试。",
+      "label": "研究计划、综述、论文及两项语言证明",
+      "action": "按项目页的第一和第二语言条款逐项核对证明，并准备可能的面试。"
+    }
+  ]
+}
