@@ -1,0 +1,2762 @@
+{
+  "collegeUnitId": "cuhk-2",
+  "sources": [
+    {
+      "id": "cuhk-bus-acc-dir-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/?departments=accountancy",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/?departments=accountancy",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/?departments=accountancy",
+      "title": "港中文商学院会计学院（School of Accountancy）· Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "efa784a93cb5fd8c38be5f1fed480a977159722455b9540c861ff77df210eb81",
+      "scope": "学院官网 School of Accountancy 筛选名录全部 40 位教职人员个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "官网 School of Accountancy 筛选名录共列 40 位教职人员，全部官方个人页原始 HTTP 正文已实读核验。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/实务/讲师/访问岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.bschool.cuhk.edu.hk/staff/brendel-janja/",
+        "https://www.bschool.cuhk.edu.hk/staff/butt-yiu-yu/",
+        "https://www.bschool.cuhk.edu.hk/staff/cao-ying/",
+        "https://www.bschool.cuhk.edu.hk/staff/chen-jun/",
+        "https://www.bschool.cuhk.edu.hk/staff/chen-yue/",
+        "https://www.bschool.cuhk.edu.hk/staff/elfrink-erik/",
+        "https://www.bschool.cuhk.edu.hk/staff/geng-victor-lingfeng/",
+        "https://www.bschool.cuhk.edu.hk/staff/gu-zhaoyang/",
+        "https://www.bschool.cuhk.edu.hk/staff/guan-yanling/",
+        "https://www.bschool.cuhk.edu.hk/staff/he-jiapeng/",
+        "https://www.bschool.cuhk.edu.hk/staff/huang-ying/",
+        "https://www.bschool.cuhk.edu.hk/staff/kang-bella-ya/",
+        "https://www.bschool.cuhk.edu.hk/staff/law-anthony-man-wai/",
+        "https://www.bschool.cuhk.edu.hk/staff/leung-eric-y-w/",
+        "https://www.bschool.cuhk.edu.hk/staff/li-eric-k-c/",
+        "https://www.bschool.cuhk.edu.hk/staff/li-zan/",
+        "https://www.bschool.cuhk.edu.hk/staff/liu-yichang/",
+        "https://www.bschool.cuhk.edu.hk/staff/lu-jianqiao/",
+        "https://www.bschool.cuhk.edu.hk/staff/shao-xinyuan/",
+        "https://www.bschool.cuhk.edu.hk/staff/shen-yi/",
+        "https://www.bschool.cuhk.edu.hk/staff/so-dixon-lok-kan/",
+        "https://www.bschool.cuhk.edu.hk/staff/tseng-kevin/",
+        "https://www.bschool.cuhk.edu.hk/staff/wen-tiejun/",
+        "https://www.bschool.cuhk.edu.hk/staff/wong-edmund-k-l/",
+        "https://www.bschool.cuhk.edu.hk/staff/wong-raymond/",
+        "https://www.bschool.cuhk.edu.hk/staff/wongsunwai-wan/",
+        "https://www.bschool.cuhk.edu.hk/staff/wu-david/",
+        "https://www.bschool.cuhk.edu.hk/staff/wu-donghui/",
+        "https://www.bschool.cuhk.edu.hk/staff/wu-fan/",
+        "https://www.bschool.cuhk.edu.hk/staff/xin-xiangang/",
+        "https://www.bschool.cuhk.edu.hk/staff/xu-ruoxi-rosy/",
+        "https://www.bschool.cuhk.edu.hk/staff/yang-george-y/",
+        "https://www.bschool.cuhk.edu.hk/staff/yang-yucheng-john/",
+        "https://www.bschool.cuhk.edu.hk/staff/yin-laiyi/",
+        "https://www.bschool.cuhk.edu.hk/staff/young-danqing/",
+        "https://www.bschool.cuhk.edu.hk/staff/zhang-qi/",
+        "https://www.bschool.cuhk.edu.hk/staff/zhang-yinglei/",
+        "https://www.bschool.cuhk.edu.hk/staff/zhao-meiling/",
+        "https://www.bschool.cuhk.edu.hk/staff/zhou-sheryl-xiaolu/",
+        "https://www.bschool.cuhk.edu.hk/staff/zhuang-zili/"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-brendel-janja-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/brendel-janja/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/brendel-janja/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/brendel-janja/",
+      "title": "港中文商学院会计学院 · Janja Brendel 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3d2e0596d0cacc9d9e67fec7471e11e5584d471cc1b6ce536160ec2563bb36a2",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：lie in empirical financial accounting, with a focus on firms’ financial reporting and the role of information in capital markets. Recently, her research has concentrated on activist investors, including short-sellers, an"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-butt-yiu-yu-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/butt-yiu-yu/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/butt-yiu-yu/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/butt-yiu-yu/",
+      "title": "港中文商学院会计学院 · Yiu-yu Butt 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "72a1fecf14d8c2f7597e8a93c9aa73194c6b7dff15a302e6450870f3462f5829",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Tax History Tax Policy Tax Law --> 100% of Undergraduates Have Global Experience Portals Admissions Portals Undergraduate Students Portal MBA Students Intranet MBA Career Portal MyCUHK Portal Brand Coummunications Portal"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-cao-ying-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/cao-ying/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/cao-ying/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/cao-ying/",
+      "title": "港中文商学院会计学院 · Ying Cao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0ddecf3f21daca4f3ca0c6e383abc5f6093a6eea4afd537a8d26968a8e9e58da",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：include corporate disclosure and financial reporting quality, managerial incentives and executive compensation, financial analysts, etc. Prof. Cao has taught financial accounting, auditing, and corporate governance to un"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-chen-jun-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/chen-jun/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/chen-jun/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/chen-jun/",
+      "title": "港中文商学院会计学院 · Jun Chen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2a21b1a7ffe99e5f22f41407cfb291ed96f1ce90a8ef720bddaebf3c42af9514",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：lie in corporate finance, financial accounting, and household finance. His latest projects have focused on the real effects of information in financial markets. He received his PhD in Finance and MFin degrees from Rady S"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-chen-yue-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/chen-yue/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/chen-yue/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/chen-yue/",
+      "title": "港中文商学院会计学院 · Yue Chen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dd3961023f19d1e28b75d9cfec7fe80ca5cd258626e8a4c5235ad5acb6ab44c6",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：lie broadly in the interplay between financial information and non-financial factors, such as business models, human capital, and innovation. She received her PhD and MPhil degrees from Columbia Business School, and MSc "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-elfrink-erik-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/elfrink-erik/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/elfrink-erik/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/elfrink-erik/",
+      "title": "港中文商学院会计学院 · Erik Elfrink 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "206c0e84c6a8375a2ca3ba57aaee07f73d09fc22833d3b0b0dd3704ad8318163",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Information Disclosure Mergers & Acquisitions Firm Valuation and Analysis Analysts --> No. 1 Business School in the region to offer BBA, MBA & Executive MBA programme Portals Admissions Portals Undergraduate Students Por"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-geng-victor-lingfeng-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/geng-victor-lingfeng/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/geng-victor-lingfeng/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/geng-victor-lingfeng/",
+      "title": "港中文商学院会计学院 · Victor Lingfeng Geng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b0ace57bdace261e7ff1a1b43fb3d5ecacab0fb15caf60396833d6f7f85bb72e",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：revolve around different forms of corporate disclosures and their influences on capital markets and on corporate governance."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-gu-zhaoyang-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/gu-zhaoyang/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/gu-zhaoyang/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/gu-zhaoyang/",
+      "title": "港中文商学院会计学院 · Zhaoyang Gu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0b4b1040cecf24df3022af2bd60d5630d9248c2a66f96b4b7a945f57f22063a2",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Capital Markets Research in Accounting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-guan-yanling-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/guan-yanling/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/guan-yanling/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/guan-yanling/",
+      "title": "港中文商学院会计学院 · Fiona Yanling Guan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "847315a11e46f549eb737c8fc29aca09b888c89cfa681622681b2edee6833df5",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Pension Accounting, Financial Reporting, Executive Compensation"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-he-jiapeng-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/he-jiapeng/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/he-jiapeng/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/he-jiapeng/",
+      "title": "港中文商学院会计学院 · Jiapeng He 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "51077c61aa8b7abeee0274c79b0c882ff5f50816aea92cc032d3d462824891e5",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Government Accountability Government Contracting Government Regulations"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-huang-ying-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/huang-ying/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-ying/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-ying/",
+      "title": "港中文商学院会计学院 · Ying Huang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ffc165756cfce9c03b229755235b8d01f91716fc78da8edd3f440f86f488870c",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Capital Market Regulation Insider Trading Disclosure Media"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-kang-bella-ya-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/kang-bella-ya/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/kang-bella-ya/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/kang-bella-ya/",
+      "title": "港中文商学院会计学院 · Bella Ya Kang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ea5318bbadc2dee56cea0607f3ba69c90f0dd55db9033b93fbaaf8b04cb86f4f",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Disclosure Analyst Coverage Banking Tax Empirical Corporate Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-law-anthony-man-wai-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/law-anthony-man-wai/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/law-anthony-man-wai/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/law-anthony-man-wai/",
+      "title": "港中文商学院会计学院 · Anthony Man-wai Law 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b789790d12c9de0c4fe0f10c626e1bf9db6bc606dc05d862848b67c18eb90df6",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Public Law Family Law Business Law"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-leung-eric-y-w-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/leung-eric-y-w/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/leung-eric-y-w/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/leung-eric-y-w/",
+      "title": "港中文商学院会计学院 · Eric Yiu-wing Leung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e2c4b3dda54ddeafdf56a83bc83ecd37751de34eca14e00c6c8f1588116a2467",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Mr. Eric Leung has started teaching at The Chinese University of Hong Kong (CUHK)’s School of Accountancy since August 2009. He obtained his bachelor’s degree at CUHK and a master’s degree at the London School of Economi"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-li-eric-k-c-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/li-eric-k-c/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/li-eric-k-c/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/li-eric-k-c/",
+      "title": "港中文商学院会计学院 · Eric Ka-cheung Li 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b4427dc39f48acff87faa6badf58318689ca14bce4adbd663c18c25c05e8dab4",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Dr. Eric Li is the Chairman of ShineWing (HK) CPA Limited. He started to practice as a Certified Public Accountant in Hong Kong since 1980 and was appointed to the Legislative Council in 1991, elected President of the Ho"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-li-zan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/li-zan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/li-zan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/li-zan/",
+      "title": "港中文商学院会计学院 · Zan Li 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "35d96a1cf0faec080ea1368d804c1ed475e190103bd218e16c74cc07c20e6e8d",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：lie in information disclosure, financial analysts, tax, and empirical corporate finance. She received her BA from the Beijing Institute of Technology, her MSc from the University of Illinois Urbana-Champaign, and her PhD"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-liu-yichang-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/liu-yichang/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-yichang/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-yichang/",
+      "title": "港中文商学院会计学院 · Yichang Liu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c045db8e2328594d7c7942a59b2aae1f9a37e372a39d6381d74db29a836fc957",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Investment Advisers Social Media Financial Regulations Capital Markets"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-lu-jianqiao-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/lu-jianqiao/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/lu-jianqiao/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/lu-jianqiao/",
+      "title": "港中文商学院会计学院 · Jianqiao Lu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d0024fd18ff49532a01e1d3079bf9e974f9300af31f10edab458f1a39861b86e",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Dr Jianqiao Lu is a Professor at the School of Advanced Accounting and Auditing, Shanghai University of Finance and Economics. He is also a Trustee of the International Non-Profit Reporting Foundation (INPRF). From 2017 "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-shao-xinyuan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/shao-xinyuan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/shao-xinyuan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/shao-xinyuan/",
+      "title": "港中文商学院会计学院 · Xinyuan Shao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8bb5fd90573ac533e37933765915fd1f2e2e2df013dcaabd326b79027949c8ab",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：is broadly on the real effects of accounting."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-shen-yi-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/shen-yi/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-yi/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-yi/",
+      "title": "港中文商学院会计学院 · Yi Shen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9c19e1e6ad1bc2e811a4f186e1d7068c9f74bcf136c3aa0955e82a77b2c612da",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Mr Yi Shen has over 25 years of experience in investment banking. He has held senior management positions, including Managing Director and Vice President, at major financial institutions such as UBS and BOCI. Throughout "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-so-dixon-lok-kan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/so-dixon-lok-kan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/so-dixon-lok-kan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/so-dixon-lok-kan/",
+      "title": "港中文商学院会计学院 · Dixon Lok-kan So 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5af949b5ce78d281f71fcaf01544d6f4a464e5460a6f6220e7be4ed39c3364b9",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Business Law Insurance Law Maritime Law International Trade Law Public and Private International Law"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-tseng-kevin-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/tseng-kevin/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/tseng-kevin/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/tseng-kevin/",
+      "title": "港中文商学院会计学院 · Kevin Chun-kai Tseng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a66d1ca5ede77b745d881b62eebee2553684898f7d57ccab26b5e878585380b1",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：encompass knowledge spillover, capital markets, disclosure, innovation, and corporate and household finance. His work has been published in premier accounting and finance journals, including Journal of Accounting and Eco"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-wen-tiejun-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/wen-tiejun/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/wen-tiejun/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/wen-tiejun/",
+      "title": "港中文商学院会计学院 · Tiejun Wen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e30aec7f289e260f13f0bc4cb83d01cf7dd93a3730850460267ebbe8358690a6",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Professor Wen Tiejun is a renowned expert on social-economic sustainable development and rural issues, especially in policy studies on inclusive growth of rural and urban integration, regional comparative studies. It is "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-wong-edmund-k-l-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/wong-edmund-k-l/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/wong-edmund-k-l/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/wong-edmund-k-l/",
+      "title": "港中文商学院会计学院 · Edmund Ka-lok Wong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6539126a9bf9e2afdede5767292dc00a02b7cdfc62f5592696a76058ca7b88c0",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Dr Edmund Wong joined The Chinese University of Hong Kong (CUHK) Business School since 2001. He teaches undergraduate and postgraduate accounting information systems, accounting analytics and auditing classes. He was the"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-wong-raymond-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/wong-raymond/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/wong-raymond/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/wong-raymond/",
+      "title": "港中文商学院会计学院 · Raymond Kin-ho Wong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "294e232daf6e36686dcc20b446d0aecfe65f108484b7579735bcfd084d9ba149",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Performance Measurement Taxation --> 20+ Student Nationalities Portals Admissions Portals Undergraduate Students Portal MBA Students Intranet MBA Career Portal MyCUHK Portal Brand Coummunications Portal Privacy Policy Di"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-wongsunwai-wan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/wongsunwai-wan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/wongsunwai-wan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/wongsunwai-wan/",
+      "title": "港中文商学院会计学院 · Wan Wongsunwai 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "32297045f68e2a15fc7bc8e1b37454043ea7e5b9337f02a6979a0d8f33d8625d",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：include financial reporting quality, corporate governance, entrepreneurship and private equity. He is a native of the island of Mauritius and earned his undergraduate Bachelor of Science degree in mathematics at Imperial"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-wu-david-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/wu-david/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-david/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-david/",
+      "title": "港中文商学院会计学院 · David Weijun Wu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a165520b6d11150de7fbc1b21884939d63c5969a52cebab18647182f4cca39a4",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Mr. David Wu is an adjunct professor at the Chinese University of Hong Kong, the University of International Business and Economics, Zhejiang University and Xiamen National Accounting Institute. Mr. Wu is a senior bankin"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-wu-donghui-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/wu-donghui/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-donghui/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-donghui/",
+      "title": "港中文商学院会计学院 · Donghui Wu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2a5b62cb424f1ea8d0ac8a389ce028aa4545f04aa5eb0006f4e570d1987a66f8",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：in accounting, auditing, and corporate finance, with a special focus on the emerging and transitional economy of China. He is currently Associate Editor of China Journal of Accounting Research and Editor for Contemporary"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-wu-fan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/wu-fan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-fan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-fan/",
+      "title": "港中文商学院会计学院 · Fan Wu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "49314e479371295a4272eced44018a9311bd9abd6ef8905787acf64760fc31b2",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Real Effects of Disclosures on Corporate Innovation and Operational Decisions, Corporate Governance, and Management Control Systems"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-xin-xiangang-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/xin-xiangang/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/xin-xiangang/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/xin-xiangang/",
+      "title": "港中文商学院会计学院 · Xiangang Xin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7cba6b783b492b93d426b2cd460e6e70375c40ea0d8cde879bc730b81907ec8e",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：in financial accounting and corporate governance topics and is particularly interested in corporate disclosure, culture and international accounting."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-xu-ruoxi-rosy-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/xu-ruoxi-rosy/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/xu-ruoxi-rosy/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/xu-ruoxi-rosy/",
+      "title": "港中文商学院会计学院 · Rosy Ruoxi Xu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "97463018d72008c509d94c7abb121f9cc19b5b65e4512a90fd39adcfa48ef916",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Blockchain and Cryptocurrency Investor Behavior Capital Markets Corporate Governance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-yang-george-y-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/yang-george-y/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-george-y/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-george-y/",
+      "title": "港中文商学院会计学院 · George Yong Yang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "85c1d21117a74fcbdbee51a6bf3deff96331f28d60a473696180097e66c4b602",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：span a wide range of accounting and finance issues driven by agents’ economic incentives. He is particularly focused on topics such as the role of social media in shaping the corporate information environment, the report"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-yang-yucheng-john-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/yang-yucheng-john/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-yucheng-john/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-yucheng-john/",
+      "title": "港中文商学院会计学院 · John Yucheng Yang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6a4367f6bbb4a2544a1b8cd1a0cd6aa49f3e419c2899564892680620a54c8ba2",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Corporate Disclosure Financial Market Regulation Financial Intermediaries Macroeconomic Implications of Accounting Numbers"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-yin-laiyi-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/yin-laiyi/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/yin-laiyi/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/yin-laiyi/",
+      "title": "港中文商学院会计学院 · Laiyi Yin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9260689144b0f6e66d5fe3c50a62b808337b51fe412ab63473c9ee1083ab4f3b",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Financial Regulation Disclosure"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-young-danqing-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/young-danqing/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/young-danqing/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/young-danqing/",
+      "title": "港中文商学院会计学院 · Danqing Young 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d7b00a7986ff9d04bd4df3a4fc47c88e1fb5f641c3bb6895cf9c19b98174611f",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Economic effects of regulations such as IFRS adoption and impact of institution and corporate governance on financial reporting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-zhang-qi-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/zhang-qi/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-qi/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-qi/",
+      "title": "港中文商学院会计学院 · Qi Zhang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3c5f2091af6c4be9cf1289589a8a25c7fc999f68e2b304d56aff5b322bd89f8a",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Corporate Disclosure and Regulation Machine Learning and Data Science Environmental, Social, and Governance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-zhang-yinglei-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/zhang-yinglei/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-yinglei/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-yinglei/",
+      "title": "港中文商学院会计学院 · Yinglei Zhang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ed439851afd3392f71352121404e5d8e593e6069ef1a7099aba693f9b6eea4fc",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Fundamental Analysis Market Efficiency"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-zhao-meiling-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/zhao-meiling/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/zhao-meiling/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/zhao-meiling/",
+      "title": "港中文商学院会计学院 · Meiling Zhao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bbcdd74a8fddf8c53e68f6b310866393c5a296e66fadaf065d26a409012fb704",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Auditing Regulation Information Intermediaries Corporate Disclosure"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-zhou-sheryl-xiaolu-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/zhou-sheryl-xiaolu/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/zhou-sheryl-xiaolu/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/zhou-sheryl-xiaolu/",
+      "title": "港中文商学院会计学院 · Sheryl Xiaolu Zhou 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "97efd7b4dc8d5787fffe7582e48a15c66480709bc044b4a5d02a37e6e4b50895",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：Financial Reporting Corporate Disclosure Environmental, Social, and Governance (ESG) Government Contracting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-acc-zhuang-zili-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/zhuang-zili/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/zhuang-zili/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/zhuang-zili/",
+      "title": "港中文商学院会计学院 · Zili Zhuang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3469cbb8e4efe1955b4ce68165a3bd878183f9fdd507eed18a8b54d604e6663e",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, School of Accountancy；官网研究/简介：including capital markets, corporate governance, international accounting, and corporate finance. He has published in top academic journals such as The Accounting Review , Contemporary Accounting Research , Review of Acc"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-bus-acc-staff",
+      "universityId": "cuhk",
+      "unit": "商学院 · 会计学院（School of Accountancy）· Staff",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/?departments=accountancy",
+      "sourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学院官网 School of Accountancy 筛选名录共 40 位教职人员：40 位已逐页实读核验入库/关联（新增 38 位，更新 2 位），0 位未返回正文暂标未读。",
+      "profileLinksObserved": 40,
+      "census": {
+        "observedTotal": 40,
+        "profilesRead": 40,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Janja Brendel",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/brendel-janja/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-brendel-janja-profile-20261203",
+            "facultyId": "cuhk-bus-acc-brendel-janja"
+          },
+          {
+            "name": "Yiu-yu Butt",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/butt-yiu-yu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-butt-yiu-yu-profile-20261203",
+            "facultyId": "cuhk-bus-acc-butt-yiu-yu"
+          },
+          {
+            "name": "Ying Cao",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/cao-ying/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-cao-ying-profile-20261203",
+            "facultyId": "cuhk-bus-acc-cao-ying"
+          },
+          {
+            "name": "Jun Chen",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chen-jun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-chen-jun-profile-20261203",
+            "facultyId": "cuhk-bus-acc-chen-jun"
+          },
+          {
+            "name": "Yue Chen",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chen-yue/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-chen-yue-profile-20261203",
+            "facultyId": "cuhk-mae-yue-chen"
+          },
+          {
+            "name": "Erik Elfrink",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/elfrink-erik/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-elfrink-erik-profile-20261203",
+            "facultyId": "cuhk-bus-acc-elfrink-erik"
+          },
+          {
+            "name": "Victor Lingfeng Geng",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/geng-victor-lingfeng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-geng-victor-lingfeng-profile-20261203",
+            "facultyId": "cuhk-bus-acc-geng-victor-lingfeng"
+          },
+          {
+            "name": "Zhaoyang Gu",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/gu-zhaoyang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-gu-zhaoyang-profile-20261203",
+            "facultyId": "cuhk-bus-acc-gu-zhaoyang"
+          },
+          {
+            "name": "Fiona Yanling Guan",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/guan-yanling/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-guan-yanling-profile-20261203",
+            "facultyId": "cuhk-bus-acc-guan-yanling"
+          },
+          {
+            "name": "Jiapeng He",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/he-jiapeng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-he-jiapeng-profile-20261203",
+            "facultyId": "cuhk-bus-acc-he-jiapeng"
+          },
+          {
+            "name": "Ying Huang",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-ying/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-huang-ying-profile-20261203",
+            "facultyId": "cuhk-bus-acc-huang-ying"
+          },
+          {
+            "name": "Bella Ya Kang",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/kang-bella-ya/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-kang-bella-ya-profile-20261203",
+            "facultyId": "cuhk-bus-acc-kang-bella-ya"
+          },
+          {
+            "name": "Anthony Man-wai Law",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/law-anthony-man-wai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-law-anthony-man-wai-profile-20261203",
+            "facultyId": "cuhk-bus-acc-law-anthony-man-wai"
+          },
+          {
+            "name": "Eric Yiu-wing Leung",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/leung-eric-y-w/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-leung-eric-y-w-profile-20261203",
+            "facultyId": "cuhk-bus-acc-leung-eric-y-w"
+          },
+          {
+            "name": "Eric Ka-cheung Li",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-eric-k-c/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-li-eric-k-c-profile-20261203",
+            "facultyId": "cuhk-bus-acc-li-eric-k-c"
+          },
+          {
+            "name": "Zan Li",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-zan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-li-zan-profile-20261203",
+            "facultyId": "cuhk-bus-acc-li-zan"
+          },
+          {
+            "name": "Yichang Liu",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-yichang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-liu-yichang-profile-20261203",
+            "facultyId": "cuhk-bus-acc-liu-yichang"
+          },
+          {
+            "name": "Jianqiao Lu",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lu-jianqiao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-lu-jianqiao-profile-20261203",
+            "facultyId": "cuhk-bus-acc-lu-jianqiao"
+          },
+          {
+            "name": "Xinyuan Shao",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/shao-xinyuan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-shao-xinyuan-profile-20261203",
+            "facultyId": "cuhk-bus-acc-shao-xinyuan"
+          },
+          {
+            "name": "Yi Shen",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-yi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-shen-yi-profile-20261203",
+            "facultyId": "cuhk-bus-acc-shen-yi"
+          },
+          {
+            "name": "Dixon Lok-kan So",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/so-dixon-lok-kan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-so-dixon-lok-kan-profile-20261203",
+            "facultyId": "cuhk-bus-acc-so-dixon-lok-kan"
+          },
+          {
+            "name": "Kevin Chun-kai Tseng",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/tseng-kevin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-tseng-kevin-profile-20261203",
+            "facultyId": "cuhk-bus-fin-tseng-kevin"
+          },
+          {
+            "name": "Tiejun Wen",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wen-tiejun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-wen-tiejun-profile-20261203",
+            "facultyId": "cuhk-bus-acc-wen-tiejun"
+          },
+          {
+            "name": "Edmund Ka-lok Wong",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wong-edmund-k-l/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-wong-edmund-k-l-profile-20261203",
+            "facultyId": "cuhk-bus-acc-wong-edmund-k-l"
+          },
+          {
+            "name": "Raymond Kin-ho Wong",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wong-raymond/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-wong-raymond-profile-20261203",
+            "facultyId": "cuhk-bus-acc-wong-raymond"
+          },
+          {
+            "name": "Wan Wongsunwai",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wongsunwai-wan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-wongsunwai-wan-profile-20261203",
+            "facultyId": "cuhk-bus-acc-wongsunwai-wan"
+          },
+          {
+            "name": "David Weijun Wu",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-david/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-wu-david-profile-20261203",
+            "facultyId": "cuhk-bus-acc-wu-david"
+          },
+          {
+            "name": "Donghui Wu",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-donghui/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-wu-donghui-profile-20261203",
+            "facultyId": "cuhk-bus-acc-wu-donghui"
+          },
+          {
+            "name": "Fan Wu",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-fan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-wu-fan-profile-20261203",
+            "facultyId": "cuhk-bus-acc-wu-fan"
+          },
+          {
+            "name": "Xiangang Xin",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/xin-xiangang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-xin-xiangang-profile-20261203",
+            "facultyId": "cuhk-bus-acc-xin-xiangang"
+          },
+          {
+            "name": "Rosy Ruoxi Xu",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/xu-ruoxi-rosy/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-xu-ruoxi-rosy-profile-20261203",
+            "facultyId": "cuhk-bus-acc-xu-ruoxi-rosy"
+          },
+          {
+            "name": "George Yong Yang",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-george-y/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-yang-george-y-profile-20261203",
+            "facultyId": "cuhk-bus-acc-yang-george-y"
+          },
+          {
+            "name": "John Yucheng Yang",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-yucheng-john/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-yang-yucheng-john-profile-20261203",
+            "facultyId": "cuhk-bus-acc-yang-yucheng-john"
+          },
+          {
+            "name": "Laiyi Yin",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yin-laiyi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-yin-laiyi-profile-20261203",
+            "facultyId": "cuhk-bus-acc-yin-laiyi"
+          },
+          {
+            "name": "Danqing Young",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/young-danqing/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-young-danqing-profile-20261203",
+            "facultyId": "cuhk-bus-acc-young-danqing"
+          },
+          {
+            "name": "Qi Zhang",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-qi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-zhang-qi-profile-20261203",
+            "facultyId": "cuhk-bus-acc-zhang-qi"
+          },
+          {
+            "name": "Yinglei Zhang",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-yinglei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-zhang-yinglei-profile-20261203",
+            "facultyId": "cuhk-bus-acc-zhang-yinglei"
+          },
+          {
+            "name": "Meiling Zhao",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhao-meiling/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-zhao-meiling-profile-20261203",
+            "facultyId": "cuhk-bus-acc-zhao-meiling"
+          },
+          {
+            "name": "Sheryl Xiaolu Zhou",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhou-sheryl-xiaolu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-zhou-sheryl-xiaolu-profile-20261203",
+            "facultyId": "cuhk-bus-acc-zhou-sheryl-xiaolu"
+          },
+          {
+            "name": "Zili Zhuang",
+            "directoryPosition": "Faculty, School of Accountancy",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhuang-zili/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-acc-zhuang-zili-profile-20261203",
+            "facultyId": "cuhk-bus-acc-zhuang-zili"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "商学院 · 会计学院（School of Accountancy）· Staff",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/?departments=accountancy",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "scopeNote": "40 位中 40 位逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-bus-acc-brendel-janja",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Janja Brendel",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/brendel-janja/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/brendel-janja/",
+      "summary": "官网研究/简介：lie in empirical financial accounting, with a focus on firms’ financial reporting and the role of information in capital markets. Recently, her research has concentrated on activist investors, including short-sellers, and the cryptocurrency",
+      "researchKeywords": [
+        "lie in empirical financial accounting",
+        "her research has concentrated on activist investors",
+        "including short-sellers"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-brendel-janja-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-brendel-janja-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-brendel-janja-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-butt-yiu-yu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Yiu-yu Butt",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/butt-yiu-yu/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/butt-yiu-yu/",
+      "summary": "官网研究/简介：Tax History Tax Policy Tax Law --> 100% of Undergraduates Have Global Experience Portals Admissions Portals Undergraduate Students Portal MBA Students Intranet MBA Career Portal MyCUHK Portal Brand Coummunications Portal Privacy Policy Disc",
+      "researchKeywords": [
+        "School of Accountancy"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-butt-yiu-yu-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-butt-yiu-yu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-butt-yiu-yu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-cao-ying",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Ying Cao",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/cao-ying/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/cao-ying/",
+      "summary": "官网研究/简介：include corporate disclosure and financial reporting quality, managerial incentives and executive compensation, financial analysts, etc. Prof. Cao has taught financial accounting, auditing, and corporate governance to undergraduate and mast",
+      "researchKeywords": [
+        "include corporate disclosure and financial reporting quality",
+        "managerial incentives and executive compensation",
+        "financial analysts",
+        "etc. Prof. Cao has taught financial accounting",
+        "auditing"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-cao-ying-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-cao-ying-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-cao-ying-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-chen-jun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Jun Chen",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chen-jun/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/chen-jun/",
+      "summary": "官网研究/简介：lie in corporate finance, financial accounting, and household finance. His latest projects have focused on the real effects of information in financial markets. He received his PhD in Finance and MFin degrees from Rady School of Management ",
+      "researchKeywords": [
+        "lie in corporate finance",
+        "financial accounting",
+        "and BS in Mathematics from Peking University"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-chen-jun-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-chen-jun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-chen-jun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-elfrink-erik",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Erik Elfrink",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/elfrink-erik/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/elfrink-erik/",
+      "summary": "官网研究/简介：Information Disclosure Mergers & Acquisitions Firm Valuation and Analysis Analysts --> No. 1 Business School in the region to offer BBA, MBA & Executive MBA programme Portals Admissions Portals Undergraduate Students Portal MBA Students Int",
+      "researchKeywords": [
+        "School of Accountancy"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-elfrink-erik-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-elfrink-erik-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-elfrink-erik-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-geng-victor-lingfeng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Victor Lingfeng Geng",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/geng-victor-lingfeng/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/geng-victor-lingfeng/",
+      "summary": "官网研究/简介：revolve around different forms of corporate disclosures and their influences on capital markets and on corporate governance.",
+      "researchKeywords": [
+        "School of Accountancy"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-geng-victor-lingfeng-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-geng-victor-lingfeng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-geng-victor-lingfeng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-gu-zhaoyang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Zhaoyang Gu",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/gu-zhaoyang/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/gu-zhaoyang/",
+      "summary": "官网研究/简介：Capital Markets Research in Accounting",
+      "researchKeywords": [
+        "Capital Markets Research in Accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-gu-zhaoyang-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-gu-zhaoyang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-gu-zhaoyang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-guan-yanling",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Fiona Yanling Guan",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/guan-yanling/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/guan-yanling/",
+      "summary": "官网研究/简介：Pension Accounting, Financial Reporting, Executive Compensation",
+      "researchKeywords": [
+        "Pension Accounting",
+        "Financial Reporting",
+        "Executive Compensation"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-guan-yanling-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-guan-yanling-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-guan-yanling-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-he-jiapeng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Jiapeng He",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/he-jiapeng/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/he-jiapeng/",
+      "summary": "官网研究/简介：Government Accountability Government Contracting Government Regulations",
+      "researchKeywords": [
+        "School of Accountancy"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-he-jiapeng-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-he-jiapeng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-he-jiapeng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-huang-ying",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Ying Huang",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-ying/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-ying/",
+      "summary": "官网研究/简介：Capital Market Regulation Insider Trading Disclosure Media",
+      "researchKeywords": [
+        "Capital Market Regulation Insider Trading Disclosure Media"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-huang-ying-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-huang-ying-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-huang-ying-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-kang-bella-ya",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Bella Ya Kang",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/kang-bella-ya/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/kang-bella-ya/",
+      "summary": "官网研究/简介：Disclosure Analyst Coverage Banking Tax Empirical Corporate Finance",
+      "researchKeywords": [
+        "Disclosure Analyst Coverage Banking Tax Empirical Corporate Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-kang-bella-ya-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-kang-bella-ya-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-kang-bella-ya-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-law-anthony-man-wai",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Anthony Man-wai Law",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/law-anthony-man-wai/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/law-anthony-man-wai/",
+      "summary": "官网研究/简介：Public Law Family Law Business Law",
+      "researchKeywords": [
+        "Public Law Family Law Business Law"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-law-anthony-man-wai-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-law-anthony-man-wai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-law-anthony-man-wai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-leung-eric-y-w",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Eric Yiu-wing Leung",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/leung-eric-y-w/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/leung-eric-y-w/",
+      "summary": "官网研究/简介：Mr. Eric Leung has started teaching at The Chinese University of Hong Kong (CUHK)’s School of Accountancy since August 2009. He obtained his bachelor’s degree at CUHK and a master’s degree at the London School of Economics and Political Sci",
+      "researchKeywords": [
+        "School of Accountancy"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-leung-eric-y-w-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-leung-eric-y-w-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-leung-eric-y-w-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-li-eric-k-c",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Eric Ka-cheung Li",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-eric-k-c/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-eric-k-c/",
+      "summary": "官网研究/简介：Dr. Eric Li is the Chairman of ShineWing (HK) CPA Limited. He started to practice as a Certified Public Accountant in Hong Kong since 1980 and was appointed to the Legislative Council in 1991, elected President of the Hong Kong Society of A",
+      "researchKeywords": [
+        "School of Accountancy"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-li-eric-k-c-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-li-eric-k-c-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-li-eric-k-c-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-li-zan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Zan Li",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-zan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-zan/",
+      "summary": "官网研究/简介：lie in information disclosure, financial analysts, tax, and empirical corporate finance. She received her BA from the Beijing Institute of Technology, her MSc from the University of Illinois Urbana-Champaign, and her PhD from Bayes Business",
+      "researchKeywords": [
+        "lie in information disclosure",
+        "financial analysts",
+        "tax",
+        "her MSc from the University of Illinois Urbana-Champaign"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-li-zan-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-li-zan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-li-zan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-liu-yichang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Yichang Liu",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-yichang/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-yichang/",
+      "summary": "官网研究/简介：Investment Advisers Social Media Financial Regulations Capital Markets",
+      "researchKeywords": [
+        "Investment Advisers Social Media Financial Regulations Capital Markets"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-liu-yichang-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-liu-yichang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-liu-yichang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-lu-jianqiao",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Jianqiao Lu",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lu-jianqiao/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/lu-jianqiao/",
+      "summary": "官网研究/简介：Dr Jianqiao Lu is a Professor at the School of Advanced Accounting and Auditing, Shanghai University of Finance and Economics. He is also a Trustee of the International Non-Profit Reporting Foundation (INPRF). From 2017 to 2025, Dr Lu serve",
+      "researchKeywords": [
+        "School of Accountancy"
+      ],
+      "topics": [
+        "人工智能",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-lu-jianqiao-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-lu-jianqiao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-lu-jianqiao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-shao-xinyuan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Xinyuan Shao",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/shao-xinyuan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/shao-xinyuan/",
+      "summary": "官网研究/简介：is broadly on the real effects of accounting.",
+      "researchKeywords": [
+        "is broadly on the real effects of accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-shao-xinyuan-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-shao-xinyuan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-shao-xinyuan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-shen-yi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Yi Shen",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-yi/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-yi/",
+      "summary": "官网研究/简介：Mr Yi Shen has over 25 years of experience in investment banking. He has held senior management positions, including Managing Director and Vice President, at major financial institutions such as UBS and BOCI. Throughout his career, he has a",
+      "researchKeywords": [
+        "including Managing Director and Vice President",
+        "at major financial instit"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-shen-yi-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-shen-yi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-shen-yi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-so-dixon-lok-kan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Dixon Lok-kan So",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/so-dixon-lok-kan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/so-dixon-lok-kan/",
+      "summary": "官网研究/简介：Business Law Insurance Law Maritime Law International Trade Law Public and Private International Law",
+      "researchKeywords": [
+        "School of Accountancy"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-so-dixon-lok-kan-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-so-dixon-lok-kan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-so-dixon-lok-kan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-wen-tiejun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Tiejun Wen",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wen-tiejun/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/wen-tiejun/",
+      "summary": "官网研究/简介：Professor Wen Tiejun is a renowned expert on social-economic sustainable development and rural issues, especially in policy studies on inclusive growth of rural and urban integration, regional comparative studies. It is because he has not o",
+      "researchKeywords": [
+        "School of Accountancy"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-wen-tiejun-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-wen-tiejun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-wen-tiejun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-wong-edmund-k-l",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Edmund Ka-lok Wong",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wong-edmund-k-l/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/wong-edmund-k-l/",
+      "summary": "官网研究/简介：Dr Edmund Wong joined The Chinese University of Hong Kong (CUHK) Business School since 2001. He teaches undergraduate and postgraduate accounting information systems, accounting analytics and auditing classes. He was the Director of the Pro",
+      "researchKeywords": [
+        "accounting an"
+      ],
+      "topics": [
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-wong-edmund-k-l-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-wong-edmund-k-l-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-wong-edmund-k-l-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-wong-raymond",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Raymond Kin-ho Wong",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wong-raymond/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/wong-raymond/",
+      "summary": "官网研究/简介：Performance Measurement Taxation --> 20+ Student Nationalities Portals Admissions Portals Undergraduate Students Portal MBA Students Intranet MBA Career Portal MyCUHK Portal Brand Coummunications Portal Privacy Policy Disclaimer",
+      "researchKeywords": [
+        "School of Accountancy"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-wong-raymond-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-wong-raymond-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-wong-raymond-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-wongsunwai-wan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Wan Wongsunwai",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wongsunwai-wan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/wongsunwai-wan/",
+      "summary": "官网研究/简介：include financial reporting quality, corporate governance, entrepreneurship and private equity. He is a native of the island of Mauritius and earned his undergraduate Bachelor of Science degree in mathematics at Imperial College, London. He",
+      "researchKeywords": [
+        "include financial reporting quality",
+        "corporate governance",
+        "he worked as an equity analyst with ABN AMRO Bank in Hong Kong",
+        "where he had responsibility for"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-wongsunwai-wan-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-wongsunwai-wan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-wongsunwai-wan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-wu-david",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "David Weijun Wu",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-david/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-david/",
+      "summary": "官网研究/简介：Mr. David Wu is an adjunct professor at the Chinese University of Hong Kong, the University of International Business and Economics, Zhejiang University and Xiamen National Accounting Institute. Mr. Wu is a senior banking audit partner. He ",
+      "researchKeywords": [
+        "the University of International Business and Economics",
+        "Zhejiang University and Xiamen National Account"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-wu-david-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-wu-david-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-wu-david-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-wu-donghui",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Donghui Wu",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-donghui/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-donghui/",
+      "summary": "官网研究/简介：in accounting, auditing, and corporate finance, with a special focus on the emerging and transitional economy of China. He is currently Associate Editor of China Journal of Accounting Research and Editor for Contemporary Accounting Research",
+      "researchKeywords": [
+        "in accounting",
+        "auditing",
+        "and corporate finance"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-wu-donghui-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-wu-donghui-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-wu-donghui-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-wu-fan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Fan Wu",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-fan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-fan/",
+      "summary": "官网研究/简介：Real Effects of Disclosures on Corporate Innovation and Operational Decisions, Corporate Governance, and Management Control Systems",
+      "researchKeywords": [
+        "Corporate Governance",
+        "and Management Control Systems"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-wu-fan-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-wu-fan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-wu-fan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-xin-xiangang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Xiangang Xin",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/xin-xiangang/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/xin-xiangang/",
+      "summary": "官网研究/简介：in financial accounting and corporate governance topics and is particularly interested in corporate disclosure, culture and international accounting.",
+      "researchKeywords": [
+        "culture and international accounting"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-xin-xiangang-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-xin-xiangang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-xin-xiangang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-xu-ruoxi-rosy",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Rosy Ruoxi Xu",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/xu-ruoxi-rosy/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/xu-ruoxi-rosy/",
+      "summary": "官网研究/简介：Blockchain and Cryptocurrency Investor Behavior Capital Markets Corporate Governance",
+      "researchKeywords": [
+        "School of Accountancy"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-xu-ruoxi-rosy-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-xu-ruoxi-rosy-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-xu-ruoxi-rosy-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-yang-george-y",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "George Yong Yang",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-george-y/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-george-y/",
+      "summary": "官网研究/简介：span a wide range of accounting and finance issues driven by agents’ economic incentives. He is particularly focused on topics such as the role of social media in shaping the corporate information environment, the reporting of SMEs, and ESG",
+      "researchKeywords": [
+        "the reporting of SMEs",
+        "and ESG reporting. Professor Yang has a deep understanding of",
+        "and extensive experience in",
+        "overseeing matters related to financial reporting",
+        "ESG"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-yang-george-y-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-yang-george-y-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-yang-george-y-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-yang-yucheng-john",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "John Yucheng Yang",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-yucheng-john/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-yucheng-john/",
+      "summary": "官网研究/简介：Corporate Disclosure Financial Market Regulation Financial Intermediaries Macroeconomic Implications of Accounting Numbers",
+      "researchKeywords": [
+        "School of Accountancy"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-yang-yucheng-john-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-yang-yucheng-john-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-yang-yucheng-john-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-yin-laiyi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Laiyi Yin",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yin-laiyi/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/yin-laiyi/",
+      "summary": "官网研究/简介：Financial Regulation Disclosure",
+      "researchKeywords": [
+        "Financial Regulation Disclosure"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-yin-laiyi-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-yin-laiyi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-yin-laiyi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-young-danqing",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Danqing Young",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/young-danqing/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/young-danqing/",
+      "summary": "官网研究/简介：Economic effects of regulations such as IFRS adoption and impact of institution and corporate governance on financial reporting",
+      "researchKeywords": [
+        "School of Accountancy"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-young-danqing-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-young-danqing-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-young-danqing-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-zhang-qi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Qi Zhang",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-qi/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-qi/",
+      "summary": "官网研究/简介：Corporate Disclosure and Regulation Machine Learning and Data Science Environmental, Social, and Governance",
+      "researchKeywords": [
+        "Social",
+        "and Governance"
+      ],
+      "topics": [
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-zhang-qi-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-zhang-qi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-zhang-qi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-zhang-yinglei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Yinglei Zhang",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-yinglei/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-yinglei/",
+      "summary": "官网研究/简介：Fundamental Analysis Market Efficiency",
+      "researchKeywords": [
+        "Fundamental Analysis Market Efficiency"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-zhang-yinglei-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-zhang-yinglei-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-zhang-yinglei-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-zhao-meiling",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Meiling Zhao",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhao-meiling/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhao-meiling/",
+      "summary": "官网研究/简介：Auditing Regulation Information Intermediaries Corporate Disclosure",
+      "researchKeywords": [
+        "Auditing Regulation Information Intermediaries Corporate Disclosure"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-zhao-meiling-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-zhao-meiling-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-zhao-meiling-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-zhou-sheryl-xiaolu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Sheryl Xiaolu Zhou",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhou-sheryl-xiaolu/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhou-sheryl-xiaolu/",
+      "summary": "官网研究/简介：Financial Reporting Corporate Disclosure Environmental, Social, and Governance (ESG) Government Contracting",
+      "researchKeywords": [
+        "Financial Reporting Corporate Disclosure Environmental",
+        "Social",
+        "and Governance (ESG) Government Contracting"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-zhou-sheryl-xiaolu-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-zhou-sheryl-xiaolu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-zhou-sheryl-xiaolu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-acc-zhuang-zili",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Zili Zhuang",
+      "department": "商学院 · 会计学院（School of Accountancy）",
+      "directoryRole": "Faculty, School of Accountancy",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhuang-zili/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhuang-zili/",
+      "summary": "官网研究/简介：including capital markets, corporate governance, international accounting, and corporate finance. He has published in top academic journals such as The Accounting Review , Contemporary Accounting Research , Review of Accounting Studies , Jo",
+      "researchKeywords": [
+        "including capital markets",
+        "corporate governance",
+        "international accounting",
+        "Contemporary Accounting Research",
+        "Review of Accounting Studies"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-acc-zhuang-zili-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-zhuang-zili-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-acc-zhuang-zili-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "cuhk-mae-yue-chen",
+      "sourceIds": [
+        "cuhk-bus-acc-chen-yue-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-chen-yue-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "researchKeywords": [
+        "such as business models",
+        "human capital",
+        "and MSc as well as BSc from University of Mannheim"
+      ],
+      "topics": [
+        "金融与精算"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-tseng-kevin",
+      "sourceIds": [
+        "cuhk-bus-acc-tseng-kevin-profile-20261203",
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-acc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-acc-tseng-kevin-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "researchKeywords": [
+        "encompass knowledge spillover",
+        "capital markets",
+        "disclosure"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ]
+    }
+  ]
+}

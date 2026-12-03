@@ -1,0 +1,4239 @@
+{
+  "collegeUnitId": "cuhk-2",
+  "sources": [
+    {
+      "id": "cuhk-bus-dot-dir-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/?departments=decisions-operations-and-technology",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/?departments=decisions-operations-and-technology",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/?departments=decisions-operations-and-technology",
+      "title": "港中文商学院决策、运营与科技学系（Department of Decisions, Operations and Technology）· Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8f24911f2a106b6c5d997e0c9aeba06a5d7c488355d191bc1dc45e5123f99ea3",
+      "scope": "学院官网 Department of Decisions, Operations and Technology 筛选名录全部 61 位教职人员个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "官网 Department of Decisions, Operations and Technology 筛选名录共列 61 位教职人员，全部官方个人页原始 HTTP 正文已实读核验。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/实务/讲师/访问岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.bschool.cuhk.edu.hk/staff/arora-kashish/",
+        "https://www.bschool.cuhk.edu.hk/staff/chan-dominic/",
+        "https://www.bschool.cuhk.edu.hk/staff/charm-toa-ka-ieong/",
+        "https://www.bschool.cuhk.edu.hk/staff/chen-kevin-hongfan/",
+        "https://www.bschool.cuhk.edu.hk/staff/chen-zhi/",
+        "https://www.bschool.cuhk.edu.hk/staff/cheung-waiman/",
+        "https://www.bschool.cuhk.edu.hk/staff/dong-wendy-wanxue/",
+        "https://www.bschool.cuhk.edu.hk/staff/du-timon-chih-ting/",
+        "https://www.bschool.cuhk.edu.hk/staff/fu-rao/",
+        "https://www.bschool.cuhk.edu.hk/staff/gao-xiangyu/",
+        "https://www.bschool.cuhk.edu.hk/staff/gong-xiting/",
+        "https://www.bschool.cuhk.edu.hk/staff/ha-sunny-lin-tat/",
+        "https://www.bschool.cuhk.edu.hk/staff/han-jiangze-jay/",
+        "https://www.bschool.cuhk.edu.hk/staff/hsu-vernon-ning/",
+        "https://www.bschool.cuhk.edu.hk/staff/huang-junfei/",
+        "https://www.bschool.cuhk.edu.hk/staff/jin-jenny-qianran/",
+        "https://www.bschool.cuhk.edu.hk/staff/karhade-prasanna/",
+        "https://www.bschool.cuhk.edu.hk/staff/ke-tony/",
+        "https://www.bschool.cuhk.edu.hk/staff/kim-keongtae/",
+        "https://www.bschool.cuhk.edu.hk/staff/ko-chiu-yu/",
+        "https://www.bschool.cuhk.edu.hk/staff/ku-fred-kei-tat/",
+        "https://www.bschool.cuhk.edu.hk/staff/lai-vincent-siu-king/",
+        "https://www.bschool.cuhk.edu.hk/staff/lau-william-ka/",
+        "https://www.bschool.cuhk.edu.hk/staff/lee-ching-chyi/",
+        "https://www.bschool.cuhk.edu.hk/staff/lee-myunghwan/",
+        "https://www.bschool.cuhk.edu.hk/staff/lee-yi-shan/",
+        "https://www.bschool.cuhk.edu.hk/staff/leung-justin-hilyin/",
+        "https://www.bschool.cuhk.edu.hk/staff/li-anran/",
+        "https://www.bschool.cuhk.edu.hk/staff/li-hongfei/",
+        "https://www.bschool.cuhk.edu.hk/staff/li-richard-yuze/",
+        "https://www.bschool.cuhk.edu.hk/staff/li-tianyi-tim/",
+        "https://www.bschool.cuhk.edu.hk/staff/liao-ming/",
+        "https://www.bschool.cuhk.edu.hk/staff/lin-yunduan/",
+        "https://www.bschool.cuhk.edu.hk/staff/liu-ruixuan/",
+        "https://www.bschool.cuhk.edu.hk/staff/long-daniel-zhuoyu/",
+        "https://www.bschool.cuhk.edu.hk/staff/ma-ding/",
+        "https://www.bschool.cuhk.edu.hk/staff/mok-walter/",
+        "https://www.bschool.cuhk.edu.hk/staff/niu-mingzi/",
+        "https://www.bschool.cuhk.edu.hk/staff/onishi-ken/",
+        "https://www.bschool.cuhk.edu.hk/staff/qin-yu/",
+        "https://www.bschool.cuhk.edu.hk/staff/shen-luxi/",
+        "https://www.bschool.cuhk.edu.hk/staff/shi-zhen-tao/",
+        "https://www.bschool.cuhk.edu.hk/staff/tang-wei/",
+        "https://www.bschool.cuhk.edu.hk/staff/tung-chris-pen-hung/",
+        "https://www.bschool.cuhk.edu.hk/staff/wang-weiquan/",
+        "https://www.bschool.cuhk.edu.hk/staff/wong-albert-hak-keung-2/",
+        "https://www.bschool.cuhk.edu.hk/staff/wu-jing/",
+        "https://www.bschool.cuhk.edu.hk/staff/xue-wendao/",
+        "https://www.bschool.cuhk.edu.hk/staff/yan-peter-king-shun/",
+        "https://www.bschool.cuhk.edu.hk/staff/yan-xuan/",
+        "https://www.bschool.cuhk.edu.hk/staff/ye-lei/",
+        "https://www.bschool.cuhk.edu.hk/staff/yeung-jeff-hoi-yan/",
+        "https://www.bschool.cuhk.edu.hk/staff/yuen-andrew-chi-lok/",
+        "https://www.bschool.cuhk.edu.hk/staff/zhang-dongcheng/",
+        "https://www.bschool.cuhk.edu.hk/staff/zhang-linqi/",
+        "https://www.bschool.cuhk.edu.hk/staff/zhang-michael-xiaoquan/",
+        "https://www.bschool.cuhk.edu.hk/staff/zhang-philip-renyu/",
+        "https://www.bschool.cuhk.edu.hk/staff/zhou-lin/",
+        "https://www.bschool.cuhk.edu.hk/staff/zhou-sean-xiang/",
+        "https://www.bschool.cuhk.edu.hk/staff/zhou-yushan/",
+        "https://www.bschool.cuhk.edu.hk/staff/zhu-kaijie/"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-arora-kashish-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/arora-kashish/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/arora-kashish/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/arora-kashish/",
+      "title": "港中文商学院决策、运营与科技学系 · Kashish Arora 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "46cf5b969699ad102c9437b8f565f387d17ba75257543aa048aee36e92bc1c3d",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Data-driven Analysis of Problems in Supply Chains Transportation and Marketplace Operations"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-chan-dominic-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/chan-dominic/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-dominic/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-dominic/",
+      "title": "港中文商学院决策、运营与科技学系 · Dominic Chi-bong Chan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9fa299dd4ec4fac19dc4497df7216d15ae2b05cc5c67ea0e2060988f3ff7c13b",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Prof Dominic Chan founded Decisive Consulting Limited, a management consulting firm, and co-founded Dark Horse Investment that focuses on early stage technology investment. Worked as a consultant with the global consulti"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-charm-toa-ka-ieong-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/charm-toa-ka-ieong/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/charm-toa-ka-ieong/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/charm-toa-ka-ieong/",
+      "title": "港中文商学院决策、运营与科技学系 · Toa Ka-ieong Charm 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b083a2bb2d31f386d1a1c258e0ea5cee0144071c4a1d62deb205781a93b1ddb0",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Dr Toa Charm is one of Asia’s most influential leaders in data and AI literacy, data governance, AI ethics, corporate innovation and intrapreneurship, digital transformation, and entrepreneurship. With over 30 years of e"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-chen-kevin-hongfan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/chen-kevin-hongfan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/chen-kevin-hongfan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/chen-kevin-hongfan/",
+      "title": "港中文商学院决策、运营与科技学系 · Kevin Hongfan Chen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bdb1a4befa341aca0e90d958a05721e7f493acf70475bc4efac6d8b90c89b6ab",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Revenue Management Platform Economy Optimisation under Uncertainty"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-chen-zhi-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/chen-zhi/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/chen-zhi/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/chen-zhi/",
+      "title": "港中文商学院决策、运营与科技学系 · Zhi Chen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f20f2081e070747f53b2ac1fac546526b0283eed52dcd072beb9666490d960b8",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Analytics under Uncertainty Data-Driven Analytics Risk Management Robust Optimisation"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-cheung-waiman-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/cheung-waiman/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/cheung-waiman/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/cheung-waiman/",
+      "title": "港中文商学院决策、运营与科技学系 · Waiman Cheung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1ccd21341b425dea1770a3ada2a96150c9503cb8769f2ae4bce96d6901fa5cec",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：are mainly in aviation, logistics, supply chain management and information technology. Prior to joining The Chinese University of Hong Kong, Prof. Cheung had worked as a technical staff for Oracle Systems in the US. He i"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-dong-wendy-wanxue-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/dong-wendy-wanxue/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/dong-wendy-wanxue/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/dong-wendy-wanxue/",
+      "title": "港中文商学院决策、运营与科技学系 · Wendy Wanxue Dong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dfd545f22a81867f8cbc78182000eccc5052f1d1fb665e93cd61158947dafe26",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Machine Learning Predictive Modeling Experts/Labelers’ Decision Quality Assessment Human AI Collaboration Fair and Responsible AI"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-du-timon-chih-ting-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/du-timon-chih-ting/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/du-timon-chih-ting/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/du-timon-chih-ting/",
+      "title": "港中文商学院决策、运营与科技学系 · Timon Chih-ting Du 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ec215a8fc6d6ae3a92cae5007f90838193fc2ff173b1684f28dda651bb171a15",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：are business intelligence, privacy and security, e-commerce, information sharing, subject well-being, and IT education. He has published many papers in leading international journals, such as IEEE Transactions on Knowled"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-fu-rao-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/fu-rao/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/fu-rao/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/fu-rao/",
+      "title": "港中文商学院决策、运营与科技学系 · Rao Fu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4f700a2bf06f09a742122d21a88ea8d54687d988bb8f3bd30e128ee3c7e0b5e7",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：lie in industrial organisation, game theory and econometrics. She teaches several courses in microeconomics, macroeconomics and financial economics at both the undergraduate and graduate levels."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-gao-xiangyu-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/gao-xiangyu/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/gao-xiangyu/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/gao-xiangyu/",
+      "title": "港中文商学院决策、运营与科技学系 · Xiangyu Gao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "39ae235239cf7b16cef727bbfa0db52d7dd0336b65c37cb6e69315cdfcb6ef24",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：include inventory and supply chain management, pricing and revenue management, machine learning and data-driven algorithms."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-gong-xiting-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/gong-xiting/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/gong-xiting/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/gong-xiting/",
+      "title": "港中文商学院决策、运营与科技学系 · Xiting Gong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5283f095ee5ed680abdeade22aee0653b95f9f2694fd504deb2d168bd44768c6",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：in stochastic inventory theory and applications, revenue management and pricing, and approximation and data-driven algorithms. His research projects have been funded by several ECS/GRF grants from the RGC of Hong Kong, N"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-ha-sunny-lin-tat-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/ha-sunny-lin-tat/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/ha-sunny-lin-tat/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/ha-sunny-lin-tat/",
+      "title": "港中文商学院决策、运营与科技学系 · Sunny Lin-tat Ha 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8755e1263da61fecc560cefc0ee8b1f0c31ece367d2a9e825e67186941f5326c",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Business Economics Global Economy Money and Banking Hong Kong’s Real Estate Market Economics of Education Policy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-han-jiangze-jay-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/han-jiangze-jay/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/han-jiangze-jay/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/han-jiangze-jay/",
+      "title": "港中文商学院决策、运营与科技学系 · Jiangze (Jay) Han 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e289ab76aad129f0569309e5a03499a76c84feb29bc74c59e7c3ab8a38bd5639",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Publications & Working Papers Jiangze Han, Mahesh Nagarajan, Christopher Thomas Ryan, and Xin T. Tong (Working), “Contextual group design in online services”. Jiangze Han, Vineet Goyal, and Will Ma (Working), “Which pair"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-hsu-vernon-ning-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/hsu-vernon-ning/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/hsu-vernon-ning/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/hsu-vernon-ning/",
+      "title": "港中文商学院决策、运营与科技学系 · Vernon Ning Hsu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a934b700a697158824e5982244de446b301268fce7a534a605033784287c2b5a",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：include logistics and supply chain management and the interface between operations management and financial and tax planning. Research Interests Logistics and Supply Chain Management Interface between Operations and Fina"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-huang-junfei-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/huang-junfei/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-junfei/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-junfei/",
+      "title": "港中文商学院决策、运营与科技学系 · Junfei Huang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b6e94024ad375fd786b0660591d821487df4c20bae15697dd4a2c560b0753ed5",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：are in asymptotic analysis and optimal control of queuing systems and their applications in services such as healthcare systems (e.g. emergency departments) and tele-services (e.g. telephone call centres). His work has b"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-jin-jenny-qianran-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/jin-jenny-qianran/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/jin-jenny-qianran/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/jin-jenny-qianran/",
+      "title": "港中文商学院决策、运营与科技学系 · Jenny Qianran Jin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3624679adf8517432295b15ecb00bd0dbd4534e750a0b4ae1074a9b5894c7d41",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Online Platforms Online Social Signals Consumer Decision Making Sharing Economy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-karhade-prasanna-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/karhade-prasanna/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/karhade-prasanna/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/karhade-prasanna/",
+      "title": "港中文商学院决策、运营与科技学系 · Prasanna Karhade 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "68787703348c745fd4dc209368ec89fdb6f3aedc26aea7461bde38cc8051d5d9",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Digital Innovation & Entrepreneurship Digital Platforms & Decolonization Governance & Control of IT in Family Business"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-ke-tony-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/ke-tony/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/ke-tony/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/ke-tony/",
+      "title": "港中文商学院决策、运营与科技学系 · Tony Te Ke 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c5a054c71d5bdb98191e7fe5ce1b3333a776df3b780505be50a1d21ea53506fe",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Quantitative Marketing Industrial Organisation Microeconomic Theory"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-kim-keongtae-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/kim-keongtae/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/kim-keongtae/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/kim-keongtae/",
+      "title": "港中文商学院决策、运营与科技学系 · Keongtae Kim 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4ac450cf9169338d0b13ddae5a8ef2c2b1ad23eff1790782514342882df760c2",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Economics of Information and Technology Digital Finance Digital Innovation and Entrepreneurship Economics of AI/ML"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-ko-chiu-yu-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/ko-chiu-yu/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/ko-chiu-yu/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/ko-chiu-yu/",
+      "title": "港中文商学院决策、运营与科技学系 · Chiu-yu Ko 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ace3ab9077b275255631f96c63f5d5a5e0762111c86e1e9b0fcdded9dbcf7b0f",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Game Theory Industrial Organisation Political Economics Financial Economics --> No. 1 in Asia University of Texas at Dallas (UTD) Top 100 Business School Research Rankings in 2024-2025 Portals Admissions Portals Undergra"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-ku-fred-kei-tat-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/ku-fred-kei-tat/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/ku-fred-kei-tat/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/ku-fred-kei-tat/",
+      "title": "港中文商学院决策、运营与科技学系 · Fred Kei-tat Ku 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "101f6625b6ea902319ca037db4deb125f173fe174079d96107d85cdee113f7f5",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Industrial Organisation Business Strategy Grants “Firm Visit using Virtual Reality Technology”, Courseware Development Grant Scheme (CDG), CUHK, 2018-19 (Principal Invetigator, HK$90,000) “Flipping the Economics Classroo"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-lai-vincent-siu-king-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/lai-vincent-siu-king/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/lai-vincent-siu-king/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/lai-vincent-siu-king/",
+      "title": "港中文商学院决策、运营与科技学系 · Lai Vincent Siu King 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "412b7459e6737bf22fdade56afd10da83ad162e9d21051fd759de0663775406e",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Faculty, Department of Decisions, Operations and Technology, Department of Decisions, Operations and Technology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-lau-william-ka-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/lau-william-ka/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/lau-william-ka/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/lau-william-ka/",
+      "title": "港中文商学院决策、运营与科技学系 · William Ka Lau 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ac78c667a52f438798e3415ee26e3723156397e6f35819c85eaacbe7e8f0ed6c",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Dr. William Lau worked in a top-tier investment bank before joining The Chinese University of Hong Kong (CUHK) Business School. He obtained a PhD in Decision Sciences and Managerial Economics, and passed all levels of th"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-lee-ching-chyi-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/lee-ching-chyi/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-ching-chyi/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-ching-chyi/",
+      "title": "港中文商学院决策、运营与科技学系 · Ching-chyi Lee 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "65fb69a13caa2f760656933c168f22c2fc838218598372d551bd059b4b0ac1eb",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：include using decision analytical, game theoretical, and experimental approaches to study bargaining and a variety of other economic problems. Recently, he has also extended his research interests to the areas of supply "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-lee-myunghwan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/lee-myunghwan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-myunghwan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-myunghwan/",
+      "title": "港中文商学院决策、运营与科技学系 · Myunghwan Lee 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4009f6d81769bdbe5e71aa58807d451a4b48c518149fb36dc8773b1e271a986b",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Economics of AI AI Strategies Managing AI Mobile Device Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-lee-yi-shan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/lee-yi-shan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-yi-shan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-yi-shan/",
+      "title": "港中文商学院决策、运营与科技学系 · Yi-shan Lee 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3dcecd16544293fa90020a59887746c3b9d1b1cbe0c62ede43ebd73b6c659c93",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：lie in the areas of experimental economics, microeconomics and decision sciences, with a particular focus on critical issues in the information economy. Overall, her research aims to extend our understanding of economic "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-leung-justin-hilyin-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/leung-justin-hilyin/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/leung-justin-hilyin/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/leung-justin-hilyin/",
+      "title": "港中文商学院决策、运营与科技学系 · Justin Hilyin Leung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b3900fef3493121108ce8448aaaa3c28b46a482a60bc474e339c78b46f6bed1b",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Applied microeconomics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-li-anran-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/li-anran/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/li-anran/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/li-anran/",
+      "title": "港中文商学院决策、运营与科技学系 · Anran Li 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9cd2145972f36c952fea675bb80c242e1b84eb540df60bc9559304c150b88b2c",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Operations Management Supply Chain Management Business Analytics Revenue Management E-commerce Applications Choice Modeling and Assortment Optimization Approximation Algorithms Dynamic Programming and Online Algorithm"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-li-hongfei-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/li-hongfei/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/li-hongfei/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/li-hongfei/",
+      "title": "港中文商学院决策、运营与科技学系 · Hongfei Li 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6c7e030104053075ddcf32668799717b3bcdd467b691c4b7a13f68d7d0e4458a",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Professor Hongfei Li is an Assistant Professor in the Department of Decisions, Operations and Technology (DOT) at The Chinese University of Hong Kong (CUHK) Business School. Before joining CUHK, he received his PhD from "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-li-richard-yuze-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/li-richard-yuze/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/li-richard-yuze/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/li-richard-yuze/",
+      "title": "港中文商学院决策、运营与科技学系 · Richard Yuze Li 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fee7328181a878c3254001f96b5dfbc3142c0cf6f47e075d4906111ebafecd5a",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Sustainability Emerging Technologies Artificial Intelligence Machine Learning Game Theory"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-li-tianyi-tim-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/li-tianyi-tim/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/li-tianyi-tim/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/li-tianyi-tim/",
+      "title": "港中文商学院决策、运营与科技学系 · Tim Tianyi Li 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4df8a258a639cae3e9ccc32d73df0d8b13bcbf3b97746a034869bcf7e9a9af33",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Network Sciences System Dynamics Industrial Engineering Management Algorithms Mathematical Modelling"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-liao-ming-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/liao-ming/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/liao-ming/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/liao-ming/",
+      "title": "港中文商学院决策、运营与科技学系 · Ming Liao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ee0953a4e5ac31240299056d8d1ce8d5a2aa9dc3581dd7d185a43340590b0a78",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Professor Ming Liao has over two decades of practical experience in creating comprehensive AI and digital transformation solutions across diverse industries, including Technology, Consumer Goods, Retail, Luxury, Automoti"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-lin-yunduan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/lin-yunduan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/lin-yunduan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/lin-yunduan/",
+      "title": "港中文商学院决策、运营与科技学系 · Yunduan Lin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9ce925138e3075a02b292d52f657d043239d41adce13ed31c26a5ab4e7dce004",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Social Network Analytics Platform Operations Supply Chain Management AI and Machine Learning in Business"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-liu-ruixuan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/liu-ruixuan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-ruixuan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-ruixuan/",
+      "title": "港中文商学院决策、运营与科技学系 · Ruixuan Liu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a03a1dbd468e1b579197d44fa5559baa5d1572b96adf46305f83f54a83a87a49",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Econometrics Data Science"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-long-daniel-zhuoyu-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/long-daniel-zhuoyu/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/long-daniel-zhuoyu/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/long-daniel-zhuoyu/",
+      "title": "港中文商学院决策、运营与科技学系 · Daniel Zhuoyu Long 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3d06495d5a865871996c060934b79a645f280847a509388cc11e35d149523552",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Supply Chain Risk Management Project Management Inventory Control Target-based Risk Management Robust Optimisation"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-ma-ding-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/ma-ding/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/ma-ding/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/ma-ding/",
+      "title": "港中文商学院决策、运营与科技学系 · Ma Ding 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f7860ad530ba798b8fb448dd0cda876f76bc0e0de1d605618904e1ef8c205721",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Faculty, Department of Decisions, Operations and Technology, Department of Decisions, Operations and Technology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-mok-walter-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/mok-walter/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/mok-walter/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/mok-walter/",
+      "title": "港中文商学院决策、运营与科技学系 · Walter Yiu-wah Mok 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "871edd539bc78152e7ad75cb1444275a6231470b62994ef4f263b49cd83f2629",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Dr. Walter Mok received his Ph.D. degree in Physics from University of California, Davis in 1980. He is the Chief Technology Officer of lifeit.net , Life Imaging Technology based in Palo Alto. He provides unconventional "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-niu-mingzi-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/niu-mingzi/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/niu-mingzi/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/niu-mingzi/",
+      "title": "港中文商学院决策、运营与科技学系 · Mingzi Niu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f32daa479b3955b72ef78e23cc1cdd0fd43847f9d55647e901009a7fe4a70cef",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：are primarily in microeconomic theory, with a focus on learning, dynamic games, mechanism design, and behavioral economics."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-onishi-ken-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/onishi-ken/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/onishi-ken/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/onishi-ken/",
+      "title": "港中文商学院决策、运营与科技学系 · Ken Onishi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fbf6a4d0b27e0df92283e09dba2045146d44924ef43edd0df84737b5067fa1c3",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Empirical IO Applied Microeconomics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-qin-yu-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/qin-yu/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/qin-yu/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/qin-yu/",
+      "title": "港中文商学院决策、运营与科技学系 · Yu Qin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9d7230f71dac501188ab3f352ee4e96076402ba18357147ef2a2b80d6948d7f3",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：FinTech Multimodal Modeling Natural Language Processing Large Language Model Interpretation"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-shen-luxi-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/shen-luxi/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-luxi/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-luxi/",
+      "title": "港中文商学院决策、运营与科技学系 · Luxi Shen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "63ab40c83b40fdea12da0c73331fa3f9618a71bda770c4f6dae007785dba0df5",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Judgment and Decision Making Uncertainty, Risk, and Luck Incentive Design Pricing Strategy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-shi-zhen-tao-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/shi-zhen-tao/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/shi-zhen-tao/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/shi-zhen-tao/",
+      "title": "港中文商学院决策、运营与科技学系 · Zhentao Shi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d1248ecdc3bcaa3d65fae069584e625b0d271a8baccaeb457e2da7b4dc699613",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Econometric Theory Applied Econometrics --> No. 1 in Asia University of Texas at Dallas (UTD) Top 100 Business School Research Rankings in 2024-2025 Portals Admissions Portals Undergraduate Students Portal MBA Students I"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-tang-wei-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/tang-wei/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/tang-wei/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/tang-wei/",
+      "title": "港中文商学院决策、运营与科技学系 · Wei Tang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "56c22f10f098f3d865ad7a23bb4a1e98ba518315e8b9e2985ddbe1d82e7148be",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Sequential Decision-making Reinforcement Learning Machine Learning Algorithmic Economics Information Design --> No. 1 in Asia University of Texas at Dallas (UTD) Top 100 Business School Research Rankings in 2024-2025 Por"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-tung-chris-pen-hung-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/tung-chris-pen-hung/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/tung-chris-pen-hung/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/tung-chris-pen-hung/",
+      "title": "港中文商学院决策、运营与科技学系 · Chris Pen-hung Tung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "226ecfc8bbff9434294bf3df0c87655ba96eb3f1927a26c8746ec4d9c387ed00",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Chris Tung is the Group CMO and China CEO of the leading Asian luxury hotel group, Shangri-La. Before that he was appointed President of Alibaba Group in May 2023, in charge of Strategic Development. Chris joined Alibaba"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-wang-weiquan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/wang-weiquan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/wang-weiquan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/wang-weiquan/",
+      "title": "港中文商学院决策、运营与科技学系 · Weiquan Wang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f016d6a36960977d25c0e3677842fe089b626d1dd69fa35d47477222ac16d41a",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Online Platforms: Designs, User Engagement and Behavior; Human-AI/Algorithm Interaction Online Recommendation Agents and Decision-Making Financial Technologies"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-wong-albert-hak-keung-2-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/wong-albert-hak-keung-2/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/wong-albert-hak-keung-2/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/wong-albert-hak-keung-2/",
+      "title": "港中文商学院决策、运营与科技学系 · Albert Hak-keung Wong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8eaa66680d38cb86bb9ab1eb8c0415edd7d82f289a7e8d0582af78cb11c388d0",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Mr Albert Wong currently serves as a Council Member of The Chinese University of Hong Kong. He was one of the contributors to the development of Hong Kong Innovation, Technology and Entrepreneurship in the past 10 years."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-wu-jing-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/wu-jing/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-jing/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-jing/",
+      "title": "港中文商学院决策、运营与科技学系 · Jing Wu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5695f411d0f57a7fe765e8c4802eb3ec4d53690030e49afafd32b43a3f89a4ff",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Jing Wu is a Professor at CUHK Business School and a recipient of the National Science Fund for Distinguished Young Scholars (国家杰出青年科学基金). Since September 2026, he has been on sabbatical as a Visiting Professor at the St"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-xue-wendao-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/xue-wendao/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/xue-wendao/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/xue-wendao/",
+      "title": "港中文商学院决策、运营与科技学系 · Wendao Xue 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "80af5ce59f01afd5822429961149d0fa98a229a846ce3aa5532ceb76a6c851c7",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Causal AI Data Analytics Economics of Information Systems"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-yan-peter-king-shun-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/yan-peter-king-shun/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/yan-peter-king-shun/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/yan-peter-king-shun/",
+      "title": "港中文商学院决策、运营与科技学系 · Peter King-shun Yan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "189db5a19e9c9c3b5e4b5a4c0a9df773f421e2f8c3cf109677b4264390e3cd88",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Mr Yan is the Director-General of the Office for Attracting Strategic Enterprises (OASES), bringing over 38 years of experience in the innovation and technology industry. Before his current role at OASES, he held the pos"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-yan-xuan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/yan-xuan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/yan-xuan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/yan-xuan/",
+      "title": "港中文商学院决策、运营与科技学系 · Xuan Yan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "22c808bc6284709c7c2d702895910b2aca3577762ec527a95b6080205c2a5274",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Xuan Yan is an Adjunct Professor at The Chinese University of Hong Kong (CUHK) Business School. He has been Vice President of Corporate, External and Legal Affairs for Greater China region at Microsoft Corporation since "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-ye-lei-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/ye-lei/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/ye-lei/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/ye-lei/",
+      "title": "港中文商学院决策、运营与科技学系 · Lei Ye 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "613c348874d7cd0f422348e82679fd493493c6243ac69f4e2504f8beddc37a24",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：are macroeconomics, growth and development, financial and labour economics."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-yeung-jeff-hoi-yan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/yeung-jeff-hoi-yan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/yeung-jeff-hoi-yan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/yeung-jeff-hoi-yan/",
+      "title": "港中文商学院决策、运营与科技学系 · Yeung Jeff Hoi Yan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0a96cea693b352e95b348099fc4f4935f6d97918bc45258a4f7309e07b43977a",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Faculty, Department of Decisions, Operations and Technology, Department of Decisions, Operations and Technology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-yuen-andrew-chi-lok-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/yuen-andrew-chi-lok/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/yuen-andrew-chi-lok/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/yuen-andrew-chi-lok/",
+      "title": "港中文商学院决策、运营与科技学系 · Andrew Chi-lok Yuen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "92b226bb682b34ae18773a23aae0df74f4b01177aaf9c31bbd3df66be7ae84c4",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：include aviation and maritime economics, industrial organisation and applied econometrics. He published academic papers in various international peer-reviewed journals, including Journal of Transport Economics Policy , J"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-zhang-dongcheng-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/zhang-dongcheng/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-dongcheng/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-dongcheng/",
+      "title": "港中文商学院决策、运营与科技学系 · Dongcheng Zhang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b2ef1ba88d3ed668128c9ae73ff7575da1d035eac109fa8be6034a227e3eab58",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Digital Marketing Online Communities Platform Strategy Causal Inference"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-zhang-linqi-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/zhang-linqi/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-linqi/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-linqi/",
+      "title": "港中文商学院决策、运营与科技学系 · Linqi Zhang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8f218147ca0c5685d111484f18af6cd88a6604c3c8eb39ee30bfdc8ad9b12062",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Empirical Industrial Organisation Applied Econometrics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-zhang-michael-xiaoquan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/zhang-michael-xiaoquan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-michael-xiaoquan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-michael-xiaoquan/",
+      "title": "港中文商学院决策、运营与科技学系 · Michael Xiaoquan Zhang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8e26303dc55f29377a9dd1fa888930aad46c255b54c3c35bc4acae48d8a182ad",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：are on issues related to creation, dissemination and processing of information in business and management contexts. His works study pricing of information goods, online advertising, innovation and incentives, and the use"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-zhang-philip-renyu-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/zhang-philip-renyu/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-philip-renyu/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-philip-renyu/",
+      "title": "港中文商学院决策、运营与科技学系 · Philip Renyu Zhang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c01688dfd05934fd9e1b7c851077963c9edff48e43a40713fa51e744f378f316",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Methodologies: Generative Artificial Intelligence and Large Language Models Machine Learning and Deep Learning Causal Inference and Econometrics Reinforcement Learning Data-Driven Optimisation Applications: Online Platfo"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-zhou-lin-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/zhou-lin/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/zhou-lin/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/zhou-lin/",
+      "title": "港中文商学院决策、运营与科技学系 · Lin Zhou 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "de9191b7d1bba1ea8e64e06663a67b25e337cfeea25fa000f9cfea23ce8c5329",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：cover some fundamental areas of micro-economic theory, including game theory, mechanism design, social choice and welfare. Much of his original work was published in leading economics journals, including Econometrica , R"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-zhou-sean-xiang-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/zhou-sean-xiang/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/zhou-sean-xiang/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/zhou-sean-xiang/",
+      "title": "港中文商学院决策、运营与科技学系 · Sean Xiang Zhou 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fa5acfa36f4e51060ee0aa54aa43a6141495656ad98796496f917776d5f53bd1",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Supply chain management Inventory management Sustainable operations Data-driven supply chain optimization Operations and marketing interface"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-zhou-yushan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/zhou-yushan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/zhou-yushan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/zhou-yushan/",
+      "title": "港中文商学院决策、运营与科技学系 · Yushan Zhou 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "547d6bc533b448b452818c6e850887529ef753e6c77c2c2eae9a8bda3c6c2b9a",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：Artificial Intelligence Digital Platform Service Operations"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-zhu-kaijie-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/zhu-kaijie/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/zhu-kaijie/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/zhu-kaijie/",
+      "title": "港中文商学院决策、运营与科技学系 · Kaijie Zhu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "914b3342d26bbbd4119fc10b101b89ba87e3587036e037ddcbcd40208118b968",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Decisions, Operations and Technology；官网研究/简介：in global supply chain management, and his works have been published by Management Science , Operations Research , Manufacturing & Services Management , Production and Operations Management , Naval Research Logistics , a"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-bus-dot-staff",
+      "universityId": "cuhk",
+      "unit": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）· Staff",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/?departments=decisions-operations-and-technology",
+      "sourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学院官网 Department of Decisions, Operations and Technology 筛选名录共 61 位教职人员：61 位已逐页实读核验入库/关联（新增 58 位，更新 3 位），0 位未返回正文暂标未读。",
+      "profileLinksObserved": 61,
+      "census": {
+        "observedTotal": 61,
+        "profilesRead": 61,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Kashish Arora",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/arora-kashish/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-arora-kashish-profile-20261203",
+            "facultyId": "cuhk-bus-dot-arora-kashish"
+          },
+          {
+            "name": "Dominic Chi-bong Chan",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-dominic/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-chan-dominic-profile-20261203",
+            "facultyId": "cuhk-bus-dot-chan-dominic"
+          },
+          {
+            "name": "Toa Ka-ieong Charm",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/charm-toa-ka-ieong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-charm-toa-ka-ieong-profile-20261203",
+            "facultyId": "cuhk-bus-dot-charm-toa-ka-ieong"
+          },
+          {
+            "name": "Kevin Hongfan Chen",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chen-kevin-hongfan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-chen-kevin-hongfan-profile-20261203",
+            "facultyId": "cuhk-bus-dot-chen-kevin-hongfan"
+          },
+          {
+            "name": "Zhi Chen",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chen-zhi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-chen-zhi-profile-20261203",
+            "facultyId": "cuhk-bus-dot-chen-zhi"
+          },
+          {
+            "name": "Waiman Cheung",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/cheung-waiman/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-cheung-waiman-profile-20261203",
+            "facultyId": "cuhk-bus-dot-cheung-waiman"
+          },
+          {
+            "name": "Wendy Wanxue Dong",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/dong-wendy-wanxue/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-dong-wendy-wanxue-profile-20261203",
+            "facultyId": "cuhk-bus-dot-dong-wendy-wanxue"
+          },
+          {
+            "name": "Timon Chih-ting Du",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/du-timon-chih-ting/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-du-timon-chih-ting-profile-20261203",
+            "facultyId": "cuhk-bus-dot-du-timon-chih-ting"
+          },
+          {
+            "name": "Rao Fu",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/fu-rao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-fu-rao-profile-20261203",
+            "facultyId": "cuhk-bus-dot-fu-rao"
+          },
+          {
+            "name": "Xiangyu Gao",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/gao-xiangyu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-gao-xiangyu-profile-20261203",
+            "facultyId": "cuhk-bus-dot-gao-xiangyu"
+          },
+          {
+            "name": "Xiting Gong",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/gong-xiting/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-gong-xiting-profile-20261203",
+            "facultyId": "cuhk-seem-26"
+          },
+          {
+            "name": "Sunny Lin-tat Ha",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ha-sunny-lin-tat/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-ha-sunny-lin-tat-profile-20261203",
+            "facultyId": "cuhk-bus-dot-ha-sunny-lin-tat"
+          },
+          {
+            "name": "Jiangze (Jay) Han",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/han-jiangze-jay/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-han-jiangze-jay-profile-20261203",
+            "facultyId": "cuhk-bus-dot-han-jiangze-jay"
+          },
+          {
+            "name": "Vernon Ning Hsu",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/hsu-vernon-ning/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-hsu-vernon-ning-profile-20261203",
+            "facultyId": "cuhk-bus-dot-hsu-vernon-ning"
+          },
+          {
+            "name": "Junfei Huang",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-junfei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-huang-junfei-profile-20261203",
+            "facultyId": "cuhk-bus-dot-huang-junfei"
+          },
+          {
+            "name": "Jenny Qianran Jin",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/jin-jenny-qianran/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-jin-jenny-qianran-profile-20261203",
+            "facultyId": "cuhk-bus-dot-jin-jenny-qianran"
+          },
+          {
+            "name": "Prasanna Karhade",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/karhade-prasanna/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-karhade-prasanna-profile-20261203",
+            "facultyId": "cuhk-bus-dot-karhade-prasanna"
+          },
+          {
+            "name": "Tony Te Ke",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ke-tony/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-ke-tony-profile-20261203",
+            "facultyId": "cuhk-bus-dot-ke-tony"
+          },
+          {
+            "name": "Keongtae Kim",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/kim-keongtae/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-kim-keongtae-profile-20261203",
+            "facultyId": "cuhk-bus-dot-kim-keongtae"
+          },
+          {
+            "name": "Chiu-yu Ko",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ko-chiu-yu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-ko-chiu-yu-profile-20261203",
+            "facultyId": "cuhk-bus-dot-ko-chiu-yu"
+          },
+          {
+            "name": "Fred Kei-tat Ku",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ku-fred-kei-tat/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-ku-fred-kei-tat-profile-20261203",
+            "facultyId": "cuhk-bus-dot-ku-fred-kei-tat"
+          },
+          {
+            "name": "Lai Vincent Siu King",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lai-vincent-siu-king/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-lai-vincent-siu-king-profile-20261203",
+            "facultyId": "cuhk-bus-dot-lai-vincent-siu-king"
+          },
+          {
+            "name": "William Ka Lau",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lau-william-ka/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-lau-william-ka-profile-20261203",
+            "facultyId": "cuhk-bus-dot-lau-william-ka"
+          },
+          {
+            "name": "Ching-chyi Lee",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-ching-chyi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-lee-ching-chyi-profile-20261203",
+            "facultyId": "cuhk-bus-dot-lee-ching-chyi"
+          },
+          {
+            "name": "Myunghwan Lee",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-myunghwan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-lee-myunghwan-profile-20261203",
+            "facultyId": "cuhk-bus-dot-lee-myunghwan"
+          },
+          {
+            "name": "Yi-shan Lee",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-yi-shan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-lee-yi-shan-profile-20261203",
+            "facultyId": "cuhk-bus-dot-lee-yi-shan"
+          },
+          {
+            "name": "Justin Hilyin Leung",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/leung-justin-hilyin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-leung-justin-hilyin-profile-20261203",
+            "facultyId": "cuhk-bus-dot-leung-justin-hilyin"
+          },
+          {
+            "name": "Anran Li",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-anran/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-li-anran-profile-20261203",
+            "facultyId": "cuhk-bus-dot-li-anran"
+          },
+          {
+            "name": "Hongfei Li",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-hongfei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-li-hongfei-profile-20261203",
+            "facultyId": "cuhk-bus-dot-li-hongfei"
+          },
+          {
+            "name": "Richard Yuze Li",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-richard-yuze/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-li-richard-yuze-profile-20261203",
+            "facultyId": "cuhk-bus-dot-li-richard-yuze"
+          },
+          {
+            "name": "Tim Tianyi Li",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-tianyi-tim/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-li-tianyi-tim-profile-20261203",
+            "facultyId": "cuhk-bus-dot-li-tianyi-tim"
+          },
+          {
+            "name": "Ming Liao",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/liao-ming/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-liao-ming-profile-20261203",
+            "facultyId": "cuhk-bus-dot-liao-ming"
+          },
+          {
+            "name": "Yunduan Lin",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lin-yunduan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-lin-yunduan-profile-20261203",
+            "facultyId": "cuhk-bus-dot-lin-yunduan"
+          },
+          {
+            "name": "Ruixuan Liu",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-ruixuan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-liu-ruixuan-profile-20261203",
+            "facultyId": "cuhk-bus-dot-liu-ruixuan"
+          },
+          {
+            "name": "Daniel Zhuoyu Long",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/long-daniel-zhuoyu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-long-daniel-zhuoyu-profile-20261203",
+            "facultyId": "cuhk-seem-12"
+          },
+          {
+            "name": "Ma Ding",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ma-ding/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-ma-ding-profile-20261203",
+            "facultyId": "cuhk-bus-dot-ma-ding"
+          },
+          {
+            "name": "Walter Yiu-wah Mok",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/mok-walter/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-mok-walter-profile-20261203",
+            "facultyId": "cuhk-bus-dot-mok-walter"
+          },
+          {
+            "name": "Mingzi Niu",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/niu-mingzi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-niu-mingzi-profile-20261203",
+            "facultyId": "cuhk-bus-dot-niu-mingzi"
+          },
+          {
+            "name": "Ken Onishi",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/onishi-ken/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-onishi-ken-profile-20261203",
+            "facultyId": "cuhk-bus-dot-onishi-ken"
+          },
+          {
+            "name": "Yu Qin",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/qin-yu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-qin-yu-profile-20261203",
+            "facultyId": "cuhk-bus-dot-qin-yu"
+          },
+          {
+            "name": "Luxi Shen",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-luxi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-shen-luxi-profile-20261203",
+            "facultyId": "cuhk-bus-dot-shen-luxi"
+          },
+          {
+            "name": "Zhentao Shi",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/shi-zhen-tao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-shi-zhen-tao-profile-20261203",
+            "facultyId": "cuhk-bus-dot-shi-zhen-tao"
+          },
+          {
+            "name": "Wei Tang",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/tang-wei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-tang-wei-profile-20261203",
+            "facultyId": "cuhk-bus-dot-tang-wei"
+          },
+          {
+            "name": "Chris Pen-hung Tung",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/tung-chris-pen-hung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-tung-chris-pen-hung-profile-20261203",
+            "facultyId": "cuhk-bus-dot-tung-chris-pen-hung"
+          },
+          {
+            "name": "Weiquan Wang",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wang-weiquan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-wang-weiquan-profile-20261203",
+            "facultyId": "cuhk-bus-dot-wang-weiquan"
+          },
+          {
+            "name": "Albert Hak-keung Wong",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wong-albert-hak-keung-2/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-wong-albert-hak-keung-2-profile-20261203",
+            "facultyId": "cuhk-bus-dot-wong-albert-hak-keung-2"
+          },
+          {
+            "name": "Jing Wu",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-jing/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-wu-jing-profile-20261203",
+            "facultyId": "cuhk-bus-dot-wu-jing"
+          },
+          {
+            "name": "Wendao Xue",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/xue-wendao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-xue-wendao-profile-20261203",
+            "facultyId": "cuhk-bus-dot-xue-wendao"
+          },
+          {
+            "name": "Peter King-shun Yan",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yan-peter-king-shun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-yan-peter-king-shun-profile-20261203",
+            "facultyId": "cuhk-bus-dot-yan-peter-king-shun"
+          },
+          {
+            "name": "Xuan Yan",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yan-xuan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-yan-xuan-profile-20261203",
+            "facultyId": "cuhk-bus-dot-yan-xuan"
+          },
+          {
+            "name": "Lei Ye",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ye-lei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-ye-lei-profile-20261203",
+            "facultyId": "cuhk-bus-dot-ye-lei"
+          },
+          {
+            "name": "Yeung Jeff Hoi Yan",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yeung-jeff-hoi-yan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-yeung-jeff-hoi-yan-profile-20261203",
+            "facultyId": "cuhk-bus-dot-yeung-jeff-hoi-yan"
+          },
+          {
+            "name": "Andrew Chi-lok Yuen",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yuen-andrew-chi-lok/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-yuen-andrew-chi-lok-profile-20261203",
+            "facultyId": "cuhk-bus-dot-yuen-andrew-chi-lok"
+          },
+          {
+            "name": "Dongcheng Zhang",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-dongcheng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-zhang-dongcheng-profile-20261203",
+            "facultyId": "cuhk-bus-dot-zhang-dongcheng"
+          },
+          {
+            "name": "Linqi Zhang",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-linqi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-zhang-linqi-profile-20261203",
+            "facultyId": "cuhk-bus-dot-zhang-linqi"
+          },
+          {
+            "name": "Michael Xiaoquan Zhang",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-michael-xiaoquan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-zhang-michael-xiaoquan-profile-20261203",
+            "facultyId": "cuhk-bus-dot-zhang-michael-xiaoquan"
+          },
+          {
+            "name": "Philip Renyu Zhang",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-philip-renyu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-zhang-philip-renyu-profile-20261203",
+            "facultyId": "cuhk-bus-dot-zhang-philip-renyu"
+          },
+          {
+            "name": "Lin Zhou",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhou-lin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-zhou-lin-profile-20261203",
+            "facultyId": "cuhk-bus-dot-zhou-lin"
+          },
+          {
+            "name": "Sean Xiang Zhou",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhou-sean-xiang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-zhou-sean-xiang-profile-20261203",
+            "facultyId": "cuhk-seem-35"
+          },
+          {
+            "name": "Yushan Zhou",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhou-yushan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-zhou-yushan-profile-20261203",
+            "facultyId": "cuhk-bus-dot-zhou-yushan"
+          },
+          {
+            "name": "Kaijie Zhu",
+            "directoryPosition": "Faculty, Department of Decisions, Operations and Technology",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhu-kaijie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-dot-zhu-kaijie-profile-20261203",
+            "facultyId": "cuhk-bus-dot-zhu-kaijie"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）· Staff",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/?departments=decisions-operations-and-technology",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "scopeNote": "61 位中 61 位逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-bus-dot-arora-kashish",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Kashish Arora",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/arora-kashish/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/arora-kashish/",
+      "summary": "官网研究/简介：Data-driven Analysis of Problems in Supply Chains Transportation and Marketplace Operations",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-arora-kashish-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-arora-kashish-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-arora-kashish-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-chan-dominic",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Dominic Chi-bong Chan",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-dominic/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-dominic/",
+      "summary": "官网研究/简介：Prof Dominic Chan founded Decisive Consulting Limited, a management consulting firm, and co-founded Dark Horse Investment that focuses on early stage technology investment. Worked as a consultant with the global consulting firm McKinsey & C",
+      "researchKeywords": [
+        "Prof Dominic Chan founded Decisive Consulting Limited",
+        "a management consulting firm"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-chan-dominic-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-chan-dominic-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-chan-dominic-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-charm-toa-ka-ieong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Toa Ka-ieong Charm",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/charm-toa-ka-ieong/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/charm-toa-ka-ieong/",
+      "summary": "官网研究/简介：Dr Toa Charm is one of Asia’s most influential leaders in data and AI literacy, data governance, AI ethics, corporate innovation and intrapreneurship, digital transformation, and entrepreneurship. With over 30 years of experience gained fro",
+      "researchKeywords": [
+        "data governance",
+        "AI ethics",
+        "corporate innovation and intrapreneurship",
+        "digital transformation",
+        "and e"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-charm-toa-ka-ieong-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-charm-toa-ka-ieong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-charm-toa-ka-ieong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-chen-kevin-hongfan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Kevin Hongfan Chen",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chen-kevin-hongfan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/chen-kevin-hongfan/",
+      "summary": "官网研究/简介：Revenue Management Platform Economy Optimisation under Uncertainty",
+      "researchKeywords": [
+        "Revenue Management Platform Economy Optimisation under Uncertainty"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-chen-kevin-hongfan-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-chen-kevin-hongfan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-chen-kevin-hongfan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-chen-zhi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Zhi Chen",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chen-zhi/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/chen-zhi/",
+      "summary": "官网研究/简介：Analytics under Uncertainty Data-Driven Analytics Risk Management Robust Optimisation",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-chen-zhi-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-chen-zhi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-chen-zhi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-cheung-waiman",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Waiman Cheung",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/cheung-waiman/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/cheung-waiman/",
+      "summary": "官网研究/简介：are mainly in aviation, logistics, supply chain management and information technology. Prior to joining The Chinese University of Hong Kong, Prof. Cheung had worked as a technical staff for Oracle Systems in the US. He is very keen on worki",
+      "researchKeywords": [
+        "are mainly in aviation",
+        "logistics",
+        "Airport Authority Hong Kong",
+        "Dragonair",
+        "Accenture"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-cheung-waiman-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-cheung-waiman-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-cheung-waiman-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-dong-wendy-wanxue",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Wendy Wanxue Dong",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/dong-wendy-wanxue/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/dong-wendy-wanxue/",
+      "summary": "官网研究/简介：Machine Learning Predictive Modeling Experts/Labelers’ Decision Quality Assessment Human AI Collaboration Fair and Responsible AI",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-dong-wendy-wanxue-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-dong-wendy-wanxue-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-dong-wendy-wanxue-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-du-timon-chih-ting",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Timon Chih-ting Du",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/du-timon-chih-ting/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/du-timon-chih-ting/",
+      "summary": "官网研究/简介：are business intelligence, privacy and security, e-commerce, information sharing, subject well-being, and IT education. He has published many papers in leading international journals, such as IEEE Transactions on Knowledge and Data Engineer",
+      "researchKeywords": [
+        "are business intelligence",
+        "privacy and security",
+        "e-commerce",
+        "information sharing",
+        "subject well-being"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-du-timon-chih-ting-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-du-timon-chih-ting-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-du-timon-chih-ting-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-fu-rao",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Rao Fu",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/fu-rao/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/fu-rao/",
+      "summary": "官网研究/简介：lie in industrial organisation, game theory and econometrics. She teaches several courses in microeconomics, macroeconomics and financial economics at both the undergraduate and graduate levels.",
+      "researchKeywords": [
+        "lie in industrial organisation"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-fu-rao-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-fu-rao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-fu-rao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-gao-xiangyu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Xiangyu Gao",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/gao-xiangyu/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/gao-xiangyu/",
+      "summary": "官网研究/简介：include inventory and supply chain management, pricing and revenue management, machine learning and data-driven algorithms.",
+      "researchKeywords": [
+        "include inventory and supply chain management",
+        "pricing and revenue management",
+        "machine learning and data-driven algorithms"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-gao-xiangyu-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-gao-xiangyu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-gao-xiangyu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-ha-sunny-lin-tat",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Sunny Lin-tat Ha",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ha-sunny-lin-tat/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/ha-sunny-lin-tat/",
+      "summary": "官网研究/简介：Business Economics Global Economy Money and Banking Hong Kong’s Real Estate Market Economics of Education Policy",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-ha-sunny-lin-tat-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-ha-sunny-lin-tat-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-ha-sunny-lin-tat-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-han-jiangze-jay",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Jiangze (Jay) Han",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/han-jiangze-jay/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/han-jiangze-jay/",
+      "summary": "官网研究/简介：Publications & Working Papers Jiangze Han, Mahesh Nagarajan, Christopher Thomas Ryan, and Xin T. Tong (Working), “Contextual group design in online services”. Jiangze Han, Vineet Goyal, and Will Ma (Working), “Which pairs to compare for LLM",
+      "researchKeywords": [
+        "Publications & Working Papers Jiangze Han",
+        "Mahesh Nagarajan",
+        "Christopher Thomas Ryan",
+        "and Xin T. Tong (Working)",
+        "“Contextual group design in online services”. Jiangze Han"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-han-jiangze-jay-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-han-jiangze-jay-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-han-jiangze-jay-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-hsu-vernon-ning",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Vernon Ning Hsu",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/hsu-vernon-ning/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/hsu-vernon-ning/",
+      "summary": "官网研究/简介：include logistics and supply chain management and the interface between operations management and financial and tax planning. Research Interests Logistics and Supply Chain Management Interface between Operations and Finance/Tax Planning",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-hsu-vernon-ning-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-hsu-vernon-ning-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-hsu-vernon-ning-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-huang-junfei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Junfei Huang",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-junfei/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-junfei/",
+      "summary": "官网研究/简介：are in asymptotic analysis and optimal control of queuing systems and their applications in services such as healthcare systems (e.g. emergency departments) and tele-services (e.g. telephone call centres). His work has been published in jou",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-huang-junfei-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-huang-junfei-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-huang-junfei-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-jin-jenny-qianran",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Jenny Qianran Jin",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/jin-jenny-qianran/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/jin-jenny-qianran/",
+      "summary": "官网研究/简介：Online Platforms Online Social Signals Consumer Decision Making Sharing Economy",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-jin-jenny-qianran-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-jin-jenny-qianran-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-jin-jenny-qianran-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-karhade-prasanna",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Prasanna Karhade",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/karhade-prasanna/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/karhade-prasanna/",
+      "summary": "官网研究/简介：Digital Innovation & Entrepreneurship Digital Platforms & Decolonization Governance & Control of IT in Family Business",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-karhade-prasanna-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-karhade-prasanna-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-karhade-prasanna-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-ke-tony",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Tony Te Ke",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ke-tony/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/ke-tony/",
+      "summary": "官网研究/简介：Quantitative Marketing Industrial Organisation Microeconomic Theory",
+      "researchKeywords": [
+        "Quantitative Marketing Industrial Organisation Microeconomic Theory"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-ke-tony-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-ke-tony-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-ke-tony-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-kim-keongtae",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Keongtae Kim",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/kim-keongtae/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/kim-keongtae/",
+      "summary": "官网研究/简介：Economics of Information and Technology Digital Finance Digital Innovation and Entrepreneurship Economics of AI/ML",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-kim-keongtae-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-kim-keongtae-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-kim-keongtae-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-ko-chiu-yu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Chiu-yu Ko",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ko-chiu-yu/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/ko-chiu-yu/",
+      "summary": "官网研究/简介：Game Theory Industrial Organisation Political Economics Financial Economics --> No. 1 in Asia University of Texas at Dallas (UTD) Top 100 Business School Research Rankings in 2024-2025 Portals Admissions Portals Undergraduate Students Porta",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-ko-chiu-yu-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-ko-chiu-yu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-ko-chiu-yu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-ku-fred-kei-tat",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Fred Kei-tat Ku",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ku-fred-kei-tat/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/ku-fred-kei-tat/",
+      "summary": "官网研究/简介：Industrial Organisation Business Strategy Grants “Firm Visit using Virtual Reality Technology”, Courseware Development Grant Scheme (CDG), CUHK, 2018-19 (Principal Invetigator, HK$90,000) “Flipping the Economics Classroom”, Quality Educatio",
+      "researchKeywords": [
+        "Courseware Development Grant Scheme (CDG)",
+        "CUHK",
+        "2018-19 (Principal Invetigator",
+        "HK$90",
+        "000) “Flipping the Economics Classroom”"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-ku-fred-kei-tat-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-ku-fred-kei-tat-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-ku-fred-kei-tat-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-lai-vincent-siu-king",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Lai Vincent Siu King",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lai-vincent-siu-king/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/lai-vincent-siu-king/",
+      "summary": "官网研究/简介：Faculty, Department of Decisions, Operations and Technology, Department of Decisions, Operations and Technology",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Decisions",
+        "Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-lai-vincent-siu-king-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-lai-vincent-siu-king-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-lai-vincent-siu-king-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-lau-william-ka",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "William Ka Lau",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lau-william-ka/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/lau-william-ka/",
+      "summary": "官网研究/简介：Dr. William Lau worked in a top-tier investment bank before joining The Chinese University of Hong Kong (CUHK) Business School. He obtained a PhD in Decision Sciences and Managerial Economics, and passed all levels of the Chartered Financia",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-lau-william-ka-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-lau-william-ka-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-lau-william-ka-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-lee-ching-chyi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Ching-chyi Lee",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-ching-chyi/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-ching-chyi/",
+      "summary": "官网研究/简介：include using decision analytical, game theoretical, and experimental approaches to study bargaining and a variety of other economic problems. Recently, he has also extended his research interests to the areas of supply chain management, qu",
+      "researchKeywords": [
+        "include using decision analytical",
+        "game theoretical",
+        "quality control",
+        "Games and Economic Behaviour",
+        "Group Decision and Negotiations"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-lee-ching-chyi-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-lee-ching-chyi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-lee-ching-chyi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-lee-myunghwan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Myunghwan Lee",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-myunghwan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-myunghwan/",
+      "summary": "官网研究/简介：Economics of AI AI Strategies Managing AI Mobile Device Management",
+      "researchKeywords": [
+        "Economics of AI AI Strategies Managing AI Mobile Device Management"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-lee-myunghwan-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-lee-myunghwan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-lee-myunghwan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-lee-yi-shan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Yi-shan Lee",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-yi-shan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-yi-shan/",
+      "summary": "官网研究/简介：lie in the areas of experimental economics, microeconomics and decision sciences, with a particular focus on critical issues in the information economy. Overall, her research aims to extend our understanding of economic decisions involving ",
+      "researchKeywords": [
+        "lie in the areas of experimental economics",
+        "microeconomics and decision sciences"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-lee-yi-shan-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-lee-yi-shan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-lee-yi-shan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-leung-justin-hilyin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Justin Hilyin Leung",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/leung-justin-hilyin/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/leung-justin-hilyin/",
+      "summary": "官网研究/简介：Applied microeconomics",
+      "researchKeywords": [
+        "Applied microeconomics"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-leung-justin-hilyin-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-leung-justin-hilyin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-leung-justin-hilyin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-li-anran",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Anran Li",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-anran/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-anran/",
+      "summary": "官网研究/简介：Operations Management Supply Chain Management Business Analytics Revenue Management E-commerce Applications Choice Modeling and Assortment Optimization Approximation Algorithms Dynamic Programming and Online Algorithm",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-li-anran-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-li-anran-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-li-anran-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-li-hongfei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Hongfei Li",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-hongfei/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-hongfei/",
+      "summary": "官网研究/简介：Professor Hongfei Li is an Assistant Professor in the Department of Decisions, Operations and Technology (DOT) at The Chinese University of Hong Kong (CUHK) Business School. Before joining CUHK, he received his PhD from the School of Busine",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-li-hongfei-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-li-hongfei-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-li-hongfei-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-li-richard-yuze",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Richard Yuze Li",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-richard-yuze/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-richard-yuze/",
+      "summary": "官网研究/简介：Sustainability Emerging Technologies Artificial Intelligence Machine Learning Game Theory",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-li-richard-yuze-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-li-richard-yuze-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-li-richard-yuze-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-li-tianyi-tim",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Tim Tianyi Li",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-tianyi-tim/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-tianyi-tim/",
+      "summary": "官网研究/简介：Network Sciences System Dynamics Industrial Engineering Management Algorithms Mathematical Modelling",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-li-tianyi-tim-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-li-tianyi-tim-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-li-tianyi-tim-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-liao-ming",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Ming Liao",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/liao-ming/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/liao-ming/",
+      "summary": "官网研究/简介：Professor Ming Liao has over two decades of practical experience in creating comprehensive AI and digital transformation solutions across diverse industries, including Technology, Consumer Goods, Retail, Luxury, Automotive, Pharmaceuticals,",
+      "researchKeywords": [
+        "including Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-liao-ming-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-liao-ming-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-liao-ming-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-lin-yunduan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Yunduan Lin",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lin-yunduan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/lin-yunduan/",
+      "summary": "官网研究/简介：Social Network Analytics Platform Operations Supply Chain Management AI and Machine Learning in Business",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-lin-yunduan-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-lin-yunduan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-lin-yunduan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-liu-ruixuan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Ruixuan Liu",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-ruixuan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-ruixuan/",
+      "summary": "官网研究/简介：Econometrics Data Science",
+      "researchKeywords": [
+        "Econometrics Data Science"
+      ],
+      "topics": [
+        "理论与优化",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-liu-ruixuan-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-liu-ruixuan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-liu-ruixuan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-ma-ding",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Ma Ding",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ma-ding/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/ma-ding/",
+      "summary": "官网研究/简介：Faculty, Department of Decisions, Operations and Technology, Department of Decisions, Operations and Technology",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Decisions",
+        "Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-ma-ding-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-ma-ding-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-ma-ding-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-mok-walter",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Walter Yiu-wah Mok",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/mok-walter/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/mok-walter/",
+      "summary": "官网研究/简介：Dr. Walter Mok received his Ph.D. degree in Physics from University of California, Davis in 1980. He is the Chief Technology Officer of lifeit.net , Life Imaging Technology based in Palo Alto. He provides unconventional solutions with uncom",
+      "researchKeywords": [
+        "Davis in 1980. He is the Chief Technology Officer of lifeit.net",
+        "Life Imaging Technology based i"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-mok-walter-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-mok-walter-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-mok-walter-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-niu-mingzi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Mingzi Niu",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/niu-mingzi/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/niu-mingzi/",
+      "summary": "官网研究/简介：are primarily in microeconomic theory, with a focus on learning, dynamic games, mechanism design, and behavioral economics.",
+      "researchKeywords": [
+        "are primarily in microeconomic theory",
+        "with a focus on learning",
+        "dynamic games",
+        "mechanism design",
+        "and behavioral economics"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-niu-mingzi-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-niu-mingzi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-niu-mingzi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-onishi-ken",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Ken Onishi",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/onishi-ken/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/onishi-ken/",
+      "summary": "官网研究/简介：Empirical IO Applied Microeconomics",
+      "researchKeywords": [
+        "Empirical IO Applied Microeconomics"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-onishi-ken-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-onishi-ken-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-onishi-ken-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-qin-yu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Yu Qin",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/qin-yu/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/qin-yu/",
+      "summary": "官网研究/简介：FinTech Multimodal Modeling Natural Language Processing Large Language Model Interpretation",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-qin-yu-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-qin-yu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-qin-yu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-shen-luxi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Luxi Shen",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-luxi/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-luxi/",
+      "summary": "官网研究/简介：Judgment and Decision Making Uncertainty, Risk, and Luck Incentive Design Pricing Strategy",
+      "researchKeywords": [
+        "Judgment and Decision Making Uncertainty",
+        "Risk",
+        "and Luck Incentive Design Pricing Strategy"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-shen-luxi-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-shen-luxi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-shen-luxi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-shi-zhen-tao",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Zhentao Shi",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/shi-zhen-tao/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/shi-zhen-tao/",
+      "summary": "官网研究/简介：Econometric Theory Applied Econometrics --> No. 1 in Asia University of Texas at Dallas (UTD) Top 100 Business School Research Rankings in 2024-2025 Portals Admissions Portals Undergraduate Students Portal MBA Students Intranet MBA Career P",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-shi-zhen-tao-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-shi-zhen-tao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-shi-zhen-tao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-tang-wei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Wei Tang",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/tang-wei/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/tang-wei/",
+      "summary": "官网研究/简介：Sequential Decision-making Reinforcement Learning Machine Learning Algorithmic Economics Information Design --> No. 1 in Asia University of Texas at Dallas (UTD) Top 100 Business School Research Rankings in 2024-2025 Portals Admissions Port",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-tang-wei-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-tang-wei-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-tang-wei-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-tung-chris-pen-hung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Chris Pen-hung Tung",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/tung-chris-pen-hung/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/tung-chris-pen-hung/",
+      "summary": "官网研究/简介：Chris Tung is the Group CMO and China CEO of the leading Asian luxury hotel group, Shangri-La. Before that he was appointed President of Alibaba Group in May 2023, in charge of Strategic Development. Chris joined Alibaba Group in January 20",
+      "researchKeywords": [
+        "in charge of Str"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-tung-chris-pen-hung-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-tung-chris-pen-hung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-tung-chris-pen-hung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-wang-weiquan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Weiquan Wang",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wang-weiquan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/wang-weiquan/",
+      "summary": "官网研究/简介：Online Platforms: Designs, User Engagement and Behavior; Human-AI/Algorithm Interaction Online Recommendation Agents and Decision-Making Financial Technologies",
+      "researchKeywords": [
+        "Online Platforms: Designs",
+        "User Engagement and Behavior"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-wang-weiquan-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-wang-weiquan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-wang-weiquan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-wong-albert-hak-keung-2",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Albert Hak-keung Wong",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wong-albert-hak-keung-2/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/wong-albert-hak-keung-2/",
+      "summary": "官网研究/简介：Mr Albert Wong currently serves as a Council Member of The Chinese University of Hong Kong. He was one of the contributors to the development of Hong Kong Innovation, Technology and Entrepreneurship in the past 10 years. From 2016 to 2025, ",
+      "researchKeywords": [
+        "Technology an"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-wong-albert-hak-keung-2-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-wong-albert-hak-keung-2-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-wong-albert-hak-keung-2-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-wu-jing",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Jing Wu",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-jing/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-jing/",
+      "summary": "官网研究/简介：Jing Wu is a Professor at CUHK Business School and a recipient of the National Science Fund for Distinguished Young Scholars (国家杰出青年科学基金). Since September 2026, he has been on sabbatical as a Visiting Professor at the Stanford University Gr",
+      "researchKeywords": [
+        "he has been on sabb"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-wu-jing-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-wu-jing-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-wu-jing-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-xue-wendao",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Wendao Xue",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/xue-wendao/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/xue-wendao/",
+      "summary": "官网研究/简介：Causal AI Data Analytics Economics of Information Systems",
+      "researchKeywords": [
+        "Causal AI Data Analytics Economics of Information Systems"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-xue-wendao-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-xue-wendao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-xue-wendao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-yan-peter-king-shun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Peter King-shun Yan",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yan-peter-king-shun/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/yan-peter-king-shun/",
+      "summary": "官网研究/简介：Mr Yan is the Director-General of the Office for Attracting Strategic Enterprises (OASES), bringing over 38 years of experience in the innovation and technology industry. Before his current role at OASES, he held the position of Chief Execu",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-yan-peter-king-shun-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-yan-peter-king-shun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-yan-peter-king-shun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-yan-xuan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Xuan Yan",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yan-xuan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/yan-xuan/",
+      "summary": "官网研究/简介：Xuan Yan is an Adjunct Professor at The Chinese University of Hong Kong (CUHK) Business School. He has been Vice President of Corporate, External and Legal Affairs for Greater China region at Microsoft Corporation since 2019, where he leads",
+      "researchKeywords": [
+        "External and Legal Affairs for Greater Chin"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-yan-xuan-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-yan-xuan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-yan-xuan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-ye-lei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Lei Ye",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ye-lei/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/ye-lei/",
+      "summary": "官网研究/简介：are macroeconomics, growth and development, financial and labour economics.",
+      "researchKeywords": [
+        "are macroeconomics",
+        "growth and development",
+        "financial and labour economics"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-ye-lei-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-ye-lei-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-ye-lei-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-yeung-jeff-hoi-yan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Yeung Jeff Hoi Yan",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yeung-jeff-hoi-yan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/yeung-jeff-hoi-yan/",
+      "summary": "官网研究/简介：Faculty, Department of Decisions, Operations and Technology, Department of Decisions, Operations and Technology",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Decisions",
+        "Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-yeung-jeff-hoi-yan-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-yeung-jeff-hoi-yan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-yeung-jeff-hoi-yan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-yuen-andrew-chi-lok",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Andrew Chi-lok Yuen",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yuen-andrew-chi-lok/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/yuen-andrew-chi-lok/",
+      "summary": "官网研究/简介：include aviation and maritime economics, industrial organisation and applied econometrics. He published academic papers in various international peer-reviewed journals, including Journal of Transport Economics Policy , Journal of Air Transp",
+      "researchKeywords": [
+        "include aviation and maritime economics",
+        "including Journal of Transport Economics Policy",
+        "Journal of Air Transport Management",
+        "Transport Research Parts A and D",
+        "and Co-director of Integrated BBA Programme"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-yuen-andrew-chi-lok-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-yuen-andrew-chi-lok-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-yuen-andrew-chi-lok-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-zhang-dongcheng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Dongcheng Zhang",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-dongcheng/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-dongcheng/",
+      "summary": "官网研究/简介：Digital Marketing Online Communities Platform Strategy Causal Inference",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-zhang-dongcheng-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-zhang-dongcheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-zhang-dongcheng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-zhang-linqi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Linqi Zhang",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-linqi/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-linqi/",
+      "summary": "官网研究/简介：Empirical Industrial Organisation Applied Econometrics",
+      "researchKeywords": [
+        "Empirical Industrial Organisation Applied Econometrics"
+      ],
+      "topics": [
+        "理论与优化",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-zhang-linqi-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-zhang-linqi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-zhang-linqi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-zhang-michael-xiaoquan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Michael Xiaoquan Zhang",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-michael-xiaoquan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-michael-xiaoquan/",
+      "summary": "官网研究/简介：are on issues related to creation, dissemination and processing of information in business and management contexts. His works study pricing of information goods, online advertising, innovation and incentives, and the use of artificial intel",
+      "researchKeywords": [
+        "are on issues related to creation",
+        "online advertising",
+        "innovation and incentives",
+        "Management Science",
+        "Journal of Marketing"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-zhang-michael-xiaoquan-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-zhang-michael-xiaoquan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-zhang-michael-xiaoquan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-zhang-philip-renyu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Philip Renyu Zhang",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-philip-renyu/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-philip-renyu/",
+      "summary": "官网研究/简介：Methodologies: Generative Artificial Intelligence and Large Language Models Machine Learning and Deep Learning Causal Inference and Econometrics Reinforcement Learning Data-Driven Optimisation Applications: Online Platform and Marketplace S",
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-zhang-philip-renyu-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-zhang-philip-renyu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-zhang-philip-renyu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-zhou-lin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Lin Zhou",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhou-lin/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhou-lin/",
+      "summary": "官网研究/简介：cover some fundamental areas of micro-economic theory, including game theory, mechanism design, social choice and welfare. Much of his original work was published in leading economics journals, including Econometrica , Review of Economic St",
+      "researchKeywords": [
+        "cover some fundamental areas of micro-economic theory",
+        "including game theory",
+        "mechanism design",
+        "including Econometrica",
+        "Review of Economic Studies"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-zhou-lin-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-zhou-lin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-zhou-lin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-zhou-yushan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Yushan Zhou",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhou-yushan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhou-yushan/",
+      "summary": "官网研究/简介：Artificial Intelligence Digital Platform Service Operations",
+      "researchKeywords": [
+        "Artificial Intelligence Digital Platform Service Operations"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-zhou-yushan-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-zhou-yushan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-zhou-yushan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-dot-zhu-kaijie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Kaijie Zhu",
+      "department": "商学院 · 决策、运营与科技学系（Department of Decisions, Operations and Technology）",
+      "directoryRole": "Faculty, Department of Decisions, Operations and Technology",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhu-kaijie/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhu-kaijie/",
+      "summary": "官网研究/简介：in global supply chain management, and his works have been published by Management Science , Operations Research , Manufacturing & Services Management , Production and Operations Management , Naval Research Logistics , and European Journal ",
+      "researchKeywords": [
+        "in global supply chain management",
+        "and his works have been published by Management Science",
+        "Operations Research",
+        "Manufacturing & Services Management",
+        "Production and Operations Management"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-dot-zhu-kaijie-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-zhu-kaijie-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-dot-zhu-kaijie-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "cuhk-seem-26",
+      "sourceIds": [
+        "cuhk-bus-dot-gong-xiting-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-gong-xiting-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "researchKeywords": [
+        "in stochastic inventory theory and applications",
+        "revenue management and pricing",
+        "NSFC National Science Fund for Distinguished Young Scholars (2024)"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理",
+        "数学与统计"
+      ]
+    },
+    {
+      "id": "cuhk-seem-12",
+      "sourceIds": [
+        "cuhk-bus-dot-long-daniel-zhuoyu-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-long-daniel-zhuoyu-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ]
+    },
+    {
+      "id": "cuhk-seem-35",
+      "sourceIds": [
+        "cuhk-bus-dot-zhou-sean-xiang-profile-20261203",
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-dot-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-dot-zhou-sean-xiang-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "researchKeywords": [
+        "Department of Decisions, Operations and Technology"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ]
+    }
+  ]
+}

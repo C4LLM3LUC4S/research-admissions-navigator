@@ -1,0 +1,4527 @@
+{
+  "collegeUnitId": "cuhk-2",
+  "sources": [
+    {
+      "id": "cuhk-bus-fin-dir-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/?departments=finance",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/?departments=finance",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/?departments=finance",
+      "title": "港中文商学院金融学系（Department of Finance）· Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e63370adfbaff549b584426d2d5659498677ad9d17a2c112ca1960ae3b42a1e3",
+      "scope": "学院官网 Department of Finance 筛选名录全部 65 位教职人员个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "官网 Department of Finance 筛选名录共列 65 位教职人员，全部官方个人页原始 HTTP 正文已实读核验。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/实务/讲师/访问岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.bschool.cuhk.edu.hk/staff/au-yeung-anson-c-k/",
+        "https://www.bschool.cuhk.edu.hk/staff/cao-charles/",
+        "https://www.bschool.cuhk.edu.hk/staff/cen-ling/",
+        "https://www.bschool.cuhk.edu.hk/staff/chan-bernard/",
+        "https://www.bschool.cuhk.edu.hk/staff/chan-wai-sum/",
+        "https://www.bschool.cuhk.edu.hk/staff/chau-wilton/",
+        "https://www.bschool.cuhk.edu.hk/staff/cheng-joseph-w-w/",
+        "https://www.bschool.cuhk.edu.hk/staff/chew-seen-meng/",
+        "https://www.bschool.cuhk.edu.hk/staff/dasgupta-sudipto/",
+        "https://www.bschool.cuhk.edu.hk/staff/duevski-teodor/",
+        "https://www.bschool.cuhk.edu.hk/staff/fan-wenzhong/",
+        "https://www.bschool.cuhk.edu.hk/staff/franklin-laurence/",
+        "https://www.bschool.cuhk.edu.hk/staff/gao-zhenyu/",
+        "https://www.bschool.cuhk.edu.hk/staff/he-songrun/",
+        "https://www.bschool.cuhk.edu.hk/staff/hu-zuliu-fred/",
+        "https://www.bschool.cuhk.edu.hk/staff/huang-guo-bo/",
+        "https://www.bschool.cuhk.edu.hk/staff/huang-robin-hui/",
+        "https://www.bschool.cuhk.edu.hk/staff/jeung-jinoug/",
+        "https://www.bschool.cuhk.edu.hk/staff/jiang-wenxi-griffin/",
+        "https://www.bschool.cuhk.edu.hk/staff/jo-chanik/",
+        "https://www.bschool.cuhk.edu.hk/staff/kot-hung-wan/",
+        "https://www.bschool.cuhk.edu.hk/staff/kuong-john-chi-fong/",
+        "https://www.bschool.cuhk.edu.hk/staff/lam-full-yet-eric-campbell/",
+        "https://www.bschool.cuhk.edu.hk/staff/lang-larry-h-p/",
+        "https://www.bschool.cuhk.edu.hk/staff/law-keith-ka-fai/",
+        "https://www.bschool.cuhk.edu.hk/staff/law-kody/",
+        "https://www.bschool.cuhk.edu.hk/staff/lee-becky-wing-yan/",
+        "https://www.bschool.cuhk.edu.hk/staff/lee-jangwoo/",
+        "https://www.bschool.cuhk.edu.hk/staff/li-charles-xiaojia/",
+        "https://www.bschool.cuhk.edu.hk/staff/li-gang/",
+        "https://www.bschool.cuhk.edu.hk/staff/li-johnny/",
+        "https://www.bschool.cuhk.edu.hk/staff/li-sicong/",
+        "https://www.bschool.cuhk.edu.hk/staff/lim-ben-hong-beng/",
+        "https://www.bschool.cuhk.edu.hk/staff/liu-chao/",
+        "https://www.bschool.cuhk.edu.hk/staff/liu-ming/",
+        "https://www.bschool.cuhk.edu.hk/staff/luo-dan/",
+        "https://www.bschool.cuhk.edu.hk/staff/luo-dengpan/",
+        "https://www.bschool.cuhk.edu.hk/staff/matsui-martin/",
+        "https://www.bschool.cuhk.edu.hk/staff/mcguinness-paul-b/",
+        "https://www.bschool.cuhk.edu.hk/staff/miu-thomas/",
+        "https://www.bschool.cuhk.edu.hk/staff/mok-edwin-k-m/",
+        "https://www.bschool.cuhk.edu.hk/staff/ng-andrew-c-y/",
+        "https://www.bschool.cuhk.edu.hk/staff/angel-ng-yin-yee/",
+        "https://www.bschool.cuhk.edu.hk/staff/ng-sim-kheng/",
+        "https://www.bschool.cuhk.edu.hk/staff/shen-jianguang/",
+        "https://www.bschool.cuhk.edu.hk/staff/su-yang/",
+        "https://www.bschool.cuhk.edu.hk/staff/tang-nai-pan/",
+        "https://www.bschool.cuhk.edu.hk/staff/thomas-hugh/",
+        "https://www.bschool.cuhk.edu.hk/staff/tseng-kevin/",
+        "https://www.bschool.cuhk.edu.hk/staff/wang-zijia/",
+        "https://www.bschool.cuhk.edu.hk/staff/whelan-paul/",
+        "https://www.bschool.cuhk.edu.hk/staff/wu-botao/",
+        "https://www.bschool.cuhk.edu.hk/staff/wu-xian/",
+        "https://www.bschool.cuhk.edu.hk/staff/xiao-yizhou/",
+        "https://www.bschool.cuhk.edu.hk/staff/xie-wensi/",
+        "https://www.bschool.cuhk.edu.hk/staff/xu-deheng/",
+        "https://www.bschool.cuhk.edu.hk/staff/xu-yeren/",
+        "https://www.bschool.cuhk.edu.hk/staff/yang-liyan/",
+        "https://www.bschool.cuhk.edu.hk/staff/yao-alison-chen/",
+        "https://www.bschool.cuhk.edu.hk/staff/yeh-jason-j-h/",
+        "https://www.bschool.cuhk.edu.hk/staff/ying-chao/",
+        "https://www.bschool.cuhk.edu.hk/staff/yung-haynes-hei-ming/",
+        "https://www.bschool.cuhk.edu.hk/staff/zhang-henry-haorui/",
+        "https://www.bschool.cuhk.edu.hk/staff/zheng-keling/",
+        "https://www.bschool.cuhk.edu.hk/staff/zhu-xiaobai/"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-au-yeung-anson-c-k-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/au-yeung-anson-c-k/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/au-yeung-anson-c-k/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/au-yeung-anson-c-k/",
+      "title": "港中文商学院金融学系 · Anson Chau-kin Au Yeung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5c2a766006c0f7dba7d1edc146ffe30eda697cd4cbe254ee2b1a4c7a014acc60",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：focus on corporate finance, capital markets, and international finance. His work has been recognised, with his paper titled “Firm Growth Type and Capital Structure Persistence” receiving Best Paper"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-cao-charles-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/cao-charles/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/cao-charles/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/cao-charles/",
+      "title": "港中文商学院金融学系 · Charles Cao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "512027c34804a7b706890ac8899bc52d004c47553dcb987c566f5d2ad3ab0445",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：include FinTech, cryptocurrencies, hedge funds, mutual funds, derivative securities markets, and market microstructure. His research has been published in a wide range of academic journals, including the Journal of Finan"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-cen-ling-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/cen-ling/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/cen-ling/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/cen-ling/",
+      "title": "港中文商学院金融学系 · Ling Cen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0c217eb20217457f89af41fdb3a2c2e952df86986e3cb3bc6fb292de02551d02",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Impact of Supply-Chain Relationships on Capital Markets Labour and Finance Information Production and Diffusion in Financial Markets --> No. 21 Financial Times Masters in Finance 2026 Pre-experience Programmes Ranking Po"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-chan-bernard-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/chan-bernard/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-bernard/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-bernard/",
+      "title": "港中文商学院金融学系 · Bernard Charnwut Chan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1849be35aed786a5fab9c478503e9bb06f62715ee049f7e8f74819c7d89e560d",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Mr. Bernard Chan is currently President of Asia Financial Holdings Limited and Chairman of Asia Insurance Company Limited. He is the Chairperson of the Hong Kong Council of Social Service, Chairman of Hong Kong Palace Mu"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-chan-wai-sum-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/chan-wai-sum/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-wai-sum/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-wai-sum/",
+      "title": "港中文商学院金融学系 · Wai-sum Chan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a45539abefe45625b157ea7fbe595ed927ce2a10c82a25b14a5c79484e835fba",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Modelling of Actuarial Assumptions Law and Actuarial Science Financial Econometrics Clinical Statistics --> 100% of Undergraduates Have Global Experience Portals Admissions Portals Undergraduate Students Portal MBA Stude"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-chau-wilton-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/chau-wilton/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/chau-wilton/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/chau-wilton/",
+      "title": "港中文商学院金融学系 · Wilton Chi-wai Chau 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "69083ad33aee62c952ab54117545b3f940065d73d832f61b599cfd370ec3fea9",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Prof. Wilton Chau has over 30-year extensive experience in venture development and investment in the Asian Pacific region. Currently, he is the Founding Chairman of PAVD , a non-profit platform with over 60 active angels"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-cheng-joseph-w-w-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/cheng-joseph-w-w/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/cheng-joseph-w-w/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/cheng-joseph-w-w/",
+      "title": "港中文商学院金融学系 · Joseph Wui-wing Cheng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "423550fbda7bf325b50b638879d829d533a09461727dcb29643050cdbb1b5c0d",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：include asset pricing, options and futures, market micro-structure, market efficiency and behavioral finance. He has published research works in leading finance journals including the Journal of Finance , the Journal of "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-chew-seen-meng-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/chew-seen-meng/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/chew-seen-meng/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/chew-seen-meng/",
+      "title": "港中文商学院金融学系 · Seen-meng Chew 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3286546ef4cc09b1bcc8b223bc629fdb86047d9e0c1619f23a8ed0d42716c5e8",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：FinTech Global Macroeconomics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-dasgupta-sudipto-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/dasgupta-sudipto/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/dasgupta-sudipto/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/dasgupta-sudipto/",
+      "title": "港中文商学院金融学系 · Sudipto Dasgupta 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "846a0462774fb7b45399c65f908c6fc30fd7ac1c3a7bf648aa38470a0b3a9bfd",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：with a focus on Corporate Finance. Prof Dasgupta’s early work was on Applied Game Theory and the Theory of Industrial Organisation. He worked on the design of procurement auctions and on takeover bidding environments. He"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-duevski-teodor-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/duevski-teodor/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/duevski-teodor/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/duevski-teodor/",
+      "title": "港中文商学院金融学系 · Teodor Duevski 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "935544af45cab9c1ceabdb8c02cbea503d2278ea0234414c29e25a7983ded16b",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Corporate Finance Private Markets Venture Capital Entrepreneurship Labor and Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-fan-wenzhong-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/fan-wenzhong/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/fan-wenzhong/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/fan-wenzhong/",
+      "title": "港中文商学院金融学系 · Wenzhong Fan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f555f3ead122c2bdb94b7a8488f67d3c4bbff6afc69d65faa0c69a5e2858a002",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Dr Wenzhong Fan is currently the Vice President of the Beijing Academy of Social Sciences. He holds a PhD in Economics from Yale University and has an extensive publication record with numerous ongoing working papers. Hi"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-franklin-laurence-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/franklin-laurence/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/franklin-laurence/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/franklin-laurence/",
+      "title": "港中文商学院金融学系 · Laurence Franklin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "be381a15674dcb31478f48013519672a4b565e7625749acb6655b881f612c8d2",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Prof. Franklin is an Adjunct Professor in Department of Finance at The Chinese University of Hong Kong (CUHK) Business School. He has been a consultant to many multinational companies for their Asian business. A partial "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-gao-zhenyu-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/gao-zhenyu/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/gao-zhenyu/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/gao-zhenyu/",
+      "title": "港中文商学院金融学系 · Zhenyu Gao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7faeed20ff73eb50c1b2829325872b9a84137c566ecadbc23a943c19f670fa38",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：are in asset pricing, behavioural finance, real estate finance, and Chinese economy. He received his PhD in Economics from Princeton University and MA in Economics as well as BS in Astrophysics from Peking University."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-he-songrun-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/he-songrun/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/he-songrun/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/he-songrun/",
+      "title": "港中文商学院金融学系 · Songrun He 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "af5a4c39383efa921bdcc9b72335a561e292e5c266e55e5cf9f2d97163b642ef",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Asset Pricing Artificial Intelligence Investment Strategies Asset Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-hu-zuliu-fred-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/hu-zuliu-fred/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/hu-zuliu-fred/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/hu-zuliu-fred/",
+      "title": "港中文商学院金融学系 · Fred Zuliu Hu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1cb6ca1ed810e05c32f7aa531af0b9c07192d0c7146ba2d93e83889dd25734e2",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Dr Fred Hu is founder and Chairman of Primavera Capital Group, a global investment firm focused on the innovative industries in China and around the world. Its portfolio companies span from autonomous driving, data analy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-huang-guo-bo-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/huang-guo-bo/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-guo-bo/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-guo-bo/",
+      "title": "港中文商学院金融学系 · Guobo Huang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "abb700f1654716b65875ffad01ed95a59b828237bd90cbb15f448c5bff93f7a6",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Global Asset Allocation and Management Investments Alternative Investments Mergers and Acquisitions Multinational Financial Management Central Banking International Financial Institutions and Markets Exchange Rate Determ"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-huang-robin-hui-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/huang-robin-hui/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-robin-hui/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-robin-hui/",
+      "title": "港中文商学院金融学系 · Robin Hui Huang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "604fe875fc66c8ab030df47da103121db5243641ca2688b17524c27ba02a8034",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Corporate Law Securities Regulation Fintech ESG Foreign Investment Chinese Law"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-jeung-jinoug-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/jeung-jinoug/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/jeung-jinoug/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/jeung-jinoug/",
+      "title": "港中文商学院金融学系 · Jinoug Jeung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d236bb4434fea4925a677ecb7f9e644f05012f36aabe9c64c3284a82760b9817",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Banking Fintech Household Finance Public Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-jiang-wenxi-griffin-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/jiang-wenxi-griffin/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/jiang-wenxi-griffin/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/jiang-wenxi-griffin/",
+      "title": "港中文商学院金融学系 · Griffin Wenxi Jiang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6f8f68ef9fdc443aad139471650391c9799d6b849f8f37ad8e11c0d808449f33",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：include financial institution, climate finance, investor behavior, and Chinese financial markets. His research papers appear at the Journal of Econometrics , The Journal of Finance , and the Review of Financial Studies ."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-jo-chanik-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/jo-chanik/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/jo-chanik/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/jo-chanik/",
+      "title": "港中文商学院金融学系 · Chanik Jo 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7e6a039cfcd1816f8dbcfca5e9c8b9f05ce6377d84572abbada46e9d32eaf9fa",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Asset Pricing Household Finance Chinese Economy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-kot-hung-wan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/kot-hung-wan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/kot-hung-wan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/kot-hung-wan/",
+      "title": "港中文商学院金融学系 · Hung-wan Kot 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bd404f9889d645cc9405dedc9b015b109bce3c07e885047721456c2602c99286",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Short Selling Political Uncertainty Index Revision Higher Moments Hospitality and Tourism Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-kuong-john-chi-fong-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/kuong-john-chi-fong/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/kuong-john-chi-fong/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/kuong-john-chi-fong/",
+      "title": "港中文商学院金融学系 · John Chi-fong Kuong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8d4c0dc1207bfead04c36db7f6b3175886f6ed8851939a2adfb7ca5978a09ada",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Corporate Finance Financial Intermediation Information Economics Market Microstructure"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-lam-full-yet-eric-campbell-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/lam-full-yet-eric-campbell/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/lam-full-yet-eric-campbell/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/lam-full-yet-eric-campbell/",
+      "title": "港中文商学院金融学系 · Full-yet Eric Campbell Lam 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "798dce6c4b4583a8d3950f4468a1299233098424838eac976379540d92bd2139",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Capital Markets Financial Innovation"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-lang-larry-h-p-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/lang-larry-h-p/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/lang-larry-h-p/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/lang-larry-h-p/",
+      "title": "港中文商学院金融学系 · Larry Hsien-ping Lang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f4a403e0a882554ed3a120d01b59a785762d48e38370b8240cd6fc55c9957a94",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Dr. Larry H.P. Lang is an Emeritus Professor in Department of Finance at The Chinese University of Hong Kong (CUHK) Business School. Previously, Dr. Lang was a chair professor of Department of Finance at CUHK Business Sc"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-law-keith-ka-fai-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/law-keith-ka-fai/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/law-keith-ka-fai/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/law-keith-ka-fai/",
+      "title": "港中文商学院金融学系 · Keith Ka-fai Law 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3e5f0b5946fbf6ce58a7d6f87257192851c3ee9bce9d6366dc63d41c84b21422",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Algorithmic trading strategies Quantitative risk management Derivatives pricing & strategy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-law-kody-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/law-kody/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/law-kody/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/law-kody/",
+      "title": "港中文商学院金融学系 · Kody Chinon Law 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "933f88277b6deb94f9ffb6be8234abb74b572612a2f8d2ee6c8cacd36683077b",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：include fintech, financial intermediation, real estate, and private equity."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-lee-becky-wing-yan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/lee-becky-wing-yan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-becky-wing-yan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-becky-wing-yan/",
+      "title": "港中文商学院金融学系 · Becky Wing-yan Lee 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a507cb4e2f0ebc63e58f15a761942d20b5af381489a82519b7b0b0b61ac1d688",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：focus on risk theory, risk management, and stochastic modelling. Dr Lee teaches various courses in the field of actuarial science and insurance, including linear models for actuaries, statistics for risk modelling, and l"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-lee-jangwoo-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/lee-jangwoo/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-jangwoo/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-jangwoo/",
+      "title": "港中文商学院金融学系 · Jangwoo Lee 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "44e17e96a479bc936fd3f3783b5b35eaabc2ab5adc5edbd62a3bfdf7d11c568f",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：is on financial arrangements under asymmetric information."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-li-charles-xiaojia-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/li-charles-xiaojia/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/li-charles-xiaojia/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/li-charles-xiaojia/",
+      "title": "港中文商学院金融学系 · Charles Xiaojia Li 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e87916cf97621eaeb439dbe9f14ed7c214cf2f6726ee891f5bc979d6e2310a38",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Charles Li is the Chief Executive of HKEX with over 20 years of experience in the financial services sector. He has orchestrated some of the most significant strategic initiatives in HKEX’s history, including the acquisi"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-li-gang-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/li-gang/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/li-gang/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/li-gang/",
+      "title": "港中文商学院金融学系 · Gang Li 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "23de81197bd12aa5b3eb6d4d71109e1b5d9b84ce455627932a676d78fead10d0",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Asset Pricing Financial Derivatives Machine Learning Investment FinTech"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-li-johnny-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/li-johnny/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/li-johnny/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/li-johnny/",
+      "title": "港中文商学院金融学系 · Johnny Siu-hang Li 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a151b8d6a61e749c6279bd67c025d94d96244ece252a887fcb27c4986f2a5e1b",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Longevity Risk Securitization Stochastic Mortality Modeling Financial Risk Management Law and Actuarial Science Reverse Mortgages Grants “Maintaining Financial Stability in an Era of Changing Climate and Demographics”, C"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-li-sicong-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/li-sicong/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/li-sicong/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/li-sicong/",
+      "title": "港中文商学院金融学系 · Sicong Li 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f2266c4333e7ac43a70eecf54c92184de2c30171e54624fdd34b14660e2e7087",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：are empirical asset pricing, applied financial econometrics, and machine learning."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-lim-ben-hong-beng-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/lim-ben-hong-beng/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/lim-ben-hong-beng/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/lim-ben-hong-beng/",
+      "title": "港中文商学院金融学系 · Ben Hong-beng Lim 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c8e2a1202c3cf7aa3437868c0d65454d73369448d4028035a0fedac8e55dfca0",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：mainly lie in the intersection between statistics/machine learning and actuarial science. His research has focused on life settlements, and he is currently interested in the actuarial applications of neural network metho"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-liu-chao-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/liu-chao/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-chao/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-chao/",
+      "title": "港中文商学院金融学系 · Chao Liu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "91e77f3c18bb95f769ede47277b46777ae4cb17a656362d1de35c8006398ee6c",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：include household finance, real estate, development economics, and economic history."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-liu-ming-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/liu-ming/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-ming/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-ming/",
+      "title": "港中文商学院金融学系 · Ming Liu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7ed87c9a3c676115473d461e977401104b8779777592c6a235c38b7feb2e4744",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Investment Banking and Financial Institution"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-luo-dan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/luo-dan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/luo-dan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/luo-dan/",
+      "title": "港中文商学院金融学系 · Dan Luo 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "eaf323a3df4e97af766dc0a95b5279348b1ae705592165c09abea258e7924346",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：are corporate finance, microeconomic theory, and China economy."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-luo-dengpan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/luo-dengpan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/luo-dengpan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/luo-dengpan/",
+      "title": "港中文商学院金融学系 · Luo Dengpan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a89dcf1b9ddc9e17f524b7cef185703295e8f681f4bd1fda1383e1a9c1e1a934",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-matsui-martin-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/matsui-martin/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/matsui-martin/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/matsui-martin/",
+      "title": "港中文商学院金融学系 · Martin Matsui 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b432a12b350c39ffaddec3af914a76f2f544c1f2846ebdc3a99cd9ea020c68e6",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Monetary Policy and Asset Allocation Asset Management Behavioural Decision Making"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-mcguinness-paul-b-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/mcguinness-paul-b/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/mcguinness-paul-b/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/mcguinness-paul-b/",
+      "title": "港中文商学院金融学系 · Paul Brian McGuinness 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5d37fae50caaab8caa86ccc0c1bd0e0e5ba08b45d58269eeee612d72a16b0e41",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Corporate Finance Financial Markets China Finance Equity Markets --> 100% of Undergraduates Have Global Experience Portals Admissions Portals Undergraduate Students Portal MBA Students Intranet MBA Career Portal MyCUHK P"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-miu-thomas-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/miu-thomas/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/miu-thomas/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/miu-thomas/",
+      "title": "港中文商学院金融学系 · Thomas Miu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d2b6d0486b59dcc9dd7f6f0eef5fd58bc0b63c2613fc03eb68f899bfa4d6ec5a",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Mr. Miu Hon Kit is a qualified practising accountant with over 20 years of professional experience in auditing, accounting, compliance, corporate finance and private equity investment. Mr. Miu is currently holding the po"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-mok-edwin-k-m-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/mok-edwin-k-m/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/mok-edwin-k-m/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/mok-edwin-k-m/",
+      "title": "港中文商学院金融学系 · Edwin Ka-ming Mok 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "605c664a1831c1c8ce3b7715131865d7a713f103085df2cff8ee99cc2aa2be56",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Corporate Finance Empirical Asset Pricing IPO markets"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-ng-andrew-c-y-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/ng-andrew-c-y/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/ng-andrew-c-y/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/ng-andrew-c-y/",
+      "title": "港中文商学院金融学系 · Andrew Cheuk-yin Ng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f357afb56b6f75c6d780873d5302e4c6dc02523105f4939fe9438bb003f91d17",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Actuarial Science Insurance Risk Models Stochastic Processes"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-angel-ng-yin-yee-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/angel-ng-yin-yee/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/angel-ng-yin-yee/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/angel-ng-yin-yee/",
+      "title": "港中文商学院金融学系 · Angel Yin-yee Ng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7300861d50b686a280028ef2ab17db0c600534237e275757b57616d16fd58bba",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Angel Ng serves as the Regional CEO for Greater China at Prudential, where she works closely with market CEOs to drive the company’s business in Hong Kong, the Chinese Mainland, and Taiwan. She also leads the development"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-ng-sim-kheng-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/ng-sim-kheng/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/ng-sim-kheng/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/ng-sim-kheng/",
+      "title": "港中文商学院金融学系 · Sim-kheng Ng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "78494b3a16d5e284bb0fa417add4975c0e7d3611ddf2cdab0390caccb931b7a8",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Dr. Ng Sim-kheng is currently an Adjunct Professor with the Department of Finance. She is also currently the Chief Financial Officer for Prudential Assurance Malaysia Berhad, having joined Prudential in Hong Kong in 2010"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-shen-jianguang-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/shen-jianguang/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-jianguang/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-jianguang/",
+      "title": "港中文商学院金融学系 · Jianguang Shen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "594202d3a9a78af796e6e016e804dd760fa5a316a0c58e020aa588209e4c35b7",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Jianguang Shen, Ph.D., is VP and Chief Economist of JD.com, a leading e-commerce company in China. He is also the Dean of JD Economic Research Institute. Dr Shen is Vice Chair of the National Statistics Society (NBS), a "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-su-yang-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/su-yang/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/su-yang/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/su-yang/",
+      "title": "港中文商学院金融学系 · Yang Su 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "71c06846f1311b5c9535db09dd06b4138124429958110c4402888b54d9c3b2f8",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：include public finance, real estate, banking and Chinese financial markets. In his current research agenda, he focuses on municipal finance and the interactions between government financing behaviors, real estate market "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-tang-nai-pan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/tang-nai-pan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/tang-nai-pan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/tang-nai-pan/",
+      "title": "港中文商学院金融学系 · Nai-pan Tang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2dc1e3f9fa2b88261fd717b8dcb4f373df93de6ede01eef410456b0784d059ce",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：China Offshore Markets Risk Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-thomas-hugh-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/thomas-hugh/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/thomas-hugh/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/thomas-hugh/",
+      "title": "港中文商学院金融学系 · Hugh Thomas 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6227de5749a6b54398c265cb4a6d8cfe914c9460886ba65a7d4733602c8af6e2",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Global Financial Management Entrepreneurship Banking --> No. 21 Financial Times Masters in Finance 2026 Pre-experience Programmes Ranking Portals Admissions Portals Undergraduate Students Portal MBA Students Intranet MBA"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-tseng-kevin-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/tseng-kevin/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/tseng-kevin/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/tseng-kevin/",
+      "title": "港中文商学院金融学系 · Kevin Chun-kai Tseng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a66d1ca5ede77b745d881b62eebee2553684898f7d57ccab26b5e878585380b1",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：encompass knowledge spillover, capital markets, disclosure, innovation, and corporate and household finance. His work has been published in premier accounting and finance journals, including Journal of Accounting and Eco"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-wang-zijia-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/wang-zijia/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/wang-zijia/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/wang-zijia/",
+      "title": "港中文商学院金融学系 · Zijia Wang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9fe79b6568addd285d64ab009357e16902e09525904acda2d0c75326f74a5bd3",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：primarily focus on the quantitative analysis of insurance risk processes with applications to risk management. She is also an Associate of the Society of Actuaries."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-whelan-paul-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/whelan-paul/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/whelan-paul/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/whelan-paul/",
+      "title": "港中文商学院金融学系 · Paul Whelan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0ed38de6a6df56291b10025174719a12e288a97be27ee986f3406524ddd2d6eb",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Prof. Whelan’s research focuses on two distinct subfields: Asset pricing and belief formation Market microstructure --> 100% of Undergraduates Have Global Experience Portals Admissions Portals Undergraduate Students Port"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-wu-botao-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/wu-botao/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-botao/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-botao/",
+      "title": "港中文商学院金融学系 · Botao Wu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0b1c04d02d3ccee1c576256f65ca85661e0a270693a0b1e5a51f124072cb571e",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Market Liquidity Asset Pricing Monetary Policy Fixed Income"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-wu-xian-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/wu-xian/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-xian/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-xian/",
+      "title": "港中文商学院金融学系 · Xian Wu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "054fe5f52673e83366f642e2e7cf9411750fb5183bc9e549d0e27c8323e10bcf",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Market Design Market Microstructure Microeconomic Theory Macro-finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-xiao-yizhou-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/xiao-yizhou/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/xiao-yizhou/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/xiao-yizhou/",
+      "title": "港中文商学院金融学系 · Yizhou Xiao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5e6dd61e4b8ba37c169a4701e334a16e39c73e7a267994102076ec6aa98ec38c",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：focuses on the role of asymmetric information on trading, asset pricing and entrepreneurial finance. He received his PhD in Finance from Stanford University Graduate School of Business, MA in Economics from Peking Univer"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-xie-wensi-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/xie-wensi/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/xie-wensi/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/xie-wensi/",
+      "title": "港中文商学院金融学系 · Wensi Xie 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "91102cde2d014dceeffa811c9a110723f987d9f7b45bf47ac55337d3cd596cee",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：include corporate finance, banking and financial institutions, and financial stability. Her work is published or forthcoming in the Journal of Financial Economics , Review of Financial Studies , Journal of Financial and "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-xu-deheng-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/xu-deheng/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/xu-deheng/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/xu-deheng/",
+      "title": "港中文商学院金融学系 · Deheng Xu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ccd8155508a8e8ec29b8c7a8b3df45a7552b8e3a0a6ef693df03b98d0060dafd",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-xu-yeren-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/xu-yeren/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/xu-yeren/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/xu-yeren/",
+      "title": "港中文商学院金融学系 · Yeren Xu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2f32acaeb2cc3a24cc6af667802406bf83f65bc9af1ab5f65315dee584c0d043",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Yeren Xu is currently the Vice President and Head of Asset Management Technology at the JD Digits. When he was studying for a PhD in Mathematics at the University of Washington in Seattle in the 1980s, he realised he did"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-yang-liyan-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/yang-liyan/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-liyan/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-liyan/",
+      "title": "港中文商学院金融学系 · Liyan Yang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "924f2e6adb4f3a065102ffcf87d745eec5908d09847831cd3de8545a5eeb5299",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Professor Liyan Yang is a Visiting Professor of Finance at the Chinese University of Hong Kong (CUHK) Business School. He received his PhD in Economics from Cornell University in 2010. His research focuses primarily on f"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-yao-alison-chen-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/yao-alison-chen/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/yao-alison-chen/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/yao-alison-chen/",
+      "title": "港中文商学院金融学系 · Alison Chen Yao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "00372d74f2e82a6e7a5abbb5e2fa2e59c4a94ceb43db6717d2206bed8c509dd7",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：are empirical asset pricing, market microstructure, and high-frequency trading. Her work on odd-lot trades has a wide policy impact which leads to changes in the US trade reporting rules. Her researches have been publish"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-yeh-jason-j-h-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/yeh-jason-j-h/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/yeh-jason-j-h/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/yeh-jason-j-h/",
+      "title": "港中文商学院金融学系 · Jason Jia-hsing Yeh 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8ad28f7a54a67c4114aff712010b500e713e15a3387d5993cf05fd53742a02ba",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Insurance Regulation Systemic Risks D&O Insurance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-ying-chao-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/ying-chao/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/ying-chao/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/ying-chao/",
+      "title": "港中文商学院金融学系 · Chao Ying 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3bd9c44f2367b25c04c38c7a9ad3fc7e5a0d16bf7bd45e08aba5f20e6cc36948",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：include asset pricing, macro-finance, and dynamic corporate theory. He received his PhD in Finance from the University of Minnesota in 2021."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-yung-haynes-hei-ming-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/yung-haynes-hei-ming/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/yung-haynes-hei-ming/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/yung-haynes-hei-ming/",
+      "title": "港中文商学院金融学系 · Haynes Hei-ming Yung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ab22bce745aa9073f820bc1ee1bbbf14672d155c6bbe76877d4d9f8472373b26",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：is derivatives. He is currently"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-zhang-henry-haorui-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/zhang-henry-haorui/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-henry-haorui/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-henry-haorui/",
+      "title": "港中文商学院金融学系 · Henry Haorui Zhang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dfecce9681cae990eeb8ebe5645e9eebce2bedc95a8eabddc24304c32e137093",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Corporate Finance Macro-Finance Financial Intermediation Environmental Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-zheng-keling-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/zheng-keling/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/zheng-keling/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/zheng-keling/",
+      "title": "港中文商学院金融学系 · Keling Zheng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ad3b99dc91004f5bde3ba8d6f2874861ca88b89cab03b6b0798526b9e98d6c6a",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：include financial intermediation, household finance and real estate. She obtained her PhD in Finance from the University of British Columbia in 2025."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-fin-zhu-xiaobai-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/zhu-xiaobai/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/zhu-xiaobai/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/zhu-xiaobai/",
+      "title": "港中文商学院金融学系 · Xiaobai Zhu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "866986fab4525374c7c240f0cdd0f503ee779afbff7a1eff2e172a5eb5c47b87",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究/简介：Pension Mathematics Longevity Modelling"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-bus-fin-staff",
+      "universityId": "cuhk",
+      "unit": "商学院 · 金融学系（Department of Finance）· Staff",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/?departments=finance",
+      "sourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学院官网 Department of Finance 筛选名录共 65 位教职人员：65 位已逐页实读核验入库/关联（新增 65 位，更新 0 位），0 位未返回正文暂标未读。",
+      "profileLinksObserved": 65,
+      "census": {
+        "observedTotal": 65,
+        "profilesRead": 65,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Anson Chau-kin Au Yeung",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/au-yeung-anson-c-k/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-au-yeung-anson-c-k-profile-20261203",
+            "facultyId": "cuhk-bus-fin-au-yeung-anson-c-k"
+          },
+          {
+            "name": "Charles Cao",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/cao-charles/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-cao-charles-profile-20261203",
+            "facultyId": "cuhk-bus-fin-cao-charles"
+          },
+          {
+            "name": "Ling Cen",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/cen-ling/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-cen-ling-profile-20261203",
+            "facultyId": "cuhk-bus-fin-cen-ling"
+          },
+          {
+            "name": "Bernard Charnwut Chan",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-bernard/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-chan-bernard-profile-20261203",
+            "facultyId": "cuhk-bus-fin-chan-bernard"
+          },
+          {
+            "name": "Wai-sum Chan",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-wai-sum/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-chan-wai-sum-profile-20261203",
+            "facultyId": "cuhk-bus-fin-chan-wai-sum"
+          },
+          {
+            "name": "Wilton Chi-wai Chau",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chau-wilton/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-chau-wilton-profile-20261203",
+            "facultyId": "cuhk-bus-fin-chau-wilton"
+          },
+          {
+            "name": "Joseph Wui-wing Cheng",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/cheng-joseph-w-w/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-cheng-joseph-w-w-profile-20261203",
+            "facultyId": "cuhk-bus-fin-cheng-joseph-w-w"
+          },
+          {
+            "name": "Seen-meng Chew",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chew-seen-meng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-chew-seen-meng-profile-20261203",
+            "facultyId": "cuhk-bus-fin-chew-seen-meng"
+          },
+          {
+            "name": "Sudipto Dasgupta",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/dasgupta-sudipto/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-dasgupta-sudipto-profile-20261203",
+            "facultyId": "cuhk-bus-fin-dasgupta-sudipto"
+          },
+          {
+            "name": "Teodor Duevski",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/duevski-teodor/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-duevski-teodor-profile-20261203",
+            "facultyId": "cuhk-bus-fin-duevski-teodor"
+          },
+          {
+            "name": "Wenzhong Fan",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/fan-wenzhong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-fan-wenzhong-profile-20261203",
+            "facultyId": "cuhk-bus-fin-fan-wenzhong"
+          },
+          {
+            "name": "Laurence Franklin",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/franklin-laurence/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-franklin-laurence-profile-20261203",
+            "facultyId": "cuhk-bus-fin-franklin-laurence"
+          },
+          {
+            "name": "Zhenyu Gao",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/gao-zhenyu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-gao-zhenyu-profile-20261203",
+            "facultyId": "cuhk-bus-fin-gao-zhenyu"
+          },
+          {
+            "name": "Songrun He",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/he-songrun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-he-songrun-profile-20261203",
+            "facultyId": "cuhk-bus-fin-he-songrun"
+          },
+          {
+            "name": "Fred Zuliu Hu",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/hu-zuliu-fred/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-hu-zuliu-fred-profile-20261203",
+            "facultyId": "cuhk-bus-fin-hu-zuliu-fred"
+          },
+          {
+            "name": "Guobo Huang",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-guo-bo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-huang-guo-bo-profile-20261203",
+            "facultyId": "cuhk-bus-fin-huang-guo-bo"
+          },
+          {
+            "name": "Robin Hui Huang",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-robin-hui/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-huang-robin-hui-profile-20261203",
+            "facultyId": "cuhk-bus-fin-huang-robin-hui"
+          },
+          {
+            "name": "Jinoug Jeung",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/jeung-jinoug/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-jeung-jinoug-profile-20261203",
+            "facultyId": "cuhk-bus-fin-jeung-jinoug"
+          },
+          {
+            "name": "Griffin Wenxi Jiang",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/jiang-wenxi-griffin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-jiang-wenxi-griffin-profile-20261203",
+            "facultyId": "cuhk-bus-fin-jiang-wenxi-griffin"
+          },
+          {
+            "name": "Chanik Jo",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/jo-chanik/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-jo-chanik-profile-20261203",
+            "facultyId": "cuhk-bus-fin-jo-chanik"
+          },
+          {
+            "name": "Hung-wan Kot",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/kot-hung-wan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-kot-hung-wan-profile-20261203",
+            "facultyId": "cuhk-bus-fin-kot-hung-wan"
+          },
+          {
+            "name": "John Chi-fong Kuong",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/kuong-john-chi-fong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-kuong-john-chi-fong-profile-20261203",
+            "facultyId": "cuhk-bus-fin-kuong-john-chi-fong"
+          },
+          {
+            "name": "Full-yet Eric Campbell Lam",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lam-full-yet-eric-campbell/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-lam-full-yet-eric-campbell-profile-20261203",
+            "facultyId": "cuhk-bus-fin-lam-full-yet-eric-campbell"
+          },
+          {
+            "name": "Larry Hsien-ping Lang",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lang-larry-h-p/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-lang-larry-h-p-profile-20261203",
+            "facultyId": "cuhk-bus-fin-lang-larry-h-p"
+          },
+          {
+            "name": "Keith Ka-fai Law",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/law-keith-ka-fai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-law-keith-ka-fai-profile-20261203",
+            "facultyId": "cuhk-bus-fin-law-keith-ka-fai"
+          },
+          {
+            "name": "Kody Chinon Law",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/law-kody/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-law-kody-profile-20261203",
+            "facultyId": "cuhk-bus-fin-law-kody"
+          },
+          {
+            "name": "Becky Wing-yan Lee",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-becky-wing-yan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-lee-becky-wing-yan-profile-20261203",
+            "facultyId": "cuhk-bus-fin-lee-becky-wing-yan"
+          },
+          {
+            "name": "Jangwoo Lee",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-jangwoo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-lee-jangwoo-profile-20261203",
+            "facultyId": "cuhk-bus-fin-lee-jangwoo"
+          },
+          {
+            "name": "Charles Xiaojia Li",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-charles-xiaojia/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-li-charles-xiaojia-profile-20261203",
+            "facultyId": "cuhk-bus-fin-li-charles-xiaojia"
+          },
+          {
+            "name": "Gang Li",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-gang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-li-gang-profile-20261203",
+            "facultyId": "cuhk-bus-fin-li-gang"
+          },
+          {
+            "name": "Johnny Siu-hang Li",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-johnny/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-li-johnny-profile-20261203",
+            "facultyId": "cuhk-bus-fin-li-johnny"
+          },
+          {
+            "name": "Sicong Li",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-sicong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-li-sicong-profile-20261203",
+            "facultyId": "cuhk-bus-fin-li-sicong"
+          },
+          {
+            "name": "Ben Hong-beng Lim",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lim-ben-hong-beng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-lim-ben-hong-beng-profile-20261203",
+            "facultyId": "cuhk-bus-fin-lim-ben-hong-beng"
+          },
+          {
+            "name": "Chao Liu",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-chao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-liu-chao-profile-20261203",
+            "facultyId": "cuhk-bus-fin-liu-chao"
+          },
+          {
+            "name": "Ming Liu",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-ming/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-liu-ming-profile-20261203",
+            "facultyId": "cuhk-bus-fin-liu-ming"
+          },
+          {
+            "name": "Dan Luo",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/luo-dan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-luo-dan-profile-20261203",
+            "facultyId": "cuhk-bus-fin-luo-dan"
+          },
+          {
+            "name": "Luo Dengpan",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/luo-dengpan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-luo-dengpan-profile-20261203",
+            "facultyId": "cuhk-bus-fin-luo-dengpan"
+          },
+          {
+            "name": "Martin Matsui",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/matsui-martin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-matsui-martin-profile-20261203",
+            "facultyId": "cuhk-bus-fin-matsui-martin"
+          },
+          {
+            "name": "Paul Brian McGuinness",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/mcguinness-paul-b/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-mcguinness-paul-b-profile-20261203",
+            "facultyId": "cuhk-bus-fin-mcguinness-paul-b"
+          },
+          {
+            "name": "Thomas Miu",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/miu-thomas/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-miu-thomas-profile-20261203",
+            "facultyId": "cuhk-bus-fin-miu-thomas"
+          },
+          {
+            "name": "Edwin Ka-ming Mok",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/mok-edwin-k-m/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-mok-edwin-k-m-profile-20261203",
+            "facultyId": "cuhk-bus-fin-mok-edwin-k-m"
+          },
+          {
+            "name": "Andrew Cheuk-yin Ng",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ng-andrew-c-y/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-ng-andrew-c-y-profile-20261203",
+            "facultyId": "cuhk-bus-fin-ng-andrew-c-y"
+          },
+          {
+            "name": "Angel Yin-yee Ng",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/angel-ng-yin-yee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-angel-ng-yin-yee-profile-20261203",
+            "facultyId": "cuhk-bus-fin-angel-ng-yin-yee"
+          },
+          {
+            "name": "Sim-kheng Ng",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ng-sim-kheng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-ng-sim-kheng-profile-20261203",
+            "facultyId": "cuhk-bus-fin-ng-sim-kheng"
+          },
+          {
+            "name": "Jianguang Shen",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-jianguang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-shen-jianguang-profile-20261203",
+            "facultyId": "cuhk-bus-fin-shen-jianguang"
+          },
+          {
+            "name": "Yang Su",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/su-yang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-su-yang-profile-20261203",
+            "facultyId": "cuhk-bus-fin-su-yang"
+          },
+          {
+            "name": "Nai-pan Tang",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/tang-nai-pan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-tang-nai-pan-profile-20261203",
+            "facultyId": "cuhk-bus-fin-tang-nai-pan"
+          },
+          {
+            "name": "Hugh Thomas",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/thomas-hugh/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-thomas-hugh-profile-20261203",
+            "facultyId": "cuhk-bus-fin-thomas-hugh"
+          },
+          {
+            "name": "Kevin Chun-kai Tseng",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/tseng-kevin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-tseng-kevin-profile-20261203",
+            "facultyId": "cuhk-bus-fin-tseng-kevin"
+          },
+          {
+            "name": "Zijia Wang",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wang-zijia/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-wang-zijia-profile-20261203",
+            "facultyId": "cuhk-bus-fin-wang-zijia"
+          },
+          {
+            "name": "Paul Whelan",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/whelan-paul/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-whelan-paul-profile-20261203",
+            "facultyId": "cuhk-bus-fin-whelan-paul"
+          },
+          {
+            "name": "Botao Wu",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-botao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-wu-botao-profile-20261203",
+            "facultyId": "cuhk-bus-fin-wu-botao"
+          },
+          {
+            "name": "Xian Wu",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-xian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-wu-xian-profile-20261203",
+            "facultyId": "cuhk-bus-fin-wu-xian"
+          },
+          {
+            "name": "Yizhou Xiao",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/xiao-yizhou/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-xiao-yizhou-profile-20261203",
+            "facultyId": "cuhk-bus-fin-xiao-yizhou"
+          },
+          {
+            "name": "Wensi Xie",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/xie-wensi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-xie-wensi-profile-20261203",
+            "facultyId": "cuhk-bus-fin-xie-wensi"
+          },
+          {
+            "name": "Deheng Xu",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/xu-deheng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-xu-deheng-profile-20261203",
+            "facultyId": "cuhk-bus-fin-xu-deheng"
+          },
+          {
+            "name": "Yeren Xu",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/xu-yeren/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-xu-yeren-profile-20261203",
+            "facultyId": "cuhk-bus-fin-xu-yeren"
+          },
+          {
+            "name": "Liyan Yang",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-liyan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-yang-liyan-profile-20261203",
+            "facultyId": "cuhk-bus-fin-yang-liyan"
+          },
+          {
+            "name": "Alison Chen Yao",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yao-alison-chen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-yao-alison-chen-profile-20261203",
+            "facultyId": "cuhk-bus-fin-yao-alison-chen"
+          },
+          {
+            "name": "Jason Jia-hsing Yeh",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yeh-jason-j-h/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-yeh-jason-j-h-profile-20261203",
+            "facultyId": "cuhk-bus-fin-yeh-jason-j-h"
+          },
+          {
+            "name": "Chao Ying",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ying-chao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-ying-chao-profile-20261203",
+            "facultyId": "cuhk-bus-fin-ying-chao"
+          },
+          {
+            "name": "Haynes Hei-ming Yung",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yung-haynes-hei-ming/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-yung-haynes-hei-ming-profile-20261203",
+            "facultyId": "cuhk-bus-fin-yung-haynes-hei-ming"
+          },
+          {
+            "name": "Henry Haorui Zhang",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-henry-haorui/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-zhang-henry-haorui-profile-20261203",
+            "facultyId": "cuhk-bus-fin-zhang-henry-haorui"
+          },
+          {
+            "name": "Keling Zheng",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zheng-keling/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-zheng-keling-profile-20261203",
+            "facultyId": "cuhk-bus-fin-zheng-keling"
+          },
+          {
+            "name": "Xiaobai Zhu",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhu-xiaobai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-fin-zhu-xiaobai-profile-20261203",
+            "facultyId": "cuhk-bus-fin-zhu-xiaobai"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "商学院 · 金融学系（Department of Finance）· Staff",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/?departments=finance",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "scopeNote": "65 位中 65 位逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-bus-fin-au-yeung-anson-c-k",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Anson Chau-kin Au Yeung",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/au-yeung-anson-c-k/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/au-yeung-anson-c-k/",
+      "summary": "官网研究/简介：focus on corporate finance, capital markets, and international finance. His work has been recognised, with his paper titled “Firm Growth Type and Capital Structure Persistence” receiving Best Paper",
+      "researchKeywords": [
+        "focus on corporate finance",
+        "capital markets",
+        "and international finance. His work has been recognised"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-au-yeung-anson-c-k-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-au-yeung-anson-c-k-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-au-yeung-anson-c-k-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-cao-charles",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Charles Cao",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/cao-charles/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/cao-charles/",
+      "summary": "官网研究/简介：include FinTech, cryptocurrencies, hedge funds, mutual funds, derivative securities markets, and market microstructure. His research has been published in a wide range of academic journals, including the Journal of Finance , Review of Finan",
+      "researchKeywords": [
+        "include FinTech",
+        "cryptocurrencies",
+        "hedge funds",
+        "mutual funds",
+        "derivative securities markets"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-cao-charles-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-cao-charles-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-cao-charles-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-cen-ling",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Ling Cen",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/cen-ling/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/cen-ling/",
+      "summary": "官网研究/简介：Impact of Supply-Chain Relationships on Capital Markets Labour and Finance Information Production and Diffusion in Financial Markets --> No. 21 Financial Times Masters in Finance 2026 Pre-experience Programmes Ranking Portals Admissions Por",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-cen-ling-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-cen-ling-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-cen-ling-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-chan-bernard",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Bernard Charnwut Chan",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-bernard/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-bernard/",
+      "summary": "官网研究/简介：Mr. Bernard Chan is currently President of Asia Financial Holdings Limited and Chairman of Asia Insurance Company Limited. He is the Chairperson of the Hong Kong Council of Social Service, Chairman of Hong Kong Palace Museum Ltd., and Chair",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-chan-bernard-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-chan-bernard-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-chan-bernard-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-chan-wai-sum",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Wai-sum Chan",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-wai-sum/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-wai-sum/",
+      "summary": "官网研究/简介：Modelling of Actuarial Assumptions Law and Actuarial Science Financial Econometrics Clinical Statistics --> 100% of Undergraduates Have Global Experience Portals Admissions Portals Undergraduate Students Portal MBA Students Intranet MBA Car",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-chan-wai-sum-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-chan-wai-sum-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-chan-wai-sum-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-chau-wilton",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Wilton Chi-wai Chau",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chau-wilton/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/chau-wilton/",
+      "summary": "官网研究/简介：Prof. Wilton Chau has over 30-year extensive experience in venture development and investment in the Asian Pacific region. Currently, he is the Founding Chairman of PAVD , a non-profit platform with over 60 active angels, super-angels, vent",
+      "researchKeywords": [
+        "he is the Founding Chairman of PAVD",
+        "a non-pr"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-chau-wilton-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-chau-wilton-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-chau-wilton-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-cheng-joseph-w-w",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Joseph Wui-wing Cheng",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/cheng-joseph-w-w/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/cheng-joseph-w-w/",
+      "summary": "官网研究/简介：include asset pricing, options and futures, market micro-structure, market efficiency and behavioral finance. He has published research works in leading finance journals including the Journal of Finance , the Journal of Banking and Finance ",
+      "researchKeywords": [
+        "include asset pricing",
+        "options and futures",
+        "market micro-structure",
+        "member of the Research Grant Committee",
+        "HKSAR)"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-cheng-joseph-w-w-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-cheng-joseph-w-w-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-cheng-joseph-w-w-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-chew-seen-meng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Seen-meng Chew",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chew-seen-meng/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/chew-seen-meng/",
+      "summary": "官网研究/简介：FinTech Global Macroeconomics",
+      "researchKeywords": [
+        "FinTech Global Macroeconomics"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-chew-seen-meng-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-chew-seen-meng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-chew-seen-meng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-dasgupta-sudipto",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Sudipto Dasgupta",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/dasgupta-sudipto/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/dasgupta-sudipto/",
+      "summary": "官网研究/简介：with a focus on Corporate Finance. Prof Dasgupta’s early work was on Applied Game Theory and the Theory of Industrial Organisation. He worked on the design of procurement auctions and on takeover bidding environments. He later worked on top",
+      "researchKeywords": [
+        "how air pollution affects cross-border mobility",
+        "capital flows",
+        "and asset prices",
+        "the European Finance Association",
+        "and has served as session chair"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-dasgupta-sudipto-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-dasgupta-sudipto-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-dasgupta-sudipto-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-duevski-teodor",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Teodor Duevski",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/duevski-teodor/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/duevski-teodor/",
+      "summary": "官网研究/简介：Corporate Finance Private Markets Venture Capital Entrepreneurship Labor and Finance",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-duevski-teodor-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-duevski-teodor-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-duevski-teodor-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-fan-wenzhong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Wenzhong Fan",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/fan-wenzhong/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/fan-wenzhong/",
+      "summary": "官网研究/简介：Dr Wenzhong Fan is currently the Vice President of the Beijing Academy of Social Sciences. He holds a PhD in Economics from Yale University and has an extensive publication record with numerous ongoing working papers. His research focuses o",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "人工智能",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-fan-wenzhong-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-fan-wenzhong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-fan-wenzhong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-franklin-laurence",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Laurence Franklin",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/franklin-laurence/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/franklin-laurence/",
+      "summary": "官网研究/简介：Prof. Franklin is an Adjunct Professor in Department of Finance at The Chinese University of Hong Kong (CUHK) Business School. He has been a consultant to many multinational companies for their Asian business. A partial list includes: Amoco",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-franklin-laurence-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-franklin-laurence-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-franklin-laurence-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-gao-zhenyu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Zhenyu Gao",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/gao-zhenyu/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/gao-zhenyu/",
+      "summary": "官网研究/简介：are in asset pricing, behavioural finance, real estate finance, and Chinese economy. He received his PhD in Economics from Princeton University and MA in Economics as well as BS in Astrophysics from Peking University.",
+      "researchKeywords": [
+        "are in asset pricing",
+        "behavioural finance",
+        "real estate finance"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-gao-zhenyu-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-gao-zhenyu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-gao-zhenyu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-he-songrun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Songrun He",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/he-songrun/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/he-songrun/",
+      "summary": "官网研究/简介：Asset Pricing Artificial Intelligence Investment Strategies Asset Management",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-he-songrun-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-he-songrun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-he-songrun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-hu-zuliu-fred",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Fred Zuliu Hu",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/hu-zuliu-fred/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/hu-zuliu-fred/",
+      "summary": "官网研究/简介：Dr Fred Hu is founder and Chairman of Primavera Capital Group, a global investment firm focused on the innovative industries in China and around the world. Its portfolio companies span from autonomous driving, data analytics, e-commerce, to",
+      "researchKeywords": [
+        "Dr Fred Hu is founder and Chairman of Primavera Capital Group"
+      ],
+      "topics": [
+        "人工智能",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-hu-zuliu-fred-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-hu-zuliu-fred-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-hu-zuliu-fred-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-huang-guo-bo",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Guobo Huang",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-guo-bo/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-guo-bo/",
+      "summary": "官网研究/简介：Global Asset Allocation and Management Investments Alternative Investments Mergers and Acquisitions Multinational Financial Management Central Banking International Financial Institutions and Markets Exchange Rate Determination and Risk Man",
+      "researchKeywords": [
+        "Banking and Investments in China Academic/"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-huang-guo-bo-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-huang-guo-bo-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-huang-guo-bo-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-huang-robin-hui",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Robin Hui Huang",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-robin-hui/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/huang-robin-hui/",
+      "summary": "官网研究/简介：Corporate Law Securities Regulation Fintech ESG Foreign Investment Chinese Law",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-huang-robin-hui-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-huang-robin-hui-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-huang-robin-hui-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-jeung-jinoug",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Jinoug Jeung",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/jeung-jinoug/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/jeung-jinoug/",
+      "summary": "官网研究/简介：Banking Fintech Household Finance Public Finance",
+      "researchKeywords": [
+        "Banking Fintech Household Finance Public Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-jeung-jinoug-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-jeung-jinoug-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-jeung-jinoug-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-jiang-wenxi-griffin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Griffin Wenxi Jiang",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/jiang-wenxi-griffin/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/jiang-wenxi-griffin/",
+      "summary": "官网研究/简介：include financial institution, climate finance, investor behavior, and Chinese financial markets. His research papers appear at the Journal of Econometrics , The Journal of Finance , and the Review of Financial Studies . Prof. Jiang teaches",
+      "researchKeywords": [
+        "include financial institution",
+        "climate finance",
+        "investor behavior",
+        "The Journal of Finance",
+        "” “China Finance"
+      ],
+      "topics": [
+        "金融与精算",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-jiang-wenxi-griffin-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-jiang-wenxi-griffin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-jiang-wenxi-griffin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-jo-chanik",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Chanik Jo",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/jo-chanik/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/jo-chanik/",
+      "summary": "官网研究/简介：Asset Pricing Household Finance Chinese Economy",
+      "researchKeywords": [
+        "Asset Pricing Household Finance Chinese Economy"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-jo-chanik-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-jo-chanik-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-jo-chanik-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-kot-hung-wan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Hung-wan Kot",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/kot-hung-wan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/kot-hung-wan/",
+      "summary": "官网研究/简介：Short Selling Political Uncertainty Index Revision Higher Moments Hospitality and Tourism Finance",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-kot-hung-wan-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-kot-hung-wan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-kot-hung-wan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-kuong-john-chi-fong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "John Chi-fong Kuong",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/kuong-john-chi-fong/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/kuong-john-chi-fong/",
+      "summary": "官网研究/简介：Corporate Finance Financial Intermediation Information Economics Market Microstructure",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-kuong-john-chi-fong-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-kuong-john-chi-fong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-kuong-john-chi-fong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-lam-full-yet-eric-campbell",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Full-yet Eric Campbell Lam",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lam-full-yet-eric-campbell/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/lam-full-yet-eric-campbell/",
+      "summary": "官网研究/简介：Capital Markets Financial Innovation",
+      "researchKeywords": [
+        "Capital Markets Financial Innovation"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-lam-full-yet-eric-campbell-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-lam-full-yet-eric-campbell-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-lam-full-yet-eric-campbell-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-lang-larry-h-p",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Larry Hsien-ping Lang",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lang-larry-h-p/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/lang-larry-h-p/",
+      "summary": "官网研究/简介：Dr. Larry H.P. Lang is an Emeritus Professor in Department of Finance at The Chinese University of Hong Kong (CUHK) Business School. Previously, Dr. Lang was a chair professor of Department of Finance at CUHK Business School. Dr. Larry H.P.",
+      "researchKeywords": [
+        "Dr. Lang was a chair professor of D"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-lang-larry-h-p-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-lang-larry-h-p-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-lang-larry-h-p-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-law-keith-ka-fai",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Keith Ka-fai Law",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/law-keith-ka-fai/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/law-keith-ka-fai/",
+      "summary": "官网研究/简介：Algorithmic trading strategies Quantitative risk management Derivatives pricing & strategy",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-law-keith-ka-fai-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-law-keith-ka-fai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-law-keith-ka-fai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-law-kody",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Kody Chinon Law",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/law-kody/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/law-kody/",
+      "summary": "官网研究/简介：include fintech, financial intermediation, real estate, and private equity.",
+      "researchKeywords": [
+        "include fintech",
+        "financial intermediation",
+        "real estate",
+        "and private equity"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-law-kody-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-law-kody-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-law-kody-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-lee-becky-wing-yan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Becky Wing-yan Lee",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-becky-wing-yan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-becky-wing-yan/",
+      "summary": "官网研究/简介：focus on risk theory, risk management, and stochastic modelling. Dr Lee teaches various courses in the field of actuarial science and insurance, including linear models for actuaries, statistics for risk modelling, and life and health insur",
+      "researchKeywords": [
+        "focus on risk theory",
+        "risk management",
+        "including linear models for actuaries",
+        "statistics for risk modelling",
+        "and life and health insurance"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-lee-becky-wing-yan-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-lee-becky-wing-yan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-lee-becky-wing-yan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-lee-jangwoo",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Jangwoo Lee",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-jangwoo/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-jangwoo/",
+      "summary": "官网研究/简介：is on financial arrangements under asymmetric information.",
+      "researchKeywords": [
+        "is on financial arrangements under asymmetric information"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-lee-jangwoo-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-lee-jangwoo-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-lee-jangwoo-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-li-charles-xiaojia",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Charles Xiaojia Li",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-charles-xiaojia/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-charles-xiaojia/",
+      "summary": "官网研究/简介：Charles Li is the Chief Executive of HKEX with over 20 years of experience in the financial services sector. He has orchestrated some of the most significant strategic initiatives in HKEX’s history, including the acquisition of the London M",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-li-charles-xiaojia-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-li-charles-xiaojia-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-li-charles-xiaojia-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-li-gang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Gang Li",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-gang/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-gang/",
+      "summary": "官网研究/简介：Asset Pricing Financial Derivatives Machine Learning Investment FinTech",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-li-gang-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-li-gang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-li-gang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-li-johnny",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Johnny Siu-hang Li",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-johnny/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-johnny/",
+      "summary": "官网研究/简介：Longevity Risk Securitization Stochastic Mortality Modeling Financial Risk Management Law and Actuarial Science Reverse Mortgages Grants “Maintaining Financial Stability in an Era of Changing Climate and Demographics”, Centers of Actuarial ",
+      "researchKeywords": [
+        "HK$2",
+        "316",
+        "600"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-li-johnny-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-li-johnny-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-li-johnny-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-li-sicong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Sicong Li",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-sicong/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/li-sicong/",
+      "summary": "官网研究/简介：are empirical asset pricing, applied financial econometrics, and machine learning.",
+      "researchKeywords": [
+        "are empirical asset pricing",
+        "applied financial econometrics",
+        "and machine learning"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-li-sicong-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-li-sicong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-li-sicong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-lim-ben-hong-beng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Ben Hong-beng Lim",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lim-ben-hong-beng/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/lim-ben-hong-beng/",
+      "summary": "官网研究/简介：mainly lie in the intersection between statistics/machine learning and actuarial science. His research has focused on life settlements, and he is currently interested in the actuarial applications of neural network methods. He is also an As",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "人工智能",
+        "金融与精算",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-lim-ben-hong-beng-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-lim-ben-hong-beng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-lim-ben-hong-beng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-liu-chao",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Chao Liu",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-chao/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-chao/",
+      "summary": "官网研究/简介：include household finance, real estate, development economics, and economic history.",
+      "researchKeywords": [
+        "include household finance",
+        "real estate",
+        "development economics",
+        "and economic history"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-liu-chao-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-liu-chao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-liu-chao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-liu-ming",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Ming Liu",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-ming/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-ming/",
+      "summary": "官网研究/简介：Investment Banking and Financial Institution",
+      "researchKeywords": [
+        "Investment Banking and Financial Institution"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-liu-ming-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-liu-ming-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-liu-ming-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-luo-dan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Dan Luo",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/luo-dan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/luo-dan/",
+      "summary": "官网研究/简介：are corporate finance, microeconomic theory, and China economy.",
+      "researchKeywords": [
+        "are corporate finance",
+        "microeconomic theory",
+        "and China economy"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-luo-dan-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-luo-dan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-luo-dan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-luo-dengpan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Luo Dengpan",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/luo-dengpan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/luo-dengpan/",
+      "summary": "官网研究/简介：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-luo-dengpan-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-luo-dengpan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-luo-dengpan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-matsui-martin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Martin Matsui",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/matsui-martin/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/matsui-martin/",
+      "summary": "官网研究/简介：Monetary Policy and Asset Allocation Asset Management Behavioural Decision Making",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-matsui-martin-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-matsui-martin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-matsui-martin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-mcguinness-paul-b",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Paul Brian McGuinness",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/mcguinness-paul-b/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/mcguinness-paul-b/",
+      "summary": "官网研究/简介：Corporate Finance Financial Markets China Finance Equity Markets --> 100% of Undergraduates Have Global Experience Portals Admissions Portals Undergraduate Students Portal MBA Students Intranet MBA Career Portal MyCUHK Portal Brand Coummuni",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-mcguinness-paul-b-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-mcguinness-paul-b-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-mcguinness-paul-b-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-miu-thomas",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Thomas Miu",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/miu-thomas/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/miu-thomas/",
+      "summary": "官网研究/简介：Mr. Miu Hon Kit is a qualified practising accountant with over 20 years of professional experience in auditing, accounting, compliance, corporate finance and private equity investment. Mr. Miu is currently holding the position of Senior Vic",
+      "researchKeywords": [
+        "accounting",
+        "compliance",
+        "corporate finance and private equity investm"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-miu-thomas-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-miu-thomas-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-miu-thomas-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-mok-edwin-k-m",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Edwin Ka-ming Mok",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/mok-edwin-k-m/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/mok-edwin-k-m/",
+      "summary": "官网研究/简介：Corporate Finance Empirical Asset Pricing IPO markets",
+      "researchKeywords": [
+        "Corporate Finance Empirical Asset Pricing IPO markets"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-mok-edwin-k-m-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-mok-edwin-k-m-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-mok-edwin-k-m-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-ng-andrew-c-y",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Andrew Cheuk-yin Ng",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ng-andrew-c-y/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/ng-andrew-c-y/",
+      "summary": "官网研究/简介：Actuarial Science Insurance Risk Models Stochastic Processes",
+      "researchKeywords": [
+        "Actuarial Science Insurance Risk Models Stochastic Processes"
+      ],
+      "topics": [
+        "金融与精算",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-ng-andrew-c-y-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-ng-andrew-c-y-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-ng-andrew-c-y-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-angel-ng-yin-yee",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Angel Yin-yee Ng",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/angel-ng-yin-yee/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/angel-ng-yin-yee/",
+      "summary": "官网研究/简介：Angel Ng serves as the Regional CEO for Greater China at Prudential, where she works closely with market CEOs to drive the company’s business in Hong Kong, the Chinese Mainland, and Taiwan. She also leads the development of Prudential’s Cus",
+      "researchKeywords": [
+        "Angel Ng serves as the Regional CEO for Greater China at Prudential",
+        "the Chinese Mainland"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-angel-ng-yin-yee-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-angel-ng-yin-yee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-angel-ng-yin-yee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-ng-sim-kheng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Sim-kheng Ng",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ng-sim-kheng/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/ng-sim-kheng/",
+      "summary": "官网研究/简介：Dr. Ng Sim-kheng is currently an Adjunct Professor with the Department of Finance. She is also currently the Chief Financial Officer for Prudential Assurance Malaysia Berhad, having joined Prudential in Hong Kong in 2010. She has almost 30 ",
+      "researchKeywords": [
+        "havin"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-ng-sim-kheng-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-ng-sim-kheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-ng-sim-kheng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-shen-jianguang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Jianguang Shen",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-jianguang/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-jianguang/",
+      "summary": "官网研究/简介：Jianguang Shen, Ph.D., is VP and Chief Economist of JD.com, a leading e-commerce company in China. He is also the Dean of JD Economic Research Institute. Dr Shen is Vice Chair of the National Statistics Society (NBS), a standing member of t",
+      "researchKeywords": [
+        "Jianguang Shen",
+        "Ph.D",
+        "is VP and Chief Economist of JD.com"
+      ],
+      "topics": [
+        "金融与精算",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-shen-jianguang-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-shen-jianguang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-shen-jianguang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-su-yang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Yang Su",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/su-yang/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/su-yang/",
+      "summary": "官网研究/简介：include public finance, real estate, banking and Chinese financial markets. In his current research agenda, he focuses on municipal finance and the interactions between government financing behaviors, real estate market and the real economy",
+      "researchKeywords": [
+        "include public finance",
+        "real estate",
+        "banking and Chinese financial markets. In his current research agenda"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-su-yang-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-su-yang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-su-yang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-tang-nai-pan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Nai-pan Tang",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/tang-nai-pan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/tang-nai-pan/",
+      "summary": "官网研究/简介：China Offshore Markets Risk Management",
+      "researchKeywords": [
+        "China Offshore Markets Risk Management"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-tang-nai-pan-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-tang-nai-pan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-tang-nai-pan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-thomas-hugh",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Hugh Thomas",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/thomas-hugh/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/thomas-hugh/",
+      "summary": "官网研究/简介：Global Financial Management Entrepreneurship Banking --> No. 21 Financial Times Masters in Finance 2026 Pre-experience Programmes Ranking Portals Admissions Portals Undergraduate Students Portal MBA Students Intranet MBA Career Portal MyCUH",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-thomas-hugh-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-thomas-hugh-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-thomas-hugh-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-tseng-kevin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Kevin Chun-kai Tseng",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/tseng-kevin/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/tseng-kevin/",
+      "summary": "官网研究/简介：encompass knowledge spillover, capital markets, disclosure, innovation, and corporate and household finance. His work has been published in premier accounting and finance journals, including Journal of Accounting and Economics , The Journal",
+      "researchKeywords": [
+        "encompass knowledge spillover",
+        "capital markets",
+        "disclosure",
+        "innovation",
+        "including Journal of Accounting and Economics"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-tseng-kevin-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-tseng-kevin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-tseng-kevin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-wang-zijia",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Zijia Wang",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wang-zijia/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/wang-zijia/",
+      "summary": "官网研究/简介：primarily focus on the quantitative analysis of insurance risk processes with applications to risk management. She is also an Associate of the Society of Actuaries.",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-wang-zijia-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-wang-zijia-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-wang-zijia-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-whelan-paul",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Paul Whelan",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/whelan-paul/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/whelan-paul/",
+      "summary": "官网研究/简介：Prof. Whelan’s research focuses on two distinct subfields: Asset pricing and belief formation Market microstructure --> 100% of Undergraduates Have Global Experience Portals Admissions Portals Undergraduate Students Portal MBA Students Intr",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-whelan-paul-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-whelan-paul-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-whelan-paul-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-wu-botao",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Botao Wu",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-botao/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-botao/",
+      "summary": "官网研究/简介：Market Liquidity Asset Pricing Monetary Policy Fixed Income",
+      "researchKeywords": [
+        "Market Liquidity Asset Pricing Monetary Policy Fixed Income"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-wu-botao-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-wu-botao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-wu-botao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-wu-xian",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Xian Wu",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-xian/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/wu-xian/",
+      "summary": "官网研究/简介：Market Design Market Microstructure Microeconomic Theory Macro-finance",
+      "researchKeywords": [
+        "Market Design Market Microstructure Microeconomic Theory Macro-finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-wu-xian-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-wu-xian-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-wu-xian-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-xiao-yizhou",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Yizhou Xiao",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/xiao-yizhou/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/xiao-yizhou/",
+      "summary": "官网研究/简介：focuses on the role of asymmetric information on trading, asset pricing and entrepreneurial finance. He received his PhD in Finance from Stanford University Graduate School of Business, MA in Economics from Peking University and BA in Finan",
+      "researchKeywords": [
+        "focuses on the role of asymmetric information on trading"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-xiao-yizhou-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-xiao-yizhou-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-xiao-yizhou-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-xie-wensi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Wensi Xie",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/xie-wensi/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/xie-wensi/",
+      "summary": "官网研究/简介：include corporate finance, banking and financial institutions, and financial stability. Her work is published or forthcoming in the Journal of Financial Economics , Review of Financial Studies , Journal of Financial and Quantitative Analysi",
+      "researchKeywords": [
+        "include corporate finance",
+        "banking and financial institutions",
+        "Review of Financial Studies",
+        "Journal of Financial and Quantitative Analysis",
+        "Management Science"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-xie-wensi-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-xie-wensi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-xie-wensi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-xu-deheng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Deheng Xu",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/xu-deheng/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/xu-deheng/",
+      "summary": "官网研究/简介：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-xu-deheng-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-xu-deheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-xu-deheng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-xu-yeren",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Yeren Xu",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/xu-yeren/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/xu-yeren/",
+      "summary": "官网研究/简介：Yeren Xu is currently the Vice President and Head of Asset Management Technology at the JD Digits. When he was studying for a PhD in Mathematics at the University of Washington in Seattle in the 1980s, he realised he didn’t want to be a pro",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-xu-yeren-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-xu-yeren-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-xu-yeren-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-yang-liyan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Liyan Yang",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-liyan/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-liyan/",
+      "summary": "官网研究/简介：Professor Liyan Yang is a Visiting Professor of Finance at the Chinese University of Hong Kong (CUHK) Business School. He received his PhD in Economics from Cornell University in 2010. His research focuses primarily on financial markets, fi",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-yang-liyan-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-yang-liyan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-yang-liyan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-yao-alison-chen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Alison Chen Yao",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yao-alison-chen/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/yao-alison-chen/",
+      "summary": "官网研究/简介：are empirical asset pricing, market microstructure, and high-frequency trading. Her work on odd-lot trades has a wide policy impact which leads to changes in the US trade reporting rules. Her researches have been published in the Journal of",
+      "researchKeywords": [
+        "are empirical asset pricing",
+        "market microstructure",
+        "Review of Financial Studies",
+        "and Journal of Financial Economics . Before joining CUHK"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-yao-alison-chen-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-yao-alison-chen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-yao-alison-chen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-yeh-jason-j-h",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Jason Jia-hsing Yeh",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yeh-jason-j-h/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/yeh-jason-j-h/",
+      "summary": "官网研究/简介：Insurance Regulation Systemic Risks D&O Insurance",
+      "researchKeywords": [
+        "Insurance Regulation Systemic Risks D&O Insurance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-yeh-jason-j-h-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-yeh-jason-j-h-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-yeh-jason-j-h-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-ying-chao",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Chao Ying",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ying-chao/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/ying-chao/",
+      "summary": "官网研究/简介：include asset pricing, macro-finance, and dynamic corporate theory. He received his PhD in Finance from the University of Minnesota in 2021.",
+      "researchKeywords": [
+        "include asset pricing",
+        "macro-finance"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-ying-chao-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-ying-chao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-ying-chao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-yung-haynes-hei-ming",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Haynes Hei-ming Yung",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yung-haynes-hei-ming/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/yung-haynes-hei-ming/",
+      "summary": "官网研究/简介：is derivatives. He is currently",
+      "researchKeywords": [
+        "is derivatives. He is currently"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-yung-haynes-hei-ming-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-yung-haynes-hei-ming-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-yung-haynes-hei-ming-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-zhang-henry-haorui",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Henry Haorui Zhang",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-henry-haorui/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-henry-haorui/",
+      "summary": "官网研究/简介：Corporate Finance Macro-Finance Financial Intermediation Environmental Finance",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-zhang-henry-haorui-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-zhang-henry-haorui-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-zhang-henry-haorui-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-zheng-keling",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Keling Zheng",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zheng-keling/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/zheng-keling/",
+      "summary": "官网研究/简介：include financial intermediation, household finance and real estate. She obtained her PhD in Finance from the University of British Columbia in 2025.",
+      "researchKeywords": [
+        "include financial intermediation"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-zheng-keling-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-zheng-keling-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-zheng-keling-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-fin-zhu-xiaobai",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Xiaobai Zhu",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhu-xiaobai/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhu-xiaobai/",
+      "summary": "官网研究/简介：Pension Mathematics Longevity Modelling",
+      "researchKeywords": [
+        "Pension Mathematics Longevity Modelling"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-fin-zhu-xiaobai-profile-20261203",
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-fin-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-fin-zhu-xiaobai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-fin-zhu-xiaobai-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": []
+}

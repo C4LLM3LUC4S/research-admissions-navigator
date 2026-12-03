@@ -1,0 +1,2425 @@
+{
+  "collegeUnitId": "cuhk-2",
+  "sources": [
+    {
+      "id": "cuhk-bus-mkt-dir-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/?departments=marketing",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/?departments=marketing",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/?departments=marketing",
+      "title": "港中文商学院市场学系（Department of Marketing）· Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "99d358ceb62be1e477491ab24711d58e7ca32a3b6fa335b55be51b19691cffb2",
+      "scope": "学院官网 Department of Marketing 筛选名录全部 35 位教职人员个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "官网 Department of Marketing 筛选名录共列 35 位教职人员，全部官方个人页原始 HTTP 正文已实读核验。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/实务/讲师/访问岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.bschool.cuhk.edu.hk/staff/cai-gaoyang/",
+        "https://www.bschool.cuhk.edu.hk/staff/cao-xinyu/",
+        "https://www.bschool.cuhk.edu.hk/staff/chan-andrew-chi-fai/",
+        "https://www.bschool.cuhk.edu.hk/staff/cisternas-vera-francisco/",
+        "https://www.bschool.cuhk.edu.hk/staff/dai-xianchi/",
+        "https://www.bschool.cuhk.edu.hk/staff/gao-leilei/",
+        "https://www.bschool.cuhk.edu.hk/staff/hildebrand-christian/",
+        "https://www.bschool.cuhk.edu.hk/staff/hu-mandy-mantian/",
+        "https://www.bschool.cuhk.edu.hk/staff/hui-michael-king-man/",
+        "https://www.bschool.cuhk.edu.hk/staff/iyer-ganesh/",
+        "https://www.bschool.cuhk.edu.hk/staff/jia-jamie-jian-min/",
+        "https://www.bschool.cuhk.edu.hk/staff/jung-sungjin/",
+        "https://www.bschool.cuhk.edu.hk/staff/ke-tony/",
+        "https://www.bschool.cuhk.edu.hk/staff/kim-jin/",
+        "https://www.bschool.cuhk.edu.hk/staff/kim-michelle-yoosun/",
+        "https://www.bschool.cuhk.edu.hk/staff/kwong-jessica-yuk-yee/",
+        "https://www.bschool.cuhk.edu.hk/staff/lai-randy/",
+        "https://www.bschool.cuhk.edu.hk/staff/lee-seung-yoon/",
+        "https://www.bschool.cuhk.edu.hk/staff/leung-rosette/",
+        "https://www.bschool.cuhk.edu.hk/staff/liao-chenxi/",
+        "https://www.bschool.cuhk.edu.hk/staff/liu-zikun/",
+        "https://www.bschool.cuhk.edu.hk/staff/poon-larry-k-y/",
+        "https://www.bschool.cuhk.edu.hk/staff/poon-stephen-kwok-ho/",
+        "https://www.bschool.cuhk.edu.hk/staff/shen-hao/",
+        "https://www.bschool.cuhk.edu.hk/staff/shen-luxi/",
+        "https://www.bschool.cuhk.edu.hk/staff/song-yu/",
+        "https://www.bschool.cuhk.edu.hk/staff/tam-adrian-k/",
+        "https://www.bschool.cuhk.edu.hk/staff/tang-jacky-wing-kin/",
+        "https://www.bschool.cuhk.edu.hk/staff/tse-edward/",
+        "https://www.bschool.cuhk.edu.hk/staff/wang-jingbo-jimbo/",
+        "https://www.bschool.cuhk.edu.hk/staff/yang-jasmine/",
+        "https://www.bschool.cuhk.edu.hk/staff/yang-sha/",
+        "https://www.bschool.cuhk.edu.hk/staff/yao-jesse/",
+        "https://www.bschool.cuhk.edu.hk/staff/yeung-catherine-wing-man/",
+        "https://www.bschool.cuhk.edu.hk/staff/zhang-meng/"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-cai-gaoyang-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/cai-gaoyang/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/cai-gaoyang/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/cai-gaoyang/",
+      "title": "港中文商学院市场学系 · Gaoyang Cai 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d7546ce7943ee39d7017ce614533b34fe2131b65409be9108895313029f1ff5e",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Industrial Organisation Data and Privacy Regulations Information Design Mechanism Design"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-cao-xinyu-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/cao-xinyu/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/cao-xinyu/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/cao-xinyu/",
+      "title": "港中文商学院市场学系 · Xinyu Cao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8084d93a5293a4100ef17396fc681e2d21fc8465ec7ef2df8f878e1a70bd6937",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Digital Marketing Social Media Platform Management Market Research Methodology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-chan-andrew-chi-fai-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/chan-andrew-chi-fai/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-andrew-chi-fai/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-andrew-chi-fai/",
+      "title": "港中文商学院市场学系 · Andrew Chi-fai Chan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e5471ddeb7825cd7b4d38806e825565feef1545d13862dd795388810f2ee34d1",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Strategic Marketing Business Negotiation Consumerism China Marketing Innovation Entrepreneurship"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-cisternas-vera-francisco-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/cisternas-vera-francisco/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/cisternas-vera-francisco/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/cisternas-vera-francisco/",
+      "title": "港中文商学院市场学系 · Francisco Cisternas Vera 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f1347897e4cc91a3c1ac9d4a1d8d6883348f16d0186ab956656e524fe2d1179d",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Marketing Analytics Mobile and Online Marketing Multi-channel Management Demand Optimisation"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-dai-xianchi-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/dai-xianchi/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/dai-xianchi/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/dai-xianchi/",
+      "title": "港中文商学院市场学系 · Xianchi Dai 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d2b0d731c08f323bf61e7d33a372127af7286a9c0ef15354e256e7d38c72a7de",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：are in judgement and decision making, intertemporal choices, social interactions, and behavioral issues related to AI and New Technology, etc. His research has been published in business and psychology journals including"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-gao-leilei-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/gao-leilei/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/gao-leilei/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/gao-leilei/",
+      "title": "港中文商学院市场学系 · Leilei Gao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e5d0916cda9538111dd6bc6a53fd81f7ebbf72a86346d6639d259264333a4fe3",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Consumer Behaviour and Behavioural Decision Theory Contextual Influences on Preference Formation and Choice Social Signals and Consumer Inference Digital Consumer Behaviour"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-hildebrand-christian-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/hildebrand-christian/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/hildebrand-christian/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/hildebrand-christian/",
+      "title": "港中文商学院市场学系 · Christian Hildebrand 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "00c8e5d9e7fc3459b2393be97581df2da7529110c3ccedaf6ca6da29469f3f75",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Consumer-AI Interaction Conversational AI and Speech Analytics Autonomous and Agentic AI Human-robot Interaction Behavioral Analytics Tools and Open Science Consumer Finance and Robo-advisory"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-hu-mandy-mantian-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/hu-mandy-mantian/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/hu-mandy-mantian/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/hu-mandy-mantian/",
+      "title": "港中文商学院市场学系 · Mandy Mantian Hu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cbad8c9ac42be5b7ec5b7b91e0753105d8d716154927269ed75cc577d08f32e3",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Empirical Modelling Word of Mouth Consumer Search and Learning Social Network TMT, Auto and FinTech industries"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-hui-michael-king-man-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/hui-michael-king-man/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/hui-michael-king-man/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/hui-michael-king-man/",
+      "title": "港中文商学院市场学系 · Michael King-man Hui 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dc206153fe71e498cf8a53aa0c8e65a6f59c4c95fc7cf2be593811ac1066b1e3",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Prof. Michael K. Hui obtained his BBA (First Class Honors) from The Chinese University of Hong Kong (CUHK) in 1980, his CAAE from IAE Aix-en-Provence in 1983, and his PhD from London Business School in 1988. Prior to joi"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-iyer-ganesh-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/iyer-ganesh/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/iyer-ganesh/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/iyer-ganesh/",
+      "title": "港中文商学院市场学系 · Ganesh Iyer 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a72048c5342fb9099a08a31d5ce0cf4130e8500630966a4129ff09c21a3742aa",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Competitive Marketing Strategy Internet Strategy and E-commerce Algorithms and Marketing Strategy Information Design Distribution Channels Advertising and Communication Marketing and Development"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-jia-jamie-jian-min-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/jia-jamie-jian-min/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/jia-jamie-jian-min/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/jia-jamie-jian-min/",
+      "title": "港中文商学院市场学系 · Jamie Jianmin Jia 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d5f2a9835c47623d118ec2acd5887ddceead2a40a8a8e5ca92c6cdee2a54f16c",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Big Data Marketing Social Networks Decision Making Perceptions of Risk"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-jung-sungjin-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/jung-sungjin/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/jung-sungjin/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/jung-sungjin/",
+      "title": "港中文商学院市场学系 · Sungjin Jung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "67e373c34b7033e361daf97e0026df77e79fce7b59dd013f43bbd240ada6406f",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Luxury and Status Consumption Signaling and Impression Management Branding"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-ke-tony-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/ke-tony/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/ke-tony/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/ke-tony/",
+      "title": "港中文商学院市场学系 · Tony Te Ke 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c5a054c71d5bdb98191e7fe5ce1b3333a776df3b780505be50a1d21ea53506fe",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Quantitative Marketing Industrial Organisation Microeconomic Theory"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-kim-jin-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/kim-jin/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/kim-jin/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/kim-jin/",
+      "title": "港中文商学院市场学系 · Jin Kim 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e989f5e96ff84d7a92fec02fd780483c15b380f4c022f48881b66481d4c54755",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Consumer Behaviour Artificial Intelligence Judgment and Decision Making Research Methods"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-kim-michelle-yoosun-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/kim-michelle-yoosun/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/kim-michelle-yoosun/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/kim-michelle-yoosun/",
+      "title": "港中文商学院市场学系 · Michelle Yoosun Kim 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bd6d2ae945800fdf4c54471456eb5eb5563451b25784438f8f5c79d54011b929",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Judgment and Decision Making Consumer Well-being"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-kwong-jessica-yuk-yee-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/kwong-jessica-yuk-yee/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/kwong-jessica-yuk-yee/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/kwong-jessica-yuk-yee/",
+      "title": "港中文商学院市场学系 · Jessica Yuk-yee Kwong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a9528f574a40626d054c6b0fbdf4b24e0233cb74d645d7540b2034748855bfb0",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：include human judgments and decision-making processes in consumer and organisational contexts. In particular, she is interested in the cognitive mechanisms in the processing of numerical information as well as affective "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-lai-randy-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/lai-randy/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/lai-randy/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/lai-randy/",
+      "title": "港中文商学院市场学系 · Randy Wai-sze Lai 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a01c4ecd12729969e662a62fee2ca1b516fc32aa7db6c04ad50fc4b900904a63",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：With a vision to innovate for growth and build a better McDonald’s, Randy leads McDonald’s Hong Kong as Chief Executive Officer, steering a network of over 260 restaurants and leading a dedicated team of over 18,000 empl"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-lee-seung-yoon-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/lee-seung-yoon/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-seung-yoon/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-seung-yoon/",
+      "title": "港中文商学院市场学系 · Seung Yoon Lee 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "531517b45bb45162a013a2cc055dcf3242cc4c34d461ed32a7c2d455e55fbb35",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：include virtual environment design, multimodal interaction, and digital marketing. Methodologically, she uses structural modeling, machine learning, and field experimentation. Prior to joining CUHK, Professor Lee receive"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-leung-rosette-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/leung-rosette/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/leung-rosette/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/leung-rosette/",
+      "title": "港中文商学院市场学系 · Rosette Hang-yee Leung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4ddf9390ece59044fe7070f09a1c54e7a99a35984b1ab713fe0a6bceefcced19",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：span a wide variety of areas from social media marketing to internet-based relationship. She received her doctorate degree from the University of Bristol and a master’s degree from the London School of Economics and Poli"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-liao-chenxi-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/liao-chenxi/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/liao-chenxi/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/liao-chenxi/",
+      "title": "港中文商学院市场学系 · Chenxi Liao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bd05ac817200d1a8d43cb8f3616ec7d871f703e23835062939025755ee25b3d4",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Pricing Retailing Competitive Strategy Consumer Uncertainty Channel Coordination Service Management Digital Marketing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-liu-zikun-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/liu-zikun/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-zikun/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-zikun/",
+      "title": "港中文商学院市场学系 · Zikun Liu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ccddd323480135f5bdca5e001ab2bc3210b103385eb5ad7bd6fe57124d825fa1",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Innovation Policy Industrial Organisation AI for Business"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-poon-larry-k-y-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/poon-larry-k-y/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/poon-larry-k-y/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/poon-larry-k-y/",
+      "title": "港中文商学院市场学系 · Larry Ka-yeung Poon 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "189a95bed8fb7bdfd12b6729a6398c5be8f84a59a3b51ca0e885e2fe4a772903",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Prof. Larry Poon is the director and management consultant of a wide range of companies in the Asia-Pacific region. He is also the honorary institute fellow of the Asia-Pacific Institute of Business (APIB) and Adjunct Pr"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-poon-stephen-kwok-ho-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/poon-stephen-kwok-ho/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/poon-stephen-kwok-ho/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/poon-stephen-kwok-ho/",
+      "title": "港中文商学院市场学系 · Stephen Kwok-ho Poon 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f58ff164671cebab2f00027e0e5d7fe1149497cf2acafdb3e597e3373e605ce9",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Value Creation in Brand Communities Contemporary Marketing Issues in China --> No. 18 Financial Times Executive MBA Ranking 2026 Portals Admissions Portals Undergraduate Students Portal MBA Students Intranet MBA Career P"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-shen-hao-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/shen-hao/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-hao/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-hao/",
+      "title": "港中文商学院市场学系 · Hao Shen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ba06106c04a5dc3c2c59faede8b26a20b118d9991d5c8bd4d91ecd049ae50b62",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：include: the effect of mood, the effect of procedural knowledge, culture, and sensory marketing. Professor Shen’s research has been published in journals such as Journal of Consumer Research , Journal of Marketing Resear"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-shen-luxi-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/shen-luxi/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-luxi/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-luxi/",
+      "title": "港中文商学院市场学系 · Luxi Shen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "63ab40c83b40fdea12da0c73331fa3f9618a71bda770c4f6dae007785dba0df5",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Judgment and Decision Making Uncertainty, Risk, and Luck Incentive Design Pricing Strategy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-song-yu-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/song-yu/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/song-yu/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/song-yu/",
+      "title": "港中文商学院市场学系 · Yu Song 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "406c00b91053b9743ecea64837bf5500336f1f7c7901c5dacbb049e9a86cc812",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Platform Economy Social Media Information Economics Public Policy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-tam-adrian-k-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/tam-adrian-k/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/tam-adrian-k/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/tam-adrian-k/",
+      "title": "港中文商学院市场学系 · Adrian Kin Tam 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d2be10ed8357567b3cb1db20618ee5f562aad24ad4d7342b887fdbee99071172",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Mr. Adrian Tam is the General Manager, Sales and Marketing of Octopus Holdings Limited (OHL). He joined OHL in 2007 engaging in China business development, and is currently overseeing all merchants acquiring and acceptan"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-tang-jacky-wing-kin-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/tang-jacky-wing-kin/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/tang-jacky-wing-kin/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/tang-jacky-wing-kin/",
+      "title": "港中文商学院市场学系 · Jacky Wing-kin Tang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "454f946d7287b202509c92e4654e5e8f720993024858af4fe4dc3d9518422a50",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：include innovation, sustainability, consumer motivation and self-regulation. Prior to joining academia, Dr Tang was an experienced business executive and serial entrepreneur; he integrates his"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-tse-edward-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/tse-edward/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/tse-edward/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/tse-edward/",
+      "title": "港中文商学院市场学系 · Edward Cho-che Tse 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "266fa51d81f83b0c8bdcf09bec79b887159bd8d4a45dd4864e70fc4e63a72af0",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Dr. Edward Tse is Founder and CEO of Gao Feng Advisory Company, a global strategy and management consulting firm with roots in China. He formerly led the China business of the Boston Consulting Group and Booz Allen Hamil"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-wang-jingbo-jimbo-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/wang-jingbo-jimbo/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/wang-jingbo-jimbo/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/wang-jingbo-jimbo/",
+      "title": "港中文商学院市场学系 · Jimbo Jingbo Wang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2417aabfb750eaa9bc0e8f41fe2a0f46a2fc8fb249f670faccb2f9ba50bd61d1",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：include marketing analytics, quantitative marketing, machine learning, and social network analysis."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-yang-jasmine-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/yang-jasmine/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-jasmine/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-jasmine/",
+      "title": "港中文商学院市场学系 · Jasmine Yang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ca351c778437168540510853eb69ab7ef999c02e4f64ad0c37bc871b5290f0af",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Creative Design Digital Markets Statistical Machine Learning High-dimensional/Unstructured Data Generative AI"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-yang-sha-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/yang-sha/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-sha/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-sha/",
+      "title": "港中文商学院市场学系 · Sha Yang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "82f93b0aad677bf1537010db3a046fd94bbbcb6b933b787745f26fdcc378098c",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：include causal inference and topics within the media and entertainment industries. Her scholarly contributions have been widely published in top-tier journals. Professor Yang served as an Associate Editor for Journal of "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-yao-jesse-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/yao-jesse/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/yao-jesse/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/yao-jesse/",
+      "title": "港中文商学院市场学系 · Jesse Yunfei Yao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "667d7b4502cdad8a269791f034c3e9a9dca255342769aa32286aff53731f42ea",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：include competitive strategy, privacy, search, and information economics. His research work has been published in Management Science and Marketing Science . His paper has been a finalist for the Frank M. Bass Dissertatio"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-yeung-catherine-wing-man-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/yeung-catherine-wing-man/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/yeung-catherine-wing-man/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/yeung-catherine-wing-man/",
+      "title": "港中文商学院市场学系 · Catherine Wing-man Yeung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dd23824336c7cdf468fa1c008d435c5f32e4e90b8c5668b6a9ea59afd849cbdb",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Consumer Information Professing Behavioural Science Consumer Well-being Nudge"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-bus-mkt-zhang-meng-profile-20261203",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/zhang-meng/",
+      "originalUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-meng/",
+      "retrievedUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-meng/",
+      "title": "港中文商学院市场学系 · Meng Zhang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0aa408d116d01cbd1f00be8262a08fa09b9a041085e0abfb9b1585dfe47724e2",
+      "scope": "学院官方个人页列出的职级、学系与研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Marketing；官网研究/简介：Subjective Experience Consumer Information Processing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-bus-mkt-staff",
+      "universityId": "cuhk",
+      "unit": "商学院 · 市场学系（Department of Marketing）· Staff",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/?departments=marketing",
+      "sourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学院官网 Department of Marketing 筛选名录共 35 位教职人员：35 位已逐页实读核验入库/关联（新增 33 位，更新 2 位），0 位未返回正文暂标未读。",
+      "profileLinksObserved": 35,
+      "census": {
+        "observedTotal": 35,
+        "profilesRead": 35,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Gaoyang Cai",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/cai-gaoyang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-cai-gaoyang-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-cai-gaoyang"
+          },
+          {
+            "name": "Xinyu Cao",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/cao-xinyu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-cao-xinyu-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-cao-xinyu"
+          },
+          {
+            "name": "Andrew Chi-fai Chan",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-andrew-chi-fai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-chan-andrew-chi-fai-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-chan-andrew-chi-fai"
+          },
+          {
+            "name": "Francisco Cisternas Vera",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/cisternas-vera-francisco/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-cisternas-vera-francisco-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-cisternas-vera-francisco"
+          },
+          {
+            "name": "Xianchi Dai",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/dai-xianchi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-dai-xianchi-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-dai-xianchi"
+          },
+          {
+            "name": "Leilei Gao",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/gao-leilei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-gao-leilei-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-gao-leilei"
+          },
+          {
+            "name": "Christian Hildebrand",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/hildebrand-christian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-hildebrand-christian-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-hildebrand-christian"
+          },
+          {
+            "name": "Mandy Mantian Hu",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/hu-mandy-mantian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-hu-mandy-mantian-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-hu-mandy-mantian"
+          },
+          {
+            "name": "Michael King-man Hui",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/hui-michael-king-man/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-hui-michael-king-man-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-hui-michael-king-man"
+          },
+          {
+            "name": "Ganesh Iyer",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/iyer-ganesh/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-iyer-ganesh-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-iyer-ganesh"
+          },
+          {
+            "name": "Jamie Jianmin Jia",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/jia-jamie-jian-min/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-jia-jamie-jian-min-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-jia-jamie-jian-min"
+          },
+          {
+            "name": "Sungjin Jung",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/jung-sungjin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-jung-sungjin-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-jung-sungjin"
+          },
+          {
+            "name": "Tony Te Ke",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/ke-tony/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-ke-tony-profile-20261203",
+            "facultyId": "cuhk-bus-dot-ke-tony"
+          },
+          {
+            "name": "Jin Kim",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/kim-jin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-kim-jin-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-kim-jin"
+          },
+          {
+            "name": "Michelle Yoosun Kim",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/kim-michelle-yoosun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-kim-michelle-yoosun-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-kim-michelle-yoosun"
+          },
+          {
+            "name": "Jessica Yuk-yee Kwong",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/kwong-jessica-yuk-yee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-kwong-jessica-yuk-yee-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-kwong-jessica-yuk-yee"
+          },
+          {
+            "name": "Randy Wai-sze Lai",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lai-randy/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-lai-randy-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-lai-randy"
+          },
+          {
+            "name": "Seung Yoon Lee",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-seung-yoon/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-lee-seung-yoon-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-lee-seung-yoon"
+          },
+          {
+            "name": "Rosette Hang-yee Leung",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/leung-rosette/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-leung-rosette-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-leung-rosette"
+          },
+          {
+            "name": "Chenxi Liao",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/liao-chenxi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-liao-chenxi-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-liao-chenxi"
+          },
+          {
+            "name": "Zikun Liu",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-zikun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-liu-zikun-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-liu-zikun"
+          },
+          {
+            "name": "Larry Ka-yeung Poon",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/poon-larry-k-y/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-poon-larry-k-y-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-poon-larry-k-y"
+          },
+          {
+            "name": "Stephen Kwok-ho Poon",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/poon-stephen-kwok-ho/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-poon-stephen-kwok-ho-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-poon-stephen-kwok-ho"
+          },
+          {
+            "name": "Hao Shen",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-hao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-shen-hao-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-shen-hao"
+          },
+          {
+            "name": "Luxi Shen",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-luxi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-shen-luxi-profile-20261203",
+            "facultyId": "cuhk-bus-dot-shen-luxi"
+          },
+          {
+            "name": "Yu Song",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/song-yu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-song-yu-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-song-yu"
+          },
+          {
+            "name": "Adrian Kin Tam",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/tam-adrian-k/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-tam-adrian-k-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-tam-adrian-k"
+          },
+          {
+            "name": "Jacky Wing-kin Tang",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/tang-jacky-wing-kin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-tang-jacky-wing-kin-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-tang-jacky-wing-kin"
+          },
+          {
+            "name": "Edward Cho-che Tse",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/tse-edward/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-tse-edward-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-tse-edward"
+          },
+          {
+            "name": "Jimbo Jingbo Wang",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wang-jingbo-jimbo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-wang-jingbo-jimbo-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-wang-jingbo-jimbo"
+          },
+          {
+            "name": "Jasmine Yang",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-jasmine/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-yang-jasmine-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-yang-jasmine"
+          },
+          {
+            "name": "Sha Yang",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-sha/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-yang-sha-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-yang-sha"
+          },
+          {
+            "name": "Jesse Yunfei Yao",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yao-jesse/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-yao-jesse-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-yao-jesse"
+          },
+          {
+            "name": "Catherine Wing-man Yeung",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yeung-catherine-wing-man/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-yeung-catherine-wing-man-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-yeung-catherine-wing-man"
+          },
+          {
+            "name": "Meng Zhang",
+            "directoryPosition": "Faculty, Department of Marketing",
+            "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-meng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-bus-mkt-zhang-meng-profile-20261203",
+            "facultyId": "cuhk-bus-mkt-zhang-meng"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "商学院 · 市场学系（Department of Marketing）· Staff",
+      "url": "https://www.bschool.cuhk.edu.hk/staff/?departments=marketing",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "scopeNote": "35 位中 35 位逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-bus-mkt-cai-gaoyang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Gaoyang Cai",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/cai-gaoyang/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/cai-gaoyang/",
+      "summary": "官网研究/简介：Industrial Organisation Data and Privacy Regulations Information Design Mechanism Design",
+      "researchKeywords": [
+        "Department of Marketing"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-cai-gaoyang-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-cai-gaoyang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-cai-gaoyang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-cao-xinyu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Xinyu Cao",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/cao-xinyu/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/cao-xinyu/",
+      "summary": "官网研究/简介：Digital Marketing Social Media Platform Management Market Research Methodology",
+      "researchKeywords": [
+        "Department of Marketing"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-cao-xinyu-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-cao-xinyu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-cao-xinyu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-chan-andrew-chi-fai",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Andrew Chi-fai Chan",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-andrew-chi-fai/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/chan-andrew-chi-fai/",
+      "summary": "官网研究/简介：Strategic Marketing Business Negotiation Consumerism China Marketing Innovation Entrepreneurship",
+      "researchKeywords": [
+        "Department of Marketing"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-chan-andrew-chi-fai-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-chan-andrew-chi-fai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-chan-andrew-chi-fai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-cisternas-vera-francisco",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Francisco Cisternas Vera",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/cisternas-vera-francisco/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/cisternas-vera-francisco/",
+      "summary": "官网研究/简介：Marketing Analytics Mobile and Online Marketing Multi-channel Management Demand Optimisation",
+      "researchKeywords": [
+        "Department of Marketing"
+      ],
+      "topics": [
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-cisternas-vera-francisco-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-cisternas-vera-francisco-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-cisternas-vera-francisco-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-dai-xianchi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Xianchi Dai",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/dai-xianchi/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/dai-xianchi/",
+      "summary": "官网研究/简介：are in judgement and decision making, intertemporal choices, social interactions, and behavioral issues related to AI and New Technology, etc. His research has been published in business and psychology journals including Journal of Marketin",
+      "researchKeywords": [
+        "are in judgement and decision making",
+        "intertemporal choices",
+        "social interactions",
+        "and behavioral issues related to AI and New Technology",
+        "Journal of Consumer Research"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-dai-xianchi-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-dai-xianchi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-dai-xianchi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-gao-leilei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Leilei Gao",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/gao-leilei/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/gao-leilei/",
+      "summary": "官网研究/简介：Consumer Behaviour and Behavioural Decision Theory Contextual Influences on Preference Formation and Choice Social Signals and Consumer Inference Digital Consumer Behaviour",
+      "researchKeywords": [
+        "Department of Marketing"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-gao-leilei-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-gao-leilei-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-gao-leilei-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-hildebrand-christian",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Christian Hildebrand",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/hildebrand-christian/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/hildebrand-christian/",
+      "summary": "官网研究/简介：Consumer-AI Interaction Conversational AI and Speech Analytics Autonomous and Agentic AI Human-robot Interaction Behavioral Analytics Tools and Open Science Consumer Finance and Robo-advisory",
+      "researchKeywords": [
+        "Department of Marketing"
+      ],
+      "topics": [
+        "人工智能",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-hildebrand-christian-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-hildebrand-christian-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-hildebrand-christian-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-hu-mandy-mantian",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Mandy Mantian Hu",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/hu-mandy-mantian/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/hu-mandy-mantian/",
+      "summary": "官网研究/简介：Empirical Modelling Word of Mouth Consumer Search and Learning Social Network TMT, Auto and FinTech industries",
+      "researchKeywords": [
+        "Auto and FinTech industries"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-hu-mandy-mantian-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-hu-mandy-mantian-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-hu-mandy-mantian-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-hui-michael-king-man",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Michael King-man Hui",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/hui-michael-king-man/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/hui-michael-king-man/",
+      "summary": "官网研究/简介：Prof. Michael K. Hui obtained his BBA (First Class Honors) from The Chinese University of Hong Kong (CUHK) in 1980, his CAAE from IAE Aix-en-Provence in 1983, and his PhD from London Business School in 1988. Prior to joining the University ",
+      "researchKeywords": [
+        "his CAAE from IAE Aix-en-Provence in 1983",
+        "and his PhD from Lond"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-hui-michael-king-man-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-hui-michael-king-man-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-hui-michael-king-man-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-iyer-ganesh",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Ganesh Iyer",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/iyer-ganesh/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/iyer-ganesh/",
+      "summary": "官网研究/简介：Competitive Marketing Strategy Internet Strategy and E-commerce Algorithms and Marketing Strategy Information Design Distribution Channels Advertising and Communication Marketing and Development",
+      "researchKeywords": [
+        "Department of Marketing"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-iyer-ganesh-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-iyer-ganesh-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-iyer-ganesh-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-jia-jamie-jian-min",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Jamie Jianmin Jia",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/jia-jamie-jian-min/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/jia-jamie-jian-min/",
+      "summary": "官网研究/简介：Big Data Marketing Social Networks Decision Making Perceptions of Risk",
+      "researchKeywords": [
+        "Big Data Marketing Social Networks Decision Making Perceptions of Risk"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-jia-jamie-jian-min-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-jia-jamie-jian-min-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-jia-jamie-jian-min-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-jung-sungjin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Sungjin Jung",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/jung-sungjin/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/jung-sungjin/",
+      "summary": "官网研究/简介：Luxury and Status Consumption Signaling and Impression Management Branding",
+      "researchKeywords": [
+        "Department of Marketing"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-jung-sungjin-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-jung-sungjin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-jung-sungjin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-kim-jin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Jin Kim",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/kim-jin/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/kim-jin/",
+      "summary": "官网研究/简介：Consumer Behaviour Artificial Intelligence Judgment and Decision Making Research Methods",
+      "researchKeywords": [
+        "Department of Marketing"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-kim-jin-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-kim-jin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-kim-jin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-kim-michelle-yoosun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Michelle Yoosun Kim",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/kim-michelle-yoosun/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/kim-michelle-yoosun/",
+      "summary": "官网研究/简介：Judgment and Decision Making Consumer Well-being",
+      "researchKeywords": [
+        "Judgment and Decision Making Consumer Well-being"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-kim-michelle-yoosun-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-kim-michelle-yoosun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-kim-michelle-yoosun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-kwong-jessica-yuk-yee",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Jessica Yuk-yee Kwong",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/kwong-jessica-yuk-yee/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/kwong-jessica-yuk-yee/",
+      "summary": "官网研究/简介：include human judgments and decision-making processes in consumer and organisational contexts. In particular, she is interested in the cognitive mechanisms in the processing of numerical information as well as affective influences on motiva",
+      "researchKeywords": [
+        "judgments",
+        "management"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-kwong-jessica-yuk-yee-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-kwong-jessica-yuk-yee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-kwong-jessica-yuk-yee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-lai-randy",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Randy Wai-sze Lai",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lai-randy/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/lai-randy/",
+      "summary": "官网研究/简介：With a vision to innovate for growth and build a better McDonald’s, Randy leads McDonald’s Hong Kong as Chief Executive Officer, steering a network of over 260 restaurants and leading a dedicated team of over 18,000 employees that serves ov",
+      "researchKeywords": [
+        "With a vision to innovate for growth and build a better McDonald’s",
+        "Randy leads McDonald’s Hong Kong as Chief Executive Officer",
+        "steering a network of over 260 restaurants and lead"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-lai-randy-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-lai-randy-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-lai-randy-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-lee-seung-yoon",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Seung Yoon Lee",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-seung-yoon/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/lee-seung-yoon/",
+      "summary": "官网研究/简介：include virtual environment design, multimodal interaction, and digital marketing. Methodologically, she uses structural modeling, machine learning, and field experimentation. Prior to joining CUHK, Professor Lee received a PhD in Quantitat",
+      "researchKeywords": [
+        "include virtual environment design",
+        "multimodal interaction",
+        "and digital marketing. Methodologically",
+        "she uses structural modeling",
+        "machine learning"
+      ],
+      "topics": [
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-lee-seung-yoon-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-lee-seung-yoon-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-lee-seung-yoon-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-leung-rosette",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Rosette Hang-yee Leung",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/leung-rosette/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/leung-rosette/",
+      "summary": "官网研究/简介：span a wide variety of areas from social media marketing to internet-based relationship. She received her doctorate degree from the University of Bristol and a master’s degree from the London School of Economics and Political Science in the",
+      "researchKeywords": [
+        "Dr Leung has gained over ten years of"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-leung-rosette-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-leung-rosette-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-leung-rosette-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-liao-chenxi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Chenxi Liao",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/liao-chenxi/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/liao-chenxi/",
+      "summary": "官网研究/简介：Pricing Retailing Competitive Strategy Consumer Uncertainty Channel Coordination Service Management Digital Marketing",
+      "researchKeywords": [
+        "Department of Marketing"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-liao-chenxi-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-liao-chenxi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-liao-chenxi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-liu-zikun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Zikun Liu",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-zikun/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/liu-zikun/",
+      "summary": "官网研究/简介：Innovation Policy Industrial Organisation AI for Business",
+      "researchKeywords": [
+        "Innovation Policy Industrial Organisation AI for Business"
+      ],
+      "topics": [
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-liu-zikun-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-liu-zikun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-liu-zikun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-poon-larry-k-y",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Larry Ka-yeung Poon",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/poon-larry-k-y/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/poon-larry-k-y/",
+      "summary": "官网研究/简介：Prof. Larry Poon is the director and management consultant of a wide range of companies in the Asia-Pacific region. He is also the honorary institute fellow of the Asia-Pacific Institute of Business (APIB) and Adjunct Professor of Departmen",
+      "researchKeywords": [
+        "Department of Marketing"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-poon-larry-k-y-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-poon-larry-k-y-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-poon-larry-k-y-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-poon-stephen-kwok-ho",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Stephen Kwok-ho Poon",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/poon-stephen-kwok-ho/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/poon-stephen-kwok-ho/",
+      "summary": "官网研究/简介：Value Creation in Brand Communities Contemporary Marketing Issues in China --> No. 18 Financial Times Executive MBA Ranking 2026 Portals Admissions Portals Undergraduate Students Portal MBA Students Intranet MBA Career Portal MyCUHK Portal ",
+      "researchKeywords": [
+        "Department of Marketing"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-poon-stephen-kwok-ho-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-poon-stephen-kwok-ho-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-poon-stephen-kwok-ho-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-shen-hao",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Hao Shen",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-hao/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/shen-hao/",
+      "summary": "官网研究/简介：include: the effect of mood, the effect of procedural knowledge, culture, and sensory marketing. Professor Shen’s research has been published in journals such as Journal of Consumer Research , Journal of Marketing Research , Journal of Cons",
+      "researchKeywords": [
+        "include: the effect of mood",
+        "the effect of procedural knowledge",
+        "culture",
+        "Journal of Marketing Research",
+        "Journal of Consumer Psychology"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-shen-hao-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-shen-hao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-shen-hao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-song-yu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Yu Song",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/song-yu/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/song-yu/",
+      "summary": "官网研究/简介：Platform Economy Social Media Information Economics Public Policy",
+      "researchKeywords": [
+        "Platform Economy Social Media Information Economics Public Policy"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-song-yu-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-song-yu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-song-yu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-tam-adrian-k",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Adrian Kin Tam",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/tam-adrian-k/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/tam-adrian-k/",
+      "summary": "官网研究/简介：Mr. Adrian Tam is the General Manager, Sales and Marketing of Octopus Holdings Limited (OHL). He joined OHL in 2007 engaging in China business development, and is currently overseeing all merchants acquiring and acceptance for Octopus payme",
+      "researchKeywords": [
+        "Mr. Adrian Tam is the General Manager",
+        "and is currently oversee"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-tam-adrian-k-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-tam-adrian-k-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-tam-adrian-k-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-tang-jacky-wing-kin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Jacky Wing-kin Tang",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/tang-jacky-wing-kin/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/tang-jacky-wing-kin/",
+      "summary": "官网研究/简介：include innovation, sustainability, consumer motivation and self-regulation. Prior to joining academia, Dr Tang was an experienced business executive and serial entrepreneur; he integrates his",
+      "researchKeywords": [
+        "include innovation",
+        "sustainability",
+        "consumer motivation and self-regulation. Prior to joining academia",
+        "Dr Tang was an experienced business executive and serial entrepreneur",
+        "he integrates his"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-tang-jacky-wing-kin-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-tang-jacky-wing-kin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-tang-jacky-wing-kin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-tse-edward",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Edward Cho-che Tse",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/tse-edward/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/tse-edward/",
+      "summary": "官网研究/简介：Dr. Edward Tse is Founder and CEO of Gao Feng Advisory Company, a global strategy and management consulting firm with roots in China. He formerly led the China business of the Boston Consulting Group and Booz Allen Hamilton/Booz & Company f",
+      "researchKeywords": [
+        "Dr. Edward Tse is Founder and CEO of Gao Feng Advisory Company"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-tse-edward-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-tse-edward-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-tse-edward-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-wang-jingbo-jimbo",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Jimbo Jingbo Wang",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/wang-jingbo-jimbo/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/wang-jingbo-jimbo/",
+      "summary": "官网研究/简介：include marketing analytics, quantitative marketing, machine learning, and social network analysis.",
+      "researchKeywords": [
+        "include marketing analytics",
+        "quantitative marketing",
+        "machine learning",
+        "and social network analysis"
+      ],
+      "topics": [
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-wang-jingbo-jimbo-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-wang-jingbo-jimbo-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-wang-jingbo-jimbo-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-yang-jasmine",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Jasmine Yang",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-jasmine/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-jasmine/",
+      "summary": "官网研究/简介：Creative Design Digital Markets Statistical Machine Learning High-dimensional/Unstructured Data Generative AI",
+      "researchKeywords": [
+        "Department of Marketing"
+      ],
+      "topics": [
+        "人工智能",
+        "经济与管理",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-yang-jasmine-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-yang-jasmine-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-yang-jasmine-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-yang-sha",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Sha Yang",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-sha/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/yang-sha/",
+      "summary": "官网研究/简介：include causal inference and topics within the media and entertainment industries. Her scholarly contributions have been widely published in top-tier journals. Professor Yang served as an Associate Editor for Journal of Marketing, Marketing",
+      "researchKeywords": [
+        "Marketing Science",
+        "Marshall Research Excellence Award",
+        "PhD Mentoring Award"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-yang-sha-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-yang-sha-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-yang-sha-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-yao-jesse",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Jesse Yunfei Yao",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yao-jesse/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/yao-jesse/",
+      "summary": "官网研究/简介：include competitive strategy, privacy, search, and information economics. His research work has been published in Management Science and Marketing Science . His paper has been a finalist for the Frank M. Bass Dissertation Paper Award. He se",
+      "researchKeywords": [
+        "include competitive strategy",
+        "privacy",
+        "search"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-yao-jesse-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-yao-jesse-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-yao-jesse-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-yeung-catherine-wing-man",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Catherine Wing-man Yeung",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/yeung-catherine-wing-man/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/yeung-catherine-wing-man/",
+      "summary": "官网研究/简介：Consumer Information Professing Behavioural Science Consumer Well-being Nudge",
+      "researchKeywords": [
+        "Department of Marketing"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-yeung-catherine-wing-man-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-yeung-catherine-wing-man-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-yeung-catherine-wing-man-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-bus-mkt-zhang-meng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "name": "Meng Zhang",
+      "department": "商学院 · 市场学系（Department of Marketing）",
+      "directoryRole": "Faculty, Department of Marketing",
+      "profileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-meng/",
+      "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/zhang-meng/",
+      "summary": "官网研究/简介：Subjective Experience Consumer Information Processing",
+      "researchKeywords": [
+        "Subjective Experience Consumer Information Processing"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhk-bus-mkt-zhang-meng-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-zhang-meng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-bus-mkt-zhang-meng-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "cuhk-bus-dot-ke-tony",
+      "sourceIds": [
+        "cuhk-bus-mkt-ke-tony-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-ke-tony-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "researchKeywords": [
+        "Quantitative Marketing Industrial Organisation Microeconomic Theory"
+      ],
+      "topics": [
+        "经济与管理"
+      ]
+    },
+    {
+      "id": "cuhk-bus-dot-shen-luxi",
+      "sourceIds": [
+        "cuhk-bus-mkt-shen-luxi-profile-20261203",
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-bus-mkt-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-bus-mkt-shen-luxi-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "cuhk-2"
+      ],
+      "researchKeywords": [
+        "Judgment and Decision Making Uncertainty",
+        "Risk",
+        "and Luck Incentive Design Pricing Strategy"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ]
+    }
+  ]
+}
