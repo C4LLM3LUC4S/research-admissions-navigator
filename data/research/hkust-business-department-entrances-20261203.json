@@ -1,0 +1,507 @@
+{
+  "collegeUnitId": "hkust-3",
+  "sources": [
+    {
+      "id": "hkust-business-acct-home-20261203",
+      "url": "https://acct.hkust.edu.hk/",
+      "originalUrl": "https://acct.hkust.edu.hk/",
+      "retrievedUrl": "https://acct.hkust.edu.hk/",
+      "title": "港科大会计学系官网",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "aa43a5bcb4627bef55b7abae7818182694dc2ee17693b0f706aed00526bd33fe",
+      "scope": "学系官网单页及该页所列链接。",
+      "claims": [
+        "会计学系官网提供人员名录和项目入口。"
+      ],
+      "knownIssues": [
+        "以所核查的页面范围为限。导师名录、指导资格、入学轮次和学额需单独核查。"
+      ],
+      "discoveredLinks": [
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory",
+        "https://acct.hkust.edu.hk/programs-and-courses"
+      ]
+    },
+    {
+      "id": "hkust-business-acct-study-20261203",
+      "url": "https://acct.hkust.edu.hk/programs-and-courses",
+      "originalUrl": "https://acct.hkust.edu.hk/programs-and-courses",
+      "retrievedUrl": "https://acct.hkust.edu.hk/programs-and-courses",
+      "title": "港科大会计学系 · 课程与项目总览",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "b8a53c53a8aa74670e1fba2ae3f01f0d1473bac5a2793c11012dc73fde547829",
+      "scope": "学系官网单页及该页所列链接。",
+      "claims": [
+        "总览列本科、研究生及课程三类入口。研究型项目以研究生项目页为准。"
+      ],
+      "knownIssues": [
+        "以所核查的页面范围为限。导师名录、指导资格、入学轮次和学额需单独核查。"
+      ],
+      "discoveredLinks": [
+        "https://acct.hkust.edu.hk/programs-and-courses/pg-programs/pgoverview"
+      ]
+    },
+    {
+      "id": "hkust-business-econ-home-20261203",
+      "url": "https://econ.hkust.edu.hk/",
+      "originalUrl": "https://econ.hkust.edu.hk/",
+      "retrievedUrl": "https://econ.hkust.edu.hk/",
+      "title": "港科大经济学系官网",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "7d60ec41d7b286a9ae1f73505c450d84effa774ba59eacb90ed1941b70d1fd1c",
+      "scope": "学系官网单页及该页所列链接。",
+      "claims": [
+        "经济学系官网提供人员名录和项目入口。"
+      ],
+      "knownIssues": [
+        "以所核查的页面范围为限。导师名录、指导资格、入学轮次和学额需单独核查。"
+      ],
+      "discoveredLinks": [
+        "https://econ.hkust.edu.hk/faculty-and-staff/directory",
+        "https://econ.hkust.edu.hk/programs-n-courses/mphd/mphd-introduction"
+      ]
+    },
+    {
+      "id": "hkust-business-econ-study-20261203",
+      "url": "https://econ.hkust.edu.hk/programs-n-courses/mphd/mphd-introduction",
+      "originalUrl": "https://econ.hkust.edu.hk/programs-n-courses/mphd/mphd-introduction",
+      "retrievedUrl": "https://econ.hkust.edu.hk/programs-n-courses/mphd/mphd-introduction",
+      "title": "港科大经济学系 · 经济学 MPhil 与 PhD",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "71454be8918c91272e265f3e2c4a3b379ce6d481b1234cebf7cab83df41a93d3",
+      "scope": "学系官网单页及该页所列链接。",
+      "claims": [
+        "可查看经济学 MPhil 与 PhD 介绍及项目资源。"
+      ],
+      "knownIssues": [
+        "以所核查的页面范围为限。导师名录、指导资格、入学轮次和学额需单独核查。"
+      ],
+      "discoveredLinks": []
+    },
+    {
+      "id": "hkust-business-fina-home-20261203",
+      "url": "https://fina.hkust.edu.hk/",
+      "originalUrl": "https://fina.hkust.edu.hk/",
+      "retrievedUrl": "https://fina.hkust.edu.hk/",
+      "title": "港科大金融学系官网",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "6bbf969dead486518534cdc71eaeab30528e9306fa377b03543361f003cd19aa",
+      "scope": "学系官网单页及该页所列链接。",
+      "claims": [
+        "金融学系官网提供人员名录和项目入口。"
+      ],
+      "knownIssues": [
+        "以所核查的页面范围为限。导师名录、指导资格、入学轮次和学额需单独核查。"
+      ],
+      "discoveredLinks": [
+        "https://fina.hkust.edu.hk/faculty/directory",
+        "https://fina.hkust.edu.hk/programs/phd/phd-overview"
+      ]
+    },
+    {
+      "id": "hkust-business-fina-study-20261203",
+      "url": "https://fina.hkust.edu.hk/programs/phd/phd-overview",
+      "originalUrl": "https://fina.hkust.edu.hk/programs/phd/phd-overview",
+      "retrievedUrl": "https://fina.hkust.edu.hk/programs/phd/phd-overview",
+      "title": "港科大金融学系 · 金融学博士",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "dd7fcdee2d4f814f6fc64ed290acd04aaae7a130fef7ac9138f95fd8295f0bbb",
+      "scope": "学系官网单页及该页所列链接。",
+      "claims": [
+        "博士介绍另设录取与资助入口。"
+      ],
+      "knownIssues": [
+        "以所核查的页面范围为限。导师名录、指导资格、入学轮次和学额需单独核查。"
+      ],
+      "discoveredLinks": [
+        "https://fina.hkust.edu.hk/programs/phd/admission",
+        "https://fina.hkust.edu.hk/programs/phd/financial-aid"
+      ]
+    },
+    {
+      "id": "hkust-business-isom-home-20261203",
+      "url": "https://isom.hkust.edu.hk/",
+      "originalUrl": "https://isom.hkust.edu.hk/",
+      "retrievedUrl": "https://isom.hkust.edu.hk/",
+      "title": "港科大资讯系统、商业统计与营运学系官网",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "d91f81f4db4aad2e58c3c4df07f3ad6be685c3925341a1f4fcd2d45e17b22847",
+      "scope": "学系官网单页及该页所列链接。",
+      "claims": [
+        "资讯系统、商业统计与营运学系官网提供人员名录和项目入口。"
+      ],
+      "knownIssues": [
+        "以所核查的页面范围为限。导师名录、指导资格、入学轮次和学额需单独核查。"
+      ],
+      "discoveredLinks": [
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory",
+        "https://isom.hkust.edu.hk/programs-n-courses"
+      ]
+    },
+    {
+      "id": "hkust-business-isom-study-20261203",
+      "url": "https://isom.hkust.edu.hk/programs-n-courses",
+      "originalUrl": "https://isom.hkust.edu.hk/programs-n-courses",
+      "retrievedUrl": "https://isom.hkust.edu.hk/programs-n-courses",
+      "title": "港科大资讯系统、商业统计与营运学系 · 学系项目总览",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "c5a4abe9c40852745229b7f7cb7d3f64f88f95793ade31e834e28ce68a0812c8",
+      "scope": "学系官网单页及该页所列链接。",
+      "claims": [
+        "总览分列资讯系统，以及营运管理与商业统计两条 MPhil／PhD 路径。"
+      ],
+      "knownIssues": [
+        "以所核查的页面范围为限。导师名录、指导资格、入学轮次和学额需单独核查。"
+      ],
+      "discoveredLinks": [
+        "https://isom.hkust.edu.hk/programs-n-courses/pg-programs/phd-in-is/introduction",
+        "https://isom.hkust.edu.hk/programs-n-courses/pg-programs/phd-in-om/om-introduction"
+      ]
+    },
+    {
+      "id": "hkust-business-mgmt-home-20261203",
+      "url": "https://mgmt.hkust.edu.hk/",
+      "originalUrl": "https://mgmt.hkust.edu.hk/",
+      "retrievedUrl": "https://mgmt.hkust.edu.hk/",
+      "title": "港科大管理学系官网",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "078a91b618b14c34f8a59d77916b802d87dd64833d131af55463961aeec73232",
+      "scope": "学系官网单页及该页所列链接。",
+      "claims": [
+        "管理学系官网提供人员名录和项目入口。"
+      ],
+      "knownIssues": [
+        "以所核查的页面范围为限。导师名录、指导资格、入学轮次和学额需单独核查。"
+      ],
+      "discoveredLinks": [
+        "https://mgmt.hkust.edu.hk/people",
+        "https://mgmt.hkust.edu.hk/programs-n-courses/pg-programs/pgintroduction"
+      ]
+    },
+    {
+      "id": "hkust-business-mgmt-study-20261203",
+      "url": "https://mgmt.hkust.edu.hk/programs-n-courses/pg-programs/pgintroduction",
+      "originalUrl": "https://mgmt.hkust.edu.hk/programs-n-courses/pg-programs/pgintroduction",
+      "retrievedUrl": "https://mgmt.hkust.edu.hk/programs-n-courses/pg-programs/pgintroduction",
+      "title": "港科大管理学系 · 管理学博士",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "eadd756639cf9f2a3f5b6c51cf6f09d8071fbcec688b16d5357bb6354e61c08e",
+      "scope": "学系官网单页及该页所列链接。",
+      "claims": [
+        "博士介绍列人力资源管理、组织行为、组织理论和战略管理方向。"
+      ],
+      "knownIssues": [
+        "以所核查的页面范围为限。导师名录、指导资格、入学轮次和学额需单独核查。"
+      ],
+      "discoveredLinks": []
+    },
+    {
+      "id": "hkust-business-mark-home-20261203",
+      "url": "https://mark.hkust.edu.hk/",
+      "originalUrl": "https://mark.hkust.edu.hk/",
+      "retrievedUrl": "https://mark.hkust.edu.hk/",
+      "title": "港科大市场学系官网",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "2a6083b8d431e634d485215253f2c637219255b91c76522c955e39db359940a7",
+      "scope": "学系官网单页及该页所列链接。",
+      "claims": [
+        "市场学系官网提供人员名录和项目入口。"
+      ],
+      "knownIssues": [
+        "以所核查的页面范围为限。导师名录、指导资格、入学轮次和学额需单独核查。"
+      ],
+      "discoveredLinks": [
+        "https://mark.hkust.edu.hk/faculty-and-staff/directory",
+        "https://mark.hkust.edu.hk/programs-n-courses/pg-programs/pgintroduction"
+      ]
+    },
+    {
+      "id": "hkust-business-mark-study-20261203",
+      "url": "https://mark.hkust.edu.hk/programs-n-courses/pg-programs/pgintroduction",
+      "originalUrl": "https://mark.hkust.edu.hk/programs-n-courses/pg-programs/pgintroduction",
+      "retrievedUrl": "https://mark.hkust.edu.hk/programs-n-courses/pg-programs/pgintroduction",
+      "title": "港科大市场学系 · 市场学博士",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "5e3365b5941cf548249ce635f9d509e8a8f0614beb85af4930fb0565aa96934e",
+      "scope": "学系官网单页及该页所列链接。",
+      "claims": [
+        "学系博士介绍列项目培训与研究范围。"
+      ],
+      "knownIssues": [
+        "以所核查的页面范围为限。导师名录、指导资格、入学轮次和学额需单独核查。"
+      ],
+      "discoveredLinks": []
+    }
+  ],
+  "followups": [
+    {
+      "url": "https://acct.hkust.edu.hk/",
+      "retrievedUrl": "https://acct.hkust.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "aa43a5bcb4627bef55b7abae7818182694dc2ee17693b0f706aed00526bd33fe",
+      "sourceIds": [
+        "hkust-business-acct-home-20261203"
+      ],
+      "summary": "会计学系官网提供人员名录和项目入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "人员名录",
+          "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "课程与项目总览",
+          "url": "https://acct.hkust.edu.hk/programs-and-courses",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "hkust-business-acct-study-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "总览列本科、研究生及课程三类入口。研究型项目以研究生项目页为准。"
+        }
+      ]
+    },
+    {
+      "url": "https://econ.hkust.edu.hk/",
+      "retrievedUrl": "https://econ.hkust.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "7d60ec41d7b286a9ae1f73505c450d84effa774ba59eacb90ed1941b70d1fd1c",
+      "sourceIds": [
+        "hkust-business-econ-home-20261203"
+      ],
+      "summary": "经济学系官网提供人员名录和项目入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "人员名录",
+          "url": "https://econ.hkust.edu.hk/faculty-and-staff/directory",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "经济学 MPhil 与 PhD",
+          "url": "https://econ.hkust.edu.hk/programs-n-courses/mphd/mphd-introduction",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "hkust-business-econ-study-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "可查看经济学 MPhil 与 PhD 介绍及项目资源。"
+        }
+      ]
+    },
+    {
+      "url": "https://fina.hkust.edu.hk/",
+      "retrievedUrl": "https://fina.hkust.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "6bbf969dead486518534cdc71eaeab30528e9306fa377b03543361f003cd19aa",
+      "sourceIds": [
+        "hkust-business-fina-home-20261203"
+      ],
+      "summary": "金融学系官网提供人员名录和项目入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "人员名录",
+          "url": "https://fina.hkust.edu.hk/faculty/directory",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "金融学博士",
+          "url": "https://fina.hkust.edu.hk/programs/phd/phd-overview",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "hkust-business-fina-study-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "博士介绍另设录取与资助入口。"
+        }
+      ]
+    },
+    {
+      "url": "https://isom.hkust.edu.hk/",
+      "retrievedUrl": "https://isom.hkust.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "d91f81f4db4aad2e58c3c4df07f3ad6be685c3925341a1f4fcd2d45e17b22847",
+      "sourceIds": [
+        "hkust-business-isom-home-20261203"
+      ],
+      "summary": "资讯系统、商业统计与营运学系官网提供人员名录和项目入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "人员名录",
+          "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "学系项目总览",
+          "url": "https://isom.hkust.edu.hk/programs-n-courses",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "hkust-business-isom-study-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "总览分列资讯系统，以及营运管理与商业统计两条 MPhil／PhD 路径。"
+        }
+      ]
+    },
+    {
+      "url": "https://mgmt.hkust.edu.hk/",
+      "retrievedUrl": "https://mgmt.hkust.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "078a91b618b14c34f8a59d77916b802d87dd64833d131af55463961aeec73232",
+      "sourceIds": [
+        "hkust-business-mgmt-home-20261203"
+      ],
+      "summary": "管理学系官网提供人员名录和项目入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "人员名录",
+          "url": "https://mgmt.hkust.edu.hk/people",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "管理学博士",
+          "url": "https://mgmt.hkust.edu.hk/programs-n-courses/pg-programs/pgintroduction",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "hkust-business-mgmt-study-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "博士介绍列人力资源管理、组织行为、组织理论和战略管理方向。"
+        }
+      ]
+    },
+    {
+      "url": "https://mark.hkust.edu.hk/",
+      "retrievedUrl": "https://mark.hkust.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "2a6083b8d431e634d485215253f2c637219255b91c76522c955e39db359940a7",
+      "sourceIds": [
+        "hkust-business-mark-home-20261203"
+      ],
+      "summary": "市场学系官网提供人员名录和项目入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "人员名录",
+          "url": "https://mark.hkust.edu.hk/faculty-and-staff/directory",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "市场学博士",
+          "url": "https://mark.hkust.edu.hk/programs-n-courses/pg-programs/pgintroduction",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "hkust-business-mark-study-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "学系博士介绍列项目培训与研究范围。"
+        }
+      ]
+    }
+  ]
+}

@@ -4543,6 +4543,22 @@ def build_catalog():
                               supervisionEligibility="unknown") for entry in entrance["navigation"]],
             ))
 
+    business = load("hkust-business-department-entrances-20261203.json")
+    hkust = next(row for row in catalog["academicCoverage"] if row["universityId"] == "hkust")
+    college = next(unit for unit in hkust["units"] if unit["id"] == business["collegeUnitId"])
+    assert {child["url"] for child in college["children"]} == {row["url"] for row in business["followups"]}
+    catalog["sources"].extend(business["sources"])
+    followups = catalog["academicEntryFollowups"]
+    previous_rows = {row["url"]: index for index, row in enumerate(followups)}
+    for followup in business["followups"]:
+        old_index = previous_rows.get(followup["url"])
+        if old_index is None:
+            followups.append(followup)
+        else:
+            previous = followups[old_index]
+            assert previous["bodyStatus"] == "read_failed"
+            followups[old_index] = dict(followup, priorReadAttempt=previous)
+
     return catalog
 
 
@@ -4801,6 +4817,11 @@ def validate(catalog):
             assert "bodySha256" not in followup, "Failed handshake has no response body receipt"
             continue
         assert followup["bodyStatus"] == "body_read"
+        if prior := followup.get("priorReadAttempt"):
+            assert prior["url"] == followup["url"] and prior["checkedAt"] < followup["checkedAt"]
+            assert prior["bodyStatus"] == "read_failed" and not prior["sourceIds"]
+            assert prior["failureKind"] in {"certificate_verification_failed", "http_403"}
+            assert "bodySha256" not in prior and "readReceiptSha256" not in prior
         validate_read_receipt(followup)
         receipt_key = "readReceiptSha256" if "readReceiptSha256" in followup else "bodySha256"
         refs(followup["sourceIds"])

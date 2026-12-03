@@ -345,6 +345,12 @@
                 }
               }
               if (followup.sourceIds.length) review.append(evidence(followup.sourceIds));
+              if (followup.priorReadAttempt) {
+                const prior = followup.priorReadAttempt, history = node('details', null, 'source-details unit-entry-history');
+                append(history, node('summary', '此前的入口核查'),
+                  node('p', prior.checkedAt + ' · ' + prior.summary, 'field-help'));
+                review.append(history);
+              }
               item.append(review);
             }
             (child.providedEntries||[]).forEach(entry=>{

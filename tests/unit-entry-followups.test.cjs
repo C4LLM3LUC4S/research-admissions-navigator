@@ -8,6 +8,10 @@ test('later unit reads retain all original structure, policies, people, and sour
  const mse=read('data/research/hku-mse-staff-directory-20261118.json');
  const staff=expectedFollowups.find(row=>row.url===mse.rootUrl).nextEntries.find(row=>row.url===mse.directory.url);
  Object.assign(staff,{bodyStatus:'body_read',sourceIds:mse.directory.sourceIds,directoryId:mse.directory.id});
+ const business=read('data/research/hkust-business-department-entrances-20261203.json');
+ const history=expectedFollowups.findIndex(row=>row.url==='https://isom.hkust.edu.hk/');
+ const current=business.followups.find(row=>row.url===expectedFollowups[history].url);
+ expectedFollowups[history]={...current,priorReadAttempt:expectedFollowups[history]};
  assert.deepEqual(latest.academicEntryFollowups.slice(0,c.academicEntryFollowups.length),expectedFollowups);
  for(const k of ['academicCoverage','academicEntryProgress','faculty','directories','funding'])assert.deepEqual(c[k],old[k]);assertProgrammeListHistory(c.programs,old.programs);
  assert.deepEqual(c.sources.slice(0,old.sources.length),old.sources);assert.deepEqual(c.sources.slice(old.sources.length,old.sources.length+7),p.sources);assert.deepEqual(c.academicEntryFollowups,p.entries);
