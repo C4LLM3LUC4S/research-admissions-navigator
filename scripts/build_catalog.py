@@ -4472,6 +4472,11 @@ def build_catalog():
         dict(label="按研究方向准备材料",
              text="人文与社会科学方向需写作样本，艺术与研究方向需作品集。计算机图形学与人机交互方向的材料见学院原表。",
              action="打开学院申请页，按对应方向逐项核对。", url=scm_source["url"], sourceIds=scm_ids),
+    ], finances=[
+        {"id": "cityu-scm-phd-funding", "kind": "studentship", "label": "博士资助途径",
+         "text": "学院页面说明，全日制博士生通过香港博士研究生奖学金计划（HKPFS）或研究生助学金（studentships）获得资助；该页未列当期具体金额。",
+         "action": "打开创意媒体学院博士页及城大研究生院页面核对当期金额与资助条件。",
+         "sourceIds": scm_ids, "rates": []},
     ])
     catalog["programs"].append(scm)
 

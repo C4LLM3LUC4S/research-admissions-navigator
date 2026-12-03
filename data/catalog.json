@@ -28046,6 +28046,19 @@
             "cityu-scm-phd-20261203"
           ]
         }
+      ],
+      "finances": [
+        {
+          "id": "cityu-scm-phd-funding",
+          "kind": "studentship",
+          "label": "博士资助途径",
+          "text": "学院页面说明，全日制博士生通过香港博士研究生奖学金计划（HKPFS）或研究生助学金（studentships）获得资助；该页未列当期具体金额。",
+          "action": "打开创意媒体学院博士页及城大研究生院页面核对当期金额与资助条件。",
+          "sourceIds": [
+            "cityu-scm-phd-20261203"
+          ],
+          "rates": []
+        }
       ]
     },
     {
@@ -252803,46 +252816,6 @@
       }
     },
     {
-      "id": "hkust-sbm-acct-amy",
-      "universityId": "hkust",
-      "academicUnitIds": [
-        "hkust-3"
-      ],
-      "name": "Page not found",
-      "department": "商学院 · 会计学系（Department of Accounting）",
-      "directoryRole": "Faculty, Department of Accounting",
-      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
-      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
-      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
-      "researchKeywords": [
-        "Faculty",
-        "Department of Accounting"
-      ],
-      "topics": [
-        "经济与管理"
-      ],
-      "sourceIds": [
-        "hkust-sbm-acct-amy-profile-20261203",
-        "hkust-sbm-acct-dir-20261203"
-      ],
-      "directorySourceIds": [
-        "hkust-sbm-acct-dir-20261203"
-      ],
-      "keywordSourceIds": [
-        "hkust-sbm-acct-amy-profile-20261203"
-      ],
-      "extraLinks": [],
-      "applicationNotes": [],
-      "availability": {
-        "state": "unknown",
-        "cycle": null,
-        "text": "当前指导资格及当期名额待核。",
-        "sourceIds": [
-          "hkust-sbm-acct-amy-profile-20261203"
-        ]
-      }
-    },
-    {
       "id": "hkust-sbm-acct-bendayinusthk",
       "universityId": "hkust",
       "academicUnitIds": [
@@ -288830,48 +288803,6 @@
         "text": "当前指导资格及当期名额待核。",
         "sourceIds": [
           "cityu-scm-park-ji-yun-profile-20261204"
-        ]
-      },
-      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
-    },
-    {
-      "id": "cityu-scm-phd",
-      "universityId": "cityu",
-      "academicUnitIds": [
-        "cityu-8"
-      ],
-      "name": "Phd Students",
-      "department": "创意媒体学院（School of Creative Media）",
-      "directoryRole": "Faculty, School of Creative Media",
-      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/phd",
-      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/phd",
-      "summary": "官网研究方向/简介：(s) DEERY Callum John Fyffe Research Area(s) Games Regulation Gambling Game Accessibility DENG, Xinyue 鄧歆玥 Research Area(s) DU, Qian 杜潜 Research Area(s) Sinophone Cinema Film History Cine-Feminisms FONG, Andrew Hin Nam 方顯楠 Research Area(s)…",
-      "researchKeywords": [
-        "Xinyue 鄧歆玥 Research Area(s) DU"
-      ],
-      "topics": [
-        "设计与创意",
-        "人机交互",
-        "人文与社会科学"
-      ],
-      "sourceIds": [
-        "cityu-scm-phd-profile-20261204",
-        "cityu-scm-dir-20261204"
-      ],
-      "directorySourceIds": [
-        "cityu-scm-dir-20261204"
-      ],
-      "keywordSourceIds": [
-        "cityu-scm-phd-profile-20261204"
-      ],
-      "extraLinks": [],
-      "applicationNotes": [],
-      "availability": {
-        "state": "unknown",
-        "cycle": null,
-        "text": "当前指导资格及当期名额待核。",
-        "sourceIds": [
-          "cityu-scm-phd-profile-20261204"
         ]
       },
       "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
@@ -514823,7 +514754,6 @@
         "https://acct.hkust.edu.hk/faculty-and-staff/directory/acwilbur",
         "https://acct.hkust.edu.hk/faculty-and-staff/directory/aczh",
         "https://acct.hkust.edu.hk/faculty-and-staff/directory/aczheng",
-        "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
         "https://acct.hkust.edu.hk/faculty-and-staff/directory/bendayinusthk",
         "https://acct.hkust.edu.hk/faculty-and-staff/directory/taiyuanchen"
       ]
@@ -515108,24 +515038,6 @@
       "evidenceLevel": "official_profile_body_read",
       "readMethod": "anonymous_HTTP",
       "bodySha256": "cdafa4b897d3e25673d114e6a1d846b3c7cb507e25c195ed244bacbdf0addb05",
-      "scope": "学系官方个人页列出的职级及研究方向。",
-      "claims": [
-        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
-      ],
-      "knownIssues": [
-        "个人页未确认研究型硕博指导资格或当期招生名额。"
-      ]
-    },
-    {
-      "id": "hkust-sbm-acct-amy-profile-20261203",
-      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
-      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
-      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
-      "title": "港科大商学院会计学系 · Page not found 官方个人页",
-      "checkedAt": "2026-12-03",
-      "evidenceLevel": "official_profile_body_read",
-      "readMethod": "anonymous_HTTP",
-      "bodySha256": "9470346a063fb7a272cffee1ab921d1759a667ee1bc10cd98b2a23ba13b5f47e",
       "scope": "学系官方个人页列出的职级及研究方向。",
       "claims": [
         "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
@@ -531431,7 +531343,6 @@
         "https://www.scm.cityu.edu.hk/en/people/ng-royce-hong-sheng",
         "https://www.scm.cityu.edu.hk/en/people/ou-ying-nina",
         "https://www.scm.cityu.edu.hk/en/people/park-ji-yun",
-        "https://www.scm.cityu.edu.hk/en/people/phd",
         "https://www.scm.cityu.edu.hk/en/people/ray-lc",
         "https://www.scm.cityu.edu.hk/en/people/reinhuber-elke-evelin",
         "https://www.scm.cityu.edu.hk/en/people/s-louisa-wei",
@@ -532116,24 +532027,6 @@
       "scope": "官方个人页列出的职级及研究方向/简介。",
       "claims": [
         "Faculty, School of Creative Media；官网研究方向/简介：PARK, Ji Yun Background Dr Park Ji Yun is a multidisciplinary artist and researcher exploring the more-than-human ecosphere. With a focus on plant humanities, she experiments with moving image, illustration, and photogra"
-      ],
-      "knownIssues": [
-        "个人页未确认研究型硕博指导资格或当期招生名额。"
-      ]
-    },
-    {
-      "id": "cityu-scm-phd-profile-20261204",
-      "url": "https://www.scm.cityu.edu.hk/en/people/phd",
-      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/phd",
-      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/phd",
-      "title": "创意媒体学院 · Phd Students 官方个人页",
-      "checkedAt": "2026-12-04",
-      "evidenceLevel": "official_profile_body_read",
-      "readMethod": "anonymous_HTTP",
-      "bodySha256": "a702c262f5534317b260f17a33021adeeff7989eb239c9d58c1f96a4f92d7930",
-      "scope": "官方个人页列出的职级及研究方向/简介。",
-      "claims": [
-        "Faculty, School of Creative Media；官网研究方向/简介：(s) DEERY Callum John Fyffe Research Area(s) Games Regulation Gambling Game Accessibility DENG, Xinyue 鄧歆玥 Research Area(s) DU, Qian 杜潜 Research Area(s) Sinophone Cinema Film History Cine-Feminisms FONG, Andrew Hin Nam 方"
       ],
       "knownIssues": [
         "个人页未确认研究型硕博指导资格或当期招生名额。"
@@ -605515,10 +605408,10 @@
       ],
       "coverageComplete": false,
       "coverageNotes": "学系官网 Directory 页面全部 19 位教职人员已逐页实读核验（新增 19 位，更新 0 位）。",
-      "profileLinksObserved": 19,
+      "profileLinksObserved": 18,
       "census": {
-        "observedTotal": 19,
-        "profilesRead": 19,
+        "observedTotal": 18,
+        "profilesRead": 18,
         "profilesFailed": 0,
         "pendingReasonCounts": {},
         "entries": [
@@ -605665,15 +605558,6 @@
             "reviewStatus": "body_read",
             "linkedSourceId": "hkust-sbm-acct-aczheng-profile-20261203",
             "facultyId": "hkust-sbm-acct-aczheng"
-          },
-          {
-            "name": "Page not found",
-            "directoryPosition": "Faculty, Department of Accounting",
-            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
-            "profileRead": true,
-            "reviewStatus": "body_read",
-            "linkedSourceId": "hkust-sbm-acct-amy-profile-20261203",
-            "facultyId": "hkust-sbm-acct-amy"
           },
           {
             "name": "Benda YIN",
@@ -613559,10 +613443,10 @@
       ],
       "coverageComplete": false,
       "coverageNotes": "官网名录全部 59 个教职个人页链接已逐页核读（新增 56 位，更新 2 位，未读 0）。",
-      "profileLinksObserved": 59,
+      "profileLinksObserved": 58,
       "census": {
-        "observedTotal": 59,
-        "profilesRead": 59,
+        "observedTotal": 58,
+        "profilesRead": 58,
         "profilesFailed": 0,
         "pendingReasonCounts": {},
         "entries": [
@@ -613898,15 +613782,6 @@
             "reviewStatus": "body_read",
             "linkedSourceId": "cityu-scm-park-ji-yun-profile-20261204",
             "facultyId": "cityu-scm-park-ji-yun"
-          },
-          {
-            "name": "Phd Students",
-            "directoryPosition": "Faculty, School of Creative Media",
-            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/phd",
-            "profileRead": true,
-            "reviewStatus": "body_read",
-            "linkedSourceId": "cityu-scm-phd-profile-20261204",
-            "facultyId": "cityu-scm-phd"
           },
           {
             "name": "RAY LC",
@@ -678220,5 +678095,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:d2ffefb7136b00c4332061ac27e2c19e146c83b01e4c59b587f9a246665f54b6"
+  "snapshotId": "sha256:08826e2ee8a12b5bbde7985a5d8c411324c03416b34d9b333a5b2aa78ddc8bce"
 }

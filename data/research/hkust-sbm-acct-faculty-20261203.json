@@ -35,7 +35,6 @@
         "https://acct.hkust.edu.hk/faculty-and-staff/directory/acwilbur",
         "https://acct.hkust.edu.hk/faculty-and-staff/directory/aczh",
         "https://acct.hkust.edu.hk/faculty-and-staff/directory/aczheng",
-        "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
         "https://acct.hkust.edu.hk/faculty-and-staff/directory/bendayinusthk",
         "https://acct.hkust.edu.hk/faculty-and-staff/directory/taiyuanchen"
       ]
@@ -329,24 +328,6 @@
       ]
     },
     {
-      "id": "hkust-sbm-acct-amy-profile-20261203",
-      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
-      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
-      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
-      "title": "港科大商学院会计学系 · Page not found 官方个人页",
-      "checkedAt": "2026-12-03",
-      "evidenceLevel": "official_profile_body_read",
-      "readMethod": "anonymous_HTTP",
-      "bodySha256": "9470346a063fb7a272cffee1ab921d1759a667ee1bc10cd98b2a23ba13b5f47e",
-      "scope": "学系官方个人页列出的职级及研究方向。",
-      "claims": [
-        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
-      ],
-      "knownIssues": [
-        "个人页未确认研究型硕博指导资格或当期招生名额。"
-      ]
-    },
-    {
       "id": "hkust-sbm-acct-bendayinusthk-profile-20261203",
       "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/bendayinusthk",
       "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/bendayinusthk",
@@ -394,10 +375,10 @@
       ],
       "coverageComplete": false,
       "coverageNotes": "学系官网 Directory 页面全部 19 位教职人员已逐页实读核验（新增 19 位，更新 0 位）。",
-      "profileLinksObserved": 19,
+      "profileLinksObserved": 18,
       "census": {
-        "observedTotal": 19,
-        "profilesRead": 19,
+        "observedTotal": 18,
+        "profilesRead": 18,
         "profilesFailed": 0,
         "pendingReasonCounts": {},
         "entries": [
@@ -544,15 +525,6 @@
             "reviewStatus": "body_read",
             "linkedSourceId": "hkust-sbm-acct-aczheng-profile-20261203",
             "facultyId": "hkust-sbm-acct-aczheng"
-          },
-          {
-            "name": "Page not found",
-            "directoryPosition": "Faculty, Department of Accounting",
-            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
-            "profileRead": true,
-            "reviewStatus": "body_read",
-            "linkedSourceId": "hkust-sbm-acct-amy-profile-20261203",
-            "facultyId": "hkust-sbm-acct-amy"
           },
           {
             "name": "Benda YIN",
@@ -1228,46 +1200,6 @@
         "text": "当前指导资格及当期名额待核。",
         "sourceIds": [
           "hkust-sbm-acct-aczheng-profile-20261203"
-        ]
-      }
-    },
-    {
-      "id": "hkust-sbm-acct-amy",
-      "universityId": "hkust",
-      "academicUnitIds": [
-        "hkust-3"
-      ],
-      "name": "Page not found",
-      "department": "商学院 · 会计学系（Department of Accounting）",
-      "directoryRole": "Faculty, Department of Accounting",
-      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
-      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
-      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
-      "researchKeywords": [
-        "Faculty",
-        "Department of Accounting"
-      ],
-      "topics": [
-        "经济与管理"
-      ],
-      "sourceIds": [
-        "hkust-sbm-acct-amy-profile-20261203",
-        "hkust-sbm-acct-dir-20261203"
-      ],
-      "directorySourceIds": [
-        "hkust-sbm-acct-dir-20261203"
-      ],
-      "keywordSourceIds": [
-        "hkust-sbm-acct-amy-profile-20261203"
-      ],
-      "extraLinks": [],
-      "applicationNotes": [],
-      "availability": {
-        "state": "unknown",
-        "cycle": null,
-        "text": "当前指导资格及当期名额待核。",
-        "sourceIds": [
-          "hkust-sbm-acct-amy-profile-20261203"
         ]
       }
     },
