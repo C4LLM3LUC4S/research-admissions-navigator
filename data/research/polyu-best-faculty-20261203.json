@@ -1,0 +1,2606 @@
+{
+  "collegeUnitId": "polyu-4",
+  "sources": [
+    {
+      "id": "polyu-best-staff-dir-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/",
+      "title": "港理工生物医学工程及运动科技学系（BEST）· Academic and Teaching Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "676322cefebe76754be1dda4638ea16d179ed06051f3ce0c05bddd775c8a7642",
+      "scope": "学系官网 Academic and Teaching Staff 页面全部 37 位教职人员个人页原始 HTTP 正文已逐页核读（具明确研究表述者入库，无研究表述之教学/临床支持岗位在名录中保留未读状态）。",
+      "claims": [
+        "官网 Academic and Teaching Staff 页面共列 37 位人员，全部官方个人页原始 HTTP 正文已实读核验。"
+      ],
+      "knownIssues": [
+        "名录列名、研究助理教授、实务教授及教学系列岗位均不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-zhang-ming/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-dong-cheng/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-mo-yang/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-zheng-yong-ping/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-puxiang-lai/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-man-sang-wong/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-nanguang-chen/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-lei-sun/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-youhua-tan/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-xiaoling-hu/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-elmer-ker/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-thomas-mh-lee/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-christina-zong-hao-ma/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-sharon-yc-ruan/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-chunyi-wen/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-yun-chang/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-james-chung-wai-cheung/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-timothy-lee/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-annie-yan-wang/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-emma-wang/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-man-ting-au/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-tony-chen/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-bingyang-dai/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-yanhuan-huang/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-edmond-lam/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-jingyu-shi/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-stefanie-yu-sun/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-matthew-qitao-tan/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-meizi-wang/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-salvia-quanxiang-xian/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-hin-chung-lau/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-kenneth-chik-chi-cheng/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-babak-hassan-beygi/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/ms--jessie-kar/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/ir-albert-kf-poon/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-arthur-fuk-tat-mak/",
+        "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-walter-ho/"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-zhang-ming-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-zhang-ming/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-zhang-ming/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-zhang-ming/",
+      "title": "港理工 BEST · Ming ZHANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "81903e9f91b6c1f8c8d2d275dc029fdcaac59e189e8bd81d7a0ae2b13dc08642",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Chair Professor of Biomechanics Investigates biomechanics of musculosk；官网研究概述：--> Computational modelling and simulation --> --> Prosthetics and orthotics bioengineering --> --> Skin and soft tissue mechanics --> --> Skin and soft tissue …"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-dong-cheng-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-dong-cheng/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-dong-cheng/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-dong-cheng/",
+      "title": "港理工 BEST · Cheng DONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2206dca608d64849cbe36989a7675ee6d8f09367071e2a187b9386d894bfe87f",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Chair Professor of Cell Engineering and ImmunoMedicine；官网研究概述：Professor Dong obtained his Bachelor’s degree in Engineering Mechanics and Fluid Dynamics from Shanghai Jiao Tong University, China in 1982. He further received…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-mo-yang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-mo-yang/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-mo-yang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-mo-yang/",
+      "title": "港理工 BEST · Mo YANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c48c8af74a9f1ac0ec0c589bde46152b4b373ca9d2c4d5461a9322e2b5807853",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Chair Professor of Precision Theranostics Develops nanomaterials for s；官网研究概述：--> Bio-nanotechnology --> --> Biosensing --> --> Theranostics --> --> Lab-on-a-chip -->"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-zheng-yong-ping-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-zheng-yong-ping/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-zheng-yong-ping/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-zheng-yong-ping/",
+      "title": "港理工 BEST · Yongping ZHENG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1879ecf57c8a0091ad1e97bf77bab207eb93d95ab112e9f123386217a7b439dd",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Chair Professor of Biomedical Engineering Develops biomedical ultrasou；官网研究概述：include biomedical ultrasound instrumentation, soft tissue elasticity measurement and imaging, 3D ultrasound imaging, and smart aging technologies. He is a Seni…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-puxiang-lai-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-puxiang-lai/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-puxiang-lai/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-puxiang-lai/",
+      "title": "港理工 BEST · Puxiang LAI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7c159f270cc9a43841465fdbaa4711f20a593a5d9c7bd1f767e2f6558c374a22",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Associate Professor in Jul；官网研究概述：focus on deep-tissue optics and modulation of diffused light. Current research projects include, but are not limited to, wavefront shaping, photoacoustic imagin…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-man-sang-wong-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-man-sang-wong/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-man-sang-wong/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-man-sang-wong/",
+      "title": "港理工 BEST · M. S. WONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4d7f8fd5f3d59df3912e811fc3d2578d248c197a6edf693a1f7d747804f3a8d8",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Professor M；官网研究概述：are scoliosis, spinal orthotics, preventions of fragility fractures, gait and posture analysis, CAD/CAM in prosthetics and orthotics, and prosthetics and orthot…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-nanguang-chen-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-nanguang-chen/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-nanguang-chen/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-nanguang-chen/",
+      "title": "港理工 BEST · Nanguang CHEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "48ee501fbc446a7b7f0a49d5a870da298b295b2f6b44ff525a47c92ba1b7f49c",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Professor Nanguang CHEN Director of；官网研究概述：Prof. Chen has been an active researcher in the field of biomedical optics. He has contributed to the fundamental theory of light propagation in turbid media, i…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-lei-sun-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-lei-sun/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-lei-sun/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-lei-sun/",
+      "title": "港理工 BEST · Lei SUN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8689394344ed2ea4ff67e0971114139e192f1ceb11eb224c80136d39a0631c93",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Professor Lei SUN Director of；官网研究概述：include understanding the underlying mechanisms and possible translational strategies of using ultrasound to modulate cellular activities, such as neuromodulati…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-youhua-tan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-youhua-tan/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-youhua-tan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-youhua-tan/",
+      "title": "港理工 BEST · Youhua TAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "093722424623c4e4e3993319a2f58df20268191cae152bce26b00fc1a56c6846",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Professor Youhua TAN Programme Leader (MSc i；官网研究概述：--> Mechanobiology --> --> Cell Mechanics --> --> Mechanotransduction --> --> Mechanotargeting --> --> Tumor Microenvironment --> --> Tumor Initiation -->"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-xiaoling-hu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-xiaoling-hu/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-xiaoling-hu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-xiaoling-hu/",
+      "title": "港理工 BEST · Xiaoling HU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5617c799b843ab76f8980ec6af78917c38ba028642cdae58fd136adb98fd9211",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Associate Professor Neural Engineering for the Benefit of M；官网研究概述：--> Robotic IoMT for Telerehabilitation --> --> Neural Interfaces for Smart Ageing and Sports --> --> Embodied Intelligence for Automated Theranostics --> --> I…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-elmer-ker-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-elmer-ker/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-elmer-ker/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-elmer-ker/",
+      "title": "港理工 BEST · Elmer Dai Fei KER 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a5c568d87e7dcc7531e27d92dc175c3ee98b3e097249a47541f8cd522ba80b68",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Associate Professor Musculoskeletal tissue engineering with；官网研究概述：include biomaterial development and computer vision-based cell tracking. His work has been published in prestigious journals such as Advanced Functional Materia…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-thomas-mh-lee-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-thomas-mh-lee/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-thomas-mh-lee/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-thomas-mh-lee/",
+      "title": "港理工 BEST · Thomas LEE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d0c50dea6b2eadab16f93cbe53ec775ab9e7a60c91014d3a12fd496a4ce13b22",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Associate Professor Advances point-of-care nucleic acid tes；官网研究概述：--> Point-of-care and on-site nucleic acid testing --> --> Nanomaterials for in vitro diagnostics --> Academic and"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-christina-zong-hao-ma-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-christina-zong-hao-ma/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-christina-zong-hao-ma/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-christina-zong-hao-ma/",
+      "title": "港理工 BEST · Christina Zonghao MA 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "936e7ea7f6ac7ee03f9942d6531428d17c020646107e9b086ebecc560e841958",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Associate Professor Explores human motion controlling mecha；官网研究概述：Prof. Christina Zong-Hao Ma is an Associate Professor, a Certified Prosthetist and Orthotist (CPO, ISPO Category I), and a Certified Rehabilitation Therapist (C…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-sharon-yc-ruan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-sharon-yc-ruan/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-sharon-yc-ruan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-sharon-yc-ruan/",
+      "title": "港理工 BEST · Sharon Y. C. RUAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2c7e7a4d1ecd66fa224a36a53df43c9f8cb68638990559260db7f57eb29cd1e5",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Associate Professor Explores roles of ion channels in human；官网研究概述：--> Ion Channels --> --> Reproduction and Endocrinology --> --> Musculoskeletal Physiology --> Academic and"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-chunyi-wen-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-chunyi-wen/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-chunyi-wen/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-chunyi-wen/",
+      "title": "港理工 BEST · Chunyi WEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8b0e80320530a8fafdca943c0d0689ea69ab31b4187ac31ba7e7e110eb81a46e",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Associate Professor Musculoskeletal aging and regeneration；官网研究概述：--> Cellular Senescence and Skeletal Aging --> --> Precision Medicine for Skelet"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-yun-chang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-yun-chang/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-yun-chang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-yun-chang/",
+      "title": "港理工 BEST · ​Professor Yun CHANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ffb1c092aa1127a33f3e70b993be474069672c4c8e1a626e9b1d8ac59cf29910",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Assistant Professor and Presidential Young Scholar Stem cel；官网研究概述：focus on gene editing and the targeted differentiation of human pluripotent stem cells, in conjunction with the application of intelligent, functionalized bioma…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-james-chung-wai-cheung-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-james-chung-wai-cheung/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-james-chung-wai-cheung/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-james-chung-wai-cheung/",
+      "title": "港理工 BEST · James Chung-wai CHEUNG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3b0d26e5e98fca69aec09bb81fad666b840dc88993e7a534dac577998266c5d6",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Assistant Professor Designs and applies new computing strat；官网研究概述：Prof. James Chung-Wai Cheung is an Assistant Professor in the Department of Biomedical Engineering and Sports Technology (formerly Department of Biomedical Engi…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-timothy-lee-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-timothy-lee/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-timothy-lee/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-timothy-lee/",
+      "title": "港理工 BEST · Timothy LEE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fafdf0fe185e80bef3a04cc8b22f8fe7370100de51a484aeee0ac807da7e1832",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Assistant Professor Explore different imaging modalities fo；官网研究概述：include 3D ultrasound for musculoskeletal assessment, spinal deformity progression prediction and AI-enabled musculoskeletal imaging. His work has been supporte…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-annie-yan-wang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-annie-yan-wang/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-annie-yan-wang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-annie-yan-wang/",
+      "title": "港理工 BEST · Annie Yan WANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e8c1a9842a9793746b795aafe12a2794afc67deade6570564ab32936c9615925",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Assistant Professor Exploration of biomechanics of the musc；官网研究概述：include Biomechanics of musculoskeletal system; Rehabilitation engineering; Sports injury; Motion analysis; Computational modelling and simulation; 3D printing …"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-emma-wang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-emma-wang/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-emma-wang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-emma-wang/",
+      "title": "港理工 BEST · Emma Shujun WANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "451f1faca7228725565891649d6b0eae86da956a07e17d01fce8ecb914f7523b",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Assistant Professor Deep Learning for Digital Health Locati；官网研究概述：--> Medical AI --> --> Protein AI --> --> AI Virtual Cell --> --> AI-driven Drug Discovery -->"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-dr-man-ting-au-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-man-ting-au/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-man-ting-au/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-man-ting-au/",
+      "title": "港理工 BEST · Man Ting AU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "467269e40b9ed469574aee8034270fbedec4deec7f6c715d16855f384e9af9bb",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Assistant Professor Explores the role of vascular dysfuncti；官网研究概述：--> Cellular engineering in osteoarthritis treatment and drug development -->"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-dr-tony-chen-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-tony-chen/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-tony-chen/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-tony-chen/",
+      "title": "港理工 BEST · Tony Linwei CHEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "df1c4d9399363873638ffa732dfec83c8ee176e070531e453ea4490d6d5c88a2",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Assistant Professor；官网研究概述：--> The pathomechanics and neural control of faulted human locomotion and movements -->"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-dr-bingyang-dai-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-bingyang-dai/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-bingyang-dai/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-bingyang-dai/",
+      "title": "港理工 BEST · Bingyang DAI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7fdf3c558f50ea1c4bae2fab089ff10ce793af379ca1edc4ddc732d45d948b31",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Assistant Professor；官网研究概述：--> Macrophage-Based Therapies for Musculoskeletal Regeneration --> --> Bone Immunometabolism --> --> Nanoparticle-Based Therapy and Tissue Engineering on Muscu…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-dr-yanhuan-huang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-yanhuan-huang/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-yanhuan-huang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-yanhuan-huang/",
+      "title": "港理工 BEST · Yanhuan HUANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f36876bf42aa5335fc566aa7fa54d80d4499c4379c095470808907361f6a9f96",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Assistant Professor Explores brain-machine interfaces and f；官网研究概述：--> Brain-Machine Interface --> --> Flexible Bioelectronics --> --> Neuroengineering --> --> Robotic Rehabilitation --> Research Output Journal Papers L.G. Lin,…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-dr-edmond-lam-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-edmond-lam/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-edmond-lam/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-edmond-lam/",
+      "title": "港理工 BEST · Edmond LAM 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7bb0c2fc90dc7399b72509df8a631cd9013bec3a49b4b6011391d33af38183bb",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Assistant Professor；官网研究概述：--> Adaptive radiotherapy --> --> Ageing-related diseases --> --> Artificial intelligence --> --> Big data analytics --> --> Cancer management --> --> Deep lear…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-dr-jingyu-shi-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-jingyu-shi/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-jingyu-shi/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-jingyu-shi/",
+      "title": "港理工 BEST · Jingyu SHI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ac4054cbb4292c6e4b8f4b6b54f65159ff537a89f845779fb18b788fabebe3b1",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Assistant Professor；官网研究概述：research focuses on developing novel nanomaterial-based probes and advanced biosensing technologies for highly sensitive and specific biomarker detection in com…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-dr-stefanie-yu-sun-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-stefanie-yu-sun/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-stefanie-yu-sun/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-stefanie-yu-sun/",
+      "title": "港理工 BEST · Stefanie Yu SUN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "848cbdd2460096bb7c8f2f08097a7483b9cf0ff01bb5a74de90492b55cb39e4c",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Assistant Professor Clinician-Scientist in Diagnostic Ultra；官网研究概述：--> AI-Guided Quantitative Ultrasound --> --> Non-Invasive MASLD & MASH Assessment --> --> Ultrasound for Metabolic Diseases --> --> Point-of-Care Ultrasound (P…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-dr-matthew-qitao-tan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-matthew-qitao-tan/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-matthew-qitao-tan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-matthew-qitao-tan/",
+      "title": "港理工 BEST · Matthew Qitao TAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4654f904a21280a6e0c4cd38ffaff716805a3134d35d059775410d7301c7ed9f",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Assistant Professor；官网研究概述：include sports biomechanics based on experiment measurement and computational model, in-vivo muscle physiology measurement, non-invasive muscle fatigue assessme…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-dr-meizi-wang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-meizi-wang/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-meizi-wang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-meizi-wang/",
+      "title": "港理工 BEST · Meizi WANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ceda310eb06176953faf05cba394b769ed55fa7beb5caba6c0f2efdd6c16c129",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Assistant Professor Exploring the biomechanical characteris；官网研究概述：--> Biomechanics of Musculoskeletal System --> --> Human Movement Performance --> --> Sport Injury --> --> Computational Modelling and Simulation -->"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-dr-salvia-quanxiang-xian-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-salvia-quanxiang-xian/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-salvia-quanxiang-xian/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-salvia-quanxiang-xian/",
+      "title": "港理工 BEST · Quanxiang XIAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5be58ddf768cb091915961844d8fdb47a49ab42b51b614455c28938dbbeca3c9",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Assistant Professor Explores non-invasive ultrasound neurom；官网研究概述：--> Precise Utrasound Neuromodulation --> --> Sonogenetics --> --> Therapeutic Ultrasound Applications --> Research Output"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-dr-hin-chung-lau-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-hin-chung-lau/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-hin-chung-lau/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-hin-chung-lau/",
+      "title": "港理工 BEST · Hin-chung LAU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "93e1fa56016ae11732faf7e3f281e497282e3828d46138e4ce47cc48bd916696",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Senior Lecturer Promotes cross-faculty studen；官网研究概述：--> Foot Ulcers --> --> Force & Motion Analysis --> --> Shear Force & Wearable Sensors --> --> Mobile Medical Apps -->"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-dr-kenneth-chik-chi-cheng-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-kenneth-chik-chi-cheng/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-kenneth-chik-chi-cheng/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-kenneth-chik-chi-cheng/",
+      "title": "港理工 BEST · Kenneth Chik-chi CHENG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f093bbd3c71fecabdb17c297e23d8293be82b9fcc54edad36c031c5a47e51c0f",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Lecturer；官网研究概述：is in balance and gait control, sports biomechanics, as well as fall prevention and rehabilitation. Previously, Dr Cheng has managed a HK$30.08 million project,…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-dr-babak-hassan-beygi-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-babak-hassan-beygi/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-babak-hassan-beygi/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-babak-hassan-beygi/",
+      "title": "港理工 BEST · Babak HASSAN BEYGI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0657555df4cca0023f0cd1b0e1dc87eef89271e56c6cd7f7787b1643d90ce310",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Clinical Associate Aiming to motivate students t；官网研究概述：--> Scoliosis --> --> Spinal orthoses --> --> Lower limb and upper limb orthoses --> --> Lower limb prostheses --> --> CAD/CAM technologies in prosthetics & ort…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-ms--jessie-kar-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/ms--jessie-kar/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/ms--jessie-kar/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/ms--jessie-kar/",
+      "title": "港理工 BEST · Jessie KAR 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "71b4e53e5ebd77cafe3cc1215ce160cc736f6c0e28a2a9a9e922509eb2cc69c0",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Instructor；官网研究概述：Ms Jessie Kar received her M.Phil in Textiles and Clothing from the Hong Kong Polytechnic University where she worked on the relationship between thermal and mo…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-ir-albert-kf-poon-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/ir-albert-kf-poon/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/ir-albert-kf-poon/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/ir-albert-kf-poon/",
+      "title": "港理工 BEST · Albert Ka-fat POON 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "499473697cde07bea5a93d85a26c15ac25f5c432cedeed0814907fe7548aa36a",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Professor of Practice Nurtures students with practical experi；官网研究概述：--> Biomedical Engineers Training --> --> Clinical engineering --> --> Health Technology --> --> Medical Device Regulation --> Academic and"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-prof-arthur-fuk-tat-mak-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-arthur-fuk-tat-mak/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-arthur-fuk-tat-mak/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-arthur-fuk-tat-mak/",
+      "title": "港理工 BEST · Arthur Fuk-tat MAK 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dbc3e6ffd0e3a85ca6735e47071196bb3c0b9537eeadbfab4f058fcda02c06ff",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Assistant Professorship in Bioengineering & Orthopedic Rese；官网研究概述：Prof. Arthur Mak obtained his B.Sc. in Engineering Mechanics with highest honor from University of Illinois at Urbana-Champaign in 1976 and earned his Ph.D. in …"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-best-dr-walter-ho-profile-20261203",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-walter-ho/",
+      "originalUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-walter-ho/",
+      "retrievedUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-walter-ho/",
+      "title": "港理工 BEST · Walter HO 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5397fa773fc18f01781dc8aad6edc2f9fc734a352f80b4cf5830554d2ffc0346",
+      "scope": "学系官方个人页列出的任职及研究概述/个人简介。",
+      "claims": [
+        "Assistant Professor Investigates Quality Physical Education；官网研究概述：--> Quality Physical"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "polyu-best-academic-staff",
+      "universityId": "polyu",
+      "unit": "生物医学工程及运动科技学系（BEST）· Academic and Teaching Staff",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/",
+      "sourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Academic and Teaching Staff 页面 37 位人员已完整登记：37 位具研究概述人员已逐页实读入库，0 位无研究表述岗位保留未读状态。",
+      "profileLinksObserved": 37,
+      "census": {
+        "observedTotal": 37,
+        "profilesRead": 37,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Ming ZHANG",
+            "directoryPosition": "Chair Professor of Biomechanics Investigates biomechanics of musculosk",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-zhang-ming/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-zhang-ming-profile-20261203",
+            "facultyId": "polyu-best-prof-zhang-ming"
+          },
+          {
+            "name": "Cheng DONG",
+            "directoryPosition": "Chair Professor of Cell Engineering and ImmunoMedicine",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-dong-cheng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-dong-cheng-profile-20261203",
+            "facultyId": "polyu-best-prof-dong-cheng"
+          },
+          {
+            "name": "Mo YANG",
+            "directoryPosition": "Chair Professor of Precision Theranostics Develops nanomaterials for s",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-mo-yang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-mo-yang-profile-20261203",
+            "facultyId": "polyu-best-prof-mo-yang"
+          },
+          {
+            "name": "Yongping ZHENG",
+            "directoryPosition": "Chair Professor of Biomedical Engineering Develops biomedical ultrasou",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-zheng-yong-ping/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-zheng-yong-ping-profile-20261203",
+            "facultyId": "polyu-best-prof-zheng-yong-ping"
+          },
+          {
+            "name": "Puxiang LAI",
+            "directoryPosition": "Associate Professor in Jul",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-puxiang-lai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-puxiang-lai-profile-20261203",
+            "facultyId": "polyu-best-prof-puxiang-lai"
+          },
+          {
+            "name": "M. S. WONG",
+            "directoryPosition": "Professor M",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-man-sang-wong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-man-sang-wong-profile-20261203",
+            "facultyId": "polyu-best-prof-man-sang-wong"
+          },
+          {
+            "name": "Nanguang CHEN",
+            "directoryPosition": "Professor Nanguang CHEN Director of",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-nanguang-chen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-nanguang-chen-profile-20261203",
+            "facultyId": "polyu-best-prof-nanguang-chen"
+          },
+          {
+            "name": "Lei SUN",
+            "directoryPosition": "Professor Lei SUN Director of",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-lei-sun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-lei-sun-profile-20261203",
+            "facultyId": "polyu-best-prof-lei-sun"
+          },
+          {
+            "name": "Youhua TAN",
+            "directoryPosition": "Professor Youhua TAN Programme Leader (MSc i",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-youhua-tan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-youhua-tan-profile-20261203",
+            "facultyId": "polyu-best-prof-youhua-tan"
+          },
+          {
+            "name": "Xiaoling HU",
+            "directoryPosition": "Associate Professor Neural Engineering for the Benefit of M",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-xiaoling-hu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-xiaoling-hu-profile-20261203",
+            "facultyId": "polyu-best-prof-xiaoling-hu"
+          },
+          {
+            "name": "Elmer Dai Fei KER",
+            "directoryPosition": "Associate Professor Musculoskeletal tissue engineering with",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-elmer-ker/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-elmer-ker-profile-20261203",
+            "facultyId": "polyu-best-prof-elmer-ker"
+          },
+          {
+            "name": "Thomas LEE",
+            "directoryPosition": "Associate Professor Advances point-of-care nucleic acid tes",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-thomas-mh-lee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-thomas-mh-lee-profile-20261203",
+            "facultyId": "polyu-best-prof-thomas-mh-lee"
+          },
+          {
+            "name": "Christina Zonghao MA",
+            "directoryPosition": "Associate Professor Explores human motion controlling mecha",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-christina-zong-hao-ma/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-christina-zong-hao-ma-profile-20261203",
+            "facultyId": "polyu-best-prof-christina-zong-hao-ma"
+          },
+          {
+            "name": "Sharon Y. C. RUAN",
+            "directoryPosition": "Associate Professor Explores roles of ion channels in human",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-sharon-yc-ruan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-sharon-yc-ruan-profile-20261203",
+            "facultyId": "polyu-best-prof-sharon-yc-ruan"
+          },
+          {
+            "name": "Chunyi WEN",
+            "directoryPosition": "Associate Professor Musculoskeletal aging and regeneration",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-chunyi-wen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-chunyi-wen-profile-20261203",
+            "facultyId": "polyu-best-prof-chunyi-wen"
+          },
+          {
+            "name": "​Professor Yun CHANG",
+            "directoryPosition": "Assistant Professor and Presidential Young Scholar Stem cel",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-yun-chang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-yun-chang-profile-20261203",
+            "facultyId": "polyu-best-prof-yun-chang"
+          },
+          {
+            "name": "James Chung-wai CHEUNG",
+            "directoryPosition": "Assistant Professor Designs and applies new computing strat",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-james-chung-wai-cheung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-james-chung-wai-cheung-profile-20261203",
+            "facultyId": "polyu-best-prof-james-chung-wai-cheung"
+          },
+          {
+            "name": "Timothy LEE",
+            "directoryPosition": "Assistant Professor Explore different imaging modalities fo",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-timothy-lee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-timothy-lee-profile-20261203",
+            "facultyId": "polyu-best-prof-timothy-lee"
+          },
+          {
+            "name": "Annie Yan WANG",
+            "directoryPosition": "Assistant Professor Exploration of biomechanics of the musc",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-annie-yan-wang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-annie-yan-wang-profile-20261203",
+            "facultyId": "polyu-best-prof-annie-yan-wang"
+          },
+          {
+            "name": "Emma Shujun WANG",
+            "directoryPosition": "Assistant Professor Deep Learning for Digital Health Locati",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-emma-wang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-emma-wang-profile-20261203",
+            "facultyId": "polyu-best-prof-emma-wang"
+          },
+          {
+            "name": "Man Ting AU",
+            "directoryPosition": "Assistant Professor Explores the role of vascular dysfuncti",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-man-ting-au/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-dr-man-ting-au-profile-20261203",
+            "facultyId": "polyu-best-dr-man-ting-au"
+          },
+          {
+            "name": "Tony Linwei CHEN",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-tony-chen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-dr-tony-chen-profile-20261203",
+            "facultyId": "polyu-best-dr-tony-chen"
+          },
+          {
+            "name": "Bingyang DAI",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-bingyang-dai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-dr-bingyang-dai-profile-20261203",
+            "facultyId": "polyu-best-dr-bingyang-dai"
+          },
+          {
+            "name": "Yanhuan HUANG",
+            "directoryPosition": "Assistant Professor Explores brain-machine interfaces and f",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-yanhuan-huang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-dr-yanhuan-huang-profile-20261203",
+            "facultyId": "polyu-best-dr-yanhuan-huang"
+          },
+          {
+            "name": "Edmond LAM",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-edmond-lam/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-dr-edmond-lam-profile-20261203",
+            "facultyId": "polyu-best-dr-edmond-lam"
+          },
+          {
+            "name": "Jingyu SHI",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-jingyu-shi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-dr-jingyu-shi-profile-20261203",
+            "facultyId": "polyu-best-dr-jingyu-shi"
+          },
+          {
+            "name": "Stefanie Yu SUN",
+            "directoryPosition": "Assistant Professor Clinician-Scientist in Diagnostic Ultra",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-stefanie-yu-sun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-dr-stefanie-yu-sun-profile-20261203",
+            "facultyId": "polyu-best-dr-stefanie-yu-sun"
+          },
+          {
+            "name": "Matthew Qitao TAN",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-matthew-qitao-tan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-dr-matthew-qitao-tan-profile-20261203",
+            "facultyId": "polyu-best-dr-matthew-qitao-tan"
+          },
+          {
+            "name": "Meizi WANG",
+            "directoryPosition": "Assistant Professor Exploring the biomechanical characteris",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-meizi-wang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-dr-meizi-wang-profile-20261203",
+            "facultyId": "polyu-best-dr-meizi-wang"
+          },
+          {
+            "name": "Quanxiang XIAN",
+            "directoryPosition": "Assistant Professor Explores non-invasive ultrasound neurom",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-salvia-quanxiang-xian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-dr-salvia-quanxiang-xian-profile-20261203",
+            "facultyId": "polyu-best-dr-salvia-quanxiang-xian"
+          },
+          {
+            "name": "Hin-chung LAU",
+            "directoryPosition": "Senior Lecturer Promotes cross-faculty studen",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-hin-chung-lau/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-dr-hin-chung-lau-profile-20261203",
+            "facultyId": "polyu-best-dr-hin-chung-lau"
+          },
+          {
+            "name": "Kenneth Chik-chi CHENG",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-kenneth-chik-chi-cheng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-dr-kenneth-chik-chi-cheng-profile-20261203",
+            "facultyId": "polyu-best-dr-kenneth-chik-chi-cheng"
+          },
+          {
+            "name": "Babak HASSAN BEYGI",
+            "directoryPosition": "Clinical Associate Aiming to motivate students t",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-babak-hassan-beygi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-dr-babak-hassan-beygi-profile-20261203",
+            "facultyId": "polyu-best-dr-babak-hassan-beygi"
+          },
+          {
+            "name": "Jessie KAR",
+            "directoryPosition": "Instructor",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/ms--jessie-kar/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-ms--jessie-kar-profile-20261203",
+            "facultyId": "polyu-best-ms--jessie-kar"
+          },
+          {
+            "name": "Albert Ka-fat POON",
+            "directoryPosition": "Professor of Practice Nurtures students with practical experi",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/ir-albert-kf-poon/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-ir-albert-kf-poon-profile-20261203",
+            "facultyId": "polyu-best-ir-albert-kf-poon"
+          },
+          {
+            "name": "Arthur Fuk-tat MAK",
+            "directoryPosition": "Assistant Professorship in Bioengineering & Orthopedic Rese",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-arthur-fuk-tat-mak/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-prof-arthur-fuk-tat-mak-profile-20261203",
+            "facultyId": "polyu-best-prof-arthur-fuk-tat-mak"
+          },
+          {
+            "name": "Walter HO",
+            "directoryPosition": "Assistant Professor Investigates Quality Physical Education",
+            "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-walter-ho/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-best-dr-walter-ho-profile-20261203",
+            "facultyId": "polyu-best-dr-walter-ho"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "生物医学工程及运动科技学系（BEST）· Academic and Teaching Staff",
+      "url": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "scopeNote": "37 位人员中 37 位具研究概述者已逐页核读入库，0 位无研究表述岗位暂标未读；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "polyu-best-prof-zhang-ming",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Ming ZHANG",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Chair Professor of Biomechanics Investigates biomechanics of musculosk",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-zhang-ming/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-zhang-ming/",
+      "summary": "官网研究概述：--> Computational modelling and simulation --> --> Prosthetics and orthotics bioengineering --> --> Skin and soft tissue mechanics --> --> Skin and soft tissue …",
+      "researchKeywords": [
+        "> Computational modelling and simulation --> --> Prosthetics and ort"
+      ],
+      "topics": [
+        "机器人与控制",
+        "土木与机械工程",
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-zhang-ming-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-zhang-ming-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-zhang-ming-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-dong-cheng",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Cheng DONG",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Chair Professor of Cell Engineering and ImmunoMedicine",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-dong-cheng/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-dong-cheng/",
+      "summary": "官网研究概述：Professor Dong obtained his Bachelor’s degree in Engineering Mechanics and Fluid Dynamics from Shanghai Jiao Tong University, China in 1982. He further received…",
+      "researchKeywords": [
+        "USA, including Master’s degree in Civil Engineering and Engineering Mechan"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "生命科学与生物工程",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-dong-cheng-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-dong-cheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-dong-cheng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-mo-yang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Mo YANG",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Chair Professor of Precision Theranostics Develops nanomaterials for s",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-mo-yang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-mo-yang/",
+      "summary": "官网研究概述：--> Bio-nanotechnology --> --> Biosensing --> --> Theranostics --> --> Lab-on-a-chip -->",
+      "researchKeywords": [
+        "> Bio-nanotechnology --> --> Biosensing --> --> Theranostics --> -->"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "材料与能源",
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-mo-yang-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-mo-yang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-mo-yang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-zheng-yong-ping",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Yongping ZHENG",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Chair Professor of Biomedical Engineering Develops biomedical ultrasou",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-zheng-yong-ping/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-zheng-yong-ping/",
+      "summary": "官网研究概述：include biomedical ultrasound instrumentation, soft tissue elasticity measurement and imaging, 3D ultrasound imaging, and smart aging technologies. He is a Seni…",
+      "researchKeywords": [
+        "Secretary of World Association of Chinese Biomed"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-zheng-yong-ping-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-zheng-yong-ping-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-zheng-yong-ping-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-puxiang-lai",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Puxiang LAI",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Associate Professor in Jul",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-puxiang-lai/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-puxiang-lai/",
+      "summary": "官网研究概述：focus on deep-tissue optics and modulation of diffused light. Current research projects include, but are not limited to, wavefront shaping, photoacoustic imagin…",
+      "researchKeywords": [
+        "focus on deep-tissue optics and modulation of diffused light. Current"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-puxiang-lai-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-puxiang-lai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-puxiang-lai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-man-sang-wong",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "M. S. WONG",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Professor M",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-man-sang-wong/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-man-sang-wong/",
+      "summary": "官网研究概述：are scoliosis, spinal orthotics, preventions of fragility fractures, gait and posture analysis, CAD/CAM in prosthetics and orthotics, and prosthetics and orthot…",
+      "researchKeywords": [
+        "are scoliosis, spinal orthotics, preventions of fragility fractures, g"
+      ],
+      "topics": [
+        "机器人与控制",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-man-sang-wong-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-man-sang-wong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-man-sang-wong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-nanguang-chen",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Nanguang CHEN",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Professor Nanguang CHEN Director of",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-nanguang-chen/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-nanguang-chen/",
+      "summary": "官网研究概述：Prof. Chen has been an active researcher in the field of biomedical optics. He has contributed to the fundamental theory of light propagation in turbid media, i…",
+      "researchKeywords": [
+        "Prof. Chen has been an active researcher in the field of biomedical op"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-nanguang-chen-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-nanguang-chen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-nanguang-chen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-lei-sun",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Lei SUN",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Professor Lei SUN Director of",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-lei-sun/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-lei-sun/",
+      "summary": "官网研究概述：include understanding the underlying mechanisms and possible translational strategies of using ultrasound to modulate cellular activities, such as neuromodulati…",
+      "researchKeywords": [
+        "include understanding the underlying mechanisms and possible translati"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-lei-sun-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-lei-sun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-lei-sun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-youhua-tan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Youhua TAN",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Professor Youhua TAN Programme Leader (MSc i",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-youhua-tan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-youhua-tan/",
+      "summary": "官网研究概述：--> Mechanobiology --> --> Cell Mechanics --> --> Mechanotransduction --> --> Mechanotargeting --> --> Tumor Microenvironment --> --> Tumor Initiation -->",
+      "researchKeywords": [
+        "> Mechanobiology --> --> Cell Mechanics --> --> Mechanotransduction"
+      ],
+      "topics": [
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-youhua-tan-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-youhua-tan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-youhua-tan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-xiaoling-hu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Xiaoling HU",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Associate Professor Neural Engineering for the Benefit of M",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-xiaoling-hu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-xiaoling-hu/",
+      "summary": "官网研究概述：--> Robotic IoMT for Telerehabilitation --> --> Neural Interfaces for Smart Ageing and Sports --> --> Embodied Intelligence for Automated Theranostics --> --> I…",
+      "researchKeywords": [
+        "> Robotic IoMT for Telerehabilitation --> --> Neural Interfaces for"
+      ],
+      "topics": [
+        "机器人与控制",
+        "生命科学与生物工程",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-xiaoling-hu-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-xiaoling-hu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-xiaoling-hu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-elmer-ker",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Elmer Dai Fei KER",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Associate Professor Musculoskeletal tissue engineering with",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-elmer-ker/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-elmer-ker/",
+      "summary": "官网研究概述：include biomaterial development and computer vision-based cell tracking. His work has been published in prestigious journals such as Advanced Functional Materia…",
+      "researchKeywords": [
+        "Acta Biomaterialia",
+        "Bioactive Materials",
+        "Biomaterials",
+        "Medical Image Analysis",
+        "NPG Asia Materials",
+        "Scientific Data"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "材料与能源",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-elmer-ker-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-elmer-ker-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-elmer-ker-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-thomas-mh-lee",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Thomas LEE",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Associate Professor Advances point-of-care nucleic acid tes",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-thomas-mh-lee/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-thomas-mh-lee/",
+      "summary": "官网研究概述：--> Point-of-care and on-site nucleic acid testing --> --> Nanomaterials for in vitro diagnostics --> Academic and",
+      "researchKeywords": [
+        "> Point-of-care and on-site nucleic acid testing --> --> Nanomateria"
+      ],
+      "topics": [
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-thomas-mh-lee-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-thomas-mh-lee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-thomas-mh-lee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-christina-zong-hao-ma",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Christina Zonghao MA",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Associate Professor Explores human motion controlling mecha",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-christina-zong-hao-ma/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-christina-zong-hao-ma/",
+      "summary": "官网研究概述：Prof. Christina Zong-Hao Ma is an Associate Professor, a Certified Prosthetist and Orthotist (CPO, ISPO Category I), and a Certified Rehabilitation Therapist (C…",
+      "researchKeywords": [
+        "formerly Department of Biomedical Engineering ("
+      ],
+      "topics": [
+        "机器人与控制",
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-christina-zong-hao-ma-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-christina-zong-hao-ma-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-christina-zong-hao-ma-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-sharon-yc-ruan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Sharon Y. C. RUAN",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Associate Professor Explores roles of ion channels in human",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-sharon-yc-ruan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-sharon-yc-ruan/",
+      "summary": "官网研究概述：--> Ion Channels --> --> Reproduction and Endocrinology --> --> Musculoskeletal Physiology --> Academic and",
+      "researchKeywords": [
+        "> Ion Channels --> --> Reproduction and Endocrinology --> --> Muscul"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-sharon-yc-ruan-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-sharon-yc-ruan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-sharon-yc-ruan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-chunyi-wen",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Chunyi WEN",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Associate Professor Musculoskeletal aging and regeneration",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-chunyi-wen/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-chunyi-wen/",
+      "summary": "官网研究概述：--> Cellular Senescence and Skeletal Aging --> --> Precision Medicine for Skelet",
+      "researchKeywords": [
+        "> Cellular Senescence and Skeletal Aging --> --> Precision Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-chunyi-wen-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-chunyi-wen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-chunyi-wen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-yun-chang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "​Professor Yun CHANG",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Assistant Professor and Presidential Young Scholar Stem cel",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-yun-chang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-yun-chang/",
+      "summary": "官网研究概述：focus on gene editing and the targeted differentiation of human pluripotent stem cells, in conjunction with the application of intelligent, functionalized bioma…",
+      "researchKeywords": [
+        "focus on gene editing and the targeted differentiation of human plurip"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-yun-chang-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-yun-chang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-yun-chang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-james-chung-wai-cheung",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "James Chung-wai CHEUNG",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Assistant Professor Designs and applies new computing strat",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-james-chung-wai-cheung/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-james-chung-wai-cheung/",
+      "summary": "官网研究概述：Prof. James Chung-Wai Cheung is an Assistant Professor in the Department of Biomedical Engineering and Sports Technology (formerly Department of Biomedical Engi…",
+      "researchKeywords": [
+        "Prof. James Chung-Wai Cheung is an Assistant Professor in the Departme"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-james-chung-wai-cheung-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-james-chung-wai-cheung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-james-chung-wai-cheung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-timothy-lee",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Timothy LEE",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Assistant Professor Explore different imaging modalities fo",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-timothy-lee/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-timothy-lee/",
+      "summary": "官网研究概述：include 3D ultrasound for musculoskeletal assessment, spinal deformity progression prediction and AI-enabled musculoskeletal imaging. His work has been supporte…",
+      "researchKeywords": [
+        "include 3D ultrasound for musculoskeletal assessment, spinal deformity"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-timothy-lee-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-timothy-lee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-timothy-lee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-annie-yan-wang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Annie Yan WANG",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Assistant Professor Exploration of biomechanics of the musc",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-annie-yan-wang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-annie-yan-wang/",
+      "summary": "官网研究概述：include Biomechanics of musculoskeletal system; Rehabilitation engineering; Sports injury; Motion analysis; Computational modelling and simulation; 3D printing …",
+      "researchKeywords": [
+        "include Biomechanics of musculoskeletal system",
+        "Rehabilitation engineering",
+        "Sports injury",
+        "Motion analysis",
+        "Computational modelling and simulation",
+        "3D printing in rehabilitation engineering"
+      ],
+      "topics": [
+        "机器人与控制",
+        "土木与机械工程",
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-annie-yan-wang-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-annie-yan-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-annie-yan-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-prof-emma-wang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Emma Shujun WANG",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Assistant Professor Deep Learning for Digital Health Locati",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-emma-wang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-emma-wang/",
+      "summary": "官网研究概述：--> Medical AI --> --> Protein AI --> --> AI Virtual Cell --> --> AI-driven Drug Discovery -->",
+      "researchKeywords": [
+        "> Medical AI --> --> Protein AI --> --> AI Virtual Cell --> --> AI-d"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-emma-wang-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-emma-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-emma-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-dr-man-ting-au",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Man Ting AU",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Assistant Professor Explores the role of vascular dysfuncti",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-man-ting-au/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-man-ting-au/",
+      "summary": "官网研究概述：--> Cellular engineering in osteoarthritis treatment and drug development -->",
+      "researchKeywords": [
+        "> Cellular engineering in osteoarthritis treatment and drug development -->"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "polyu-best-dr-man-ting-au-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-dr-man-ting-au-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-dr-man-ting-au-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-dr-tony-chen",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Tony Linwei CHEN",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-tony-chen/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-tony-chen/",
+      "summary": "官网研究概述：--> The pathomechanics and neural control of faulted human locomotion and movements -->",
+      "researchKeywords": [
+        "> The pathomechanics and neural control of faulted human locomotion"
+      ],
+      "topics": [
+        "机器人与控制",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-best-dr-tony-chen-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-dr-tony-chen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-dr-tony-chen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-dr-bingyang-dai",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Bingyang DAI",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-bingyang-dai/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-bingyang-dai/",
+      "summary": "官网研究概述：--> Macrophage-Based Therapies for Musculoskeletal Regeneration --> --> Bone Immunometabolism --> --> Nanoparticle-Based Therapy and Tissue Engineering on Muscu…",
+      "researchKeywords": [
+        "> Macrophage-Based Therapies for Musculoskeletal Regeneration -->"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-best-dr-bingyang-dai-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-dr-bingyang-dai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-dr-bingyang-dai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-dr-yanhuan-huang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Yanhuan HUANG",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Assistant Professor Explores brain-machine interfaces and f",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-yanhuan-huang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-yanhuan-huang/",
+      "summary": "官网研究概述：--> Brain-Machine Interface --> --> Flexible Bioelectronics --> --> Neuroengineering --> --> Robotic Rehabilitation --> Research Output Journal Papers L.G. Lin,…",
+      "researchKeywords": [
+        "Y.H. Huang",
+        "W.Y. Qing",
+        "M.T. Kuet",
+        "H.T. Zhao",
+        "F.Q. Ye",
+        "W. Rong"
+      ],
+      "topics": [
+        "机器人与控制",
+        "生命科学与生物工程",
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "polyu-best-dr-yanhuan-huang-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-dr-yanhuan-huang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-dr-yanhuan-huang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-dr-edmond-lam",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Edmond LAM",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-edmond-lam/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-edmond-lam/",
+      "summary": "官网研究概述：--> Adaptive radiotherapy --> --> Ageing-related diseases --> --> Artificial intelligence --> --> Big data analytics --> --> Cancer management --> --> Deep lear…",
+      "researchKeywords": [
+        "Zhang YP",
+        "Zhan"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-best-dr-edmond-lam-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-dr-edmond-lam-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-dr-edmond-lam-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-dr-jingyu-shi",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Jingyu SHI",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-jingyu-shi/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-jingyu-shi/",
+      "summary": "官网研究概述：research focuses on developing novel nanomaterial-based probes and advanced biosensing technologies for highly sensitive and specific biomarker detection in com…",
+      "researchKeywords": [
+        "research focuses on developing novel nanomaterial-based probes and adv"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "polyu-best-dr-jingyu-shi-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-dr-jingyu-shi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-dr-jingyu-shi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-dr-stefanie-yu-sun",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Stefanie Yu SUN",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Assistant Professor Clinician-Scientist in Diagnostic Ultra",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-stefanie-yu-sun/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-stefanie-yu-sun/",
+      "summary": "官网研究概述：--> AI-Guided Quantitative Ultrasound --> --> Non-Invasive MASLD & MASH Assessment --> --> Ultrasound for Metabolic Diseases --> --> Point-of-Care Ultrasound (P…",
+      "researchKeywords": [
+        "> AI-Guided Quantitative Ultrasound --> --> Non-Invasive MASLD & MAS"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-best-dr-stefanie-yu-sun-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-dr-stefanie-yu-sun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-dr-stefanie-yu-sun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-dr-matthew-qitao-tan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Matthew Qitao TAN",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-matthew-qitao-tan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-matthew-qitao-tan/",
+      "summary": "官网研究概述：include sports biomechanics based on experiment measurement and computational model, in-vivo muscle physiology measurement, non-invasive muscle fatigue assessme…",
+      "researchKeywords": [
+        "include sports biomechanics based on experiment measurement and comput"
+      ],
+      "topics": [
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-best-dr-matthew-qitao-tan-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-dr-matthew-qitao-tan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-dr-matthew-qitao-tan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-dr-meizi-wang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Meizi WANG",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Assistant Professor Exploring the biomechanical characteris",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-meizi-wang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-meizi-wang/",
+      "summary": "官网研究概述：--> Biomechanics of Musculoskeletal System --> --> Human Movement Performance --> --> Sport Injury --> --> Computational Modelling and Simulation -->",
+      "researchKeywords": [
+        "> Biomechanics of Musculoskeletal System --> --> Human Movement Perf"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-best-dr-meizi-wang-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-dr-meizi-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-dr-meizi-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-dr-salvia-quanxiang-xian",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Quanxiang XIAN",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Assistant Professor Explores non-invasive ultrasound neurom",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-salvia-quanxiang-xian/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-salvia-quanxiang-xian/",
+      "summary": "官网研究概述：--> Precise Utrasound Neuromodulation --> --> Sonogenetics --> --> Therapeutic Ultrasound Applications --> Research Output",
+      "researchKeywords": [
+        "> Precise Utrasound Neuromodulation --> --> Sonogenetics --> --> The"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-best-dr-salvia-quanxiang-xian-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-dr-salvia-quanxiang-xian-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-dr-salvia-quanxiang-xian-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-dr-hin-chung-lau",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Hin-chung LAU",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Senior Lecturer Promotes cross-faculty studen",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-hin-chung-lau/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-hin-chung-lau/",
+      "summary": "官网研究概述：--> Foot Ulcers --> --> Force & Motion Analysis --> --> Shear Force & Wearable Sensors --> --> Mobile Medical Apps -->",
+      "researchKeywords": [
+        "> Foot Ulcers --> --> Force & Motion Analysis --> --> Shear Force &"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "polyu-best-dr-hin-chung-lau-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-dr-hin-chung-lau-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-dr-hin-chung-lau-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Senior Lecturer Promotes cross-faculty studen，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-best-dr-kenneth-chik-chi-cheng",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Kenneth Chik-chi CHENG",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-kenneth-chik-chi-cheng/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-kenneth-chik-chi-cheng/",
+      "summary": "官网研究概述：is in balance and gait control, sports biomechanics, as well as fall prevention and rehabilitation. Previously, Dr Cheng has managed a HK$30.08 million project,…",
+      "researchKeywords": [
+        "is in balance and gait control, sports biomechanics, as well as fall p"
+      ],
+      "topics": [
+        "机器人与控制",
+        "土木与机械工程",
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-best-dr-kenneth-chik-chi-cheng-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-dr-kenneth-chik-chi-cheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-dr-kenneth-chik-chi-cheng-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-best-dr-babak-hassan-beygi",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Babak HASSAN BEYGI",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Clinical Associate Aiming to motivate students t",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-babak-hassan-beygi/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-babak-hassan-beygi/",
+      "summary": "官网研究概述：--> Scoliosis --> --> Spinal orthoses --> --> Lower limb and upper limb orthoses --> --> Lower limb prostheses --> --> CAD/CAM technologies in prosthetics & ort…",
+      "researchKeywords": [
+        "> Scoliosis --> --> Spinal orthoses --> --> Lower limb and upper lim"
+      ],
+      "topics": [
+        "机器人与控制",
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-best-dr-babak-hassan-beygi-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-dr-babak-hassan-beygi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-dr-babak-hassan-beygi-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Clinical Associate Aiming to motivate students t，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-best-ms--jessie-kar",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Jessie KAR",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Instructor",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/ms--jessie-kar/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/ms--jessie-kar/",
+      "summary": "官网研究概述：Ms Jessie Kar received her M.Phil in Textiles and Clothing from the Hong Kong Polytechnic University where she worked on the relationship between thermal and mo…",
+      "researchKeywords": [
+        "Ms Jessie Kar received her M.Phil in Textiles and Clothing from the Ho"
+      ],
+      "topics": [
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-best-ms--jessie-kar-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-ms--jessie-kar-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-ms--jessie-kar-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Instructor，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-best-ir-albert-kf-poon",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Albert Ka-fat POON",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Professor of Practice Nurtures students with practical experi",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/ir-albert-kf-poon/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/ir-albert-kf-poon/",
+      "summary": "官网研究概述：--> Biomedical Engineers Training --> --> Clinical engineering --> --> Health Technology --> --> Medical Device Regulation --> Academic and",
+      "researchKeywords": [
+        "> Biomedical Engineers Training --> --> Clinical engineering --> -->"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-best-ir-albert-kf-poon-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-ir-albert-kf-poon-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-ir-albert-kf-poon-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Professor of Practice Nurtures students with practical experi，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-best-prof-arthur-fuk-tat-mak",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Arthur Fuk-tat MAK",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Assistant Professorship in Bioengineering & Orthopedic Rese",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-arthur-fuk-tat-mak/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/prof-arthur-fuk-tat-mak/",
+      "summary": "官网研究概述：Prof. Arthur Mak obtained his B.Sc. in Engineering Mechanics with highest honor from University of Illinois at Urbana-Champaign in 1976 and earned his Ph.D. in …",
+      "researchKeywords": [
+        "Prof. Arthur Mak obtained his B.Sc. in Engineering Mechanics with high"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "polyu-best-prof-arthur-fuk-tat-mak-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-prof-arthur-fuk-tat-mak-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-prof-arthur-fuk-tat-mak-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-best-dr-walter-ho",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "Walter HO",
+      "department": "生物医学工程及运动科技学系（Department of Biomedical Engineering and Sports Technology）",
+      "directoryRole": "Assistant Professor Investigates Quality Physical Education",
+      "profileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-walter-ho/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/best/people/academic-and-teaching-staff/dr-walter-ho/",
+      "summary": "官网研究概述：--> Quality Physical",
+      "researchKeywords": [
+        "> Quality Physical"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "polyu-best-dr-walter-ho-profile-20261203",
+        "polyu-best-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-best-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-best-dr-walter-ho-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-best-dr-walter-ho-profile-20261203"
+        ]
+      }
+    }
+  ]
+}

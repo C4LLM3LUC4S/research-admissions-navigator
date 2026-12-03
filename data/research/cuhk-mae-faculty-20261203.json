@@ -1,0 +1,2416 @@
+{
+  "collegeUnitId": "cuhk-4",
+  "sources": [
+    {
+      "id": "cuhk-mae-academic-staff-dir-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/people/academic-staff/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/people/academic-staff/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/people/academic-staff/",
+      "title": "港中文机械与自动化工程学系（MAE）· Academic Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cb4f0470bba452244e67280c25fe5eb9b12b4c16414141c3ac96f798d547fe13",
+      "scope": "学系官网 Academic Staff 页面全部 38 位教职人员个人页原始 HTTP 正文已逐页核读（新增 24 位 + 沿用 14 位既有 MAE/BME ID 关联更新）。",
+      "claims": [
+        "官网 Academic Staff 页面共列 38 位教职人员，全部 38 个官方个人页正文已实读。"
+      ],
+      "knownIssues": [
+        "名录列名、研究助理教授及教学系列岗位均不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www4.mae.cuhk.edu.hk/peoples/ai-fei/",
+        "https://www4.mae.cuhk.edu.hk/peoples/au-kwok-wai-samuel/",
+        "https://www4.mae.cuhk.edu.hk/peoples/chen-benmei/",
+        "https://www4.mae.cuhk.edu.hk/peoples/chen-chun/",
+        "https://www4.mae.cuhk.edu.hk/peoples/chen-fei/",
+        "https://www4.mae.cuhk.edu.hk/peoples/chen-shih-chi-2/",
+        "https://www4.mae.cuhk.edu.hk/peoples/chen-xi/",
+        "https://www4.mae.cuhk.edu.hk/peoples/cheng-shing-shin/",
+        "https://www4.mae.cuhk.edu.hk/peoples/chenyue/",
+        "https://www4.mae.cuhk.edu.hk/peoples/fangguoxin/",
+        "https://www4.mae.cuhk.edu.hk/peoples/han-dongkun/",
+        "https://www4.mae.cuhk.edu.hk/peoples/he-qiguang/",
+        "https://www4.mae.cuhk.edu.hk/peoples/huang-jie/",
+        "https://www4.mae.cuhk.edu.hk/peoples/kwok-ka-wai/",
+        "https://www4.mae.cuhk.edu.hk/peoples/lam-hiu-fung-alan/",
+        "https://www4.mae.cuhk.edu.hk/peoples/lau-darwin-tat-ming/",
+        "https://www4.mae.cuhk.edu.hk/peoples/lau-siu-hong-alex/",
+        "https://www4.mae.cuhk.edu.hk/peoples/li-yiyang/",
+        "https://www4.mae.cuhk.edu.hk/peoples/li-zhongyu/",
+        "https://www4.mae.cuhk.edu.hk/peoples/liao-shuheng/",
+        "https://www4.mae.cuhk.edu.hk/peoples/liao-wei-hsin/",
+        "https://www4.mae.cuhk.edu.hk/peoples/lin-xiaodie/",
+        "https://www4.mae.cuhk.edu.hk/peoples/liu-xiaohua-%e5%8a%89%e6%9b%89%e8%8f%af/",
+        "https://www4.mae.cuhk.edu.hk/peoples/liu-yun-hui/",
+        "https://www4.mae.cuhk.edu.hk/peoples/lu-yi-chun/",
+        "https://www4.mae.cuhk.edu.hk/peoples/pan-zini/",
+        "https://www4.mae.cuhk.edu.hk/peoples/ren-wei/",
+        "https://www4.mae.cuhk.edu.hk/peoples/song-xu/",
+        "https://www4.mae.cuhk.edu.hk/peoples/xiangyu-chu/",
+        "https://www4.mae.cuhk.edu.hk/peoples/xu-dongyan/",
+        "https://www4.mae.cuhk.edu.hk/peoples/xu-yangsheng/",
+        "https://www4.mae.cuhk.edu.hk/peoples/xu-yunjian-1/",
+        "https://www4.mae.cuhk.edu.hk/peoples/yam-yeung/",
+        "https://www4.mae.cuhk.edu.hk/peoples/yang-chaoyu/",
+        "https://www4.mae.cuhk.edu.hk/peoples/yuan-haidong/",
+        "https://www4.mae.cuhk.edu.hk/peoples/zhang-li/",
+        "https://www4.mae.cuhk.edu.hk/peoples/zhang-weizhao/",
+        "https://www4.mae.cuhk.edu.hk/peoples/zhao-huan/"
+      ]
+    },
+    {
+      "id": "cuhk-mae-ai-fei-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/ai-fei/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/ai-fei/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/ai-fei/",
+      "title": "港中文 MAE · AI Fei 艾飛 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9ad558cd5b78b31ce867d37e3d08b99a424d86d73dcf98961d6827d3f1dd400c",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor feiai@mae；官网研究概述：Electrolyte design Electrochemical interfaces Energy storage systems"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-au-kwok-wai-samuel-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/au-kwok-wai-samuel/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/au-kwok-wai-samuel/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/au-kwok-wai-samuel/",
+      "title": "港中文 MAE · AU Kwok Wai Samuel 歐國威 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a1431b13de5534a19c21d8bb9ec1a5e4a29038b232df7babef9dd04981eb48d5",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor samuelau@mae；官网研究概述：Medical Robotics Bioinspired Robotics Control System Design Mechatronics System Development Projects Design a"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-chen-benmei-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/chen-benmei/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-benmei/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-benmei/",
+      "title": "港中文 MAE · Ben M. CHEN 陳本美 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1e0bbf1b3583eea1460f4bc41826398ec9e744cdb9257421866a01c9d2871e95",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Choh-Ming Li Professor of Mechanical and Automation Engineering, De；官网研究概述：are in unmanned systems and their applications. Professor Chen is an IEEE Fellow and Fellow of Academy of Engineering, Singapore. He has authored/co-authored hu…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-chen-chun-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/chen-chun/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-chun/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-chun/",
+      "title": "港中文 MAE · CHEN Chun 陳淳 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "75b3362175276c66feeea7d26f3f85c40f86b57b8de981c706609d419ba82758",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor, Vice-Chairman (Undergraduate) chunchen；官网研究概述：include indoor air quality, energy-efficient buildings, aerosol dynamics, and airborne infectious disease transmission. Research Interests Indoor air quality Ae…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-chen-fei-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/chen-fei/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-fei/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-fei/",
+      "title": "港中文 MAE · CHEN Fei 陳翡 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bee0a7b6563c0e3477e74345f1bc084e9e788aa184daf9c35beb2fc8adc6e34c",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor, Vice-Chairman (Outreach), MSc Programm；官网研究概述：lies in robot mobile manipulation, robot grasping and manipulation, human-robot collaboration. He is an IEEE Senior Member. He is co-chair of IEEE Robotics and …"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-chen-shih-chi-2-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/chen-shih-chi-2/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-shih-chi-2/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-shih-chi-2/",
+      "title": "港中文 MAE · CHEN Shih-Chi 陳世祈 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "559b0b56d09f7bc2c40e7bd4de9f57a9813926e8ff4c6d00b62878b943bfcf9b",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor scchen@mae；官网研究概述：include ultrafast laser applications, biomedical optics, precision engineering, and nanomanufacturing. Prof. Chen is a member of the American Society for Precis…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-chen-xi-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/chen-xi/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-xi/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-xi/",
+      "title": "港中文 MAE · CHEN Xi 陳曦 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0c0b262c0300fa9a419b12eb70ad3d9e0cf9df759fe4d091abf66c10e30fee99",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor xichen@mae；官网研究概述：Smart city Built environment modelling Digital twin Renewable application in buildings Projects Aerial thermography of building envelopes for neighborhood-scale…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-cheng-shing-shin-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/cheng-shing-shin/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/cheng-shing-shin/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/cheng-shing-shin/",
+      "title": "港中文 MAE · CHENG Shing Shin Bernard 鄭勳仁 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d1d4d00db3efb8b12849251b1a517e66e52bd956ca971d60d9da8927ddb2c603",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor sscheng@mae；官网研究概述：include flexible surgical robotics, image-guided surgical systems, medical devices, smart actuators, and artificial intelligence in medicine. His work has been …"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-chenyue-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/chenyue/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/chenyue/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/chenyue/",
+      "title": "港中文 MAE · CHEN Yue 陳玥 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3e92e94eee9148d554608910b11497516bacd0e778438af259e93ef08134f4f4",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor yuechen@mae；官网研究概述：Smart grid and smart city Trustworthy AI and optimization Quantum computing Projects NSFC/RGC Joint Research Scheme, Trustworthy “computing-energy” co-optimizat…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-fangguoxin-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/fangguoxin/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/fangguoxin/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/fangguoxin/",
+      "title": "港中文 MAE · FANG Guoxin 方國鑫 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "96f706740d9fd640af1f5fb536d9e36f4dbc7a9b49d50da1c8c7a4dead8154dc",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor guoxinfang@mae；官网研究概述：Geometric Computing Computational Design Advanced Manufacturing Robotics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-han-dongkun-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/han-dongkun/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/han-dongkun/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/han-dongkun/",
+      "title": "港中文 MAE · HAN Dongkun 韓東昆 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c686d9214f907a0b1f2c4216f03506b0bc1fd9d5fc58dbbcc3d1262044f6ce62",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Senior Lecturer dkhan@mae；官网研究概述：Artificial Intelligence Technology for Engineering"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-he-qiguang-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/he-qiguang/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/he-qiguang/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/he-qiguang/",
+      "title": "港中文 MAE · HE Qiguang 何奇洸 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "15627bc4337548c09297a9c8f3c48403af8177d711f8704bddb409fa37c97989",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor qghe@mae；官网研究概述：Smart Materials and Structures Soft Robotics Mechanical Metamaterials Mechanical Intelligence"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-huang-jie-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/huang-jie/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/huang-jie/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/huang-jie/",
+      "title": "港中文 MAE · HUANG Jie 黃捷 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c1736b4b12c26e802f60b05ecd2b852915ce5dff207a1e445c354c72201dd244",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor of Mechanical and Automation Engin；官网研究概述：Control theory and applications Guidance and control of flight vehicl"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-kwok-ka-wai-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/kwok-ka-wai/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/kwok-ka-wai/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/kwok-ka-wai/",
+      "title": "港中文 MAE · KWOK Ka Wai 郭嘉威 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3d8133cadc4bc322362cc8852c94e51079a80f8459d43f215634755fc1ac8cc5",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor, MSc Programme Director in Mechani；官网研究概述：focus on surgical robotics, intra-operative image processing, and their uses of control and intelligent systems. He has participated in various designs of robot…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-lam-hiu-fung-alan-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/lam-hiu-fung-alan/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/lam-hiu-fung-alan/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/lam-hiu-fung-alan/",
+      "title": "港中文 MAE · LAM Hiu-fung Alan, JP 林曉鋒 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7116b9b611fe7cecbe5c444afb81fa7b108041aa3172aef017786a61b16469e3",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor Coordinator for Alumni and Industr；官网研究概述：AIoT GenAI Sensor Technology and Applications Wireless Network, System Design Signal Processing Machine Intelligent Manufacturing and Commercialisation"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-lau-darwin-tat-ming-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/lau-darwin-tat-ming/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/lau-darwin-tat-ming/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/lau-darwin-tat-ming/",
+      "title": "港中文 MAE · LAU Darwin Tat Ming 劉達銘 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b269d97578eafb2c9b16ce599e5b0af52da7f9ab184fd4b7ba11218b08da75fc",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor, Associate Dean (Student Affairs) darwi；官网研究概述：research focuses on topics in bio-inspired and novel robot manipulators including musculoskeletal and humanoid robots, cable-driven robots, biomechatronic syste…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-lau-siu-hong-alex-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/lau-siu-hong-alex/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/lau-siu-hong-alex/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/lau-siu-hong-alex/",
+      "title": "港中文 MAE · LAU Siu Hong Alex 劉兆康 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e64769b31b37a23cc392c9034945e154c94b493403c0aed3bfff7553bd06bb2c",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Lecturer alexlau@mae；官网研究概述：Animal Gliding Flight Computational Aeroacoustics Theoretical Aeroacoustics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-li-yiyang-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/li-yiyang/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/li-yiyang/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/li-yiyang/",
+      "title": "港中文 MAE · LI Yiyang 李奕陽 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "40209c4ee2a724c6c0086654f054b9f8096bd742f6448961a7318837c2930f08",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Senior Lecturer yli@mae；官网研究概述：Structural health monitoring Noise and vibration control Algorithm optimization Smart structures"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-li-zhongyu-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/li-zhongyu/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/li-zhongyu/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/li-zhongyu/",
+      "title": "港中文 MAE · LI Zhongyu 李鐘毓 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4470318ab577e195840dad408dc7b1702c94b80ba3ca7dee26421e4a5df6f9a4",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor zhongyuli@cuhk；官网研究概述：Legged and Humanoid Robotics Robot Learning and Embodied AI Safety-Critical Control Learning for Control"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-liao-shuheng-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/liao-shuheng/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/liao-shuheng/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/liao-shuheng/",
+      "title": "港中文 MAE · LIAO Shuheng 廖書恆 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3b9550658b39378f09590a8d840a949e89f4f0ec6c2f128fc71d69b0bc1b8dd6",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor shuhengliao@cuhk；官网研究概述：Additive Manufacturing Intelligent Process monitoring and control Physics-informed Machine Learning Computational Mechanics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-liao-wei-hsin-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/liao-wei-hsin/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/liao-wei-hsin/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/liao-wei-hsin/",
+      "title": "港中文 MAE · LIAO Wei-Hsin 廖維新 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7dbafbfeb48912b0ebc889c0b8cd65ede7688c0faaccdc4701f052a146ec4610",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Choh-Ming Li Professor of Mechanical and Automation Engineering, Di；官网研究概述：Mechanical and Automation Engineering"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-lin-xiaodie-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/lin-xiaodie/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/lin-xiaodie/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/lin-xiaodie/",
+      "title": "港中文 MAE · LIN Xiaodie 林小蝶 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ebdb84c064f8f07e1fbb5058da8ce2ca77ccf1c5853b9a9065ec6c0941acd2d4",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor xdlin@mae；官网研究概述：Quantum information and quantum computing Quantum metrology Quantum machine learning"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-liu-xiaohua-%e5%8a%89%e6%9b%89%e8%8f%af-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/liu-xiaohua-%e5%8a%89%e6%9b%89%e8%8f%af/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/liu-xiaohua-%e5%8a%89%e6%9b%89%e8%8f%af/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/liu-xiaohua-%e5%8a%89%e6%9b%89%e8%8f%af/",
+      "title": "港中文 MAE · LIU Xiaohua 劉曉華 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bea00f86263c91bf2d1f8582c96d263f3d60a517c14dc89bb297086bc3d1a6a5",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor xiaohualiu@mae；官网研究概述：include compression molding of glass optics and injection molding of high precision polymer optics. She has more than 20 referred journal"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-liu-yun-hui-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/liu-yun-hui/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/liu-yun-hui/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/liu-yun-hui/",
+      "title": "港中文 MAE · LIU Yun-hui 劉雲輝 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "da10649aedad76f7b7069b58ed165f7bc36ab6431fdd1eab7ccd3253cbf8e553",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Choh-Ming Li Professor of Mechanical and Automation Engineering, Di；官网研究概述：include vision-based robotics, medical robotics, and machine intelligence. He has published over 500 papers in refereed journals and conference proceedings and …"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-lu-yi-chun-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/lu-yi-chun/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/lu-yi-chun/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/lu-yi-chun/",
+      "title": "港中文 MAE · LU Yi-Chun 盧怡君 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c49a46654ff964ab91571f58ea4058fcdeba5994e54db6ec8a8a0827c140bdec",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor yichunlu@mae；官网研究概述：centers on developing fundamental understandings and material design principles for clean energy storage and conversion. In particular, her research group focus…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-pan-zini-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/pan-zini/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/pan-zini/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/pan-zini/",
+      "title": "港中文 MAE · PAN Zini 潘紫霓 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8ac03e36face69670e6d540cbe9e136d9665f30eb7558298d12105277c29d073",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Lecturer znpan@mae；官网研究概述：include cooperative control, networked systems, and their applications. TOP Disclaimer & Privacy Policy Faculty of Engineering"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-ren-wei-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/ren-wei/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/ren-wei/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/ren-wei/",
+      "title": "港中文 MAE · REN Wei 任偉 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5206cc0319128f690f3f52822c3c5af2204974f6f4b0fd197675ee0207163002",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor, EEEN Programme Director, Assistan；官网研究概述：Laser diagnostics Sensors and actuators Chemical sensing Combustion and propulsion Projects Mid-infrared photoacoustic and photothermal spectroscopy Combustion …"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-song-xu-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/song-xu/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/song-xu/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/song-xu/",
+      "title": "港中文 MAE · SONG Xu 宋旭 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "34616fceeb6844a0a2a0f0d9fb447056c043adbc3aef983447650c06d37c395a",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor xsong@mae；官网研究概述：Residual stress analysis and deformation mechanism study Micro/meso manufacturing processes Physically-based finite element simulation Design for Additive Manuf…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-xiangyu-chu-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/xiangyu-chu/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/xiangyu-chu/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/xiangyu-chu/",
+      "title": "港中文 MAE · Chu Xiangyu 楚翔宇 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "250be77cb4fa83ce56455199a1c1ff84b2dc5c79bbdf4cc57814e33c7a8799f4",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor xiangyuchu@cuhk；官网研究概述：Robotic Systems Mechanisms and Control Robot Learning Robot Applications"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-xu-dongyan-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/xu-dongyan/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/xu-dongyan/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/xu-dongyan/",
+      "title": "港中文 MAE · XU Dongyan 徐東艷 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bbf4321db30d2ba983ce6e80a5c7f38ef5bc1758a415f300aedc7d31397419b8",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor dyxu@mae；官网研究概述：include nanoscale thermal transport, thermal energy harvesting, boiling heat transfer, and flexible tactile and thermal sensing. Research Interests Micro/Nanosc…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-xu-yangsheng-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/xu-yangsheng/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/xu-yangsheng/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/xu-yangsheng/",
+      "title": "港中文 MAE · XU Yangsheng 徐揚生 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f9a8f2fe521b056a3a818aad35086c0985a4608cba44c9993e556da986ecf09f",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor of Automation and Computer-Aided E；官网研究概述：include robotics, intelligent systems and artificial intelligence. He has been interested in space robotics, service robotics, robot language, wearable interfac…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-xu-yunjian-1-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/xu-yunjian-1/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/xu-yunjian-1/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/xu-yunjian-1/",
+      "title": "港中文 MAE · XU Yunjian 徐云建 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8cb7d57b21554ed969071c17fcc1d37bf5701ecf625be8d141d56fcf136bc94e",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor yjxu@mae；官网研究概述：Stochastic optimal control Safe reinforcement learning Power system optimization and control Mechanism design for electricity markets"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-yam-yeung-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/yam-yeung/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/yam-yeung/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/yam-yeung/",
+      "title": "港中文 MAE · YAM Yeung 任揚 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0b17a9eed33e5b3af0545ce31e80984ede1637ba28f81f72ef0f0ef413c9dc13",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor, Director of CUHK Shenzhen Researc；官网研究概述：include artificial intelligence, surgical robotics, computational control, and smart manufacturing. He has published over 250 technical papers in his fields of …"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-yang-chaoyu-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/yang-chaoyu/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/yang-chaoyu/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/yang-chaoyu/",
+      "title": "港中文 MAE · YANG Chaoyu 楊超宇 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bda37dcc4a98687f50fc1080ad81e29bfef12ccc88114984dac00682e7470f85",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor cyyang@mae；官网研究概述：Microfluidics Microrobots Nature-inspired engineering Wettability Droplets Projects Bio-inspired jellyfish from microfluidics for water decontamination, Nationa…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-yuan-haidong-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/yuan-haidong/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/yuan-haidong/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/yuan-haidong/",
+      "title": "港中文 MAE · YUAN Haidong 袁海東 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e7ef623ad666a1160bd84696a2a3e3e7d59419e56fb2def672701e7d0527ce5b",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor hdyuan@mae；官网研究概述：Dynamical System and Control Theory Modeling and Control of Systems at Micro, Nano and Mesoscopic Scale Quantum Information and Quantum Computing Complex System…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-zhang-li-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/zhang-li/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/zhang-li/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/zhang-li/",
+      "title": "港中文 MAE · ZHANG Li 張立 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "34757a840c192969cbd8ff64a937214f6d6eb111a9c1a9e34e8090e7380703ee",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor, Vice-Chairman (Graduate) lizhang@；官网研究概述：include small-scale robotics and their applications for translational biomedicine. He has authored or co-authored over 400"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-zhang-weizhao-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/zhang-weizhao/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/zhang-weizhao/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/zhang-weizhao/",
+      "title": "港中文 MAE · ZHANG Weizhao 張為昭 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b7f7d70561d58921425d88bff96634f142dbb183dd16a435c33438b43d066deb",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor wzzhang@mae；官网研究概述：Composite Materials Advanced Manufacturing Computational Mechanics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mae-zhao-huan-profile-20261203",
+      "url": "https://www4.mae.cuhk.edu.hk/peoples/zhao-huan/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/peoples/zhao-huan/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/peoples/zhao-huan/",
+      "title": "港中文 MAE · ZHAO Huan 趙歡 – 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c2e31b403d5c9817c83b9876dc9fdf8f20e08c2f61a0f5dc9bf64afbb97bd82d",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor huanzhao@mae；官网研究概述：Gait analysis of human walking Intelligent diagnosis of Parkinson’s disease Dynamic modeling of human walking"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-mae-academic-staff",
+      "universityId": "cuhk",
+      "unit": "机械与自动化工程学系（MAE）· Academic Staff",
+      "url": "https://www4.mae.cuhk.edu.hk/people/academic-staff/",
+      "sourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Academic Staff 页面全部 38 位教职人员已完整列入并逐页实读（24 位新增 + 14 位沿用既有 MAE/BME ID 更新）。",
+      "profileLinksObserved": 38,
+      "census": {
+        "observedTotal": 38,
+        "profilesRead": 38,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "AI Fei 艾飛 –",
+            "directoryPosition": "Assistant Professor feiai@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/ai-fei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-ai-fei-profile-20261203",
+            "facultyId": "cuhk-mae-fei-ai"
+          },
+          {
+            "name": "AU Kwok Wai Samuel 歐國威 –",
+            "directoryPosition": "Professor samuelau@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/au-kwok-wai-samuel/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-au-kwok-wai-samuel-profile-20261203",
+            "facultyId": "wide-cuhk-samuel-au"
+          },
+          {
+            "name": "Ben M. CHEN 陳本美 –",
+            "directoryPosition": "Choh-Ming Li Professor of Mechanical and Automation Engineering, De",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-benmei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-chen-benmei-profile-20261203",
+            "facultyId": "wide-cuhk-ben-m-chen"
+          },
+          {
+            "name": "CHEN Chun 陳淳 –",
+            "directoryPosition": "Associate Professor, Vice-Chairman (Undergraduate) chunchen",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-chun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-chen-chun-profile-20261203",
+            "facultyId": "cuhk-mae-chen-chun"
+          },
+          {
+            "name": "CHEN Fei 陳翡 –",
+            "directoryPosition": "Associate Professor, Vice-Chairman (Outreach), MSc Programm",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-fei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-chen-fei-profile-20261203",
+            "facultyId": "wide-cuhk-fei-chen"
+          },
+          {
+            "name": "CHEN Shih-Chi 陳世祈 –",
+            "directoryPosition": "Professor scchen@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-shih-chi-2/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-chen-shih-chi-2-profile-20261203",
+            "facultyId": "cuhk-bme-28"
+          },
+          {
+            "name": "CHEN Xi 陳曦 –",
+            "directoryPosition": "Assistant Professor xichen@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-xi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-chen-xi-profile-20261203",
+            "facultyId": "cuhk-mae-chen-xi"
+          },
+          {
+            "name": "CHENG Shing Shin Bernard 鄭勳仁 –",
+            "directoryPosition": "Associate Professor sscheng@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/cheng-shing-shin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-cheng-shing-shin-profile-20261203",
+            "facultyId": "cuhk-mae-cheng-shing-shin"
+          },
+          {
+            "name": "CHEN Yue 陳玥 –",
+            "directoryPosition": "Assistant Professor yuechen@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/chenyue/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-chenyue-profile-20261203",
+            "facultyId": "cuhk-mae-yue-chen"
+          },
+          {
+            "name": "FANG Guoxin 方國鑫 –",
+            "directoryPosition": "Assistant Professor guoxinfang@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/fangguoxin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-fangguoxin-profile-20261203",
+            "facultyId": "cuhk-mae-fangguoxin"
+          },
+          {
+            "name": "HAN Dongkun 韓東昆 –",
+            "directoryPosition": "Senior Lecturer dkhan@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/han-dongkun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-han-dongkun-profile-20261203",
+            "facultyId": "cuhk-mae-dongkun-han"
+          },
+          {
+            "name": "HE Qiguang 何奇洸 –",
+            "directoryPosition": "Assistant Professor qghe@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/he-qiguang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-he-qiguang-profile-20261203",
+            "facultyId": "cuhk-mae-he-qiguang"
+          },
+          {
+            "name": "HUANG Jie 黃捷 –",
+            "directoryPosition": "Professor of Mechanical and Automation Engin",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/huang-jie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-huang-jie-profile-20261203",
+            "facultyId": "cuhk-mae-huang-jie"
+          },
+          {
+            "name": "KWOK Ka Wai 郭嘉威 –",
+            "directoryPosition": "Professor, MSc Programme Director in Mechani",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/kwok-ka-wai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-kwok-ka-wai-profile-20261203",
+            "facultyId": "cuhk-mae-kwok-ka-wai"
+          },
+          {
+            "name": "LAM Hiu-fung Alan, JP 林曉鋒 –",
+            "directoryPosition": "Professor Coordinator for Alumni and Industr",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/lam-hiu-fung-alan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-lam-hiu-fung-alan-profile-20261203",
+            "facultyId": "cuhk-mae-lam-hiu-fung-alan"
+          },
+          {
+            "name": "LAU Darwin Tat Ming 劉達銘 –",
+            "directoryPosition": "Associate Professor, Associate Dean (Student Affairs) darwi",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/lau-darwin-tat-ming/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-lau-darwin-tat-ming-profile-20261203",
+            "facultyId": "wide-cuhk-darwin-lau"
+          },
+          {
+            "name": "LAU Siu Hong Alex 劉兆康 –",
+            "directoryPosition": "Lecturer alexlau@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/lau-siu-hong-alex/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-lau-siu-hong-alex-profile-20261203",
+            "facultyId": "cuhk-mae-lau-siu-hong-alex"
+          },
+          {
+            "name": "LI Yiyang 李奕陽 –",
+            "directoryPosition": "Senior Lecturer yli@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/li-yiyang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-li-yiyang-profile-20261203",
+            "facultyId": "cuhk-mae-li-yiyang"
+          },
+          {
+            "name": "LI Zhongyu 李鐘毓 –",
+            "directoryPosition": "Assistant Professor zhongyuli@cuhk",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/li-zhongyu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-li-zhongyu-profile-20261203",
+            "facultyId": "wide-cuhk-zhongyu-li"
+          },
+          {
+            "name": "LIAO Shuheng 廖書恆 –",
+            "directoryPosition": "Assistant Professor shuhengliao@cuhk",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/liao-shuheng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-liao-shuheng-profile-20261203",
+            "facultyId": "cuhk-mae-liao-shuheng"
+          },
+          {
+            "name": "LIAO Wei-Hsin 廖維新 –",
+            "directoryPosition": "Choh-Ming Li Professor of Mechanical and Automation Engineering, Di",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/liao-wei-hsin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-liao-wei-hsin-profile-20261203",
+            "facultyId": "cuhk-mae-liao-wei-hsin"
+          },
+          {
+            "name": "LIN Xiaodie 林小蝶 –",
+            "directoryPosition": "Assistant Professor xdlin@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/lin-xiaodie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-lin-xiaodie-profile-20261203",
+            "facultyId": "cuhk-mae-lin-xiaodie"
+          },
+          {
+            "name": "LIU Xiaohua 劉曉華 –",
+            "directoryPosition": "Assistant Professor xiaohualiu@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/liu-xiaohua-%e5%8a%89%e6%9b%89%e8%8f%af/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-liu-xiaohua-%e5%8a%89%e6%9b%89%e8%8f%af-profile-20261203",
+            "facultyId": "cuhk-mae-liu-xiaohua-%e5%8a%89%e6%9b%89%e8%8f%af"
+          },
+          {
+            "name": "LIU Yun-hui 劉雲輝 –",
+            "directoryPosition": "Choh-Ming Li Professor of Mechanical and Automation Engineering, Di",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/liu-yun-hui/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-liu-yun-hui-profile-20261203",
+            "facultyId": "cuhk-mae-liu-yun-hui"
+          },
+          {
+            "name": "LU Yi-Chun 盧怡君 –",
+            "directoryPosition": "Professor yichunlu@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/lu-yi-chun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-lu-yi-chun-profile-20261203",
+            "facultyId": "cuhk-mae-lu-yi-chun"
+          },
+          {
+            "name": "PAN Zini 潘紫霓 –",
+            "directoryPosition": "Lecturer znpan@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/pan-zini/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-pan-zini-profile-20261203",
+            "facultyId": "cuhk-mae-pan-zini"
+          },
+          {
+            "name": "REN Wei 任偉 –",
+            "directoryPosition": "Professor, EEEN Programme Director, Assistan",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/ren-wei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-ren-wei-profile-20261203",
+            "facultyId": "cuhk-mae-ren-wei"
+          },
+          {
+            "name": "SONG Xu 宋旭 –",
+            "directoryPosition": "Associate Professor xsong@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/song-xu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-song-xu-profile-20261203",
+            "facultyId": "cuhk-mae-song-xu"
+          },
+          {
+            "name": "Chu Xiangyu 楚翔宇 –",
+            "directoryPosition": "Assistant Professor xiangyuchu@cuhk",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/xiangyu-chu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-xiangyu-chu-profile-20261203",
+            "facultyId": "cuhk-mae-xiangyu-chu"
+          },
+          {
+            "name": "XU Dongyan 徐東艷 –",
+            "directoryPosition": "Professor dyxu@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/xu-dongyan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-xu-dongyan-profile-20261203",
+            "facultyId": "cuhk-mae-xu-dongyan"
+          },
+          {
+            "name": "XU Yangsheng 徐揚生 –",
+            "directoryPosition": "Professor of Automation and Computer-Aided E",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/xu-yangsheng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-xu-yangsheng-profile-20261203",
+            "facultyId": "cuhk-mae-xu-yangsheng"
+          },
+          {
+            "name": "XU Yunjian 徐云建 –",
+            "directoryPosition": "Associate Professor yjxu@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/xu-yunjian-1/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-xu-yunjian-1-profile-20261203",
+            "facultyId": "wide-cuhk-yunjian-xu"
+          },
+          {
+            "name": "YAM Yeung 任揚 –",
+            "directoryPosition": "Professor, Director of CUHK Shenzhen Researc",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/yam-yeung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-yam-yeung-profile-20261203",
+            "facultyId": "cuhk-mae-yam-yeung"
+          },
+          {
+            "name": "YANG Chaoyu 楊超宇 –",
+            "directoryPosition": "Assistant Professor cyyang@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/yang-chaoyu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-yang-chaoyu-profile-20261203",
+            "facultyId": "cuhk-mae-chaoyu-yang"
+          },
+          {
+            "name": "YUAN Haidong 袁海東 –",
+            "directoryPosition": "Professor hdyuan@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/yuan-haidong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-yuan-haidong-profile-20261203",
+            "facultyId": "cuhk-mae-yuan-haidong"
+          },
+          {
+            "name": "ZHANG Li 張立 –",
+            "directoryPosition": "Professor, Vice-Chairman (Graduate) lizhang@",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/zhang-li/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-zhang-li-profile-20261203",
+            "facultyId": "cuhk-bme-52"
+          },
+          {
+            "name": "ZHANG Weizhao 張為昭 –",
+            "directoryPosition": "Associate Professor wzzhang@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/zhang-weizhao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-zhang-weizhao-profile-20261203",
+            "facultyId": "cuhk-mae-zhang-weizhao"
+          },
+          {
+            "name": "ZHAO Huan 趙歡 –",
+            "directoryPosition": "Assistant Professor huanzhao@mae",
+            "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/zhao-huan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mae-zhao-huan-profile-20261203",
+            "facultyId": "cuhk-mae-huan-zhao"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "机械与自动化工程学系（MAE）· Academic Staff",
+      "url": "https://www4.mae.cuhk.edu.hk/people/academic-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "scopeNote": "全部 38 位教职人员已逐页核读（24 位新增 + 14 位沿用既有 ID 更新）；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-mae-chen-chun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "CHEN Chun 陳淳 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Associate Professor, Vice-Chairman (Undergraduate) chunchen",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-chun/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-chun/",
+      "summary": "官网研究概述：include indoor air quality, energy-efficient buildings, aerosol dynamics, and airborne infectious disease transmission. Research Interests Indoor air quality Ae…",
+      "researchKeywords": [
+        "include indoor air quality, energy-efficient buildings, aerosol dynami"
+      ],
+      "topics": [
+        "材料与能源",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cuhk-mae-chen-chun-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-chen-chun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-chen-chun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-chen-xi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "CHEN Xi 陳曦 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Assistant Professor xichen@mae",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-xi/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/chen-xi/",
+      "summary": "官网研究概述：Smart city Built environment modelling Digital twin Renewable application in buildings Projects Aerial thermography of building envelopes for neighborhood-scale…",
+      "researchKeywords": [
+        "Smart city Built environment modelling Digital twin Renewable applicat"
+      ],
+      "topics": [
+        "机器人与控制",
+        "土木与机械工程",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cuhk-mae-chen-xi-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-chen-xi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-chen-xi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-cheng-shing-shin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "CHENG Shing Shin Bernard 鄭勳仁 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Associate Professor sscheng@mae",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/cheng-shing-shin/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/cheng-shing-shin/",
+      "summary": "官网研究概述：include flexible surgical robotics, image-guided surgical systems, medical devices, smart actuators, and artificial intelligence in medicine. His work has been …",
+      "researchKeywords": [
+        "Journal o"
+      ],
+      "topics": [
+        "机器人与控制",
+        "生物医学与健康",
+        "材料与能源",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cuhk-mae-cheng-shing-shin-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-cheng-shing-shin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-cheng-shing-shin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-fangguoxin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "FANG Guoxin 方國鑫 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Assistant Professor guoxinfang@mae",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/fangguoxin/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/fangguoxin/",
+      "summary": "官网研究概述：Geometric Computing Computational Design Advanced Manufacturing Robotics",
+      "researchKeywords": [
+        "Geometric Computing Computational Design Advanced Manufacturing Robotics"
+      ],
+      "topics": [
+        "机器人与控制",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "cuhk-mae-fangguoxin-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-fangguoxin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-fangguoxin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-he-qiguang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "HE Qiguang 何奇洸 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Assistant Professor qghe@mae",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/he-qiguang/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/he-qiguang/",
+      "summary": "官网研究概述：Smart Materials and Structures Soft Robotics Mechanical Metamaterials Mechanical Intelligence",
+      "researchKeywords": [
+        "Smart Materials and Structures Soft Robotics Mechanical Metamaterials"
+      ],
+      "topics": [
+        "机器人与控制",
+        "土木与机械工程",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cuhk-mae-he-qiguang-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-he-qiguang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-he-qiguang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-huang-jie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "HUANG Jie 黃捷 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Professor of Mechanical and Automation Engin",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/huang-jie/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/huang-jie/",
+      "summary": "官网研究概述：Control theory and applications Guidance and control of flight vehicl",
+      "researchKeywords": [
+        "Control theory and applications Guidance and control of flight vehicl"
+      ],
+      "topics": [
+        "机器人与控制",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "cuhk-mae-huang-jie-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-huang-jie-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-huang-jie-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-kwok-ka-wai",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "KWOK Ka Wai 郭嘉威 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Professor, MSc Programme Director in Mechani",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/kwok-ka-wai/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/kwok-ka-wai/",
+      "summary": "官网研究概述：focus on surgical robotics, intra-operative image processing, and their uses of control and intelligent systems. He has participated in various designs of robot…",
+      "researchKeywords": [
+        "focus on surgical robotics, intra-operative image processing, and thei"
+      ],
+      "topics": [
+        "机器人与控制",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-mae-kwok-ka-wai-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-kwok-ka-wai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-kwok-ka-wai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-lam-hiu-fung-alan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "LAM Hiu-fung Alan, JP 林曉鋒 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Professor Coordinator for Alumni and Industr",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/lam-hiu-fung-alan/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/lam-hiu-fung-alan/",
+      "summary": "官网研究概述：AIoT GenAI Sensor Technology and Applications Wireless Network, System Design Signal Processing Machine Intelligent Manufacturing and Commercialisation",
+      "researchKeywords": [
+        "AIoT GenAI Sensor Technology and Applications Wireless Network"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "人工智能",
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "cuhk-mae-lam-hiu-fung-alan-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-lam-hiu-fung-alan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-lam-hiu-fung-alan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-lau-siu-hong-alex",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "LAU Siu Hong Alex 劉兆康 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Lecturer alexlau@mae",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/lau-siu-hong-alex/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/lau-siu-hong-alex/",
+      "summary": "官网研究概述：Animal Gliding Flight Computational Aeroacoustics Theoretical Aeroacoustics",
+      "researchKeywords": [
+        "Animal Gliding Flight Computational Aeroacoustics Theoretical Aeroacoustics"
+      ],
+      "topics": [
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "cuhk-mae-lau-siu-hong-alex-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-lau-siu-hong-alex-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-lau-siu-hong-alex-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer alexlau@mae，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "cuhk-mae-li-yiyang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "LI Yiyang 李奕陽 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Senior Lecturer yli@mae",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/li-yiyang/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/li-yiyang/",
+      "summary": "官网研究概述：Structural health monitoring Noise and vibration control Algorithm optimization Smart structures",
+      "researchKeywords": [
+        "Structural health monitoring Noise and vibration control Algorithm opt"
+      ],
+      "topics": [
+        "机器人与控制",
+        "土木与机械工程",
+        "生物医学与健康",
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "cuhk-mae-li-yiyang-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-li-yiyang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-li-yiyang-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Senior Lecturer yli@mae，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "cuhk-mae-liao-shuheng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "LIAO Shuheng 廖書恆 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Assistant Professor shuhengliao@cuhk",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/liao-shuheng/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/liao-shuheng/",
+      "summary": "官网研究概述：Additive Manufacturing Intelligent Process monitoring and control Physics-informed Machine Learning Computational Mechanics",
+      "researchKeywords": [
+        "Additive Manufacturing Intelligent Process monitoring and control Phys"
+      ],
+      "topics": [
+        "机器人与控制",
+        "土木与机械工程",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cuhk-mae-liao-shuheng-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-liao-shuheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-liao-shuheng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-liao-wei-hsin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "LIAO Wei-Hsin 廖維新 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Choh-Ming Li Professor of Mechanical and Automation Engineering, Di",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/liao-wei-hsin/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/liao-wei-hsin/",
+      "summary": "官网研究概述：Mechanical and Automation Engineering",
+      "researchKeywords": [
+        "Mechanical and Automation Engineering"
+      ],
+      "topics": [
+        "机器人与控制",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "cuhk-mae-liao-wei-hsin-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-liao-wei-hsin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-liao-wei-hsin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-lin-xiaodie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "LIN Xiaodie 林小蝶 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Assistant Professor xdlin@mae",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/lin-xiaodie/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/lin-xiaodie/",
+      "summary": "官网研究概述：Quantum information and quantum computing Quantum metrology Quantum machine learning",
+      "researchKeywords": [
+        "Quantum information and quantum computing Quantum metrology Quantum ma"
+      ],
+      "topics": [
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cuhk-mae-lin-xiaodie-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-lin-xiaodie-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-lin-xiaodie-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-liu-xiaohua-%e5%8a%89%e6%9b%89%e8%8f%af",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "LIU Xiaohua 劉曉華 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Assistant Professor xiaohualiu@mae",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/liu-xiaohua-%e5%8a%89%e6%9b%89%e8%8f%af/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/liu-xiaohua-%e5%8a%89%e6%9b%89%e8%8f%af/",
+      "summary": "官网研究概述：include compression molding of glass optics and injection molding of high precision polymer optics. She has more than 20 referred journal",
+      "researchKeywords": [
+        "include compression molding of glass optics and injection molding of h"
+      ],
+      "topics": [
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cuhk-mae-liu-xiaohua-%e5%8a%89%e6%9b%89%e8%8f%af-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-liu-xiaohua-%e5%8a%89%e6%9b%89%e8%8f%af-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-liu-xiaohua-%e5%8a%89%e6%9b%89%e8%8f%af-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-liu-yun-hui",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "LIU Yun-hui 劉雲輝 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Choh-Ming Li Professor of Mechanical and Automation Engineering, Di",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/liu-yun-hui/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/liu-yun-hui/",
+      "summary": "官网研究概述：include vision-based robotics, medical robotics, and machine intelligence. He has published over 500 papers in refereed journals and conference proceedings and …",
+      "researchKeywords": [
+        "include vision-based robotics, medical robotics, and machine intellige"
+      ],
+      "topics": [
+        "机器人与控制",
+        "土木与机械工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-mae-liu-yun-hui-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-liu-yun-hui-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-liu-yun-hui-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-lu-yi-chun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "LU Yi-Chun 盧怡君 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Professor yichunlu@mae",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/lu-yi-chun/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/lu-yi-chun/",
+      "summary": "官网研究概述：centers on developing fundamental understandings and material design principles for clean energy storage and conversion. In particular, her research group focus…",
+      "researchKeywords": [
+        "redox-a"
+      ],
+      "topics": [
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cuhk-mae-lu-yi-chun-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-lu-yi-chun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-lu-yi-chun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-pan-zini",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "PAN Zini 潘紫霓 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Lecturer znpan@mae",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/pan-zini/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/pan-zini/",
+      "summary": "官网研究概述：include cooperative control, networked systems, and their applications. TOP Disclaimer & Privacy Policy Faculty of Engineering",
+      "researchKeywords": [
+        "include cooperative control, networked systems, and their applications"
+      ],
+      "topics": [
+        "机器人与控制"
+      ],
+      "sourceIds": [
+        "cuhk-mae-pan-zini-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-pan-zini-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-pan-zini-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer znpan@mae，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "cuhk-mae-ren-wei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "REN Wei 任偉 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Professor, EEEN Programme Director, Assistan",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/ren-wei/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/ren-wei/",
+      "summary": "官网研究概述：Laser diagnostics Sensors and actuators Chemical sensing Combustion and propulsion Projects Mid-infrared photoacoustic and photothermal spectroscopy Combustion …",
+      "researchKeywords": [
+        "Laser diagnostics Sensors and actuators Chemical sensing Combustion an"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "cuhk-mae-ren-wei-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-ren-wei-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-ren-wei-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-song-xu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "SONG Xu 宋旭 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Associate Professor xsong@mae",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/song-xu/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/song-xu/",
+      "summary": "官网研究概述：Residual stress analysis and deformation mechanism study Micro/meso manufacturing processes Physically-based finite element simulation Design for Additive Manuf…",
+      "researchKeywords": [
+        "Residual stress analysis and deformation mechanism study Micro/meso ma"
+      ],
+      "topics": [
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "cuhk-mae-song-xu-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-song-xu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-song-xu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-xu-dongyan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "XU Dongyan 徐東艷 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Professor dyxu@mae",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/xu-dongyan/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/xu-dongyan/",
+      "summary": "官网研究概述：include nanoscale thermal transport, thermal energy harvesting, boiling heat transfer, and flexible tactile and thermal sensing. Research Interests Micro/Nanosc…",
+      "researchKeywords": [
+        "include nanoscale thermal transport, thermal energy harvesting, boilin"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cuhk-mae-xu-dongyan-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-xu-dongyan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-xu-dongyan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-xu-yangsheng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "XU Yangsheng 徐揚生 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Professor of Automation and Computer-Aided E",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/xu-yangsheng/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/xu-yangsheng/",
+      "summary": "官网研究概述：include robotics, intelligent systems and artificial intelligence. He has been interested in space robotics, service robotics, robot language, wearable interfac…",
+      "researchKeywords": [
+        "include robotics, intelligent systems and artificial intelligence. He"
+      ],
+      "topics": [
+        "机器人与控制",
+        "生命科学与生物工程",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cuhk-mae-xu-yangsheng-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-xu-yangsheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-xu-yangsheng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-yam-yeung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "YAM Yeung 任揚 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Professor, Director of CUHK Shenzhen Researc",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/yam-yeung/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/yam-yeung/",
+      "summary": "官网研究概述：include artificial intelligence, surgical robotics, computational control, and smart manufacturing. He has published over 250 technical papers in his fields of …",
+      "researchKeywords": [
+        "include artificial intelligence, surgical robotics, computational cont"
+      ],
+      "topics": [
+        "机器人与控制",
+        "土木与机械工程",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cuhk-mae-yam-yeung-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-yam-yeung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-yam-yeung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-yuan-haidong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "YUAN Haidong 袁海東 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Professor hdyuan@mae",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/yuan-haidong/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/yuan-haidong/",
+      "summary": "官网研究概述：Dynamical System and Control Theory Modeling and Control of Systems at Micro, Nano and Mesoscopic Scale Quantum Information and Quantum Computing Complex System…",
+      "researchKeywords": [
+        "Dynamical System and Control Theory Modeling and Control of Systems at"
+      ],
+      "topics": [
+        "机器人与控制"
+      ],
+      "sourceIds": [
+        "cuhk-mae-yuan-haidong-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-yuan-haidong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-yuan-haidong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mae-zhang-weizhao",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "ZHANG Weizhao 張為昭 –",
+      "department": "机械与自动化工程学系（Department of Mechanical and Automation Engineering）",
+      "directoryRole": "Associate Professor wzzhang@mae",
+      "profileUrl": "https://www4.mae.cuhk.edu.hk/peoples/zhang-weizhao/",
+      "reviewedProfileUrl": "https://www4.mae.cuhk.edu.hk/peoples/zhang-weizhao/",
+      "summary": "官网研究概述：Composite Materials Advanced Manufacturing Computational Mechanics",
+      "researchKeywords": [
+        "Composite Materials Advanced Manufacturing Computational Mechanics"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cuhk-mae-zhang-weizhao-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-zhang-weizhao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mae-zhang-weizhao-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "cuhk-mae-fei-ai",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "sourceIds": [
+        "cuhk-mae-ai-fei-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-ai-fei-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Electrolyte design Electrochemical interfaces Energy storage systems"
+      ],
+      "topics": [
+        "材料与能源"
+      ]
+    },
+    {
+      "id": "wide-cuhk-samuel-au",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "sourceIds": [
+        "cuhk-mae-au-kwok-wai-samuel-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-au-kwok-wai-samuel-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Medical Robotics Bioinspired Robotics Control System Design Mechatroni"
+      ],
+      "topics": [
+        "机器人与控制",
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "wide-cuhk-ben-m-chen",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "sourceIds": [
+        "cuhk-mae-chen-benmei-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-chen-benmei-profile-20261203"
+      ],
+      "researchKeywords": [
+        "are in unmanned systems and their applications. Professor Chen is an I"
+      ],
+      "topics": [
+        "机器人与控制",
+        "土木与机械工程"
+      ]
+    },
+    {
+      "id": "wide-cuhk-fei-chen",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "sourceIds": [
+        "cuhk-mae-chen-fei-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-chen-fei-profile-20261203"
+      ],
+      "researchKeywords": [
+        "lies in robot mobile manipulation, robot grasping and manipulation, hu"
+      ],
+      "topics": [
+        "机器人与控制"
+      ]
+    },
+    {
+      "id": "cuhk-bme-28",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "sourceIds": [
+        "cuhk-mae-chen-shih-chi-2-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-chen-shih-chi-2-profile-20261203"
+      ],
+      "researchKeywords": [
+        "American Society of Mechanical Engineers (ASME)",
+        "SPIE, and the Optical Society (OSA). He receive"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-mae-yue-chen",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "sourceIds": [
+        "cuhk-mae-chenyue-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-chenyue-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Smart grid and smart city Trustworthy AI and optimization Quantum comp"
+      ],
+      "topics": [
+        "材料与能源",
+        "人工智能",
+        "理论与优化"
+      ]
+    },
+    {
+      "id": "cuhk-mae-dongkun-han",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "sourceIds": [
+        "cuhk-mae-han-dongkun-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-han-dongkun-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Artificial Intelligence Technology for Engineering"
+      ],
+      "topics": [
+        "人工智能"
+      ]
+    },
+    {
+      "id": "wide-cuhk-darwin-lau",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "sourceIds": [
+        "cuhk-mae-lau-darwin-tat-ming-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-lau-darwin-tat-ming-profile-20261203"
+      ],
+      "researchKeywords": [
+        "research focuses on topics in bio-inspired and novel robot manipulator"
+      ],
+      "topics": [
+        "机器人与控制",
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "wide-cuhk-zhongyu-li",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "sourceIds": [
+        "cuhk-mae-li-zhongyu-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-li-zhongyu-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Legged and Humanoid Robotics Robot Learning and Embodied AI Safety-Cri"
+      ],
+      "topics": [
+        "机器人与控制",
+        "人工智能"
+      ]
+    },
+    {
+      "id": "cuhk-mae-xiangyu-chu",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "sourceIds": [
+        "cuhk-mae-xiangyu-chu-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-xiangyu-chu-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Robotic Systems Mechanisms and Control Robot Learning Robot Applications"
+      ],
+      "topics": [
+        "机器人与控制"
+      ]
+    },
+    {
+      "id": "wide-cuhk-yunjian-xu",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "sourceIds": [
+        "cuhk-mae-xu-yunjian-1-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-xu-yunjian-1-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Stochastic optimal control Safe reinforcement learning Power system op"
+      ],
+      "topics": [
+        "机器人与控制",
+        "人工智能",
+        "理论与优化"
+      ]
+    },
+    {
+      "id": "cuhk-mae-chaoyu-yang",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "sourceIds": [
+        "cuhk-mae-yang-chaoyu-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-yang-chaoyu-profile-20261203"
+      ],
+      "researchKeywords": [
+        "National Natural Science Foundation of China",
+        "RMB 300,000",
+        "Jan 2023 – Dec 2025 Bio-inspired jellyfish from microfluidics for bi"
+      ],
+      "topics": [
+        "机器人与控制",
+        "土木与机械工程",
+        "生命科学与生物工程"
+      ]
+    },
+    {
+      "id": "cuhk-bme-52",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "sourceIds": [
+        "cuhk-mae-zhang-li-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-zhang-li-profile-20261203"
+      ],
+      "researchKeywords": [
+        "include small-scale robotics and their applications for translational"
+      ],
+      "topics": [
+        "机器人与控制"
+      ]
+    },
+    {
+      "id": "cuhk-mae-huan-zhao",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "sourceIds": [
+        "cuhk-mae-zhao-huan-profile-20261203",
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mae-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mae-zhao-huan-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Gait analysis of human walking Intelligent diagnosis of Parkinson’s di"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    }
+  ]
+}
