@@ -1,0 +1,4624 @@
+{
+  "collegeUnitId": "cuhk-1",
+  "sources": [
+    {
+      "id": "cuhk-arts-chi-dir-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/people/teaching-staff/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/people/teaching-staff/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/people/teaching-staff/",
+      "title": "港中文文学院 · 中国语言及文学系（Department of Chinese Language and Literature）· 官方教学人员名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "42359713a72faa74e9bdeeb843eb2a77ef907ea10efa1690cf9e2063a7cf6971",
+      "scope": "官网英文版教学人员名录全部 65 位教职个人页原始 HTTP 正文已逐页核读（已过滤行政人员与校友条目）。",
+      "claims": [
+        "官网英文版教学人员名录共含 65 位教职人员。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.chi.cuhk.edu.hk/en/profile/ms-leung-wai-sze/",
+        "https://www.chi.cuhk.edu.hk/en/profile/%e5%bc%b5%e5%ad%90%e7%92%87-%e5%8d%9a%e5%a3%ab/",
+        "https://www.chi.cuhk.edu.hk/en/profile/%e6%a2%81%e4%b8%96%e9%9f%9c-%e5%85%88%e7%94%9f/",
+        "https://www.chi.cuhk.edu.hk/en/profile/%e9%bb%83%e9%8c%a6%e9%b5%ac-%e5%8d%9a%e5%a3%ab/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-au-yang-tak-wing/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-mei-yan/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-poon-weng-fong-alex/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-zhou-jianyu/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-ling-ling/",
+        "https://www.chi.cuhk.edu.hk/en/profile/mr-tsang-heung-kam/",
+        "https://www.chi.cuhk.edu.hk/en/profile/mr-chor-koon-fai/",
+        "https://www.chi.cuhk.edu.hk/en/profile/mr-wong-nap-hei/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-lam-chi-chiu/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-cheng-lai-kuen/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-lik-kwan/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-ling-chao/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-chan-s-h-natalia/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-yip-ka-wing/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-yim-chi-sing/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-yau-ting-kit-kevin/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-siu-yung/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-tsz-yan/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-ka-yi/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-man-ying-ha/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-lau-lo/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-lam-lai-ling/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-kwok-kim-fung/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-chan-ning/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-cai-xuanhui/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-yue-hashimoto-anne-4/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-zhang-jian/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-h-samuel/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-ho-man-wui-richard/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-feng-shengli/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-hua-wei/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-hung-yeuk-chun/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-ching-chung-shan/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-cheung-wing-mui/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-teng-shao-hung-tim/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-sun-ye-nan/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-sheng-yihui/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-cui-wendong/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-wong-nim-yan/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-tsui-wai/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-siu-chun-ho/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-deng-dun/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-chan-nicholas-l/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-yim-chi-hung-lawrence/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-tang-xiaobing-max/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-shen-pei/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-poon-ming-kay/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-kwong-ho-yee-connie/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-kwok-bit-chee/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-hoyan-hang-fung-carole/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-ho-che-wah/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-kam-siu/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-ting-yan/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-lai-pit-shun/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-chen-jizhou-jannis/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-leung-shu-fung/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-wun-yu/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-poon-wai-ting/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-lo-ki-wai/",
+        "https://www.chi.cuhk.edu.hk/en/profile/dr-leung-tak-wah/",
+        "https://www.chi.cuhk.edu.hk/en/profile/prof-tang-sze-wing/"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-leung-wai-sze-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/ms-leung-wai-sze/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/ms-leung-wai-sze/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/ms-leung-wai-sze/",
+      "title": "港中文文学院 · 中国语言及文学系 · Leung Wai Sze 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6281de5c945672141f3a43fd81b67c2710a669e247dbc3c980d487b385a658ed",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：Part-time Lecturer, Department of Chinese Language and Literature"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-zhang-zixuan-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/%e5%bc%b5%e5%ad%90%e7%92%87-%e5%8d%9a%e5%a3%ab/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/%e5%bc%b5%e5%ad%90%e7%92%87-%e5%8d%9a%e5%a3%ab/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/%e5%bc%b5%e5%ad%90%e7%92%87-%e5%8d%9a%e5%a3%ab/",
+      "title": "港中文文学院 · 中国语言及文学系 · ZHANG Zixuan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "debada28333627d42fae1b5ddeadcedb5f22ef5e9f07210e4887b8daa8c095fb",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：ZHANG Zixuan’s research mainly spans modern Chinese literature, literary translation and cross-cultural studies, classical poetics, and Chinese classical philology. His research outputs have been published in several aca"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-leung-sai-to-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/%e6%a2%81%e4%b8%96%e9%9f%9c-%e5%85%88%e7%94%9f/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/%e6%a2%81%e4%b8%96%e9%9f%9c-%e5%85%88%e7%94%9f/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/%e6%a2%81%e4%b8%96%e9%9f%9c-%e5%85%88%e7%94%9f/",
+      "title": "港中文文学院 · 中国语言及文学系 · LEUNG Sai To 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "16613e7103cc64df92fd833ee949ee1aed81f5e2582dec01681af675bfb7b349",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Instructor；官网研究方向/简介：Modern and Contemporary Literature / Taiwan Literature / Comparative Literature / Transcultural Studies"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-wong-kam-pang-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/%e9%bb%83%e9%8c%a6%e9%b5%ac-%e5%8d%9a%e5%a3%ab/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/%e9%bb%83%e9%8c%a6%e9%b5%ac-%e5%8d%9a%e5%a3%ab/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/%e9%bb%83%e9%8c%a6%e9%b5%ac-%e5%8d%9a%e5%a3%ab/",
+      "title": "港中文文学院 · 中国语言及文学系 · WONG Kam Pang 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "104ea3535f753a99b5ea4bf99cb29dd14a880f98e183fe343a7b6888901906b4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：Cantonese / Cognitive Linguistics/Sociolinguistics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-au-yang-tak-wing-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-au-yang-tak-wing/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-au-yang-tak-wing/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-au-yang-tak-wing/",
+      "title": "港中文文学院 · 中国语言及文学系 · AU-YANG Tak Wing 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "edc953a1effd1572edfafb9b48b26e5276ead6fe6d656bc76b28f52d5306fdcf",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：宋代詞學／唐宋文人心態／數位人文"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-wong-mei-yan-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-mei-yan/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-mei-yan/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-mei-yan/",
+      "title": "港中文文学院 · 中国语言及文学系 · WONG Mei Yan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "102615b778f7e2ee234fb3b3c239a05f535edb4ab69fcb4efffbb3d5ed09ff79",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：Ancient Chinese Texts / Chinese Philosophy (Confucian and Daoist Thought) / Chinese Intellectual History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-poon-weng-fong-alex-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-poon-weng-fong-alex/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-poon-weng-fong-alex/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-poon-weng-fong-alex/",
+      "title": "港中文文学院 · 中国语言及文学系 · POON Weng Fong Alex 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "219ba64b73c2f91b5dae0e0ecf7c3534722f43907a587e44f503ceda859e4bc1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：唐宋类书 / 古籍整理与校勘 / 域外汉籍"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-zhou-jianyu-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-zhou-jianyu/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-zhou-jianyu/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-zhou-jianyu/",
+      "title": "港中文文学院 · 中国语言及文学系 · ZHOU Jianyu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b75e8d8cda9cffdb2f5d2f198dff41a27f7d83e06e0c22a747aeba8b9b86cc41",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：周建渝教授，1990年獲中國社會科學院研究生院文學博士，1995年獲美國普林斯頓大學哲學博士。先後執教于重慶渝州大學、美國賓夕法尼亞大學、新加坡國立大學、香港中文大學、中山大學中文系（珠海）。曾任香港中文大學人文學科研究所副所長、中文系副主任、教授、研究院中文學部主任、中山大學中文系（珠海）講座教授。出版學術論著有：《才子佳人小說研究》《傳統文學的現代批評》《多重視野中的〈三國志通俗演義〉》《徐陵年譜匯考》《敘事與抒情》，主編《城市文化"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-wong-ling-ling-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-ling-ling/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-ling-ling/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-ling-ling/",
+      "title": "港中文文学院 · 中国语言及文学系 · WONG Ling Ling 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9b514825f2f565d4d301fc7678205addaa28eac6b556041355c28068afa54596",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：Classic Chinese Fiction / Ancient Chinese Literary Theory and Criticism / Chinese Language"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-tsang-heung-kam-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/mr-tsang-heung-kam/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/mr-tsang-heung-kam/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/mr-tsang-heung-kam/",
+      "title": "港中文文学院 · 中国语言及文学系 · TSANG Heung Kam 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ef557a22a6da356a43aad0a9d9f3fecf3f0844ee65e2aa915bc8f58bd6d476c9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：Part-time Lecturer, Department of Chinese Language and Literature"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-chor-koon-fai-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/mr-chor-koon-fai/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/mr-chor-koon-fai/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/mr-chor-koon-fai/",
+      "title": "港中文文学院 · 中国语言及文学系 · CHOR Koon Fai 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "063c2e30091daba250c330f4eee8f343c29d2fa396269775e3f18d73362bc0ef",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Instructor；官网研究方向/简介：Part-time Instructor, Department of Chinese Language and Literature"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-wong-nap-hei-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/mr-wong-nap-hei/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/mr-wong-nap-hei/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/mr-wong-nap-hei/",
+      "title": "港中文文学院 · 中国语言及文学系 · WONG Nap Hei 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f663e4ac22c56e4cbcafd4cb54b964e1981325719eaf50712c8e993aab14b1fb",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：Taiwan Literature / Modern and Contemporary Chinese Literature / Hong Kong Literature Research Interests 台湾文学 / 中国 现 当代文学 / 香港文学"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-lam-chi-chiu-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-lam-chi-chiu/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lam-chi-chiu/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lam-chi-chiu/",
+      "title": "港中文文学院 · 中国语言及文学系 · LAM Chi Chiu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "60fb59bb9d491ff38eb96a261d83bd8946d4d378f6861e62c1d116f19372a215",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：Obtained a doctorate in literature from Beijing Language and Culture University, majoring on modern and contemporary literature. Lam’s research focus includes Shen Congwen and Yu Hua’s novels. Lam’s doctoral dissertation"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-cheng-lai-kuen-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-cheng-lai-kuen/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-cheng-lai-kuen/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-cheng-lai-kuen/",
+      "title": "港中文文学院 · 中国语言及文学系 · CHENG Lai Kuen 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6f0676a6a4b8946c71c18600063b2522c65259300757e3a2491c3630f34ec65f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：Ancient Chinese Texts / Intellectual History / Classical Chinese Literature"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-cheung-lik-kwan-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-lik-kwan/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-lik-kwan/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-lik-kwan/",
+      "title": "港中文文学院 · 中国语言及文学系 · CHEUNG Lik Kwan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0d6a332725d811c1e49753e6e61eb3318712bbc7b7cb8f7e64d41706a845f270",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Assistant Professor；官网研究方向/简介：Modern Chinese Literature / Literary and Cultural Theory / Transcultural Studies and Cultural Translation / Media Culture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-ling-chao-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-ling-chao/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-ling-chao/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-ling-chao/",
+      "title": "港中文文学院 · 中国语言及文学系 · LING Chao 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0b02f0655ab6b36ff5a4a8b347c7f923373f88f545e662611ffe0ed8bbe0722f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Chao LING (Ph.D., Yale 2019) primarily researches medieval Chinese poetry and poetics. He is also interested in the philosophical investigations of the relationship between poetry and Chinese literati visual art. In his "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-chan-s-h-natalia-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-chan-s-h-natalia/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-chan-s-h-natalia/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-chan-s-h-natalia/",
+      "title": "港中文文学院 · 中国语言及文学系 · CHAN S. H. Natalia 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d38dc267d9b0d921588ed13d5aca7d4272825f34ac47276e4aa0caa372cf824b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Assistant Professor；官网研究方向/简介：Cultural Film Theory / Comparative Literature / Gender Theory / Performing Arts and Pop Culture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-yip-ka-wing-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-yip-ka-wing/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-yip-ka-wing/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-yip-ka-wing/",
+      "title": "港中文文学院 · 中国语言及文学系 · YIP Ka Wing 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "668769b39f7df1de59060d55e2301c300cbb315d4c200797713cb5189725c85f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Taiwanese Literature / Hong Kong Literature / Modern Chinese Literature"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-yim-chi-sing-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-yim-chi-sing/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-yim-chi-sing/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-yim-chi-sing/",
+      "title": "港中文文学院 · 中国语言及文学系 · YIM Chi Sing 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "04f59742d436b8ee697e49e56626448c6eec82de9c335bab2ddfa087778bac8f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Historical Phonology / Experimental Phonetics / Chinese Linguistics / Chinese Philology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-yau-ting-kit-kevin-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-yau-ting-kit-kevin/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-yau-ting-kit-kevin/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-yau-ting-kit-kevin/",
+      "title": "港中文文学院 · 中国语言及文学系 · YAU Ting Kit Kevin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "14d42834464ab0bcaee22cc180ecc1178b83828171144b3d98bbeda714ca71f7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Dr. Yau obtained his Ph.D. from the department and has remained to teach here. He was a visiting member of the Institute of Literature and Philosophy (Academia Sinica) in 2019. In 2023, he published his monograph, which "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-wong-siu-yung-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-siu-yung/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-siu-yung/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-siu-yung/",
+      "title": "港中文文学院 · 中国语言及文学系 · WONG Siu Yung 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "26696d41997abff20f392cbfbf65b60776842e83adb40855897d820bc8bc4f99",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Classical Chinese Poetry and Lyric / Women’s Literature / Chinese Language"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-ng-tsz-yan-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-tsz-yan/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-tsz-yan/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-tsz-yan/",
+      "title": "港中文文学院 · 中国语言及文学系 · NG Tsz Yan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6a6ac13c12b1a8237345c419d59c6d502e71dc7fedb4e15e550595ca9713d704",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Dr. Ng Tsz Yan obtained her doctoral degree in Chinese Language and Literature from the Chinese University of Hong Kong. After receiving her doctoral degree, she taught various Chinese language proficiency courses at dif"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-ng-ka-yi-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-ka-yi/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-ka-yi/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-ka-yi/",
+      "title": "港中文文学院 · 中国语言及文学系 · NG Ka Yi 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2e9a235303147324a69725a5bc8b919467fdc7850e0c178f85bb281372f703d3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Philology / Classical Chinese Text / Classical Chinese-English Translation / Classical Chinese Philosophies / Chinese"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-man-ying-ha-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-man-ying-ha/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-man-ying-ha/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-man-ying-ha/",
+      "title": "港中文文学院 · 中国语言及文学系 · MAN Ying Ha 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cb4d68ee1c5b4adb3486761243e6eedea6b2d8320733dbca6d4a55d8740be795",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Chinese Semasiology / Ancient Chinese Texts / Chinese Lexicology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-lau-lo-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-lau-lo/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lau-lo/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lau-lo/",
+      "title": "港中文文学院 · 中国语言及文学系 · LAU Lo 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d657c732f700257fee4487dba8bc4078d4cafa33f5f1fe645f3c35bce7eadce8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Studies of Classic / Classic Hermeneutics / Du You / Tongdian"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-lam-lai-ling-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-lam-lai-ling/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lam-lai-ling/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lam-lai-ling/",
+      "title": "港中文文学院 · 中国语言及文学系 · LAM Lai Ling 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "22a98470f3a41cf80e3952c6ddf4179c7cac0597b464338dc03fe9d50c3bebdd",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Dr. Lam Lai Ling graduated from The Chinese University of Hong Kong with a Bachelor of Arts, a Master of Philosophy, and a Doctor of Philosophy in Chinese Language and Literature. She is currently a Senior Lecturer in th"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-kwok-kim-fung-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-kwok-kim-fung/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-kwok-kim-fung/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-kwok-kim-fung/",
+      "title": "港中文文学院 · 中国语言及文学系 · KWOK Kim Fung 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "16b5aca86c4687ce1bdf2e72f5d3223f416c480c6df398257ecd16f49d3477db",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Dr Kwok Kim Fung graduated from The Chinese University of Hong Kong, where he was awarded Bachelor of Arts (Hons), Master of Philosophy and Doctor of Philosophy in Chinese Language and Literature. His research interests "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-chan-ning-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-chan-ning/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-chan-ning/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-chan-ning/",
+      "title": "港中文文学院 · 中国语言及文学系 · CHAN Ning 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5325dea3ebf9548c3568d6badf5f7c923d3377db2f497ccf2a3bcc6dd80b9352",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Classical Chinese Poetry / Classical Chinese Novel / Chinese Language"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-cai-xuanhui-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-cai-xuanhui/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-cai-xuanhui/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-cai-xuanhui/",
+      "title": "港中文文学院 · 中国语言及文学系 · CAI Xuanhui 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ed3ee67c79f01dfbe12b30680552c8fc593eba9de078404f40476b983c8b7794",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Chinese Linguistics / Chinese Literature / Language"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-yue-hashimoto-anne-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-yue-hashimoto-anne-4/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-yue-hashimoto-anne-4/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-yue-hashimoto-anne-4/",
+      "title": "港中文文学院 · 中国语言及文学系 · YUE-HASHIMOTO Anne 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "552f44f4f1a6942fc4283df8eb5935df48a44c9eb3a70ed48bfd2f12acb4bcee",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Professor；官网研究方向/简介：Diachronic and Synchronic studies in Dialectology / Grammar (including Oracle-bone inscriptions) and Phonology / Typology / Field work / Language contact / Areal linguistics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-zhang-jian-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-zhang-jian/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-zhang-jian/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-zhang-jian/",
+      "title": "港中文文学院 · 中国语言及文学系 · ZHANG Jian 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e43b5cece5bd4f7b09681be6c71f27bc1da1dec5b8c6c7c8e23e5255674b9179",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Emeritus Professor；官网研究方向/简介：Ancient Chinese Literary Theory and Criticism / Classical Chinese Poetry / Ancient Chinese Texts"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-cheung-h-samuel-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-h-samuel/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-h-samuel/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-h-samuel/",
+      "title": "港中文文学院 · 中国语言及文学系 · CHEUNG H Samuel 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f1de0a18499da61d390d6246386795938c738b3f37e52219dd93f9f605d00a4e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Emeritus Professor；官网研究方向/简介：Emeritus Professor, Department of Chinese Language and Literature"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-ho-man-wui-richard-jp-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-ho-man-wui-richard/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-ho-man-wui-richard/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-ho-man-wui-richard/",
+      "title": "港中文文学院 · 中国语言及文学系 · HO Man Wui Richard, JP 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "74f5597382fc931d266d95ea136e3e9e7e01d26979c6b2a17c09d9aa97eddcf6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Professor；官网研究方向/简介：The bamboo-strip and silk manuscripts and the received text of the Book of Changes / Classical Chinese poetry / Cantonese phonology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-feng-shengli-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-feng-shengli/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-feng-shengli/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-feng-shengli/",
+      "title": "港中文文学院 · 中国语言及文学系 · FENG Shengli 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6eed433bbffb8a728150014d6f07b849e56ec6012bd60d711ef6ad41584a19e1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Emeritus Professor；官网研究方向/简介：Prosodic Syntax / Historical Syntax / Exegesis"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-hua-wei-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-hua-wei/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-hua-wei/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-hua-wei/",
+      "title": "港中文文学院 · 中国语言及文学系 · HUA Wei 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fb33dfc0d172922ecdf87eefafa69d29b57df0cf0b7a63c4eea174fa1f128e9d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Emeritus Professor；官网研究方向/简介：Classical Chinese Drama / Ming-Qing Literature / Women’s Literature"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-hung-yeuk-chun-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-hung-yeuk-chun/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-hung-yeuk-chun/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-hung-yeuk-chun/",
+      "title": "港中文文学院 · 中国语言及文学系 · HUNG Yeuk Chun 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "827ea277b7b775f128886a67149dec111cd0406727f2840fda2930d93406e2a9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Chinese Etymology / Ancient Chinese Texts / Classical Chinese Literature"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-ching-chung-shan-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-ching-chung-shan/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ching-chung-shan/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ching-chung-shan/",
+      "title": "港中文文学院 · 中国语言及文学系 · CHING Chung Shan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0448151391a9b3a56e5b36ec7f95549578a33b78aa7edeecfd26194173adee24",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Classical Chinese Literature / Ancient Chinese / The Classical Poetry of Hong Kong"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-cheung-wing-mui-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-cheung-wing-mui/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-cheung-wing-mui/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-cheung-wing-mui/",
+      "title": "港中文文学院 · 中国语言及文学系 · CHEUNG Wing Mui 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2a2c05039b0e54425c113e78d7152b983ed9abd5e696de5582bb8579793027b4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Dr. Cheung holds a Master of Philosophy and a Doctor of Philosophy in Philosophy from The Chinese University of Hong Kong (CUHK). She specializes in Chinese language"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-teng-shao-hung-tim-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-teng-shao-hung-tim/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-teng-shao-hung-tim/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-teng-shao-hung-tim/",
+      "title": "港中文文学院 · 中国语言及文学系 · TENG Shao-Hung Tim 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "345788c0c951b63462f5a516aab9a39ded9545bf25b952f402b6f4f7c5aa3b96",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Environmental humanities / Media theory / Media and geology / Chinese-language cinema and visual culture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-sun-ye-nan-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-sun-ye-nan/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-sun-ye-nan/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-sun-ye-nan/",
+      "title": "港中文文学院 · 中国语言及文学系 · SUN Ye-Nan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "39aef2b0493a52ada93d0ecc2e50bb981798bd9dc90294c1962787a732c670b2",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Please click here Research Interests Semantics / Pragmatics / Syntax-Semantics Interface / Chinese Linguistics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-sheng-yihui-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-sheng-yihui/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-sheng-yihui/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-sheng-yihui/",
+      "title": "港中文文学院 · 中国语言及文学系 · SHENG Yihui 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ad1e92fd82e03299bf263dcfefa14a20cd16ceff5f6903611e3f2d040add7c4f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：in classical Chinese theater, Yihui Sheng has been a long-time amateur singer of Kunqu (Kun Opera) in the role type of dan . Her pedagogical methodology integrates literary analysis of dramatic texts with hands-on experi"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-cui-wendong-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-cui-wendong/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cui-wendong/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cui-wendong/",
+      "title": "港中文文学院 · 中国语言及文学系 · CUI Wendong 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c2f3f5e733382ba5bafac469b527d0fdf461fb7acf1bf33ec1c9cf3fe615971a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Wendong Cui is an Assistant Professor in the Department of Chinese Language and Literature at The Chinese University of Hong Kong. His expertise centers on modern Chinese literature, with a particular emphasis on influen"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-wong-nim-yan-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-wong-nim-yan/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-wong-nim-yan/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-wong-nim-yan/",
+      "title": "港中文文学院 · 中国语言及文学系 · WONG Nim Yan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6cf9f4797a617e6e742ca05f21ff568ebafceb172c7e6c3f5cb01da3bfdf574f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：20th Century Chinese Literature / Hong Kong Literature / Literary Theory / Research Methods / Cantonese Pronunciation"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-tsui-wai-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-tsui-wai/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-tsui-wai/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-tsui-wai/",
+      "title": "港中文文学院 · 中国语言及文学系 · TSUI Wai 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "12cc514c17edb67da5adedda08edf05c88e085bf49599c4c4353f85d202f19dc",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Visiting Scholar 8-12/2019 School of Asian Studies, The University of Edinburgh 2-4/2020 The School of Translation and International Studies, Sun Yat-sen University (Zhuhai campus) 8-12/2023 Center of General Education, "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-siu-chun-ho-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-siu-chun-ho/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-siu-chun-ho/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-siu-chun-ho/",
+      "title": "港中文文学院 · 中国语言及文学系 · SIU Chun Ho 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b20c6c803ec6c7983b870abc849ba326fa1afabe5925d2229283cc828df60455",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Chinese Versification / Early Medieval Chinese Literature and Bibliography / Historical Chinese Phonology and History of Historical Chinese Phonology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-deng-dun-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-deng-dun/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-deng-dun/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-deng-dun/",
+      "title": "港中文文学院 · 中国语言及文学系 · DENG Dun 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ca180d0797e9967ad39b71dfdcb6062160d62063633acfbfb5c74f354d6b5c4e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Chinese morphology / Chinese diachronic and synchronic syntax / Construction of language resources"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-chan-nicholas-l-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-chan-nicholas-l/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-chan-nicholas-l/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-chan-nicholas-l/",
+      "title": "港中文文学院 · 中国语言及文学系 · CHAN Nicholas L 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3659d18fcd730d8259032222250adc1c9f94c9d7808a26017b0b7d9d60e9c3e1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Classical poetry & prose and literary criticism / Literary documentology and book-collecting history / Mythology of the pre-Qin era"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-yim-chi-hung-lawrence-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-yim-chi-hung-lawrence/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-yim-chi-hung-lawrence/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-yim-chi-hung-lawrence/",
+      "title": "港中文文学院 · 中国语言及文学系 · YIM Chi Hung Lawrence 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8fd1923b5a6ecbb7aa6b7a988a576e7e51fd2e801acd9abbcf5e14035ef111c4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Traditional Chinese poetics / Ming-Qing poetry & poetics / Literary theory / Lingnan literature"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-tang-xiaobing-max-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-tang-xiaobing-max/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-tang-xiaobing-max/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-tang-xiaobing-max/",
+      "title": "港中文文学院 · 中国语言及文学系 · TANG Xiaobing Max 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "80c5dc09bfc91cfb8668e91d2a3f797039110d4db33f69d23372a56ca92d7da6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Modern and Contemporary Chinese Literature / Visual Culture / History of Art / Sound Studies / Cultural Politics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-shen-pei-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-shen-pei/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-shen-pei/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-shen-pei/",
+      "title": "港中文文学院 · 中国语言及文学系 · SHEN Pei 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "959e7d3638ea4cfb0cccdf594427ff325781b67c6a67178c98bc667585ba4f38",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Chinese Etymology / Ancient Chinese Texts / Chinese Language History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-poon-ming-kay-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-poon-ming-kay/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-poon-ming-kay/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-poon-ming-kay/",
+      "title": "港中文文学院 · 中国语言及文学系 · POON Ming Kay 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "025ee6542ef1b65c8065b677a16cd21ddf1c2f07958b832980b828e2fd044783",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Poon Ming Kay graduated from the Chinese University of Hong Kong, majoring in Chinese Language and Literature, and obtained his Bachelor (First Class Honors), Master, and Doctor degrees accordingly. Since 2006, he has be"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-kwong-ho-yee-connie-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-kwong-ho-yee-connie/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-kwong-ho-yee-connie/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-kwong-ho-yee-connie/",
+      "title": "港中文文学院 · 中国语言及文学系 · KWONG Ho Yee Connie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ebb482d7074cececcc875e577d3d15acafd6405672c94ff1815d79bb87a25ef9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Twentieth-century Chinese Literature / Literary Theories and Criticism / Comparative Literature / Transcultural Studies"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-kwok-bit-chee-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-kwok-bit-chee/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-kwok-bit-chee/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-kwok-bit-chee/",
+      "title": "港中文文学院 · 中国语言及文学系 · KWOK Bit-Chee 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c9bc8f9e4054c2d8998708cbbffcca86902c7fe508047b923fdb7fe32c3e6c27",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Bit-Chee Kwok received his BA and MPhil from the Chinese University of Hong Kong, and his PhD from the University of Hong Kong. After holding research and"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-hoyan-hang-fung-carole-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-hoyan-hang-fung-carole/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-hoyan-hang-fung-carole/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-hoyan-hang-fung-carole/",
+      "title": "港中文文学院 · 中国语言及文学系 · HOYAN Hang Fung Carole 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6a928781cc0219a7cd8095d068868dc3432c9b34bca276dad3eb4e95f8ab4b81",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Professor Carole Hoyan received her B.A. (Hons. First Class) and M.Phil. in Chinese Language and Literature from the Chinese University of Hong Kong. She subsequently pursued her Ph.D. studies in Canada with the support "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-ho-che-wah-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-ho-che-wah/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-ho-che-wah/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-ho-che-wah/",
+      "title": "港中文文学院 · 中国语言及文学系 · HO Che Wah 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d44f6e6233eaace8935536b8d2d93c68a69f0be25c7ef827a28081530c590e98",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Ancient Chinese Texts / Chinese Textual Criticism / The Compilation of Reference Book"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-cheung-kam-siu-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-kam-siu/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-kam-siu/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-kam-siu/",
+      "title": "港中文文学院 · 中国语言及文学系 · CHEUNG Kam Siu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "05ceb0b61abedd2d1620dc54cf2b9b68d9a14bf17b565f6a70102c67c7315403",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Chinese Semasiology / Chinese Etymology / Study of the Classics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-ng-ting-yan-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-ting-yan/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-ting-yan/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-ting-yan/",
+      "title": "港中文文学院 · 中国语言及文学系 · NG Ting Yan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "799d9bc838c209a667d03f7408f199a7717a3cc90532cc788dc12cf2bcd49298",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Ancient Chinese Texts / Collation of Ancient Documents / History of Chinese Academic Thought"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-lai-pit-shun-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-lai-pit-shun/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lai-pit-shun/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lai-pit-shun/",
+      "title": "港中文文学院 · 中国语言及文学系 · LAI Pit Shun 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4efa5dac7228b76bea2b067fbc6e2b59912a93c2d4321c52c1a91335f4bed256",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Dr. Lai Pit Shun graduated from The Chinese University of Hong Kong (CUHK), majoring in Chinese Language and Literature, where he obtained his B.A. (First Class Honours), M.Phil., and Ph.D. degrees. He is currently a Sen"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-chen-jizhou-jannis-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-chen-jizhou-jannis/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-chen-jizhou-jannis/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-chen-jizhou-jannis/",
+      "title": "港中文文学院 · 中国语言及文学系 · CHEN Jizhou Jannis 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a082a049c7f9a85885db7536acf8a3c4d7844b19a6f2058b24780505085d5c68",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Global Chinese and Sinophone Literature, Media, and Culture / Borderland Studies (Southwest China) / Disaster Cultures and Narratives / Thing Theories"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-leung-shu-fung-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-leung-shu-fung/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-leung-shu-fung/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-leung-shu-fung/",
+      "title": "港中文文学院 · 中国语言及文学系 · LEUNG Shu Fung 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d9f16d9f81d1510278939bca1e822cba22ffd13f9ffd4d38d7ffe3c71d8ae779",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Classical Literature / Tang Dynasty Literature / Tao Yuanming Studies / Plants and Literature / Language and Literature"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-wong-wun-yu-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-wun-yu/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-wun-yu/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-wun-yu/",
+      "title": "港中文文学院 · 中国语言及文学系 · WONG Wun Yu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "578c2d5b02c4c8eca7dcbbff9e01a92a5a61e52b9b7e4f1f743d9a4cd5a7a535",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Dr. WONG Wun Yu graduated from the Department of Chinese Language and Literature at The Chinese University of Hong Kong (CUHK), obtaining her degrees of Bachelor of Arts, Master of Philosophy and Doctor of Philosophy. He"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-poon-wai-ting-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-poon-wai-ting/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-poon-wai-ting/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-poon-wai-ting/",
+      "title": "港中文文学院 · 中国语言及文学系 · POON Wai Ting 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8d23709d400aac82236f9ef9b0d4746eeec365121dea258c7042b9d927e56d19",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Dr. POON Wai Ting graduated from the Department of Chinese Language and Literature at The Chinese University of Hong Kong (CUHK) and continued her works at CUHK. Her academic interests include Foreign Sinology and Chines"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-lo-ki-wai-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-lo-ki-wai/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lo-ki-wai/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lo-ki-wai/",
+      "title": "港中文文学院 · 中国语言及文学系 · LO Ki Wai 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "365a04e345bec335c14bc6a02d7d2a6082160f0b2c93567ab60939036fc9ce54",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Chinese historical syntax / semantics / pragmatics / Chinese semasiology / rhetoric / Cantonese / literature / ancient texts"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-leung-tak-wah-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/dr-leung-tak-wah/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-leung-tak-wah/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-leung-tak-wah/",
+      "title": "港中文文学院 · 中国语言及文学系 · LEUNG Tak Wah 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bc4771b591c2f99b6a92b9b7e879cebf6f16890fe05d72196a52bf4cc5c2eded",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Dr. Leung Tak Wah graduated from the Department of Chinese Language and Literature at The Chinese University of Hong Kong (CUHK) in 2005 with First Class Honors. He continued his studies at CUHK, obtaining his Master’s d"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-arts-chi-tang-sze-wing-profile-20261204",
+      "url": "https://www.chi.cuhk.edu.hk/en/profile/prof-tang-sze-wing/",
+      "originalUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-tang-sze-wing/",
+      "retrievedUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-tang-sze-wing/",
+      "title": "港中文文学院 · 中国语言及文学系 · TANG Sze Wing 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4285b4a970b885f467ccda3871b2249c50054ebfe87e9da4b108c718975569f6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Website: https://www.swtang.net/ Research Interests Chinese syntax / theoretical approaches to the study of Chinese dialects / comparative grammar"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-arts-chi-directory",
+      "universityId": "cuhk",
+      "unit": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）· 官方教学人员名录",
+      "url": "https://www.chi.cuhk.edu.hk/en/people/teaching-staff/",
+      "sourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网英文版教学人员名录全部 65 位教职个人页已逐页核读（新增 65 位，更新 0 位，未读 0）。",
+      "profileLinksObserved": 65,
+      "census": {
+        "observedTotal": 65,
+        "profilesRead": 65,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Leung Wai Sze",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/ms-leung-wai-sze/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-leung-wai-sze-profile-20261204",
+            "facultyId": "cuhk-arts-chi-leung-wai-sze"
+          },
+          {
+            "name": "ZHANG Zixuan",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/%e5%bc%b5%e5%ad%90%e7%92%87-%e5%8d%9a%e5%a3%ab/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-zhang-zixuan-profile-20261204",
+            "facultyId": "cuhk-arts-chi-zhang-zixuan"
+          },
+          {
+            "name": "LEUNG Sai To",
+            "directoryPosition": "Part-time Instructor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/%e6%a2%81%e4%b8%96%e9%9f%9c-%e5%85%88%e7%94%9f/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-leung-sai-to-profile-20261204",
+            "facultyId": "cuhk-arts-chi-leung-sai-to"
+          },
+          {
+            "name": "WONG Kam Pang",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/%e9%bb%83%e9%8c%a6%e9%b5%ac-%e5%8d%9a%e5%a3%ab/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-wong-kam-pang-profile-20261204",
+            "facultyId": "cuhk-arts-chi-wong-kam-pang"
+          },
+          {
+            "name": "AU-YANG Tak Wing",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-au-yang-tak-wing/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-au-yang-tak-wing-profile-20261204",
+            "facultyId": "cuhk-arts-chi-au-yang-tak-wing"
+          },
+          {
+            "name": "WONG Mei Yan",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-mei-yan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-wong-mei-yan-profile-20261204",
+            "facultyId": "cuhk-arts-chi-wong-mei-yan"
+          },
+          {
+            "name": "POON Weng Fong Alex",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-poon-weng-fong-alex/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-poon-weng-fong-alex-profile-20261204",
+            "facultyId": "cuhk-arts-chi-poon-weng-fong-alex"
+          },
+          {
+            "name": "ZHOU Jianyu",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-zhou-jianyu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-zhou-jianyu-profile-20261204",
+            "facultyId": "cuhk-arts-chi-zhou-jianyu"
+          },
+          {
+            "name": "WONG Ling Ling",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-ling-ling/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-wong-ling-ling-profile-20261204",
+            "facultyId": "cuhk-arts-chi-wong-ling-ling"
+          },
+          {
+            "name": "TSANG Heung Kam",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/mr-tsang-heung-kam/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-tsang-heung-kam-profile-20261204",
+            "facultyId": "cuhk-arts-chi-tsang-heung-kam"
+          },
+          {
+            "name": "CHOR Koon Fai",
+            "directoryPosition": "Part-time Instructor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/mr-chor-koon-fai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-chor-koon-fai-profile-20261204",
+            "facultyId": "cuhk-arts-chi-chor-koon-fai"
+          },
+          {
+            "name": "WONG Nap Hei",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/mr-wong-nap-hei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-wong-nap-hei-profile-20261204",
+            "facultyId": "cuhk-arts-chi-wong-nap-hei"
+          },
+          {
+            "name": "LAM Chi Chiu",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lam-chi-chiu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-lam-chi-chiu-profile-20261204",
+            "facultyId": "cuhk-arts-chi-lam-chi-chiu"
+          },
+          {
+            "name": "CHENG Lai Kuen",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-cheng-lai-kuen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-cheng-lai-kuen-profile-20261204",
+            "facultyId": "cuhk-arts-chi-cheng-lai-kuen"
+          },
+          {
+            "name": "CHEUNG Lik Kwan",
+            "directoryPosition": "Adjunct Assistant Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-lik-kwan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-cheung-lik-kwan-profile-20261204",
+            "facultyId": "cuhk-arts-chi-cheung-lik-kwan"
+          },
+          {
+            "name": "LING Chao",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-ling-chao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-ling-chao-profile-20261204",
+            "facultyId": "cuhk-arts-chi-ling-chao"
+          },
+          {
+            "name": "CHAN S. H. Natalia",
+            "directoryPosition": "Adjunct Assistant Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-chan-s-h-natalia/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-chan-s-h-natalia-profile-20261204",
+            "facultyId": "cuhk-arts-chi-chan-s-h-natalia"
+          },
+          {
+            "name": "YIP Ka Wing",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-yip-ka-wing/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-yip-ka-wing-profile-20261204",
+            "facultyId": "cuhk-arts-chi-yip-ka-wing"
+          },
+          {
+            "name": "YIM Chi Sing",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-yim-chi-sing/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-yim-chi-sing-profile-20261204",
+            "facultyId": "cuhk-arts-chi-yim-chi-sing"
+          },
+          {
+            "name": "YAU Ting Kit Kevin",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-yau-ting-kit-kevin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-yau-ting-kit-kevin-profile-20261204",
+            "facultyId": "cuhk-arts-chi-yau-ting-kit-kevin"
+          },
+          {
+            "name": "WONG Siu Yung",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-siu-yung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-wong-siu-yung-profile-20261204",
+            "facultyId": "cuhk-arts-chi-wong-siu-yung"
+          },
+          {
+            "name": "NG Tsz Yan",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-tsz-yan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-ng-tsz-yan-profile-20261204",
+            "facultyId": "cuhk-arts-chi-ng-tsz-yan"
+          },
+          {
+            "name": "NG Ka Yi",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-ka-yi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-ng-ka-yi-profile-20261204",
+            "facultyId": "cuhk-arts-chi-ng-ka-yi"
+          },
+          {
+            "name": "MAN Ying Ha",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-man-ying-ha/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-man-ying-ha-profile-20261204",
+            "facultyId": "cuhk-arts-chi-man-ying-ha"
+          },
+          {
+            "name": "LAU Lo",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lau-lo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-lau-lo-profile-20261204",
+            "facultyId": "cuhk-arts-chi-lau-lo"
+          },
+          {
+            "name": "LAM Lai Ling",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lam-lai-ling/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-lam-lai-ling-profile-20261204",
+            "facultyId": "cuhk-arts-chi-lam-lai-ling"
+          },
+          {
+            "name": "KWOK Kim Fung",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-kwok-kim-fung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-kwok-kim-fung-profile-20261204",
+            "facultyId": "cuhk-arts-chi-kwok-kim-fung"
+          },
+          {
+            "name": "CHAN Ning",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-chan-ning/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-chan-ning-profile-20261204",
+            "facultyId": "cuhk-arts-chi-chan-ning"
+          },
+          {
+            "name": "CAI Xuanhui",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-cai-xuanhui/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-cai-xuanhui-profile-20261204",
+            "facultyId": "cuhk-arts-chi-cai-xuanhui"
+          },
+          {
+            "name": "YUE-HASHIMOTO Anne",
+            "directoryPosition": "Honorary Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-yue-hashimoto-anne-4/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-yue-hashimoto-anne-profile-20261204",
+            "facultyId": "cuhk-arts-chi-yue-hashimoto-anne"
+          },
+          {
+            "name": "ZHANG Jian",
+            "directoryPosition": "Emeritus Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-zhang-jian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-zhang-jian-profile-20261204",
+            "facultyId": "cuhk-arts-chi-zhang-jian"
+          },
+          {
+            "name": "CHEUNG H Samuel",
+            "directoryPosition": "Emeritus Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-h-samuel/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-cheung-h-samuel-profile-20261204",
+            "facultyId": "cuhk-arts-chi-cheung-h-samuel"
+          },
+          {
+            "name": "HO Man Wui Richard, JP",
+            "directoryPosition": "Honorary Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-ho-man-wui-richard/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-ho-man-wui-richard-jp-profile-20261204",
+            "facultyId": "cuhk-arts-chi-ho-man-wui-richard-jp"
+          },
+          {
+            "name": "FENG Shengli",
+            "directoryPosition": "Emeritus Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-feng-shengli/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-feng-shengli-profile-20261204",
+            "facultyId": "cuhk-arts-chi-feng-shengli"
+          },
+          {
+            "name": "HUA Wei",
+            "directoryPosition": "Emeritus Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-hua-wei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-hua-wei-profile-20261204",
+            "facultyId": "cuhk-arts-chi-hua-wei"
+          },
+          {
+            "name": "HUNG Yeuk Chun",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-hung-yeuk-chun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-hung-yeuk-chun-profile-20261204",
+            "facultyId": "cuhk-arts-chi-hung-yeuk-chun"
+          },
+          {
+            "name": "CHING Chung Shan",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ching-chung-shan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-ching-chung-shan-profile-20261204",
+            "facultyId": "cuhk-arts-chi-ching-chung-shan"
+          },
+          {
+            "name": "CHEUNG Wing Mui",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-cheung-wing-mui/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-cheung-wing-mui-profile-20261204",
+            "facultyId": "cuhk-arts-chi-cheung-wing-mui"
+          },
+          {
+            "name": "TENG Shao-Hung Tim",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-teng-shao-hung-tim/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-teng-shao-hung-tim-profile-20261204",
+            "facultyId": "cuhk-arts-chi-teng-shao-hung-tim"
+          },
+          {
+            "name": "SUN Ye-Nan",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-sun-ye-nan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-sun-ye-nan-profile-20261204",
+            "facultyId": "cuhk-arts-chi-sun-ye-nan"
+          },
+          {
+            "name": "SHENG Yihui",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-sheng-yihui/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-sheng-yihui-profile-20261204",
+            "facultyId": "cuhk-arts-chi-sheng-yihui"
+          },
+          {
+            "name": "CUI Wendong",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cui-wendong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-cui-wendong-profile-20261204",
+            "facultyId": "cuhk-arts-chi-cui-wendong"
+          },
+          {
+            "name": "WONG Nim Yan",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-wong-nim-yan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-wong-nim-yan-profile-20261204",
+            "facultyId": "cuhk-arts-chi-wong-nim-yan"
+          },
+          {
+            "name": "TSUI Wai",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-tsui-wai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-tsui-wai-profile-20261204",
+            "facultyId": "cuhk-arts-chi-tsui-wai"
+          },
+          {
+            "name": "SIU Chun Ho",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-siu-chun-ho/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-siu-chun-ho-profile-20261204",
+            "facultyId": "cuhk-arts-chi-siu-chun-ho"
+          },
+          {
+            "name": "DENG Dun",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-deng-dun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-deng-dun-profile-20261204",
+            "facultyId": "cuhk-arts-chi-deng-dun"
+          },
+          {
+            "name": "CHAN Nicholas L",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-chan-nicholas-l/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-chan-nicholas-l-profile-20261204",
+            "facultyId": "cuhk-arts-chi-chan-nicholas-l"
+          },
+          {
+            "name": "YIM Chi Hung Lawrence",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-yim-chi-hung-lawrence/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-yim-chi-hung-lawrence-profile-20261204",
+            "facultyId": "cuhk-arts-chi-yim-chi-hung-lawrence"
+          },
+          {
+            "name": "TANG Xiaobing Max",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-tang-xiaobing-max/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-tang-xiaobing-max-profile-20261204",
+            "facultyId": "cuhk-arts-chi-tang-xiaobing-max"
+          },
+          {
+            "name": "SHEN Pei",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-shen-pei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-shen-pei-profile-20261204",
+            "facultyId": "cuhk-arts-chi-shen-pei"
+          },
+          {
+            "name": "POON Ming Kay",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-poon-ming-kay/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-poon-ming-kay-profile-20261204",
+            "facultyId": "cuhk-arts-chi-poon-ming-kay"
+          },
+          {
+            "name": "KWONG Ho Yee Connie",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-kwong-ho-yee-connie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-kwong-ho-yee-connie-profile-20261204",
+            "facultyId": "cuhk-arts-chi-kwong-ho-yee-connie"
+          },
+          {
+            "name": "KWOK Bit-Chee",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-kwok-bit-chee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-kwok-bit-chee-profile-20261204",
+            "facultyId": "cuhk-arts-chi-kwok-bit-chee"
+          },
+          {
+            "name": "HOYAN Hang Fung Carole",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-hoyan-hang-fung-carole/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-hoyan-hang-fung-carole-profile-20261204",
+            "facultyId": "cuhk-arts-chi-hoyan-hang-fung-carole"
+          },
+          {
+            "name": "HO Che Wah",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-ho-che-wah/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-ho-che-wah-profile-20261204",
+            "facultyId": "cuhk-arts-chi-ho-che-wah"
+          },
+          {
+            "name": "CHEUNG Kam Siu",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-kam-siu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-cheung-kam-siu-profile-20261204",
+            "facultyId": "cuhk-arts-chi-cheung-kam-siu"
+          },
+          {
+            "name": "NG Ting Yan",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-ting-yan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-ng-ting-yan-profile-20261204",
+            "facultyId": "cuhk-arts-chi-ng-ting-yan"
+          },
+          {
+            "name": "LAI Pit Shun",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lai-pit-shun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-lai-pit-shun-profile-20261204",
+            "facultyId": "cuhk-arts-chi-lai-pit-shun"
+          },
+          {
+            "name": "CHEN Jizhou Jannis",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-chen-jizhou-jannis/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-chen-jizhou-jannis-profile-20261204",
+            "facultyId": "cuhk-arts-chi-chen-jizhou-jannis"
+          },
+          {
+            "name": "LEUNG Shu Fung",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-leung-shu-fung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-leung-shu-fung-profile-20261204",
+            "facultyId": "cuhk-arts-chi-leung-shu-fung"
+          },
+          {
+            "name": "WONG Wun Yu",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-wun-yu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-wong-wun-yu-profile-20261204",
+            "facultyId": "cuhk-arts-chi-wong-wun-yu"
+          },
+          {
+            "name": "POON Wai Ting",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-poon-wai-ting/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-poon-wai-ting-profile-20261204",
+            "facultyId": "cuhk-arts-chi-poon-wai-ting"
+          },
+          {
+            "name": "LO Ki Wai",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lo-ki-wai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-lo-ki-wai-profile-20261204",
+            "facultyId": "cuhk-arts-chi-lo-ki-wai"
+          },
+          {
+            "name": "LEUNG Tak Wah",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-leung-tak-wah/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-leung-tak-wah-profile-20261204",
+            "facultyId": "cuhk-arts-chi-leung-tak-wah"
+          },
+          {
+            "name": "TANG Sze Wing",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-tang-sze-wing/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-arts-chi-tang-sze-wing-profile-20261204",
+            "facultyId": "cuhk-arts-chi-tang-sze-wing"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）· 官方教学人员名录",
+      "url": "https://www.chi.cuhk.edu.hk/en/people/teaching-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "scopeNote": "全部 65 位英文版教学人员逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-arts-chi-leung-wai-sze",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "Leung Wai Sze",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/ms-leung-wai-sze/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/ms-leung-wai-sze/",
+      "summary": "官网研究方向/简介：Part-time Lecturer, Department of Chinese Language and Literature",
+      "researchKeywords": [
+        "Part-time Lecturer",
+        "Department of Chinese Language",
+        "Literature"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-leung-wai-sze-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-leung-wai-sze-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-leung-wai-sze-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-zhang-zixuan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "ZHANG Zixuan",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/%e5%bc%b5%e5%ad%90%e7%92%87-%e5%8d%9a%e5%a3%ab/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/%e5%bc%b5%e5%ad%90%e7%92%87-%e5%8d%9a%e5%a3%ab/",
+      "summary": "官网研究方向/简介：ZHANG Zixuan’s research mainly spans modern Chinese literature, literary translation and cross-cultural studies, classical poetics, and Chinese classical philology. His research outputs have been published in several academic journals,…",
+      "researchKeywords": [
+        "literary translation",
+        "cross-cultural studies",
+        "classical poetics"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-zhang-zixuan-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-zhang-zixuan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-zhang-zixuan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-leung-sai-to",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "LEUNG Sai To",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Part-time Instructor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/%e6%a2%81%e4%b8%96%e9%9f%9c-%e5%85%88%e7%94%9f/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/%e6%a2%81%e4%b8%96%e9%9f%9c-%e5%85%88%e7%94%9f/",
+      "summary": "官网研究方向/简介：Modern and Contemporary Literature / Taiwan Literature / Comparative Literature / Transcultural Studies",
+      "researchKeywords": [
+        "Modern",
+        "Contemporary Literature",
+        "Taiwan Literature",
+        "Comparative Literature",
+        "Transcultural Studies"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-leung-sai-to-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-leung-sai-to-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-leung-sai-to-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Instructor（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-wong-kam-pang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "WONG Kam Pang",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/%e9%bb%83%e9%8c%a6%e9%b5%ac-%e5%8d%9a%e5%a3%ab/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/%e9%bb%83%e9%8c%a6%e9%b5%ac-%e5%8d%9a%e5%a3%ab/",
+      "summary": "官网研究方向/简介：Cantonese / Cognitive Linguistics/Sociolinguistics",
+      "researchKeywords": [
+        "Cantonese",
+        "Cognitive Linguistics",
+        "Sociolinguistics"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-wong-kam-pang-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-wong-kam-pang-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-wong-kam-pang-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-au-yang-tak-wing",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "AU-YANG Tak Wing",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-au-yang-tak-wing/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-au-yang-tak-wing/",
+      "summary": "官网研究方向/简介：宋代詞學／唐宋文人心態／數位人文",
+      "researchKeywords": [
+        "宋代詞學／唐宋文人心態／數位人文"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-au-yang-tak-wing-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-au-yang-tak-wing-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-au-yang-tak-wing-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-wong-mei-yan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "WONG Mei Yan",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-mei-yan/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-mei-yan/",
+      "summary": "官网研究方向/简介：Ancient Chinese Texts / Chinese Philosophy (Confucian and Daoist Thought) / Chinese Intellectual History",
+      "researchKeywords": [
+        "Ancient Chinese Texts",
+        "Chinese Philosophy (Confucian",
+        "Daoist Thought)",
+        "Chinese Intellectual History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-wong-mei-yan-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-wong-mei-yan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-wong-mei-yan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-poon-weng-fong-alex",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "POON Weng Fong Alex",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-poon-weng-fong-alex/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-poon-weng-fong-alex/",
+      "summary": "官网研究方向/简介：唐宋类书 / 古籍整理与校勘 / 域外汉籍",
+      "researchKeywords": [
+        "唐宋类书",
+        "古籍整理与校勘",
+        "域外汉籍"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-poon-weng-fong-alex-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-poon-weng-fong-alex-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-poon-weng-fong-alex-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-zhou-jianyu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "ZHOU Jianyu",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-zhou-jianyu/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-zhou-jianyu/",
+      "summary": "官网研究方向/简介：周建渝教授，1990年獲中國社會科學院研究生院文學博士，1995年獲美國普林斯頓大學哲學博士。先後執教于重慶渝州大學、美國賓夕法尼亞大學、新加坡國立大學、香港中文大學、中山大學中文系（珠海）。曾任香港中文大學人文學科研究所副所長、中文系副主任、教授、研究院中文學部主任、中山大學中文系（珠海）講座教授。出版學術論著有：《才子佳人小說研究》《傳統文學的現代批評》《多重視野中的〈三國志通俗演義〉》《徐陵年譜匯考》《敘事與抒情》，主編《城市文化與人文視野》《健康、和平、可持續發展──…",
+      "researchKeywords": [
+        "Department of Chinese Language and Literature"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-zhou-jianyu-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-zhou-jianyu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-zhou-jianyu-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-wong-ling-ling",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "WONG Ling Ling",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-ling-ling/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-ling-ling/",
+      "summary": "官网研究方向/简介：Classic Chinese Fiction / Ancient Chinese Literary Theory and Criticism / Chinese Language",
+      "researchKeywords": [
+        "Classic Chinese Fiction",
+        "Ancient Chinese Literary Theory",
+        "Criticism",
+        "Chinese Language"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-wong-ling-ling-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-wong-ling-ling-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-wong-ling-ling-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-tsang-heung-kam",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "TSANG Heung Kam",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/mr-tsang-heung-kam/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/mr-tsang-heung-kam/",
+      "summary": "官网研究方向/简介：Part-time Lecturer, Department of Chinese Language and Literature",
+      "researchKeywords": [
+        "Part-time Lecturer",
+        "Department of Chinese Language",
+        "Literature"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-tsang-heung-kam-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-tsang-heung-kam-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-tsang-heung-kam-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-chor-koon-fai",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "CHOR Koon Fai",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Part-time Instructor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/mr-chor-koon-fai/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/mr-chor-koon-fai/",
+      "summary": "官网研究方向/简介：Part-time Instructor, Department of Chinese Language and Literature",
+      "researchKeywords": [
+        "Part-time Instructor",
+        "Department of Chinese Language",
+        "Literature"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-chor-koon-fai-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-chor-koon-fai-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-chor-koon-fai-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Instructor（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-wong-nap-hei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "WONG Nap Hei",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/mr-wong-nap-hei/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/mr-wong-nap-hei/",
+      "summary": "官网研究方向/简介：Taiwan Literature / Modern and Contemporary Chinese Literature / Hong Kong Literature Research Interests 台湾文学 / 中国 现 当代文学 / 香港文学",
+      "researchKeywords": [
+        "Taiwan Literature",
+        "Modern",
+        "Contemporary Chinese Literature",
+        "Hong Kong Literature Research Interests 台湾文学",
+        "中国 现 当代文学"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-wong-nap-hei-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-wong-nap-hei-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-wong-nap-hei-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-lam-chi-chiu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "LAM Chi Chiu",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lam-chi-chiu/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lam-chi-chiu/",
+      "summary": "官网研究方向/简介：Obtained a doctorate in literature from Beijing Language and Culture University, majoring on modern and contemporary literature. Lam’s research focus includes Shen Congwen and Yu Hua’s novels. Lam’s doctoral dissertation critically…",
+      "researchKeywords": [
+        "Obtained a doctorate in literature from Beijing Language",
+        "Culture University",
+        "majoring on modern",
+        "Yu Hua’s novels. Lam’s d"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-lam-chi-chiu-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-lam-chi-chiu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-lam-chi-chiu-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-cheng-lai-kuen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "CHENG Lai Kuen",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-cheng-lai-kuen/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-cheng-lai-kuen/",
+      "summary": "官网研究方向/简介：Ancient Chinese Texts / Intellectual History / Classical Chinese Literature",
+      "researchKeywords": [
+        "Ancient Chinese Texts",
+        "Intellectual History",
+        "Classical Chinese Literature"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-cheng-lai-kuen-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-cheng-lai-kuen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-cheng-lai-kuen-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-cheung-lik-kwan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "CHEUNG Lik Kwan",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Adjunct Assistant Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-lik-kwan/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-lik-kwan/",
+      "summary": "官网研究方向/简介：Modern Chinese Literature / Literary and Cultural Theory / Transcultural Studies and Cultural Translation / Media Culture",
+      "researchKeywords": [
+        "Modern Chinese Literature",
+        "Literary",
+        "Cultural Theory",
+        "Transcultural Studies",
+        "Cultural Translation"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-cheung-lik-kwan-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-cheung-lik-kwan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-cheung-lik-kwan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Assistant Professor（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-ling-chao",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "LING Chao",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-ling-chao/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-ling-chao/",
+      "summary": "官网研究方向/简介：Chao LING (Ph.D., Yale 2019) primarily researches medieval Chinese poetry and poetics. He is also interested in the philosophical investigations of the relationship between poetry and Chinese literati visual art. In his spare time, he…",
+      "researchKeywords": [
+        "Chao LING (Ph.D",
+        "Yale 2019) primarily researches medieval Chinese poetry",
+        "Chinese literati"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-ling-chao-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-ling-chao-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-ling-chao-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-chan-s-h-natalia",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "CHAN S. H. Natalia",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Adjunct Assistant Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-chan-s-h-natalia/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-chan-s-h-natalia/",
+      "summary": "官网研究方向/简介：Cultural Film Theory / Comparative Literature / Gender Theory / Performing Arts and Pop Culture",
+      "researchKeywords": [
+        "Cultural Film Theory",
+        "Comparative Literature",
+        "Gender Theory",
+        "Performing Arts",
+        "Pop Culture"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-chan-s-h-natalia-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-chan-s-h-natalia-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-chan-s-h-natalia-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Assistant Professor（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-yip-ka-wing",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "YIP Ka Wing",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-yip-ka-wing/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-yip-ka-wing/",
+      "summary": "官网研究方向/简介：Taiwanese Literature / Hong Kong Literature / Modern Chinese Literature",
+      "researchKeywords": [
+        "Taiwanese Literature",
+        "Hong Kong Literature",
+        "Modern Chinese Literature"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-yip-ka-wing-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-yip-ka-wing-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-yip-ka-wing-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-yim-chi-sing",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "YIM Chi Sing",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-yim-chi-sing/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-yim-chi-sing/",
+      "summary": "官网研究方向/简介：Historical Phonology / Experimental Phonetics / Chinese Linguistics / Chinese Philology",
+      "researchKeywords": [
+        "Historical Phonology",
+        "Experimental Phonetics",
+        "Chinese Linguistics",
+        "Chinese Philology"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-yim-chi-sing-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-yim-chi-sing-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-yim-chi-sing-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-yau-ting-kit-kevin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "YAU Ting Kit Kevin",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-yau-ting-kit-kevin/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-yau-ting-kit-kevin/",
+      "summary": "官网研究方向/简介：Dr. Yau obtained his Ph.D. from the department and has remained to teach here. He was a visiting member of the Institute of Literature and Philosophy (Academia Sinica) in 2019. In 2023, he published his monograph, which discusses Lu Xun,…",
+      "researchKeywords": [
+        "Dr. Yau obtained his Ph.D. from the department",
+        "Philosophy (Academia Sinica) in 2019. In 2023",
+        "he published h"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-yau-ting-kit-kevin-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-yau-ting-kit-kevin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-yau-ting-kit-kevin-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-wong-siu-yung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "WONG Siu Yung",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-siu-yung/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-siu-yung/",
+      "summary": "官网研究方向/简介：Classical Chinese Poetry and Lyric / Women’s Literature / Chinese Language",
+      "researchKeywords": [
+        "Classical Chinese Poetry",
+        "Lyric",
+        "Women’s Literature",
+        "Chinese Language"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-wong-siu-yung-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-wong-siu-yung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-wong-siu-yung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-ng-tsz-yan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "NG Tsz Yan",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-tsz-yan/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-tsz-yan/",
+      "summary": "官网研究方向/简介：Dr. Ng Tsz Yan obtained her doctoral degree in Chinese Language and Literature from the Chinese University of Hong Kong. After receiving her doctoral degree, she taught various Chinese language proficiency courses at different…",
+      "researchKeywords": [
+        "she taught various Chinese language profic"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-ng-tsz-yan-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-ng-tsz-yan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-ng-tsz-yan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-ng-ka-yi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "NG Ka Yi",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-ka-yi/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-ka-yi/",
+      "summary": "官网研究方向/简介：Philology / Classical Chinese Text / Classical Chinese-English Translation / Classical Chinese Philosophies / Chinese",
+      "researchKeywords": [
+        "Philology",
+        "Classical Chinese Text",
+        "Classical Chinese-English Translation",
+        "Classical Chinese Philosophies",
+        "Chinese"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-ng-ka-yi-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-ng-ka-yi-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-ng-ka-yi-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-man-ying-ha",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "MAN Ying Ha",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-man-ying-ha/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-man-ying-ha/",
+      "summary": "官网研究方向/简介：Chinese Semasiology / Ancient Chinese Texts / Chinese Lexicology",
+      "researchKeywords": [
+        "Chinese Semasiology",
+        "Ancient Chinese Texts",
+        "Chinese Lexicology"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-man-ying-ha-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-man-ying-ha-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-man-ying-ha-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-lau-lo",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "LAU Lo",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lau-lo/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lau-lo/",
+      "summary": "官网研究方向/简介：Studies of Classic / Classic Hermeneutics / Du You / Tongdian",
+      "researchKeywords": [
+        "Studies of Classic",
+        "Classic Hermeneutics",
+        "Du You",
+        "Tongdian"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-lau-lo-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-lau-lo-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-lau-lo-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-lam-lai-ling",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "LAM Lai Ling",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lam-lai-ling/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lam-lai-ling/",
+      "summary": "官网研究方向/简介：Dr. Lam Lai Ling graduated from The Chinese University of Hong Kong with a Bachelor of Arts, a Master of Philosophy, and a Doctor of Philosophy in Chinese Language and Literature. She is currently a Senior Lecturer in the Department of…",
+      "researchKeywords": [
+        "a Master of Philosophy",
+        "a Doctor of Philosophy in Chinese Language",
+        "Literature. She is currently a S"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-lam-lai-ling-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-lam-lai-ling-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-lam-lai-ling-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-kwok-kim-fung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "KWOK Kim Fung",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-kwok-kim-fung/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-kwok-kim-fung/",
+      "summary": "官网研究方向/简介：Dr Kwok Kim Fung graduated from The Chinese University of Hong Kong, where he was awarded Bachelor of Arts (Hons), Master of Philosophy and Doctor of Philosophy in Chinese Language and Literature. His research interests mainly lie in…",
+      "researchKeywords": [
+        "where he was awarded Bachelor of Arts (Hons)",
+        "Master of Philosophy",
+        "Doctor of Philosophy in Chinese Language",
+        "Literature. His"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-kwok-kim-fung-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-kwok-kim-fung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-kwok-kim-fung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-chan-ning",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "CHAN Ning",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-chan-ning/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-chan-ning/",
+      "summary": "官网研究方向/简介：Classical Chinese Poetry / Classical Chinese Novel / Chinese Language",
+      "researchKeywords": [
+        "Classical Chinese Poetry",
+        "Classical Chinese Novel",
+        "Chinese Language"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-chan-ning-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-chan-ning-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-chan-ning-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-cai-xuanhui",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "CAI Xuanhui",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-cai-xuanhui/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-cai-xuanhui/",
+      "summary": "官网研究方向/简介：Chinese Linguistics / Chinese Literature / Language",
+      "researchKeywords": [
+        "Chinese Linguistics",
+        "Chinese Literature",
+        "Language"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-cai-xuanhui-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-cai-xuanhui-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-cai-xuanhui-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-yue-hashimoto-anne",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "YUE-HASHIMOTO Anne",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Honorary Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-yue-hashimoto-anne-4/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-yue-hashimoto-anne-4/",
+      "summary": "官网研究方向/简介：Diachronic and Synchronic studies in Dialectology / Grammar (including Oracle-bone inscriptions) and Phonology / Typology / Field work / Language contact / Areal linguistics",
+      "researchKeywords": [
+        "Diachronic",
+        "Synchronic studies in Dialectology",
+        "Grammar (including Oracle-bone inscriptions)",
+        "Phonology",
+        "Typology"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-yue-hashimoto-anne-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-yue-hashimoto-anne-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-yue-hashimoto-anne-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Honorary Professor（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-zhang-jian",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "ZHANG Jian",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Emeritus Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-zhang-jian/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-zhang-jian/",
+      "summary": "官网研究方向/简介：Ancient Chinese Literary Theory and Criticism / Classical Chinese Poetry / Ancient Chinese Texts",
+      "researchKeywords": [
+        "Ancient Chinese Literary Theory",
+        "Criticism",
+        "Classical Chinese Poetry",
+        "Ancient Chinese Texts"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-zhang-jian-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-zhang-jian-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-zhang-jian-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Emeritus Professor（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-cheung-h-samuel",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "CHEUNG H Samuel",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Emeritus Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-h-samuel/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-h-samuel/",
+      "summary": "官网研究方向/简介：Emeritus Professor, Department of Chinese Language and Literature",
+      "researchKeywords": [
+        "Emeritus Professor",
+        "Department of Chinese Language",
+        "Literature"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-cheung-h-samuel-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-cheung-h-samuel-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-cheung-h-samuel-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Emeritus Professor（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-ho-man-wui-richard-jp",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "HO Man Wui Richard, JP",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Honorary Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-ho-man-wui-richard/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-ho-man-wui-richard/",
+      "summary": "官网研究方向/简介：The bamboo-strip and silk manuscripts and the received text of the Book of Changes / Classical Chinese poetry / Cantonese phonology",
+      "researchKeywords": [
+        "The bamboo-strip",
+        "silk manuscripts",
+        "the received text of the Book of Changes",
+        "Classical Chinese poetry",
+        "Cantonese phonology"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-ho-man-wui-richard-jp-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-ho-man-wui-richard-jp-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-ho-man-wui-richard-jp-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Honorary Professor（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-feng-shengli",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "FENG Shengli",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Emeritus Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-feng-shengli/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-feng-shengli/",
+      "summary": "官网研究方向/简介：Prosodic Syntax / Historical Syntax / Exegesis",
+      "researchKeywords": [
+        "Prosodic Syntax",
+        "Historical Syntax",
+        "Exegesis"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-feng-shengli-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-feng-shengli-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-feng-shengli-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Emeritus Professor（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-hua-wei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "HUA Wei",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Emeritus Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-hua-wei/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-hua-wei/",
+      "summary": "官网研究方向/简介：Classical Chinese Drama / Ming-Qing Literature / Women’s Literature",
+      "researchKeywords": [
+        "Classical Chinese Drama",
+        "Ming-Qing Literature",
+        "Women’s Literature"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-hua-wei-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-hua-wei-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-hua-wei-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Emeritus Professor（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-hung-yeuk-chun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "HUNG Yeuk Chun",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-hung-yeuk-chun/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-hung-yeuk-chun/",
+      "summary": "官网研究方向/简介：Chinese Etymology / Ancient Chinese Texts / Classical Chinese Literature",
+      "researchKeywords": [
+        "Chinese Etymology",
+        "Ancient Chinese Texts",
+        "Classical Chinese Literature"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-hung-yeuk-chun-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-hung-yeuk-chun-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-hung-yeuk-chun-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-ching-chung-shan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "CHING Chung Shan",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ching-chung-shan/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ching-chung-shan/",
+      "summary": "官网研究方向/简介：Classical Chinese Literature / Ancient Chinese / The Classical Poetry of Hong Kong",
+      "researchKeywords": [
+        "Classical Chinese Literature",
+        "Ancient Chinese",
+        "The Classical Poetry of Hong Kong"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-ching-chung-shan-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-ching-chung-shan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-ching-chung-shan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-cheung-wing-mui",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "CHEUNG Wing Mui",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-cheung-wing-mui/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-cheung-wing-mui/",
+      "summary": "官网研究方向/简介：Dr. Cheung holds a Master of Philosophy and a Doctor of Philosophy in Philosophy from The Chinese University of Hong Kong (CUHK). She specializes in Chinese language",
+      "researchKeywords": [
+        "Dr. Cheung holds a Master of Philosophy"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-cheung-wing-mui-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-cheung-wing-mui-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-cheung-wing-mui-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-teng-shao-hung-tim",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "TENG Shao-Hung Tim",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-teng-shao-hung-tim/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-teng-shao-hung-tim/",
+      "summary": "官网研究方向/简介：Environmental humanities / Media theory / Media and geology / Chinese-language cinema and visual culture",
+      "researchKeywords": [
+        "Environmental humanities",
+        "Media theory",
+        "Media",
+        "geology",
+        "Chinese-language cinema"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-teng-shao-hung-tim-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-teng-shao-hung-tim-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-teng-shao-hung-tim-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-sun-ye-nan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "SUN Ye-Nan",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-sun-ye-nan/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-sun-ye-nan/",
+      "summary": "官网研究方向/简介：Please click here Research Interests Semantics / Pragmatics / Syntax-Semantics Interface / Chinese Linguistics",
+      "researchKeywords": [
+        "Please click here Research Interests Semantics",
+        "Pragmatics",
+        "Syntax-Semantics Interface",
+        "Chinese Linguistics"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-sun-ye-nan-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-sun-ye-nan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-sun-ye-nan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-sheng-yihui",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "SHENG Yihui",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-sheng-yihui/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-sheng-yihui/",
+      "summary": "官网研究方向/简介：in classical Chinese theater, Yihui Sheng has been a long-time amateur singer of Kunqu (Kun Opera) in the role type of dan . Her pedagogical methodology integrates literary analysis of dramatic texts with hands-on experiences of Kunqu…",
+      "researchKeywords": [
+        "in classical Chinese theater"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-sheng-yihui-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-sheng-yihui-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-sheng-yihui-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-cui-wendong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "CUI Wendong",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cui-wendong/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cui-wendong/",
+      "summary": "官网研究方向/简介：Wendong Cui is an Assistant Professor in the Department of Chinese Language and Literature at The Chinese University of Hong Kong. His expertise centers on modern Chinese literature, with a particular emphasis on influential writers such…",
+      "researchKeywords": [
+        "with a particular"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-cui-wendong-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-cui-wendong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-cui-wendong-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-wong-nim-yan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "WONG Nim Yan",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-wong-nim-yan/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-wong-nim-yan/",
+      "summary": "官网研究方向/简介：20th Century Chinese Literature / Hong Kong Literature / Literary Theory / Research Methods / Cantonese Pronunciation",
+      "researchKeywords": [
+        "20th Century Chinese Literature",
+        "Hong Kong Literature",
+        "Literary Theory",
+        "Research Methods",
+        "Cantonese Pronunciation"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-wong-nim-yan-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-wong-nim-yan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-wong-nim-yan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-tsui-wai",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "TSUI Wai",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-tsui-wai/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-tsui-wai/",
+      "summary": "官网研究方向/简介：Visiting Scholar 8-12/2019 School of Asian Studies, The University of Edinburgh 2-4/2020 The School of Translation and International Studies, Sun Yat-sen University (Zhuhai campus) 8-12/2023 Center of General Education, National Taipei…",
+      "researchKeywords": [
+        "Visiting Scholar 8-12",
+        "2019 School of Asian Studies",
+        "The University of Edinburgh 2-4",
+        "2020 The School of Translation",
+        "International Studies"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-tsui-wai-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-tsui-wai-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-tsui-wai-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-siu-chun-ho",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "SIU Chun Ho",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-siu-chun-ho/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-siu-chun-ho/",
+      "summary": "官网研究方向/简介：Chinese Versification / Early Medieval Chinese Literature and Bibliography / Historical Chinese Phonology and History of Historical Chinese Phonology",
+      "researchKeywords": [
+        "Chinese Versification",
+        "Early Medieval Chinese Literature",
+        "Bibliography",
+        "Historical Chinese Phonology",
+        "History of Historical Chinese Phonology"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-siu-chun-ho-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-siu-chun-ho-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-siu-chun-ho-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-deng-dun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "DENG Dun",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-deng-dun/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-deng-dun/",
+      "summary": "官网研究方向/简介：Chinese morphology / Chinese diachronic and synchronic syntax / Construction of language resources",
+      "researchKeywords": [
+        "Chinese morphology",
+        "Chinese diachronic",
+        "synchronic syntax",
+        "Construction of language resources"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-deng-dun-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-deng-dun-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-deng-dun-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-chan-nicholas-l",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "CHAN Nicholas L",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-chan-nicholas-l/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-chan-nicholas-l/",
+      "summary": "官网研究方向/简介：Classical poetry & prose and literary criticism / Literary documentology and book-collecting history / Mythology of the pre-Qin era",
+      "researchKeywords": [
+        "Classical poetry & prose",
+        "literary criticism",
+        "Literary documentology",
+        "book-collecting history",
+        "Mythology of the pre-Qin era"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-chan-nicholas-l-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-chan-nicholas-l-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-chan-nicholas-l-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-yim-chi-hung-lawrence",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "YIM Chi Hung Lawrence",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-yim-chi-hung-lawrence/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-yim-chi-hung-lawrence/",
+      "summary": "官网研究方向/简介：Traditional Chinese poetics / Ming-Qing poetry & poetics / Literary theory / Lingnan literature",
+      "researchKeywords": [
+        "Traditional Chinese poetics",
+        "Ming-Qing poetry & poetics",
+        "Literary theory",
+        "Lingnan literature"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-yim-chi-hung-lawrence-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-yim-chi-hung-lawrence-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-yim-chi-hung-lawrence-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-tang-xiaobing-max",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "TANG Xiaobing Max",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-tang-xiaobing-max/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-tang-xiaobing-max/",
+      "summary": "官网研究方向/简介：Modern and Contemporary Chinese Literature / Visual Culture / History of Art / Sound Studies / Cultural Politics",
+      "researchKeywords": [
+        "Modern",
+        "Contemporary Chinese Literature",
+        "Visual Culture",
+        "History of Art",
+        "Sound Studies"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-tang-xiaobing-max-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-tang-xiaobing-max-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-tang-xiaobing-max-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-shen-pei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "SHEN Pei",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-shen-pei/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-shen-pei/",
+      "summary": "官网研究方向/简介：Chinese Etymology / Ancient Chinese Texts / Chinese Language History",
+      "researchKeywords": [
+        "Chinese Etymology",
+        "Ancient Chinese Texts",
+        "Chinese Language History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-shen-pei-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-shen-pei-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-shen-pei-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-poon-ming-kay",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "POON Ming Kay",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-poon-ming-kay/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-poon-ming-kay/",
+      "summary": "官网研究方向/简介：Poon Ming Kay graduated from the Chinese University of Hong Kong, majoring in Chinese Language and Literature, and obtained his Bachelor (First Class Honors), Master, and Doctor degrees accordingly. Since 2006, he has been",
+      "researchKeywords": [
+        "majoring in Chinese Language",
+        "Literature",
+        "obtained his Bachelor (First Class Honors)",
+        "Master",
+        "Doctor degrees accordingly. S"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-poon-ming-kay-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-poon-ming-kay-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-poon-ming-kay-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-kwong-ho-yee-connie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "KWONG Ho Yee Connie",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-kwong-ho-yee-connie/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-kwong-ho-yee-connie/",
+      "summary": "官网研究方向/简介：Twentieth-century Chinese Literature / Literary Theories and Criticism / Comparative Literature / Transcultural Studies",
+      "researchKeywords": [
+        "Twentieth-century Chinese Literature",
+        "Literary Theories",
+        "Criticism",
+        "Comparative Literature",
+        "Transcultural Studies"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-kwong-ho-yee-connie-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-kwong-ho-yee-connie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-kwong-ho-yee-connie-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-kwok-bit-chee",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "KWOK Bit-Chee",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-kwok-bit-chee/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-kwok-bit-chee/",
+      "summary": "官网研究方向/简介：Bit-Chee Kwok received his BA and MPhil from the Chinese University of Hong Kong, and his PhD from the University of Hong Kong. After holding research and",
+      "researchKeywords": [
+        "Bit-Chee Kwok received his BA",
+        "MPhil from the Chinese University of Hong Kong"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-kwok-bit-chee-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-kwok-bit-chee-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-kwok-bit-chee-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-hoyan-hang-fung-carole",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "HOYAN Hang Fung Carole",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-hoyan-hang-fung-carole/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-hoyan-hang-fung-carole/",
+      "summary": "官网研究方向/简介：Professor Carole Hoyan received her B.A. (Hons. First Class) and M.Phil. in Chinese Language and Literature from the Chinese University of Hong Kong. She subsequently pursued her Ph.D. studies in Canada with the support of the Commonwealth…",
+      "researchKeywords": [
+        "Professor Carole Hoyan received her B.A. (Hons. First Class)",
+        "M.Phil. in Chinese Language"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-hoyan-hang-fung-carole-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-hoyan-hang-fung-carole-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-hoyan-hang-fung-carole-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-ho-che-wah",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "HO Che Wah",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-ho-che-wah/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-ho-che-wah/",
+      "summary": "官网研究方向/简介：Ancient Chinese Texts / Chinese Textual Criticism / The Compilation of Reference Book",
+      "researchKeywords": [
+        "Ancient Chinese Texts",
+        "Chinese Textual Criticism",
+        "The Compilation of Reference Book"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-ho-che-wah-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-ho-che-wah-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-ho-che-wah-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-cheung-kam-siu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "CHEUNG Kam Siu",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-kam-siu/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-cheung-kam-siu/",
+      "summary": "官网研究方向/简介：Chinese Semasiology / Chinese Etymology / Study of the Classics",
+      "researchKeywords": [
+        "Chinese Semasiology",
+        "Chinese Etymology",
+        "Study of the Classics"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-cheung-kam-siu-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-cheung-kam-siu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-cheung-kam-siu-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-ng-ting-yan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "NG Ting Yan",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-ting-yan/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-ng-ting-yan/",
+      "summary": "官网研究方向/简介：Ancient Chinese Texts / Collation of Ancient Documents / History of Chinese Academic Thought",
+      "researchKeywords": [
+        "Ancient Chinese Texts",
+        "Collation of Ancient Documents",
+        "History of Chinese Academic Thought"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-ng-ting-yan-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-ng-ting-yan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-ng-ting-yan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-lai-pit-shun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "LAI Pit Shun",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lai-pit-shun/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lai-pit-shun/",
+      "summary": "官网研究方向/简介：Dr. Lai Pit Shun graduated from The Chinese University of Hong Kong (CUHK), majoring in Chinese Language and Literature, where he obtained his B.A. (First Class Honours), M.Phil., and Ph.D. degrees. He is currently a Senior Lecturer in the…",
+      "researchKeywords": [
+        "majoring in Chinese Language",
+        "Literature",
+        "where he obtained his B.A. (First Class Honours)",
+        "M.Phil",
+        "Ph.D. degrees. H"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-lai-pit-shun-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-lai-pit-shun-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-lai-pit-shun-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-chen-jizhou-jannis",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "CHEN Jizhou Jannis",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-chen-jizhou-jannis/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-chen-jizhou-jannis/",
+      "summary": "官网研究方向/简介：Global Chinese and Sinophone Literature, Media, and Culture / Borderland Studies (Southwest China) / Disaster Cultures and Narratives / Thing Theories",
+      "researchKeywords": [
+        "Global Chinese",
+        "Sinophone Literature",
+        "Media",
+        "Culture",
+        "Borderland Studies (Southwest China)"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-chen-jizhou-jannis-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-chen-jizhou-jannis-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-chen-jizhou-jannis-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-arts-chi-leung-shu-fung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "LEUNG Shu Fung",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-leung-shu-fung/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-leung-shu-fung/",
+      "summary": "官网研究方向/简介：Classical Literature / Tang Dynasty Literature / Tao Yuanming Studies / Plants and Literature / Language and Literature",
+      "researchKeywords": [
+        "Classical Literature",
+        "Tang Dynasty Literature",
+        "Tao Yuanming Studies",
+        "Plants",
+        "Literature"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-leung-shu-fung-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-leung-shu-fung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-leung-shu-fung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-wong-wun-yu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "WONG Wun Yu",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-wun-yu/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-wong-wun-yu/",
+      "summary": "官网研究方向/简介：Dr. WONG Wun Yu graduated from the Department of Chinese Language and Literature at The Chinese University of Hong Kong (CUHK), obtaining her degrees of Bachelor of Arts, Master of Philosophy and Doctor of Philosophy. Her main academic…",
+      "researchKeywords": [
+        "Literature at The Chinese University of Hong Kong (CUHK)",
+        "obtaining her degrees of Bachelor of Arts",
+        "Master of Philosophy",
+        "Doct"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-wong-wun-yu-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-wong-wun-yu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-wong-wun-yu-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-poon-wai-ting",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "POON Wai Ting",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-poon-wai-ting/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-poon-wai-ting/",
+      "summary": "官网研究方向/简介：Dr. POON Wai Ting graduated from the Department of Chinese Language and Literature at The Chinese University of Hong Kong (CUHK) and continued her works at CUHK. Her academic interests include Foreign Sinology and Chinese Classics,…",
+      "researchKeywords": [
+        "Literature at The Chinese University of Hong Kong (CUHK)"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-poon-wai-ting-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-poon-wai-ting-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-poon-wai-ting-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-lo-ki-wai",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "LO Ki Wai",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lo-ki-wai/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-lo-ki-wai/",
+      "summary": "官网研究方向/简介：Chinese historical syntax / semantics / pragmatics / Chinese semasiology / rhetoric / Cantonese / literature / ancient texts",
+      "researchKeywords": [
+        "Chinese historical syntax",
+        "semantics",
+        "pragmatics",
+        "Chinese semasiology",
+        "rhetoric"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-lo-ki-wai-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-lo-ki-wai-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-lo-ki-wai-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-leung-tak-wah",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "LEUNG Tak Wah",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-leung-tak-wah/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/dr-leung-tak-wah/",
+      "summary": "官网研究方向/简介：Dr. Leung Tak Wah graduated from the Department of Chinese Language and Literature at The Chinese University of Hong Kong (CUHK) in 2005 with First Class Honors. He continued his studies at CUHK, obtaining his Master’s degree in 2007 and…",
+      "researchKeywords": [
+        "obta"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-leung-tak-wah-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-leung-tak-wah-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-leung-tak-wah-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港中文文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-arts-chi-tang-sze-wing",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-1"
+      ],
+      "name": "TANG Sze Wing",
+      "department": "文学院 · 中国语言及文学系（Department of Chinese Language and Literature）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-tang-sze-wing/",
+      "reviewedProfileUrl": "https://www.chi.cuhk.edu.hk/en/profile/prof-tang-sze-wing/",
+      "summary": "官网研究方向/简介：Website: https://www.swtang.net/ Research Interests Chinese syntax / theoretical approaches to the study of Chinese dialects / comparative grammar",
+      "researchKeywords": [
+        "Website: https",
+        "www.swtang.net",
+        "Research Interests Chinese syntax",
+        "theoretical approaches to the study of Chinese dialects",
+        "comparative grammar"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-arts-chi-tang-sze-wing-profile-20261204",
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-arts-chi-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-arts-chi-tang-sze-wing-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-arts-chi-tang-sze-wing-profile-20261204"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": []
+}
