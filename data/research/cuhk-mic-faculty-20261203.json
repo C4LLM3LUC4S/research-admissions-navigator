@@ -1,0 +1,681 @@
+{
+  "collegeUnitId": "cuhk-6",
+  "sources": [
+    {
+      "id": "cuhk-mic-people-dir-20261203",
+      "url": "https://mic.cuhk.edu.hk/people/",
+      "originalUrl": "https://mic.cuhk.edu.hk/people/",
+      "retrievedUrl": "https://mic.cuhk.edu.hk/people/",
+      "title": "港中文微生物学系（Department of Microbiology）· People 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "16ac92b353672c3f917077d2b27a12d6a16f6d0cd32893a2673d37539fe5349c",
+      "scope": "学系官网 People 页面全部 9 位教授与研究助理教授个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "官网 People 页面所列 9 位教授/研究助理教授个人页原始 HTTP 正文已实读核验。"
+      ],
+      "knownIssues": [
+        "名录列名及临床/研究助理教授岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://mic.cuhk.edu.hk/adrian-jun-chu/",
+        "https://mic.cuhk.edu.hk/christopher-k-c-lai/",
+        "https://mic.cuhk.edu.hk/fuyang-qu/",
+        "https://mic.cuhk.edu.hk/margaret-ip/",
+        "https://mic.cuhk.edu.hk/paul-kay-sheung-chan/",
+        "https://mic.cuhk.edu.hk/rita-wy-ng/",
+        "https://mic.cuhk.edu.hk/wang-sishuo/",
+        "https://mic.cuhk.edu.hk/xiao-yang/",
+        "https://mic.cuhk.edu.hk/zigui-chen/"
+      ]
+    },
+    {
+      "id": "cuhk-mic-adrian-jun-chu-profile-20261203",
+      "url": "https://mic.cuhk.edu.hk/adrian-jun-chu/",
+      "originalUrl": "https://mic.cuhk.edu.hk/adrian-jun-chu/",
+      "retrievedUrl": "https://mic.cuhk.edu.hk/adrian-jun-chu/",
+      "title": "港中文微生物学系 · Adrian Jun CHU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f522769271f41ee0d19fcdffe308fdc6aea56d222b1d63b19db156f8908adefb",
+      "scope": "学系官方个人页列出的任职及研究方向。",
+      "claims": [
+        "Professor Adrian Jun CHU BSc (Hons), PhD Research Assistant Professor, Department of Microbiology；官网研究方向：Antimicrobial drug discovery Pathogenicity and virulence of drug-resistant bacteria Development of novel anti-tuberculous agents Awards Award Awarding Body United College International Conference Grant Scheme (2026 – 202"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mic-christopher-k-c-lai-profile-20261203",
+      "url": "https://mic.cuhk.edu.hk/christopher-k-c-lai/",
+      "originalUrl": "https://mic.cuhk.edu.hk/christopher-k-c-lai/",
+      "retrievedUrl": "https://mic.cuhk.edu.hk/christopher-k-c-lai/",
+      "title": "港中文微生物学系 · Christopher Koon Chi LAI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4f764b24ddd072e9aecfe65f0cc836457754bce4406037e386fd3c88bb9f7152",
+      "scope": "学系官方个人页列出的任职及研究方向。",
+      "claims": [
+        "Associate Professor (Clinical), Department of Microbiology；官网研究方向：Clinical application of advanced technologies in the diagnosis infectious diseases and detection of antimicrobial resistance Use of machine learning in improving the management of bloodstream infection including S. aureu"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mic-fuyang-qu-profile-20261203",
+      "url": "https://mic.cuhk.edu.hk/fuyang-qu/",
+      "originalUrl": "https://mic.cuhk.edu.hk/fuyang-qu/",
+      "retrievedUrl": "https://mic.cuhk.edu.hk/fuyang-qu/",
+      "title": "港中文微生物学系 · Fuyang QU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "55278e40075e3a1a8c886d089118b9bc1dcdd97064f4fbfceaedb94c0940bf7d",
+      "scope": "学系官方个人页列出的任职及研究方向。",
+      "claims": [
+        "Professor Fuyang QU B.Eng, PhD Research Assistant Professor, Department of Microbiology；官网研究方向：Single microbiome analysis with microfluidic technologies Method development for clinical microbiome detection and diagnostics Microbiome cultivation"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mic-margaret-ip-profile-20261203",
+      "url": "https://mic.cuhk.edu.hk/margaret-ip/",
+      "originalUrl": "https://mic.cuhk.edu.hk/margaret-ip/",
+      "retrievedUrl": "https://mic.cuhk.edu.hk/margaret-ip/",
+      "title": "港中文微生物学系 · Margaret IP 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e6d1312a975655e5cbe3c11f84e376f8c8744cc595a314d7263935bb7be7e0fc",
+      "scope": "学系官方个人页列出的任职及研究方向。",
+      "claims": [
+        "Professor Margaret IP BM, MSc, DTM&H, FRCPath, FRCP(Glasg), FRCPA, FHKCPath (Clin Micro and Infection), FHKAM Professor, Department of Microbiology；官网研究方向：Clinical and molecular epidemiology of Gram positive cocci, including characterization of methicillin-resistant Staphylococcus aureus (MRSA) in Hong Kong, Group B streptococcus (Streptococcus agalactiae) and Streptococcu"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mic-paul-kay-sheung-chan-profile-20261203",
+      "url": "https://mic.cuhk.edu.hk/paul-kay-sheung-chan/",
+      "originalUrl": "https://mic.cuhk.edu.hk/paul-kay-sheung-chan/",
+      "retrievedUrl": "https://mic.cuhk.edu.hk/paul-kay-sheung-chan/",
+      "title": "港中文微生物学系 · Paul Kay Sheung CHAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e586f2aa913bbe065cd0bc337c75a71968a1388adfcc13ba38cd65e3c98ea664",
+      "scope": "学系官方个人页列出的任职及研究方向。",
+      "claims": [
+        "Professor & Honorary Clinical Professor, Department of Microbiology；官网研究方向：Human papillomavirus (HPV): 1. Epidemiology of cervical HPV infection including the prevalence and risk factors for infection among different populations. 2. Distribution of HPV genotypes and their attribution to the dev"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mic-rita-wy-ng-profile-20261203",
+      "url": "https://mic.cuhk.edu.hk/rita-wy-ng/",
+      "originalUrl": "https://mic.cuhk.edu.hk/rita-wy-ng/",
+      "retrievedUrl": "https://mic.cuhk.edu.hk/rita-wy-ng/",
+      "title": "港中文微生物学系 · Rita Wai Yin NG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dfb4848d1cbac807381c0f7a3fa7e64737fabab0d8f12670abc9528e2b37f730",
+      "scope": "学系官方个人页列出的任职及研究方向。",
+      "claims": [
+        "Professor Rita Wai Yin NG MBChB (CUHK), MRCP (UK), FRCPath (UK), FHKCPath, FHKAM (Pathology) Associate Professor(Clinical), Department of Microbiology；官网研究方向：Microbiome ClinDynamic Contentical microbiology & infectious diseases Infection control Awards Faculty Postdocoral Fellowship Scheme 2021-2022 Faculty Postdocoral Fellowship Scheme 2024-2025 Best Abstract Award, 15th Int"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mic-wang-sishuo-profile-20261203",
+      "url": "https://mic.cuhk.edu.hk/wang-sishuo/",
+      "originalUrl": "https://mic.cuhk.edu.hk/wang-sishuo/",
+      "retrievedUrl": "https://mic.cuhk.edu.hk/wang-sishuo/",
+      "title": "港中文微生物学系 · Sishuo WANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "354cb98b2f11765baac4f50bbe4eb73003fa07aeb6083a60f7827af8113d8f94",
+      "scope": "学系官方个人页列出的任职及研究方向。",
+      "claims": [
+        "Professor Sishuo WANG Ph.D (University of British Columbia), BSc (China Agricultural University) Research Assistant Professor, Department of Microbiology；官网研究方向：Microbial genomics Microbial phylogenetics Host-microbe interaction Microbiome Our Team Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mic-xiao-yang-profile-20261203",
+      "url": "https://mic.cuhk.edu.hk/xiao-yang/",
+      "originalUrl": "https://mic.cuhk.edu.hk/xiao-yang/",
+      "retrievedUrl": "https://mic.cuhk.edu.hk/xiao-yang/",
+      "title": "港中文微生物学系 · Xiao YANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7662704ef272ec8b044368148f49a15d2d5ed5db34f38d2603826d96b87de50f",
+      "scope": "学系官方个人页列出的任职及研究方向。",
+      "claims": [
+        "Professor Xiao YANG BSc.(Hons), PhD Assistant Professor, Department of Microbiology；官网研究方向：Discovery and development of first-in-class antimicrobial agents targeting bacterial transcription AI-based and structure-based drug design and discovery Bacterial transcriptional regulation and RNA polymerase structure "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-mic-zigui-chen-profile-20261203",
+      "url": "https://mic.cuhk.edu.hk/zigui-chen/",
+      "originalUrl": "https://mic.cuhk.edu.hk/zigui-chen/",
+      "retrievedUrl": "https://mic.cuhk.edu.hk/zigui-chen/",
+      "title": "港中文微生物学系 · Zigui CHEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "552fd941cc7e59cb21b7e24b8cc2fa520e8bd6e7cf3394bd132f9a9f354ac6ae",
+      "scope": "学系官方个人页列出的任职及研究方向。",
+      "claims": [
+        "Professor Zigui CHEN B.Sc., Ph.D. Associate Professor, Department of Microbiology；官网研究方向：Microbial evolution and bioinformatics Using big dataset and bioinformatics to elucidate the community dynamics and host-microorganism interaction of human microbiome, mycobiome and virome. Human micro-pathogens in cance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-mic-people",
+      "universityId": "cuhk",
+      "unit": "微生物学系（Department of Microbiology）· People",
+      "url": "https://mic.cuhk.edu.hk/people/",
+      "sourceIds": [
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 People 页面 9 位教授与研究助理教授已逐页实读核验入库。",
+      "profileLinksObserved": 9,
+      "census": {
+        "observedTotal": 9,
+        "profilesRead": 9,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Adrian Jun CHU",
+            "directoryPosition": "Professor Adrian Jun CHU BSc (Hons), PhD Research Assistant Professor, Department of Microbiology",
+            "profileUrl": "https://mic.cuhk.edu.hk/adrian-jun-chu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mic-adrian-jun-chu-profile-20261203",
+            "facultyId": "cuhk-mic-adrian-jun-chu"
+          },
+          {
+            "name": "Christopher Koon Chi LAI",
+            "directoryPosition": "Associate Professor (Clinical), Department of Microbiology",
+            "profileUrl": "https://mic.cuhk.edu.hk/christopher-k-c-lai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mic-christopher-k-c-lai-profile-20261203",
+            "facultyId": "cuhk-mic-christopher-k-c-lai"
+          },
+          {
+            "name": "Fuyang QU",
+            "directoryPosition": "Professor Fuyang QU B.Eng, PhD Research Assistant Professor, Department of Microbiology",
+            "profileUrl": "https://mic.cuhk.edu.hk/fuyang-qu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mic-fuyang-qu-profile-20261203",
+            "facultyId": "cuhk-mic-fuyang-qu"
+          },
+          {
+            "name": "Margaret IP",
+            "directoryPosition": "Professor Margaret IP BM, MSc, DTM&H, FRCPath, FRCP(Glasg), FRCPA, FHKCPath (Clin Micro and Infection), FHKAM Professor, Department of Microbiology",
+            "profileUrl": "https://mic.cuhk.edu.hk/margaret-ip/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mic-margaret-ip-profile-20261203",
+            "facultyId": "cuhk-mic-margaret-ip"
+          },
+          {
+            "name": "Paul Kay Sheung CHAN",
+            "directoryPosition": "Professor & Honorary Clinical Professor, Department of Microbiology",
+            "profileUrl": "https://mic.cuhk.edu.hk/paul-kay-sheung-chan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mic-paul-kay-sheung-chan-profile-20261203",
+            "facultyId": "cuhk-mic-paul-kay-sheung-chan"
+          },
+          {
+            "name": "Rita Wai Yin NG",
+            "directoryPosition": "Professor Rita Wai Yin NG MBChB (CUHK), MRCP (UK), FRCPath (UK), FHKCPath, FHKAM (Pathology) Associate Professor(Clinical), Department of Microbiology",
+            "profileUrl": "https://mic.cuhk.edu.hk/rita-wy-ng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mic-rita-wy-ng-profile-20261203",
+            "facultyId": "cuhk-mic-rita-wy-ng"
+          },
+          {
+            "name": "Sishuo WANG",
+            "directoryPosition": "Professor Sishuo WANG Ph.D (University of British Columbia), BSc (China Agricultural University) Research Assistant Professor, Department of Microbiology",
+            "profileUrl": "https://mic.cuhk.edu.hk/wang-sishuo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mic-wang-sishuo-profile-20261203",
+            "facultyId": "cuhk-mic-wang-sishuo"
+          },
+          {
+            "name": "Xiao YANG",
+            "directoryPosition": "Professor Xiao YANG BSc.(Hons), PhD Assistant Professor, Department of Microbiology",
+            "profileUrl": "https://mic.cuhk.edu.hk/xiao-yang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mic-xiao-yang-profile-20261203",
+            "facultyId": "cuhk-mic-xiao-yang"
+          },
+          {
+            "name": "Zigui CHEN",
+            "directoryPosition": "Professor Zigui CHEN B.Sc., Ph.D. Associate Professor, Department of Microbiology",
+            "profileUrl": "https://mic.cuhk.edu.hk/zigui-chen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-mic-zigui-chen-profile-20261203",
+            "facultyId": "cuhk-mic-zigui-chen"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "微生物学系（Department of Microbiology）· People",
+      "url": "https://mic.cuhk.edu.hk/people/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "scopeNote": "9 位教研人员逐页核读入库；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-mic-adrian-jun-chu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Adrian Jun CHU",
+      "department": "微生物学系（Department of Microbiology）",
+      "directoryRole": "Professor Adrian Jun CHU BSc (Hons), PhD Research Assistant Professor, Department of Microbiology",
+      "profileUrl": "https://mic.cuhk.edu.hk/adrian-jun-chu/",
+      "reviewedProfileUrl": "https://mic.cuhk.edu.hk/adrian-jun-chu/",
+      "summary": "官网研究方向：Antimicrobial drug discovery Pathogenicity and virulence of drug-resistant bacteria Development of novel anti-tuberculous agents Awards Award Awarding Body United College International Conference Grant Scheme (2026 – 2027, 1 st Round) Unite",
+      "researchKeywords": [
+        "Microbiology"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cuhk-mic-adrian-jun-chu-profile-20261203",
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mic-adrian-jun-chu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mic-adrian-jun-chu-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Professor Adrian Jun CHU BSc (Hons), PhD Research Assistant Professor, Department of Microbiology（具体硕博指导资格须以港中文医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-mic-christopher-k-c-lai",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Christopher Koon Chi LAI",
+      "department": "微生物学系（Department of Microbiology）",
+      "directoryRole": "Associate Professor (Clinical), Department of Microbiology",
+      "profileUrl": "https://mic.cuhk.edu.hk/christopher-k-c-lai/",
+      "reviewedProfileUrl": "https://mic.cuhk.edu.hk/christopher-k-c-lai/",
+      "summary": "官网研究方向：Clinical application of advanced technologies in the diagnosis infectious diseases and detection of antimicrobial resistance Use of machine learning in improving the management of bloodstream infection including S. aureus bacteremia and inf",
+      "researchKeywords": [
+        "Microbiology"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cuhk-mic-christopher-k-c-lai-profile-20261203",
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mic-christopher-k-c-lai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mic-christopher-k-c-lai-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Associate Professor (Clinical), Department of Microbiology（具体硕博指导资格须以港中文医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-mic-fuyang-qu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Fuyang QU",
+      "department": "微生物学系（Department of Microbiology）",
+      "directoryRole": "Professor Fuyang QU B.Eng, PhD Research Assistant Professor, Department of Microbiology",
+      "profileUrl": "https://mic.cuhk.edu.hk/fuyang-qu/",
+      "reviewedProfileUrl": "https://mic.cuhk.edu.hk/fuyang-qu/",
+      "summary": "官网研究方向：Single microbiome analysis with microfluidic technologies Method development for clinical microbiome detection and diagnostics Microbiome cultivation",
+      "researchKeywords": [
+        "Microbiology"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cuhk-mic-fuyang-qu-profile-20261203",
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mic-fuyang-qu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mic-fuyang-qu-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Professor Fuyang QU B.Eng, PhD Research Assistant Professor, Department of Microbiology（具体硕博指导资格须以港中文医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-mic-margaret-ip",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Margaret IP",
+      "department": "微生物学系（Department of Microbiology）",
+      "directoryRole": "Professor Margaret IP BM, MSc, DTM&H, FRCPath, FRCP(Glasg), FRCPA, FHKCPath (Clin Micro and Infection), FHKAM Professor, Department of Microbiology",
+      "profileUrl": "https://mic.cuhk.edu.hk/margaret-ip/",
+      "reviewedProfileUrl": "https://mic.cuhk.edu.hk/margaret-ip/",
+      "summary": "官网研究方向：Clinical and molecular epidemiology of Gram positive cocci, including characterization of methicillin-resistant Staphylococcus aureus (MRSA) in Hong Kong, Group B streptococcus (Streptococcus agalactiae) and Streptococcus pneumoniae . Clini",
+      "researchKeywords": [
+        "Clinical and molecular epidemiology of Gram positive cocci",
+        "Group B streptococcus (St"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cuhk-mic-margaret-ip-profile-20261203",
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mic-margaret-ip-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mic-margaret-ip-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mic-paul-kay-sheung-chan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Paul Kay Sheung CHAN",
+      "department": "微生物学系（Department of Microbiology）",
+      "directoryRole": "Professor & Honorary Clinical Professor, Department of Microbiology",
+      "profileUrl": "https://mic.cuhk.edu.hk/paul-kay-sheung-chan/",
+      "reviewedProfileUrl": "https://mic.cuhk.edu.hk/paul-kay-sheung-chan/",
+      "summary": "官网研究方向：Human papillomavirus (HPV): 1. Epidemiology of cervical HPV infection including the prevalence and risk factors for infection among different populations. 2. Distribution of HPV genotypes and their attribution to the development of cervical",
+      "researchKeywords": [
+        "Microbiology"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cuhk-mic-paul-kay-sheung-chan-profile-20261203",
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mic-paul-kay-sheung-chan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mic-paul-kay-sheung-chan-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Professor & Honorary Clinical Professor, Department of Microbiology（具体硕博指导资格须以港中文医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-mic-rita-wy-ng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Rita Wai Yin NG",
+      "department": "微生物学系（Department of Microbiology）",
+      "directoryRole": "Professor Rita Wai Yin NG MBChB (CUHK), MRCP (UK), FRCPath (UK), FHKCPath, FHKAM (Pathology) Associate Professor(Clinical), Department of Microbiology",
+      "profileUrl": "https://mic.cuhk.edu.hk/rita-wy-ng/",
+      "reviewedProfileUrl": "https://mic.cuhk.edu.hk/rita-wy-ng/",
+      "summary": "官网研究方向：Microbiome ClinDynamic Contentical microbiology & infectious diseases Infection control Awards Faculty Postdocoral Fellowship Scheme 2021-2022 Faculty Postdocoral Fellowship Scheme 2024-2025 Best Abstract Award, 15th International Symposium",
+      "researchKeywords": [
+        "Microbiology"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cuhk-mic-rita-wy-ng-profile-20261203",
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mic-rita-wy-ng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mic-rita-wy-ng-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Professor Rita Wai Yin NG MBChB (CUHK), MRCP (UK), FRCPath (UK), FHKCPath, FHKAM (Pathology) Associate Professor(Clinical), Department of Microbiology（具体硕博指导资格须以港中文医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-mic-wang-sishuo",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Sishuo WANG",
+      "department": "微生物学系（Department of Microbiology）",
+      "directoryRole": "Professor Sishuo WANG Ph.D (University of British Columbia), BSc (China Agricultural University) Research Assistant Professor, Department of Microbiology",
+      "profileUrl": "https://mic.cuhk.edu.hk/wang-sishuo/",
+      "reviewedProfileUrl": "https://mic.cuhk.edu.hk/wang-sishuo/",
+      "summary": "官网研究方向：Microbial genomics Microbial phylogenetics Host-microbe interaction Microbiome Our Team Student",
+      "researchKeywords": [
+        "Microbiology"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cuhk-mic-wang-sishuo-profile-20261203",
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mic-wang-sishuo-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mic-wang-sishuo-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Professor Sishuo WANG Ph.D (University of British Columbia), BSc (China Agricultural University) Research Assistant Professor, Department of Microbiology（具体硕博指导资格须以港中文医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-mic-xiao-yang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Xiao YANG",
+      "department": "微生物学系（Department of Microbiology）",
+      "directoryRole": "Professor Xiao YANG BSc.(Hons), PhD Assistant Professor, Department of Microbiology",
+      "profileUrl": "https://mic.cuhk.edu.hk/xiao-yang/",
+      "reviewedProfileUrl": "https://mic.cuhk.edu.hk/xiao-yang/",
+      "summary": "官网研究方向：Discovery and development of first-in-class antimicrobial agents targeting bacterial transcription AI-based and structure-based drug design and discovery Bacterial transcriptional regulation and RNA polymerase structure and function Assay a",
+      "researchKeywords": [
+        "Microbiology"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cuhk-mic-xiao-yang-profile-20261203",
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mic-xiao-yang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mic-xiao-yang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-mic-zigui-chen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Zigui CHEN",
+      "department": "微生物学系（Department of Microbiology）",
+      "directoryRole": "Professor Zigui CHEN B.Sc., Ph.D. Associate Professor, Department of Microbiology",
+      "profileUrl": "https://mic.cuhk.edu.hk/zigui-chen/",
+      "reviewedProfileUrl": "https://mic.cuhk.edu.hk/zigui-chen/",
+      "summary": "官网研究方向：Microbial evolution and bioinformatics Using big dataset and bioinformatics to elucidate the community dynamics and host-microorganism interaction of human microbiome, mycobiome and virome. Human micro-pathogens in cancer Using molecular ev",
+      "researchKeywords": [
+        "mycobiome an"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cuhk-mic-zigui-chen-profile-20261203",
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-mic-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-mic-zigui-chen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-mic-zigui-chen-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": []
+}
