@@ -4520,6 +4520,29 @@ def build_catalog():
              "sourceIds": ["cityu-rpg-fees-20261201"], "rates": []},
         ])
 
+    for entrance in load("seven-school-support-entrances-20261203.json"):
+        overview = next(row for row in catalog["academicCoverage"]
+                        if row["universityId"] == entrance["universityId"])
+        unit = next(item for item in overview["units"] if item["id"] == entrance["unitId"])
+        source = entrance["source"]
+        assert unit["id"] in overview["listReview"]["supportUnitIds"]
+        assert unit["url"] == source["originalUrl"] == source["url"]
+        assert unit["entryBodyStatus"] != "body_read"
+        catalog["sources"].append(source)
+        unit.update(entryBodyStatus="body_read", readMethod=source["readMethod"])
+        unit.pop("accessNote", None)
+        unit["sourceIds"].append(source["id"])
+        if entrance["navigation"]:
+            assert unit["kind"] == "graduate_school"
+            unit.setdefault("relatedNavigationGroups", []).append(dict(
+                kind="research_degree_navigation", title="研究学位申请入口",
+                note="这些链接由研究生院首页提供。申请资格、材料和日期以学校和目标项目的页面为准。",
+                sourceIds=[source["id"]],
+                entries=[dict(entry, kind="research_degree_navigation", sourceIds=[source["id"]],
+                              entryBodyStatus="not_read", availability="unknown",
+                              supervisionEligibility="unknown") for entry in entrance["navigation"]],
+            ))
+
     return catalog
 
 

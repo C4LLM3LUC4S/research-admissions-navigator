@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a54",
-  "stage": "alpha54_cityu_standalone_academic_entrances",
+  "version": "0.1.0a55",
+  "stage": "alpha55_seven_school_support_entrances",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -10,14 +10,14 @@
     "programme_or_route_cards": 192,
     "degree_routes": 326,
     "faculty": 2691,
-    "official_sources": 4425,
+    "official_sources": 4430,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
     "official_directory_entries": 158,
     "teacher_linked_sources": 963,
-    "total_sources": 5364,
+    "total_sources": 5369,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -25,6 +25,7 @@
     "polyu_beee_programme_supervisor_rows": 48,
     "polyu_beee_programme_supervisor_matches": 47,
     "academic_unit_rows": 66,
+    "academic_unit_homepages_read": 66,
     "listed_child_units": 235,
     "reviewed_new_profiles": 188,
     "reviewed_existing_updates": 6,
@@ -501,10 +502,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "港城大校级总览列出的十个学院和学术学校均已接入官网，研究生院与创新学院单列。",
-    "新增创意媒体博士和法律研究学位卡。创新博士作为常规博士的申请选项展示。"
+    "补齐现有七校目录最后五个一级单位的官网核读，在学校展开后显示官网核读数量。",
+    "港中文、港理工、港中深、港科广的研究生院条目可直达各自的申请导航。港理工本科生院列为本科课程与教学支持。"
   ],
-  "catalogue_snapshot": "sha256:1216210d0e560b192868a156af19575c9b8ab930d9b76bcbc1db18e2a6647938",
+  "catalogue_snapshot": "sha256:7ee882bf06fd13a3bde20415c0cd91223010aaf89d836800ebd67b5643f02231",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,

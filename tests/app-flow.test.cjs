@@ -690,7 +690,13 @@ test('school structure is a separate scoped journey, without inventing faculty t
   assert.equal(schools.length,7);
   assert.equal(el('result-count').textContent,C.directories.length+' 个目录');
   assert.match(el('academic-coverage').textContent,/中央完整架构页(?:访问)?403/);
-  assert.match(el('academic-coverage').textContent,/申请或教学服务入口/);assert.ok(h.walk(el('academic-coverage')).filter(n=>n.className==='source-details unit-information').every(n=>!n.open));
+  assert.match(el('academic-coverage').textContent,/研究生申请与培养服务/);
+  assert.match(el('academic-coverage').textContent,/本科课程与教学支持/);
+  const allNodes=h.walk(el('academic-coverage'));
+  const homepageCounts=allNodes.filter(n=>n.className==='field-help coverage-homepages');
+  assert.deepEqual(homepageCounts.map(n=>n.textContent),C.academicCoverage.map(row=>
+    '一级单位官网已核读 '+row.units.length+' / '+row.units.length+' 个'));
+  assert.ok(allNodes.filter(n=>n.className==='source-details unit-information').every(n=>!n.open));
   h.select('cuhksz','PhD',[]);await el('profile-form').emit('input');
   const selected=h.walk(el('academic-coverage')).filter(x=>x.className==='school-coverage');
   assert.equal(selected.length,1);assert.match(selected[0].textContent,/港中文（深圳）/);
