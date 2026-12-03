@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a93",
-  "stage": "突破 5,760+ 导师与 224 份名录：港城大创意媒体学院（58/58）与港大教育学院（148/148）全名录补齐",
+  "version": "0.1.0a94",
+  "stage": "突破 6,000+ 导师里程碑（6,153 位导师、9,143 条来源、225 份名录）：港大经管学院六大领域 405 位教职全名录补齐",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-04",
   "working_name": "研向",
@@ -9,15 +9,15 @@
     "universities": 7,
     "programme_or_route_cards": 192,
     "degree_routes": 326,
-    "faculty": 5762,
-    "official_sources": 7798,
+    "faculty": 6153,
+    "official_sources": 8204,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
-    "official_directory_entries": 224,
+    "official_directory_entries": 225,
     "teacher_linked_sources": 963,
-    "total_sources": 8737,
+    "total_sources": 9143,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,10 +502,9 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "港城大创意媒体学院（56新增+2更新）逐页核读入库",
-    "港大教育学院（147新增+1更新）全部分页逐页核读入库"
+    "港大经管学院（HKU Business School）全部 405 位公开教职逐页核读入库（391新增+10更新），覆盖金融/经济/管理/创新与资讯管理/会计/市场六大领域"
   ],
-  "catalogue_snapshot": "sha256:6537a67ea4efaa97eea09af759d28e1d0873b53df9cdf128b7d7bc3e7b5915dc",
+  "catalogue_snapshot": "sha256:bfec574c21956de74a7fc30f40cdc1a1641f37fdcc0b916fe20e0734f43e8628",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
