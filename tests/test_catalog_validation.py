@@ -426,7 +426,7 @@ class ProgrammeUniquenessChecks(unittest.TestCase):
     def test_cityu_stem_energy_bme_programmes_keep_department_differences_and_2027_scope(self):
         catalog = builder.build_catalog()
         by_id = {p['id']: p for p in catalog['programs']}
-        self.assertEqual(len([p for p in catalog['programs'] if p['universityId'] == 'cityu']), 16)
+        self.assertEqual(len([p for p in catalog['programs'] if p['universityId'] == 'cityu']), 18)
         sye = by_id['cityu-sye-rpg-2027']
         see = by_id['cityu-see-rpg-2027']
         ma = by_id['cityu-ma-rpg-2027']
@@ -452,6 +452,14 @@ class ProgrammeUniquenessChecks(unittest.TestCase):
             self.assertIn('个案考虑 CET-6 490', college_req['text'])
             self.assertIn('香港博士研究生奖学金计划不接受 CET', college_req['text'])
         self.assertEqual(by_id['cityu-ds-phd-2027']['degrees'], ['PhD'])
+        public_health, veterinary = by_id['cityu-ph-phd'], by_id['cityu-vcs-phd']
+        self.assertEqual(public_health['contact']['status'], 'required')
+        self.assertEqual(veterinary['contact']['status'], 'unknown')
+        for route in (public_health, veterinary):
+            self.assertEqual(route['degrees'], ['PhD'])
+            self.assertFalse(route['cycleVerified'])
+            self.assertIsNone(route['cycle'])
+            self.assertEqual(route['deadlines'], [])
 
 
 if __name__ == "__main__":

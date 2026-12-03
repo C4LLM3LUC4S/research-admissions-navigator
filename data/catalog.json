@@ -27918,6 +27918,86 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cityu-ph-phd",
+      "universityId": "cityu",
+      "name": "传染病及公共卫生学系博士",
+      "degrees": [
+        "PhD"
+      ],
+      "cycle": null,
+      "scope": "传染病及公共卫生学系博士。学系列全日制与兼读制。",
+      "contact": {
+        "status": "required",
+        "text": "学系要求申请前联系相应学科的意向导师讨论拟研究课题，并在申请表填写拟任导师姓名。",
+        "sourceIds": [
+          "cityu-ph-phd-20261203"
+        ]
+      },
+      "selection": {
+        "text": "学系列博士培养要求为 14 学分及 SG8001，包括资格报告、资格考试与年度进度评估。",
+        "sourceIds": [
+          "cityu-ph-phd-20261203"
+        ]
+      },
+      "deadlines": [],
+      "sourceIds": [
+        "cityu-ph-phd-20261203"
+      ],
+      "evidenceNote": "学系官网已确认博士项目，入学轮次与当期名额待核。",
+      "entryUrl": "https://www.cityu.edu.hk/en/ph/education/research-degree-programme-phd",
+      "cycleVerified": false,
+      "requirements": [
+        {
+          "label": "学系博士培养安排",
+          "text": "学系列博士培养要求为 14 学分及 SG8001，包括资格报告、资格考试与年度进度评估。",
+          "action": "先联系相关学科的导师，准备课题说明，并按学系要求填写拟任导师姓名。",
+          "sourceIds": [
+            "cityu-ph-phd-20261203"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cityu-vcs-phd",
+      "universityId": "cityu",
+      "name": "临床兽医学博士",
+      "degrees": [
+        "PhD"
+      ],
+      "cycle": null,
+      "scope": "临床兽医学博士。学系列全日制与兼读制。",
+      "contact": {
+        "status": "unknown",
+        "text": "已核读的学系博士项目页主要列培养安排。申请前是否必须联系导师待核。",
+        "sourceIds": [
+          "cityu-vcs-phd-20261203"
+        ]
+      },
+      "selection": {
+        "text": "学系列博士培养要求为 14 学分及 SG8001。书面资格考试安排在全日制入学后 10–24 个月或兼读制 20–48 个月，最多可考两次。",
+        "sourceIds": [
+          "cityu-vcs-phd-20261203"
+        ]
+      },
+      "deadlines": [],
+      "sourceIds": [
+        "cityu-vcs-phd-20261203"
+      ],
+      "evidenceNote": "学系官网已确认博士项目，入学轮次与当期名额待核。",
+      "entryUrl": "https://www.cityu.edu.hk/vcs/en/programmes/phd.htm",
+      "cycleVerified": false,
+      "requirements": [
+        {
+          "label": "学系博士培养安排",
+          "text": "学系列博士培养要求为 14 学分及 SG8001。书面资格考试安排在全日制入学后 10–24 个月或兼读制 20–48 个月，最多可考两次。",
+          "action": "查看学系培养要求，并向学系与研究生院核对申请材料和当期安排。",
+          "sourceIds": [
+            "cityu-vcs-phd-20261203"
+          ]
+        }
+      ]
     }
   ],
   "faculty": [
@@ -261878,6 +261958,130 @@
       "providedBySourceId": "cityu-class-college-homepage-20261203"
     },
     {
+      "id": "cityu-jcc-college-homepage-20261203",
+      "url": "https://www.cityu.edu.hk/jcc/about-us/departments",
+      "originalUrl": "https://www.cityu.edu.hk/jcc/about-us/departments",
+      "retrievedUrl": "https://www.cityu.edu.hk/jcc/about-us/departments",
+      "title": "Departments | Jockey Club College of Veterinary Medicine and Life Sciences",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "2983d4eac0be73c2d4a060e71053f40494553c529a9c9becbb77ada8299865aa",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学院官方学系导航。",
+      "listedNames": [
+        "Infectious Diseases and Public Health",
+        "Veterinary Clinical Sciences"
+      ],
+      "claims": [
+        "学院学系导航列传染病及公共卫生学系与临床兽医学系；分别提供相关学系入口。"
+      ],
+      "knownIssues": [
+        "学系首页核读和师资名录核读分开。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/ph/",
+        "https://www.cityu.edu.hk/en/jcc/about-us/departments/veterinary-clinical-sciences"
+      ]
+    },
+    {
+      "id": "cityu-ph-department-homepage-20261203",
+      "url": "https://www.cityu.edu.hk/ph/",
+      "originalUrl": "http://www.cityu.edu.hk/ph/",
+      "retrievedUrl": "https://www.cityu.edu.hk/ph/",
+      "title": "PH | Department of Infectious Diseases and Public Health",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "64d2934bcd14daf6e57134ecc9eae88d08262ddb4c3e74d55290ce41e4163af5",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学系首页与页面导航。",
+      "claims": [
+        "传染病及公共卫生学系官网首页已核读。"
+      ],
+      "knownIssues": [
+        "学系首页核读和师资名录核读分开。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/en/ph/education/research-degree-programme-phd",
+        "https://www.cityu.edu.hk/en/ph/about-us/our-teams"
+      ],
+      "providedBySourceId": "cityu-jcc-college-homepage-20261203"
+    },
+    {
+      "id": "cityu-vcs-department-homepage-20261203",
+      "url": "https://www.cityu.edu.hk/vcs/en/homepage.htm",
+      "originalUrl": "https://www.cityu.edu.hk/vcs",
+      "retrievedUrl": "https://www.cityu.edu.hk/vcs/en/homepage.htm",
+      "title": "Home | VCS | City University of Hong Kong",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "603ede8ef6768d475be7eac96a0c697fc984cac281744116eaf0352d7e811209",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "学系首页与页面导航。",
+      "claims": [
+        "临床兽医学系官网首页已核读。学院所给的 HTTPS 介绍链接可打开该官网首页。"
+      ],
+      "knownIssues": [
+        "学系首页核读和师资名录核读分开。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/vcs/en/programmes/phd.htm",
+        "https://www.cityu.edu.hk/vcs/en/aboutus/ourpeople/faculty-portrait.htm"
+      ],
+      "providedBySourceId": "cityu-jcc-college-homepage-20261203",
+      "requestedUrl": "https://www.cityu.edu.hk/en/jcc/about-us/departments/veterinary-clinical-sciences",
+      "navigationKind": "reader_reported_redirect"
+    },
+    {
+      "id": "cityu-ph-phd-20261203",
+      "url": "https://www.cityu.edu.hk/en/ph/education/research-degree-programme-phd",
+      "originalUrl": "https://www.cityu.edu.hk/en/ph/education/research-degree-programme-phd",
+      "retrievedUrl": "https://www.cityu.edu.hk/en/ph/education/research-degree-programme-phd",
+      "title": "Research Degree Programme (PhD) | Department of Infectious Diseases and Public Health",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "d7396d1ecb61133165994e27340a28339b917f2a39af3fef5397ff48d92c0d5e",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "公共卫生学系博士培养及申请前置要求。",
+      "claims": [
+        "博士申请前须联系该系相应学科教师讨论课题，并在申请中填写拟任导师姓名。",
+        "培养要求包括 14 学分及 SG8001。"
+      ],
+      "knownIssues": [
+        "系页未列当期申请轮次。"
+      ],
+      "discoveredLinks": []
+    },
+    {
+      "id": "cityu-vcs-phd-20261203",
+      "url": "https://www.cityu.edu.hk/vcs/en/programmes/phd.htm",
+      "originalUrl": "https://www.cityu.edu.hk/vcs/en/programmes/phd.htm",
+      "retrievedUrl": "https://www.cityu.edu.hk/vcs/en/programmes/phd.htm",
+      "title": "PhD | VCS | City University of Hong Kong",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "014f8ff537876e581ede47cad3ceed95d3edbfb8926f2b1aa308d0cffd226121",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "临床兽医学系博士培养与考核要求。",
+      "claims": [
+        "项目为博士学位，列全日制与兼读方式、14 学分及 SG8001。",
+        "书面资格考试须在全日制 10–24 个月或兼读制 20–48 个月内通过，最多两次。"
+      ],
+      "knownIssues": [
+        "系页未列当期申请轮次。"
+      ],
+      "discoveredLinks": []
+    },
+    {
       "id": "cityu-bme-profile-yong-zhang-20261202",
       "url": "https://www.cityu.edu.hk/bme/yozhang/",
       "listedUrl": "https://www.cityu.edu.hk/bme/yozhang/",
@@ -381220,12 +381424,13 @@
           "id": "cityu-7",
           "name": "Jockey Club College of Veterinary Medicine and Life Sciences",
           "kind": "college",
-          "url": null,
-          "entryBodyStatus": "not_read",
-          "readMethod": null,
+          "url": "https://www.cityu.edu.hk/jcc/about-us/departments",
+          "entryBodyStatus": "body_read",
+          "readMethod": "web_reader",
           "sourceIds": [
             "academic-map-cityu-unit-names",
-            "academic-map-cityu-research-areas"
+            "academic-map-cityu-research-areas",
+            "cityu-jcc-college-homepage-20261203"
           ],
           "teacherProfilesTotal": null,
           "teacherReviewStatus": "pending",
@@ -381243,7 +381448,19 @@
               "staffRoutes": [],
               "failure": "入口返回网站访问检查页，尚未读到院系正文；保留原链接待核，不以HTTP200计作正文。",
               "responseKind": "access_challenge",
-              "classificationReviewedAt": "2026-10-27"
+              "classificationReviewedAt": "2026-10-27",
+              "inventorySourceIds": [
+                "cityu-jcc-college-homepage-20261203"
+              ],
+              "inventoryListing": {
+                "name": "Infectious Diseases and Public Health",
+                "url": "https://www.cityu.edu.hk/ph/",
+                "sourceIds": [
+                  "cityu-jcc-college-homepage-20261203"
+                ]
+              },
+              "supervisionEligibility": "unknown",
+              "availability": "unknown"
             },
             {
               "name": "Department of Veterinary Clinical Sciences",
@@ -381260,11 +381477,33 @@
               "staffRoutes": [],
               "failure": "入口返回网站访问检查页，尚未读到院系正文；保留原链接待核，不以HTTP200计作正文。",
               "responseKind": "access_challenge",
-              "classificationReviewedAt": "2026-10-27"
+              "classificationReviewedAt": "2026-10-27",
+              "inventorySourceIds": [
+                "cityu-jcc-college-homepage-20261203"
+              ],
+              "inventoryListing": {
+                "name": "Veterinary Clinical Sciences",
+                "url": "https://www.cityu.edu.hk/en/jcc/about-us/departments/veterinary-clinical-sciences",
+                "sourceIds": [
+                  "cityu-jcc-college-homepage-20261203"
+                ]
+              },
+              "supervisionEligibility": "unknown",
+              "availability": "unknown"
             }
           ],
           "staffEntries": [],
-          "accessNote": "学院名称和下属学系已在官方研究学位页面核到；独立学院/学系入口、完整教师名单和分页继续核查。"
+          "organizationReview": {
+            "status": "listed_children_matched",
+            "checkedAt": "2026-12-03",
+            "listedChildren": 2,
+            "sourceIds": [
+              "cityu-jcc-college-homepage-20261203"
+            ],
+            "summary": "学院学系导航列传染病及公共卫生学系与临床兽医学系；分别提供相关学系入口。",
+            "organizationComplete": false,
+            "facultyComplete": false
+          }
         },
         {
           "id": "cityu-8",
@@ -395218,6 +395457,82 @@
       "organizationComplete": false,
       "facultyComplete": false,
       "nextEntries": []
+    },
+    {
+      "url": "http://www.cityu.edu.hk/ph/",
+      "listedName": "Infectious Diseases and Public Health",
+      "retrievedUrl": "https://www.cityu.edu.hk/ph/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "sourceIds": [
+        "cityu-ph-department-homepage-20261203"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "64d2934bcd14daf6e57134ecc9eae88d08262ddb4c3e74d55290ce41e4163af5",
+      "summary": "传染病及公共卫生学系官网首页已核读。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "url": "https://www.cityu.edu.hk/en/ph/education/research-degree-programme-phd",
+          "label": "博士项目与培养要求",
+          "bodyStatus": "body_read",
+          "checkedAt": "2026-12-03",
+          "sourceIds": [
+            "cityu-ph-phd-20261203"
+          ],
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "readNote": "已核读博士项目页。申请轮次和实际名额另核。"
+        },
+        {
+          "url": "https://www.cityu.edu.hk/en/ph/about-us/our-teams",
+          "label": "学系人员入口",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cityu.edu.hk/vcs",
+      "listedName": "Veterinary Clinical Sciences",
+      "retrievedUrl": "https://www.cityu.edu.hk/vcs/en/homepage.htm",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "sourceIds": [
+        "cityu-vcs-department-homepage-20261203"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "603ede8ef6768d475be7eac96a0c697fc984cac281744116eaf0352d7e811209",
+      "summary": "临床兽医学系官网首页已核读。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "url": "https://www.cityu.edu.hk/vcs/en/programmes/phd.htm",
+          "label": "博士项目与培养要求",
+          "bodyStatus": "body_read",
+          "checkedAt": "2026-12-03",
+          "sourceIds": [
+            "cityu-vcs-phd-20261203"
+          ],
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "readNote": "已核读博士项目页。申请轮次和实际名额另核。"
+        },
+        {
+          "url": "https://www.cityu.edu.hk/vcs/en/aboutus/ourpeople/faculty-portrait.htm",
+          "label": "学系师资入口",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
     }
   ],
   "academicUnitNotes": [
@@ -395463,5 +395778,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:321220cf5054e7ded6c189765ed3294a7a572440c0efbad5d928fd41f97bf463"
+  "snapshotId": "sha256:4ffd0caddbcd73a1da1e0e3136e5c85355cb54e96d5c0de8834c3c5fac5a0c14"
 }
