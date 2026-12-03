@@ -315534,6 +315534,75 @@
       "knownIssues": [
         "申请轮次、指导资格和当期余位需另核。"
       ]
+    },
+    {
+      "id": "hkust-academic-departments-20261203",
+      "url": "https://hkust.edu.hk/directory/academic-departments",
+      "originalUrl": "https://hkust.edu.hk/directory/academic-departments",
+      "retrievedUrl": "https://hkust.edu.hk/directory/academic-departments",
+      "title": "港科大校级学术单位目录",
+      "claims": [
+        "目录明确链接材料系官网。"
+      ],
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "c232f79f041e92e128de5900ba8cf406dd0e51829ad39be07f68c417777dea53",
+      "scope": "校方页面正文及实际提供的导航。",
+      "discoveredLinks": [
+        "https://mat.hkust.edu.hk/"
+      ],
+      "knownIssues": [
+        "当期申请、指导资格与完整师资需另行核对。"
+      ]
+    },
+    {
+      "id": "hkust-materials-home-20261203",
+      "url": "https://mat.hkust.edu.hk/",
+      "originalUrl": "https://mat.hkust.edu.hk/",
+      "retrievedUrl": "https://mat.hkust.edu.hk/",
+      "title": "港科大材料系官网",
+      "claims": [
+        "材料系官网提供人员与教育入口。"
+      ],
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "af55647b4e40e58d3782ca17ce1aa66cc8bcae56f5a360d492e574e9b856b087",
+      "scope": "校方页面正文及实际提供的导航。",
+      "discoveredLinks": [
+        "https://mat.hkust.edu.hk/faculty",
+        "https://mat.hkust.edu.hk/education"
+      ],
+      "knownIssues": [
+        "当期申请、指导资格与完整师资需另行核对。"
+      ],
+      "providedBySourceId": "hkust-academic-departments-20261203"
+    },
+    {
+      "id": "hkust-materials-education-20261203",
+      "url": "https://mat.hkust.edu.hk/education",
+      "originalUrl": "https://mat.hkust.edu.hk/education",
+      "retrievedUrl": "https://mat.hkust.edu.hk/education",
+      "title": "港科大材料系教育介绍",
+      "claims": [
+        "教育页面说明培养方向，本页未列研究学位申请细则。"
+      ],
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "e75c38b7d758bfb11238a0272dc154d82b2461495340b845e1645831b817b3b4",
+      "scope": "校方页面正文及实际提供的导航。",
+      "discoveredLinks": [],
+      "knownIssues": [
+        "当期申请、指导资格与完整师资需另行核对。"
+      ]
     }
   ],
   "funding": [
@@ -369226,7 +369295,20 @@
               ],
               "parentEvidenceStatus": "body_read",
               "supervisionEligibility": "unknown",
-              "availability": "unknown"
+              "availability": "unknown",
+              "providedEntries": [
+                {
+                  "label": "港科大校级目录所列材料系官网",
+                  "url": "https://mat.hkust.edu.hk/",
+                  "bodyStatus": "not_read",
+                  "sourceIds": [
+                    "hkust-academic-departments-20261203"
+                  ],
+                  "note": "目录明确链接材料系官网。",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown"
+                }
+              ]
             }
           ],
           "staffEntries": [
@@ -403904,6 +403986,43 @@
           "supervisionEligibility": "unknown"
         }
       ]
+    },
+    {
+      "url": "https://mat.hkust.edu.hk/",
+      "retrievedUrl": "https://mat.hkust.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "af55647b4e40e58d3782ca17ce1aa66cc8bcae56f5a360d492e574e9b856b087",
+      "bodyStatus": "body_read",
+      "sourceIds": [
+        "hkust-materials-home-20261203"
+      ],
+      "summary": "材料系官网提供人员与教育入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "材料系教师名录",
+          "url": "https://mat.hkust.edu.hk/faculty",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "材料系教育介绍",
+          "url": "https://mat.hkust.edu.hk/education",
+          "bodyStatus": "body_read",
+          "sourceIds": [
+            "hkust-materials-education-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "教育页面说明培养方向，本页未列研究学位申请细则。",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
     }
   ],
   "academicUnitNotes": [
@@ -404149,5 +404268,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:1bd18b25e3b6653693b76b6a65b7fe57d433669155276411aff00efcd249f034"
+  "snapshotId": "sha256:053c89002a5b8dc3de14f2c1aead8d8fb0fea2b6b6bd6b38c69c09844236aa55"
 }

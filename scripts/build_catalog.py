@@ -4670,6 +4670,13 @@ def build_catalog():
     buddhist = load("hku-buddhist-centre-20261203.json")
     add_unit_followups(catalog, buddhist)
 
+    materials = load("hkust-materials-entrance-20261203.json")
+    engineering = next(unit for unit in hkust["units"] if unit["id"] == materials["unitId"])
+    department = next(child for child in engineering["children"] if child["name"] == materials["childName"])
+    assert department["kind"] == "department"
+    department.setdefault("providedEntries", []).append(materials["entry"])
+    add_unit_followups(catalog, materials)
+
     return catalog
 
 
