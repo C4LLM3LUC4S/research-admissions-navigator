@@ -1,0 +1,1356 @@
+{
+  "collegeUnitId": "hkust-3",
+  "sources": [
+    {
+      "id": "hkust-sbm-acct-dir-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory",
+      "title": "港科大商学院会计学系（Department of Accounting）· Directory 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cc227d9927bcadc65aaac7c02cf0b266ba26282a64ad1b671f9f456a752cf2e3",
+      "scope": "学系官网 Directory 页面全部 19 位教职人员个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "官网 Directory 页面共列 19 位教职人员，全部官方个人页原始 HTTP 正文已实读核验。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/教学系列/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/acahuang",
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/acarthur",
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/acashin",
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/accho",
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/achsu",
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/achykim",
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/acjkim",
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/acpchen",
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/acqdong",
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/acsalerno",
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/actang",
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/actony",
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/acwang",
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/acwilbur",
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/aczh",
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/aczheng",
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/bendayinusthk",
+        "https://acct.hkust.edu.hk/faculty-and-staff/directory/taiyuanchen"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-acahuang-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acahuang",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acahuang",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acahuang",
+      "title": "港科大商学院会计学系 · Allen HUANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "50ecd634f8602a96ba89422e491df7123f7170c91ab7f837d34aebd02cdfc477",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-acarthur-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acarthur",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acarthur",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acarthur",
+      "title": "港科大商学院会计学系 · Arthur MORRIS 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "097468a622db034e4753ce418dacadb0c99505a47a2c192c9872429f23eb787e",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-acashin-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acashin",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acashin",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acashin",
+      "title": "港科大商学院会计学系 · Albert SHIN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "704d6a3fa9ed7b7918295208d403a405378e7fd10a2031e770f3274ee2ac7730",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-accho-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/accho",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/accho",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/accho",
+      "title": "港科大商学院会计学系 · Tony CHO 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7b02abbb2f73ed9546e02c9227f4e76f284ad4d57062ed274731abdf08a69e42",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-achsu-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/achsu",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/achsu",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/achsu",
+      "title": "港科大商学院会计学系 · Charles HSU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "965bbccd948650d975a5acc43601136858c806ee13105b21d747a1a3b4bf15c7",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-achykim-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/achykim",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/achykim",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/achykim",
+      "title": "港科大商学院会计学系 · Hwa Young KIM 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f8060ba0cce542d1e5462c175458e5a583f5e2f1c44705775e413a468519e967",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Real Effects of Accounting Information, Financial Reporting, Incentive Contracting About Research Programs People The Hong Kong University of Science and Technology Clear Water Bay, Kowloon, Hong Kong (852) 2358 7555 Pri"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-acjkim-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acjkim",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acjkim",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acjkim",
+      "title": "港科大商学院会计学系 · Jaesik KIM 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "da4376d26beca6edf52f3a94cdb4a5ba2cddbba28c843c31d5d9656488b011e6",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-acpchen-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acpchen",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acpchen",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acpchen",
+      "title": "港科大商学院会计学系 · Peter Fusheng CHEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2fcf0a4b2cf4640b0ec00dd26d9a7f9fa307196f1a0fb13d3c2010632c844708",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-acqdong-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acqdong",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acqdong",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acqdong",
+      "title": "港科大商学院会计学系 · Qingkai DONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d693ed9877a8f973507d0aabf83537c6f6bbc4baa57d1389fd948742e807eb02",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Financial Reporting, Financial and Audit Regulation About Research Programs People The Hong Kong University of Science and Technology Clear Water Bay, Kowloon, Hong Kong (852) 2358 7555 Privacy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-acsalerno-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acsalerno",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acsalerno",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acsalerno",
+      "title": "港科大商学院会计学系 · Adriano SALERNO 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c8bbfe801eecb07f4898791324de7b4509382eb8cf960f8e88cdb598f246303b",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-actang-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/actang",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/actang",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/actang",
+      "title": "港科大商学院会计学系 · Chao TANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8852f3c08e3d41377502e60be5483f3bf010786c5b1c099a23d7ea591255bd49",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-actony-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/actony",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/actony",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/actony",
+      "title": "港科大商学院会计学系 · Tony SHIEH 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0679badbcc225c528773fce1fbc5f8d76f499165475242fb666daaad0f217720",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-acwang-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acwang",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acwang",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acwang",
+      "title": "港科大商学院会计学系 · Shiheng WANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e6e6b80735809443bcf6ef2ef618dd16ab81ce1c565e511d6163a13fa61a9c84",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-acwilbur-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acwilbur",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acwilbur",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acwilbur",
+      "title": "港科大商学院会计学系 · Wilbur CHEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e1a929b04d76226471647060489cb30a6cba6a7a59827a3403c6bb7da8f656a3",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-aczh-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/aczh",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/aczh",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/aczh",
+      "title": "港科大商学院会计学系 · Zhihong CHEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4feed72e8bcd5a9d8f5c67ababe5040462b87206bd5db02bccec4949eb51c4a5",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-aczheng-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/aczheng",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/aczheng",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/aczheng",
+      "title": "港科大商学院会计学系 · Yue ZHENG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cdafa4b897d3e25673d114e6a1d846b3c7cb507e25c195ed244bacbdf0addb05",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-amy-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
+      "title": "港科大商学院会计学系 · Page not found 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9470346a063fb7a272cffee1ab921d1759a667ee1bc10cd98b2a23ba13b5f47e",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-bendayinusthk-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/bendayinusthk",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/bendayinusthk",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/bendayinusthk",
+      "title": "港科大商学院会计学系 · Benda YIN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "00635271fd86a07ae5f45cd7bdfdefa29e6ef10b2a5cc69064b1ace5f43ef9a2",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-acct-taiyuanchen-profile-20261203",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory/taiyuanchen",
+      "originalUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/taiyuanchen",
+      "retrievedUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/taiyuanchen",
+      "title": "港科大商学院会计学系 · Tai-Yuan CHEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0c0a1e299e4431915417b5b44dccae74dd1cf7b0bbd4dccb15682d5127dfd422",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Accounting；官网研究方向：Faculty, Department of Accounting, Department of Accounting"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hkust-sbm-acct-directory",
+      "universityId": "hkust",
+      "unit": "商学院 · 会计学系（Department of Accounting）· Directory",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory",
+      "sourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Directory 页面全部 19 位教职人员已逐页实读核验（新增 19 位，更新 0 位）。",
+      "profileLinksObserved": 19,
+      "census": {
+        "observedTotal": 19,
+        "profilesRead": 19,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Allen HUANG",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acahuang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-acahuang-profile-20261203",
+            "facultyId": "hkust-sbm-acct-acahuang"
+          },
+          {
+            "name": "Arthur MORRIS",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acarthur",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-acarthur-profile-20261203",
+            "facultyId": "hkust-sbm-acct-acarthur"
+          },
+          {
+            "name": "Albert SHIN",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acashin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-acashin-profile-20261203",
+            "facultyId": "hkust-sbm-acct-acashin"
+          },
+          {
+            "name": "Tony CHO",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/accho",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-accho-profile-20261203",
+            "facultyId": "hkust-sbm-acct-accho"
+          },
+          {
+            "name": "Charles HSU",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/achsu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-achsu-profile-20261203",
+            "facultyId": "hkust-sbm-acct-achsu"
+          },
+          {
+            "name": "Hwa Young KIM",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/achykim",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-achykim-profile-20261203",
+            "facultyId": "hkust-sbm-acct-achykim"
+          },
+          {
+            "name": "Jaesik KIM",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acjkim",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-acjkim-profile-20261203",
+            "facultyId": "hkust-sbm-acct-acjkim"
+          },
+          {
+            "name": "Peter Fusheng CHEN",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acpchen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-acpchen-profile-20261203",
+            "facultyId": "hkust-sbm-acct-acpchen"
+          },
+          {
+            "name": "Qingkai DONG",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acqdong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-acqdong-profile-20261203",
+            "facultyId": "hkust-sbm-acct-acqdong"
+          },
+          {
+            "name": "Adriano SALERNO",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acsalerno",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-acsalerno-profile-20261203",
+            "facultyId": "hkust-sbm-acct-acsalerno"
+          },
+          {
+            "name": "Chao TANG",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/actang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-actang-profile-20261203",
+            "facultyId": "hkust-sbm-acct-actang"
+          },
+          {
+            "name": "Tony SHIEH",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/actony",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-actony-profile-20261203",
+            "facultyId": "hkust-sbm-acct-actony"
+          },
+          {
+            "name": "Shiheng WANG",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acwang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-acwang-profile-20261203",
+            "facultyId": "hkust-sbm-acct-acwang"
+          },
+          {
+            "name": "Wilbur CHEN",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acwilbur",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-acwilbur-profile-20261203",
+            "facultyId": "hkust-sbm-acct-acwilbur"
+          },
+          {
+            "name": "Zhihong CHEN",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/aczh",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-aczh-profile-20261203",
+            "facultyId": "hkust-sbm-acct-aczh"
+          },
+          {
+            "name": "Yue ZHENG",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/aczheng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-aczheng-profile-20261203",
+            "facultyId": "hkust-sbm-acct-aczheng"
+          },
+          {
+            "name": "Page not found",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-amy-profile-20261203",
+            "facultyId": "hkust-sbm-acct-amy"
+          },
+          {
+            "name": "Benda YIN",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/bendayinusthk",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-bendayinusthk-profile-20261203",
+            "facultyId": "hkust-sbm-acct-bendayinusthk"
+          },
+          {
+            "name": "Tai-Yuan CHEN",
+            "directoryPosition": "Faculty, Department of Accounting",
+            "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/taiyuanchen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-acct-taiyuanchen-profile-20261203",
+            "facultyId": "hkust-sbm-acct-taiyuanchen"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "商学院 · 会计学系（Department of Accounting）· Directory",
+      "url": "https://acct.hkust.edu.hk/faculty-and-staff/directory",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "scopeNote": "全部 19 位教职人员逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hkust-sbm-acct-acahuang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Allen HUANG",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acahuang",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acahuang",
+      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-acahuang-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-acahuang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-acahuang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-acct-acarthur",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Arthur MORRIS",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acarthur",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acarthur",
+      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-acarthur-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-acarthur-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-acarthur-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-acct-acashin",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Albert SHIN",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acashin",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acashin",
+      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-acashin-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-acashin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-acashin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-acct-accho",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Tony CHO",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/accho",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/accho",
+      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-accho-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-accho-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-accho-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-acct-achsu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Charles HSU",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/achsu",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/achsu",
+      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-achsu-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-achsu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-achsu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-acct-achykim",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Hwa Young KIM",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/achykim",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/achykim",
+      "summary": "官网研究方向：Real Effects of Accounting Information, Financial Reporting, Incentive Contracting About Research Programs People The Hong Kong University of Science and Technology Clear Water Bay, Kowloon, Hong Kong (852) 2358 7555 Privacy",
+      "researchKeywords": [
+        "Real Effects of Accounting Information",
+        "Financial Reporting"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-achykim-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-achykim-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-achykim-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-acct-acjkim",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Jaesik KIM",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acjkim",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acjkim",
+      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-acjkim-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-acjkim-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-acjkim-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-acct-acpchen",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Peter Fusheng CHEN",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acpchen",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acpchen",
+      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-acpchen-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-acpchen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-acpchen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-acct-acqdong",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Qingkai DONG",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acqdong",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acqdong",
+      "summary": "官网研究方向：Financial Reporting, Financial and Audit Regulation About Research Programs People The Hong Kong University of Science and Technology Clear Water Bay, Kowloon, Hong Kong (852) 2358 7555 Privacy",
+      "researchKeywords": [
+        "Financial Reporting",
+        "Kowloon",
+        "Hong Kong (852) 2358"
+      ],
+      "topics": [
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-acqdong-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-acqdong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-acqdong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-acct-acsalerno",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Adriano SALERNO",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acsalerno",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acsalerno",
+      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-acsalerno-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-acsalerno-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-acsalerno-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-acct-actang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Chao TANG",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/actang",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/actang",
+      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-actang-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-actang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-actang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-acct-actony",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Tony SHIEH",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/actony",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/actony",
+      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-actony-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-actony-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-actony-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-acct-acwang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Shiheng WANG",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acwang",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acwang",
+      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-acwang-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-acwang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-acwang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-acct-acwilbur",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Wilbur CHEN",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acwilbur",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/acwilbur",
+      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-acwilbur-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-acwilbur-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-acwilbur-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-acct-aczh",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Zhihong CHEN",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/aczh",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/aczh",
+      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-aczh-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-aczh-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-aczh-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-acct-aczheng",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Yue ZHENG",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/aczheng",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/aczheng",
+      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-aczheng-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-aczheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-aczheng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-acct-amy",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Page not found",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/amy",
+      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-amy-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-amy-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-amy-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-acct-bendayinusthk",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Benda YIN",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/bendayinusthk",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/bendayinusthk",
+      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-bendayinusthk-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-bendayinusthk-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-bendayinusthk-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-acct-taiyuanchen",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Tai-Yuan CHEN",
+      "department": "商学院 · 会计学系（Department of Accounting）",
+      "directoryRole": "Faculty, Department of Accounting",
+      "profileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/taiyuanchen",
+      "reviewedProfileUrl": "https://acct.hkust.edu.hk/faculty-and-staff/directory/taiyuanchen",
+      "summary": "官网研究方向：Faculty, Department of Accounting, Department of Accounting",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Accounting"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-acct-taiyuanchen-profile-20261203",
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-acct-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-acct-taiyuanchen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-acct-taiyuanchen-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": []
+}

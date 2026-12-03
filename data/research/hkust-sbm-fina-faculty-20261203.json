@@ -1,0 +1,4077 @@
+{
+  "collegeUnitId": "hkust-3",
+  "sources": [
+    {
+      "id": "hkust-sbm-fina-dir-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory",
+      "title": "港科大商学院金融学系（Department of Finance）· Directory 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "db7764e8f32d71b554afa0da162f1f95308a5d51be7c26659124c3b33ea0b32e",
+      "scope": "学系官网 Directory 页面全部 60 位教职人员个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "官网 Directory 页面共列 60 位教职人员，全部官方个人页原始 HTTP 正文已实读核验。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/教学系列/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://fina.hkust.edu.hk/faculty/directory/ahron",
+        "https://fina.hkust.edu.hk/faculty/directory/albertip",
+        "https://fina.hkust.edu.hk/faculty/directory/amukherjee",
+        "https://fina.hkust.edu.hk/faculty/directory/andrewchiu",
+        "https://fina.hkust.edu.hk/faculty/directory/angelang",
+        "https://fina.hkust.edu.hk/faculty/directory/bisetti",
+        "https://fina.hkust.edu.hk/faculty/directory/brianachang",
+        "https://fina.hkust.edu.hk/faculty/directory/cewwzhou",
+        "https://fina.hkust.edu.hk/faculty/directory/chenzhanhui",
+        "https://fina.hkust.edu.hk/faculty/directory/csing",
+        "https://fina.hkust.edu.hk/faculty/directory/czhang",
+        "https://fina.hkust.edu.hk/faculty/directory/dchoi",
+        "https://fina.hkust.edu.hk/faculty/directory/ditian",
+        "https://fina.hkust.edu.hk/faculty/directory/dlou",
+        "https://fina.hkust.edu.hk/faculty/directory/entelabenz",
+        "https://fina.hkust.edu.hk/faculty/directory/esaenyasiri",
+        "https://fina.hkust.edu.hk/faculty/directory/flhabitantusthk",
+        "https://fina.hkust.edu.hk/faculty/directory/goyal",
+        "https://fina.hkust.edu.hk/faculty/directory/jameszhang",
+        "https://fina.hkust.edu.hk/faculty/directory/jessiefok",
+        "https://fina.hkust.edu.hk/faculty/directory/jialin",
+        "https://fina.hkust.edu.hk/faculty/directory/jiy",
+        "https://fina.hkust.edu.hk/faculty/directory/junaoyagi",
+        "https://fina.hkust.edu.hk/faculty/directory/kcchan",
+        "https://fina.hkust.edu.hk/faculty/directory/keithlaw",
+        "https://fina.hkust.edu.hk/faculty/directory/kevinpereira",
+        "https://fina.hkust.edu.hk/faculty/directory/keyu",
+        "https://fina.hkust.edu.hk/faculty/directory/kmmchoi",
+        "https://fina.hkust.edu.hk/faculty/directory/lcfran",
+        "https://fina.hkust.edu.hk/faculty/directory/lynnpi",
+        "https://fina.hkust.edu.hk/faculty/directory/marvlai",
+        "https://fina.hkust.edu.hk/faculty/directory/maxkhhong",
+        "https://fina.hkust.edu.hk/faculty/directory/mengqianlu",
+        "https://fina.hkust.edu.hk/faculty/directory/mszydlowski",
+        "https://fina.hkust.edu.hk/faculty/directory/ngwinglun",
+        "https://fina.hkust.edu.hk/faculty/directory/nielsen",
+        "https://fina.hkust.edu.hk/faculty/directory/noh",
+        "https://fina.hkust.edu.hk/faculty/directory/panayotov",
+        "https://fina.hkust.edu.hk/faculty/directory/pengq",
+        "https://fina.hkust.edu.hk/faculty/directory/pmackay",
+        "https://fina.hkust.edu.hk/faculty/directory/pulakghosh",
+        "https://fina.hkust.edu.hk/faculty/directory/rajendra",
+        "https://fina.hkust.edu.hk/faculty/directory/raymondfok",
+        "https://fina.hkust.edu.hk/faculty/directory/raymondkan",
+        "https://fina.hkust.edu.hk/faculty/directory/rking",
+        "https://fina.hkust.edu.hk/faculty/directory/sarascwong",
+        "https://fina.hkust.edu.hk/faculty/directory/sethhuang",
+        "https://fina.hkust.edu.hk/faculty/directory/sjin",
+        "https://fina.hkust.edu.hk/faculty/directory/solnik",
+        "https://fina.hkust.edu.hk/faculty/directory/stanhmho",
+        "https://fina.hkust.edu.hk/faculty/directory/sxk",
+        "https://fina.hkust.edu.hk/faculty/directory/timngcy",
+        "https://fina.hkust.edu.hk/faculty/directory/ubhattac",
+        "https://fina.hkust.edu.hk/faculty/directory/vincentwcng",
+        "https://fina.hkust.edu.hk/faculty/directory/vmak",
+        "https://fina.hkust.edu.hk/faculty/directory/xjlin",
+        "https://fina.hkust.edu.hk/faculty/directory/xlwangfin",
+        "https://fina.hkust.edu.hk/faculty/directory/yegen",
+        "https://fina.hkust.edu.hk/faculty/directory/yunzhihu",
+        "https://fina.hkust.edu.hk/faculty/directory/yyli"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-ahron-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/ahron",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/ahron",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/ahron",
+      "title": "港科大商学院金融学系 · Ahron ROSENFELD 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8e5ae8d82dd36503b299453ec49e915b0488b6a7a1f83beb5e05d4a7de19abb4",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-albertip-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/albertip",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/albertip",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/albertip",
+      "title": "港科大商学院金融学系 · Albert IP 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3a97abee010db58a08d35c8c8536d640575059e89bd95586f0851e6ddd0742b8",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Mr. Ip is an international banking and real estate executive with more than 30 years of experience at Citigroup, First National Bank of Chicago, Wells Fargo Bank and Bank of America Merrill Lynch in New York City, San Fr"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-amukherjee-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/amukherjee",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/amukherjee",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/amukherjee",
+      "title": "港科大商学院金融学系 · Abhiroop MUKHERJEE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b8bd8c4cb1a1129cb989d3698471f063c6d04e34b8863f88f7e917d8d1b728f8",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-andrewchiu-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/andrewchiu",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/andrewchiu",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/andrewchiu",
+      "title": "港科大商学院金融学系 · Andrew CHIU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "483961f023a9f633258baf2ade9f4aeed62f64f1ccb962d70d0c92f7ff8c037d",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Option Pricing, Empirical Asset Pricing Machine Learning and Quantitative Trading"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-angelang-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/angelang",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/angelang",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/angelang",
+      "title": "港科大商学院金融学系 · Angela NG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f19075b72afaa1f71c5ebd0e18dec630a9a5daa890d5df5b04dae51acb7a0a2d",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-bisetti-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/bisetti",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/bisetti",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/bisetti",
+      "title": "港科大商学院金融学系 · Emilio BISETTI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ddfaeb614a67e7c71570808588ad20e8730a559368afc2ba431ee5a9ace290f4",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-brianachang-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/brianachang",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/brianachang",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/brianachang",
+      "title": "港科大商学院金融学系 · Briana CHANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e338b0433256e60d354f4f29deb2f94e0bb24bd1308826d4881f4e42f2e7c88f",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-cewwzhou-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/cewwzhou",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/cewwzhou",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/cewwzhou",
+      "title": "港科大商学院金融学系 · Shelley ZHOU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f68d82fc890e78fa9e91e1046e61a245a8e5e3ed1c2939c4bea088033d467fb4",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Carbon audit; low carbon solutions Carbon management Sustainable development Waste management Reverse osmosis Membrane separation Water and wastewater treatment About Us People Research Programs Faculty Access The Hong K"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-chenzhanhui-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/chenzhanhui",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/chenzhanhui",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/chenzhanhui",
+      "title": "港科大商学院金融学系 · Zhanhui CHEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "293b65759718500abf38114fa619abcb4d5bd8bf13dd05a68b0f34d80186682b",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-csing-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/csing",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/csing",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/csing",
+      "title": "港科大商学院金融学系 · Chung Hei SING 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0af7ad6254968ccb515a8f25459cd4385d3152fc882aee70714bf2e24bf37e50",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-czhang-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/czhang",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/czhang",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/czhang",
+      "title": "港科大商学院金融学系 · Chu ZHANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "956be9eb9a8cc3c510fd233762797bb9a7316a833c62e29b2344853064b35c1c",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-dchoi-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/dchoi",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/dchoi",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/dchoi",
+      "title": "港科大商学院金融学系 · Darwin CHOI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "498615a777c0778af309476423cffeeed8725a2529173530efcac6d671feb57d",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-ditian-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/ditian",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/ditian",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/ditian",
+      "title": "港科大商学院金融学系 · Di TIAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cbdca2973bd99a58bee7d2b90f60eb00094444212d5177f9374da39ce50db0c6",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-dlou-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/dlou",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/dlou",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/dlou",
+      "title": "港科大商学院金融学系 · Dong LOU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d13aab1af13c1bc209adf1807651060c547b852b52effbe5e070eec56d55b5d2",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-entelabenz-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/entelabenz",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/entelabenz",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/entelabenz",
+      "title": "港科大商学院金融学系 · Entela BENZ-SALIASI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ff40a4698e10879a180eae57728f30bf47b2458e4ccd5ce1deabf361e0d718ea",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-esaenyasiri-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/esaenyasiri",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/esaenyasiri",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/esaenyasiri",
+      "title": "港科大商学院金融学系 · Ekkachai SAENYASIRI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "94f3b343cf8e1b63415ba93939fdebd53ec5bd5fc9f25a356b54cac6f2c37c65",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-flhabitantusthk-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/flhabitantusthk",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/flhabitantusthk",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/flhabitantusthk",
+      "title": "港科大商学院金融学系 · Francois-Serge LHABITANT 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0d1d38247851c816f6448376f8afb1720fe502ab7632286d8834ca7a2c2f873a",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-goyal-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/goyal",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/goyal",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/goyal",
+      "title": "港科大商学院金融学系 · Vidhan K GOYAL 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "adf09212c0d2f8036c25e8c4f3675c9aaeb292833161cfa045c35d9a9e814fe3",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-jameszhang-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/jameszhang",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/jameszhang",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/jameszhang",
+      "title": "港科大商学院金融学系 · James ZHANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "891bf364b0b62db86a9a5dbcbf823d79236532d2da6ba4921a70849a42924e3f",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-jessiefok-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/jessiefok",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/jessiefok",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/jessiefok",
+      "title": "港科大商学院金融学系 · Jessie FOK 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9568dd29ac162f647aab4764fb5bc5d7370004f3f7863b17f931eb77628deb88",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Commercial Contracts Corporate Finance Corporate Governance Compliance, Ethics and Regulations About Us People Research Programs Faculty Access The Hong Kong University of Science and Technology Clear Water Bay, Kowloon,"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-jialin-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/jialin",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/jialin",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/jialin",
+      "title": "港科大商学院金融学系 · Jialin YU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b16a9773d90071558826d6d165d6e8d176015c7129c58dddf05c9b851f43117b",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-jiy-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/jiy",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/jiy",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/jiy",
+      "title": "港科大商学院金融学系 · Yan JI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3def60bfc3c24b0fc45cfe66f2e2ad24439af3fb305d457ba67bddac94a7c7e6",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-junaoyagi-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/junaoyagi",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/junaoyagi",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/junaoyagi",
+      "title": "港科大商学院金融学系 · Jun AOYAGI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2033a8be3f4baf5947dc159f42bc773276a4b7f968b77c24ee26ce8d64cc61cb",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-kcchan-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/kcchan",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/kcchan",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/kcchan",
+      "title": "港科大商学院金融学系 · K C CHAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e865e92ce10bfcdc43faf774aeca106a48236ed86e544cd6beabd521a0230588",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-keithlaw-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/keithlaw",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/keithlaw",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/keithlaw",
+      "title": "港科大商学院金融学系 · Keith LAW 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b443e20382e9ab34f7e524a1927b426faadacfbd871ad88e9b3233ec39f6a621",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-kevinpereira-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/kevinpereira",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/kevinpereira",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/kevinpereira",
+      "title": "港科大商学院金融学系 · Kevin Pereira 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3d2e0111ac0a3aa1990b5f496a6b065b2e348bc10c1bc2cd46fd5082eb561b83",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Kevin Pereira is currently a Managing Director at Blu Artificial Intelligence, a consulting firm that specializes in Artificial Intelligence. He started his career in Private Banking with Citi in New York after which he "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-keyu-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/keyu",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/keyu",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/keyu",
+      "title": "港科大商学院金融学系 · Keyu JIN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7ff6c6e3dc2349343990dc8893bfc947535cb4c43b91910d856416b2cd530939",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-kmmchoi-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/kmmchoi",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/kmmchoi",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/kmmchoi",
+      "title": "港科大商学院金融学系 · Maggie CHOI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "56a73f2dab0de4e3927d7bdf6fd9e7f3753819b08565aa9c94c4c79287d082c9",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-lcfran-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/lcfran",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/lcfran",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/lcfran",
+      "title": "港科大商学院金融学系 · Laurence C FRANKLIN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ca4115d3b9085d37343c2b487b60829e045e43337aed43c8ee25c4fa44dfd2ba",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-lynnpi-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/lynnpi",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/lynnpi",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/lynnpi",
+      "title": "港科大商学院金融学系 · Lynn PI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cc5f806110a0556eb1deea0191cdbba9a223bfb83e8e333cdf583b748ee67036",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-marvlai-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/marvlai",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/marvlai",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/marvlai",
+      "title": "港科大商学院金融学系 · Marvin LAI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "41c375da6871fb7f7babfb1d2b365f4f3a0f587302e5ecc32b36e84a3f0192d0",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Venture Capital & Private Equity Entrepreneurial Financing Mergers and Acquisitions Corporate Valuation Portfolio & Asset Management Quantitative Equity Investments Algorithm Trading & Robo-Advisors Fintech and AI applic"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-maxkhhong-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/maxkhhong",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/maxkhhong",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/maxkhhong",
+      "title": "港科大商学院金融学系 · Max HONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "35849b73ab66c6c2a14f82413bd679f613583f639c17c10221d96edb25a4394a",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-mengqianlu-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/mengqianlu",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/mengqianlu",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/mengqianlu",
+      "title": "港科大商学院金融学系 · Mengqian LU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "81673edd1cfe3ff35d3255ea3c8877166dc66a6d6870f68e5399a126546d42eb",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-mszydlowski-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/mszydlowski",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/mszydlowski",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/mszydlowski",
+      "title": "港科大商学院金融学系 · Martin SZYDLOWSKI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2888d5cb7dcbf040eec120ae85258ca044933326bdf4c206e0bb5f4ef338141d",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-ngwinglun-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/ngwinglun",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/ngwinglun",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/ngwinglun",
+      "title": "港科大商学院金融学系 · Alan NG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b46ae857d69effde93f7817197e85cf0d18bd4f4759bf44c6e07eb2eaf7e5240",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-nielsen-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/nielsen",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/nielsen",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/nielsen",
+      "title": "港科大商学院金融学系 · Kasper Meisner NIELSEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5f4402146e3039429f1588ab9421d48e97b5a16abde71b08b76658cf40c899b5",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-noh-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/noh",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/noh",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/noh",
+      "title": "港科大商学院金融学系 · Dongwoo NOH 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "05f95ae1520dec266642f00d33fb50663b630168978ebf560316b3823dbda269",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-panayotov-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/panayotov",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/panayotov",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/panayotov",
+      "title": "港科大商学院金融学系 · George PANAYOTOV 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6e8d6e1714d4ca8232ad9067ed454b82d483c57af3f19a32b4b91c9ce2dfd4aa",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-pengq-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/pengq",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/pengq",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/pengq",
+      "title": "港科大商学院金融学系 · Winnie PENG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "736ed3a7d0f2506018a2b0160e12ac5ef4e5f654cbbbbe4ff69cdf0700b2ae58",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-pmackay-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/pmackay",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/pmackay",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/pmackay",
+      "title": "港科大商学院金融学系 · Peter MACKAY 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "16355db66e7a806959af79b5a1184065dac396a4f93029325d5d477ad73f79fb",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Global CRM Survey"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-pulakghosh-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/pulakghosh",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/pulakghosh",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/pulakghosh",
+      "title": "港科大商学院金融学系 · Pulak GHOSH 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b1e6e123971663b67feff25983a40107c3548d2f46027e23868b6f545c794f73",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-rajendra-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/rajendra",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/rajendra",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/rajendra",
+      "title": "港科大商学院金融学系 · Rajendra Shroff 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f1e9dbdcdcdf07d6d2a8df26354116b45678ca3b99a976e3b292cf24480ec2aa",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Raj is a Manager at Blu Ltd., a consulting firm specializing in artificial intelligence (AI) strategy, projects, and education. Raj focuses on how companies can integrate AI into their strategy and identifies AI solution"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-raymondfok-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/raymondfok",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/raymondfok",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/raymondfok",
+      "title": "港科大商学院金融学系 · Raymond FOK 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c7af843440bd032c2c0f1fa98a3134b2d598a4eef772df53ae26d5623abf1248",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-raymondkan-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/raymondkan",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/raymondkan",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/raymondkan",
+      "title": "港科大商学院金融学系 · Raymond KAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "97eb0adf81c89e03b9d8ccfe1d8e9d0a52d311b38c6a738dac1cbf5f29124b9f",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-rking-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/rking",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/rking",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/rking",
+      "title": "港科大商学院金融学系 · Roger KING 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8c9c9212d189a2f2e9b0fb27d8140fd40348dc586601d8a7a0ef43e41ade0d5c",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-sarascwong-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/sarascwong",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/sarascwong",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/sarascwong",
+      "title": "港科大商学院金融学系 · Sara WONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ac92b953f08173e032e68b378a2f606f7f95d6580573bbea03f27e8bfb576bf8",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-sethhuang-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/sethhuang",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/sethhuang",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/sethhuang",
+      "title": "港科大商学院金融学系 · Seth H. Huang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c5f226deb638cd59ee2064e723bb20e685996aee032d3932129cf47fa527f451",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Artificial Intelligence and Machine Learning Applications in Finance, Portfolio Management with Financial Technology, Cryptocurrency Market"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-sjin-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/sjin",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/sjin",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/sjin",
+      "title": "港科大商学院金融学系 · Shawn JIN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f9a81d81716d5c20fd35137bc379cafef4b07464957aa5b0e9382076d7f1d853",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Dr Jin's academic research explores how policy developments in China brought about changes in the financial and real sectors. His recent paper studies the impact of implicit government guarantee on corporate investment a"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-solnik-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/solnik",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/solnik",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/solnik",
+      "title": "港科大商学院金融学系 · Bruno SOLNIK 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d36c1e44358cc4d6600449a01ffcaf3db357d4568977181515dd25b3f2f21499",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-stanhmho-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/stanhmho",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/stanhmho",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/stanhmho",
+      "title": "港科大商学院金融学系 · Stan Ho 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "242e1f2f2e2b4fa44b227706caaefae7dbce24f800944a4a8d1f77bf6c496ec3",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-sxk-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/sxk",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/sxk",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/sxk",
+      "title": "港科大商学院金融学系 · Xiaokang SHENG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f074cd6e8f5517367831115ccf3ed41cbb97cf6fdf92493bddd503f46374bdf4",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-timngcy-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/timngcy",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/timngcy",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/timngcy",
+      "title": "港科大商学院金融学系 · Tim Ng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4af017c5a9f2c8c32f2ed09a11096a81831a7fe09c28e5ce116f103e74eea18c",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-ubhattac-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/ubhattac",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/ubhattac",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/ubhattac",
+      "title": "港科大商学院金融学系 · Utpal BHATTACHARYA 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "abe148d8d9af378773efaa327f69f8b111cf5cfa8730ba47fd96b4067f8bdbdd",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-vincentwcng-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/vincentwcng",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/vincentwcng",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/vincentwcng",
+      "title": "港科大商学院金融学系 · Vincent NG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0aa46c3f69bca28d610f8206fce047b492f2a3b2a9136480d0fb5c9af8b8455e",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-vmak-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/vmak",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/vmak",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/vmak",
+      "title": "港科大商学院金融学系 · Vincent MAK 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0a53240f897ecfbdeaa839a9a34a51dd1f27a5108860759bc352534362d58f33",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-xjlin-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/xjlin",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/xjlin",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/xjlin",
+      "title": "港科大商学院金融学系 · Xiaoji LIN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0594cd5cb43df69fc546b1dc03355cc5039e72bbd61b3d1ab27fa6f94dd2fd97",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-xlwangfin-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/xlwangfin",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/xlwangfin",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/xlwangfin",
+      "title": "港科大商学院金融学系 · Xiaoliang WANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "55e072c9f2464f4abaca0c5851bdb66a4b3d779eb4e40a2dfc34f05360e1756a",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-yegen-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/yegen",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/yegen",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/yegen",
+      "title": "港科大商学院金融学系 · Eyub YEGEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1c7c4a623c8e874da284b12bdf1d3321b7bdfd4c1ed163b9297ea32ed57ed12e",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-yunzhihu-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/yunzhihu",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/yunzhihu",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/yunzhihu",
+      "title": "港科大商学院金融学系 · Yunzhi HU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e083d5ff4af3931370e9621c3618dc63888428af6cc1e6cc91c5009135dc7cb4",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-fina-yyli-profile-20261203",
+      "url": "https://fina.hkust.edu.hk/faculty/directory/yyli",
+      "originalUrl": "https://fina.hkust.edu.hk/faculty/directory/yyli",
+      "retrievedUrl": "https://fina.hkust.edu.hk/faculty/directory/yyli",
+      "title": "港科大商学院金融学系 · Yingying Li 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f9a33a4b00972bf83aef71621d8722ba7069fd9a272e3ccdb375eddd4d4b88ea",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Finance；官网研究方向：Faculty, Department of Finance, Department of Finance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hkust-sbm-fina-directory",
+      "universityId": "hkust",
+      "unit": "商学院 · 金融学系（Department of Finance）· Directory",
+      "url": "https://fina.hkust.edu.hk/faculty/directory",
+      "sourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Directory 页面全部 60 位教职人员已逐页实读核验（新增 56 位，更新 4 位）。",
+      "profileLinksObserved": 60,
+      "census": {
+        "observedTotal": 60,
+        "profilesRead": 60,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Ahron ROSENFELD",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/ahron",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-ahron-profile-20261203",
+            "facultyId": "hkust-sbm-fina-ahron"
+          },
+          {
+            "name": "Albert IP",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/albertip",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-albertip-profile-20261203",
+            "facultyId": "hkust-sbm-fina-albertip"
+          },
+          {
+            "name": "Abhiroop MUKHERJEE",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/amukherjee",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-amukherjee-profile-20261203",
+            "facultyId": "hkust-sbm-fina-amukherjee"
+          },
+          {
+            "name": "Andrew CHIU",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/andrewchiu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-andrewchiu-profile-20261203",
+            "facultyId": "hkust-sbm-fina-andrewchiu"
+          },
+          {
+            "name": "Angela NG",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/angelang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-angelang-profile-20261203",
+            "facultyId": "hkust-sbm-fina-angelang"
+          },
+          {
+            "name": "Emilio BISETTI",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/bisetti",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-bisetti-profile-20261203",
+            "facultyId": "hkust-sbm-fina-bisetti"
+          },
+          {
+            "name": "Briana CHANG",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/brianachang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-brianachang-profile-20261203",
+            "facultyId": "hkust-sbm-fina-brianachang"
+          },
+          {
+            "name": "Shelley ZHOU",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/cewwzhou",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-cewwzhou-profile-20261203",
+            "facultyId": "hkust-sbm-fina-cewwzhou"
+          },
+          {
+            "name": "Zhanhui CHEN",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/chenzhanhui",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-chenzhanhui-profile-20261203",
+            "facultyId": "hkust-sbm-fina-chenzhanhui"
+          },
+          {
+            "name": "Chung Hei SING",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/csing",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-csing-profile-20261203",
+            "facultyId": "hkust-sbm-fina-csing"
+          },
+          {
+            "name": "Chu ZHANG",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/czhang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-czhang-profile-20261203",
+            "facultyId": "hkust-sbm-fina-czhang"
+          },
+          {
+            "name": "Darwin CHOI",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/dchoi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-dchoi-profile-20261203",
+            "facultyId": "review-hkust-e55d707c50c86e"
+          },
+          {
+            "name": "Di TIAN",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/ditian",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-ditian-profile-20261203",
+            "facultyId": "hkust-sbm-fina-ditian"
+          },
+          {
+            "name": "Dong LOU",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/dlou",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-dlou-profile-20261203",
+            "facultyId": "hkust-sbm-fina-dlou"
+          },
+          {
+            "name": "Entela BENZ-SALIASI",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/entelabenz",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-entelabenz-profile-20261203",
+            "facultyId": "hkust-sbm-fina-entelabenz"
+          },
+          {
+            "name": "Ekkachai SAENYASIRI",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/esaenyasiri",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-esaenyasiri-profile-20261203",
+            "facultyId": "hkust-sbm-fina-esaenyasiri"
+          },
+          {
+            "name": "Francois-Serge LHABITANT",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/flhabitantusthk",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-flhabitantusthk-profile-20261203",
+            "facultyId": "hkust-sbm-fina-flhabitantusthk"
+          },
+          {
+            "name": "Vidhan K GOYAL",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/goyal",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-goyal-profile-20261203",
+            "facultyId": "hkust-sbm-fina-goyal"
+          },
+          {
+            "name": "James ZHANG",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/jameszhang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-jameszhang-profile-20261203",
+            "facultyId": "hkust-sbm-fina-jameszhang"
+          },
+          {
+            "name": "Jessie FOK",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/jessiefok",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-jessiefok-profile-20261203",
+            "facultyId": "hkust-sbm-fina-jessiefok"
+          },
+          {
+            "name": "Jialin YU",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/jialin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-jialin-profile-20261203",
+            "facultyId": "hkust-sbm-fina-jialin"
+          },
+          {
+            "name": "Yan JI",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/jiy",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-jiy-profile-20261203",
+            "facultyId": "hkust-sbm-fina-jiy"
+          },
+          {
+            "name": "Jun AOYAGI",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/junaoyagi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-junaoyagi-profile-20261203",
+            "facultyId": "hkust-sbm-fina-junaoyagi"
+          },
+          {
+            "name": "K C CHAN",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/kcchan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-kcchan-profile-20261203",
+            "facultyId": "hkust-sbm-fina-kcchan"
+          },
+          {
+            "name": "Keith LAW",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/keithlaw",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-keithlaw-profile-20261203",
+            "facultyId": "hkust-sbm-fina-keithlaw"
+          },
+          {
+            "name": "Kevin Pereira",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/kevinpereira",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-kevinpereira-profile-20261203",
+            "facultyId": "hkust-sbm-fina-kevinpereira"
+          },
+          {
+            "name": "Keyu JIN",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/keyu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-keyu-profile-20261203",
+            "facultyId": "hkust-sbm-fina-keyu"
+          },
+          {
+            "name": "Maggie CHOI",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/kmmchoi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-kmmchoi-profile-20261203",
+            "facultyId": "hkust-sbm-fina-kmmchoi"
+          },
+          {
+            "name": "Laurence C FRANKLIN",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/lcfran",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-lcfran-profile-20261203",
+            "facultyId": "hkust-sbm-fina-lcfran"
+          },
+          {
+            "name": "Lynn PI",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/lynnpi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-lynnpi-profile-20261203",
+            "facultyId": "hkust-sbm-fina-lynnpi"
+          },
+          {
+            "name": "Marvin LAI",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/marvlai",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-marvlai-profile-20261203",
+            "facultyId": "hkust-sbm-fina-marvlai"
+          },
+          {
+            "name": "Max HONG",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/maxkhhong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-maxkhhong-profile-20261203",
+            "facultyId": "hkust-sbm-fina-maxkhhong"
+          },
+          {
+            "name": "Mengqian LU",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/mengqianlu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-mengqianlu-profile-20261203",
+            "facultyId": "hkust-civl-20261109-mengqian-lu-lumengqian"
+          },
+          {
+            "name": "Martin SZYDLOWSKI",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/mszydlowski",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-mszydlowski-profile-20261203",
+            "facultyId": "hkust-sbm-econ-mszydlowski"
+          },
+          {
+            "name": "Alan NG",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/ngwinglun",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-ngwinglun-profile-20261203",
+            "facultyId": "hkust-sbm-fina-ngwinglun"
+          },
+          {
+            "name": "Kasper Meisner NIELSEN",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/nielsen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-nielsen-profile-20261203",
+            "facultyId": "hkust-sbm-fina-nielsen"
+          },
+          {
+            "name": "Dongwoo NOH",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/noh",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-noh-profile-20261203",
+            "facultyId": "hkust-sbm-fina-noh"
+          },
+          {
+            "name": "George PANAYOTOV",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/panayotov",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-panayotov-profile-20261203",
+            "facultyId": "hkust-sbm-fina-panayotov"
+          },
+          {
+            "name": "Winnie PENG",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/pengq",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-pengq-profile-20261203",
+            "facultyId": "hkust-sbm-fina-pengq"
+          },
+          {
+            "name": "Peter MACKAY",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/pmackay",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-pmackay-profile-20261203",
+            "facultyId": "hkust-sbm-fina-pmackay"
+          },
+          {
+            "name": "Pulak GHOSH",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/pulakghosh",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-pulakghosh-profile-20261203",
+            "facultyId": "hkust-sbm-fina-pulakghosh"
+          },
+          {
+            "name": "Rajendra Shroff",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/rajendra",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-rajendra-profile-20261203",
+            "facultyId": "hkust-sbm-fina-rajendra"
+          },
+          {
+            "name": "Raymond FOK",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/raymondfok",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-raymondfok-profile-20261203",
+            "facultyId": "hkust-sbm-fina-raymondfok"
+          },
+          {
+            "name": "Raymond KAN",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/raymondkan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-raymondkan-profile-20261203",
+            "facultyId": "hkust-sbm-fina-raymondkan"
+          },
+          {
+            "name": "Roger KING",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/rking",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-rking-profile-20261203",
+            "facultyId": "hkust-sbm-fina-rking"
+          },
+          {
+            "name": "Sara WONG",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/sarascwong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-sarascwong-profile-20261203",
+            "facultyId": "hkust-sbm-fina-sarascwong"
+          },
+          {
+            "name": "Seth H. Huang",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/sethhuang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-sethhuang-profile-20261203",
+            "facultyId": "hkust-sbm-fina-sethhuang"
+          },
+          {
+            "name": "Shawn JIN",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/sjin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-sjin-profile-20261203",
+            "facultyId": "hkust-sbm-fina-sjin"
+          },
+          {
+            "name": "Bruno SOLNIK",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/solnik",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-solnik-profile-20261203",
+            "facultyId": "hkust-sbm-fina-solnik"
+          },
+          {
+            "name": "Stan Ho",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/stanhmho",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-stanhmho-profile-20261203",
+            "facultyId": "hkust-sbm-fina-stanhmho"
+          },
+          {
+            "name": "Xiaokang SHENG",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/sxk",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-sxk-profile-20261203",
+            "facultyId": "hkust-sbm-fina-sxk"
+          },
+          {
+            "name": "Tim Ng",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/timngcy",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-timngcy-profile-20261203",
+            "facultyId": "hkust-sbm-fina-timngcy"
+          },
+          {
+            "name": "Utpal BHATTACHARYA",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/ubhattac",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-ubhattac-profile-20261203",
+            "facultyId": "hkust-sbm-fina-ubhattac"
+          },
+          {
+            "name": "Vincent NG",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/vincentwcng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-vincentwcng-profile-20261203",
+            "facultyId": "hkust-sbm-fina-vincentwcng"
+          },
+          {
+            "name": "Vincent MAK",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/vmak",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-vmak-profile-20261203",
+            "facultyId": "hkust-sbm-fina-vmak"
+          },
+          {
+            "name": "Xiaoji LIN",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/xjlin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-xjlin-profile-20261203",
+            "facultyId": "hkust-sbm-fina-xjlin"
+          },
+          {
+            "name": "Xiaoliang WANG",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/xlwangfin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-xlwangfin-profile-20261203",
+            "facultyId": "hkust-sbm-fina-xlwangfin"
+          },
+          {
+            "name": "Eyub YEGEN",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/yegen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-yegen-profile-20261203",
+            "facultyId": "hkust-sbm-fina-yegen"
+          },
+          {
+            "name": "Yunzhi HU",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/yunzhihu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-yunzhihu-profile-20261203",
+            "facultyId": "hkust-sbm-fina-yunzhihu"
+          },
+          {
+            "name": "Yingying Li",
+            "directoryPosition": "Faculty, Department of Finance",
+            "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/yyli",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-fina-yyli-profile-20261203",
+            "facultyId": "hkust-sbm-isom-yyli"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "商学院 · 金融学系（Department of Finance）· Directory",
+      "url": "https://fina.hkust.edu.hk/faculty/directory",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "scopeNote": "全部 60 位教职人员逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hkust-sbm-fina-ahron",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Ahron ROSENFELD",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/ahron",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/ahron",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-ahron-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-ahron-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-ahron-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-albertip",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Albert IP",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/albertip",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/albertip",
+      "summary": "官网研究方向：Mr. Ip is an international banking and real estate executive with more than 30 years of experience at Citigroup, First National Bank of Chicago, Wells Fargo Bank and Bank of America Merrill Lynch in New York City, San Francisco and Hong Kon",
+      "researchKeywords": [
+        "First National Bank of Chicago",
+        "Wells Fargo Bank and Bank of Americ"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-albertip-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-albertip-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-albertip-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-amukherjee",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Abhiroop MUKHERJEE",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/amukherjee",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/amukherjee",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-amukherjee-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-amukherjee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-amukherjee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-andrewchiu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Andrew CHIU",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/andrewchiu",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/andrewchiu",
+      "summary": "官网研究方向：Option Pricing, Empirical Asset Pricing Machine Learning and Quantitative Trading",
+      "researchKeywords": [
+        "Option Pricing",
+        "Empirical Asset Pricing Machine Learning and Quantitative Trading"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-andrewchiu-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-andrewchiu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-andrewchiu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-angelang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Angela NG",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/angelang",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/angelang",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-angelang-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-angelang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-angelang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-bisetti",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Emilio BISETTI",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/bisetti",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/bisetti",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-bisetti-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-bisetti-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-bisetti-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-brianachang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Briana CHANG",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/brianachang",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/brianachang",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-brianachang-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-brianachang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-brianachang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-cewwzhou",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Shelley ZHOU",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/cewwzhou",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/cewwzhou",
+      "summary": "官网研究方向：Carbon audit; low carbon solutions Carbon management Sustainable development Waste management Reverse osmosis Membrane separation Water and wastewater treatment About Us People Research Programs Faculty Access The Hong Kong University of Sc",
+      "researchKeywords": [
+        "Carbon audit"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-cewwzhou-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-cewwzhou-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-cewwzhou-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-chenzhanhui",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Zhanhui CHEN",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/chenzhanhui",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/chenzhanhui",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-chenzhanhui-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-chenzhanhui-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-chenzhanhui-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-csing",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Chung Hei SING",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/csing",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/csing",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-csing-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-csing-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-csing-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-czhang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Chu ZHANG",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/czhang",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/czhang",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-czhang-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-czhang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-czhang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-ditian",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Di TIAN",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/ditian",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/ditian",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-ditian-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-ditian-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-ditian-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-dlou",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Dong LOU",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/dlou",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/dlou",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-dlou-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-dlou-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-dlou-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-entelabenz",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Entela BENZ-SALIASI",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/entelabenz",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/entelabenz",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-entelabenz-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-entelabenz-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-entelabenz-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-esaenyasiri",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Ekkachai SAENYASIRI",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/esaenyasiri",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/esaenyasiri",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-esaenyasiri-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-esaenyasiri-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-esaenyasiri-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-flhabitantusthk",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Francois-Serge LHABITANT",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/flhabitantusthk",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/flhabitantusthk",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-flhabitantusthk-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-flhabitantusthk-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-flhabitantusthk-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-goyal",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Vidhan K GOYAL",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/goyal",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/goyal",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-goyal-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-goyal-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-goyal-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-jameszhang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "James ZHANG",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/jameszhang",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/jameszhang",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-jameszhang-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-jameszhang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-jameszhang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-jessiefok",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Jessie FOK",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/jessiefok",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/jessiefok",
+      "summary": "官网研究方向：Commercial Contracts Corporate Finance Corporate Governance Compliance, Ethics and Regulations About Us People Research Programs Faculty Access The Hong Kong University of Science and Technology Clear Water Bay, Kowloon, Hong Kong (852) 235",
+      "researchKeywords": [
+        "Commercial Contracts Corporate Finance Corporate Governance Compliance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-jessiefok-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-jessiefok-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-jessiefok-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-jialin",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Jialin YU",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/jialin",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/jialin",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-jialin-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-jialin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-jialin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-jiy",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Yan JI",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/jiy",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/jiy",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-jiy-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-jiy-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-jiy-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-junaoyagi",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Jun AOYAGI",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/junaoyagi",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/junaoyagi",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-junaoyagi-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-junaoyagi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-junaoyagi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-kcchan",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "K C CHAN",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/kcchan",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/kcchan",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-kcchan-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-kcchan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-kcchan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-keithlaw",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Keith LAW",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/keithlaw",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/keithlaw",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-keithlaw-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-keithlaw-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-keithlaw-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-kevinpereira",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Kevin Pereira",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/kevinpereira",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/kevinpereira",
+      "summary": "官网研究方向：Kevin Pereira is currently a Managing Director at Blu Artificial Intelligence, a consulting firm that specializes in Artificial Intelligence. He started his career in Private Banking with Citi in New York after which he joined Bank of New Y",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "人工智能",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-kevinpereira-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-kevinpereira-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-kevinpereira-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-keyu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Keyu JIN",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/keyu",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/keyu",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-keyu-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-keyu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-keyu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-kmmchoi",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Maggie CHOI",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/kmmchoi",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/kmmchoi",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-kmmchoi-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-kmmchoi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-kmmchoi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-lcfran",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Laurence C FRANKLIN",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/lcfran",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/lcfran",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-lcfran-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-lcfran-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-lcfran-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-lynnpi",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Lynn PI",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/lynnpi",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/lynnpi",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-lynnpi-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-lynnpi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-lynnpi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-marvlai",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Marvin LAI",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/marvlai",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/marvlai",
+      "summary": "官网研究方向：Venture Capital & Private Equity Entrepreneurial Financing Mergers and Acquisitions Corporate Valuation Portfolio & Asset Management Quantitative Equity Investments Algorithm Trading & Robo-Advisors Fintech and AI applications About Us Peop",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "人工智能",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-marvlai-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-marvlai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-marvlai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-maxkhhong",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Max HONG",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/maxkhhong",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/maxkhhong",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-maxkhhong-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-maxkhhong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-maxkhhong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-ngwinglun",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Alan NG",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/ngwinglun",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/ngwinglun",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-ngwinglun-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-ngwinglun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-ngwinglun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-nielsen",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Kasper Meisner NIELSEN",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/nielsen",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/nielsen",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-nielsen-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-nielsen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-nielsen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-noh",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Dongwoo NOH",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/noh",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/noh",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-noh-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-noh-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-noh-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-panayotov",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "George PANAYOTOV",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/panayotov",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/panayotov",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-panayotov-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-panayotov-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-panayotov-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-pengq",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Winnie PENG",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/pengq",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/pengq",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-pengq-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-pengq-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-pengq-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-pmackay",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Peter MACKAY",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/pmackay",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/pmackay",
+      "summary": "官网研究方向：Global CRM Survey",
+      "researchKeywords": [
+        "Global CRM Survey"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-pmackay-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-pmackay-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-pmackay-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-pulakghosh",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Pulak GHOSH",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/pulakghosh",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/pulakghosh",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-pulakghosh-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-pulakghosh-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-pulakghosh-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-rajendra",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Rajendra Shroff",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/rajendra",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/rajendra",
+      "summary": "官网研究方向：Raj is a Manager at Blu Ltd., a consulting firm specializing in artificial intelligence (AI) strategy, projects, and education. Raj focuses on how companies can integrate AI into their strategy and identifies AI solutions to meet specific b",
+      "researchKeywords": [
+        "Raj is a Manager at Blu Ltd",
+        "projects",
+        "and education. Raj focuses on how companies can integrate AI into t"
+      ],
+      "topics": [
+        "人工智能",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-rajendra-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-rajendra-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-rajendra-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-raymondfok",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Raymond FOK",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/raymondfok",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/raymondfok",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-raymondfok-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-raymondfok-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-raymondfok-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-raymondkan",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Raymond KAN",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/raymondkan",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/raymondkan",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-raymondkan-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-raymondkan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-raymondkan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-rking",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Roger KING",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/rking",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/rking",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-rking-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-rking-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-rking-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-sarascwong",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Sara WONG",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/sarascwong",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/sarascwong",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-sarascwong-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-sarascwong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-sarascwong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-sethhuang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Seth H. Huang",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/sethhuang",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/sethhuang",
+      "summary": "官网研究方向：Artificial Intelligence and Machine Learning Applications in Finance, Portfolio Management with Financial Technology, Cryptocurrency Market",
+      "researchKeywords": [
+        "Artificial Intelligence and Machine Learning Applications in Finance",
+        "Portfolio Management with Financial Technology",
+        "Cryptocurrency Market"
+      ],
+      "topics": [
+        "人工智能",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-sethhuang-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-sethhuang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-sethhuang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-sjin",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Shawn JIN",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/sjin",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/sjin",
+      "summary": "官网研究方向：Dr Jin's academic research explores how policy developments in China brought about changes in the financial and real sectors. His recent paper studies the impact of implicit government guarantee on corporate investment and financing policie",
+      "researchKeywords": [
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-sjin-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-sjin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-sjin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-solnik",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Bruno SOLNIK",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/solnik",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/solnik",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-solnik-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-solnik-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-solnik-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-stanhmho",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Stan Ho",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/stanhmho",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/stanhmho",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-stanhmho-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-stanhmho-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-stanhmho-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-sxk",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Xiaokang SHENG",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/sxk",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/sxk",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-sxk-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-sxk-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-sxk-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-timngcy",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Tim Ng",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/timngcy",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/timngcy",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-timngcy-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-timngcy-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-timngcy-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-ubhattac",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Utpal BHATTACHARYA",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/ubhattac",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/ubhattac",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-ubhattac-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-ubhattac-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-ubhattac-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-vincentwcng",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Vincent NG",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/vincentwcng",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/vincentwcng",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-vincentwcng-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-vincentwcng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-vincentwcng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-vmak",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Vincent MAK",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/vmak",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/vmak",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-vmak-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-vmak-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-vmak-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-xjlin",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Xiaoji LIN",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/xjlin",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/xjlin",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-xjlin-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-xjlin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-xjlin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-xlwangfin",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Xiaoliang WANG",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/xlwangfin",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/xlwangfin",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-xlwangfin-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-xlwangfin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-xlwangfin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-yegen",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Eyub YEGEN",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/yegen",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/yegen",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-yegen-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-yegen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-yegen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-fina-yunzhihu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Yunzhi HU",
+      "department": "商学院 · 金融学系（Department of Finance）",
+      "directoryRole": "Faculty, Department of Finance",
+      "profileUrl": "https://fina.hkust.edu.hk/faculty/directory/yunzhihu",
+      "reviewedProfileUrl": "https://fina.hkust.edu.hk/faculty/directory/yunzhihu",
+      "summary": "官网研究方向：Faculty, Department of Finance, Department of Finance",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-fina-yunzhihu-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-yunzhihu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-fina-yunzhihu-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "review-hkust-e55d707c50c86e",
+      "sourceIds": [
+        "hkust-sbm-fina-dchoi-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-dchoi-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ]
+    },
+    {
+      "id": "hkust-civl-20261109-mengqian-lu-lumengqian",
+      "sourceIds": [
+        "hkust-sbm-fina-mengqianlu-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-mengqianlu-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ]
+    },
+    {
+      "id": "hkust-sbm-econ-mszydlowski",
+      "sourceIds": [
+        "hkust-sbm-fina-mszydlowski-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-mszydlowski-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-yyli",
+      "sourceIds": [
+        "hkust-sbm-fina-yyli-profile-20261203",
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-fina-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-fina-yyli-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Finance"
+      ],
+      "topics": [
+        "金融与精算"
+      ]
+    }
+  ]
+}

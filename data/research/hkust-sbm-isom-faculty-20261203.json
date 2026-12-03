@@ -1,0 +1,3485 @@
+{
+  "collegeUnitId": "hkust-3",
+  "sources": [
+    {
+      "id": "hkust-sbm-isom-dir-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory",
+      "title": "港科大商学院资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）· Directory 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "496549ff7563223e441fa28e1b914437777748cf17c8d4e405121a7539ed28e7",
+      "scope": "学系官网 Directory 页面全部 51 位教职人员个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "官网 Directory 页面共列 51 位教职人员，全部官方个人页原始 HTTP 正文已实读核验。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/教学系列/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/carstenchongusthk",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/chaofanzhai",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/chunleungusthk",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/dongwon",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/dwshin",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/hxu",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/imayha",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/imaylo",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/imcarlos",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/imchen",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/imcheung",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/imhzhang",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/imichu",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/imjasonho",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/imlyu",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/immkpso",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/imqli",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/imsmng",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/imwan",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/imxinhuang",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/imyanzhen",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/imyiyang",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/imzheng",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/imzhengz",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/ismtpbq",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/jeanwang",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/jeevan",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/jkwok",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/jthong",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/jwang",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/klhui",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/koh",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/lancelot",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/lijianlu",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/lucyxia",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/manyu",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/miaozhehan",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/percy",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/rlau",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/rzheng",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/wangshengzhu",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/whong",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/xhzheng",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/xiaojunzhang",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/xuanwang",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/xuyan",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/yiwenshen",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/yongskim",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/yyli",
+        "https://isom.hkust.edu.hk/faculty-and-staff/directory/zhitaoyin"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-carstenchongusthk-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/carstenchongusthk",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/carstenchongusthk",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/carstenchongusthk",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Carsten CHONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "80955b167d1d9c86a772626f5be84b166a4dc87088558fe61d54a42641008b22",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向：Asymptotic Statistics High-Frequency Data Financial Econometrics Nonparametric Methods Panel Data of Option Prices Stochastic Volatility and Risk Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-chaofanzhai-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/chaofanzhai",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/chaofanzhai",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/chaofanzhai",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Chaofan ZHAI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c8e1ac4a24e42f09cfb8e7c06e6c53ee2253222734b772c8ff9a956a4b527d13",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向：Online marketplaces Online"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-chunleungusthk-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/chunleungusthk",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/chunleungusthk",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/chunleungusthk",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Tsz Chun LEUNG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "969648bf31ec500e90bac1312def271bbe5ea2c1c286c03448bc54c8dd9b3b19",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Faculty, Department of Information Systems, Business Statistics and Operations Management；官网研究方向：Faculty, Department of Information Systems, Business Statistics and Operations Management, Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-dongwon-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/dongwon",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/dongwon",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/dongwon",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Dongwon LEE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fac3abe734636f5152e583b0bb58f1e33f3513af35231cff4201e83815d99982",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向：Topic: Customer Analytics, Mobile Commerce, Digital Transformation, Platform/Protocol Economy, Economics of AI Methods: Randomized Field Experiment, Online/Lab Experiment, Econometric Analysis, Psychometric Analysis"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-dwshin-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/dwshin",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/dwshin",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/dwshin",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Dongwook SHIN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1f0a7c19389b0d49a29fd77948f6f1cb70feffa8b53daf63adf91162aac10ac9",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向：Dynamic Pricing and Revenue Management in E-Commerce Supply Chain Management in E-Commerce Environments Social Learning and Information Diffusion in Online Marketplaces Reinforcement Learning in Operations Contexts Analy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-hxu-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/hxu",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/hxu",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/hxu",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Hong XU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "947b629df0d315716a8facf4ea53f10d5814e5600dd4731296790fa122a065bd",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向：Strategic information communication Auditing Supply chain management User-generated content Online reputation Game theory"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-imayha-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imayha",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imayha",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imayha",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Albert Y HA 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5ac74c7d61b49e926efacde403e3a769ac9d9b65910cabbbd386f53d32edd021",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Chair Professor；官网研究方向：Stochastic models for production and inventory control Incentive in operations Supply chain management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-imaylo-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imaylo",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imaylo",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imaylo",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Albert Y LO 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "136d7f8bdae0e8acaa6089f4b621cf4a7378c13a38aec7616490527e715126a7",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Professor Emeritus；官网研究方向：Professor Emeritus, Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-imcarlos-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imcarlos",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imcarlos",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imcarlos",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Carlos FERNÁNDEZ-LORÍA 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c42a9329da5c1f670227bb5a20335d562958335e6e6ea690ad8427601b5028ec",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向：Causal inference and machine learning Data-driven decision making"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-imchen-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imchen",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imchen",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imchen",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Ying Ju CHEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "24909be55f666fb1be2e4ace935d4e7fd38d905847a82d8ed06485a51c65f871",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Chair Professor；官网研究方向：Network economics Socially responsible operations Operations-marketing interface Supply chain management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-imcheung-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imcheung",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imcheung",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imcheung",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Ki Ling CHEUNG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "738e5c6771fe805dc94ad873a5e9c5024084cdcba1e40a0b7b109847575ea559",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向：Total quality management Supply chain management Production and operations management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-imhzhang-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imhzhang",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imhzhang",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imhzhang",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Hongtao ZHANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "41414648ab6e16aac938712cdd089707bbbe5ff1722068ac33c4382332888061",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Professor；官网研究方向：Value of information and incentives for information exchange Supply chain management Coordination of global operations Coordination in production and service systems"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-imichu-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imichu",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imichu",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imichu",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Inchi HU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b9bce6b4c4e94f2dfaf96aa21af43ac94cab8db08e77de45e7948d7b78577b18",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Professor Emeritus；官网研究方向：Sequential analysis Stochastic control Stochastic process Statistical learning"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-imjasonho-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imjasonho",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imjasonho",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imjasonho",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Jason M W HO 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "85ff254e4aa5401938f4a336b77afad8a8c5ec6bbe95237e94fe10cf3972b044",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Senior Lecturer；官网研究方向：Bayesian Nonparametrics Medical Statistics Survival Analysis"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-imlyu-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imlyu",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imlyu",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imlyu",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Guodong LYU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a95cc330851c8f043a46f5f0cb034fa3129d7a276ac56010e16994bedf2544b9",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向：Supply Chain Visibility Smart City Operations Sustainable Development"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-immkpso-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/immkpso",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/immkpso",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/immkpso",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Mike K P SO 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "91d8f4ca45b3ca0228bcd1185f5ecc098c9df8710ee0904f69b31c66d5eb01ef",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Professor；官网研究方向：Nonlinear time series analysis Financial time series modeling Market volatility study Modeling the dynamic structure of economic data Value at Risk estimation in financial markets"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-imqli-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imqli",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imqli",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imqli",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Qing LI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b2e0b68cf2f6946bd5f946f84088d00631a685d210fef4754f19201ef1e7ce43",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Head；官网研究方向：Supply chain management Behavioral operations management Business Analytics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-imsmng-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imsmng",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imsmng",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imsmng",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Shu Ming NG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b6ec01693663a7c69c76626a5bb1f7b57f664633ae65ec8d1bd96a5e776ecd36",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor Emeritus；官网研究方向：Associate Professor Emeritus, Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-imwan-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imwan",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imwan",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imwan",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Xuhu WAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2d279c0ec36ee3f926c118562184f767be78f7b7983c7392a55e738dd15fdd0a",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向：Dynamic inventive in contract design Financial contracts Private equity investment Financial Engineering"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-imxinhuang-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imxinhuang",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imxinhuang",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imxinhuang",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Xin HUANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "468fc7d549b1f1d100fc6af3bdeafe8e31fa8ee6e5bc9fceb3d5c71a52549d61",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Adjunct Professor；官网研究方向：Adjunct Professor, Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-imyanzhen-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imyanzhen",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imyanzhen",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imyanzhen",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Yanzhen CHEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "95d7cebac487d9e704efac8abd42030458c9b2d3db28b6828d80b3edf1258c2c",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向：Dr. Yanzhen Chen, Assistant Professor at HKUST, specializes in Emerging Technology, Causal Inference, and Statistical Learning. She holds a Ph.D. from the University of Texas at Austin. Her work has been published in top"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-imyiyang-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imyiyang",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imyiyang",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imyiyang",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Yi YANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4f81a278139653da2071c3194cb3c8fd60941682af3692f2c72f16ec00886541",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向：Machine Learning Deep Learning NLP Large Language Models"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-imzheng-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imzheng",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imzheng",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imzheng",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Shaohui ZHENG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ca43fa65d6828d48db08e1ca8d14246b8f3b7058ab398fe79008b29c7f115269",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Chair Professor；官网研究方向：Supply chain management Interface of operations and marketing Production and quality control Service operations management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-imzhengz-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imzhengz",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imzhengz",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imzhengz",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Zheng ZENG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "39d9b2cc12ac383be9a99a6a7a5698e5ea609c0139dda6328b880b8382fdb5ef",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Lecturer；官网研究方向：Health Policy Supply Chain Management Production Planning Operations"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-ismtpbq-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/ismtpbq",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/ismtpbq",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/ismtpbq",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Baoqian PAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "83a3b2e02dddbb594465655f0e555a4b8121ab55dae15a4c48aeb698976a6e95",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor of Business Education；官网研究方向：Associate Professor of Business Education, Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-jeanwang-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jeanwang",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jeanwang",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jeanwang",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Jean WANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "644e7241d66d045be054eb584e2ae375a56a38a5fb9700a3b99a6a580768bc90",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor of Business Education；官网研究方向：Data Analytics Artificial Intelligence Machine Learning Data Visualization and Visual Analytics Business Intelligence Risk Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-jeevan-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jeevan",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jeevan",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jeevan",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Jeevan JAISINGH 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "aa9ad2ed0d1d25b96d7b94e50e4d303454b3be041e1c86782672012c7b53b1a0",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor of Business Education；官网研究方向：Associate Professor of Business Education, Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-jkwok-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jkwok",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jkwok",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jkwok",
+      "title": "港科大商学院资讯、商业统计及营运学系 · James S H KWOK 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2b170467c3e8acd0b325ee49ec252a141e7f22a1d169a3da12487cccba743512",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor of Business Education；官网研究方向：Associate Professor of Business Education, Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-jthong-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jthong",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jthong",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jthong",
+      "title": "港科大商学院资讯、商业统计及营运学系 · James Y L THONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "45da4a693d16277ddc1acb095f1ca781639b72df5e979e65cada3aa7f4758659",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Chair Professor；官网研究方向：Technology adoption and implementation Human-computer interaction IT development teams Electronic government (e-government) Information privacy, security, and software piracy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-jwang-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jwang",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jwang",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jwang",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Jing WANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "13a4080bc2f6f38da868570a63eaf240be0b475b1d8b4b3304f814702c6b5260",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向：Crowdsourcing Online communities Gig economy Platform design Human-AI collaboration Machine learning"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-klhui-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/klhui",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/klhui",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/klhui",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Kai Lung HUI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "39811f2f2cfe0ec2eed3752da5d134f0ae4d3e8f4b6f25932b6239914e9ef979",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Chair Professor；官网研究方向：Cybercrime economics and policy Information privacy and security AI governance Electronic commerce"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-koh-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/koh",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/koh",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/koh",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Tat Koon KOH 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f06419cb8d8ae4f470c889b6c1837e2e4e2130c15df786dba1cf5695d4058e63",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向：Digital economy Digital marketing Open innovation and Crowdsourcing Platform design and strategy Tech startups"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-kytam-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Kar Yan TAM 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0fefb0264699942dc6d14846c096ef04649cf4656fb0347631f9a504abba58d7",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Chair Professor；官网研究方向：GenAI in Finance Adoption of Information Technologies Personalization and HCI"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-lancelot-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/lancelot",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/lancelot",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/lancelot",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Lancelot F JAMES 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "afdd5dc5d8cda6ef520322d9ec93d75a5b412c08ce36a163fb3b5d881d57d572",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Chair Professor；官网研究方向：Bayesian Non-parametric Statistics Bayesian Machine Learning Beta-Gamma-Stable Distribution Theory Combinatorial Stochastic Processes Computational Finance Financial Econometrics Random Measures"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-lijianlu-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/lijianlu",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/lijianlu",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/lijianlu",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Lijian LU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "35d08874dc3f968623a5131b288df4d4ed0e50ebe9f1bc9b45574d036f7bca33",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向：My primary research interests are in the area of data-driven decision-making in operations management and service systems. I am particularly interested in: Methodology: Stochastic models, optimization, auction theory, ec"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-lucyxia-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/lucyxia",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/lucyxia",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/lucyxia",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Lucy L XIA 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "af9264cecfd472e5b71565005bd86b74c8d5322d4e96bfbd14598ecdd5af4b1f",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向：High-dimensional Statistics Machine Learning Statistical Applications to Social Science and Biology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-manyu-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/manyu",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/manyu",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/manyu",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Man YU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e05e4bb175eb9e34ea5bfc91088f84943f4c0c03d74c31f004daaaf54ebb35ed",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Professor；官网研究方向：Pricing and revenue management OM/marketing interface Operations analytics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-miaozhehan-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/miaozhehan",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/miaozhehan",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/miaozhehan",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Miaozhe HAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2f9f1fced83e54e5aa56bd81fb4d4172c12b7aec33e6376f425be7fbc4f6d224",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向：Economics of AI Digital Economy Network Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-percy-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/percy",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/percy",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/percy",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Garvin Percy DIAS 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e1d3c55c821d79ee55ba6f8618c1d9862217827405d7dcfd5d4ed027f3318e8e",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor of Business Education；官网研究方向：Associate Professor of Business Education, Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-rlau-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/rlau",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/rlau",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/rlau",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Ronald LAU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9f09130eba88d4412b22b721fd1f901eab2211373247888cdd7130ea94a91e4b",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Adjunct Associate Professor；官网研究方向：Operations management Enterprise resource planning SAP software applications Supply chain management Quality management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-rzheng-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/rzheng",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/rzheng",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/rzheng",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Rong ZHENG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a3f2b88bdf40f14bf9fd19886964903dbd56479a403a0b18e4936ed10621078f",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向：Predictive modeling for business intelligence Computational text analysis Social network analytics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-wangshengzhu-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/wangshengzhu",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/wangshengzhu",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/wangshengzhu",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Wangsheng ZHU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "964068d2bc83ad765a890422e7aa8b1c81686ace13caad8dcecd2b175e3facb8",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向：Responsible AI and AI governance Decision analytics and recommendation systems Market and platform design"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-whong-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/whong",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/whong",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/whong",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Weiyin HONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "26aa4cbe3d38a8ed81941bf382a993530e3200d24ac290a609f29e04ae496b3d",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Deputy Head；官网研究方向：Deputy Head, Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-xhzheng-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xhzheng",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xhzheng",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xhzheng",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Xinghua ZHENG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f3c0e27256840900cee9bd6a240caeb690fa023eb80d5f5a4c4c4d88bde120c8",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Professor；官网研究方向：High-dimensional statistics, portfolio management High-frequency financial data Population models, random walk"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-xiaojunzhang-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xiaojunzhang",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xiaojunzhang",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xiaojunzhang",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Xiaojun ZHANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3aebf32017d440ff78b12a0b1314170f78455f2163198bd0d270d12ae76bd754",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向：Attentional resources in digital platforms IT and organizations IT and society Technology, culture and knowledge management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-xuanwang-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xuanwang",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xuanwang",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xuanwang",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Xuan WANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "be2e1cf11584ca394a0d25b3de66db40809b2e203b506eb300e38dadb0d2798f",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向：Supply Chain Management Operations/manufacturing Flexibility Design and Analysis Revenue Management and Online Marketplaces"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-xuyan-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xuyan",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xuyan",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xuyan",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Yan XU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "48e9a86ae29d596f289b6036d08390c6baf798d533e22c47dae0d4ce5a22f1da",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Professor；官网研究方向：Technology and Innovation management and policy; Corporate management Competitive strategy and regulatory policy of telecommunications"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-yiwenshen-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/yiwenshen",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/yiwenshen",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/yiwenshen",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Yiwen SHEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fb3f67273345d979e6a3a900005305162d82ebf2f69fbbc5a75e4378af098b60",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向：Healthcare operations management, platform operation, finance-operation interface, revenue management Financial markets, asset pricing, financial engineering, information economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-yongskim-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/yongskim",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/yongskim",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/yongskim",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Yongsuk KIM 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a46e28cb138551a84b7cd8dc71319e64862c3aa8d3123343d63cf1bfc581cabb",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Adjunct Associate Professor；官网研究方向：Adjunct Associate Professor, Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-yyli-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/yyli",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/yyli",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/yyli",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Yingying LI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ec1433d0f3bd839b6aa8fcdb86c33a9412cb4626a8c71343e908b3b2320757a6",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Chair Professor；官网研究方向：Financial econometrics Financial risk management high-frequency data Volatility estimation and market microstructure Statistical inference for stochastic processes Asymptotic statistics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sbm-isom-zhitaoyin-profile-20261203",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory/zhitaoyin",
+      "originalUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/zhitaoyin",
+      "retrievedUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/zhitaoyin",
+      "title": "港科大商学院资讯、商业统计及营运学系 · Zhitao YIN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e94f947484503fcad16bcd137eb7ae9639e91f3a5922fdd73bb15ce373908c10",
+      "scope": "学系官方个人页列出的职级及研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向：Design, develop, and evaluate AI-based systems to study digital innovation, information environments, and decision-making in markets and platform settings."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hkust-sbm-isom-directory",
+      "universityId": "hkust",
+      "unit": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）· Directory",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory",
+      "sourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Directory 页面全部 51 位教职人员已逐页实读核验（新增 46 位，更新 5 位）。",
+      "profileLinksObserved": 51,
+      "census": {
+        "observedTotal": 51,
+        "profilesRead": 51,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Carsten CHONG",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/carstenchongusthk",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-carstenchongusthk-profile-20261203",
+            "facultyId": "hkust-sbm-isom-carstenchongusthk"
+          },
+          {
+            "name": "Chaofan ZHAI",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/chaofanzhai",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-chaofanzhai-profile-20261203",
+            "facultyId": "hkust-sbm-isom-chaofanzhai"
+          },
+          {
+            "name": "Tsz Chun LEUNG",
+            "directoryPosition": "Faculty, Department of Information Systems, Business Statistics and Operations Management",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/chunleungusthk",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-chunleungusthk-profile-20261203",
+            "facultyId": "hkust-sbm-isom-chunleungusthk"
+          },
+          {
+            "name": "Dongwon LEE",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/dongwon",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-dongwon-profile-20261203",
+            "facultyId": "hkust-sbm-isom-dongwon"
+          },
+          {
+            "name": "Dongwook SHIN",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/dwshin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-dwshin-profile-20261203",
+            "facultyId": "hkust-sbm-isom-dwshin"
+          },
+          {
+            "name": "Hong XU",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/hxu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-hxu-profile-20261203",
+            "facultyId": "review-hkust-e276736220f256"
+          },
+          {
+            "name": "Albert Y HA",
+            "directoryPosition": "Chair Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imayha",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-imayha-profile-20261203",
+            "facultyId": "hkust-ieda-20261109-28"
+          },
+          {
+            "name": "Albert Y LO",
+            "directoryPosition": "Professor Emeritus",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imaylo",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-imaylo-profile-20261203",
+            "facultyId": "hkust-sbm-isom-imaylo"
+          },
+          {
+            "name": "Carlos FERNÁNDEZ-LORÍA",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imcarlos",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-imcarlos-profile-20261203",
+            "facultyId": "hkust-sbm-isom-imcarlos"
+          },
+          {
+            "name": "Ying Ju CHEN",
+            "directoryPosition": "Chair Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imchen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-imchen-profile-20261203",
+            "facultyId": "hkust-ieda-20261109-12"
+          },
+          {
+            "name": "Ki Ling CHEUNG",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imcheung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-imcheung-profile-20261203",
+            "facultyId": "hkust-sbm-isom-imcheung"
+          },
+          {
+            "name": "Hongtao ZHANG",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imhzhang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-imhzhang-profile-20261203",
+            "facultyId": "hkust-sbm-isom-imhzhang"
+          },
+          {
+            "name": "Inchi HU",
+            "directoryPosition": "Professor Emeritus",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imichu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-imichu-profile-20261203",
+            "facultyId": "hkust-sbm-isom-imichu"
+          },
+          {
+            "name": "Jason M W HO",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imjasonho",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-imjasonho-profile-20261203",
+            "facultyId": "hkust-sbm-isom-imjasonho"
+          },
+          {
+            "name": "Guodong LYU",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imlyu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-imlyu-profile-20261203",
+            "facultyId": "hkust-sbm-isom-imlyu"
+          },
+          {
+            "name": "Mike K P SO",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/immkpso",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-immkpso-profile-20261203",
+            "facultyId": "hkust-sbm-isom-immkpso"
+          },
+          {
+            "name": "Qing LI",
+            "directoryPosition": "Head",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imqli",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-imqli-profile-20261203",
+            "facultyId": "hkust-sbm-isom-imqli"
+          },
+          {
+            "name": "Shu Ming NG",
+            "directoryPosition": "Associate Professor Emeritus",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imsmng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-imsmng-profile-20261203",
+            "facultyId": "hkust-sbm-isom-imsmng"
+          },
+          {
+            "name": "Xuhu WAN",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imwan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-imwan-profile-20261203",
+            "facultyId": "hkust-sbm-isom-imwan"
+          },
+          {
+            "name": "Xin HUANG",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imxinhuang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-imxinhuang-profile-20261203",
+            "facultyId": "hkust-sbm-isom-imxinhuang"
+          },
+          {
+            "name": "Yanzhen CHEN",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imyanzhen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-imyanzhen-profile-20261203",
+            "facultyId": "hkust-sbm-isom-imyanzhen"
+          },
+          {
+            "name": "Yi YANG",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imyiyang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-imyiyang-profile-20261203",
+            "facultyId": "hkust-sbm-isom-imyiyang"
+          },
+          {
+            "name": "Shaohui ZHENG",
+            "directoryPosition": "Chair Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imzheng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-imzheng-profile-20261203",
+            "facultyId": "hkust-sbm-isom-imzheng"
+          },
+          {
+            "name": "Zheng ZENG",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imzhengz",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-imzhengz-profile-20261203",
+            "facultyId": "hkust-sbm-isom-imzhengz"
+          },
+          {
+            "name": "Baoqian PAN",
+            "directoryPosition": "Associate Professor of Business Education",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/ismtpbq",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-ismtpbq-profile-20261203",
+            "facultyId": "hkust-sbm-isom-ismtpbq"
+          },
+          {
+            "name": "Jean WANG",
+            "directoryPosition": "Associate Professor of Business Education",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jeanwang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-jeanwang-profile-20261203",
+            "facultyId": "hkust-sbm-isom-jeanwang"
+          },
+          {
+            "name": "Jeevan JAISINGH",
+            "directoryPosition": "Associate Professor of Business Education",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jeevan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-jeevan-profile-20261203",
+            "facultyId": "hkust-sbm-isom-jeevan"
+          },
+          {
+            "name": "James S H KWOK",
+            "directoryPosition": "Associate Professor of Business Education",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jkwok",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-jkwok-profile-20261203",
+            "facultyId": "hkust-sbm-isom-jkwok"
+          },
+          {
+            "name": "James Y L THONG",
+            "directoryPosition": "Chair Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jthong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-jthong-profile-20261203",
+            "facultyId": "hkust-sbm-isom-jthong"
+          },
+          {
+            "name": "Jing WANG",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jwang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-jwang-profile-20261203",
+            "facultyId": "hkust-sbm-isom-jwang"
+          },
+          {
+            "name": "Kai Lung HUI",
+            "directoryPosition": "Chair Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/klhui",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-klhui-profile-20261203",
+            "facultyId": "hkust-sbm-isom-klhui"
+          },
+          {
+            "name": "Tat Koon KOH",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/koh",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-koh-profile-20261203",
+            "facultyId": "hkust-sbm-isom-koh"
+          },
+          {
+            "name": "Kar Yan TAM",
+            "directoryPosition": "Chair Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-kytam-profile-20261203",
+            "facultyId": "hkust-sbm-isom-kytam"
+          },
+          {
+            "name": "Lancelot F JAMES",
+            "directoryPosition": "Chair Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/lancelot",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-lancelot-profile-20261203",
+            "facultyId": "hkust-sbm-isom-lancelot"
+          },
+          {
+            "name": "Lijian LU",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/lijianlu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-lijianlu-profile-20261203",
+            "facultyId": "hkust-sbm-isom-lijianlu"
+          },
+          {
+            "name": "Lucy L XIA",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/lucyxia",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-lucyxia-profile-20261203",
+            "facultyId": "hkust-sbm-isom-lucyxia"
+          },
+          {
+            "name": "Man YU",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/manyu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-manyu-profile-20261203",
+            "facultyId": "hkust-sbm-isom-manyu"
+          },
+          {
+            "name": "Miaozhe HAN",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/miaozhehan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-miaozhehan-profile-20261203",
+            "facultyId": "hkust-sbm-isom-miaozhehan"
+          },
+          {
+            "name": "Garvin Percy DIAS",
+            "directoryPosition": "Associate Professor of Business Education",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/percy",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-percy-profile-20261203",
+            "facultyId": "hkust-sbm-isom-percy"
+          },
+          {
+            "name": "Ronald LAU",
+            "directoryPosition": "Adjunct Associate Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/rlau",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-rlau-profile-20261203",
+            "facultyId": "hkust-sbm-isom-rlau"
+          },
+          {
+            "name": "Rong ZHENG",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/rzheng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-rzheng-profile-20261203",
+            "facultyId": "hkust-sbm-isom-rzheng"
+          },
+          {
+            "name": "Wangsheng ZHU",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/wangshengzhu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-wangshengzhu-profile-20261203",
+            "facultyId": "hkust-sbm-isom-wangshengzhu"
+          },
+          {
+            "name": "Weiyin HONG",
+            "directoryPosition": "Deputy Head",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/whong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-whong-profile-20261203",
+            "facultyId": "hkust-sbm-isom-whong"
+          },
+          {
+            "name": "Xinghua ZHENG",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xhzheng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-xhzheng-profile-20261203",
+            "facultyId": "expand-hkust-xinghua-zheng"
+          },
+          {
+            "name": "Xiaojun ZHANG",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xiaojunzhang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-xiaojunzhang-profile-20261203",
+            "facultyId": "hkust-sbm-isom-xiaojunzhang"
+          },
+          {
+            "name": "Xuan WANG",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xuanwang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-xuanwang-profile-20261203",
+            "facultyId": "hkust-sbm-isom-xuanwang"
+          },
+          {
+            "name": "Yan XU",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xuyan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-xuyan-profile-20261203",
+            "facultyId": "review-hkust-32e7cf5d4b9a8a"
+          },
+          {
+            "name": "Yiwen SHEN",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/yiwenshen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-yiwenshen-profile-20261203",
+            "facultyId": "hkust-sbm-isom-yiwenshen"
+          },
+          {
+            "name": "Yongsuk KIM",
+            "directoryPosition": "Adjunct Associate Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/yongskim",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-yongskim-profile-20261203",
+            "facultyId": "hkust-sbm-isom-yongskim"
+          },
+          {
+            "name": "Yingying LI",
+            "directoryPosition": "Chair Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/yyli",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-yyli-profile-20261203",
+            "facultyId": "hkust-sbm-isom-yyli"
+          },
+          {
+            "name": "Zhitao YIN",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/zhitaoyin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sbm-isom-zhitaoyin-profile-20261203",
+            "facultyId": "hkust-sbm-isom-zhitaoyin"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）· Directory",
+      "url": "https://isom.hkust.edu.hk/faculty-and-staff/directory",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "scopeNote": "全部 51 位教职人员逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hkust-sbm-isom-carstenchongusthk",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Carsten CHONG",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/carstenchongusthk",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/carstenchongusthk",
+      "summary": "官网研究方向：Asymptotic Statistics High-Frequency Data Financial Econometrics Nonparametric Methods Panel Data of Option Prices Stochastic Volatility and Risk Management",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "数学与统计",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-carstenchongusthk-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-carstenchongusthk-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-carstenchongusthk-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-chaofanzhai",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Chaofan ZHAI",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/chaofanzhai",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/chaofanzhai",
+      "summary": "官网研究方向：Online marketplaces Online",
+      "researchKeywords": [
+        "Online marketplaces Online"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-chaofanzhai-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-chaofanzhai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-chaofanzhai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-chunleungusthk",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Tsz Chun LEUNG",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Faculty, Department of Information Systems, Business Statistics and Operations Management",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/chunleungusthk",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/chunleungusthk",
+      "summary": "官网研究方向：Faculty, Department of Information Systems, Business Statistics and Operations Management, Department of Information Systems, Business Statistics and Operations Management",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Information Systems",
+        "Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "数学与统计",
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-chunleungusthk-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-chunleungusthk-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-chunleungusthk-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-dongwon",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Dongwon LEE",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/dongwon",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/dongwon",
+      "summary": "官网研究方向：Topic: Customer Analytics, Mobile Commerce, Digital Transformation, Platform/Protocol Economy, Economics of AI Methods: Randomized Field Experiment, Online/Lab Experiment, Econometric Analysis, Psychometric Analysis",
+      "researchKeywords": [
+        "Topic: Customer Analytics",
+        "Mobile Commerce",
+        "Digital Transformation",
+        "Platform/Protocol Economy",
+        "Economics of AI Methods: Randomized Field Experiment"
+      ],
+      "topics": [
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-dongwon-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-dongwon-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-dongwon-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-dwshin",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Dongwook SHIN",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/dwshin",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/dwshin",
+      "summary": "官网研究方向：Dynamic Pricing and Revenue Management in E-Commerce Supply Chain Management in E-Commerce Environments Social Learning and Information Diffusion in Online Marketplaces Reinforcement Learning in Operations Contexts Analytical Modeling and O",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-dwshin-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-dwshin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-dwshin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-imaylo",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Albert Y LO",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Professor Emeritus",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imaylo",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imaylo",
+      "summary": "官网研究方向：Professor Emeritus, Department of Information Systems, Business Statistics and Operations Management",
+      "researchKeywords": [
+        "Professor Emeritus",
+        "Department of Information Systems",
+        "Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "数学与统计",
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-imaylo-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-imaylo-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-imaylo-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Professor Emeritus（具体硕博指导资格须以港科大商学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-sbm-isom-imcarlos",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Carlos FERNÁNDEZ-LORÍA",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imcarlos",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imcarlos",
+      "summary": "官网研究方向：Causal inference and machine learning Data-driven decision making",
+      "researchKeywords": [
+        "Causal inference and machine learning Data-driven decision making"
+      ],
+      "topics": [
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-imcarlos-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-imcarlos-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-imcarlos-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-imcheung",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Ki Ling CHEUNG",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imcheung",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imcheung",
+      "summary": "官网研究方向：Total quality management Supply chain management Production and operations management",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-imcheung-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-imcheung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-imcheung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-imhzhang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Hongtao ZHANG",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imhzhang",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imhzhang",
+      "summary": "官网研究方向：Value of information and incentives for information exchange Supply chain management Coordination of global operations Coordination in production and service systems",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-imhzhang-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-imhzhang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-imhzhang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-imichu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Inchi HU",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Professor Emeritus",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imichu",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imichu",
+      "summary": "官网研究方向：Sequential analysis Stochastic control Stochastic process Statistical learning",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-imichu-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-imichu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-imichu-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Professor Emeritus（具体硕博指导资格须以港科大商学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-sbm-isom-imjasonho",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Jason M W HO",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imjasonho",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imjasonho",
+      "summary": "官网研究方向：Bayesian Nonparametrics Medical Statistics Survival Analysis",
+      "researchKeywords": [
+        "Bayesian Nonparametrics Medical Statistics Survival Analysis"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-imjasonho-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-imjasonho-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-imjasonho-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港科大商学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-sbm-isom-imlyu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Guodong LYU",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imlyu",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imlyu",
+      "summary": "官网研究方向：Supply Chain Visibility Smart City Operations Sustainable Development",
+      "researchKeywords": [
+        "Supply Chain Visibility Smart City Operations Sustainable Development"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-imlyu-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-imlyu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-imlyu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-immkpso",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Mike K P SO",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/immkpso",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/immkpso",
+      "summary": "官网研究方向：Nonlinear time series analysis Financial time series modeling Market volatility study Modeling the dynamic structure of economic data Value at Risk estimation in financial markets",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-immkpso-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-immkpso-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-immkpso-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-imqli",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Qing LI",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Head",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imqli",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imqli",
+      "summary": "官网研究方向：Supply chain management Behavioral operations management Business Analytics",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-imqli-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-imqli-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-imqli-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-imsmng",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Shu Ming NG",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor Emeritus",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imsmng",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imsmng",
+      "summary": "官网研究方向：Associate Professor Emeritus, Department of Information Systems, Business Statistics and Operations Management",
+      "researchKeywords": [
+        "Associate Professor Emeritus",
+        "Department of Information Systems",
+        "Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "数学与统计",
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-imsmng-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-imsmng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-imsmng-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Associate Professor Emeritus（具体硕博指导资格须以港科大商学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-sbm-isom-imwan",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Xuhu WAN",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imwan",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imwan",
+      "summary": "官网研究方向：Dynamic inventive in contract design Financial contracts Private equity investment Financial Engineering",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-imwan-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-imwan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-imwan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-imxinhuang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Xin HUANG",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imxinhuang",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imxinhuang",
+      "summary": "官网研究方向：Adjunct Professor, Department of Information Systems, Business Statistics and Operations Management",
+      "researchKeywords": [
+        "Adjunct Professor",
+        "Department of Information Systems",
+        "Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "数学与统计",
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-imxinhuang-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-imxinhuang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-imxinhuang-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以港科大商学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-sbm-isom-imyanzhen",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Yanzhen CHEN",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imyanzhen",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imyanzhen",
+      "summary": "官网研究方向：Dr. Yanzhen Chen, Assistant Professor at HKUST, specializes in Emerging Technology, Causal Inference, and Statistical Learning. She holds a Ph.D. from the University of Texas at Austin. Her work has been published in top journals such as MI",
+      "researchKeywords": [
+        "Dr. Yanzhen Chen",
+        "Assistant Professor at HKUST",
+        "specializes in Emerging Technology",
+        "Causal Inference"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-imyanzhen-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-imyanzhen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-imyanzhen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-imyiyang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Yi YANG",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imyiyang",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imyiyang",
+      "summary": "官网研究方向：Machine Learning Deep Learning NLP Large Language Models",
+      "researchKeywords": [
+        "Machine Learning Deep Learning NLP Large Language Models"
+      ],
+      "topics": [
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-imyiyang-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-imyiyang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-imyiyang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-imzheng",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Shaohui ZHENG",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Chair Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imzheng",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imzheng",
+      "summary": "官网研究方向：Supply chain management Interface of operations and marketing Production and quality control Service operations management",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-imzheng-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-imzheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-imzheng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-imzhengz",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Zheng ZENG",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imzhengz",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/imzhengz",
+      "summary": "官网研究方向：Health Policy Supply Chain Management Production Planning Operations",
+      "researchKeywords": [
+        "Health Policy Supply Chain Management Production Planning Operations"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-imzhengz-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-imzhengz-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-imzhengz-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港科大商学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-sbm-isom-ismtpbq",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Baoqian PAN",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor of Business Education",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/ismtpbq",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/ismtpbq",
+      "summary": "官网研究方向：Associate Professor of Business Education, Department of Information Systems, Business Statistics and Operations Management",
+      "researchKeywords": [
+        "Associate Professor of Business Education",
+        "Department of Information Systems",
+        "Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "数学与统计",
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-ismtpbq-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-ismtpbq-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-ismtpbq-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-jeanwang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Jean WANG",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor of Business Education",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jeanwang",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jeanwang",
+      "summary": "官网研究方向：Data Analytics Artificial Intelligence Machine Learning Data Visualization and Visual Analytics Business Intelligence Risk Management",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "人工智能",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-jeanwang-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-jeanwang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-jeanwang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-jeevan",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Jeevan JAISINGH",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor of Business Education",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jeevan",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jeevan",
+      "summary": "官网研究方向：Associate Professor of Business Education, Department of Information Systems, Business Statistics and Operations Management",
+      "researchKeywords": [
+        "Associate Professor of Business Education",
+        "Department of Information Systems",
+        "Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "数学与统计",
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-jeevan-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-jeevan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-jeevan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-jkwok",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "James S H KWOK",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor of Business Education",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jkwok",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jkwok",
+      "summary": "官网研究方向：Associate Professor of Business Education, Department of Information Systems, Business Statistics and Operations Management",
+      "researchKeywords": [
+        "Associate Professor of Business Education",
+        "Department of Information Systems",
+        "Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "数学与统计",
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-jkwok-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-jkwok-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-jkwok-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-jthong",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "James Y L THONG",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Chair Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jthong",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jthong",
+      "summary": "官网研究方向：Technology adoption and implementation Human-computer interaction IT development teams Electronic government (e-government) Information privacy, security, and software piracy",
+      "researchKeywords": [
+        "security",
+        "and software piracy"
+      ],
+      "topics": [
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-jthong-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-jthong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-jthong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-jwang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Jing WANG",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jwang",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/jwang",
+      "summary": "官网研究方向：Crowdsourcing Online communities Gig economy Platform design Human-AI collaboration Machine learning",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-jwang-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-jwang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-jwang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-klhui",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Kai Lung HUI",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Chair Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/klhui",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/klhui",
+      "summary": "官网研究方向：Cybercrime economics and policy Information privacy and security AI governance Electronic commerce",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-klhui-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-klhui-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-klhui-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-koh",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Tat Koon KOH",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/koh",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/koh",
+      "summary": "官网研究方向：Digital economy Digital marketing Open innovation and Crowdsourcing Platform design and strategy Tech startups",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-koh-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-koh-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-koh-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-kytam",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Kar Yan TAM",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Chair Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/kytam",
+      "summary": "官网研究方向：GenAI in Finance Adoption of Information Technologies Personalization and HCI",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "人工智能",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-kytam-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-kytam-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-kytam-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-lancelot",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Lancelot F JAMES",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Chair Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/lancelot",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/lancelot",
+      "summary": "官网研究方向：Bayesian Non-parametric Statistics Bayesian Machine Learning Beta-Gamma-Stable Distribution Theory Combinatorial Stochastic Processes Computational Finance Financial Econometrics Random Measures",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "数学与统计",
+        "人工智能",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-lancelot-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-lancelot-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-lancelot-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-lijianlu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Lijian LU",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/lijianlu",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/lijianlu",
+      "summary": "官网研究方向：My primary research interests are in the area of data-driven decision-making in operations management and service systems. I am particularly interested in: Methodology: Stochastic models, optimization, auction theory, econometrics. Applicat",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "数学与统计",
+        "理论与优化",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-lijianlu-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-lijianlu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-lijianlu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-lucyxia",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Lucy L XIA",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/lucyxia",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/lucyxia",
+      "summary": "官网研究方向：High-dimensional Statistics Machine Learning Statistical Applications to Social Science and Biology",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "数学与统计",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-lucyxia-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-lucyxia-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-lucyxia-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-manyu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Man YU",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/manyu",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/manyu",
+      "summary": "官网研究方向：Pricing and revenue management OM/marketing interface Operations analytics",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "理论与优化",
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-manyu-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-manyu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-manyu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-miaozhehan",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Miaozhe HAN",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/miaozhehan",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/miaozhehan",
+      "summary": "官网研究方向：Economics of AI Digital Economy Network Sciences",
+      "researchKeywords": [
+        "Economics of AI Digital Economy Network Sciences"
+      ],
+      "topics": [
+        "人工智能",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-miaozhehan-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-miaozhehan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-miaozhehan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-percy",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Garvin Percy DIAS",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor of Business Education",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/percy",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/percy",
+      "summary": "官网研究方向：Associate Professor of Business Education, Department of Information Systems, Business Statistics and Operations Management",
+      "researchKeywords": [
+        "Associate Professor of Business Education",
+        "Department of Information Systems",
+        "Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "数学与统计",
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-percy-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-percy-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-percy-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-rlau",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Ronald LAU",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Adjunct Associate Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/rlau",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/rlau",
+      "summary": "官网研究方向：Operations management Enterprise resource planning SAP software applications Supply chain management Quality management",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-rlau-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-rlau-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-rlau-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Associate Professor（具体硕博指导资格须以港科大商学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-sbm-isom-rzheng",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Rong ZHENG",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/rzheng",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/rzheng",
+      "summary": "官网研究方向：Predictive modeling for business intelligence Computational text analysis Social network analytics",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-rzheng-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-rzheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-rzheng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-wangshengzhu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Wangsheng ZHU",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/wangshengzhu",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/wangshengzhu",
+      "summary": "官网研究方向：Responsible AI and AI governance Decision analytics and recommendation systems Market and platform design",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-wangshengzhu-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-wangshengzhu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-wangshengzhu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-whong",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Weiyin HONG",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Deputy Head",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/whong",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/whong",
+      "summary": "官网研究方向：Deputy Head, Department of Information Systems, Business Statistics and Operations Management",
+      "researchKeywords": [
+        "Deputy Head",
+        "Department of Information Systems",
+        "Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "数学与统计",
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-whong-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-whong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-whong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-xiaojunzhang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Xiaojun ZHANG",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xiaojunzhang",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xiaojunzhang",
+      "summary": "官网研究方向：Attentional resources in digital platforms IT and organizations IT and society Technology, culture and knowledge management",
+      "researchKeywords": [
+        "culture and knowledge management"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-xiaojunzhang-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-xiaojunzhang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-xiaojunzhang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-xuanwang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Xuan WANG",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xuanwang",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/xuanwang",
+      "summary": "官网研究方向：Supply Chain Management Operations/manufacturing Flexibility Design and Analysis Revenue Management and Online Marketplaces",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-xuanwang-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-xuanwang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-xuanwang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-yiwenshen",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Yiwen SHEN",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/yiwenshen",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/yiwenshen",
+      "summary": "官网研究方向：Healthcare operations management, platform operation, finance-operation interface, revenue management Financial markets, asset pricing, financial engineering, information economics",
+      "researchKeywords": [
+        "Healthcare operations management",
+        "platform operation",
+        "finance-operation interface",
+        "revenue management Financial markets",
+        "asset pricing"
+      ],
+      "topics": [
+        "理论与优化",
+        "金融与精算",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-yiwenshen-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-yiwenshen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-yiwenshen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-yongskim",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Yongsuk KIM",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Adjunct Associate Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/yongskim",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/yongskim",
+      "summary": "官网研究方向：Adjunct Associate Professor, Department of Information Systems, Business Statistics and Operations Management",
+      "researchKeywords": [
+        "Adjunct Associate Professor",
+        "Department of Information Systems",
+        "Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "数学与统计",
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-yongskim-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-yongskim-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-yongskim-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Associate Professor（具体硕博指导资格须以港科大商学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-sbm-isom-yyli",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Yingying LI",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Chair Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/yyli",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/yyli",
+      "summary": "官网研究方向：Financial econometrics Financial risk management high-frequency data Volatility estimation and market microstructure Statistical inference for stochastic processes Asymptotic statistics",
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "数学与统计",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-yyli-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-yyli-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-yyli-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sbm-isom-zhitaoyin",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "name": "Zhitao YIN",
+      "department": "商学院 · 资讯、商业统计及营运学系（Department of Information Systems, Business Statistics and Operations Management）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/zhitaoyin",
+      "reviewedProfileUrl": "https://isom.hkust.edu.hk/faculty-and-staff/directory/zhitaoyin",
+      "summary": "官网研究方向：Design, develop, and evaluate AI-based systems to study digital innovation, information environments, and decision-making in markets and platform settings.",
+      "researchKeywords": [
+        "Design",
+        "develop",
+        "and evaluate AI-based systems to study digital innovation",
+        "information environments",
+        "and decision-making in markets and platform settings"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "hkust-sbm-isom-zhitaoyin-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-zhitaoyin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sbm-isom-zhitaoyin-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "review-hkust-e276736220f256",
+      "sourceIds": [
+        "hkust-sbm-isom-hxu-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-hxu-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "理论与优化"
+      ]
+    },
+    {
+      "id": "hkust-ieda-20261109-28",
+      "sourceIds": [
+        "hkust-sbm-isom-imayha-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-imayha-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "数学与统计",
+        "理论与优化"
+      ]
+    },
+    {
+      "id": "hkust-ieda-20261109-12",
+      "sourceIds": [
+        "hkust-sbm-isom-imchen-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-imchen-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "researchKeywords": [
+        "Department of Information Systems, Business Statistics and Operations Management"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ]
+    },
+    {
+      "id": "expand-hkust-xinghua-zheng",
+      "sourceIds": [
+        "hkust-sbm-isom-xhzheng-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-xhzheng-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "researchKeywords": [
+        "High-dimensional statistics",
+        "portfolio management High-frequency financial data Population models",
+        "random walk"
+      ],
+      "topics": [
+        "数学与统计",
+        "金融与精算"
+      ]
+    },
+    {
+      "id": "review-hkust-32e7cf5d4b9a8a",
+      "sourceIds": [
+        "hkust-sbm-isom-xuyan-profile-20261203",
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sbm-isom-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sbm-isom-xuyan-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkust-3"
+      ],
+      "researchKeywords": [
+        "Technology and Innovation management and policy"
+      ],
+      "topics": [
+        "经济与管理"
+      ]
+    }
+  ]
+}
