@@ -27998,6 +27998,211 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cityu-scm-phd",
+      "universityId": "cityu",
+      "name": "创意媒体博士",
+      "degrees": [
+        "PhD"
+      ],
+      "cycle": null,
+      "scope": "创意媒体学院博士，分人文与社会科学、艺术与研究、计算机图形学与人机交互三个方向。",
+      "contact": {
+        "status": "required",
+        "text": "先联系意向导师并取得同意，在研究计划信息表填写其姓名。",
+        "sourceIds": [
+          "cityu-scm-phd-20261203"
+        ]
+      },
+      "selection": {
+        "text": "按方向准备履历、研究方向说明，以及写作样本或作品集等材料。",
+        "sourceIds": [
+          "cityu-scm-phd-20261203"
+        ]
+      },
+      "deadlines": [],
+      "sourceIds": [
+        "cityu-scm-phd-20261203"
+      ],
+      "evidenceNote": "学院页面提供申请步骤，当前申请轮次待核。",
+      "entryUrl": "https://www.scm.cityu.edu.hk/en/programmes/postgraduate/phd",
+      "cycleVerified": false,
+      "requirements": [
+        {
+          "label": "导师同意与研究计划信息表",
+          "text": "学院要求先取得意向导师同意，并在研究计划信息表写明导师姓名。",
+          "action": "选定研究方向后向意向导师提交对应材料。",
+          "sourceIds": [
+            "cityu-scm-phd-20261203"
+          ]
+        },
+        {
+          "label": "按研究方向准备材料",
+          "text": "人文与社会科学方向需写作样本，艺术与研究方向需作品集。计算机图形学与人机交互方向的材料见学院原表。",
+          "action": "打开学院申请页，按对应方向逐项核对。",
+          "url": "https://www.scm.cityu.edu.hk/en/programmes/postgraduate/phd",
+          "sourceIds": [
+            "cityu-scm-phd-20261203"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cityu-law-rpg-2027",
+      "universityId": "cityu",
+      "name": "法律研究学位",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "cycle": "2027/28",
+      "scope": "香港城市大学法律学院 2027 入学。MPhil 和 PhD 分别包含研究项目、课程和论文答辩。",
+      "contact": {
+        "status": "recommended",
+        "text": "学院强烈建议申请前联系意向导师。",
+        "sourceIds": [
+          "cityu-law-degree-20261203"
+        ]
+      },
+      "selection": {
+        "text": "申请 MPhil 或 PhD 均须提交研究计划。",
+        "sourceIds": [
+          "cityu-law-degree-20261203"
+        ]
+      },
+      "deadlines": [
+        {
+          "label": "法学院研究学位申请截止：2026-12-01 23:59（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T23:59:00+08:00",
+          "degree": null,
+          "route": "常规申请",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cityu-law-degree-20261203"
+          ]
+        },
+        {
+          "label": "HKPFS 初步申请截止：2026-12-01 12:00（UTC+8）",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:00:00+08:00",
+          "degree": "PhD",
+          "route": "HKPFS",
+          "cycle": "2027/28",
+          "sourceIds": [
+            "cityu-law-degree-20261203"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "cityu-law-degree-20261203",
+        "cityu-rpg-steps-20261201",
+        "cityu-rpg-entrance-20261201",
+        "cityu-rpg-apply-fee-20261201",
+        "cityu-rpg-fees-20261201"
+      ],
+      "evidenceNote": "2027 入学主轮已过。请查看校级申请系统及学院当前安排。",
+      "entryUrl": "https://www.cityu.edu.hk/en/slw/prospective-students/research-programmes/master-of-philosophy-mphil-and-doctor-of-philosophy-phd",
+      "requirements": [
+        {
+          "label": "法学院研究计划",
+          "text": "MPhil 和 PhD 均须提交研究计划。已发表作品最多可附三项，非英语作品须附英文摘要。",
+          "action": "查看学院给出的研究计划指引并准备材料。",
+          "url": "https://www.cityu.edu.hk/en/slw/prospective-students/research-programmes/master-of-philosophy-mphil-and-doctor-of-philosophy-phd",
+          "sourceIds": [
+            "cityu-law-degree-20261203"
+          ]
+        },
+        {
+          "label": "法学院专属高标准英语要求",
+          "text": "适用于入学资格来自非英语授课院校的申请人。学院列 IELTS 7、TOEFL iBT 97（2026-01-21 前）或 5（该日起），以及三年内 CET-6 520。雅思和托福须在提交时仍处于两年有效期。",
+          "action": "申请香港博士研究生奖学金计划时核对其单独语言规则。学院页列托福或雅思，符合英语授课证明的申请人可按说明办理。",
+          "sourceIds": [
+            "cityu-law-degree-20261203"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "MPhil"
+          ],
+          "text": "研究院列相关本科学位，通常须一等或二等荣誉或认可等同资格。院系可另设要求。",
+          "action": "按本人学历路径核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级学历要求",
+          "degrees": [
+            "PhD"
+          ],
+          "text": "研究院列校内 MPhil 转读、研究型高等学位、硕士学位或一等荣誉学士等申请路径，按对应学历证明。院系可另设要求。",
+          "action": "确认本人符合的博士学历路径，并核对学系附加条件。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "校级英语最低要求",
+          "text": "适用英语成绩要求时，校级列 IELTS 总分 6.5，或 TOEFL iBT 于 2026-01-21 前考得 79、该日起考得 4.5，或认可等同资格。成绩须在申请时仍有效，院系可提高门槛。",
+          "action": "按考试日期和目标院系复核英语门槛、成绩有效期及豁免。",
+          "sourceIds": [
+            "cityu-rpg-entrance-20261201"
+          ]
+        },
+        {
+          "label": "2027/28 校级申请轮次",
+          "text": "校级主轮截止列为 2026-12-01 香港时间 23:59。全年接受申请，主轮后只在有学额时考虑。该校级日期不代表院系余位。",
+          "action": "立即查看目标院系及申请系统当前状态。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201"
+          ]
+        },
+        {
+          "label": "支持文件",
+          "text": "网申步骤要求支持文件并提名学术推荐人、提交推荐报告。具体学历、成绩单、研究计划和语言证明以申请页面及目标院系清单为准。",
+          "action": "按目标院系清单整理材料并提前联系推荐人。",
+          "sourceIds": [
+            "cityu-rpg-steps-20261201",
+            "cityu-rpg-apply-fee-20261201"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "cityu-law-rpg-2027-application-fee-reference-2026-27",
+          "kind": "application_fee",
+          "label": "申请费参考（2026/27）",
+          "text": "网申页列研究学位 2026/27 申请费为 HK$500；该学年金额不确认 2027/28 收费。",
+          "action": "提交前在网申系统确认本轮收费。",
+          "sourceIds": [
+            "cityu-rpg-apply-fee-20261201"
+          ],
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "basis": "page_reference",
+              "cycle": null,
+              "condition": "2026/27 研究学位网申；2027/28 金额待核"
+            }
+          ]
+        },
+        {
+          "id": "cityu-law-rpg-2027-tuition-reference-2026-27",
+          "kind": "tuition",
+          "label": "学费参考（2026/27）",
+          "text": "研究院学费表标为 2026/27，按学位、资助类别和修读模式分列。官网未在本次读取中确认 2027/28 金额。",
+          "action": "按入学学年、资助类别和修读模式向研究院确认学费。",
+          "sourceIds": [
+            "cityu-rpg-fees-20261201"
+          ],
+          "rates": []
+        }
+      ]
     }
   ],
   "faculty": [
@@ -262082,6 +262287,192 @@
       "discoveredLinks": []
     },
     {
+      "id": "cityu-scm-home-20261203",
+      "url": "https://www.scm.cityu.edu.hk/",
+      "originalUrl": "http://www.scm.cityu.edu.hk/",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/",
+      "title": "Home | School of Creative Media",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "a7fe4c64e6f4be127a30fe454894fd5f1777d4fd882147a906d90decb7a3b87c",
+      "scope": "官方单位首页与实际提供的导航。",
+      "claims": [
+        "创意媒体学院官网提供博士项目与学术人员入口。"
+      ],
+      "knownIssues": [
+        "现行申请状态和名额须按官方页面复核。"
+      ],
+      "discoveredLinks": [
+        "https://www.scm.cityu.edu.hk/en/people/faculty",
+        "https://www.scm.cityu.edu.hk/en/programmes/postgraduate/phd"
+      ]
+    },
+    {
+      "id": "cityu-see-home-20261203",
+      "url": "https://www.cityu.edu.hk/see/",
+      "originalUrl": "http://www.cityu.edu.hk/see/",
+      "retrievedUrl": "https://www.cityu.edu.hk/see/",
+      "title": "Home | School of Energy and Environment",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "34e5ced4664011297e4997e869aa56eeb09adb79cc4aadf43314bcf7f13761fd",
+      "scope": "官方单位首页与实际提供的导航。",
+      "claims": [
+        "能源及环境学院官网提供研究学位与学术人员入口。"
+      ],
+      "knownIssues": [
+        "现行申请状态和名额须按官方页面复核。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/en/see/people/faculty/academic-staff",
+        "https://www.cityu.edu.hk/see/programmes/research-degree-programme"
+      ]
+    },
+    {
+      "id": "cityu-law-home-20261203",
+      "url": "https://www.cityu.edu.hk/slw/",
+      "originalUrl": "http://www.cityu.edu.hk/slw/",
+      "retrievedUrl": "https://www.cityu.edu.hk/slw/",
+      "title": "Home | School of Law",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "c520feef47b69ac77a07432a6d1f71e9568d249a75f3c92b92ad2d8a25322e35",
+      "scope": "官方单位首页与实际提供的导航。",
+      "claims": [
+        "法律学院官网提供 MPhil、PhD 与人员入口。"
+      ],
+      "knownIssues": [
+        "现行申请状态和名额须按官方页面复核。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/en/slw/about-the-school/our-people",
+        "https://www.cityu.edu.hk/en/slw/prospective-students/research-programmes/master-of-philosophy-mphil-and-doctor-of-philosophy-phd"
+      ]
+    },
+    {
+      "id": "cityu-sgs-home-20261203",
+      "url": "https://www.cityu.edu.hk/sgs/",
+      "originalUrl": "https://www.cityu.edu.hk/sgs/",
+      "retrievedUrl": "https://www.cityu.edu.hk/sgs/",
+      "title": "周亦卿研究生院 · 官网",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "020e6c5aba1362cf6752abb4ec2793324be949873b7e51403932666c7a8054d8",
+      "scope": "官方单位首页与实际提供的导航。",
+      "claims": [
+        "研究生院官网提供校级研究学位信息和在线申请入口。"
+      ],
+      "knownIssues": [
+        "现行申请状态和名额须按官方页面复核。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/pg/research-degree-programmes",
+        "https://www.cityu.edu.hk/pg/research-degree-programmes/apply-now"
+      ]
+    },
+    {
+      "id": "cityu-innovation-home-20261203",
+      "url": "https://www.cityu.edu.hk/cai/",
+      "originalUrl": "https://www.cityu.edu.hk/svie/academy-of-innovation.htm",
+      "retrievedUrl": "https://www.cityu.edu.hk/cai/",
+      "title": "CityUHK Academy of Innovation | CityUHK Academy of Innovation",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "deed98eb6fdd999873f4cc70f3a7cde57a960d04d63e5a38609a596f56415814",
+      "scope": "官方单位首页与实际提供的导航。",
+      "claims": [
+        "原入口进入创新学院官网。官网提供创新博士选项及学院人员分类。"
+      ],
+      "knownIssues": [
+        "现行申请状态和名额须按官方页面复核。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/en/cai/programmes/phd"
+      ]
+    },
+    {
+      "id": "cityu-scm-phd-20261203",
+      "url": "https://www.scm.cityu.edu.hk/en/programmes/postgraduate/phd",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/programmes/postgraduate/phd",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/programmes/postgraduate/phd",
+      "title": "Doctor of Philosophy in Creative Media | School of Creative Media",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "daa95123c123a8f9f89ce1b78a2bc1468b921b5f0b1f480c84125a8add757e47",
+      "scope": "官方研究学位页及所列申请范围。",
+      "claims": [
+        "申请须先取得意向导师同意，在研究计划信息表中填入其姓名。按申请方向准备履历、研究方向说明、写作样本或作品集。"
+      ],
+      "knownIssues": [
+        "页面未注明当前申请年份。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/pg/research-degree-programmes/entrance-requirements"
+      ]
+    },
+    {
+      "id": "cityu-law-degree-20261203",
+      "url": "https://www.cityu.edu.hk/en/slw/prospective-students/research-programmes/master-of-philosophy-mphil-and-doctor-of-philosophy-phd",
+      "originalUrl": "https://www.cityu.edu.hk/en/slw/prospective-students/research-programmes/master-of-philosophy-mphil-and-doctor-of-philosophy-phd",
+      "retrievedUrl": "https://www.cityu.edu.hk/en/slw/prospective-students/research-programmes/master-of-philosophy-mphil-and-doctor-of-philosophy-phd",
+      "title": "Master of Philosophy (MPhil) and Doctor of Philosophy (PhD) | School of Law",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "58290a711cf72a3fd5b85186ae0e8ecf0a9e3bef13f25f2ab2b0f8097a7c4e71",
+      "scope": "官方研究学位页及所列申请范围。",
+      "claims": [
+        "MPhil 与 PhD 都须提交研究计划。学院强烈建议申请前联系导师，并列出 2027 入学时间和适用于非英语授课背景者的英语要求。"
+      ],
+      "knownIssues": [
+        "现行申请状态和名额须按官方页面复核。"
+      ],
+      "discoveredLinks": []
+    },
+    {
+      "id": "cityu-innovation-phd-20261203",
+      "url": "https://www.cityu.edu.hk/en/cai/programmes/phd",
+      "originalUrl": "https://www.cityu.edu.hk/en/cai/programmes/phd",
+      "retrievedUrl": "https://www.cityu.edu.hk/en/cai/programmes/phd",
+      "title": "PhD by Innovation | CityUHK Academy of Innovation",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "d046447386c3fcea06ccedd9a22167a4ceab263ac1a9c938fb50358acb4754f1",
+      "scope": "官方研究学位页及所列申请范围。",
+      "claims": [
+        "申请常规博士课程时可选择创新博士，由创新学院统筹、导师所属院系协作提供学术支持。校内在读博士可通过 CAI01 申请。"
+      ],
+      "knownIssues": [
+        "创新博士选项与具体院系申请路径一并核对。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/pg/research-degree-programmes/apply-now"
+      ]
+    },
+    {
       "id": "cityu-bme-profile-yong-zhang-20261202",
       "url": "https://www.cityu.edu.hk/bme/yozhang/",
       "listedUrl": "https://www.cityu.edu.hk/bme/yozhang/",
@@ -381509,84 +381900,212 @@
           "id": "cityu-8",
           "name": "School of Creative Media",
           "kind": "school",
-          "url": "http://www.scm.cityu.edu.hk/",
-          "entryBodyStatus": "not_read",
-          "readMethod": null,
+          "url": "https://www.scm.cityu.edu.hk/",
+          "entryBodyStatus": "body_read",
+          "readMethod": "web_reader",
           "sourceIds": [
             "academic-map-cityu-unit-names",
-            "academic-map-cityu-research-areas"
+            "academic-map-cityu-research-areas",
+            "cityu-scm-home-20261203"
           ],
           "teacherProfilesTotal": null,
           "teacherReviewStatus": "pending",
           "children": [],
-          "staffEntries": [],
-          "accessNote": "学院名称和下属学系已在官方研究学位页面核到；独立学院/学系入口、完整教师名单和分页继续核查。"
+          "staffEntries": [
+            {
+              "label": "学院人员入口",
+              "url": "https://www.scm.cityu.edu.hk/en/people/faculty",
+              "entryBodyStatus": "not_read",
+              "sourceIds": [
+                "cityu-scm-home-20261203"
+              ],
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
+            }
+          ],
+          "organizationReview": {
+            "status": "not_listed_in_reviewed_pages",
+            "checkedAt": "2026-12-03",
+            "sourceIds": [
+              "cityu-scm-home-20261203",
+              "cityu-scm-phd-20261203"
+            ],
+            "summary": "创意媒体学院官网提供博士项目与学术人员入口。",
+            "organizationComplete": false,
+            "facultyComplete": false
+          },
+          "reviewedNavigation": [
+            {
+              "kind": "research_admission_notice",
+              "label": "创意媒体学院博士",
+              "sourceId": "cityu-scm-phd-20261203",
+              "scope": "查看意向导师的同意要求和各申请方向的材料。"
+            }
+          ]
         },
         {
           "id": "cityu-9",
           "name": "School of Energy and Environment",
           "kind": "school",
-          "url": "http://www.cityu.edu.hk/see/",
-          "entryBodyStatus": "not_read",
-          "readMethod": null,
+          "url": "https://www.cityu.edu.hk/see/",
+          "entryBodyStatus": "body_read",
+          "readMethod": "web_reader",
           "sourceIds": [
             "academic-map-cityu-unit-names",
-            "academic-map-cityu-research-areas"
+            "academic-map-cityu-research-areas",
+            "cityu-see-home-20261203"
           ],
           "teacherProfilesTotal": null,
           "teacherReviewStatus": "pending",
           "children": [],
-          "staffEntries": [],
-          "accessNote": "学院名称和下属学系已在官方研究学位页面核到；独立学院/学系入口、完整教师名单和分页继续核查。"
+          "staffEntries": [
+            {
+              "label": "学院人员入口",
+              "url": "https://www.cityu.edu.hk/en/see/people/faculty/academic-staff",
+              "entryBodyStatus": "not_read",
+              "sourceIds": [
+                "cityu-see-home-20261203"
+              ],
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
+            }
+          ]
         },
         {
           "id": "cityu-10",
           "name": "School of Law",
           "kind": "school",
-          "url": "http://www.cityu.edu.hk/slw/",
-          "entryBodyStatus": "not_read",
-          "readMethod": null,
+          "url": "https://www.cityu.edu.hk/slw/",
+          "entryBodyStatus": "body_read",
+          "readMethod": "web_reader",
           "sourceIds": [
             "academic-map-cityu-unit-names",
-            "academic-map-cityu-research-areas"
+            "academic-map-cityu-research-areas",
+            "cityu-law-home-20261203"
           ],
           "teacherProfilesTotal": null,
           "teacherReviewStatus": "pending",
           "children": [],
-          "staffEntries": [],
-          "accessNote": "学院名称和下属学系已在官方研究学位页面核到；独立学院/学系入口、完整教师名单和分页继续核查。"
+          "staffEntries": [
+            {
+              "label": "学院人员入口",
+              "url": "https://www.cityu.edu.hk/en/slw/about-the-school/our-people",
+              "entryBodyStatus": "not_read",
+              "sourceIds": [
+                "cityu-law-home-20261203"
+              ],
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
+            }
+          ],
+          "organizationReview": {
+            "status": "not_listed_in_reviewed_pages",
+            "checkedAt": "2026-12-03",
+            "sourceIds": [
+              "cityu-law-home-20261203",
+              "cityu-law-degree-20261203"
+            ],
+            "summary": "法律学院官网提供 MPhil、PhD 与人员入口。",
+            "organizationComplete": false,
+            "facultyComplete": false
+          },
+          "reviewedNavigation": [
+            {
+              "kind": "research_admission_notice",
+              "label": "法律学院 MPhil 与 PhD",
+              "sourceId": "cityu-law-degree-20261203",
+              "scope": "查看研究计划、学院英语要求及 2027 入学时间。"
+            }
+          ]
         },
         {
           "id": "cityu-gs",
           "name": "Chow Yei Ching School of Graduate Studies",
           "kind": "graduate_school",
           "url": "https://www.cityu.edu.hk/sgs/",
-          "entryBodyStatus": "not_read",
-          "readMethod": null,
+          "entryBodyStatus": "body_read",
+          "readMethod": "web_reader",
           "sourceIds": [
-            "academic-map-cityu-unit-names"
+            "academic-map-cityu-unit-names",
+            "cityu-sgs-home-20261203"
           ],
           "teacherProfilesTotal": null,
           "teacherReviewStatus": "not_applicable",
           "children": [],
-          "staffEntries": []
+          "staffEntries": [],
+          "relatedNavigationGroups": [
+            {
+              "kind": "research_degree_navigation",
+              "title": "校级研究学位申请",
+              "note": "研究生院提供校级要求和申请系统。学系另列的材料和联系要求请按项目核对。",
+              "sourceIds": [
+                "cityu-sgs-home-20261203"
+              ],
+              "entries": [
+                {
+                  "name": "校级研究学位入口",
+                  "kind": "research_degree_navigation",
+                  "url": "https://www.cityu.edu.hk/pg/research-degree-programmes",
+                  "sourceIds": [
+                    "cityu-sgs-home-20261203"
+                  ],
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown"
+                },
+                {
+                  "name": "在线申请",
+                  "kind": "research_degree_navigation",
+                  "url": "https://www.cityu.edu.hk/pg/research-degree-programmes/apply-now",
+                  "sourceIds": [
+                    "cityu-sgs-home-20261203"
+                  ],
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "cityu-innovation",
           "name": "CityUHK Academy of Innovation",
           "kind": "additional_academy",
-          "url": "https://www.cityu.edu.hk/svie/academy-of-innovation.htm",
-          "entryBodyStatus": "not_read",
-          "readMethod": null,
+          "url": "https://www.cityu.edu.hk/cai/",
+          "entryBodyStatus": "body_read",
+          "readMethod": "web_reader",
           "sourceIds": [
             "academic-map-cityu-unit-names",
-            "academic-map-cityu-research-areas"
+            "academic-map-cityu-research-areas",
+            "cityu-innovation-home-20261203"
           ],
           "teacherProfilesTotal": null,
           "teacherReviewStatus": "pending",
           "children": [],
           "staffEntries": [],
-          "accessNote": "学院名称和下属学系已在官方研究学位页面核到；独立学院/学系入口、完整教师名单和分页继续核查。"
+          "organizationReview": {
+            "status": "not_listed_in_reviewed_pages",
+            "checkedAt": "2026-12-03",
+            "sourceIds": [
+              "cityu-innovation-home-20261203",
+              "cityu-innovation-phd-20261203"
+            ],
+            "summary": "原入口进入创新学院官网。官网提供创新博士选项及学院人员分类。",
+            "organizationComplete": false,
+            "facultyComplete": false
+          },
+          "reviewedNavigation": [
+            {
+              "kind": "research_admission_notice",
+              "label": "常规博士申请中的创新博士选项",
+              "sourceId": "cityu-innovation-phd-20261203",
+              "scope": "申请常规博士时选择创新博士选项，在读博士可按 CAI01 办理。"
+            }
+          ]
         }
       ],
       "coverageComplete": false,
@@ -395778,5 +396297,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:4ffd0caddbcd73a1da1e0e3136e5c85355cb54e96d5c0de8834c3c5fac5a0c14"
+  "snapshotId": "sha256:e320a51e99de0ec55f653a9f241eee8a6d6604e459dc484ffcf855e09a8727a3"
 }

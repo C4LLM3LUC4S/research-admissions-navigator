@@ -1,0 +1,190 @@
+{
+  "sources": [
+    {
+      "id": "cityu-scm-home-20261203",
+      "url": "https://www.scm.cityu.edu.hk/",
+      "originalUrl": "http://www.scm.cityu.edu.hk/",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/",
+      "title": "Home | School of Creative Media",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "a7fe4c64e6f4be127a30fe454894fd5f1777d4fd882147a906d90decb7a3b87c",
+      "scope": "官方单位首页与实际提供的导航。",
+      "claims": [
+        "创意媒体学院官网提供博士项目与学术人员入口。"
+      ],
+      "knownIssues": [
+        "现行申请状态和名额须按官方页面复核。"
+      ],
+      "discoveredLinks": [
+        "https://www.scm.cityu.edu.hk/en/people/faculty",
+        "https://www.scm.cityu.edu.hk/en/programmes/postgraduate/phd"
+      ]
+    },
+    {
+      "id": "cityu-see-home-20261203",
+      "url": "https://www.cityu.edu.hk/see/",
+      "originalUrl": "http://www.cityu.edu.hk/see/",
+      "retrievedUrl": "https://www.cityu.edu.hk/see/",
+      "title": "Home | School of Energy and Environment",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "34e5ced4664011297e4997e869aa56eeb09adb79cc4aadf43314bcf7f13761fd",
+      "scope": "官方单位首页与实际提供的导航。",
+      "claims": [
+        "能源及环境学院官网提供研究学位与学术人员入口。"
+      ],
+      "knownIssues": [
+        "现行申请状态和名额须按官方页面复核。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/en/see/people/faculty/academic-staff",
+        "https://www.cityu.edu.hk/see/programmes/research-degree-programme"
+      ]
+    },
+    {
+      "id": "cityu-law-home-20261203",
+      "url": "https://www.cityu.edu.hk/slw/",
+      "originalUrl": "http://www.cityu.edu.hk/slw/",
+      "retrievedUrl": "https://www.cityu.edu.hk/slw/",
+      "title": "Home | School of Law",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "c520feef47b69ac77a07432a6d1f71e9568d249a75f3c92b92ad2d8a25322e35",
+      "scope": "官方单位首页与实际提供的导航。",
+      "claims": [
+        "法律学院官网提供 MPhil、PhD 与人员入口。"
+      ],
+      "knownIssues": [
+        "现行申请状态和名额须按官方页面复核。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/en/slw/about-the-school/our-people",
+        "https://www.cityu.edu.hk/en/slw/prospective-students/research-programmes/master-of-philosophy-mphil-and-doctor-of-philosophy-phd"
+      ]
+    },
+    {
+      "id": "cityu-sgs-home-20261203",
+      "url": "https://www.cityu.edu.hk/sgs/",
+      "originalUrl": "https://www.cityu.edu.hk/sgs/",
+      "retrievedUrl": "https://www.cityu.edu.hk/sgs/",
+      "title": "周亦卿研究生院 · 官网",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "020e6c5aba1362cf6752abb4ec2793324be949873b7e51403932666c7a8054d8",
+      "scope": "官方单位首页与实际提供的导航。",
+      "claims": [
+        "研究生院官网提供校级研究学位信息和在线申请入口。"
+      ],
+      "knownIssues": [
+        "现行申请状态和名额须按官方页面复核。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/pg/research-degree-programmes",
+        "https://www.cityu.edu.hk/pg/research-degree-programmes/apply-now"
+      ]
+    },
+    {
+      "id": "cityu-innovation-home-20261203",
+      "url": "https://www.cityu.edu.hk/cai/",
+      "originalUrl": "https://www.cityu.edu.hk/svie/academy-of-innovation.htm",
+      "retrievedUrl": "https://www.cityu.edu.hk/cai/",
+      "title": "CityUHK Academy of Innovation | CityUHK Academy of Innovation",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "deed98eb6fdd999873f4cc70f3a7cde57a960d04d63e5a38609a596f56415814",
+      "scope": "官方单位首页与实际提供的导航。",
+      "claims": [
+        "原入口进入创新学院官网。官网提供创新博士选项及学院人员分类。"
+      ],
+      "knownIssues": [
+        "现行申请状态和名额须按官方页面复核。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/en/cai/programmes/phd"
+      ]
+    },
+    {
+      "id": "cityu-scm-phd-20261203",
+      "url": "https://www.scm.cityu.edu.hk/en/programmes/postgraduate/phd",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/programmes/postgraduate/phd",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/programmes/postgraduate/phd",
+      "title": "Doctor of Philosophy in Creative Media | School of Creative Media",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "daa95123c123a8f9f89ce1b78a2bc1468b921b5f0b1f480c84125a8add757e47",
+      "scope": "官方研究学位页及所列申请范围。",
+      "claims": [
+        "申请须先取得意向导师同意，在研究计划信息表中填入其姓名。按申请方向准备履历、研究方向说明、写作样本或作品集。"
+      ],
+      "knownIssues": [
+        "页面未注明当前申请年份。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/pg/research-degree-programmes/entrance-requirements"
+      ]
+    },
+    {
+      "id": "cityu-law-degree-20261203",
+      "url": "https://www.cityu.edu.hk/en/slw/prospective-students/research-programmes/master-of-philosophy-mphil-and-doctor-of-philosophy-phd",
+      "originalUrl": "https://www.cityu.edu.hk/en/slw/prospective-students/research-programmes/master-of-philosophy-mphil-and-doctor-of-philosophy-phd",
+      "retrievedUrl": "https://www.cityu.edu.hk/en/slw/prospective-students/research-programmes/master-of-philosophy-mphil-and-doctor-of-philosophy-phd",
+      "title": "Master of Philosophy (MPhil) and Doctor of Philosophy (PhD) | School of Law",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "58290a711cf72a3fd5b85186ae0e8ecf0a9e3bef13f25f2ab2b0f8097a7c4e71",
+      "scope": "官方研究学位页及所列申请范围。",
+      "claims": [
+        "MPhil 与 PhD 都须提交研究计划。学院强烈建议申请前联系导师，并列出 2027 入学时间和适用于非英语授课背景者的英语要求。"
+      ],
+      "knownIssues": [
+        "现行申请状态和名额须按官方页面复核。"
+      ],
+      "discoveredLinks": []
+    },
+    {
+      "id": "cityu-innovation-phd-20261203",
+      "url": "https://www.cityu.edu.hk/en/cai/programmes/phd",
+      "originalUrl": "https://www.cityu.edu.hk/en/cai/programmes/phd",
+      "retrievedUrl": "https://www.cityu.edu.hk/en/cai/programmes/phd",
+      "title": "PhD by Innovation | CityUHK Academy of Innovation",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "d046447386c3fcea06ccedd9a22167a4ceab263ac1a9c938fb50358acb4754f1",
+      "scope": "官方研究学位页及所列申请范围。",
+      "claims": [
+        "申请常规博士课程时可选择创新博士，由创新学院统筹、导师所属院系协作提供学术支持。校内在读博士可通过 CAI01 申请。"
+      ],
+      "knownIssues": [
+        "创新博士选项与具体院系申请路径一并核对。"
+      ],
+      "discoveredLinks": [
+        "https://www.cityu.edu.hk/pg/research-degree-programmes/apply-now"
+      ]
+    }
+  ]
+}
