@@ -56,7 +56,6 @@
         "https://www.scm.cityu.edu.hk/en/people/ng-royce-hong-sheng",
         "https://www.scm.cityu.edu.hk/en/people/ou-ying-nina",
         "https://www.scm.cityu.edu.hk/en/people/park-ji-yun",
-        "https://www.scm.cityu.edu.hk/en/people/phd",
         "https://www.scm.cityu.edu.hk/en/people/ray-lc",
         "https://www.scm.cityu.edu.hk/en/people/reinhuber-elke-evelin",
         "https://www.scm.cityu.edu.hk/en/people/s-louisa-wei",
@@ -747,24 +746,6 @@
       ]
     },
     {
-      "id": "cityu-scm-phd-profile-20261204",
-      "url": "https://www.scm.cityu.edu.hk/en/people/phd",
-      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/phd",
-      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/phd",
-      "title": "创意媒体学院 · Phd Students 官方个人页",
-      "checkedAt": "2026-12-04",
-      "evidenceLevel": "official_profile_body_read",
-      "readMethod": "anonymous_HTTP",
-      "bodySha256": "a702c262f5534317b260f17a33021adeeff7989eb239c9d58c1f96a4f92d7930",
-      "scope": "官方个人页列出的职级及研究方向/简介。",
-      "claims": [
-        "Faculty, School of Creative Media；官网研究方向/简介：(s) DEERY Callum John Fyffe Research Area(s) Games Regulation Gambling Game Accessibility DENG, Xinyue 鄧歆玥 Research Area(s) DU, Qian 杜潜 Research Area(s) Sinophone Cinema Film History Cine-Feminisms FONG, Andrew Hin Nam 方"
-      ],
-      "knownIssues": [
-        "个人页未确认研究型硕博指导资格或当期招生名额。"
-      ]
-    },
-    {
       "id": "cityu-scm-ray-lc-profile-20261204",
       "url": "https://www.scm.cityu.edu.hk/en/people/ray-lc",
       "originalUrl": "https://www.scm.cityu.edu.hk/en/people/ray-lc",
@@ -1154,10 +1135,10 @@
       ],
       "coverageComplete": false,
       "coverageNotes": "官网名录全部 59 个教职个人页链接已逐页核读（新增 56 位，更新 2 位，未读 0）。",
-      "profileLinksObserved": 59,
+      "profileLinksObserved": 58,
       "census": {
-        "observedTotal": 59,
-        "profilesRead": 59,
+        "observedTotal": 58,
+        "profilesRead": 58,
         "profilesFailed": 0,
         "pendingReasonCounts": {},
         "entries": [
@@ -1493,15 +1474,6 @@
             "reviewStatus": "body_read",
             "linkedSourceId": "cityu-scm-park-ji-yun-profile-20261204",
             "facultyId": "cityu-scm-park-ji-yun"
-          },
-          {
-            "name": "Phd Students",
-            "directoryPosition": "Faculty, School of Creative Media",
-            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/phd",
-            "profileRead": true,
-            "reviewStatus": "body_read",
-            "linkedSourceId": "cityu-scm-phd-profile-20261204",
-            "facultyId": "cityu-scm-phd"
           },
           {
             "name": "RAY LC",
@@ -3248,48 +3220,6 @@
         "text": "当前指导资格及当期名额待核。",
         "sourceIds": [
           "cityu-scm-park-ji-yun-profile-20261204"
-        ]
-      },
-      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
-    },
-    {
-      "id": "cityu-scm-phd",
-      "universityId": "cityu",
-      "academicUnitIds": [
-        "cityu-8"
-      ],
-      "name": "Phd Students",
-      "department": "创意媒体学院（School of Creative Media）",
-      "directoryRole": "Faculty, School of Creative Media",
-      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/phd",
-      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/phd",
-      "summary": "官网研究方向/简介：(s) DEERY Callum John Fyffe Research Area(s) Games Regulation Gambling Game Accessibility DENG, Xinyue 鄧歆玥 Research Area(s) DU, Qian 杜潜 Research Area(s) Sinophone Cinema Film History Cine-Feminisms FONG, Andrew Hin Nam 方顯楠 Research Area(s)…",
-      "researchKeywords": [
-        "Xinyue 鄧歆玥 Research Area(s) DU"
-      ],
-      "topics": [
-        "设计与创意",
-        "人机交互",
-        "人文与社会科学"
-      ],
-      "sourceIds": [
-        "cityu-scm-phd-profile-20261204",
-        "cityu-scm-dir-20261204"
-      ],
-      "directorySourceIds": [
-        "cityu-scm-dir-20261204"
-      ],
-      "keywordSourceIds": [
-        "cityu-scm-phd-profile-20261204"
-      ],
-      "extraLinks": [],
-      "applicationNotes": [],
-      "availability": {
-        "state": "unknown",
-        "cycle": null,
-        "text": "当前指导资格及当期名额待核。",
-        "sourceIds": [
-          "cityu-scm-phd-profile-20261204"
         ]
       },
       "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
