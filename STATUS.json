@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a72",
-  "stage": "alpha72_hkustgz_education_roster",
+  "version": "0.1.0a73",
+  "stage": "alpha73_medical_unit_evidence",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -10,14 +10,14 @@
     "programme_or_route_cards": 192,
     "degree_routes": 326,
     "faculty": 2787,
-    "official_sources": 4619,
+    "official_sources": 4621,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
     "official_directory_entries": 162,
     "teacher_linked_sources": 963,
-    "total_sources": 5558,
+    "total_sources": 5560,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,9 +502,9 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "港科广认知科学、通识教育和数理教育基柱链接到学院共用师资名录，页面注明核读范围。"
+    "在港科大及港中深医学院五个条目的资料更新中链接官方名称与公开任职依据，并保留独立网址待核的状态。"
   ],
-  "catalogue_snapshot": "sha256:a1cf644596afdc22bef69a0c8854090c79e1512e8894eac728ee98ccd0418a6e",
+  "catalogue_snapshot": "sha256:4e65c42e6d61ef4cc1ef895547c995d327e2a8ea3c85141887f32150485a6a2c",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
