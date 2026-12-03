@@ -319094,6 +319094,53 @@
         "人员分组不确认指导资格、完整个人档案或招生名额。"
       ],
       "providedBySourceId": "hkustgz-ces-about-20261203"
+    },
+    {
+      "id": "hkust-medicine-divisions-current-20261203",
+      "title": "港科大医学院建设报道",
+      "url": "https://hkust.edu.hk/boundless/article/new-medical-school-achieves-remarkable-milestones",
+      "claims": [
+        "校方报道确认两个医学学部及署任主管。"
+      ],
+      "listedNames": [
+        "Division of Clinical Medicine",
+        "Division of Biomedical Science"
+      ],
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "99aa780b32776b75804b7328cc5717b1c77a4777fc09bcedfe32156596a0585d",
+      "scope": "校方页面中列出的单位名称和任职范围。",
+      "discoveredLinks": [],
+      "knownIssues": [
+        "本页只用于核对名称及公开任职。"
+      ]
+    },
+    {
+      "id": "cuhksz-med-roster-division-evidence-20261203",
+      "title": "港中深医学院 · 教职名录任职说明",
+      "url": "https://med.cuhk.edu.cn/teacher-search?category=All&class_type=All&keywords=",
+      "claims": [
+        "学院名录的任职说明确认两学科部与一项具名学系。"
+      ],
+      "listedNames": [
+        "临床医学学科部",
+        "生物医学健康科学学科部",
+        "麻醉学、危重护理和疼痛医学系"
+      ],
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "ee12f9d20fea165c1f8f3f847ed6be709393b0249bb276b8a15eb77fea0defcf",
+      "scope": "校方页面中列出的单位名称和任职范围。",
+      "discoveredLinks": [],
+      "knownIssues": [
+        "本页只用于核对名称及公开任职。"
+      ]
     }
   ],
   "funding": [
@@ -375147,7 +375194,12 @@
               ],
               "parentEvidenceStatus": "body_read",
               "supervisionEligibility": "unknown",
-              "availability": "unknown"
+              "availability": "unknown",
+              "organizationEvidence": {
+                "sourceId": "hkust-medicine-divisions-current-20261203",
+                "label": "查看校方医学院建设报道",
+                "note": "校方报道列出了学部和署任主管。学部独立网址与完整师资仍待核。"
+              }
             },
             {
               "name": "Division of Biomedical Science",
@@ -375170,7 +375222,12 @@
               ],
               "parentEvidenceStatus": "body_read",
               "supervisionEligibility": "unknown",
-              "availability": "unknown"
+              "availability": "unknown",
+              "organizationEvidence": {
+                "sourceId": "hkust-medicine-divisions-current-20261203",
+                "label": "查看校方医学院建设报道",
+                "note": "校方报道列出了学部和署任主管。学部独立网址与完整师资仍待核。"
+              }
             }
           ],
           "staffEntries": [
@@ -398578,7 +398635,12 @@
               "availability": "unknown",
               "entryBodyStatus": "not_read",
               "teacherProfilesTotal": null,
-              "teacherReviewStatus": "pending"
+              "teacherReviewStatus": "pending",
+              "organizationEvidence": {
+                "sourceId": "cuhksz-med-roster-division-evidence-20261203",
+                "label": "查看学院教职名录的任职说明",
+                "note": "学院教职名录列出了这项任职关系。单位独立网址和名下完整师资仍待核。"
+              }
             },
             {
               "name": "生物医学健康科学学科部",
@@ -398592,7 +398654,12 @@
               "availability": "unknown",
               "entryBodyStatus": "not_read",
               "teacherProfilesTotal": null,
-              "teacherReviewStatus": "pending"
+              "teacherReviewStatus": "pending",
+              "organizationEvidence": {
+                "sourceId": "cuhksz-med-roster-division-evidence-20261203",
+                "label": "查看学院教职名录的任职说明",
+                "note": "学院教职名录列出了这项任职关系。单位独立网址和名下完整师资仍待核。"
+              }
             },
             {
               "name": "麻醉学、危重护理和疼痛医学系",
@@ -398606,7 +398673,12 @@
               "availability": "unknown",
               "entryBodyStatus": "not_read",
               "teacherProfilesTotal": null,
-              "teacherReviewStatus": "pending"
+              "teacherReviewStatus": "pending",
+              "organizationEvidence": {
+                "sourceId": "cuhksz-med-roster-division-evidence-20261203",
+                "label": "查看学院教职名录的任职说明",
+                "note": "学院教职名录列出了这项任职关系。单位独立网址和名下完整师资仍待核。"
+              }
             }
           ],
           "staffEntries": [],
@@ -408465,5 +408537,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:a1cf644596afdc22bef69a0c8854090c79e1512e8894eac728ee98ccd0418a6e"
+  "snapshotId": "sha256:4e65c42e6d61ef4cc1ef895547c995d327e2a8ea3c85141887f32150485a6a2c"
 }

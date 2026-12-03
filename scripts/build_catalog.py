@@ -4717,6 +4717,15 @@ def build_catalog():
     )
     add_unit_followups(catalog, ces)
 
+    medical_evidence = load("medical-unit-organization-evidence-20261203.json")
+    for record in medical_evidence:
+        school = next(unit for overview in catalog["academicCoverage"] for unit in overview["units"]
+                      if unit["id"] == record["unitId"])
+        catalog["sources"].append(record["source"])
+        for proof in record["children"]:
+            child = next(item for item in school["children"] if item["name"] == proof["name"])
+            child["organizationEvidence"] = {key: proof[key] for key in ("sourceId", "label", "note")}
+
     return catalog
 
 
@@ -5227,6 +5236,12 @@ def validate(catalog):
                             assert any(entry["observedName"] in sources[sid].get("listedNames", []) for sid in entry["sourceIds"]), "An unlinked name still needs actual parent evidence"
                 for child in unit["children"]:
                     refs(child["inventorySourceIds"])
+                    if proof := child.get("organizationEvidence"):
+                        refs([proof["sourceId"]])
+                        source = sources[proof["sourceId"]]
+                        validate_read_receipt(source)
+                        assert child["name"] in source.get("listedNames", [])
+                        assert child["url"] is None and proof["label"] and proof["note"]
                     assert child["supervisionEligibility"] == child["availability"] == "unknown"
                     if "inventoryListing" in child:
                         listing = child["inventoryListing"]
