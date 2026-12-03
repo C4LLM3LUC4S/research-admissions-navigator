@@ -5,7 +5,10 @@ const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p),'utf8'));
 const latest=read('data/catalog.json'),C=read('data/snapshots/dd78279bdcbfe0e6dd084d2e933bc90ba70fb76da7afd7ccf5c9d5660121549a.json'),old=read('data/snapshots/ff5bacb8ebe0797ff06ed33e5b219381639cdd314acd20a934091fd2468815da.json'),P=read('data/research/law-business-organization-20261105.json');
 const unit=(c,id)=>c.academicCoverage.flatMap(r=>r.units).find(u=>u.id===id);
 test('two scoped organization updates preserve every original input, source date and unrelated unit',()=>{
- assert.deepEqual(unit(latest,'hku-7'),unit(C,'hku-7'));
+ const latestLaw=unit(latest,'hku-7'),originalLaw=unit(C,'hku-7');
+ for(const k of Object.keys(originalLaw).filter(k=>k!=='staffEntries'))assert.deepEqual(latestLaw[k],originalLaw[k]);
+ assert.deepEqual(latestLaw.staffEntries.slice(0,originalLaw.staffEntries.length),originalLaw.staffEntries);
+ for(const entry of latestLaw.staffEntries.slice(originalLaw.staffEntries.length)){assert.equal(entry.enumerationComplete,false);assert.equal(entry.teacherProfilesTotal,null);}
  const originalBusiness=unit(C,'cityu-2'),currentBusiness=unit(latest,'cityu-2');
  assert.deepEqual(currentBusiness.children,originalBusiness.children);
  assert.deepEqual(currentBusiness.staffEntries,originalBusiness.staffEntries);

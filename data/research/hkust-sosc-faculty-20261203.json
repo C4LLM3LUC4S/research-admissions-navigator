@@ -1,0 +1,4009 @@
+{
+  "collegeUnitId": "hkust-4",
+  "sources": [
+    {
+      "id": "hkust-sosc-dir-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/faculty",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/faculty",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/faculty",
+      "title": "人文社会科学学院 · 社会科学部（Division of Social Science）· 官方教职名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a7cee535c03fc4e872d7963ef7d0fcfc8400490c57ca27b8090d2de3098a5c47",
+      "scope": "官网教职名录列出的 56 个教职个人页链接，已逐页读取原始 HTTP 正文。",
+      "claims": [
+        "官网教职名录共列 56 个教职个人页链接。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/访问/荣休/实务岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://sosc.hkust.edu.hk/people/agnes-shuk-mei-ku",
+        "https://sosc.hkust.edu.hk/people/alvin-y-so",
+        "https://sosc.hkust.edu.hk/people/ang-yu",
+        "https://sosc.hkust.edu.hk/people/barry-sautman",
+        "https://sosc.hkust.edu.hk/people/cameron-campbell",
+        "https://sosc.hkust.edu.hk/people/carsten-holz",
+        "https://sosc.hkust.edu.hk/people/chaoyang-zhang",
+        "https://sosc.hkust.edu.hk/people/chen-cheng",
+        "https://sosc.hkust.edu.hk/people/david-hendry",
+        "https://sosc.hkust.edu.hk/people/david-zweig",
+        "https://sosc.hkust.edu.hk/people/dong-zhang",
+        "https://sosc.hkust.edu.hk/people/dongcheng-he",
+        "https://sosc.hkust.edu.hk/people/duy-trinh",
+        "https://sosc.hkust.edu.hk/people/erik-baark",
+        "https://sosc.hkust.edu.hk/people/eva-chen",
+        "https://sosc.hkust.edu.hk/people/gerald-r-patchell",
+        "https://sosc.hkust.edu.hk/people/harry-kam-hung-tsui",
+        "https://sosc.hkust.edu.hk/people/hsi-sheng-chi",
+        "https://sosc.hkust.edu.hk/people/james-k-l-wong",
+        "https://sosc.hkust.edu.hk/people/james-k-s-kung",
+        "https://sosc.hkust.edu.hk/people/james-z-lee",
+        "https://sosc.hkust.edu.hk/people/janet-hui-wen-hsiao",
+        "https://sosc.hkust.edu.hk/people/jiaxin-shi",
+        "https://sosc.hkust.edu.hk/people/jin-wang",
+        "https://sosc.hkust.edu.hk/people/jing-xu",
+        "https://sosc.hkust.edu.hk/people/jingyi-wang",
+        "https://sosc.hkust.edu.hk/people/jinlin-wei",
+        "https://sosc.hkust.edu.hk/people/julian-groves",
+        "https://sosc.hkust.edu.hk/people/kellee-s-tsai",
+        "https://sosc.hkust.edu.hk/people/kim-pong-tam",
+        "https://sosc.hkust.edu.hk/people/maleah-fekete",
+        "https://sosc.hkust.edu.hk/people/michelle-yik",
+        "https://sosc.hkust.edu.hk/people/nicolson-yat-fan-siu",
+        "https://sosc.hkust.edu.hk/people/ping-li",
+        "https://sosc.hkust.edu.hk/people/sangyoon-park",
+        "https://sosc.hkust.edu.hk/people/sha-jiang",
+        "https://sosc.hkust.edu.hk/people/shaocong-ma",
+        "https://sosc.hkust.edu.hk/people/stuart-gietel-basten",
+        "https://sosc.hkust.edu.hk/people/sujata-balasubramanian",
+        "https://sosc.hkust.edu.hk/people/suji-kang",
+        "https://sosc.hkust.edu.hk/people/sunhee-park",
+        "https://sosc.hkust.edu.hk/people/titi-zhou",
+        "https://sosc.hkust.edu.hk/people/tse-mei-annie-shu",
+        "https://sosc.hkust.edu.hk/people/wen-wang",
+        "https://sosc.hkust.edu.hk/people/wenjuan-zheng",
+        "https://sosc.hkust.edu.hk/people/wenkai-he",
+        "https://sosc.hkust.edu.hk/people/xueliang-ding",
+        "https://sosc.hkust.edu.hk/people/yi-min-lin",
+        "https://sosc.hkust.edu.hk/people/yifan-shen",
+        "https://sosc.hkust.edu.hk/people/yongshun-cai",
+        "https://sosc.hkust.edu.hk/people/yu-hsiang-lei",
+        "https://sosc.hkust.edu.hk/people/yue-hou",
+        "https://sosc.hkust.edu.hk/people/yueyuan-zheng",
+        "https://sosc.hkust.edu.hk/people/zhongdong-ma",
+        "https://sosc.hkust.edu.hk/people/zhuoni-zhang",
+        "https://sosc.hkust.edu.hk/people/zijun-june-shi"
+      ]
+    },
+    {
+      "id": "hkust-sosc-agnes-shuk-mei-ku-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/agnes-shuk-mei-ku",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/agnes-shuk-mei-ku",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/agnes-shuk-mei-ku",
+      "title": "人文社会科学学院 · 社会科学部 · Agnes Shuk-mei KU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "efcad8da75502c85cfb54f4ff709736deac98674e7b623b647af647747d64bd5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：• Cultural Sociology • Civil Society • Hong Kong Culture and Politics • Urban Space"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-alvin-y-so-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/alvin-y-so",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/alvin-y-so",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/alvin-y-so",
+      "title": "人文社会科学学院 · 社会科学部 · Alvin Y. SO 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1abc7b6532de50877d0e416e82ca13a3ce16eb9c660d84d940172e3a6e7a0d33",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：• Development Studies • Social Classes and Social Conflict • Historical and Comparative Sociology • East Asian societies China (Mainland, Taiwan, Hong Kong), Korea, and Japan Footer Address Division of Social Science The"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-ang-yu-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/ang-yu",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/ang-yu",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/ang-yu",
+      "title": "人文社会科学学院 · 社会科学部 · Ang YU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8fdae73df6b29c937e10dbc57dbab5ad8a7206dd79184c654e0a0ecc5772fe8f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：• Quantitative Methodology • Causal Inference • Machine Learning • Social Stratification"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-barry-sautman-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/barry-sautman",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/barry-sautman",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/barry-sautman",
+      "title": "人文社会科学学院 · 社会科学部 · Barry SAUTMAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6177db05692d5672245bc833ec08195db203d9b8411ee882befa708460f19e96",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：• Communist and post Communist Systems • Chinese Politics (especially Ethnic Politics) • China-Africa Relations • China-US Relations • International Law (especially Human Rights)"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-cameron-campbell-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/cameron-campbell",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/cameron-campbell",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/cameron-campbell",
+      "title": "人文社会科学学院 · 社会科学部 · Cameron CAMPBELL 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ea54272d90bb11eb747b909fb4bac31462452e1e1a32b569be5a036b96f37945",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Chair Professor；官网研究方向/简介：• Demography • Inequality • Chinese history • Social history"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-carsten-holz-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/carsten-holz",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/carsten-holz",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/carsten-holz",
+      "title": "人文社会科学学院 · 社会科学部 · Carsten A. HOLZ 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "15e9a694918481e7d389ebbc93c0340509f3b2e22bcdf24e54fbeb43697da61f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：• China's Economy • Development Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-chaoyang-zhang-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/chaoyang-zhang",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/chaoyang-zhang",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/chaoyang-zhang",
+      "title": "人文社会科学学院 · 社会科学部 · Chaoyang ZHANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "90bb3007e292194a50a0e7fa7daebca979616e69b1d920c24817fe7ecbb955c4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：Profile Dr. Zhang Chaoyang has been appointed as an Adjunct Professor in the Department of Physics and the Division of Social Science. Dr. Zhang is the founder, chairman, and CEO of Sohu Inc., and a pioneer of China's in"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-chen-cheng-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/chen-cheng",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/chen-cheng",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/chen-cheng",
+      "title": "人文社会科学学院 · 社会科学部 · Chen CHENG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "830dd5af4a83b4678e3009400c5ca335aed8bc91b1556826aaac9724e1a19f3d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：• Cognitive Development • Object cognition • Attention and Working Memory • Numerical cognition • Infancy and early childhood"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-david-hendry-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/david-hendry",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/david-hendry",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/david-hendry",
+      "title": "人文社会科学学院 · 社会科学部 · David HENDRY 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "21b909b519a261ab1c9391981947370fb4d2c3ad10390b84035b44fcaecfe19d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：• Political Behavior • Political Psychology • Political Communication • Experimental methods • U.S. politics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-david-zweig-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/david-zweig",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/david-zweig",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/david-zweig",
+      "title": "人文社会科学学院 · 社会科学部 · David ZWEIG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0f3cbdb54834b07ed3da94cdf62d740da44891170ddd2e4fea2abd2a589f4a54",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：• Chinese Politics and Foreign Policy • China’s Resource Diplomacy • China’s talent programs and reverse migration • Sino-American Relations • East Asian International Relations • Hong Kong-Mainland relations Footer Addr"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-dong-zhang-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/dong-zhang",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/dong-zhang",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/dong-zhang",
+      "title": "人文社会科学学院 · 社会科学部 · Dong ZHANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4c999fdbb2fb666f5a0e01bdbe4e7a33372186bc861d5e6b388022533fdb430c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：• Comparative political economy • International political economy • Authoritarian politics • Corruption and Governance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-dongcheng-he-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/dongcheng-he",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/dongcheng-he",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/dongcheng-he",
+      "title": "人文社会科学学院 · 社会科学部 · Dongcheng HE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "32bd5f9ed34565ccc8eea9d4be8c0487cd5c0509ede434c8be2a6ea5a60b148f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：• Perceptual Organization • Biomotion Perception • Human Mirror Neuron System • Deep Learning Footer Address Division of Social Science The Hong Kong University of Science and Technology Clear Water Bay Kowloon, Hong Kon"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-duy-trinh-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/duy-trinh",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/duy-trinh",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/duy-trinh",
+      "title": "人文社会科学学院 · 社会科学部 · Duy TRINH 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3309b5b4adf25ca73e036d5bd6b66a0b6d8a2982816329d499fbd83de66f2c18",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：• Political institutions • Political development • Corruption • Authoritarian Politics • China • Vietnam"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-erik-baark-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/erik-baark",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/erik-baark",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/erik-baark",
+      "title": "人文社会科学学院 · 社会科学部 · Erik BAARK 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "da7d2c8e0c6fb5e424b28629b4e9d31354a2411df4719fd0661b130160600cfe",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：• National Innovation Systems in Asia and Europe • China's Science & Technology Policy • Hong Kong Innovation System and Policy • Innovation in Service Industries Footer Address Division of Social Science The Hong Kong U"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-eva-chen-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/eva-chen",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/eva-chen",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/eva-chen",
+      "title": "人文社会科学学院 · 社会科学部 · Eva CHEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "896f3b50af304e2fb8a1a0d6e6e7c52edfc9bb5e83e44d14789e271f78e2fea5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Associate Professor；官网研究方向/简介：• Children’s learning processes • Cross-cultural issues in psychology • Early childhood development and education • Implicit social cognition • Social cognitive development"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-gerald-r-patchell-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/gerald-r-patchell",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/gerald-r-patchell",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/gerald-r-patchell",
+      "title": "人文社会科学学院 · 社会科学部 · Gerald R. PATCHELL 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5ed210d864192dc1681eb4b26796073b48b183b804a8a40fa59193eae285368d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：• Territorial and Inter-firm Cooperation • Sustainable Development • Environmental Economic Geography • The Organization of Variety • Business and Environment • Japan Footer Address Division of Social Science The Hong Ko"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-harry-kam-hung-tsui-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/harry-kam-hung-tsui",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/harry-kam-hung-tsui",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/harry-kam-hung-tsui",
+      "title": "人文社会科学学院 · 社会科学部 · Harry Kam Hung TSUI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4d3a03c4966e7a10893b042659513206f7386760780afae523f6ad9ff35bb4cf",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：• Social Cognition & Theory of Mind • Psychopathology & Mental Health • Computational Modelling • AI & Digital Mental Health • Social Media & Digital Behaviour Footer Address Division of Social Science The Hong Kong Univ"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-hsi-sheng-chi-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/hsi-sheng-chi",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/hsi-sheng-chi",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/hsi-sheng-chi",
+      "title": "人文社会科学学院 · 社会科学部 · Hsi-Sheng CH’I 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "80c4c4f91a9c52d29c06d46136e393db3d714cda11ae0a088735c8dba0af5a5a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Research Interests • China Domestic Politics • Foreign Policies, ideology • Intellectual History Footer Address Division of Social Science The Hong Kong University of Science and Technology Clear Water Bay Kowloon, Hong "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-james-k-l-wong-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/james-k-l-wong",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/james-k-l-wong",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/james-k-l-wong",
+      "title": "人文社会科学学院 · 社会科学部 · James K L WONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8df1fed4c289129ed83933378ccb1efdab904da517fe32f5398013308fafc370",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor of Social Science Education Associate；官网研究方向/简介：• Ethics and public policy • Politics of science, environment and sustainability • Democratic governance and citizen participation"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-james-k-s-kung-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/james-k-s-kung",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/james-k-s-kung",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/james-k-s-kung",
+      "title": "人文社会科学学院 · 社会科学部 · James K S KUNG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a591c4609e0d8cf3d69fa6d26d96b873bf913a4d88751bb9666133de24335bc7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：James Kung is Professor Emeritus in the Division of Social Science at the Hong Kong University of Science and Technology. For details of his current research interests, please visit his Personal Home Page . Research Inte"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-james-z-lee-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/james-z-lee",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/james-z-lee",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/james-z-lee",
+      "title": "人文社会科学学院 · 社会科学部 · James Z LEE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9a9d48cfd62d2ad3e2a9546670113af52678491a073800058907b289f2fe27b6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Lee-Campbell Research Group Research Interests • Late imperial and contemporary Chinese history • Comparative demography and sociology of populations in the past • Genealogical approaches to social science • Higher educa"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-janet-hui-wen-hsiao-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/janet-hui-wen-hsiao",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/janet-hui-wen-hsiao",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/janet-hui-wen-hsiao",
+      "title": "人文社会科学学院 · 社会科学部 · Janet Hui-wen HSIAO 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ec22a2e86012421e634817202c00ed37cb4324ba1674fc5c86f80e712df287dd",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：• Cognitive Science • Computational Modeling • Learning & Visual Cognition • Explainable AI"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-jiaxin-shi-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/jiaxin-shi",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/jiaxin-shi",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/jiaxin-shi",
+      "title": "人文社会科学学院 · 社会科学部 · Jiaxin SHI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b5e798cf85d8d678b5cb53336be79e6155de299d0cc291144515b65664cddfb3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：• Demography • Health and Aging • Migration • Family Dynamics • Social Stratification • Quantitative Methods"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-jin-wang-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/jin-wang",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/jin-wang",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/jin-wang",
+      "title": "人文社会科学学院 · 社会科学部 · Jin WANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b624e041e2f15c31a03d0f82acb17ae5e60731c553567d52dffaec6889c79999",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：• Development Economics • Public Economics • Chinese Economy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-jing-xu-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/jing-xu",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/jing-xu",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/jing-xu",
+      "title": "人文社会科学学院 · 社会科学部 · Jing XU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e75c43791f0077c230d3791caaac79f2772bda907e35e4f96dbc6cd4ec9864dc",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：• Visual search • Visual attention and perception • Autism spectrum disorder • Computational modeling Footer Address Division of Social Science The Hong Kong University of Science and Technology Clear Water Bay Kowloon, "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-jingyi-wang-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/jingyi-wang",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/jingyi-wang",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/jingyi-wang",
+      "title": "人文社会科学学院 · 社会科学部 · Jingyi WANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d23bc6947cdaccf542d28e8822ad148ed512da25777ccf977bb2e655b8afd30a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：• Parenting and Coparenting • Child Social-Emotional Development • Infancy and Early Childhood • Transition to Parenthood • Father Involvement • Family Relationships and Family Dynamics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-jinlin-wei-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/jinlin-wei",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/jinlin-wei",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/jinlin-wei",
+      "title": "人文社会科学学院 · 社会科学部 · Jinlin WEI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e7a7cbdccf5d4f92d497f5477468f72b2e6ae09813faca053ad99ddad74bb2be",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：• Economic History and Development Economics • Financial Economics and Urban Economics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-julian-groves-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/julian-groves",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/julian-groves",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/julian-groves",
+      "title": "人文社会科学学院 · 社会科学部 · Julian GROVES 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3d4309b0ac8acbe031d1a609c9d9ce2358421d6217ea159df59fbcaa8398bab2",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor of Social Science Education sojulian；官网研究方向/简介：Originally from the UK, Julian M. Groves graduated with a BA(Hons.) Degree in sociology from Durham University and a Masters and PhD in sociology from the University of North Carolina at Chapel Hill. He has taught at HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-kellee-s-tsai-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/kellee-s-tsai",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/kellee-s-tsai",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/kellee-s-tsai",
+      "title": "人文社会科学学院 · 社会科学部 · Kellee S TSAI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4d78ac4379113fab38a534d1050d0d2b58fe6d8ffec91e8b4da098411cd22b07",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Professor Kellee S. Tsai is Professor Emeritus in the Division of Social Science at the Hong Kong University of Science and Technology. Research Interests • Comparative politics • Chinese politics • Comparative political"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-kim-pong-tam-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/kim-pong-tam",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/kim-pong-tam",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/kim-pong-tam",
+      "title": "人文社会科学学院 · 社会科学部 · Kim-Pong TAM 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "caecffc33b42e8f668bd5536fe7883de0a3eceecf40f3becf1de2cac8491a721",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：• Environmental psychology • Conservation psychology • Human-nature relationship • Environmental concern • Pro-environmental behavior • Cross-cultural environmental psychology • Climate change opinion • Climate policy su"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-maleah-fekete-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/maleah-fekete",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/maleah-fekete",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/maleah-fekete",
+      "title": "人文社会科学学院 · 社会科学部 · Maleah FEKETE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "77fab1b913732fce2c6b48d219c5ee9566d92e313a4b014d231817c4d0561139",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：• Mental Health • Culture • Biosocial Science • Gender • Social Networks Footer Address Division of Social Science The Hong Kong University of Science and Technology Clear Water Bay Kowloon, Hong Kong Footer Phone Teleph"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-michelle-yik-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/michelle-yik",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/michelle-yik",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/michelle-yik",
+      "title": "人文社会科学学院 · 社会科学部 · Michelle YIK 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "56145e0da5cf2e842fe19a8c12b9e79cab1346312cc94312f99c2da9efe7f5c4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：• Architecture of Emotion • Happiness • LLM & Mental Health • Personality & Language"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-nicolson-yat-fan-siu-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/nicolson-yat-fan-siu",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/nicolson-yat-fan-siu",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/nicolson-yat-fan-siu",
+      "title": "人文社会科学学院 · 社会科学部 · Nicolson Yat-Fan SIU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "09fd57e23c9d0abd4647ba9fc5ec873ade7ff46fc42de3a325583abf12aa9cc2",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：• Human cognitive function: Attention, Memory, and Time Perception • Neurodevelopmental Disorder: Autism Spectrum Disorder • Neurodegenerative Disorder: Alzheimer’s disease • Alternative and Complementary Intervention: H"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-ping-li-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/ping-li",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/ping-li",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/ping-li",
+      "title": "人文社会科学学院 · 社会科学部 · Ping LI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "51d39a681dff9d937428940e3c680880d198dd59144c389ee7a7fddd1e1fe6ce",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor of Social Science Chair Professor；官网研究方向/简介：Professor Ping Li was appointed Dean of Humanities and Social Science from February 2026. He is a Chair Professor in the Division of Social Science. Prior to joining the University, Professor Li served as Dean of the Fac"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-sangyoon-park-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/sangyoon-park",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/sangyoon-park",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/sangyoon-park",
+      "title": "人文社会科学学院 · 社会科学部 · Sangyoon PARK 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ccf5a91412306ae1c8ee392b7f627558ca4027ddac2dbd87e0a2340ea4e9a31f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：• Development Economics • Economic History • Labor Economics • Machine Learning"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-sha-jiang-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/sha-jiang",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/sha-jiang",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/sha-jiang",
+      "title": "人文社会科学学院 · 社会科学部 · Sha JIANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5142d967f99fcc673db3c9c4455bbb39f97ab573bc29b631ef7a59e18bf44c1e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：• Aging and Health • Kinship and Support Networks • Social Inequality • Quantitative Methods Footer Address Division of Social Science The Hong Kong University of Science and Technology Clear Water Bay Kowloon, Hong Kong"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-shaocong-ma-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/shaocong-ma",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/shaocong-ma",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/shaocong-ma",
+      "title": "人文社会科学学院 · 社会科学部 · Shaocong MA 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bbc4f88965becf084a2e2fb59106fe6c29f8e5d7dd05dc9586c40f832163737d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：(Mary) Shaocong Ma is a Research Assistant Professor at the Division of Social Science, HKUST. Prior to joining the division, she served as a postdoctoral research associate at the Department of Psychology, University of"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-stuart-gietel-basten-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/stuart-gietel-basten",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/stuart-gietel-basten",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/stuart-gietel-basten",
+      "title": "人文社会科学学院 · 社会科学部 · Stuart GIETEL-BASTEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "84ba88e26cf336988f1a5d11967d85ce7539785d9f6a65ece2fc9e9b41a43a74",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：• Demography • Social policy in Asia"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-sujata-balasubramanian-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/sujata-balasubramanian",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/sujata-balasubramanian",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/sujata-balasubramanian",
+      "title": "人文社会科学学院 · 社会科学部 · Sujata BALASUBRAMANIAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c1532319077c90f37d4f687a435bc77090bab20e5a3a12b8ec072ebebf4124b1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Assistant Professor；官网研究方向/简介：• Public policy and government programmes in developing countries • Poverty reduction, gender and development in South Asia • The political economy of development; governance and corruption"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-suji-kang-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/suji-kang",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/suji-kang",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/suji-kang",
+      "title": "人文社会科学学院 · 社会科学部 · Suji KANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c012cec7330fca48f548fa20ca261309597fbe515aca564cab9421a90e8fc6f3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：• Political Psychology • Political Communication • Computational Methods • Experimental Methods • Survey Methods"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-sunhee-park-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/sunhee-park",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/sunhee-park",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/sunhee-park",
+      "title": "人文社会科学学院 · 社会科学部 · Sunhee PARK 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "de99103ad621e71bc38d6fcfe30cc40da05716a24d5f9d39fff6830f55cde5ac",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Assistant Professor；官网研究方向/简介：• Civil war • Conflict resolution and bargaining • International interventions and international organizations"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-titi-zhou-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/titi-zhou",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/titi-zhou",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/titi-zhou",
+      "title": "人文社会科学学院 · 社会科学部 · Titi ZHOU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f2e5e823d496d628f3cd54ab6511c6e47f65cc04d376cd2e106e5e522a23f112",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：• The Political Economy of Development • Authoritarian Politics • Chinese Politics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-tse-mei-annie-shu-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/tse-mei-annie-shu",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/tse-mei-annie-shu",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/tse-mei-annie-shu",
+      "title": "人文社会科学学院 · 社会科学部 · Tse Mei Annie SHU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "096ffb8e91468bfb5dcacab0955d53ec84839c8c647523548fb7c31d9f7f3d40",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：• Personality (regulatory focus theory and mindset theory) • Mental health issues in the criminal setting • Motivations in educational and health psychology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-wen-wang-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/wen-wang",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/wen-wang",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/wen-wang",
+      "title": "人文社会科学学院 · 社会科学部 · Wen WANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d1c8a8f05543c1f0ae36b7259bea069f6d5d7af8823cd47c2a1dc33e250dbb49",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：• Environmental Economics • Urban Economics • Public Economics • Industry Organization"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-wenjuan-zheng-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/wenjuan-zheng",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/wenjuan-zheng",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/wenjuan-zheng",
+      "title": "人文社会科学学院 · 社会科学部 · Wenjuan ZHENG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ee2304132c56331218515a964e0887ea3d86cf4553f75c5beefd62c35f87816c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：• Organization • Technology • Civil Society"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-wenkai-he-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/wenkai-he",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/wenkai-he",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/wenkai-he",
+      "title": "人文社会科学学院 · 社会科学部 · Wenkai HE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9356fb56cf5998a07d07d9e3b39ef44dbfa431a89e7601b1736d319f06c5f64d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：• The political economy of state formation in Western Europe and East Asia • Comparative historical analysis in social science • Political economy of development • Economic history of early modern and modern China"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-xueliang-ding-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/xueliang-ding",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/xueliang-ding",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/xueliang-ding",
+      "title": "人文社会科学学院 · 社会科学部 · Xueliang DING 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3397c696b2e1bc38020f2c1541f70f187eb8c0114c4b097df2d92a6fc16274a3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Prof. X.L. Ding is interested in extra-ordinary phenomena in socio-political processes in China in particular with a comparative perspective. Currently, he teaches courses on Modern Dictatorship in West and East, and the"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-yi-min-lin-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/yi-min-lin",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/yi-min-lin",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/yi-min-lin",
+      "title": "人文社会科学学院 · 社会科学部 · Yi-min LIN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "aac9224ae8d10fc71e9650d9756bbdb7e240dca08f65d3e404888b9c6e202eb8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：• Political Economy • Organizations and Institutions • China"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-yifan-shen-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/yifan-shen",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/yifan-shen",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/yifan-shen",
+      "title": "人文社会科学学院 · 社会科学部 · Yifan SHEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3de5ac633793ac002db77a33b14151c643e193b9b1f78e60b444ad6d36bfb9d8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：• Income Inequality • Gender Inequality • Demography • Marriage and Family •"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-yongshun-cai-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/yongshun-cai",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/yongshun-cai",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/yongshun-cai",
+      "title": "人文社会科学学院 · 社会科学部 · Yongshun CAI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "68cf00e7a79c757064fcf28dda32b1fbdd33309d3d23f939a61349a771f5f811",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Head and Chair Professor；官网研究方向/简介：• Social Movements and Collective Action • Institution Building and Regime Transition • Chinese Domestic Politics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-yu-hsiang-lei-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/yu-hsiang-lei",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/yu-hsiang-lei",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/yu-hsiang-lei",
+      "title": "人文社会科学学院 · 社会科学部 · Yu-Hsiang LEI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a0d05a206bc769484ddd3d8868d8b3fcb6a576bf0c2067287936e36adb524217",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：• Development Economics • Political Economy • Public Economics • Chinese Economy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-yue-hou-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/yue-hou",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/yue-hou",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/yue-hou",
+      "title": "人文社会科学学院 · 社会科学部 · Yue HOU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "07046e618f4835adb95205afc6bbaf2e120edea8bf0ec9c91e7017b33dd6cb48",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：• Political Economy • Authoritarian Politics • Identity Politics • China"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-yueyuan-zheng-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/yueyuan-zheng",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/yueyuan-zheng",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/yueyuan-zheng",
+      "title": "人文社会科学学院 · 社会科学部 · Yueyuan ZHENG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "12891c2d7857b408a76aa36380a86ac299fc459ff8d869e0b21eec76aff4b384",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Mercury Yueyuan Zheng is a Research Assistant Professor in the Division of Social Science at the Hong Kong University of Science and Technology. She received her PhD in Cognitive Psychology from the University of Hong Ko"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-zhongdong-ma-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/zhongdong-ma",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/zhongdong-ma",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/zhongdong-ma",
+      "title": "人文社会科学学院 · 社会科学部 · Zhongdong MA 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a0ede7091c99756eaa166786c6c8ef70199d1c0990b0010e637c245843da2921",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：• Internal Migration, Regional Development • China, Immigration and Human Capital Transfer in the Asia-Pacific Region • Quantitative Methods, Geographical Information Systems (GIS)"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-zhuoni-zhang-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/zhuoni-zhang",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/zhuoni-zhang",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/zhuoni-zhang",
+      "title": "人文社会科学学院 · 社会科学部 · Zhuoni ZHANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a2ca7a76397b299995487243cd06ca13a06e3c8cc50d6f27f4ea22a85849e005",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：• Population Migration • Social Inequality • Residential Segregation • Ethnic Enclaves • Urban Studies"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-sosc-zijun-june-shi-profile-20261203",
+      "url": "https://sosc.hkust.edu.hk/people/zijun-june-shi",
+      "originalUrl": "https://sosc.hkust.edu.hk/people/zijun-june-shi",
+      "retrievedUrl": "https://sosc.hkust.edu.hk/people/zijun-june-shi",
+      "title": "人文社会科学学院 · 社会科学部 · Zijun (June) SHI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "be0d490cc479900b3afb0bbe1437936203ff5a093841a563159f16a3af014553",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：• AI for Social and Emotional Wellbeing • Market Efficiency • Technology-Driven Marketing Footer Address Division of Social Science The Hong Kong University of Science and Technology Clear Water Bay Kowloon, Hong Kong Fo"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hkust-sosc-directory",
+      "universityId": "hkust",
+      "unit": "人文社会科学学院 · 社会科学部（Division of Social Science）· 官方教职名录",
+      "url": "https://sosc.hkust.edu.hk/people/faculty",
+      "sourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 56 个教职个人页链接已逐页核读（新增 55 位，更新 1 位，未读 0）。",
+      "profileLinksObserved": 56,
+      "census": {
+        "observedTotal": 56,
+        "profilesRead": 56,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Agnes Shuk-mei KU",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/agnes-shuk-mei-ku",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-agnes-shuk-mei-ku-profile-20261203",
+            "facultyId": "hkust-sosc-agnes-shuk-mei-ku"
+          },
+          {
+            "name": "Alvin Y. SO",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/alvin-y-so",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-alvin-y-so-profile-20261203",
+            "facultyId": "hkust-sosc-alvin-y-so"
+          },
+          {
+            "name": "Ang YU",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/ang-yu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-ang-yu-profile-20261203",
+            "facultyId": "hkust-sosc-ang-yu"
+          },
+          {
+            "name": "Barry SAUTMAN",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/barry-sautman",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-barry-sautman-profile-20261203",
+            "facultyId": "hkust-sosc-barry-sautman"
+          },
+          {
+            "name": "Cameron CAMPBELL",
+            "directoryPosition": "Chair Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/cameron-campbell",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-cameron-campbell-profile-20261203",
+            "facultyId": "hkust-sosc-cameron-campbell"
+          },
+          {
+            "name": "Carsten A. HOLZ",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/carsten-holz",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-carsten-holz-profile-20261203",
+            "facultyId": "hkust-sosc-carsten-holz"
+          },
+          {
+            "name": "Chaoyang ZHANG",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/chaoyang-zhang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-chaoyang-zhang-profile-20261203",
+            "facultyId": "hkust-sosc-chaoyang-zhang"
+          },
+          {
+            "name": "Chen CHENG",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/chen-cheng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-chen-cheng-profile-20261203",
+            "facultyId": "hkust-sosc-chen-cheng"
+          },
+          {
+            "name": "David HENDRY",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/david-hendry",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-david-hendry-profile-20261203",
+            "facultyId": "hkust-sosc-david-hendry"
+          },
+          {
+            "name": "David ZWEIG",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/david-zweig",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-david-zweig-profile-20261203",
+            "facultyId": "hkust-sosc-david-zweig"
+          },
+          {
+            "name": "Dong ZHANG",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/dong-zhang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-dong-zhang-profile-20261203",
+            "facultyId": "hkust-sosc-dong-zhang"
+          },
+          {
+            "name": "Dongcheng HE",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/dongcheng-he",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-dongcheng-he-profile-20261203",
+            "facultyId": "hkust-sosc-dongcheng-he"
+          },
+          {
+            "name": "Duy TRINH",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/duy-trinh",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-duy-trinh-profile-20261203",
+            "facultyId": "hkust-sosc-duy-trinh"
+          },
+          {
+            "name": "Erik BAARK",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/erik-baark",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-erik-baark-profile-20261203",
+            "facultyId": "hkust-sosc-erik-baark"
+          },
+          {
+            "name": "Eva CHEN",
+            "directoryPosition": "Adjunct Associate Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/eva-chen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-eva-chen-profile-20261203",
+            "facultyId": "hkust-sosc-eva-chen"
+          },
+          {
+            "name": "Gerald R. PATCHELL",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/gerald-r-patchell",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-gerald-r-patchell-profile-20261203",
+            "facultyId": "hkust-sosc-gerald-r-patchell"
+          },
+          {
+            "name": "Harry Kam Hung TSUI",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/harry-kam-hung-tsui",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-harry-kam-hung-tsui-profile-20261203",
+            "facultyId": "hkust-sosc-harry-kam-hung-tsui"
+          },
+          {
+            "name": "Hsi-Sheng CH’I",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/hsi-sheng-chi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-hsi-sheng-chi-profile-20261203",
+            "facultyId": "hkust-sosc-hsi-sheng-chi"
+          },
+          {
+            "name": "James K L WONG",
+            "directoryPosition": "Associate Professor of Social Science Education Associate",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/james-k-l-wong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-james-k-l-wong-profile-20261203",
+            "facultyId": "review-hkust-720eaa2841c041"
+          },
+          {
+            "name": "James K S KUNG",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/james-k-s-kung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-james-k-s-kung-profile-20261203",
+            "facultyId": "hkust-sosc-james-k-s-kung"
+          },
+          {
+            "name": "James Z LEE",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/james-z-lee",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-james-z-lee-profile-20261203",
+            "facultyId": "hkust-sosc-james-z-lee"
+          },
+          {
+            "name": "Janet Hui-wen HSIAO",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/janet-hui-wen-hsiao",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-janet-hui-wen-hsiao-profile-20261203",
+            "facultyId": "hkust-sosc-janet-hui-wen-hsiao"
+          },
+          {
+            "name": "Jiaxin SHI",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/jiaxin-shi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-jiaxin-shi-profile-20261203",
+            "facultyId": "hkust-sosc-jiaxin-shi"
+          },
+          {
+            "name": "Jin WANG",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/jin-wang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-jin-wang-profile-20261203",
+            "facultyId": "hkust-sosc-jin-wang"
+          },
+          {
+            "name": "Jing XU",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/jing-xu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-jing-xu-profile-20261203",
+            "facultyId": "hkust-sosc-jing-xu"
+          },
+          {
+            "name": "Jingyi WANG",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/jingyi-wang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-jingyi-wang-profile-20261203",
+            "facultyId": "hkust-sosc-jingyi-wang"
+          },
+          {
+            "name": "Jinlin WEI",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/jinlin-wei",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-jinlin-wei-profile-20261203",
+            "facultyId": "hkust-sosc-jinlin-wei"
+          },
+          {
+            "name": "Julian GROVES",
+            "directoryPosition": "Associate Professor of Social Science Education sojulian",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/julian-groves",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-julian-groves-profile-20261203",
+            "facultyId": "hkust-sosc-julian-groves"
+          },
+          {
+            "name": "Kellee S TSAI",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/kellee-s-tsai",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-kellee-s-tsai-profile-20261203",
+            "facultyId": "hkust-sosc-kellee-s-tsai"
+          },
+          {
+            "name": "Kim-Pong TAM",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/kim-pong-tam",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-kim-pong-tam-profile-20261203",
+            "facultyId": "hkust-sosc-kim-pong-tam"
+          },
+          {
+            "name": "Maleah FEKETE",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/maleah-fekete",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-maleah-fekete-profile-20261203",
+            "facultyId": "hkust-sosc-maleah-fekete"
+          },
+          {
+            "name": "Michelle YIK",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/michelle-yik",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-michelle-yik-profile-20261203",
+            "facultyId": "hkust-sosc-michelle-yik"
+          },
+          {
+            "name": "Nicolson Yat-Fan SIU",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/nicolson-yat-fan-siu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-nicolson-yat-fan-siu-profile-20261203",
+            "facultyId": "hkust-sosc-nicolson-yat-fan-siu"
+          },
+          {
+            "name": "Ping LI",
+            "directoryPosition": "Professor of Social Science Chair Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/ping-li",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-ping-li-profile-20261203",
+            "facultyId": "hkust-sosc-ping-li"
+          },
+          {
+            "name": "Sangyoon PARK",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/sangyoon-park",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-sangyoon-park-profile-20261203",
+            "facultyId": "hkust-sosc-sangyoon-park"
+          },
+          {
+            "name": "Sha JIANG",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/sha-jiang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-sha-jiang-profile-20261203",
+            "facultyId": "hkust-sosc-sha-jiang"
+          },
+          {
+            "name": "Shaocong MA",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/shaocong-ma",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-shaocong-ma-profile-20261203",
+            "facultyId": "hkust-sosc-shaocong-ma"
+          },
+          {
+            "name": "Stuart GIETEL-BASTEN",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/stuart-gietel-basten",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-stuart-gietel-basten-profile-20261203",
+            "facultyId": "hkust-sosc-stuart-gietel-basten"
+          },
+          {
+            "name": "Sujata BALASUBRAMANIAN",
+            "directoryPosition": "Adjunct Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/sujata-balasubramanian",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-sujata-balasubramanian-profile-20261203",
+            "facultyId": "hkust-sosc-sujata-balasubramanian"
+          },
+          {
+            "name": "Suji KANG",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/suji-kang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-suji-kang-profile-20261203",
+            "facultyId": "hkust-sosc-suji-kang"
+          },
+          {
+            "name": "Sunhee PARK",
+            "directoryPosition": "Adjunct Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/sunhee-park",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-sunhee-park-profile-20261203",
+            "facultyId": "hkust-sosc-sunhee-park"
+          },
+          {
+            "name": "Titi ZHOU",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/titi-zhou",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-titi-zhou-profile-20261203",
+            "facultyId": "hkust-sosc-titi-zhou"
+          },
+          {
+            "name": "Tse Mei Annie SHU",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/tse-mei-annie-shu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-tse-mei-annie-shu-profile-20261203",
+            "facultyId": "hkust-sosc-tse-mei-annie-shu"
+          },
+          {
+            "name": "Wen WANG",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/wen-wang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-wen-wang-profile-20261203",
+            "facultyId": "hkust-sosc-wen-wang"
+          },
+          {
+            "name": "Wenjuan ZHENG",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/wenjuan-zheng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-wenjuan-zheng-profile-20261203",
+            "facultyId": "hkust-sosc-wenjuan-zheng"
+          },
+          {
+            "name": "Wenkai HE",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/wenkai-he",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-wenkai-he-profile-20261203",
+            "facultyId": "hkust-sosc-wenkai-he"
+          },
+          {
+            "name": "Xueliang DING",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/xueliang-ding",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-xueliang-ding-profile-20261203",
+            "facultyId": "hkust-sosc-xueliang-ding"
+          },
+          {
+            "name": "Yi-min LIN",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/yi-min-lin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-yi-min-lin-profile-20261203",
+            "facultyId": "hkust-sosc-yi-min-lin"
+          },
+          {
+            "name": "Yifan SHEN",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/yifan-shen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-yifan-shen-profile-20261203",
+            "facultyId": "hkust-sosc-yifan-shen"
+          },
+          {
+            "name": "Yongshun CAI",
+            "directoryPosition": "Head and Chair Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/yongshun-cai",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-yongshun-cai-profile-20261203",
+            "facultyId": "hkust-sosc-yongshun-cai"
+          },
+          {
+            "name": "Yu-Hsiang LEI",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/yu-hsiang-lei",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-yu-hsiang-lei-profile-20261203",
+            "facultyId": "hkust-sosc-yu-hsiang-lei"
+          },
+          {
+            "name": "Yue HOU",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/yue-hou",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-yue-hou-profile-20261203",
+            "facultyId": "hkust-sosc-yue-hou"
+          },
+          {
+            "name": "Yueyuan ZHENG",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/yueyuan-zheng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-yueyuan-zheng-profile-20261203",
+            "facultyId": "hkust-sosc-yueyuan-zheng"
+          },
+          {
+            "name": "Zhongdong MA",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/zhongdong-ma",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-zhongdong-ma-profile-20261203",
+            "facultyId": "hkust-sosc-zhongdong-ma"
+          },
+          {
+            "name": "Zhuoni ZHANG",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/zhuoni-zhang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-zhuoni-zhang-profile-20261203",
+            "facultyId": "hkust-sosc-zhuoni-zhang"
+          },
+          {
+            "name": "Zijun (June) SHI",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://sosc.hkust.edu.hk/people/zijun-june-shi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-sosc-zijun-june-shi-profile-20261203",
+            "facultyId": "hkust-sosc-zijun-june-shi"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "人文社会科学学院 · 社会科学部（Division of Social Science）· 官方教职名录",
+      "url": "https://sosc.hkust.edu.hk/people/faculty",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "scopeNote": "全部 56 个名录链接逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hkust-sosc-agnes-shuk-mei-ku",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Agnes Shuk-mei KU",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/agnes-shuk-mei-ku",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/agnes-shuk-mei-ku",
+      "summary": "官网研究方向/简介：• Cultural Sociology • Civil Society • Hong Kong Culture and Politics • Urban Space",
+      "researchKeywords": [
+        "Cultural Sociology",
+        "Civil Society",
+        "Hong Kong Culture",
+        "Politics",
+        "Urban Space"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-agnes-shuk-mei-ku-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-agnes-shuk-mei-ku-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-agnes-shuk-mei-ku-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-alvin-y-so",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Alvin Y. SO",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/alvin-y-so",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/alvin-y-so",
+      "summary": "官网研究方向/简介：• Development Studies • Social Classes and Social Conflict • Historical and Comparative Sociology • East Asian societies China (Mainland, Taiwan, Hong Kong), Korea, and Japan Footer Address Division of Social Science The Hong Kong…",
+      "researchKeywords": [
+        "Development Studies",
+        "Social Classes",
+        "Social Conflict",
+        "Historical",
+        "Comparative Sociology"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-alvin-y-so-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-alvin-y-so-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-alvin-y-so-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-ang-yu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Ang YU",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/ang-yu",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/ang-yu",
+      "summary": "官网研究方向/简介：• Quantitative Methodology • Causal Inference • Machine Learning • Social Stratification",
+      "researchKeywords": [
+        "Quantitative Methodology",
+        "Causal Inference",
+        "Machine Learning",
+        "Social Stratification"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "机器学习",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hkust-sosc-ang-yu-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-ang-yu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-ang-yu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-barry-sautman",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Barry SAUTMAN",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/barry-sautman",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/barry-sautman",
+      "summary": "官网研究方向/简介：• Communist and post Communist Systems • Chinese Politics (especially Ethnic Politics) • China-Africa Relations • China-US Relations • International Law (especially Human Rights)",
+      "researchKeywords": [
+        "Communist",
+        "post Communist Systems",
+        "Chinese Politics (especially Ethnic Politics)",
+        "China-Africa Relations",
+        "China-US Relations"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-barry-sautman-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-barry-sautman-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-barry-sautman-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-cameron-campbell",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Cameron CAMPBELL",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Chair Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/cameron-campbell",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/cameron-campbell",
+      "summary": "官网研究方向/简介：• Demography • Inequality • Chinese history • Social history",
+      "researchKeywords": [
+        "Demography",
+        "Inequality",
+        "Chinese history",
+        "Social history"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hkust-sosc-cameron-campbell-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-cameron-campbell-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-cameron-campbell-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-carsten-holz",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Carsten A. HOLZ",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/carsten-holz",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/carsten-holz",
+      "summary": "官网研究方向/简介：• China's Economy • Development Economics",
+      "researchKeywords": [
+        "China's Economy",
+        "Development Economics"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sosc-carsten-holz-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-carsten-holz-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-carsten-holz-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-chaoyang-zhang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Chaoyang ZHANG",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/chaoyang-zhang",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/chaoyang-zhang",
+      "summary": "官网研究方向/简介：Profile Dr. Zhang Chaoyang has been appointed as an Adjunct Professor in the Department of Physics and the Division of Social Science. Dr. Zhang is the founder, chairman, and CEO of Sohu Inc., and a pioneer of China's internet industry. He…",
+      "researchKeywords": [
+        "the Division of Social Science. Dr. Zhang is the founder",
+        "chairman",
+        "CEO of Sohu Inc",
+        "a p"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-chaoyang-zhang-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-chaoyang-zhang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-chaoyang-zhang-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-sosc-chen-cheng",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Chen CHENG",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/chen-cheng",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/chen-cheng",
+      "summary": "官网研究方向/简介：• Cognitive Development • Object cognition • Attention and Working Memory • Numerical cognition • Infancy and early childhood",
+      "researchKeywords": [
+        "Cognitive Development",
+        "Object cognition",
+        "Attention",
+        "Working Memory",
+        "Numerical cognition"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-chen-cheng-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-chen-cheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-chen-cheng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-david-hendry",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "David HENDRY",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/david-hendry",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/david-hendry",
+      "summary": "官网研究方向/简介：• Political Behavior • Political Psychology • Political Communication • Experimental methods • U.S. politics",
+      "researchKeywords": [
+        "Political Behavior",
+        "Political Psychology",
+        "Political Communication",
+        "Experimental methods",
+        "U.S. politics"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-david-hendry-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-david-hendry-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-david-hendry-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-david-zweig",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "David ZWEIG",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/david-zweig",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/david-zweig",
+      "summary": "官网研究方向/简介：• Chinese Politics and Foreign Policy • China’s Resource Diplomacy • China’s talent programs and reverse migration • Sino-American Relations • East Asian International Relations • Hong Kong-Mainland relations Footer Address Division of…",
+      "researchKeywords": [
+        "Chinese Politics",
+        "Foreign Policy",
+        "China’s Resource Diplomacy",
+        "China’s talent programs",
+        "reverse migration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-david-zweig-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-david-zweig-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-david-zweig-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-dong-zhang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Dong ZHANG",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/dong-zhang",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/dong-zhang",
+      "summary": "官网研究方向/简介：• Comparative political economy • International political economy • Authoritarian politics • Corruption and Governance",
+      "researchKeywords": [
+        "Comparative political economy",
+        "International political economy",
+        "Authoritarian politics",
+        "Corruption",
+        "Governance"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sosc-dong-zhang-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-dong-zhang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-dong-zhang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-dongcheng-he",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Dongcheng HE",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/dongcheng-he",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/dongcheng-he",
+      "summary": "官网研究方向/简介：• Perceptual Organization • Biomotion Perception • Human Mirror Neuron System • Deep Learning Footer Address Division of Social Science The Hong Kong University of Science and Technology Clear Water Bay Kowloon, Hong Kong Footer Phone…",
+      "researchKeywords": [
+        "Perceptual Organization",
+        "Biomotion Perception",
+        "Human Mirror Neuron System",
+        "Technology Clear Water B"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-dongcheng-he-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-dongcheng-he-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-dongcheng-he-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-duy-trinh",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Duy TRINH",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/duy-trinh",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/duy-trinh",
+      "summary": "官网研究方向/简介：• Political institutions • Political development • Corruption • Authoritarian Politics • China • Vietnam",
+      "researchKeywords": [
+        "Political institutions",
+        "Political development",
+        "Corruption",
+        "Authoritarian Politics",
+        "China"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-duy-trinh-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-duy-trinh-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-duy-trinh-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-erik-baark",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Erik BAARK",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/erik-baark",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/erik-baark",
+      "summary": "官网研究方向/简介：• National Innovation Systems in Asia and Europe • China's Science & Technology Policy • Hong Kong Innovation System and Policy • Innovation in Service Industries Footer Address Division of Social Science The Hong Kong University of…",
+      "researchKeywords": [
+        "National Innovation Systems in Asia",
+        "Europe",
+        "China's Science & Technology Policy",
+        "Hong Kong Innovation System",
+        "Policy"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-erik-baark-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-erik-baark-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-erik-baark-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-eva-chen",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Eva CHEN",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Adjunct Associate Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/eva-chen",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/eva-chen",
+      "summary": "官网研究方向/简介：• Children’s learning processes • Cross-cultural issues in psychology • Early childhood development and education • Implicit social cognition • Social cognitive development",
+      "researchKeywords": [
+        "Children’s learning processes",
+        "Cross-cultural issues in psychology",
+        "Early childhood development",
+        "education",
+        "Implicit social cognition"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-eva-chen-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-eva-chen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-eva-chen-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Associate Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-sosc-gerald-r-patchell",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Gerald R. PATCHELL",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/gerald-r-patchell",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/gerald-r-patchell",
+      "summary": "官网研究方向/简介：• Territorial and Inter-firm Cooperation • Sustainable Development • Environmental Economic Geography • The Organization of Variety • Business and Environment • Japan Footer Address Division of Social Science The Hong Kong University of…",
+      "researchKeywords": [
+        "Territorial",
+        "Inter-firm Cooperation",
+        "Sustainable Development",
+        "Environmental Economic Geography",
+        "The Organization of Variety"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hkust-sosc-gerald-r-patchell-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-gerald-r-patchell-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-gerald-r-patchell-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-harry-kam-hung-tsui",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Harry Kam Hung TSUI",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/harry-kam-hung-tsui",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/harry-kam-hung-tsui",
+      "summary": "官网研究方向/简介：• Social Cognition & Theory of Mind • Psychopathology & Mental Health • Computational Modelling • AI & Digital Mental Health • Social Media & Digital Behaviour Footer Address Division of Social Science The Hong Kong University of Science…",
+      "researchKeywords": [
+        "Social Cognition & Theory of Mind",
+        "Psychopathology & Mental Health",
+        "Computational Modelling",
+        "AI & Digital Mental Health"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hkust-sosc-harry-kam-hung-tsui-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-harry-kam-hung-tsui-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-harry-kam-hung-tsui-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-hsi-sheng-chi",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Hsi-Sheng CH’I",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/hsi-sheng-chi",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/hsi-sheng-chi",
+      "summary": "官网研究方向/简介：Research Interests • China Domestic Politics • Foreign Policies, ideology • Intellectual History Footer Address Division of Social Science The Hong Kong University of Science and Technology Clear Water Bay Kowloon, Hong Kong Footer Phone…",
+      "researchKeywords": [
+        "China Domestic Politics",
+        "Foreign Policies",
+        "ideology",
+        "Technology Clear Wate"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-hsi-sheng-chi-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-hsi-sheng-chi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-hsi-sheng-chi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-james-k-s-kung",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "James K S KUNG",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/james-k-s-kung",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/james-k-s-kung",
+      "summary": "官网研究方向/简介：James Kung is Professor Emeritus in the Division of Social Science at the Hong Kong University of Science and Technology. For details of his current research interests, please visit his Personal Home Page . Research Interests • Comparative…",
+      "researchKeywords": [
+        "Technology. For details of his current research interests",
+        "please visit his Personal Home"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-james-k-s-kung-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-james-k-s-kung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-james-k-s-kung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-james-z-lee",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "James Z LEE",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/james-z-lee",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/james-z-lee",
+      "summary": "官网研究方向/简介：Lee-Campbell Research Group Research Interests • Late imperial and contemporary Chinese history • Comparative demography and sociology of populations in the past • Genealogical approaches to social science • Higher education and social…",
+      "researchKeywords": [
+        "Lee-Campbell Research Group Research Interests",
+        "Late imperial",
+        "contemporary Chinese history",
+        "Comparative demography",
+        "sociology of populations in the past"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "数学与统计",
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-james-z-lee-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-james-z-lee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-james-z-lee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-janet-hui-wen-hsiao",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Janet Hui-wen HSIAO",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/janet-hui-wen-hsiao",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/janet-hui-wen-hsiao",
+      "summary": "官网研究方向/简介：• Cognitive Science • Computational Modeling • Learning & Visual Cognition • Explainable AI",
+      "researchKeywords": [
+        "Cognitive Science",
+        "Computational Modeling",
+        "Learning & Visual Cognition",
+        "Explainable AI"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-janet-hui-wen-hsiao-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-janet-hui-wen-hsiao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-janet-hui-wen-hsiao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-jiaxin-shi",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Jiaxin SHI",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/jiaxin-shi",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/jiaxin-shi",
+      "summary": "官网研究方向/简介：• Demography • Health and Aging • Migration • Family Dynamics • Social Stratification • Quantitative Methods",
+      "researchKeywords": [
+        "Demography",
+        "Health",
+        "Aging",
+        "Migration",
+        "Family Dynamics"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hkust-sosc-jiaxin-shi-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-jiaxin-shi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-jiaxin-shi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-jin-wang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Jin WANG",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/jin-wang",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/jin-wang",
+      "summary": "官网研究方向/简介：• Development Economics • Public Economics • Chinese Economy",
+      "researchKeywords": [
+        "Development Economics",
+        "Public Economics",
+        "Chinese Economy"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sosc-jin-wang-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-jin-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-jin-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-jing-xu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Jing XU",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/jing-xu",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/jing-xu",
+      "summary": "官网研究方向/简介：• Visual search • Visual attention and perception • Autism spectrum disorder • Computational modeling Footer Address Division of Social Science The Hong Kong University of Science and Technology Clear Water Bay Kowloon, Hong Kong Footer…",
+      "researchKeywords": [
+        "Visual search",
+        "Visual attention",
+        "perception",
+        "Autism spectrum disorder",
+        "Technology Clear"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-jing-xu-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-jing-xu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-jing-xu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-jingyi-wang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Jingyi WANG",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/jingyi-wang",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/jingyi-wang",
+      "summary": "官网研究方向/简介：• Parenting and Coparenting • Child Social-Emotional Development • Infancy and Early Childhood • Transition to Parenthood • Father Involvement • Family Relationships and Family Dynamics",
+      "researchKeywords": [
+        "Parenting",
+        "Coparenting",
+        "Child Social-Emotional Development",
+        "Infancy",
+        "Early Childhood"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-jingyi-wang-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-jingyi-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-jingyi-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-jinlin-wei",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Jinlin WEI",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/jinlin-wei",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/jinlin-wei",
+      "summary": "官网研究方向/简介：• Economic History and Development Economics • Financial Economics and Urban Economics",
+      "researchKeywords": [
+        "Economic History",
+        "Development Economics",
+        "Financial Economics",
+        "Urban Economics"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sosc-jinlin-wei-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-jinlin-wei-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-jinlin-wei-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-julian-groves",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Julian GROVES",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Associate Professor of Social Science Education sojulian",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/julian-groves",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/julian-groves",
+      "summary": "官网研究方向/简介：Originally from the UK, Julian M. Groves graduated with a BA(Hons.) Degree in sociology from Durham University and a Masters and PhD in sociology from the University of North Carolina at Chapel Hill. He has taught at HKUST for fourteen…",
+      "researchKeywords": [
+        "Originally from the UK",
+        "a Masters"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-julian-groves-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-julian-groves-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-julian-groves-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-kellee-s-tsai",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Kellee S TSAI",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/kellee-s-tsai",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/kellee-s-tsai",
+      "summary": "官网研究方向/简介：Professor Kellee S. Tsai is Professor Emeritus in the Division of Social Science at the Hong Kong University of Science and Technology. Research Interests • Comparative politics • Chinese politics • Comparative political economy •…",
+      "researchKeywords": [
+        "Technology. Research Interests",
+        "Comparative politics",
+        "Chinese politics"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sosc-kellee-s-tsai-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-kellee-s-tsai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-kellee-s-tsai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-kim-pong-tam",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Kim-Pong TAM",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/kim-pong-tam",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/kim-pong-tam",
+      "summary": "官网研究方向/简介：• Environmental psychology • Conservation psychology • Human-nature relationship • Environmental concern • Pro-environmental behavior • Cross-cultural environmental psychology • Climate change opinion • Climate policy support • Climate…",
+      "researchKeywords": [
+        "Environmental psychology",
+        "Conservation psychology",
+        "Human-nature relationship",
+        "Environmental concern",
+        "Pro-environmental behavior"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hkust-sosc-kim-pong-tam-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-kim-pong-tam-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-kim-pong-tam-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-maleah-fekete",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Maleah FEKETE",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/maleah-fekete",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/maleah-fekete",
+      "summary": "官网研究方向/简介：• Mental Health • Culture • Biosocial Science • Gender • Social Networks Footer Address Division of Social Science The Hong Kong University of Science and Technology Clear Water Bay Kowloon, Hong Kong Footer Phone Telephone Number:…",
+      "researchKeywords": [
+        "Mental Health",
+        "Culture",
+        "Biosocial Science",
+        "Gender",
+        "Technology Clear Water Bay Kowloon"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hkust-sosc-maleah-fekete-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-maleah-fekete-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-maleah-fekete-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-michelle-yik",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Michelle YIK",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/michelle-yik",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/michelle-yik",
+      "summary": "官网研究方向/简介：• Architecture of Emotion • Happiness • LLM & Mental Health • Personality & Language",
+      "researchKeywords": [
+        "Architecture of Emotion",
+        "Happiness",
+        "LLM & Mental Health",
+        "Personality & Language"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hkust-sosc-michelle-yik-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-michelle-yik-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-michelle-yik-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-nicolson-yat-fan-siu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Nicolson Yat-Fan SIU",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/nicolson-yat-fan-siu",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/nicolson-yat-fan-siu",
+      "summary": "官网研究方向/简介：• Human cognitive function: Attention, Memory, and Time Perception • Neurodevelopmental Disorder: Autism Spectrum Disorder • Neurodegenerative Disorder: Alzheimer’s disease • Alternative and Complementary Intervention: Horticultural…",
+      "researchKeywords": [
+        "Human cognitive function: Attention",
+        "Memory",
+        "Time Perception",
+        "Neurodevelopmental Disorder: Autism Spectrum Disorder",
+        "Neurodegenerative Disorder: Alzheimer’s disease"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-nicolson-yat-fan-siu-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-nicolson-yat-fan-siu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-nicolson-yat-fan-siu-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-sosc-ping-li",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Ping LI",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Professor of Social Science Chair Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/ping-li",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/ping-li",
+      "summary": "官网研究方向/简介：Professor Ping Li was appointed Dean of Humanities and Social Science from February 2026. He is a Chair Professor in the Division of Social Science. Prior to joining the University, Professor Li served as Dean of the Faculty of Humanities,…",
+      "researchKeywords": [
+        "Professor Ping Li was appointed Dean of Humanities",
+        "Professor Li serve"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-ping-li-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-ping-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-ping-li-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-sangyoon-park",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Sangyoon PARK",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/sangyoon-park",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/sangyoon-park",
+      "summary": "官网研究方向/简介：• Development Economics • Economic History • Labor Economics • Machine Learning",
+      "researchKeywords": [
+        "Development Economics",
+        "Economic History",
+        "Labor Economics",
+        "Machine Learning"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "经济与管理",
+        "机器学习"
+      ],
+      "sourceIds": [
+        "hkust-sosc-sangyoon-park-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-sangyoon-park-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-sangyoon-park-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-sha-jiang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Sha JIANG",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/sha-jiang",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/sha-jiang",
+      "summary": "官网研究方向/简介：• Aging and Health • Kinship and Support Networks • Social Inequality • Quantitative Methods Footer Address Division of Social Science The Hong Kong University of Science and Technology Clear Water Bay Kowloon, Hong Kong Footer Phone…",
+      "researchKeywords": [
+        "Aging",
+        "Health",
+        "Kinship",
+        "Support Networks",
+        "Social Inequality"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hkust-sosc-sha-jiang-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-sha-jiang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-sha-jiang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-shaocong-ma",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Shaocong MA",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/shaocong-ma",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/shaocong-ma",
+      "summary": "官网研究方向/简介：(Mary) Shaocong Ma is a Research Assistant Professor at the Division of Social Science, HKUST. Prior to joining the division, she served as a postdoctoral research associate at the Department of Psychology, University of Virginia from 2023…",
+      "researchKeywords": [
+        "HKUST. Prior to joining the division"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-shaocong-ma-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-shaocong-ma-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-shaocong-ma-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-stuart-gietel-basten",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Stuart GIETEL-BASTEN",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/stuart-gietel-basten",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/stuart-gietel-basten",
+      "summary": "官网研究方向/简介：• Demography • Social policy in Asia",
+      "researchKeywords": [
+        "Demography",
+        "Social policy in Asia"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hkust-sosc-stuart-gietel-basten-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-stuart-gietel-basten-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-stuart-gietel-basten-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-sujata-balasubramanian",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Sujata BALASUBRAMANIAN",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Adjunct Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/sujata-balasubramanian",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/sujata-balasubramanian",
+      "summary": "官网研究方向/简介：• Public policy and government programmes in developing countries • Poverty reduction, gender and development in South Asia • The political economy of development; governance and corruption",
+      "researchKeywords": [
+        "Public policy",
+        "government programmes in developing countries",
+        "Poverty reduction",
+        "gender",
+        "development in South Asia"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sosc-sujata-balasubramanian-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-sujata-balasubramanian-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-sujata-balasubramanian-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Assistant Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-sosc-suji-kang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Suji KANG",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/suji-kang",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/suji-kang",
+      "summary": "官网研究方向/简介：• Political Psychology • Political Communication • Computational Methods • Experimental Methods • Survey Methods",
+      "researchKeywords": [
+        "Political Psychology",
+        "Political Communication",
+        "Computational Methods",
+        "Experimental Methods",
+        "Survey Methods"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-suji-kang-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-suji-kang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-suji-kang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-sunhee-park",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Sunhee PARK",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Adjunct Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/sunhee-park",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/sunhee-park",
+      "summary": "官网研究方向/简介：• Civil war • Conflict resolution and bargaining • International interventions and international organizations",
+      "researchKeywords": [
+        "Civil war",
+        "Conflict resolution",
+        "bargaining",
+        "International interventions",
+        "international organizations"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-sunhee-park-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-sunhee-park-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-sunhee-park-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Assistant Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-sosc-titi-zhou",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Titi ZHOU",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/titi-zhou",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/titi-zhou",
+      "summary": "官网研究方向/简介：• The Political Economy of Development • Authoritarian Politics • Chinese Politics",
+      "researchKeywords": [
+        "The Political Economy of Development",
+        "Authoritarian Politics",
+        "Chinese Politics"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sosc-titi-zhou-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-titi-zhou-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-titi-zhou-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-sosc-tse-mei-annie-shu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Tse Mei Annie SHU",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/tse-mei-annie-shu",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/tse-mei-annie-shu",
+      "summary": "官网研究方向/简介：• Personality (regulatory focus theory and mindset theory) • Mental health issues in the criminal setting • Motivations in educational and health psychology",
+      "researchKeywords": [
+        "Personality (regulatory focus theory",
+        "mindset theory)",
+        "Mental health issues in the criminal setting",
+        "Motivations in educational",
+        "health psychology"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-tse-mei-annie-shu-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-tse-mei-annie-shu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-tse-mei-annie-shu-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-sosc-wen-wang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Wen WANG",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/wen-wang",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/wen-wang",
+      "summary": "官网研究方向/简介：• Environmental Economics • Urban Economics • Public Economics • Industry Organization",
+      "researchKeywords": [
+        "Environmental Economics",
+        "Urban Economics",
+        "Public Economics",
+        "Industry Organization"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hkust-sosc-wen-wang-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-wen-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-wen-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-wenjuan-zheng",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Wenjuan ZHENG",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/wenjuan-zheng",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/wenjuan-zheng",
+      "summary": "官网研究方向/简介：• Organization • Technology • Civil Society",
+      "researchKeywords": [
+        "Organization",
+        "Technology",
+        "Civil Society"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-wenjuan-zheng-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-wenjuan-zheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-wenjuan-zheng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-wenkai-he",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Wenkai HE",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/wenkai-he",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/wenkai-he",
+      "summary": "官网研究方向/简介：• The political economy of state formation in Western Europe and East Asia • Comparative historical analysis in social science • Political economy of development • Economic history of early modern and modern China",
+      "researchKeywords": [
+        "The political economy of state formation in Western Europe",
+        "East Asia",
+        "Comparative historical analysis in social science",
+        "Political economy of development",
+        "Economic history of early modern"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sosc-wenkai-he-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-wenkai-he-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-wenkai-he-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-xueliang-ding",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Xueliang DING",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/xueliang-ding",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/xueliang-ding",
+      "summary": "官网研究方向/简介：Prof. X.L. Ding is interested in extra-ordinary phenomena in socio-political processes in China in particular with a comparative perspective. Currently, he teaches courses on Modern Dictatorship in West and East, and the Chinese Cultural…",
+      "researchKeywords": [
+        "he teaches courses on Modern Dictatorship in We"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-xueliang-ding-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-xueliang-ding-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-xueliang-ding-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-yi-min-lin",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Yi-min LIN",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/yi-min-lin",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/yi-min-lin",
+      "summary": "官网研究方向/简介：• Political Economy • Organizations and Institutions • China",
+      "researchKeywords": [
+        "Political Economy",
+        "Organizations",
+        "Institutions",
+        "China"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sosc-yi-min-lin-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-yi-min-lin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-yi-min-lin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-yifan-shen",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Yifan SHEN",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/yifan-shen",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/yifan-shen",
+      "summary": "官网研究方向/简介：• Income Inequality • Gender Inequality • Demography • Marriage and Family •",
+      "researchKeywords": [
+        "Income Inequality",
+        "Gender Inequality",
+        "Demography",
+        "Marriage",
+        "Family"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hkust-sosc-yifan-shen-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-yifan-shen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-yifan-shen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-yongshun-cai",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Yongshun CAI",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Head and Chair Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/yongshun-cai",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/yongshun-cai",
+      "summary": "官网研究方向/简介：• Social Movements and Collective Action • Institution Building and Regime Transition • Chinese Domestic Politics",
+      "researchKeywords": [
+        "Social Movements",
+        "Collective Action",
+        "Institution Building",
+        "Regime Transition",
+        "Chinese Domestic Politics"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-yongshun-cai-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-yongshun-cai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-yongshun-cai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-yu-hsiang-lei",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Yu-Hsiang LEI",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/yu-hsiang-lei",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/yu-hsiang-lei",
+      "summary": "官网研究方向/简介：• Development Economics • Political Economy • Public Economics • Chinese Economy",
+      "researchKeywords": [
+        "Development Economics",
+        "Political Economy",
+        "Public Economics",
+        "Chinese Economy"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sosc-yu-hsiang-lei-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-yu-hsiang-lei-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-yu-hsiang-lei-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-yue-hou",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Yue HOU",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/yue-hou",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/yue-hou",
+      "summary": "官网研究方向/简介：• Political Economy • Authoritarian Politics • Identity Politics • China",
+      "researchKeywords": [
+        "Political Economy",
+        "Authoritarian Politics",
+        "Identity Politics",
+        "China"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hkust-sosc-yue-hou-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-yue-hou-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-yue-hou-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-yueyuan-zheng",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Yueyuan ZHENG",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/yueyuan-zheng",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/yueyuan-zheng",
+      "summary": "官网研究方向/简介：Mercury Yueyuan Zheng is a Research Assistant Professor in the Division of Social Science at the Hong Kong University of Science and Technology. She received her PhD in Cognitive Psychology from the University of Hong Kong. Her research…",
+      "researchKeywords": [
+        "Division of Social Science"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-yueyuan-zheng-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-yueyuan-zheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-yueyuan-zheng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-zhongdong-ma",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Zhongdong MA",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/zhongdong-ma",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/zhongdong-ma",
+      "summary": "官网研究方向/简介：• Internal Migration, Regional Development • China, Immigration and Human Capital Transfer in the Asia-Pacific Region • Quantitative Methods, Geographical Information Systems (GIS)",
+      "researchKeywords": [
+        "Internal Migration",
+        "Regional Development",
+        "China",
+        "Immigration",
+        "Human Capital Transfer in the Asia-Pacific Region"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hkust-sosc-zhongdong-ma-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-zhongdong-ma-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-zhongdong-ma-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-zhuoni-zhang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Zhuoni ZHANG",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/zhuoni-zhang",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/zhuoni-zhang",
+      "summary": "官网研究方向/简介：• Population Migration • Social Inequality • Residential Segregation • Ethnic Enclaves • Urban Studies",
+      "researchKeywords": [
+        "Population Migration",
+        "Social Inequality",
+        "Residential Segregation",
+        "Ethnic Enclaves",
+        "Urban Studies"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-zhuoni-zhang-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-zhuoni-zhang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-zhuoni-zhang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-sosc-zijun-june-shi",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Zijun (June) SHI",
+      "department": "人文社会科学学院 · 社会科学部（Division of Social Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://sosc.hkust.edu.hk/people/zijun-june-shi",
+      "reviewedProfileUrl": "https://sosc.hkust.edu.hk/people/zijun-june-shi",
+      "summary": "官网研究方向/简介：• AI for Social and Emotional Wellbeing • Market Efficiency • Technology-Driven Marketing Footer Address Division of Social Science The Hong Kong University of Science and Technology Clear Water Bay Kowloon, Hong Kong Footer Phone…",
+      "researchKeywords": [
+        "AI for Social",
+        "Emotional Wellbeing",
+        "Market Efficiency",
+        "Technology Clear Water Bay K"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-sosc-zijun-june-shi-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-zijun-june-shi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-sosc-zijun-june-shi-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "review-hkust-720eaa2841c041",
+      "sourceIds": [
+        "hkust-sosc-james-k-l-wong-profile-20261203",
+        "hkust-sosc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-sosc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-sosc-james-k-l-wong-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "researchKeywords": [
+        "Ethics",
+        "public policy",
+        "Politics of science"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "经济与管理",
+        "教育学"
+      ]
+    }
+  ]
+}

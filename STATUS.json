@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a90",
-  "stage": "突破 4,790+ 导师与 210 份名录：港科大商学院 4 学系（ISOM / ECON / FINA / ACCT）187 位教职全名录补齐",
+  "version": "0.1.0a91",
+  "stage": "突破 5,000+ 导师与 215 份名录：港科大社会科学部 / 人文学部、港大法律学院、港中文社会学系 / 社会工作学系 256 位教职全名录补齐",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -9,15 +9,15 @@
     "universities": 7,
     "programme_or_route_cards": 192,
     "degree_routes": 326,
-    "faculty": 4792,
-    "official_sources": 6798,
+    "faculty": 5048,
+    "official_sources": 7061,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
-    "official_directory_entries": 210,
+    "official_directory_entries": 215,
     "teacher_linked_sources": 963,
-    "total_sources": 7737,
+    "total_sources": 8000,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,9 +502,11 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "港科大商学院 ISOM（51/51）、ECON（57/57）、FINA（60/60）、ACCT（19/19）逐页核读入库"
+    "港科大社会科学部（56/56）、人文学部（45/45）逐页核读入库，港科大人文社科学院两部全部覆盖",
+    "港大法律学院（115/115）逐页核读入库",
+    "港中文社会学系（16/16）、社会工作学系（26/26）逐页核读入库；保留个人页原文招生说明，不推断当期名额"
   ],
-  "catalogue_snapshot": "sha256:6e480641d1a6558dc862f722543cc5b396858fc138de66d6ca1165aa1e0f848a",
+  "catalogue_snapshot": "sha256:8d735c2ffc93d3179c18434088ee63a4fa7d83289c1ffbe5bdc14f59e08f8b0e",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
