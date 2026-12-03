@@ -1,0 +1,3473 @@
+{
+  "collegeUnitId": "polyu-5",
+  "sources": [
+    {
+      "id": "polyu-hti-staff-dir-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/",
+      "title": "港理工医疗科技及资讯学系（Department of Health Technology and Informatics）· Academic Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "df2d8e0b4adcdb1988361d68f849d5e6155f8b8d67e632cd6ff47f99749f8684",
+      "scope": "学系官网 Academic Staff 页面共 52 条个人页链接已逐页核读（成功读取者入库或关联既有档案，无法访问者保留未读状态）。",
+      "claims": [
+        "官网 Academic Staff 页面共列 52 条个人页链接，已逐页核读可访问之官方个人页原始 HTTP 正文。"
+      ],
+      "knownIssues": [
+        "名录列名及实务教授/教学系列/临床导师/研究助理教授岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-cai-david-yin/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chan-lawrence-wc/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chen-junyi/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-cheng-kenneth-ky/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chileka-chiyanika/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chow-franklin-wn/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-di-da/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ji-hui/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lee-annie-wt/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-leung-george-kh/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-leung-vincent-ws/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-huige/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-liang-ting/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-ling/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-liu-chenyang/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-long-kekao/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ren-gary/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-sulaiman/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-teng-xinzhi/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-wong-chi-ming/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-xiong-qing/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-zhang-fan/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ziman-chen/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/mr-ivan-ng/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/mr-lee-eric-kw/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/mr-watson-wong/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/mr-wong-harry-ww/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/ms-cheung-gisele-sm/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/ms-lee-michelle-wm/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/ms-luo-lesliee-y/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/ms-so-moon-km/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/ms-wu-daphne-lh/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-cai-jing/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-he-mingguang/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-huang-chien-ling/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-jin-ling/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-law-helen-kw/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-lee-keith/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-lee-shara-wy/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-leung-polly-hm/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-li-hoi-yee/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-li-tian/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-liu-guanshu/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-ma-alvin-ch/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-qiu-anqi/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-siu-gilman-kh/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-ying-michael-tc/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-yip-shea-ping/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-yoo-jung-sun/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-zhang-weixiong/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/prof-zou-xiang/",
+        "https://www.polyu.edu.hk/hti/people/academic-staff/profile/"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-cai-david-yin-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-cai-david-yin/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-cai-david-yin/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-cai-david-yin/",
+      "title": "港理工医疗科技及资讯学系 · CAI Yin, David 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2bfda3a8d4c5614a70c451881718b36b031527dc456eb0d7d0ce0286e25f433a",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-chan-lawrence-wc-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chan-lawrence-wc/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chan-lawrence-wc/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chan-lawrence-wc/",
+      "title": "港理工医疗科技及资讯学系 · CHAN Wing Chi, Lawrence 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "270df2843e9e03da197c7938cc120f0cf396f18d75467fbab03e858034d987f4",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-chen-junyi-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chen-junyi/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chen-junyi/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chen-junyi/",
+      "title": "港理工医疗科技及资讯学系 · Dr CHEN Junyi, Jerry 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bac18b6b3e034297adf741f4096bb7b3df192b6aff9138d5c4885c12103ce324",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-cheng-kenneth-ky-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-cheng-kenneth-ky/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-cheng-kenneth-ky/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-cheng-kenneth-ky/",
+      "title": "港理工医疗科技及资讯学系 · CHENG King Yip, Kenneth 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6a7cec43646496fc9da5080e1cbbfdc42ca757b6736bab6f75cd7a18b2d37bea",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-chileka-chiyanika-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chileka-chiyanika/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chileka-chiyanika/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chileka-chiyanika/",
+      "title": "港理工医疗科技及资讯学系 · Dr Chileka CHIYANIKA 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "46d52e76224a843cd007246010b30dae536e84966ff2dc2eacf7edbb23ff9e17",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-chow-franklin-wn-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chow-franklin-wn/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chow-franklin-wn/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chow-franklin-wn/",
+      "title": "港理工医疗科技及资讯学系 · Dr CHOW Wang Ngai, Franklin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9211a4961a615ed71791c0ec9b7d763f00e481602b7a76ffbba6f02374427ad2",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-di-da-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-di-da/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-di-da/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-di-da/",
+      "title": "港理工医疗科技及资讯学系 · Dr DI Da 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "51e4b1dea0f56cec447b5e5c89b494b32dcfd584bf74f9b604b67c0a26e81af1",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-ji-hui-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ji-hui/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ji-hui/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ji-hui/",
+      "title": "港理工医疗科技及资讯学系 · Dr JI Hui 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "801e9160f1bdb698549cb07d5b71f98a4de243d1fe9a9e824fd679197d48bbef",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-lee-annie-wt-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lee-annie-wt/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lee-annie-wt/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lee-annie-wt/",
+      "title": "港理工医疗科技及资讯学系 · Dr LEE Wing Tung, Annie 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e03f1e1aafa48434b63f762b5ef4f10349f6e7bb90255ed962673d8d91175e39",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-leung-george-kh-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-leung-george-kh/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-leung-george-kh/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-leung-george-kh/",
+      "title": "港理工医疗科技及资讯学系 · Dr LEUNG Kim Hung, George 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b2e9c4201c23d6881eb40b937cc55133bb6cf775468a739616c93154df0bd94e",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-leung-vincent-ws-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-leung-vincent-ws/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-leung-vincent-ws/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-leung-vincent-ws/",
+      "title": "港理工医疗科技及资讯学系 · Dr LEUNG Wan Shun, Vincent 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8e18d95a41f3038e588033befe6b7d0aa293ffba5a859a8ca1cf35779d571c24",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-lin-huige-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-huige/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-huige/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-huige/",
+      "title": "港理工医疗科技及资讯学系 · Dr LIN Huige 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7a02956031d14e8b2216dd10d990192921d8605c0093e2550a8ca338384088b9",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-lin-liang-ting-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-liang-ting/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-liang-ting/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-liang-ting/",
+      "title": "港理工医疗科技及资讯学系 · LIN Liang-ting 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2f2e8aa43a6b7a1ff56e6b701801d374f93acf324de84904649621f25835a917",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-lin-ling-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-ling/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-ling/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-ling/",
+      "title": "港理工医疗科技及资讯学系 · Dr LIN Ling 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "aa4ac9a883190d123429b65a0416c5757a8ae04e615550ea6e3a4f3959d563c2",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-liu-chenyang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-liu-chenyang/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-liu-chenyang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-liu-chenyang/",
+      "title": "港理工医疗科技及资讯学系 · Dr LIU Chenyang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "91d7df814a5d466b7ad8ed20c26811dcfdb6d8effe90051fcb13ef8a13a8e514",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-long-kekao-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-long-kekao/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-long-kekao/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-long-kekao/",
+      "title": "港理工医疗科技及资讯学系 · Dr LONG Kekao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7514f8c21c75f2ae3611a8831290fcb12d65468de4ea83caed18a5cf564be9ce",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-ren-gary-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ren-gary/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ren-gary/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ren-gary/",
+      "title": "港理工医疗科技及资讯学系 · Dr REN Ge, Gary 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "53fffac955834872075fedc6bed7d44ad63c975332a73e5c4b454238dd53dc8e",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-sulaiman-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-sulaiman/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-sulaiman/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-sulaiman/",
+      "title": "港理工医疗科技及资讯学系 · Dr Jordy Evan SULAIMAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "401080d2806cc6a941961dd26bf8cce14a0451a952592ceede5f5423039133c2",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-teng-xinzhi-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-teng-xinzhi/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-teng-xinzhi/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-teng-xinzhi/",
+      "title": "港理工医疗科技及资讯学系 · Dr TENG Xinzhi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9f6b4fdb4df3034dfd13e0adf8bebe7a06f5ed4fea0efe15b9bdae1e730e385b",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-wong-chi-ming-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-wong-chi-ming/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-wong-chi-ming/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-wong-chi-ming/",
+      "title": "港理工医疗科技及资讯学系 · WONG Chi Ming 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6b8e49aa9f0c14c25fb3c0241791f9b77a841e317f7e2798ff888b9de97b7de2",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-xiong-qing-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-xiong-qing/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-xiong-qing/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-xiong-qing/",
+      "title": "港理工医疗科技及资讯学系 · Dr XIONG Qing 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a034bb5f8e56ac20fdc43bc3c2274a00402dc99a7da50846c0ce92895e556115",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-zhang-fan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-zhang-fan/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-zhang-fan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-zhang-fan/",
+      "title": "港理工医疗科技及资讯学系 · Dr ZHANG Fan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "48ad80fd63e7387e9e6b777ba26e594c428e05ea6481fc57091d1798395bafa4",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-dr-ziman-chen-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ziman-chen/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ziman-chen/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ziman-chen/",
+      "title": "港理工医疗科技及资讯学系 · Dr CHEN Ziman 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1bb0447d15b341fb3d4e526fe0b26923fba37c022cf3de58b7ed0e9e93ff3fe5",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-mr-ivan-ng-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-ivan-ng/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-ivan-ng/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-ivan-ng/",
+      "title": "港理工医疗科技及资讯学系 · Mr Ng Man Hay, Ivan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f9153e16fe8e0072a90116cde47caffe384d7d9a50c402ac9629b199d9742512",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-mr-lee-eric-kw-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-lee-eric-kw/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-lee-eric-kw/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-lee-eric-kw/",
+      "title": "港理工医疗科技及资讯学系 · Mr LEE Kwok Wai, Eric 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e28435db4ce7f5c0711af94a84ae21372b12de40c639b352159eadca32d2fb5b",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-mr-watson-wong-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-watson-wong/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-watson-wong/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-watson-wong/",
+      "title": "港理工医疗科技及资讯学系 · Mr WONG Wa Sang, Watson 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0f17f962dc723dc389ba78187e5442d9529e222ff82fa5f801c166228a75544e",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-mr-wong-harry-ww-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-wong-harry-ww/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-wong-harry-ww/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-wong-harry-ww/",
+      "title": "港理工医疗科技及资讯学系 · Mr WONG Wui Wing, Harry 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0e88f5849a0cb6ac7fe52eff0ae701bf0dd7516612eeb61cb51d6a6e7d8c9035",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-ms-cheung-gisele-sm-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-cheung-gisele-sm/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-cheung-gisele-sm/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-cheung-gisele-sm/",
+      "title": "港理工医疗科技及资讯学系 · Ms CHEUNG Sze Man, Gisele 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9bcd5f3ff5840e7e0ecca44725d1d3b2f72beabf31b0ef5422d0b0f13107d34c",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-ms-lee-michelle-wm-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-lee-michelle-wm/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-lee-michelle-wm/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-lee-michelle-wm/",
+      "title": "港理工医疗科技及资讯学系 · Ms LEE Wai Man, Michelle 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6432e4057127af94161464deb696a12ff1faf78e9d96b9dc23090bcafbeec3c1",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-ms-luo-lesliee-y-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-luo-lesliee-y/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-luo-lesliee-y/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-luo-lesliee-y/",
+      "title": "港理工医疗科技及资讯学系 · Ms LUO Yu, Lesliee 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6c2956d6f43d452b0b00cc6442c4d767710cec37513fc00124ccbea02e18b458",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-ms-so-moon-km-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-so-moon-km/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-so-moon-km/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-so-moon-km/",
+      "title": "港理工医疗科技及资讯学系 · Ms SO Kit Ming, Moon 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4b9b9b9475477019ea90016e10e56e4a27c6ff95ca3cd66ce0c03e571a6b4e1e",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-ms-wu-daphne-lh-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-wu-daphne-lh/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-wu-daphne-lh/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-wu-daphne-lh/",
+      "title": "港理工医疗科技及资讯学系 · Ms WU Lai Han, Daphne 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "32d706e9b949d8151ed0467a8ba3dfe1dc7b5141d8588abd767de47792231cb6",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-cai-jing-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-cai-jing/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-cai-jing/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-cai-jing/",
+      "title": "港理工医疗科技及资讯学系 · CAI Jing 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d240123dd232479a5adadc6681928707b8094ed502cd04429c86b34919a04319",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-he-mingguang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-he-mingguang/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-he-mingguang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-he-mingguang/",
+      "title": "港理工医疗科技及资讯学系 · HE Mingguang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4648826a7dfddf8bea27eb2566a264e5f4fd4ce6956854beaf60157c7b17dc40",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-huang-chien-ling-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-huang-chien-ling/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-huang-chien-ling/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-huang-chien-ling/",
+      "title": "港理工医疗科技及资讯学系 · HUANG Chien-ling 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c69f473250322729c053cf2da6531e4473d7145123a262ddceb8a4bb2ef4020c",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-jin-ling-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-jin-ling/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-jin-ling/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-jin-ling/",
+      "title": "港理工医疗科技及资讯学系 · JIN Ling, Nathanael 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0fd6d84b09f7bd21e1a165a0c9555c2acdd2b131159c67cf2a4010096ee23fb8",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-law-helen-kw-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-law-helen-kw/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-law-helen-kw/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-law-helen-kw/",
+      "title": "港理工医疗科技及资讯学系 · LAW Ka Wai, Helen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4c666a15fb98eeabe5654a2ed57505316e73cfa2a2aada3655be3fa217cff412",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-lee-keith-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-lee-keith/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-lee-keith/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-lee-keith/",
+      "title": "港理工医疗科技及资讯学系 · LEE Cheuk-Lun, Keith 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e8d625f5d7ca6133d1ed7c93ff496c75bc13f74a1d7f38926b4b1cb4be2d5044",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-lee-shara-wy-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-lee-shara-wy/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-lee-shara-wy/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-lee-shara-wy/",
+      "title": "港理工医疗科技及资讯学系 · LEE Wee Yee, Shara 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6088355bf41f4669f9b847dff57f2bf84e7506e871d267ba08cf7b2f1e65398c",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-leung-polly-hm-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-leung-polly-hm/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-leung-polly-hm/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-leung-polly-hm/",
+      "title": "港理工医疗科技及资讯学系 · LEUNG Hang Mei, Polly 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8c362b83e98b07065d960c6c99406361b765f98ae0f949027621a4d250770e55",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-li-hoi-yee-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-li-hoi-yee/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-li-hoi-yee/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-li-hoi-yee/",
+      "title": "港理工医疗科技及资讯学系 · LI Hoi Yee, Gloria 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "35d49dd529d6b2a689438217925d163ae1d3a81cb47814fb4479a9b54c9f2329",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-li-tian-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-li-tian/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-li-tian/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-li-tian/",
+      "title": "港理工医疗科技及资讯学系 · LI Tian 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d7bca49f1d09d33c0ff6d068a53fbb730696d43c445788f9079fdefbdb2fbf7a",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-liu-guanshu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-liu-guanshu/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-liu-guanshu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-liu-guanshu/",
+      "title": "港理工医疗科技及资讯学系 · LIU Guanshu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "54ec36d9fdc5f891e2d1cfc9e8a8ef09580066c04bc9fc4407ccc1eb03993ee9",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-ma-alvin-ch-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-ma-alvin-ch/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-ma-alvin-ch/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-ma-alvin-ch/",
+      "title": "港理工医疗科技及资讯学系 · MA Chun Hang, Alvin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ee8264af8c96a4554e2cb61a114988d95d7c238b3fa3492e092ce592c95b7c18",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-qiu-anqi-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-qiu-anqi/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-qiu-anqi/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-qiu-anqi/",
+      "title": "港理工医疗科技及资讯学系 · QIU Anqi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4e26153bef8a1dc8269c79d23d4d503c9ad99f8018a308dd50a7a4f170c71520",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-siu-gilman-kh-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-siu-gilman-kh/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-siu-gilman-kh/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-siu-gilman-kh/",
+      "title": "港理工医疗科技及资讯学系 · SIU Kit Hang, Gilman 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3277ab8c402205eec5ff3556727638fe428b7c2fe7f48149b52bec59747027d9",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-ying-michael-tc-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-ying-michael-tc/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-ying-michael-tc/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-ying-michael-tc/",
+      "title": "港理工医疗科技及资讯学系 · YING Tin Cheung, Michael 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "56c10712689cc9de9c503b2dfd26478e4c7429050676927e503ae6d170fbfd5f",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-yip-shea-ping-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-yip-shea-ping/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-yip-shea-ping/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-yip-shea-ping/",
+      "title": "港理工医疗科技及资讯学系 · YIP Shea Ping 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6173b67332d1ad9bf1eb49c8e2e5334f6d29923a4a434833a2c0db9b7332c1b2",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-yoo-jung-sun-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-yoo-jung-sun/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-yoo-jung-sun/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-yoo-jung-sun/",
+      "title": "港理工医疗科技及资讯学系 · YOO Jung Sun 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4afa85317d75c9be41f43e407ef5889ae22b33717548546a9fe6acba60e88c5d",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-zhang-weixiong-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-zhang-weixiong/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-zhang-weixiong/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-zhang-weixiong/",
+      "title": "港理工医疗科技及资讯学系 · ZHANG Weixiong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d7e1d646abb2e45091500a52ed264e86b967b00c3abdce7a26970c6cc3fe5535",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-hti-prof-zou-xiang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-zou-xiang/",
+      "originalUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-zou-xiang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-zou-xiang/",
+      "title": "港理工医疗科技及资讯学系 · ZOU Xiang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bbbab70b90c7b8a808977a908186d1c8676596b47c3aa920636422c639fcf957",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "polyu-hti-academic-staff",
+      "universityId": "polyu",
+      "unit": "医疗科技及资讯学系（Department of Health Technology and Informatics）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/",
+      "sourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Academic Staff 页面共 52 条链接：51 位已逐页实读核验入库/关联，1 条未返回正文暂标未读。",
+      "profileLinksObserved": 52,
+      "census": {
+        "observedTotal": 52,
+        "profilesRead": 51,
+        "profilesFailed": 1,
+        "pendingReasonCounts": {
+          "http_fetch_error": 1
+        },
+        "entries": [
+          {
+            "name": "CAI Yin, David",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-cai-david-yin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-cai-david-yin-profile-20261203",
+            "facultyId": "polyu-hti-dr-cai-david-yin"
+          },
+          {
+            "name": "CHAN Wing Chi, Lawrence",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chan-lawrence-wc/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-chan-lawrence-wc-profile-20261203",
+            "facultyId": "polyu-hti-dr-chan-lawrence-wc"
+          },
+          {
+            "name": "Dr CHEN Junyi, Jerry",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chen-junyi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-chen-junyi-profile-20261203",
+            "facultyId": "polyu-hti-dr-chen-junyi"
+          },
+          {
+            "name": "CHENG King Yip, Kenneth",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-cheng-kenneth-ky/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-cheng-kenneth-ky-profile-20261203",
+            "facultyId": "polyu-hti-dr-cheng-kenneth-ky"
+          },
+          {
+            "name": "Dr Chileka CHIYANIKA",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chileka-chiyanika/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-chileka-chiyanika-profile-20261203",
+            "facultyId": "polyu-hti-dr-chileka-chiyanika"
+          },
+          {
+            "name": "Dr CHOW Wang Ngai, Franklin",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chow-franklin-wn/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-chow-franklin-wn-profile-20261203",
+            "facultyId": "polyu-hti-dr-chow-franklin-wn"
+          },
+          {
+            "name": "Dr DI Da",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-di-da/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-di-da-profile-20261203",
+            "facultyId": "polyu-hti-dr-di-da"
+          },
+          {
+            "name": "Dr JI Hui",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ji-hui/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-ji-hui-profile-20261203",
+            "facultyId": "polyu-hti-dr-ji-hui"
+          },
+          {
+            "name": "Dr LEE Wing Tung, Annie",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lee-annie-wt/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-lee-annie-wt-profile-20261203",
+            "facultyId": "polyu-hti-dr-lee-annie-wt"
+          },
+          {
+            "name": "Dr LEUNG Kim Hung, George",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-leung-george-kh/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-leung-george-kh-profile-20261203",
+            "facultyId": "polyu-hti-dr-leung-george-kh"
+          },
+          {
+            "name": "Dr LEUNG Wan Shun, Vincent",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-leung-vincent-ws/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-leung-vincent-ws-profile-20261203",
+            "facultyId": "polyu-hti-dr-leung-vincent-ws"
+          },
+          {
+            "name": "Dr LIN Huige",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-huige/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-lin-huige-profile-20261203",
+            "facultyId": "polyu-hti-dr-lin-huige"
+          },
+          {
+            "name": "LIN Liang-ting",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-liang-ting/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-lin-liang-ting-profile-20261203",
+            "facultyId": "polyu-hti-dr-lin-liang-ting"
+          },
+          {
+            "name": "Dr LIN Ling",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-ling/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-lin-ling-profile-20261203",
+            "facultyId": "polyu-hti-dr-lin-ling"
+          },
+          {
+            "name": "Dr LIU Chenyang",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-liu-chenyang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-liu-chenyang-profile-20261203",
+            "facultyId": "polyu-hti-dr-liu-chenyang"
+          },
+          {
+            "name": "Dr LONG Kekao",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-long-kekao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-long-kekao-profile-20261203",
+            "facultyId": "polyu-hti-dr-long-kekao"
+          },
+          {
+            "name": "Dr REN Ge, Gary",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ren-gary/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-ren-gary-profile-20261203",
+            "facultyId": "polyu-hti-dr-ren-gary"
+          },
+          {
+            "name": "Dr Jordy Evan SULAIMAN",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-sulaiman/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-sulaiman-profile-20261203",
+            "facultyId": "polyu-hti-dr-sulaiman"
+          },
+          {
+            "name": "Dr TENG Xinzhi",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-teng-xinzhi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-teng-xinzhi-profile-20261203",
+            "facultyId": "polyu-hti-dr-teng-xinzhi"
+          },
+          {
+            "name": "WONG Chi Ming",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-wong-chi-ming/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-wong-chi-ming-profile-20261203",
+            "facultyId": "polyu-hti-dr-wong-chi-ming"
+          },
+          {
+            "name": "Dr XIONG Qing",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-xiong-qing/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-xiong-qing-profile-20261203",
+            "facultyId": "polyu-hti-dr-xiong-qing"
+          },
+          {
+            "name": "Dr ZHANG Fan",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-zhang-fan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-zhang-fan-profile-20261203",
+            "facultyId": "polyu-hti-dr-zhang-fan"
+          },
+          {
+            "name": "Dr CHEN Ziman",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ziman-chen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-dr-ziman-chen-profile-20261203",
+            "facultyId": "polyu-hti-dr-ziman-chen"
+          },
+          {
+            "name": "Mr Ng Man Hay, Ivan",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-ivan-ng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-mr-ivan-ng-profile-20261203",
+            "facultyId": "polyu-hti-mr-ivan-ng"
+          },
+          {
+            "name": "Mr LEE Kwok Wai, Eric",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-lee-eric-kw/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-mr-lee-eric-kw-profile-20261203",
+            "facultyId": "polyu-hti-mr-lee-eric-kw"
+          },
+          {
+            "name": "Mr WONG Wa Sang, Watson",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-watson-wong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-mr-watson-wong-profile-20261203",
+            "facultyId": "polyu-hti-mr-watson-wong"
+          },
+          {
+            "name": "Mr WONG Wui Wing, Harry",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-wong-harry-ww/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-mr-wong-harry-ww-profile-20261203",
+            "facultyId": "polyu-hti-mr-wong-harry-ww"
+          },
+          {
+            "name": "Ms CHEUNG Sze Man, Gisele",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-cheung-gisele-sm/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-ms-cheung-gisele-sm-profile-20261203",
+            "facultyId": "polyu-hti-ms-cheung-gisele-sm"
+          },
+          {
+            "name": "Ms LEE Wai Man, Michelle",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-lee-michelle-wm/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-ms-lee-michelle-wm-profile-20261203",
+            "facultyId": "polyu-hti-ms-lee-michelle-wm"
+          },
+          {
+            "name": "Ms LUO Yu, Lesliee",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-luo-lesliee-y/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-ms-luo-lesliee-y-profile-20261203",
+            "facultyId": "polyu-hti-ms-luo-lesliee-y"
+          },
+          {
+            "name": "Ms SO Kit Ming, Moon",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-so-moon-km/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-ms-so-moon-km-profile-20261203",
+            "facultyId": "polyu-hti-ms-so-moon-km"
+          },
+          {
+            "name": "Ms WU Lai Han, Daphne",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-wu-daphne-lh/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-ms-wu-daphne-lh-profile-20261203",
+            "facultyId": "polyu-hti-ms-wu-daphne-lh"
+          },
+          {
+            "name": "CAI Jing",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-cai-jing/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-cai-jing-profile-20261203",
+            "facultyId": "polyu-hti-prof-cai-jing"
+          },
+          {
+            "name": "HE Mingguang",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-he-mingguang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-he-mingguang-profile-20261203",
+            "facultyId": "polyu-hti-prof-he-mingguang"
+          },
+          {
+            "name": "HUANG Chien-ling",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-huang-chien-ling/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-huang-chien-ling-profile-20261203",
+            "facultyId": "polyu-hti-prof-huang-chien-ling"
+          },
+          {
+            "name": "JIN Ling, Nathanael",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-jin-ling/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-jin-ling-profile-20261203",
+            "facultyId": "polyu-hti-prof-jin-ling"
+          },
+          {
+            "name": "LAW Ka Wai, Helen",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-law-helen-kw/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-law-helen-kw-profile-20261203",
+            "facultyId": "polyu-hti-prof-law-helen-kw"
+          },
+          {
+            "name": "LEE Cheuk-Lun, Keith",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-lee-keith/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-lee-keith-profile-20261203",
+            "facultyId": "polyu-hti-prof-lee-keith"
+          },
+          {
+            "name": "LEE Wee Yee, Shara",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-lee-shara-wy/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-lee-shara-wy-profile-20261203",
+            "facultyId": "polyu-hti-prof-lee-shara-wy"
+          },
+          {
+            "name": "LEUNG Hang Mei, Polly",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-leung-polly-hm/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-leung-polly-hm-profile-20261203",
+            "facultyId": "polyu-hti-prof-leung-polly-hm"
+          },
+          {
+            "name": "LI Hoi Yee, Gloria",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-li-hoi-yee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-li-hoi-yee-profile-20261203",
+            "facultyId": "polyu-hti-prof-li-hoi-yee"
+          },
+          {
+            "name": "LI Tian",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-li-tian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-li-tian-profile-20261203",
+            "facultyId": "polyu-hti-prof-li-tian"
+          },
+          {
+            "name": "LIU Guanshu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-liu-guanshu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-liu-guanshu-profile-20261203",
+            "facultyId": "polyu-hti-prof-liu-guanshu"
+          },
+          {
+            "name": "MA Chun Hang, Alvin",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-ma-alvin-ch/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-ma-alvin-ch-profile-20261203",
+            "facultyId": "polyu-hti-prof-ma-alvin-ch"
+          },
+          {
+            "name": "QIU Anqi",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-qiu-anqi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-qiu-anqi-profile-20261203",
+            "facultyId": "polyu-hti-prof-qiu-anqi"
+          },
+          {
+            "name": "SIU Kit Hang, Gilman",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-siu-gilman-kh/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-siu-gilman-kh-profile-20261203",
+            "facultyId": "polyu-hti-prof-siu-gilman-kh"
+          },
+          {
+            "name": "YING Tin Cheung, Michael",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-ying-michael-tc/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-ying-michael-tc-profile-20261203",
+            "facultyId": "polyu-hti-prof-ying-michael-tc"
+          },
+          {
+            "name": "YIP Shea Ping",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-yip-shea-ping/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-yip-shea-ping-profile-20261203",
+            "facultyId": "polyu-hti-prof-yip-shea-ping"
+          },
+          {
+            "name": "YOO Jung Sun",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-yoo-jung-sun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-yoo-jung-sun-profile-20261203",
+            "facultyId": "polyu-hti-prof-yoo-jung-sun"
+          },
+          {
+            "name": "ZHANG Weixiong",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-zhang-weixiong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-zhang-weixiong-profile-20261203",
+            "facultyId": "polyu-fcms-bd617bcc4dccf1"
+          },
+          {
+            "name": "ZOU Xiang",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-zou-xiang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-hti-prof-zou-xiang-profile-20261203",
+            "facultyId": "polyu-hti-prof-zou-xiang"
+          },
+          {
+            "name": "Profile",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/profile/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人页 HTTP 请求未返回正文（HTTP Error 404: Not Found）。"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "医疗科技及资讯学系（Department of Health Technology and Informatics）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/hti/people/academic-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "scopeNote": "52 条中 51 位逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "polyu-hti-dr-cai-david-yin",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "CAI Yin, David",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-cai-david-yin/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-cai-david-yin/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-cai-david-yin-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-cai-david-yin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-cai-david-yin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-chan-lawrence-wc",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "CHAN Wing Chi, Lawrence",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chan-lawrence-wc/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chan-lawrence-wc/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-chan-lawrence-wc-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-chan-lawrence-wc-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-chan-lawrence-wc-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-chen-junyi",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr CHEN Junyi, Jerry",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chen-junyi/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chen-junyi/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-chen-junyi-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-chen-junyi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-chen-junyi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-cheng-kenneth-ky",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "CHENG King Yip, Kenneth",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-cheng-kenneth-ky/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-cheng-kenneth-ky/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-cheng-kenneth-ky-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-cheng-kenneth-ky-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-cheng-kenneth-ky-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-chileka-chiyanika",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr Chileka CHIYANIKA",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chileka-chiyanika/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chileka-chiyanika/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-chileka-chiyanika-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-chileka-chiyanika-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-chileka-chiyanika-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-chow-franklin-wn",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr CHOW Wang Ngai, Franklin",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chow-franklin-wn/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-chow-franklin-wn/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-chow-franklin-wn-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-chow-franklin-wn-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-chow-franklin-wn-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-di-da",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr DI Da",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-di-da/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-di-da/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-di-da-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-di-da-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-di-da-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-ji-hui",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr JI Hui",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ji-hui/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ji-hui/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-ji-hui-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-ji-hui-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-ji-hui-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-lee-annie-wt",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr LEE Wing Tung, Annie",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lee-annie-wt/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lee-annie-wt/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-lee-annie-wt-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-lee-annie-wt-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-lee-annie-wt-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-leung-george-kh",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr LEUNG Kim Hung, George",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-leung-george-kh/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-leung-george-kh/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-leung-george-kh-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-leung-george-kh-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-leung-george-kh-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-leung-vincent-ws",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr LEUNG Wan Shun, Vincent",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-leung-vincent-ws/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-leung-vincent-ws/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-leung-vincent-ws-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-leung-vincent-ws-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-leung-vincent-ws-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-lin-huige",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr LIN Huige",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-huige/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-huige/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-lin-huige-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-lin-huige-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-lin-huige-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-lin-liang-ting",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "LIN Liang-ting",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-liang-ting/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-liang-ting/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-lin-liang-ting-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-lin-liang-ting-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-lin-liang-ting-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-lin-ling",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr LIN Ling",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-ling/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-lin-ling/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-lin-ling-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-lin-ling-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-lin-ling-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-liu-chenyang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr LIU Chenyang",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-liu-chenyang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-liu-chenyang/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-liu-chenyang-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-liu-chenyang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-liu-chenyang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-long-kekao",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr LONG Kekao",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-long-kekao/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-long-kekao/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-long-kekao-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-long-kekao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-long-kekao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-ren-gary",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr REN Ge, Gary",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ren-gary/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ren-gary/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-ren-gary-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-ren-gary-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-ren-gary-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-sulaiman",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr Jordy Evan SULAIMAN",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-sulaiman/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-sulaiman/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-sulaiman-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-sulaiman-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-sulaiman-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-teng-xinzhi",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr TENG Xinzhi",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-teng-xinzhi/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-teng-xinzhi/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-teng-xinzhi-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-teng-xinzhi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-teng-xinzhi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-wong-chi-ming",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "WONG Chi Ming",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-wong-chi-ming/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-wong-chi-ming/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-wong-chi-ming-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-wong-chi-ming-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-wong-chi-ming-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-xiong-qing",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr XIONG Qing",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-xiong-qing/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-xiong-qing/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-xiong-qing-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-xiong-qing-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-xiong-qing-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-zhang-fan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr ZHANG Fan",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-zhang-fan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-zhang-fan/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-zhang-fan-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-zhang-fan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-zhang-fan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-dr-ziman-chen",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr CHEN Ziman",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ziman-chen/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/dr-ziman-chen/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-dr-ziman-chen-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-dr-ziman-chen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-dr-ziman-chen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-mr-ivan-ng",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Mr Ng Man Hay, Ivan",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-ivan-ng/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-ivan-ng/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-mr-ivan-ng-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-mr-ivan-ng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-mr-ivan-ng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-mr-lee-eric-kw",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Mr LEE Kwok Wai, Eric",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-lee-eric-kw/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-lee-eric-kw/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-mr-lee-eric-kw-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-mr-lee-eric-kw-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-mr-lee-eric-kw-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-mr-watson-wong",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Mr WONG Wa Sang, Watson",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-watson-wong/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-watson-wong/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-mr-watson-wong-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-mr-watson-wong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-mr-watson-wong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-mr-wong-harry-ww",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Mr WONG Wui Wing, Harry",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-wong-harry-ww/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/mr-wong-harry-ww/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-mr-wong-harry-ww-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-mr-wong-harry-ww-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-mr-wong-harry-ww-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-ms-cheung-gisele-sm",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Ms CHEUNG Sze Man, Gisele",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-cheung-gisele-sm/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-cheung-gisele-sm/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-ms-cheung-gisele-sm-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-ms-cheung-gisele-sm-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-ms-cheung-gisele-sm-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-ms-lee-michelle-wm",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Ms LEE Wai Man, Michelle",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-lee-michelle-wm/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-lee-michelle-wm/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-ms-lee-michelle-wm-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-ms-lee-michelle-wm-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-ms-lee-michelle-wm-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-ms-luo-lesliee-y",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Ms LUO Yu, Lesliee",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-luo-lesliee-y/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-luo-lesliee-y/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-ms-luo-lesliee-y-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-ms-luo-lesliee-y-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-ms-luo-lesliee-y-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-ms-so-moon-km",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Ms SO Kit Ming, Moon",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-so-moon-km/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-so-moon-km/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-ms-so-moon-km-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-ms-so-moon-km-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-ms-so-moon-km-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-ms-wu-daphne-lh",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Ms WU Lai Han, Daphne",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-wu-daphne-lh/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/ms-wu-daphne-lh/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-ms-wu-daphne-lh-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-ms-wu-daphne-lh-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-ms-wu-daphne-lh-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-prof-cai-jing",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "CAI Jing",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-cai-jing/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-cai-jing/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-prof-cai-jing-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-cai-jing-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-prof-cai-jing-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-prof-he-mingguang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "HE Mingguang",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-he-mingguang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-he-mingguang/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-prof-he-mingguang-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-he-mingguang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-prof-he-mingguang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-prof-huang-chien-ling",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "HUANG Chien-ling",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-huang-chien-ling/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-huang-chien-ling/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-prof-huang-chien-ling-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-huang-chien-ling-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-prof-huang-chien-ling-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-prof-jin-ling",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "JIN Ling, Nathanael",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-jin-ling/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-jin-ling/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-prof-jin-ling-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-jin-ling-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-prof-jin-ling-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-prof-law-helen-kw",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "LAW Ka Wai, Helen",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-law-helen-kw/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-law-helen-kw/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-prof-law-helen-kw-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-law-helen-kw-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-prof-law-helen-kw-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-prof-lee-keith",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "LEE Cheuk-Lun, Keith",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-lee-keith/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-lee-keith/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-prof-lee-keith-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-lee-keith-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-prof-lee-keith-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-prof-lee-shara-wy",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "LEE Wee Yee, Shara",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-lee-shara-wy/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-lee-shara-wy/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-prof-lee-shara-wy-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-lee-shara-wy-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-prof-lee-shara-wy-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-prof-leung-polly-hm",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "LEUNG Hang Mei, Polly",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-leung-polly-hm/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-leung-polly-hm/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-prof-leung-polly-hm-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-leung-polly-hm-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-prof-leung-polly-hm-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-prof-li-hoi-yee",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "LI Hoi Yee, Gloria",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-li-hoi-yee/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-li-hoi-yee/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-prof-li-hoi-yee-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-li-hoi-yee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-prof-li-hoi-yee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-prof-li-tian",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "LI Tian",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-li-tian/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-li-tian/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-prof-li-tian-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-li-tian-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-prof-li-tian-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-prof-liu-guanshu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "LIU Guanshu",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-liu-guanshu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-liu-guanshu/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-prof-liu-guanshu-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-liu-guanshu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-prof-liu-guanshu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-prof-ma-alvin-ch",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "MA Chun Hang, Alvin",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-ma-alvin-ch/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-ma-alvin-ch/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-prof-ma-alvin-ch-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-ma-alvin-ch-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-prof-ma-alvin-ch-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-prof-qiu-anqi",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "QIU Anqi",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-qiu-anqi/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-qiu-anqi/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-prof-qiu-anqi-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-qiu-anqi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-prof-qiu-anqi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-prof-siu-gilman-kh",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "SIU Kit Hang, Gilman",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-siu-gilman-kh/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-siu-gilman-kh/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-prof-siu-gilman-kh-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-siu-gilman-kh-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-prof-siu-gilman-kh-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-prof-ying-michael-tc",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "YING Tin Cheung, Michael",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-ying-michael-tc/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-ying-michael-tc/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-prof-ying-michael-tc-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-ying-michael-tc-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-prof-ying-michael-tc-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-prof-yip-shea-ping",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "YIP Shea Ping",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-yip-shea-ping/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-yip-shea-ping/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-prof-yip-shea-ping-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-yip-shea-ping-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-prof-yip-shea-ping-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-prof-yoo-jung-sun",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "YOO Jung Sun",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-yoo-jung-sun/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-yoo-jung-sun/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-prof-yoo-jung-sun-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-yoo-jung-sun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-prof-yoo-jung-sun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-hti-prof-zou-xiang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "ZOU Xiang",
+      "department": "医疗科技及资讯学系（Department of Health Technology and Informatics）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-zou-xiang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/hti/people/academic-staff/prof-zou-xiang/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Study at PolyU Menu People Academic Staff External Advisors and Honorary Adjunct Staff Department and Programme Leadership Technical Staff Administrative Staff Research Staff Re",
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-hti-prof-zou-xiang-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-zou-xiang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-hti-prof-zou-xiang-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "polyu-fcms-bd617bcc4dccf1",
+      "sourceIds": [
+        "polyu-hti-prof-zhang-weixiong-profile-20261203",
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-hti-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-hti-prof-zhang-weixiong-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "researchKeywords": [
+        "Department of Health Technology and Informatics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    }
+  ]
+}
