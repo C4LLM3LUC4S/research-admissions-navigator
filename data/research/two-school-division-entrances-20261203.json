@@ -1,0 +1,412 @@
+{
+  "collegeUnitIds": [
+    "cuhksz-6",
+    "hkust-6"
+  ],
+  "sources": [
+    {
+      "id": "cuhksz-music-research-degrees-20261203",
+      "title": "港中深音乐学院 · 研究型研究生",
+      "url": "https://music.cuhk.edu.cn/admission/programmes/research-postgraduate",
+      "originalUrl": "https://music.cuhk.edu.cn/admission/programmes/research-postgraduate",
+      "retrievedUrl": "https://music.cuhk.edu.cn/admission/programmes/research-postgraduate",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "ee048a7434186be6a8824cd8bbfd21efb0ec7e36cfbe12fb971d8a176ab4ce38",
+      "scope": "官网单页正文与该页所提供的导航。",
+      "claims": [
+        "院级总览列音乐表演博士、作曲与作曲技术理论博士及音乐学哲学硕士—博士衔接课程。"
+      ],
+      "knownIssues": [
+        "已读范围限于本页，入学轮次、指导资格和当期余位仍需查证。"
+      ],
+      "discoveredLinks": []
+    },
+    {
+      "id": "cuhksz-music-composition-home-20261203",
+      "title": "港中深音乐学院 · 作曲指挥学部",
+      "url": "https://music.cuhk.edu.cn/divisions/composition-and-conducting",
+      "originalUrl": "https://music.cuhk.edu.cn/divisions/composition-and-conducting",
+      "retrievedUrl": "https://music.cuhk.edu.cn/divisions/composition-and-conducting",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "10167d649f15141b05abca24f12ca8c9247666a16ca6ad50c35526e3e373cc0c",
+      "scope": "官网单页正文与该页所提供的导航。",
+      "claims": [
+        "作曲指挥学部官网已读，可在本页查看所列教师。研究型研究生入口由音乐学院统一提供。"
+      ],
+      "knownIssues": [
+        "已读范围限于本页，入学轮次、指导资格和当期余位仍需查证。"
+      ],
+      "discoveredLinks": [
+        "https://music.cuhk.edu.cn/admission/programmes/research-postgraduate"
+      ]
+    },
+    {
+      "id": "cuhksz-music-piano-home-20261203",
+      "title": "港中深音乐学院 · 钢琴与键盘学部",
+      "url": "https://music.cuhk.edu.cn/divisions/piano-and-keyboard",
+      "originalUrl": "https://music.cuhk.edu.cn/divisions/piano-and-keyboard",
+      "retrievedUrl": "https://music.cuhk.edu.cn/divisions/piano-and-keyboard",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "fb910e03d06e8cbd4dc25fb398470b486e81a58e5a4bbf95761bb4237913cd11",
+      "scope": "官网单页正文与该页所提供的导航。",
+      "claims": [
+        "钢琴与键盘学部官网已读，可在本页查看所列教师。研究型研究生入口由音乐学院统一提供。"
+      ],
+      "knownIssues": [
+        "已读范围限于本页，入学轮次、指导资格和当期余位仍需查证。"
+      ],
+      "discoveredLinks": [
+        "https://music.cuhk.edu.cn/admission/programmes/research-postgraduate"
+      ]
+    },
+    {
+      "id": "cuhksz-music-strings-home-20261203",
+      "title": "港中深音乐学院 · 管弦乐学部",
+      "url": "https://music.cuhk.edu.cn/divisions/strings-wind-brass-and-percussion",
+      "originalUrl": "https://music.cuhk.edu.cn/divisions/strings-wind-brass-and-percussion",
+      "retrievedUrl": "https://music.cuhk.edu.cn/divisions/strings-wind-brass-and-percussion",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "319ecce940e0b7c317043211f3611302a239a408d2c04046bca0eb975e32acbe",
+      "scope": "官网单页正文与该页所提供的导航。",
+      "claims": [
+        "管弦乐学部官网已读，可在本页查看所列教师。研究型研究生入口由音乐学院统一提供。"
+      ],
+      "knownIssues": [
+        "已读范围限于本页，入学轮次、指导资格和当期余位仍需查证。"
+      ],
+      "discoveredLinks": [
+        "https://music.cuhk.edu.cn/admission/programmes/research-postgraduate"
+      ]
+    },
+    {
+      "id": "cuhksz-music-opera-home-20261203",
+      "title": "港中深音乐学院 · 歌剧与声乐学部",
+      "url": "https://music.cuhk.edu.cn/divisions/opera-and-voice",
+      "originalUrl": "https://music.cuhk.edu.cn/divisions/opera-and-voice",
+      "retrievedUrl": "https://music.cuhk.edu.cn/divisions/opera-and-voice",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "a865db0dc63628953c3defe69811e51fea250c1abd33b97f12d66bc928383499",
+      "scope": "官网单页正文与该页所提供的导航。",
+      "claims": [
+        "歌剧与声乐学部官网已读，可在本页查看所列教师。研究型研究生入口由音乐学院统一提供。"
+      ],
+      "knownIssues": [
+        "已读范围限于本页，入学轮次、指导资格和当期余位仍需查证。"
+      ],
+      "discoveredLinks": [
+        "https://music.cuhk.edu.cn/admission/programmes/research-postgraduate"
+      ]
+    },
+    {
+      "id": "cuhksz-music-musicology-home-20261203",
+      "title": "港中深音乐学院 · 音乐学学部",
+      "url": "https://music.cuhk.edu.cn/divisions/musicology",
+      "originalUrl": "https://music.cuhk.edu.cn/divisions/musicology",
+      "retrievedUrl": "https://music.cuhk.edu.cn/divisions/musicology",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "d237d2d42b8765adc6db2da851fd14698dbbf88fc05c442b585f2f537bcbed3e",
+      "scope": "官网单页正文与该页所提供的导航。",
+      "claims": [
+        "音乐学学部官网已读，可在本页查看所列教师。研究型研究生入口由音乐学院统一提供。"
+      ],
+      "knownIssues": [
+        "已读范围限于本页，入学轮次、指导资格和当期余位仍需查证。"
+      ],
+      "discoveredLinks": [
+        "https://music.cuhk.edu.cn/admission/programmes/research-postgraduate"
+      ]
+    },
+    {
+      "id": "hkust-envr-home-20261203",
+      "title": "港科大环境及可持续发展学部",
+      "url": "https://envr.ust.hk/",
+      "originalUrl": "https://envr.ust.hk/",
+      "retrievedUrl": "https://envr.ust.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "ff310d8375417ac22c1bca881fdd367e1fa405fae10d9ee638f925b2fb3b36ee",
+      "scope": "官网单页正文与该页所提供的导航。",
+      "claims": [
+        "学部官网提供人员名录和两条研究学位路径。"
+      ],
+      "knownIssues": [
+        "已读范围限于本页，入学轮次、指导资格和当期余位仍需查证。"
+      ],
+      "discoveredLinks": [
+        "https://envr.ust.hk/our-division/people/faculty-staff.html",
+        "https://envr.ust.hk/programs/research-postgraduate-program/mphil-phd-in-aes/program-objective.html",
+        "https://envr.ust.hk/programs/research-postgraduate-program/mphil-phd-in-espm/program-objective.html"
+      ]
+    },
+    {
+      "id": "hkust-envr-aes-20261203",
+      "title": "港科大 · 大气环境科学 MPhil 与 PhD",
+      "url": "https://envr.ust.hk/programs/research-postgraduate-program/mphil-phd-in-aes/program-objective.html",
+      "originalUrl": "https://envr.ust.hk/programs/research-postgraduate-program/mphil-phd-in-aes/program-objective.html",
+      "retrievedUrl": "https://envr.ust.hk/programs/research-postgraduate-program/mphil-phd-in-aes/program-objective.html",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "aedbf85f0a39e8b06b12ede12de8f18c92845a3bc77c6222c62661096fc6339a",
+      "scope": "官网单页正文与该页所提供的导航。",
+      "claims": [
+        "官方页分别说明大气环境科学 MPhil 与 PhD 的研究训练目标。"
+      ],
+      "knownIssues": [
+        "已读范围限于本页，入学轮次、指导资格和当期余位仍需查证。"
+      ],
+      "discoveredLinks": []
+    },
+    {
+      "id": "hkust-envr-espm-20261203",
+      "title": "港科大 · 环境科学、政策与管理 MPhil 与 PhD",
+      "url": "https://envr.ust.hk/programs/research-postgraduate-program/mphil-phd-in-espm/program-objective.html",
+      "originalUrl": "https://envr.ust.hk/programs/research-postgraduate-program/mphil-phd-in-espm/program-objective.html",
+      "retrievedUrl": "https://envr.ust.hk/programs/research-postgraduate-program/mphil-phd-in-espm/program-objective.html",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "f9f1174461e80e4c0c7fca14572d5724785a25d7444c021a9172a86e281d2515",
+      "scope": "官网单页正文与该页所提供的导航。",
+      "claims": [
+        "官方页分别说明环境科学、政策与管理 MPhil 与 PhD 的培养目标。"
+      ],
+      "knownIssues": [
+        "已读范围限于本页，入学轮次、指导资格和当期余位仍需查证。"
+      ],
+      "discoveredLinks": []
+    }
+  ],
+  "followups": [
+    {
+      "url": "https://music.cuhk.edu.cn/divisions/composition-and-conducting",
+      "retrievedUrl": "https://music.cuhk.edu.cn/divisions/composition-and-conducting",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "10167d649f15141b05abca24f12ca8c9247666a16ca6ad50c35526e3e373cc0c",
+      "sourceIds": [
+        "cuhksz-music-composition-home-20261203"
+      ],
+      "summary": "作曲指挥学部官网已读，可在本页查看所列教师。研究型研究生入口由音乐学院统一提供。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "音乐学院研究型研究生总览",
+          "url": "https://music.cuhk.edu.cn/admission/programmes/research-postgraduate",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "cuhksz-music-research-degrees-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "院级总览列音乐表演博士、作曲与作曲技术理论博士及音乐学哲学硕士—博士衔接课程。"
+        }
+      ]
+    },
+    {
+      "url": "https://music.cuhk.edu.cn/divisions/piano-and-keyboard",
+      "retrievedUrl": "https://music.cuhk.edu.cn/divisions/piano-and-keyboard",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "fb910e03d06e8cbd4dc25fb398470b486e81a58e5a4bbf95761bb4237913cd11",
+      "sourceIds": [
+        "cuhksz-music-piano-home-20261203"
+      ],
+      "summary": "钢琴与键盘学部官网已读，可在本页查看所列教师。研究型研究生入口由音乐学院统一提供。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "音乐学院研究型研究生总览",
+          "url": "https://music.cuhk.edu.cn/admission/programmes/research-postgraduate",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "cuhksz-music-research-degrees-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "院级总览列音乐表演博士、作曲与作曲技术理论博士及音乐学哲学硕士—博士衔接课程。"
+        }
+      ]
+    },
+    {
+      "url": "https://music.cuhk.edu.cn/divisions/strings-wind-brass-and-percussion",
+      "retrievedUrl": "https://music.cuhk.edu.cn/divisions/strings-wind-brass-and-percussion",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "319ecce940e0b7c317043211f3611302a239a408d2c04046bca0eb975e32acbe",
+      "sourceIds": [
+        "cuhksz-music-strings-home-20261203"
+      ],
+      "summary": "管弦乐学部官网已读，可在本页查看所列教师。研究型研究生入口由音乐学院统一提供。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "音乐学院研究型研究生总览",
+          "url": "https://music.cuhk.edu.cn/admission/programmes/research-postgraduate",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "cuhksz-music-research-degrees-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "院级总览列音乐表演博士、作曲与作曲技术理论博士及音乐学哲学硕士—博士衔接课程。"
+        }
+      ]
+    },
+    {
+      "url": "https://music.cuhk.edu.cn/divisions/opera-and-voice",
+      "retrievedUrl": "https://music.cuhk.edu.cn/divisions/opera-and-voice",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "a865db0dc63628953c3defe69811e51fea250c1abd33b97f12d66bc928383499",
+      "sourceIds": [
+        "cuhksz-music-opera-home-20261203"
+      ],
+      "summary": "歌剧与声乐学部官网已读，可在本页查看所列教师。研究型研究生入口由音乐学院统一提供。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "音乐学院研究型研究生总览",
+          "url": "https://music.cuhk.edu.cn/admission/programmes/research-postgraduate",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "cuhksz-music-research-degrees-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "院级总览列音乐表演博士、作曲与作曲技术理论博士及音乐学哲学硕士—博士衔接课程。"
+        }
+      ]
+    },
+    {
+      "url": "https://music.cuhk.edu.cn/divisions/musicology",
+      "retrievedUrl": "https://music.cuhk.edu.cn/divisions/musicology",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "d237d2d42b8765adc6db2da851fd14698dbbf88fc05c442b585f2f537bcbed3e",
+      "sourceIds": [
+        "cuhksz-music-musicology-home-20261203"
+      ],
+      "summary": "音乐学学部官网已读，可在本页查看所列教师。研究型研究生入口由音乐学院统一提供。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "音乐学院研究型研究生总览",
+          "url": "https://music.cuhk.edu.cn/admission/programmes/research-postgraduate",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "cuhksz-music-research-degrees-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "院级总览列音乐表演博士、作曲与作曲技术理论博士及音乐学哲学硕士—博士衔接课程。"
+        }
+      ]
+    },
+    {
+      "url": "https://envr.ust.hk/",
+      "retrievedUrl": "https://envr.ust.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "ff310d8375417ac22c1bca881fdd367e1fa405fae10d9ee638f925b2fb3b36ee",
+      "sourceIds": [
+        "hkust-envr-home-20261203"
+      ],
+      "summary": "学部官网提供人员名录和两条研究学位路径。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "人员名录",
+          "url": "https://envr.ust.hk/our-division/people/faculty-staff.html",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "大气环境科学 MPhil 与 PhD",
+          "url": "https://envr.ust.hk/programs/research-postgraduate-program/mphil-phd-in-aes/program-objective.html",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "hkust-envr-aes-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "官方页分别说明大气环境科学 MPhil 与 PhD 的研究训练目标。"
+        },
+        {
+          "label": "环境科学、政策与管理 MPhil 与 PhD",
+          "url": "https://envr.ust.hk/programs/research-postgraduate-program/mphil-phd-in-espm/program-objective.html",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "hkust-envr-espm-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "官方页分别说明环境科学、政策与管理 MPhil 与 PhD 的培养目标。"
+        }
+      ]
+    }
+  ]
+}

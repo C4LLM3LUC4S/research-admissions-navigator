@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a57",
-  "stage": "alpha57_cuhk_arts_recovered_entrances",
+  "version": "0.1.0a58",
+  "stage": "alpha58_two_school_division_entrances",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -10,14 +10,14 @@
     "programme_or_route_cards": 192,
     "degree_routes": 326,
     "faculty": 2691,
-    "official_sources": 4451,
+    "official_sources": 4460,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
     "official_directory_entries": 158,
     "teacher_linked_sources": 963,
-    "total_sources": 5390,
+    "total_sources": 5399,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,10 +502,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "重新核读港中文文学院的人类学、艺术和音乐三个学系官网。",
-    "保留人类学系和音乐系旧官网的跳转记录，新增三个学系的教师名录入口及四个已核读的研究学位页面。"
+    "核读港中深音乐学院五个学部官网，提供学院统一的研究型研究生入口。",
+    "核读港科大环境及可持续发展学部官网，以及大气环境科学、环境科学政策与管理两条研究学位路径。"
   ],
-  "catalogue_snapshot": "sha256:e8cee68dc3f754397c5144f2375a70545c3eae551523b677b086175fe9a31fa3",
+  "catalogue_snapshot": "sha256:3cb7d2b026ebd35f7293e2b8a38962c0fc4c6477912e7f3decb7325f533fc660",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
