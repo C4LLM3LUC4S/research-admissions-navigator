@@ -1,0 +1,590 @@
+{
+  "collegeUnitId": "polyu-6",
+  "sources": [
+    {
+      "id": "polyu-aih-staff-dir-20261203",
+      "url": "https://www.polyu.edu.hk/aih/people/academic-staff/",
+      "originalUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/",
+      "retrievedUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/",
+      "title": "港理工人工智能与人文科学学部（Division of Artificial Intelligence and the Humanities）· Academic Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "59d7e9386354f4073f726424a8f061643f61594adb0b081de443cbcdc4eed39f",
+      "scope": "学系官网 Academic Staff 页面共 8 条个人页链接已逐页核读（成功读取者入库或关联既有档案，无法访问者保留未读状态）。",
+      "claims": [
+        "官网 Academic Staff 页面共列 8 条个人页链接，已逐页核读可访问之官方个人页原始 HTTP 正文。"
+      ],
+      "knownIssues": [
+        "名录列名及实务教授/教学系列/临床导师/研究助理教授岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.polyu.edu.hk/aih/people/academic-staff/di-zou/",
+        "https://www.polyu.edu.hk/aih/people/academic-staff/emmanuele-chersoni/",
+        "https://www.polyu.edu.hk/aih/people/academic-staff/hai-hu/",
+        "https://www.polyu.edu.hk/aih/people/academic-staff/hualou-liang/",
+        "https://www.polyu.edu.hk/aih/people/academic-staff/kanglong-liu/",
+        "https://www.polyu.edu.hk/aih/people/academic-staff/lin-du/",
+        "https://www.polyu.edu.hk/aih/people/academic-staff/qing-pei/",
+        "https://www.polyu.edu.hk/aih/people/academic-staff/shaonan-wang/"
+      ]
+    },
+    {
+      "id": "polyu-aih-di-zou-profile-20261203",
+      "url": "https://www.polyu.edu.hk/aih/people/academic-staff/di-zou/",
+      "originalUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/di-zou/",
+      "retrievedUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/di-zou/",
+      "title": "港理工人工智能与人文科学学部 · Di ZOU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "592e5ea96cc7dfb5b0cf1309cab46f7386a407dbe53739be4a79805f48ae11fc",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Support Staff Study Taught Postgraduate Programme Master of Science in Generative AI and the Humanities (MScGAH) Research Postgrad"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-aih-emmanuele-chersoni-profile-20261203",
+      "url": "https://www.polyu.edu.hk/aih/people/academic-staff/emmanuele-chersoni/",
+      "originalUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/emmanuele-chersoni/",
+      "retrievedUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/emmanuele-chersoni/",
+      "title": "港理工人工智能与人文科学学部 · Emmanuele CHERSONI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7fbcef792c10014e8cd90417e1756a4a3275dade3b95d35d15d33f48a88cbee1",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Assistant Professor；官网研究概述：Prof. Emmanuele Chersoni obtained a joint PhD degree in Language Sciences from Aix-Marseille University (France) and the University of Pisa (Italy). His research is at the intersection between theoretical linguistics, co"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-aih-hai-hu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/aih/people/academic-staff/hai-hu/",
+      "originalUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/hai-hu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/hai-hu/",
+      "title": "港理工人工智能与人文科学学部 · Hai HU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5d308076734cd21827c3f01120f117d596171ade3aacfce73a045c505a7ec863",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Assistant Professor；官网研究概述：Hai Hu is a computational linguist. He received his PhD in Computational Linguistics from Indiana University Bloomington in 2021 (with a minor in Cognitive Science), and his BA and MA in English/Linguistics from Renmin U"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-aih-hualou-liang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/aih/people/academic-staff/hualou-liang/",
+      "originalUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/hualou-liang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/hualou-liang/",
+      "title": "港理工人工智能与人文科学学部 · Hualou LIANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "30fbe2ecdacfec41751d795f3cd12f81d4a6a7c811803cedb85a16ba0bf767df",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：in Humanities and Technology, Chair Professor of Neuroscience and Artificial Intelligence Location HHB717 Phone +852 2766 7697 mail hualou.liang@polyu.edu.hk stream The Liang Lab PolyU Scholars Hub SCOPUS ID Privacy Poli"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-aih-kanglong-liu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/aih/people/academic-staff/kanglong-liu/",
+      "originalUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/kanglong-liu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/kanglong-liu/",
+      "title": "港理工人工智能与人文科学学部 · Kanglong LIU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d554a3fb71eb3884bc9bdc58cf19645d8b42c4d96ca7bda1b2d865ae0d094e4c",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Kanglong Liu is currently Associate Professor of Department of Language Science and Technology, The Hong Kong Polytechnic University. He specializes in empirical approaches to translation studies, translation teaching, c"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-aih-lin-du-profile-20261203",
+      "url": "https://www.polyu.edu.hk/aih/people/academic-staff/lin-du/",
+      "originalUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/lin-du/",
+      "retrievedUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/lin-du/",
+      "title": "港理工人工智能与人文科学学部 · Lin DU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "125a7ff8913b8432a3f992d521a5224a0a8c22db9680fba8cc2cf96442be415a",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Lin Du is an Assistant Professor (Presidential Young Scholar) with a joint appointment in the Department of Chinese History and Culture (CHC) and the Division of Artificial Intelligence and the Humanities (AIH) at The Ho"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-aih-qing-pei-profile-20261203",
+      "url": "https://www.polyu.edu.hk/aih/people/academic-staff/qing-pei/",
+      "originalUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/qing-pei/",
+      "retrievedUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/qing-pei/",
+      "title": "港理工人工智能与人文科学学部 · Qing PEI Associate Dean (FH), 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5698e7a39e72fcdaca4f431ce872048838bd8f17175ff8a70c5d03276f4179fe",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Associate Head (AIH) & Associate Professor, Presidential Young Scholar；官网研究概述：Dr Qing Pei joined the Department of Land Surveying and Geo-Informatics, the Hong Kong Polytechnic University as Associate Professor in 2023. He is also jointly employed by the Department of Chinese History and Culture. "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-aih-shaonan-wang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/aih/people/academic-staff/shaonan-wang/",
+      "originalUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/shaonan-wang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/shaonan-wang/",
+      "title": "港理工人工智能与人文科学学部 · Shaonan WANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7c6b522911dd3f27c084695da95eea19085343c2ab51b9cd55614ead5af9b323",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Assistant Professor, Presidential Young Scholar；官网研究概述：My research operates at the intersection of artificial intelligence and neuroscience, pursuing two complementary directions: AI for neuroscience and neuroscience for AI. In the first stream, I investigate the neural mech"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "polyu-aih-academic-staff",
+      "universityId": "polyu",
+      "unit": "人工智能与人文科学学部（Division of Artificial Intelligence and the Humanities）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/aih/people/academic-staff/",
+      "sourceIds": [
+        "polyu-aih-staff-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Academic Staff 页面共 8 条链接：8 位已逐页实读核验入库/关联，0 条未返回正文暂标未读。",
+      "profileLinksObserved": 8,
+      "census": {
+        "observedTotal": 8,
+        "profilesRead": 8,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Di ZOU",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/di-zou/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-aih-di-zou-profile-20261203",
+            "facultyId": "polyu-aih-di-zou"
+          },
+          {
+            "name": "Emmanuele CHERSONI",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/emmanuele-chersoni/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-aih-emmanuele-chersoni-profile-20261203",
+            "facultyId": "polyu-aih-emmanuele-chersoni"
+          },
+          {
+            "name": "Hai HU",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/hai-hu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-aih-hai-hu-profile-20261203",
+            "facultyId": "polyu-aih-hai-hu"
+          },
+          {
+            "name": "Hualou LIANG",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/hualou-liang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-aih-hualou-liang-profile-20261203",
+            "facultyId": "polyu-fcms-46f881a3808d84"
+          },
+          {
+            "name": "Kanglong LIU",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/kanglong-liu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-aih-kanglong-liu-profile-20261203",
+            "facultyId": "polyu-aih-kanglong-liu"
+          },
+          {
+            "name": "Lin DU",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/lin-du/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-aih-lin-du-profile-20261203",
+            "facultyId": "polyu-aih-lin-du"
+          },
+          {
+            "name": "Qing PEI Associate Dean (FH),",
+            "directoryPosition": "Associate Head (AIH) & Associate Professor, Presidential Young Scholar",
+            "profileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/qing-pei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-aih-qing-pei-profile-20261203",
+            "facultyId": "polyu-aih-qing-pei"
+          },
+          {
+            "name": "Shaonan WANG",
+            "directoryPosition": "Assistant Professor, Presidential Young Scholar",
+            "profileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/shaonan-wang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-aih-shaonan-wang-profile-20261203",
+            "facultyId": "polyu-aih-shaonan-wang"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "人工智能与人文科学学部（Division of Artificial Intelligence and the Humanities）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/aih/people/academic-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "polyu-aih-staff-dir-20261203"
+      ],
+      "scopeNote": "8 条中 8 位逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "polyu-aih-di-zou",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Di ZOU",
+      "department": "人工智能与人文科学学部（Division of Artificial Intelligence and the Humanities）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/di-zou/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/di-zou/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Support Staff Study Taught Postgraduate Programme Master of Science in Generative AI and the Humanities (MScGAH) Research Postgraduate Programme Maste",
+      "researchKeywords": [
+        "Division of Artificial Intelligence and the Humanities"
+      ],
+      "topics": [
+        "人工智能",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-aih-di-zou-profile-20261203",
+        "polyu-aih-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-aih-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-aih-di-zou-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-aih-di-zou-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-aih-emmanuele-chersoni",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Emmanuele CHERSONI",
+      "department": "人工智能与人文科学学部（Division of Artificial Intelligence and the Humanities）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/emmanuele-chersoni/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/emmanuele-chersoni/",
+      "summary": "官网研究概述：Prof. Emmanuele Chersoni obtained a joint PhD degree in Language Sciences from Aix-Marseille University (France) and the University of Pisa (Italy). His research is at the intersection between theoretical linguistics, cognitive science and ",
+      "researchKeywords": [
+        "Division of Artificial Intelligence and the Humanities"
+      ],
+      "topics": [
+        "人工智能",
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-aih-emmanuele-chersoni-profile-20261203",
+        "polyu-aih-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-aih-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-aih-emmanuele-chersoni-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-aih-emmanuele-chersoni-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-aih-hai-hu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Hai HU",
+      "department": "人工智能与人文科学学部（Division of Artificial Intelligence and the Humanities）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/hai-hu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/hai-hu/",
+      "summary": "官网研究概述：Hai Hu is a computational linguist. He received his PhD in Computational Linguistics from Indiana University Bloomington in 2021 (with a minor in Cognitive Science), and his BA and MA in English/Linguistics from Renmin University of China. ",
+      "researchKeywords": [
+        "and his BA and"
+      ],
+      "topics": [
+        "人工智能",
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-aih-hai-hu-profile-20261203",
+        "polyu-aih-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-aih-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-aih-hai-hu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-aih-hai-hu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-aih-kanglong-liu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Kanglong LIU",
+      "department": "人工智能与人文科学学部（Division of Artificial Intelligence and the Humanities）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/kanglong-liu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/kanglong-liu/",
+      "summary": "官网研究概述：Kanglong Liu is currently Associate Professor of Department of Language Science and Technology, The Hong Kong Polytechnic University. He specializes in empirical approaches to translation studies, translation teaching, corpus-based translat",
+      "researchKeywords": [
+        "Division of Artificial Intelligence and the Humanities"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-aih-kanglong-liu-profile-20261203",
+        "polyu-aih-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-aih-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-aih-kanglong-liu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-aih-kanglong-liu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-aih-lin-du",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Lin DU",
+      "department": "人工智能与人文科学学部（Division of Artificial Intelligence and the Humanities）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/lin-du/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/lin-du/",
+      "summary": "官网研究概述：Lin Du is an Assistant Professor (Presidential Young Scholar) with a joint appointment in the Department of Chinese History and Culture (CHC) and the Division of Artificial Intelligence and the Humanities (AIH) at The Hong Kong Polytechnic ",
+      "researchKeywords": [
+        "Division of Artificial Intelligence and the Humanities"
+      ],
+      "topics": [
+        "人工智能",
+        "生物医学与健康",
+        "计算机视觉"
+      ],
+      "sourceIds": [
+        "polyu-aih-lin-du-profile-20261203",
+        "polyu-aih-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-aih-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-aih-lin-du-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-aih-lin-du-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-aih-qing-pei",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Qing PEI Associate Dean (FH),",
+      "department": "人工智能与人文科学学部（Division of Artificial Intelligence and the Humanities）",
+      "directoryRole": "Associate Head (AIH) & Associate Professor, Presidential Young Scholar",
+      "profileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/qing-pei/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/qing-pei/",
+      "summary": "官网研究概述：Dr Qing Pei joined the Department of Land Surveying and Geo-Informatics, the Hong Kong Polytechnic University as Associate Professor in 2023. He is also jointly employed by the Department of Chinese History and Culture. Before joining PolyU",
+      "researchKeywords": [
+        "Division of Artificial Intelligence and the Humanities"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-aih-qing-pei-profile-20261203",
+        "polyu-aih-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-aih-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-aih-qing-pei-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-aih-qing-pei-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-aih-shaonan-wang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Shaonan WANG",
+      "department": "人工智能与人文科学学部（Division of Artificial Intelligence and the Humanities）",
+      "directoryRole": "Assistant Professor, Presidential Young Scholar",
+      "profileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/shaonan-wang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/aih/people/academic-staff/shaonan-wang/",
+      "summary": "官网研究概述：My research operates at the intersection of artificial intelligence and neuroscience, pursuing two complementary directions: AI for neuroscience and neuroscience for AI. In the first stream, I investigate the neural mechanisms underlying la",
+      "researchKeywords": [
+        "Division of Artificial Intelligence and the Humanities"
+      ],
+      "topics": [
+        "人工智能",
+        "自然语言处理",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-aih-shaonan-wang-profile-20261203",
+        "polyu-aih-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-aih-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-aih-shaonan-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-aih-shaonan-wang-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "polyu-fcms-46f881a3808d84",
+      "sourceIds": [
+        "polyu-aih-hualou-liang-profile-20261203",
+        "polyu-aih-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-aih-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-aih-hualou-liang-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "researchKeywords": [
+        "in Humanities and Technology"
+      ],
+      "topics": [
+        "人工智能",
+        "生物医学与健康",
+        "人文与社会科学"
+      ]
+    }
+  ]
+}

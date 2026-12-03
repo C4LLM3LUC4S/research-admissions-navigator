@@ -1,0 +1,1787 @@
+{
+  "collegeUnitId": "polyu-5",
+  "sources": [
+    {
+      "id": "polyu-so-staff-dir-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/",
+      "title": "港理工眼科视光学院（School of Optometry）· Academic Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b83dbbbe6c5c60f0142d38413148431fe35f6fdb8bdb6e1fabf3a4f0f1f48726",
+      "scope": "学系官网 Academic Staff 页面共 26 条个人页链接已逐页核读（成功读取者入库或关联既有档案，无法访问者保留未读状态）。",
+      "claims": [
+        "官网 Academic Staff 页面共列 26 条个人页链接，已逐页核读可访问之官方个人页原始 HTTP 正文。"
+      ],
+      "knownIssues": [
+        "名录列名及实务教授/教学系列/临床导师/研究助理教授岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.polyu.edu.hk/so/people/academic-staff/allen-cheong/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/andrew-lam/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/chea-su-kee/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/chi-wai-do/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/danli-shi/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/dennis-tse/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/ellen-tan/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/feng-pan/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/george-woo/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/henry-chan/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/jeffrey-leung/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/jeremy-kang/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/jessica-neuville/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/jimmy-tse/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/jing-zhang/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/kai-yip-choi/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/ken-wan/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/lei-zhou/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/lydia-yu/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/maurice-yap/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/mingguang-he/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/rachel-chun/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/samantha-shan/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/thomas-lam/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/tina-lian/",
+        "https://www.polyu.edu.hk/so/people/academic-staff/yanxian-chen/"
+      ]
+    },
+    {
+      "id": "polyu-so-allen-cheong-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/allen-cheong/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/allen-cheong/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/allen-cheong/",
+      "title": "港理工眼科视光学院 · Allen CHEONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4f4339cc68ad6af20de4767b8721893f37b97185ba755239182a333a073c35db",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-andrew-lam-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/andrew-lam/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/andrew-lam/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/andrew-lam/",
+      "title": "港理工眼科视光学院 · Andrew LAM 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c715364d7c2b8569c67ee82631227bb960c8cd3154aaa08ad31ea8a45f8f8a55",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-chea-su-kee-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/chea-su-kee/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/chea-su-kee/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/chea-su-kee/",
+      "title": "港理工眼科视光学院 · KEE Chea-su 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c05f7d50fc0499dd2b06e788e618f9c53f82c0e798e564ed92784b8e9b854208",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-chi-wai-do-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/chi-wai-do/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/chi-wai-do/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/chi-wai-do/",
+      "title": "港理工眼科视光学院 · DO Chi-wai 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6ba98fd6b0405d76685b142730137c6eb944315fd51b3d31b3de39e28ea66772",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-danli-shi-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/danli-shi/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/danli-shi/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/danli-shi/",
+      "title": "港理工眼科视光学院 · Dr SHI Danli 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5bcc4cb4745b79002642806fee0bf10db23cd9a50d9f276d6955b16aa8ae235d",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-dennis-tse-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/dennis-tse/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/dennis-tse/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/dennis-tse/",
+      "title": "港理工眼科视光学院 · Dennis TSE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f4e9e4da9e0ca106e6505c948a7d77c767277bd6836b0fabccfed4f67cbe8d72",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-ellen-tan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/ellen-tan/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/ellen-tan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/ellen-tan/",
+      "title": "港理工眼科视光学院 · Ellen TAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "32ba4da3afe5828140463c6ccba0268d1baf30c36dbdcc569a7b72a349ff7119",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-feng-pan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/feng-pan/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/feng-pan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/feng-pan/",
+      "title": "港理工眼科视光学院 · PAN Feng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9f076057325436a4dc6236ee23a3ddf3e9823741ff15e806283f8f7c8d0e7859",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-george-woo-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/george-woo/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/george-woo/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/george-woo/",
+      "title": "港理工眼科视光学院 · George WOO 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4fb60b0b8576386ab3fd012914663753bd3c2ccc2f8d05a82e561c8327c4c0a3",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-henry-chan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/henry-chan/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/henry-chan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/henry-chan/",
+      "title": "港理工眼科视光学院 · Henry CHAN Ho-lung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "97a204561b5c0d849a061a3b80ea1bd44ac4cb1ee974c9dcf9914b1746c38b35",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-jeffrey-leung-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/jeffrey-leung/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jeffrey-leung/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jeffrey-leung/",
+      "title": "港理工眼科视光学院 · Jeffrey LEUNG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7b99483973cc64ed2264a2a7faf58159dff3d98bbf507a29f63dad4293bde8cc",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-jeremy-kang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/jeremy-kang/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jeremy-kang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jeremy-kang/",
+      "title": "港理工眼科视光学院 · Dr Jeremy KANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b0bb47d25060c0bf2227712a8f20f63e9ad7e71fabb7ce17fd9816646c52f3bf",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-jessica-neuville-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/jessica-neuville/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jessica-neuville/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jessica-neuville/",
+      "title": "港理工眼科视光学院 · Dr Jessica NEUVILLE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "62d6d2cd4e27361b09c83661f92bb8f1f0e9d9fd7e9d6f3269cfc4f30132c844",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-jimmy-tse-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/jimmy-tse/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jimmy-tse/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jimmy-tse/",
+      "title": "港理工眼科视光学院 · Jimmy TSE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d2ee50d0e228da1b0d0ada8741509db2beac8ff6b91eba19fdd930afb5f56398",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-jing-zhang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/jing-zhang/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jing-zhang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jing-zhang/",
+      "title": "港理工眼科视光学院 · Dr Jing ZHANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "37b2307ab0708ea269ac17132d6b4278bb58ca70f81485db0ccfb623ef2386a0",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-kai-yip-choi-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/kai-yip-choi/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/kai-yip-choi/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/kai-yip-choi/",
+      "title": "港理工眼科视光学院 · Dr Kai-yip CHOI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "98b92af4dcf3093439dcf7d42ff55604f498afc65de2428e141254e11b7d75be",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-ken-wan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/ken-wan/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/ken-wan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/ken-wan/",
+      "title": "港理工眼科视光学院 · Dr Ken WAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "243631aa616943cfec0789438ceab0633a88d7db1ae0e400d0323480c5f6bec9",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-lei-zhou-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/lei-zhou/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/lei-zhou/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/lei-zhou/",
+      "title": "港理工眼科视光学院 · ZHOU Lei 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6c8f05f377c537f98f85abca310dee5b78e0f1dd362e588abf589681c53111a9",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-lydia-yu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/lydia-yu/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/lydia-yu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/lydia-yu/",
+      "title": "港理工眼科视光学院 · Dr Lydia YU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1ba89d4af372bc9101b61c3144c6417490c8be3fb19c1ea5d6951402817e22f0",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-maurice-yap-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/maurice-yap/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/maurice-yap/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/maurice-yap/",
+      "title": "港理工眼科视光学院 · Maurice YAP 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5ddd4e84c522ab006e25eb1d95c074693de7a9ed09a1166dd328e80a77a43e6c",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-mingguang-he-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/mingguang-he/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/mingguang-he/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/mingguang-he/",
+      "title": "港理工眼科视光学院 · HE Mingguang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "45fcde58e4e73591815d536c9c6e362dc4c48cf408dc800358e3f7a195f946b0",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-rachel-chun-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/rachel-chun/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/rachel-chun/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/rachel-chun/",
+      "title": "港理工眼科视光学院 · Rachel CHUN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "be89e68fd2a438222e0ad9de0b11c5899f03a2d96d074edb9b590ac281e06d63",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-samantha-shan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/samantha-shan/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/samantha-shan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/samantha-shan/",
+      "title": "港理工眼科视光学院 · Dr Samantha SHAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6b20fd65cd38291a8a296ea75d67035be436426072ea4130b5c7618fb191e16a",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-thomas-lam-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/thomas-lam/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/thomas-lam/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/thomas-lam/",
+      "title": "港理工眼科视光学院 · Thomas LAM 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "142ff0224d9d0ba3bd8a98bfc942dab52e73fe96ff22d69d41b17357347790ef",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-tina-lian-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/tina-lian/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/tina-lian/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/tina-lian/",
+      "title": "港理工眼科视光学院 · Tina LIAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a9b1ca6a2638e24b0b3a8b3a480c5aaa4a913f59c52740869dfabcb28aa0df40",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-so-yanxian-chen-profile-20261203",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/yanxian-chen/",
+      "originalUrl": "https://www.polyu.edu.hk/so/people/academic-staff/yanxian-chen/",
+      "retrievedUrl": "https://www.polyu.edu.hk/so/people/academic-staff/yanxian-chen/",
+      "title": "港理工眼科视光学院 · Dr CHEN Yanxian 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c75cd7cfc6b665a931a52a9a4e64aa3b816f18c77700e6e53638cefe40bce3b4",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "polyu-so-academic-staff",
+      "universityId": "polyu",
+      "unit": "眼科视光学院（School of Optometry）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/",
+      "sourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Academic Staff 页面共 26 条链接：26 位已逐页实读核验入库/关联，0 条未返回正文暂标未读。",
+      "profileLinksObserved": 26,
+      "census": {
+        "observedTotal": 26,
+        "profilesRead": 26,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Allen CHEONG",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/allen-cheong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-allen-cheong-profile-20261203",
+            "facultyId": "polyu-so-allen-cheong"
+          },
+          {
+            "name": "Andrew LAM",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/andrew-lam/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-andrew-lam-profile-20261203",
+            "facultyId": "polyu-so-andrew-lam"
+          },
+          {
+            "name": "KEE Chea-su",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/chea-su-kee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-chea-su-kee-profile-20261203",
+            "facultyId": "polyu-so-chea-su-kee"
+          },
+          {
+            "name": "DO Chi-wai",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/chi-wai-do/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-chi-wai-do-profile-20261203",
+            "facultyId": "polyu-so-chi-wai-do"
+          },
+          {
+            "name": "Dr SHI Danli",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/danli-shi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-danli-shi-profile-20261203",
+            "facultyId": "polyu-so-danli-shi"
+          },
+          {
+            "name": "Dennis TSE",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/dennis-tse/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-dennis-tse-profile-20261203",
+            "facultyId": "polyu-so-dennis-tse"
+          },
+          {
+            "name": "Ellen TAN",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/ellen-tan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-ellen-tan-profile-20261203",
+            "facultyId": "polyu-so-ellen-tan"
+          },
+          {
+            "name": "PAN Feng",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/feng-pan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-feng-pan-profile-20261203",
+            "facultyId": "polyu-so-feng-pan"
+          },
+          {
+            "name": "George WOO",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/george-woo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-george-woo-profile-20261203",
+            "facultyId": "polyu-so-george-woo"
+          },
+          {
+            "name": "Henry CHAN Ho-lung",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/henry-chan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-henry-chan-profile-20261203",
+            "facultyId": "polyu-so-henry-chan"
+          },
+          {
+            "name": "Jeffrey LEUNG",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jeffrey-leung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-jeffrey-leung-profile-20261203",
+            "facultyId": "polyu-so-jeffrey-leung"
+          },
+          {
+            "name": "Dr Jeremy KANG",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jeremy-kang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-jeremy-kang-profile-20261203",
+            "facultyId": "polyu-so-jeremy-kang"
+          },
+          {
+            "name": "Dr Jessica NEUVILLE",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jessica-neuville/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-jessica-neuville-profile-20261203",
+            "facultyId": "polyu-so-jessica-neuville"
+          },
+          {
+            "name": "Jimmy TSE",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jimmy-tse/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-jimmy-tse-profile-20261203",
+            "facultyId": "polyu-so-jimmy-tse"
+          },
+          {
+            "name": "Dr Jing ZHANG",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jing-zhang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-jing-zhang-profile-20261203",
+            "facultyId": "polyu-so-jing-zhang"
+          },
+          {
+            "name": "Dr Kai-yip CHOI",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/kai-yip-choi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-kai-yip-choi-profile-20261203",
+            "facultyId": "polyu-so-kai-yip-choi"
+          },
+          {
+            "name": "Dr Ken WAN",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/ken-wan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-ken-wan-profile-20261203",
+            "facultyId": "polyu-so-ken-wan"
+          },
+          {
+            "name": "ZHOU Lei",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/lei-zhou/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-lei-zhou-profile-20261203",
+            "facultyId": "polyu-ls-lei-zhou"
+          },
+          {
+            "name": "Dr Lydia YU",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/lydia-yu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-lydia-yu-profile-20261203",
+            "facultyId": "polyu-so-lydia-yu"
+          },
+          {
+            "name": "Maurice YAP",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/maurice-yap/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-maurice-yap-profile-20261203",
+            "facultyId": "polyu-so-maurice-yap"
+          },
+          {
+            "name": "HE Mingguang",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/mingguang-he/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-mingguang-he-profile-20261203",
+            "facultyId": "polyu-so-mingguang-he"
+          },
+          {
+            "name": "Rachel CHUN",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/rachel-chun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-rachel-chun-profile-20261203",
+            "facultyId": "polyu-so-rachel-chun"
+          },
+          {
+            "name": "Dr Samantha SHAN",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/samantha-shan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-samantha-shan-profile-20261203",
+            "facultyId": "polyu-so-samantha-shan"
+          },
+          {
+            "name": "Thomas LAM",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/thomas-lam/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-thomas-lam-profile-20261203",
+            "facultyId": "polyu-so-thomas-lam"
+          },
+          {
+            "name": "Tina LIAN",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/tina-lian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-tina-lian-profile-20261203",
+            "facultyId": "polyu-so-tina-lian"
+          },
+          {
+            "name": "Dr CHEN Yanxian",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/yanxian-chen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-so-yanxian-chen-profile-20261203",
+            "facultyId": "polyu-so-yanxian-chen"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "眼科视光学院（School of Optometry）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/so/people/academic-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "scopeNote": "26 条中 26 位逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "polyu-so-allen-cheong",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Allen CHEONG",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/allen-cheong/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/allen-cheong/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-allen-cheong-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-allen-cheong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-allen-cheong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-andrew-lam",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Andrew LAM",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/andrew-lam/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/andrew-lam/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-andrew-lam-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-andrew-lam-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-andrew-lam-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-chea-su-kee",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "KEE Chea-su",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/chea-su-kee/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/chea-su-kee/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-chea-su-kee-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-chea-su-kee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-chea-su-kee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-chi-wai-do",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "DO Chi-wai",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/chi-wai-do/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/chi-wai-do/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-chi-wai-do-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-chi-wai-do-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-chi-wai-do-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-danli-shi",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr SHI Danli",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/danli-shi/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/danli-shi/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-danli-shi-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-danli-shi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-danli-shi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-dennis-tse",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dennis TSE",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/dennis-tse/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/dennis-tse/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-dennis-tse-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-dennis-tse-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-dennis-tse-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-ellen-tan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Ellen TAN",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/ellen-tan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/ellen-tan/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-ellen-tan-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-ellen-tan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-ellen-tan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-feng-pan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "PAN Feng",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/feng-pan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/feng-pan/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-feng-pan-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-feng-pan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-feng-pan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-george-woo",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "George WOO",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/george-woo/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/george-woo/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-george-woo-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-george-woo-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-george-woo-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-henry-chan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Henry CHAN Ho-lung",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/henry-chan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/henry-chan/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-henry-chan-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-henry-chan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-henry-chan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-jeffrey-leung",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Jeffrey LEUNG",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jeffrey-leung/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jeffrey-leung/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-jeffrey-leung-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-jeffrey-leung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-jeffrey-leung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-jeremy-kang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr Jeremy KANG",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jeremy-kang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jeremy-kang/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-jeremy-kang-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-jeremy-kang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-jeremy-kang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-jessica-neuville",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr Jessica NEUVILLE",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jessica-neuville/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jessica-neuville/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-jessica-neuville-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-jessica-neuville-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-jessica-neuville-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-jimmy-tse",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Jimmy TSE",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jimmy-tse/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jimmy-tse/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-jimmy-tse-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-jimmy-tse-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-jimmy-tse-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-jing-zhang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr Jing ZHANG",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jing-zhang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/jing-zhang/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-jing-zhang-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-jing-zhang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-jing-zhang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-kai-yip-choi",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr Kai-yip CHOI",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/kai-yip-choi/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/kai-yip-choi/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-kai-yip-choi-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-kai-yip-choi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-kai-yip-choi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-ken-wan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr Ken WAN",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/ken-wan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/ken-wan/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-ken-wan-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-ken-wan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-ken-wan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-lydia-yu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr Lydia YU",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/lydia-yu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/lydia-yu/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-lydia-yu-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-lydia-yu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-lydia-yu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-maurice-yap",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Maurice YAP",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/maurice-yap/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/maurice-yap/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-maurice-yap-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-maurice-yap-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-maurice-yap-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-mingguang-he",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "HE Mingguang",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/mingguang-he/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/mingguang-he/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-mingguang-he-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-mingguang-he-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-mingguang-he-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-rachel-chun",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Rachel CHUN",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/rachel-chun/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/rachel-chun/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-rachel-chun-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-rachel-chun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-rachel-chun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-samantha-shan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr Samantha SHAN",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/samantha-shan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/samantha-shan/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-samantha-shan-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-samantha-shan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-samantha-shan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-thomas-lam",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Thomas LAM",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/thomas-lam/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/thomas-lam/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-thomas-lam-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-thomas-lam-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-thomas-lam-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-tina-lian",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Tina LIAN",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/tina-lian/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/tina-lian/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-tina-lian-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-tina-lian-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-tina-lian-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-so-yanxian-chen",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "name": "Dr CHEN Yanxian",
+      "department": "眼科视光学院（School of Optometry）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/yanxian-chen/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/so/people/academic-staff/yanxian-chen/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Adjunct, Honorary and Visiting Staff Academic Advisor and Advisory Committee Optometry Clinic Staff Optometrists Customer Service Officers Ophthalmic ",
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-so-yanxian-chen-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-yanxian-chen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-so-yanxian-chen-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "polyu-ls-lei-zhou",
+      "sourceIds": [
+        "polyu-so-lei-zhou-profile-20261203",
+        "polyu-so-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-so-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-so-lei-zhou-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "polyu-5"
+      ],
+      "researchKeywords": [
+        "School of Optometry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    }
+  ]
+}
