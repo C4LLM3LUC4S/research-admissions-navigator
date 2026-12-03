@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a98",
-  "stage": "港中文突破 1,100+ 导师（第 3 所千人高校）！全库达 6,660+ 导师与 235 份名录：港中文经济/地理/新闻传播/体育科学/教育行政 5 系补齐",
+  "version": "0.1.0a99",
+  "stage": "突破 6,710+ 导师与 237 份名录（港理工突破 1,500+！）：港理工中国历史及文化学系（28）与酒店及旅游业管理学院（92）补齐/复核",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-04",
   "working_name": "研向",
@@ -9,15 +9,15 @@
     "universities": 7,
     "programme_or_route_cards": 192,
     "degree_routes": 326,
-    "faculty": 6656,
-    "official_sources": 8720,
+    "faculty": 6711,
+    "official_sources": 8842,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
-    "official_directory_entries": 235,
+    "official_directory_entries": 237,
     "teacher_linked_sources": 963,
-    "total_sources": 9659,
+    "total_sources": 9781,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,10 +502,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "港中文社科院经济学系（56）、地理与资源管理学系（31）、新闻与传播学院（33）逐页核读入库",
-    "港中文教育学院体育运动科学系（17）、教育行政与政策学系英文版教职逐页核读入库"
+    "港理工人文学院中国历史及文化学系（28/28）逐页核读入库",
+    "港理工酒店及旅游业管理学院（92/92：27新增+65更新复核）逐页核读入库"
   ],
-  "catalogue_snapshot": "sha256:a350146ea620510fc0c4dc04e4d333aaf279d8f45af7ca5aedea8c7f89899051",
+  "catalogue_snapshot": "sha256:1787062d749ded3fc04cc247d18611d73901b140fdb3c3803d29dc897d31b53d",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
