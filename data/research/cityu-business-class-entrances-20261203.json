@@ -1,0 +1,813 @@
+[
+  {
+    "collegeUnitId": "cityu-2",
+    "sources": [
+      {
+        "id": "cityu-business-college-homepage-20261203",
+        "url": "https://www.cb.cityu.edu.hk/en/masters/about-us/college-profile",
+        "originalUrl": "https://www.cb.cityu.edu.hk/en/masters/about-us/college-profile",
+        "retrievedUrl": "https://www.cb.cityu.edu.hk/en/masters/about-us/college-profile",
+        "title": "College Profile | CityUHK Master’s Programmes",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "493e7b741b3cb455a857a3df6121e55ee445bd0c15b66355a189647d38fdb7a2",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学院官方学系导航。",
+        "claims": [
+          "商学院介绍页列出六个学术系，并提供各系 HTTPS 官网。原HTTP入口和读取记录保留。"
+        ],
+        "knownIssues": [
+          "学系首页与师资名录、申请要求分别核读。"
+        ],
+        "discoveredLinks": [
+          "https://www.cb.cityu.edu.hk/ac/",
+          "https://www.cb.cityu.edu.hk/dao",
+          "https://www.cb.cityu.edu.hk/ef/",
+          "https://www.cb.cityu.edu.hk/is/",
+          "https://www.cb.cityu.edu.hk/mgt/",
+          "https://www.cb.cityu.edu.hk/mkt/"
+        ],
+        "listedNames": [
+          "Department of Accountancy",
+          "Department of Decision Analytics and Operations",
+          "Department of Economics and Finance",
+          "Department of Information Systems",
+          "Department of Management",
+          "Department of Marketing"
+        ]
+      },
+      {
+        "id": "cityu-ac-department-homepage-20261203",
+        "url": "https://www.cb.cityu.edu.hk/ac/",
+        "originalUrl": "http://www.cityu.edu.hk/ac/",
+        "retrievedUrl": "https://www.cb.cityu.edu.hk/ac/",
+        "title": "Department of Accountancy | City University of Hong Kong",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "493e7b741b3cb455a857a3df6121e55ee445bd0c15b66355a189647d38fdb7a2",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及实际所列后续入口。",
+        "claims": [
+          "会计学系官网首页已核读。"
+        ],
+        "knownIssues": [
+          "学系首页与师资名录、申请要求分别核读。"
+        ],
+        "discoveredLinks": [
+          "https://www.cb.cityu.edu.hk/ac/people/",
+          "https://www.cb.cityu.edu.hk/ac/people/committee/",
+          "https://www.cb.cityu.edu.hk/ac/people/academic/",
+          "https://www.cb.cityu.edu.hk/ac/people/adjunct/",
+          "https://www.cb.cityu.edu.hk/ac/people/research%2Dstaff/",
+          "https://www.cb.cityu.edu.hk/ac/people/research%2Dstudents/",
+          "https://www.cb.cityu.edu.hk/ac/people/AC%2DStudent%20Chapter/",
+          "https://www.cityu.edu.hk/pg/research-degree-programmes/steps-and-procedures"
+        ],
+        "providedBySourceId": "cityu-business-college-homepage-20261203"
+      },
+      {
+        "id": "cityu-dao-department-homepage-20261203",
+        "url": "https://www.cb.cityu.edu.hk/dao/",
+        "originalUrl": "https://www.cb.cityu.edu.hk/dao/",
+        "retrievedUrl": "https://www.cb.cityu.edu.hk/dao/",
+        "title": "Home | Department of Decision Analytics and Operations",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "493e7b741b3cb455a857a3df6121e55ee445bd0c15b66355a189647d38fdb7a2",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及实际所列后续入口。",
+        "claims": [
+          "决策分析与运营学系官网首页已核读。"
+        ],
+        "knownIssues": [
+          "学系首页与师资名录、申请要求分别核读。"
+        ],
+        "discoveredLinks": [
+          "https://www.cb.cityu.edu.hk/en/dao/about-us/faculty-and-staff",
+          "https://www.cb.cityu.edu.hk/en/dao/about-us/faculty-and-staff/academic-staff",
+          "https://www.cb.cityu.edu.hk/en/dao/about-us/faculty-and-staff/academic-staff/regular-faculty",
+          "https://www.cb.cityu.edu.hk/en/dao/about-us/faculty-and-staff/academic-staff/adjunct-honorary-and-visiting-faculty",
+          "https://www.cb.cityu.edu.hk/en/dao/about-us/faculty-and-staff/academic-staff/teaching-track-faculty-and-teaching-assistants",
+          "https://www.cb.cityu.edu.hk/en/dao/about-us/faculty-and-staff/distinguished-visiting-professor",
+          "https://www.cb.cityu.edu.hk/en/dao/about-us/faculty-and-staff/administrative-staff",
+          "https://www.cb.cityu.edu.hk/en/dao/about-us/faculty-and-staff/research-staff"
+        ],
+        "providedBySourceId": "cityu-business-college-homepage-20261203",
+        "requestedUrl": "https://www.cb.cityu.edu.hk/dao"
+      },
+      {
+        "id": "cityu-ef-department-homepage-20261203",
+        "url": "https://www.cb.cityu.edu.hk/ef/",
+        "originalUrl": "http://www.cityu.edu.hk/ef/",
+        "retrievedUrl": "https://www.cb.cityu.edu.hk/ef/",
+        "title": "Department of Economics and Finance | City University of Hong Kong",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "493e7b741b3cb455a857a3df6121e55ee445bd0c15b66355a189647d38fdb7a2",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及实际所列后续入口。",
+        "claims": [
+          "经济及金融学系官网首页已核读。"
+        ],
+        "knownIssues": [
+          "学系首页与师资名录、申请要求分别核读。"
+        ],
+        "discoveredLinks": [
+          "https://www.cb.cityu.edu.hk/ef/people/academic/",
+          "https://www.cb.cityu.edu.hk/ef/people/academic/economics/",
+          "https://www.cb.cityu.edu.hk/ef/people/academic/finance/",
+          "https://www.cb.cityu.edu.hk/ef/people/academic/teaching/",
+          "https://www.cb.cityu.edu.hk/ef/people/academic/visiting/",
+          "https://www.cb.cityu.edu.hk/ef/people/academic/adjunct/",
+          "https://www.cb.cityu.edu.hk/ef/people/academic/advisory/",
+          "https://www.cb.cityu.edu.hk/ef/people/administrative/",
+          "https://www.cb.cityu.edu.hk/ef/people/research%2Dstudent/",
+          "https://www.cb.cityu.edu.hk/ef/people/research%2Dstudent/economics%2Dcandidates/",
+          "https://www.cb.cityu.edu.hk/ef/people/research%2Dstudent/finance%2Dcandidates/",
+          "https://www.cb.cityu.edu.hk/ef/people/research%2Dstudent/graduate%20placements/"
+        ],
+        "providedBySourceId": "cityu-business-college-homepage-20261203"
+      },
+      {
+        "id": "cityu-is-department-homepage-20261203",
+        "url": "https://www.cb.cityu.edu.hk/is/",
+        "originalUrl": "http://www.cityu.edu.hk/is/",
+        "retrievedUrl": "https://www.cb.cityu.edu.hk/is/",
+        "title": "Department of Information Systems",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "493e7b741b3cb455a857a3df6121e55ee445bd0c15b66355a189647d38fdb7a2",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及实际所列后续入口。",
+        "claims": [
+          "资讯系统学系官网首页已核读。"
+        ],
+        "knownIssues": [
+          "学系首页与师资名录、申请要求分别核读。"
+        ],
+        "discoveredLinks": [
+          "https://www.cb.cityu.edu.hk/en/is/about-us/faculty-achievements-awards",
+          "https://www.cb.cityu.edu.hk/en/is/people/professor-practice-adjunct-professors",
+          "https://www.cb.cityu.edu.hk/en/is/people/departmental-advisory-committee",
+          "https://www.cb.cityu.edu.hk/en/is/people/academic-staff",
+          "https://www.cb.cityu.edu.hk/en/is/people/research-staff",
+          "https://www.cb.cityu.edu.hk/en/is/people/research-students",
+          "https://www.cb.cityu.edu.hk/en/is/postgraduate-degrees/research-degrees/phd",
+          "https://www.cb.cityu.edu.hk/en/is/about-us/faculty-achievements-awards/standards-top-2-most-cited-scientists-2025",
+          "https://www.cb.cityu.edu.hk/en/is/about-us/faculty-achievements-awards/top-scholars",
+          "https://www.cb.cityu.edu.hk/en/is/about-us/faculty-achievements-awards/international-recognition"
+        ],
+        "providedBySourceId": "cityu-business-college-homepage-20261203"
+      },
+      {
+        "id": "cityu-mgt-department-homepage-20261203",
+        "url": "https://www.cb.cityu.edu.hk/mgt/",
+        "originalUrl": "http://www.cityu.edu.hk/mgt/",
+        "retrievedUrl": "https://www.cb.cityu.edu.hk/mgt/",
+        "title": "Home | Department of Management",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "493e7b741b3cb455a857a3df6121e55ee445bd0c15b66355a189647d38fdb7a2",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及实际所列后续入口。",
+        "claims": [
+          "管理学系官网首页已核读。"
+        ],
+        "knownIssues": [
+          "学系首页与师资名录、申请要求分别核读。"
+        ],
+        "discoveredLinks": [
+          "https://www.cb.cityu.edu.hk/en/mgt/about-us/faculty-staff",
+          "https://www.cb.cityu.edu.hk/en/mgt/about-us/staff-achievements",
+          "https://www.cb.cityu.edu.hk/en/mgt/about-us/staff-achievements/research-achievements",
+          "https://www.cb.cityu.edu.hk/en/mgt/about-us/staff-achievements/teaching-achievements",
+          "https://www.cb.cityu.edu.hk/en/mgt/programmes/research-degree",
+          "https://www.cb.cityu.edu.hk/en/mgt/programmes/research-degree/program-highlights",
+          "https://www.cb.cityu.edu.hk/en/mgt/programmes/research-degree/admission",
+          "https://www.cb.cityu.edu.hk/en/mgt/programmes/research-degree/our-phd-students",
+          "https://www.cb.cityu.edu.hk/en/mgt/programmes/research-degree/our-graduates",
+          "https://www.cb.cityu.edu.hk/mgt/programmes/research-degree",
+          "https://www.cb.cityu.edu.hk/mgt/about-us/staff-achievements"
+        ],
+        "providedBySourceId": "cityu-business-college-homepage-20261203"
+      },
+      {
+        "id": "cityu-mkt-department-homepage-20261203",
+        "url": "https://www.cb.cityu.edu.hk/mkt/",
+        "originalUrl": "http://www.cityu.edu.hk/mkt/",
+        "retrievedUrl": "https://www.cb.cityu.edu.hk/mkt/",
+        "title": "Department of Marketing | City University of Hong Kong",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "493e7b741b3cb455a857a3df6121e55ee445bd0c15b66355a189647d38fdb7a2",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及实际所列后续入口。",
+        "claims": [
+          "市场营销学系官网首页已核读。"
+        ],
+        "knownIssues": [
+          "学系首页与师资名录、申请要求分别核读。"
+        ],
+        "discoveredLinks": [
+          "https://www.cb.cityu.edu.hk/mkt/about/people/"
+        ],
+        "providedBySourceId": "cityu-business-college-homepage-20261203"
+      }
+    ],
+    "departmentFollowups": [
+      {
+        "url": "http://www.cityu.edu.hk/ac/",
+        "retrievedUrl": "https://www.cb.cityu.edu.hk/ac/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-ac-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "493e7b741b3cb455a857a3df6121e55ee445bd0c15b66355a189647d38fdb7a2",
+        "summary": "会计学系官网首页已核读。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": [
+          {
+            "url": "https://www.cb.cityu.edu.hk/ac/people/academic/",
+            "label": "学系师资入口",
+            "bodyStatus": "not_read",
+            "supervisionEligibility": "unknown",
+            "availability": "unknown"
+          }
+        ]
+      },
+      {
+        "url": "https://www.cb.cityu.edu.hk/dao/",
+        "retrievedUrl": "https://www.cb.cityu.edu.hk/dao/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-dao-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "493e7b741b3cb455a857a3df6121e55ee445bd0c15b66355a189647d38fdb7a2",
+        "summary": "决策分析与运营学系官网首页已核读。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": [
+          {
+            "url": "https://www.cb.cityu.edu.hk/en/dao/about-us/faculty-and-staff/academic-staff/regular-faculty",
+            "label": "学系师资入口",
+            "bodyStatus": "not_read",
+            "supervisionEligibility": "unknown",
+            "availability": "unknown"
+          }
+        ]
+      },
+      {
+        "url": "http://www.cityu.edu.hk/ef/",
+        "retrievedUrl": "https://www.cb.cityu.edu.hk/ef/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-ef-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "493e7b741b3cb455a857a3df6121e55ee445bd0c15b66355a189647d38fdb7a2",
+        "summary": "经济及金融学系官网首页已核读。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": [
+          {
+            "url": "https://www.cb.cityu.edu.hk/ef/people/academic/economics/",
+            "label": "经济学方向师资",
+            "bodyStatus": "not_read",
+            "supervisionEligibility": "unknown",
+            "availability": "unknown"
+          },
+          {
+            "url": "https://www.cb.cityu.edu.hk/ef/people/academic/finance/",
+            "label": "金融学方向师资",
+            "bodyStatus": "not_read",
+            "supervisionEligibility": "unknown",
+            "availability": "unknown"
+          }
+        ]
+      },
+      {
+        "url": "http://www.cityu.edu.hk/is/",
+        "retrievedUrl": "https://www.cb.cityu.edu.hk/is/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-is-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "493e7b741b3cb455a857a3df6121e55ee445bd0c15b66355a189647d38fdb7a2",
+        "summary": "资讯系统学系官网首页已核读。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": [
+          {
+            "url": "https://www.cb.cityu.edu.hk/en/is/people/academic-staff",
+            "label": "学系师资入口",
+            "bodyStatus": "not_read",
+            "supervisionEligibility": "unknown",
+            "availability": "unknown"
+          },
+          {
+            "url": "https://www.cb.cityu.edu.hk/en/is/postgraduate-degrees/research-degrees/phd",
+            "label": "学系研究学位入口",
+            "bodyStatus": "not_read",
+            "supervisionEligibility": "unknown",
+            "availability": "unknown"
+          }
+        ]
+      },
+      {
+        "url": "http://www.cityu.edu.hk/mgt/",
+        "retrievedUrl": "https://www.cb.cityu.edu.hk/mgt/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-mgt-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "493e7b741b3cb455a857a3df6121e55ee445bd0c15b66355a189647d38fdb7a2",
+        "summary": "管理学系官网首页已核读。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": [
+          {
+            "url": "https://www.cb.cityu.edu.hk/en/mgt/about-us/faculty-staff",
+            "label": "学系师资入口",
+            "bodyStatus": "not_read",
+            "supervisionEligibility": "unknown",
+            "availability": "unknown"
+          },
+          {
+            "url": "https://www.cb.cityu.edu.hk/en/mgt/programmes/research-degree/admission",
+            "label": "学系研究学位入口",
+            "bodyStatus": "not_read",
+            "supervisionEligibility": "unknown",
+            "availability": "unknown"
+          }
+        ]
+      },
+      {
+        "url": "http://www.cityu.edu.hk/mkt/",
+        "retrievedUrl": "https://www.cb.cityu.edu.hk/mkt/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-mkt-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "493e7b741b3cb455a857a3df6121e55ee445bd0c15b66355a189647d38fdb7a2",
+        "summary": "市场营销学系官网首页已核读。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": [
+          {
+            "url": "https://www.cb.cityu.edu.hk/mkt/about/people/",
+            "label": "学系师资入口",
+            "bodyStatus": "not_read",
+            "supervisionEligibility": "unknown",
+            "availability": "unknown"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "collegeUnitId": "cityu-5",
+    "sources": [
+      {
+        "id": "cityu-class-college-homepage-20261203",
+        "url": "https://www.cityu.edu.hk/class/pg/research_degree.aspx",
+        "originalUrl": "https://www.cityu.edu.hk/class/pg/research_degree.aspx",
+        "retrievedUrl": "https://www.cityu.edu.hk/class/pg/research_degree.aspx",
+        "title": "Research Degree Programmes | College of Liberal Arts and Social Sciences - City University of Hong Kong",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "993d0e11b14943a0b8dbeee0696029bc474e592854e583d91ba8ccb487938bb0",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学院官方学系导航。",
+        "claims": [
+          "研究学位页列六个开设研究学位的直属学系。语言中心为相关教学单位，单列。"
+        ],
+        "knownIssues": [
+          "学系首页与师资名录、申请要求分别核读。"
+        ],
+        "discoveredLinks": [
+          "https://www.cah.cityu.edu.hk/",
+          "https://www.cityu.edu.hk/com/",
+          "https://www.en.cityu.edu.hk/",
+          "https://lt.cityu.edu.hk/",
+          "https://www.cityu.edu.hk/pia/",
+          "https://ssweb.cityu.edu.hk/"
+        ],
+        "listedNames": [
+          "Department of Chinese and History",
+          "Department of Media and Communication",
+          "Department of English",
+          "Department of Linguistics and Translation",
+          "Department of Public and International Affairs",
+          "Department of Social and Behavioural Sciences"
+        ]
+      },
+      {
+        "id": "cityu-cah-department-homepage-20261203",
+        "url": "https://www.cah.cityu.edu.hk/",
+        "originalUrl": "http://cah.cityu.edu.hk/",
+        "retrievedUrl": "https://www.cah.cityu.edu.hk/",
+        "title": "Department of Chinese and History",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "993d0e11b14943a0b8dbeee0696029bc474e592854e583d91ba8ccb487938bb0",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及实际所列后续入口。",
+        "claims": [
+          "中文及历史学系官网首页已核读。"
+        ],
+        "knownIssues": [
+          "学系首页与师资名录、申请要求分别核读。"
+        ],
+        "discoveredLinks": [
+          "https://www.cah.cityu.edu.hk/en/people/academic-staff",
+          "https://www.cah.cityu.edu.hk/en/people/visiting-scholars",
+          "https://www.cah.cityu.edu.hk/en/people/supporting-staff",
+          "https://www.cah.cityu.edu.hk/en/people/research-students",
+          "https://www.cah.cityu.edu.hk/en/programmes-courses/postgraduate/research-degree"
+        ],
+        "providedBySourceId": "cityu-class-college-homepage-20261203"
+      },
+      {
+        "id": "cityu-com-department-homepage-20261203",
+        "url": "https://www.cityu.edu.hk/com/",
+        "originalUrl": "http://www6.cityu.edu.hk/com/",
+        "retrievedUrl": "https://www.cityu.edu.hk/com/",
+        "title": "Department of Media and Communication - City University of Hong Kong",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "993d0e11b14943a0b8dbeee0696029bc474e592854e583d91ba8ccb487938bb0",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及实际所列后续入口。",
+        "claims": [
+          "媒体与传播系官网首页已核读。"
+        ],
+        "knownIssues": [
+          "学系首页与师资名录、申请要求分别核读。"
+        ],
+        "discoveredLinks": [
+          "https://www.cityu.edu.hk/com/stafflan/Home/Default.aspx",
+          "https://www.cityu.edu.hk/com/PeopleGrid.aspx?Role=Visiting_Professor",
+          "https://www.cityu.edu.hk/com/PeopleGrid.aspx",
+          "https://www.cityu.edu.hk/com/PeopleGrid.aspx?Role=Emeritus_Professor",
+          "https://www.cityu.edu.hk/com/PeopleGrid.aspx?Role=Visiting_Scholars",
+          "https://www.cityu.edu.hk/com/PeopleGrid.aspx?Role=Adjunct_Professor",
+          "https://www.cityu.edu.hk/com/PeopleGrid.aspx?Role=PartTime_Lecturer",
+          "https://www.cityu.edu.hk/com/PeopleList.aspx?Role=Administrative_Staff",
+          "https://www.cityu.edu.hk/com/PeopleList.aspx?Role=Research_Student",
+          "https://www.cityu.edu.hk/com/PeopleList.aspx?Role=Research_Staff",
+          "https://www.cityu.edu.hk/pg/research-degree-programmes/steps-and-procedures"
+        ],
+        "providedBySourceId": "cityu-class-college-homepage-20261203"
+      },
+      {
+        "id": "cityu-en-department-homepage-20261203",
+        "url": "https://www.en.cityu.edu.hk/",
+        "originalUrl": "https://www.en.cityu.edu.hk/",
+        "retrievedUrl": "https://www.en.cityu.edu.hk/",
+        "title": "Department of English",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "993d0e11b14943a0b8dbeee0696029bc474e592854e583d91ba8ccb487938bb0",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及实际所列后续入口。",
+        "claims": [
+          "英文系官网首页已核读。"
+        ],
+        "knownIssues": [
+          "学系首页与师资名录、申请要求分别核读。"
+        ],
+        "discoveredLinks": [
+          "https://www.en.cityu.edu.hk/en/our-people/faculty-and-teaching-staff",
+          "https://www.en.cityu.edu.hk/en/our-people/adjunct-visiting-professors",
+          "https://www.en.cityu.edu.hk/en/our-people/administrative-staff",
+          "https://www.en.cityu.edu.hk/en/our-people/research-staff",
+          "https://www.en.cityu.edu.hk/en/our-people/phd-researchers",
+          "https://www.en.cityu.edu.hk/en/our-people/departmental-advisory-committee",
+          "https://www.en.cityu.edu.hk/en/study/research-degree-programs"
+        ],
+        "providedBySourceId": "cityu-class-college-homepage-20261203"
+      },
+      {
+        "id": "cityu-lt-department-homepage-20261203",
+        "url": "https://lt.cityu.edu.hk/",
+        "originalUrl": "http://lt.cityu.edu.hk/",
+        "retrievedUrl": "https://lt.cityu.edu.hk/",
+        "title": "Home | Department of Linguistics and Translation",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "993d0e11b14943a0b8dbeee0696029bc474e592854e583d91ba8ccb487938bb0",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及实际所列后续入口。",
+        "claims": [
+          "语言学及翻译学系官网首页已核读。"
+        ],
+        "knownIssues": [
+          "学系首页与师资名录、申请要求分别核读。"
+        ],
+        "discoveredLinks": [
+          "https://lt.cityu.edu.hk/en/people",
+          "https://lt.cityu.edu.hk/en/people/academic-staff",
+          "https://lt.cityu.edu.hk/en/people/general-office-staff",
+          "https://lt.cityu.edu.hk/en/people/research-students",
+          "https://lt.cityu.edu.hk/en/people/alumni",
+          "https://lt.cityu.edu.hk/en/programmes-courses/master-philosophy-mphil-and-doctor-philosophy-phd-research-degrees",
+          "https://lt.cityu.edu.hk/en/people/academic-staff/schiller-niels-o",
+          "https://lt.cityu.edu.hk/en/people/academic-staff/chan-yuet-hung-cecilia",
+          "https://lt.cityu.edu.hk/en/people/academic-staff/chang-charles-b",
+          "https://lt.cityu.edu.hk/en/people/academic-staff/fang-chengyu-alex",
+          "https://lt.cityu.edu.hk/en/people/academic-staff/kit-chunyu",
+          "https://lt.cityu.edu.hk/en/people/academic-staff/liu-meichun"
+        ],
+        "providedBySourceId": "cityu-class-college-homepage-20261203"
+      },
+      {
+        "id": "cityu-pia-department-homepage-20261203",
+        "url": "https://www.cityu.edu.hk/pia/",
+        "originalUrl": "http://www.cityu.edu.hk/pia/",
+        "retrievedUrl": "https://www.cityu.edu.hk/pia/",
+        "title": "Home - Department of Public and International Affairs, CityU",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "993d0e11b14943a0b8dbeee0696029bc474e592854e583d91ba8ccb487938bb0",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及实际所列后续入口。",
+        "claims": [
+          "公共及国际事务学系官网首页已核读。"
+        ],
+        "knownIssues": [
+          "学系首页与师资名录、申请要求分别核读。"
+        ],
+        "discoveredLinks": [
+          "https://www.cityu.edu.hk/pia/people.aspx?r=Academic_Staff",
+          "https://www.cityu.edu.hk/pia/people.aspx?r=Admin_Staff",
+          "https://www.cityu.edu.hk/pia/people.aspx?r=Research_Staff",
+          "https://www.cityu.edu.hk/pia/people.aspx?r=Adjunct_Professor",
+          "https://www.cityu.edu.hk/pia/people.aspx?r=Visiting_Professor",
+          "https://www.cityu.edu.hk/pia/people.aspx?r=Research_Student",
+          "https://www.cityu.edu.hk/pg/research-degree-programmes/entrance-requirements",
+          "https://www.cityu.edu.hk/pia/doc/PhD%20and%20MPhil%20CIRs.pdf",
+          "https://www.cityu.edu.hk/pg/research-degree-programmes/scholarships-financial-aid-and-fees"
+        ],
+        "providedBySourceId": "cityu-class-college-homepage-20261203"
+      },
+      {
+        "id": "cityu-ss-department-homepage-20261203",
+        "url": "https://ssweb.cityu.edu.hk/",
+        "originalUrl": "http://ssweb.cityu.edu.hk/",
+        "retrievedUrl": "https://ssweb.cityu.edu.hk/",
+        "title": "Department of Social and Behavioural Sciences",
+        "checkedAt": "2026-12-03",
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "993d0e11b14943a0b8dbeee0696029bc474e592854e583d91ba8ccb487938bb0",
+        "evidenceLevel": "official_scoped_body_read",
+        "scope": "学系首页及实际所列后续入口。",
+        "claims": [
+          "社会及行为科学学系官网首页已核读。"
+        ],
+        "knownIssues": [
+          "学系首页与师资名录、申请要求分别核读。"
+        ],
+        "discoveredLinks": [
+          "https://ssweb.cityu.edu.hk/en/people/staff-profile",
+          "https://ssweb.cityu.edu.hk/en/people/staff-profile/academic-staff",
+          "https://ssweb.cityu.edu.hk/en/people/staff-profile/administrative-staff",
+          "https://ssweb.cityu.edu.hk/en/people/staff-profile/adjunct-professor",
+          "https://ssweb.cityu.edu.hk/en/people/staff-profile/salsa",
+          "https://ssweb.cityu.edu.hk/en/people/departmental-advisory-committee",
+          "https://ssweb.cityu.edu.hk/en/people/departmental-executive-committee",
+          "https://ssweb.cityu.edu.hk/en/people/journal-editor",
+          "https://ssweb.cityu.edu.hk/en/people/external-advisory-appointment",
+          "https://ssweb.cityu.edu.hk/en/people/research-students",
+          "https://ssweb.cityu.edu.hk/en/people/research-students?category=FeaturedPhDGraduates",
+          "https://ssweb.cityu.edu.hk/en/people/research-students?category=CurrentResearchStudents"
+        ],
+        "providedBySourceId": "cityu-class-college-homepage-20261203"
+      }
+    ],
+    "departmentFollowups": [
+      {
+        "url": "http://cah.cityu.edu.hk/",
+        "retrievedUrl": "https://www.cah.cityu.edu.hk/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-cah-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "993d0e11b14943a0b8dbeee0696029bc474e592854e583d91ba8ccb487938bb0",
+        "summary": "中文及历史学系官网首页已核读。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": [
+          {
+            "url": "https://www.cah.cityu.edu.hk/en/people/academic-staff",
+            "label": "学系师资入口",
+            "bodyStatus": "not_read",
+            "supervisionEligibility": "unknown",
+            "availability": "unknown"
+          },
+          {
+            "url": "https://www.cah.cityu.edu.hk/en/programmes-courses/postgraduate/research-degree",
+            "label": "学系研究学位入口",
+            "bodyStatus": "not_read",
+            "supervisionEligibility": "unknown",
+            "availability": "unknown"
+          }
+        ]
+      },
+      {
+        "url": "http://www6.cityu.edu.hk/com/",
+        "retrievedUrl": "https://www.cityu.edu.hk/com/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-com-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "993d0e11b14943a0b8dbeee0696029bc474e592854e583d91ba8ccb487938bb0",
+        "summary": "媒体与传播系官网首页已核读。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": [
+          {
+            "url": "https://www.cityu.edu.hk/com/PeopleGrid.aspx",
+            "label": "学系师资入口",
+            "bodyStatus": "not_read",
+            "supervisionEligibility": "unknown",
+            "availability": "unknown"
+          }
+        ]
+      },
+      {
+        "url": "https://www.en.cityu.edu.hk/",
+        "retrievedUrl": "https://www.en.cityu.edu.hk/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-en-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "993d0e11b14943a0b8dbeee0696029bc474e592854e583d91ba8ccb487938bb0",
+        "summary": "英文系官网首页已核读。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": [
+          {
+            "url": "https://www.en.cityu.edu.hk/en/our-people/faculty-and-teaching-staff",
+            "label": "学系师资入口",
+            "bodyStatus": "not_read",
+            "supervisionEligibility": "unknown",
+            "availability": "unknown"
+          },
+          {
+            "url": "https://www.en.cityu.edu.hk/en/study/research-degree-programs",
+            "label": "学系研究学位入口",
+            "bodyStatus": "not_read",
+            "supervisionEligibility": "unknown",
+            "availability": "unknown"
+          }
+        ]
+      },
+      {
+        "url": "http://lt.cityu.edu.hk/",
+        "retrievedUrl": "https://lt.cityu.edu.hk/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-lt-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "993d0e11b14943a0b8dbeee0696029bc474e592854e583d91ba8ccb487938bb0",
+        "summary": "语言学及翻译学系官网首页已核读。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": [
+          {
+            "url": "https://lt.cityu.edu.hk/en/people/academic-staff",
+            "label": "学系师资入口",
+            "bodyStatus": "not_read",
+            "supervisionEligibility": "unknown",
+            "availability": "unknown"
+          },
+          {
+            "url": "https://lt.cityu.edu.hk/en/programmes-courses/master-philosophy-mphil-and-doctor-philosophy-phd-research-degrees",
+            "label": "学系研究学位入口",
+            "bodyStatus": "not_read",
+            "supervisionEligibility": "unknown",
+            "availability": "unknown"
+          }
+        ]
+      },
+      {
+        "url": "http://www.cityu.edu.hk/pia/",
+        "retrievedUrl": "https://www.cityu.edu.hk/pia/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-pia-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "993d0e11b14943a0b8dbeee0696029bc474e592854e583d91ba8ccb487938bb0",
+        "summary": "公共及国际事务学系官网首页已核读。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": [
+          {
+            "url": "https://www.cityu.edu.hk/pia/people.aspx?r=Academic_Staff",
+            "label": "学系师资入口",
+            "bodyStatus": "not_read",
+            "supervisionEligibility": "unknown",
+            "availability": "unknown"
+          }
+        ]
+      },
+      {
+        "url": "http://ssweb.cityu.edu.hk/",
+        "retrievedUrl": "https://ssweb.cityu.edu.hk/",
+        "checkedAt": "2026-12-03",
+        "bodyStatus": "body_read",
+        "sourceIds": [
+          "cityu-ss-department-homepage-20261203"
+        ],
+        "readMethod": "web_reader",
+        "receiptKind": "web_reader_returned_text",
+        "receiptScope": "batched_tool_response",
+        "readReceiptSha256": "993d0e11b14943a0b8dbeee0696029bc474e592854e583d91ba8ccb487938bb0",
+        "summary": "社会及行为科学学系官网首页已核读。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": [
+          {
+            "url": "https://ssweb.cityu.edu.hk/en/people/staff-profile/academic-staff",
+            "label": "学系师资入口",
+            "bodyStatus": "not_read",
+            "supervisionEligibility": "unknown",
+            "availability": "unknown"
+          }
+        ]
+      }
+    ]
+  }
+]

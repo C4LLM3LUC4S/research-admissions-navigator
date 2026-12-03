@@ -75,17 +75,28 @@ def add_cityu_college_entrances(catalog, overview, batch):
     unit.update(url=homepage["url"], entryBodyStatus="body_read", readMethod=homepage["readMethod"])
     unit.pop("accessNote", None)
     unit["sourceIds"].append(homepage["id"])
-    department_urls = {row["url"]: row["retrievedUrl"] for row in batch["departmentFollowups"]}
-    assert set(department_urls) == {child["url"] for child in unit["children"]}
+    followups = {row["url"]: row for row in batch["departmentFollowups"]}
+    source_by_id = {source["id"]: source for source in batch["sources"]}
+    assert set(followups) == {child["url"] for child in unit["children"]}
     for child in unit["children"]:
-        child["inventorySourceIds"] = [homepage["id"]]
-        child["inventoryListing"] = dict(
-            name=child["name"], url=department_urls[child["url"]], sourceIds=child["inventorySourceIds"],
-        )
+        followup = followups[child["url"]]
+        source = source_by_id[followup["sourceIds"][0]]
+        child.setdefault("inventorySourceIds", [homepage["id"]])
+        child.setdefault("inventoryListing", dict(
+            name=child["name"], url=source.get("requestedUrl", followup["retrievedUrl"]),
+            sourceIds=child["inventorySourceIds"],
+        ))
         child["supervisionEligibility"] = child["availability"] = "unknown"
+        verified_routes = {route["url"] for route in child.get("staffRoutes", []) if route["bodyStatus"] == "body_read"}
+        followup["nextEntries"] = [entry for entry in followup["nextEntries"] if entry["url"] not in verified_routes]
+    previous_review = unit.get("organizationReview")
+    previous_source_ids = []
+    if previous_review:
+        unit.setdefault("organizationReviewHistory", []).append(previous_review)
+        previous_source_ids = previous_review["sourceIds"]
     unit["organizationReview"] = dict(
         status="listed_children_matched", checkedAt=homepage["checkedAt"],
-        listedChildren=len(unit["children"]), sourceIds=[homepage["id"]],
+        listedChildren=len(unit["children"]), sourceIds=[homepage["id"], *previous_source_ids],
         summary=homepage["claims"][0], organizationComplete=False, facultyComplete=False,
     )
     if "researchEntrances" in batch:
@@ -709,8 +720,10 @@ def build_catalog():
     add_cityu_college_entrances(catalog, cityu_overview, load("cityu-cbm-entrances-20261203.json"))
     computing_entrances = load("cityu-computing-entrances-20261203.json")
     add_cityu_college_entrances(catalog, cityu_overview, computing_entrances)
-    for college_entrances in load("cityu-engineering-science-entrances-20261203.json"):
-        add_cityu_college_entrances(catalog, cityu_overview, college_entrances)
+    for filename in ("cityu-engineering-science-entrances-20261203.json",
+                     "cityu-business-class-entrances-20261203.json"):
+        for college_entrances in load(filename):
+            add_cityu_college_entrances(catalog, cityu_overview, college_entrances)
     cityu_cbm["staffEntries"].extend(
         dict(entry, enumerationComplete=False, teacherProfilesTotal=None, profileLeads=[])
         for entry in cityu_bme["staffEntries"]
@@ -4663,7 +4676,9 @@ def validate(catalog):
             assert source["originalUrl"] == followup["url"] and source["retrievedUrl"] == followup["retrievedUrl"], "Unit follow-up must bind its own original and actual URL"
             assert source.get(receipt_key) == followup[receipt_key] and source["checkedAt"] == followup["checkedAt"], "Unit follow-up must retain its actual receipt and date"
             if provider_id := source.get("providedBySourceId"):
-                assert provider_id in sources and source["retrievedUrl"] in sources[provider_id]["discoveredLinks"]
+                requested_url = source.get("requestedUrl", source["retrievedUrl"])
+                assert provider_id in sources and requested_url in sources[provider_id]["discoveredLinks"], "Unit URL must be supplied by its parent"
+                assert requested_url.rstrip("/") == source["retrievedUrl"].rstrip("/"), "A changed path needs a separate navigation chain"
         chain = followup.get("unitNavigationChain", [])
         if chain:
             assert sources[chain[0]["sourceId"]]["originalUrl"] == followup["url"]
