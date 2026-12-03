@@ -1,0 +1,4146 @@
+{
+  "collegeUnitId": "hku-1",
+  "sources": [
+    {
+      "id": "hku-arch-la-dir-20261204",
+      "url": "https://www.arch.hku.hk/people/la-staff/",
+      "originalUrl": "https://www.arch.hku.hk/people/la-staff/",
+      "retrievedUrl": "https://www.arch.hku.hk/people/la-staff/",
+      "title": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）· 官方教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "845674a970f5004ef5b840ee25fe2cbe4fada99217c9f5b6b3ab5e548eb0ad09",
+      "scope": "官网教职名录列出的 59 个教职个人页链接，已逐页读取原始 HTTP 正文。",
+      "claims": [
+        "官网教职名录共列 59 个教职个人页链接。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/实务/助教/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.arch.hku.hk/staff/dla/au-benny-p-n/",
+        "https://www.arch.hku.hk/staff/dla/bai-xue/",
+        "https://www.arch.hku.hk/staff/dla/ban-han/",
+        "https://www.arch.hku.hk/staff/dla/brennan-bernard/",
+        "https://www.arch.hku.hk/staff/dla/cevallos-barragan-francisco/",
+        "https://www.arch.hku.hk/staff/dla/chan-eric-p-w/",
+        "https://www.arch.hku.hk/staff/dla/chen-bin/",
+        "https://www.arch.hku.hk/staff/dla/cheung-tony-c-h/",
+        "https://www.arch.hku.hk/staff/dla/chui-jack-s-k/",
+        "https://www.arch.hku.hk/staff/dla/chung-andy-w-l/",
+        "https://www.arch.hku.hk/staff/dla/coates-gavin/",
+        "https://www.arch.hku.hk/staff/dla/du-jiani/",
+        "https://www.arch.hku.hk/staff/dla/geoghegan-kevin/",
+        "https://www.arch.hku.hk/staff/dla/guo-boya/",
+        "https://www.arch.hku.hk/staff/dla/hilgefort-jason/",
+        "https://www.arch.hku.hk/staff/dla/huang-hana-q/",
+        "https://www.arch.hku.hk/staff/dla/huang-limiao/",
+        "https://www.arch.hku.hk/staff/dla/jia-siqi/",
+        "https://www.arch.hku.hk/staff/dla/jiang-bin/",
+        "https://www.arch.hku.hk/staff/dla/jin-johnson-q/",
+        "https://www.arch.hku.hk/staff/dla/john-pendlebury/",
+        "https://www.arch.hku.hk/staff/dla/jung-david-d/",
+        "https://www.arch.hku.hk/staff/dla/kehrer-jutta/",
+        "https://www.arch.hku.hk/staff/dla/kelly-ashley-scott/",
+        "https://www.arch.hku.hk/staff/dla/ko-kiki-o-y/",
+        "https://www.arch.hku.hk/staff/dla/kokora-michael/",
+        "https://www.arch.hku.hk/staff/dla/lam-kin-che/",
+        "https://www.arch.hku.hk/staff/dla/lam-may-m-m/",
+        "https://www.arch.hku.hk/staff/dla/lau-kate-h-y/",
+        "https://www.arch.hku.hk/staff/dla/lee-esther-s-t/",
+        "https://www.arch.hku.hk/staff/dla/leung-athena-w-m/",
+        "https://www.arch.hku.hk/staff/dla/leung-chi-fung/",
+        "https://www.arch.hku.hk/staff/dla/leung-man-kit/",
+        "https://www.arch.hku.hk/staff/dla/li-jiali/",
+        "https://www.arch.hku.hk/staff/dla/liang-ting/",
+        "https://www.arch.hku.hk/staff/dla/liu-olly-y/",
+        "https://www.arch.hku.hk/staff/dla/liu-xueming/",
+        "https://www.arch.hku.hk/staff/dla/liu-zeqi/",
+        "https://www.arch.hku.hk/staff/dla/lung-david-p-y/",
+        "https://www.arch.hku.hk/staff/dla/luo-vincent-z/",
+        "https://www.arch.hku.hk/staff/dla/mak-vincci-w-s/",
+        "https://www.arch.hku.hk/staff/dla/minasiewicz-natasza/",
+        "https://www.arch.hku.hk/staff/dla/nwe-sandra-s-y/",
+        "https://www.arch.hku.hk/staff/dla/philips-steve/",
+        "https://www.arch.hku.hk/staff/dla/pryor-matthew/",
+        "https://www.arch.hku.hk/staff/dla/ren-chao/",
+        "https://www.arch.hku.hk/staff/dla/robinson-james-ian/",
+        "https://www.arch.hku.hk/staff/dla/shetabi-linda/",
+        "https://www.arch.hku.hk/staff/dla/shivers-william/",
+        "https://www.arch.hku.hk/staff/dla/shu-chang-xue/",
+        "https://www.arch.hku.hk/staff/dla/trumpf-susanne-elisabeth/",
+        "https://www.arch.hku.hk/staff/dla/unakul-montira/",
+        "https://www.arch.hku.hk/staff/dla/wong-kam-sing/",
+        "https://www.arch.hku.hk/staff/dla/wu-roger-t-s-2/",
+        "https://www.arch.hku.hk/staff/dla/wu-shengbiao/",
+        "https://www.arch.hku.hk/staff/dla/yang-yiyang/",
+        "https://www.arch.hku.hk/staff/dla/zhang-lily-j/",
+        "https://www.arch.hku.hk/staff/dla/zhuang-yuan/",
+        "https://www.arch.hku.hk/staff/dla/zuo-long/"
+      ]
+    },
+    {
+      "id": "hku-arch-la-au-benny-p-n-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/au-benny-p-n/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/au-benny-p-n/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/au-benny-p-n/",
+      "title": "建筑学院 · 园境建筑学部 · Au, Benny P.N. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b353c86996710a0348c1ee8ea94e9c9da543d8d044210350a8fbdc162d0a2158",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Associate Professor；官网研究方向/简介：Adjunct Associate Professor, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-bai-xue-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/bai-xue/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/bai-xue/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/bai-xue/",
+      "title": "建筑学院 · 园境建筑学部 · Bai, Xue 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bfe13e3d03451e98ac195dd8f4ee961e6bb55f6e723a8ad39f4187abcd13a0e9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Teaching Assistant；官网研究方向/简介：Teaching Assistant, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-ban-han-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/ban-han/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/ban-han/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/ban-han/",
+      "title": "建筑学院 · 园境建筑学部 · Ban, Han 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "afc02b7b6a691c2a9105302e9abab70d296b9a73a0f99df43f0ee6b8b8c099ad",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Teaching Assistant；官网研究方向/简介：Teaching Assistant, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-brennan-bernard-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/brennan-bernard/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/brennan-bernard/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/brennan-bernard/",
+      "title": "建筑学院 · 园境建筑学部 · Brennan, Bernard 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9cd5a64a32eb6236acb97802d0efeb78c7b0a6824d271cf2100ea9e93b8c1184",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Assistant Professor；官网研究方向/简介：in the Faculty of Architecture at the University of Hong Kong where he has taught courses in design studio, urbanisation & habitation and cultural landscapes. Originally from Ireland, he studied architecture in Dublin (T"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-cevallos-barragan-francisco-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/cevallos-barragan-francisco/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/cevallos-barragan-francisco/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/cevallos-barragan-francisco/",
+      "title": "建筑学院 · 园境建筑学部 · Cevallos Barragan, Francisco 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0e5ce38548f2e1e468a0974c97b4a1e38f5db3830cbd2638909c189ed305aaa2",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：on the ontological displacement of nature in the Global South and advocates for intergenerational equity. He obtained his postgraduate degree with distinction in Hong Kong where he was conferred with the HKILA Student Ex"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-chan-eric-p-w-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/chan-eric-p-w/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/chan-eric-p-w/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/chan-eric-p-w/",
+      "title": "建筑学院 · 园境建筑学部 · Chan, Eric P.W. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e60003c14097e27f117e31b6ac3cd5ac86cdd1908b3600069681448e9af8438c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer (Part-time)；官网研究方向/简介：Lecturer (Part-time), Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-chen-bin-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/chen-bin/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/chen-bin/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/chen-bin/",
+      "title": "建筑学院 · 园境建筑学部 · Chen, Bin 陳斌 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1efa578ecda002017660ba5f14010eb27e2d3dbee0a872e843fbc57a1623d2b3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Remote Sensing and Data-Model Fusion Geographic Information Systems (GIS) and Geospatial Big Data Analysis Urban Environmental and Public Health Human-Environment Spatiotemporal Interaction Sustainable Development Goals "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-cheung-tony-c-h-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/cheung-tony-c-h/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/cheung-tony-c-h/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/cheung-tony-c-h/",
+      "title": "建筑学院 · 园境建筑学部 · Cheung, Tony C.H. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dfe19222586a2b6ebcfc6551d1738f4c214091e46d3c6658e2632bae1d89e911",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Landscape Architecture；官网研究方向/简介：Administer MSc(Con) and MSc(SED) programmes"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-chui-jack-s-k-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/chui-jack-s-k/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/chui-jack-s-k/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/chui-jack-s-k/",
+      "title": "建筑学院 · 园境建筑学部 · Chui, Jack S.K. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9be330d2dc0294d2b44144ff8a86ee0229465b64f7e927a3de045bd2acb134ea",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Assistant Professor；官网研究方向/简介：in the MSc Conservation Programme at the Division of Landscape Architecture at the University of Hong Kong. He is a senior architectural conservationist in the Hong Kong office of Purcell. He felt a strong responsibility"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-chung-andy-w-l-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/chung-andy-w-l/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/chung-andy-w-l/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/chung-andy-w-l/",
+      "title": "建筑学院 · 园境建筑学部 · Chung, Andy W.L. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ebe0f16047640018ed4450c847340b77721c0ab2b1408eee74f236e3fdd271a4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Associate Professor；官网研究方向/简介：Adjunct Associate Professor, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-coates-gavin-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/coates-gavin/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/coates-gavin/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/coates-gavin/",
+      "title": "建筑学院 · 园境建筑学部 · Coates, Gavin S. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b396a5eff04f7774963a4a26a3aedfdb121ead0bf874c8a8deee09eae0ec8094",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Studios Gavin Coates is a Senior Lecturer at HKU’s Division of Landscape Architecture teaching Planting Design and Drawing Landscapes. He is a Registered Landscape Architect in Hong Kong, Fellow of the Hong Kong Institut"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-du-jiani-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/du-jiani/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/du-jiani/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/du-jiani/",
+      "title": "建筑学院 · 园境建筑学部 · Du, Jiani 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "854db92569dece7ca1e4cdad55abd2c61f14479c87bbf14be77500f6620e07ff",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Teaching Assistant；官网研究方向/简介：Teaching Assistant, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-geoghegan-kevin-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/geoghegan-kevin/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/geoghegan-kevin/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/geoghegan-kevin/",
+      "title": "建筑学院 · 园境建筑学部 · Geoghegan, Kevin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0436c3249fff4c31ffcc24212d4239da45d19685b05a652554e2d667b2b57006",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer (Part-time)；官网研究方向/简介：Lecturer (Part-time), Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-guo-boya-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/guo-boya/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/guo-boya/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/guo-boya/",
+      "title": "建筑学院 · 园境建筑学部 · Guo, Boya 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c7da3ea86bd5fd68579ecbcbb37efd4e381a682779091e75bbeae141f9d46702",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Assistant Professor；官网研究方向/简介：Adjunct Assistant Professor, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-hilgefort-jason-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/hilgefort-jason/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/hilgefort-jason/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/hilgefort-jason/",
+      "title": "建筑学院 · 园境建筑学部 · Hilgefort, Jason 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2468a9e7996555558a3302b7da58cd44a1acad54e0b3f7e286f73de0899b4a7b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Assistant Professor；官网研究方向/简介：Adjunct Assistant Professor, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-huang-hana-q-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/huang-hana-q/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/huang-hana-q/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/huang-hana-q/",
+      "title": "建筑学院 · 园境建筑学部 · Huang, Hana Q. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1276332a2b0b9e918abe5fe13773080a14ef94a6a74b33eafbe251cd953f12a4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Assistant Professor；官网研究方向/简介：Adjunct Assistant Professor, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-huang-limiao-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/huang-limiao/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/huang-limiao/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/huang-limiao/",
+      "title": "建筑学院 · 园境建筑学部 · Huang, Limiao 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f6e392bfd79aa38aeb2b128ede4d358c35d321c07889e9af82982c310f6037fe",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Teaching Assistant；官网研究方向/简介：Teaching Assistant, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-jia-siqi-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/jia-siqi/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/jia-siqi/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/jia-siqi/",
+      "title": "建筑学院 · 园境建筑学部 · Jia, Siqi 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bb0782af0c618545b89ae157e276c9c3d45578e8b6aaa7e269f1aca294f0b2bd",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Google Scholar ResearchGate JIA Siqi, Jessie is currently a Research Assistant Professor in the Division of Landscape Architecture at the University of Hong Kong. Before joining HKU, she was a Postdoctoral Researcher at "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-jiang-bin-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/jiang-bin/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/jiang-bin/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/jiang-bin/",
+      "title": "建筑学院 · 园境建筑学部 · Jiang, Bin 姜斌 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cd129ea9da094a1011860ddf60586d56f0ba8fd7cd9196470eae7f0b5cc7e1f3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：C.V. WWW HKU Scholars Hub Studios Research Dr Bin JIANG is Associate Professor in Landscape Architecture at the University of Hong Kong. He has a PhD from the University of Illinois at Urbana-Champaign and is an advocate"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-jin-johnson-q-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/jin-johnson-q/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/jin-johnson-q/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/jin-johnson-q/",
+      "title": "建筑学院 · 园境建筑学部 · Jin, Johnson Q. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "69cb43909de7363a76f5934bfb2a461e08b692d4b26f34ff7d2e3e691d7ed022",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Teaching Assistant；官网研究方向/简介：Teaching Assistant, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-john-pendlebury-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/john-pendlebury/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/john-pendlebury/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/john-pendlebury/",
+      "title": "建筑学院 · 园境建筑学部 · John Pendlebury 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "00a1c5c9fb073f59a1cfefb57297ea842782d4f90a50b56a795910628ce35471",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Professor；官网研究方向/简介：John Pendlebury is Emeritus Professor of Urban Conservation, School of Architecture, Planning & Landscape, Newcastle University, UK. He is Honorary Professor in Urban Conservation at Bartlett School of Planning, UCL He t"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-jung-david-d-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/jung-david-d/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/jung-david-d/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/jung-david-d/",
+      "title": "建筑学院 · 园境建筑学部 · Jung, David D. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "21bb1c036972311749148097b338149617a13afa40f1f5e734534b0b805f40c3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Associate Professor；官网研究方向/简介：Adjunct Associate Professor, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-kehrer-jutta-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/kehrer-jutta/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/kehrer-jutta/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/kehrer-jutta/",
+      "title": "建筑学院 · 园境建筑学部 · Kehrer, Jutta 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3e7b0df29a8e73d982f3797afa1db4afed10e21a1ca8ba06fd076edd9a645350",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Associate Professor；官网研究方向/简介：Adjunct Associate Professor, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-kelly-ashley-scott-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/kelly-ashley-scott/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/kelly-ashley-scott/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/kelly-ashley-scott/",
+      "title": "建筑学院 · 园境建筑学部 · Kelly, Ashley Scott 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4dbfd316cf876bacf51fd99488309055ab0e8e3fc06d8fae17254e415ae33c29",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：WWW HKU Scholars Hub Studios Research Ashley Scott Kelly is a landscape planner and expert in geographic information systems at the University of Hong Kong. His research and practice focus on scenario-building and fillin"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-ko-kiki-o-y-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/ko-kiki-o-y/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/ko-kiki-o-y/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/ko-kiki-o-y/",
+      "title": "建筑学院 · 园境建筑学部 · Ko, Kiki O.Y. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ff179389c1ac435ae384e18224297124aea3af01fd89a645b3939ffa43c956e4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Assistant Professor；官网研究方向/简介：Adjunct Assistant Professor, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-kokora-michael-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/kokora-michael/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/kokora-michael/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/kokora-michael/",
+      "title": "建筑学院 · 园境建筑学部 · Kokora, Michael 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "aabc6b7b812344f37b1d26fb5973cb4bac1dfa910b5a9cf11554e09dfac4e2e4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Assistant Professor；官网研究方向/简介：Adjunct Assistant Professor, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-lam-kin-che-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/lam-kin-che/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/lam-kin-che/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/lam-kin-che/",
+      "title": "建筑学院 · 园境建筑学部 · Lam, Kin Che 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9a41656b863fef5cad2f1233cec9dced61c6b87daadbf2c6f8416636d977900c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：Adjunct Professor, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-lam-may-m-m-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/lam-may-m-m/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/lam-may-m-m/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/lam-may-m-m/",
+      "title": "建筑学院 · 园境建筑学部 · Lam, May M.M. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5667e6b8ac37dc242429c2fd8d83564d4959776b6332e8c985f83caaa730ae15",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Landscape Architecture；官网研究方向/简介：Lam, May M.M. Office Attendant Undertake cleaning work of the offices Perform pantry duties Collect, assemble, record and deliver mail Undertake errands inside and outside the University Serve drinks & refreshments for m"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-lau-kate-h-y-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/lau-kate-h-y/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/lau-kate-h-y/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/lau-kate-h-y/",
+      "title": "建筑学院 · 园境建筑学部 · Lau, Kate H. Y. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "81b123f6f601032aad459df50f5d1b2b138887df5ed8484b1d49df093a977772",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer (Part-time)；官网研究方向/简介：Lecturer (Part-time), Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-lee-esther-s-t-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/lee-esther-s-t/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/lee-esther-s-t/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/lee-esther-s-t/",
+      "title": "建筑学院 · 园境建筑学部 · Lee, Esther S.T. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1c959146ad07a9b22e2a97ff51f9e91650a86a00c083454b96fc5ac2c1b764d8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Landscape Architecture；官网研究方向/简介：Assist the Head with overall DLA administration and operations, finances and human resources matters and programme management."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-leung-athena-w-m-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/leung-athena-w-m/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/leung-athena-w-m/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/leung-athena-w-m/",
+      "title": "建筑学院 · 园境建筑学部 · Leung, Athena W.M. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2d9e0efc2b2ed42d3f47aeac2dcd8a243a5f1dbf9cea157ee65dd557ca142e15",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Landscape Architecture；官网研究方向/简介：Administer BA(LS), PDLA and MLA programmes Act as Fire Warden for 6/F"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-leung-chi-fung-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/leung-chi-fung/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/leung-chi-fung/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/leung-chi-fung/",
+      "title": "建筑学院 · 园境建筑学部 · Leung, Chi Fung 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "27f3193ea6367c370dc8e7524eebceb3fe92689aae08a4a39fdd83bf1076e59c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Associate Professor；官网研究方向/简介：Adjunct Associate Professor, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-leung-man-kit-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/leung-man-kit/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/leung-man-kit/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/leung-man-kit/",
+      "title": "建筑学院 · 园境建筑学部 · Leung, Man Kit 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f1e6a81d9a6b971af32a29b0293f1e9132b2287789100135345f96275777e072",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Associate Professor；官网研究方向/简介：Adjunct Associate Professor, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-li-jiali-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/li-jiali/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/li-jiali/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/li-jiali/",
+      "title": "建筑学院 · 园境建筑学部 · Li, Jiali 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f3f217527aaff3f9759e86d1b4e43241b2f6e3ec028ef99d1fc087e8c4c73c7e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer (Part-time)；官网研究方向/简介：Lecturer (Part-time), Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-liang-ting-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/liang-ting/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/liang-ting/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/liang-ting/",
+      "title": "建筑学院 · 园境建筑学部 · Liang, Ting 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b5857ad9a2b999ba94fc882bb758f8745a98756b6a62f07427425222225bded6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer (Part-time)；官网研究方向/简介：Lecturer (Part-time), Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-liu-olly-y-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/liu-olly-y/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/liu-olly-y/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/liu-olly-y/",
+      "title": "建筑学院 · 园境建筑学部 · Liu, Olly Y. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b2a1a1b00943817b6d8579ab6eb20fcbcac8aadaf03a47651a123f5ed1f59409",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Teaching Assistant；官网研究方向/简介：Teaching Assistant, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-liu-xueming-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/liu-xueming/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/liu-xueming/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/liu-xueming/",
+      "title": "建筑学院 · 园境建筑学部 · LIU, Xueming 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f8dae632d03a83f29b66393a116dc6ef88497befe4c9b5bb1665c07c85e12843",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Fellow；官网研究方向/简介：include evidence-based healthy landscape design: investigating the mechanisms and “dose-response” relationships between urban green infrastructure and human health, with a focus on mental restoration, suicide prevention;"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-liu-zeqi-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/liu-zeqi/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/liu-zeqi/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/liu-zeqi/",
+      "title": "建筑学院 · 园境建筑学部 · Liu, Zeqi 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a78e3c75a8e948431a64b47ec959be3ddb10444e1044d13d1096f6284b40aa1e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer (Part-time)；官网研究方向/简介：Lecturer (Part-time), Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-lung-david-p-y-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/lung-david-p-y/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/lung-david-p-y/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/lung-david-p-y/",
+      "title": "建筑学院 · 园境建筑学部 · Lung, David P.Y. SBS, MBE, JP 龍炳頤 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e58fc31b844b16389be5a8f39152aa8ca1165ef4d0a15b4acef12418522c9ac6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Registered Architect, Honorary Professor of Architecture, and past holder of Lady Edith Kotewall Professor in the Built Environment at The University of Hong Kong, Professor David Lung also served as Dean of the Faculty "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-luo-vincent-z-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/luo-vincent-z/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/luo-vincent-z/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/luo-vincent-z/",
+      "title": "建筑学院 · 园境建筑学部 · Luo, Vincent Z. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ade6c310780eed4de1252a53404fce474853c2b2309d1381c4ac64c73af68948",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Visiting Professor；官网研究方向/简介：Visiting Professor, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-mak-vincci-w-s-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/mak-vincci-w-s/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/mak-vincci-w-s/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/mak-vincci-w-s/",
+      "title": "建筑学院 · 园境建筑学部 · Mak, Vincci W.S. 麥詠詩 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "548c32682ce5481c97f1fbb7a6c39d26b528d0b1cb90b5fe6b5d8faada592371",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：HKU Scholars Hub Studios Research Vincci Mak is a Senior Lecturer in the Division of Landscape Architecture at the University of Hong Kong. Mak received her architectural training and obtained a Bachelor of Architecture "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-minasiewicz-natasza-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/minasiewicz-natasza/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/minasiewicz-natasza/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/minasiewicz-natasza/",
+      "title": "建筑学院 · 园境建筑学部 · Minasiewicz, Natasza 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "358eb95c12bac37bb7de058aa069bd687f351f6ef6fd72eb93fec82e20dc327b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer (Part-time)；官网研究方向/简介：Lecturer (Part-time), Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-nwe-sandra-s-y-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/nwe-sandra-s-y/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/nwe-sandra-s-y/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/nwe-sandra-s-y/",
+      "title": "建筑学院 · 园境建筑学部 · Nwe, Sandra S.Y. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "12ce44185d117b71a56bdc96e83c228016685876f9a4d92b0d2ea7460d00f62b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Lecturer (Part-time)；官网研究方向/简介：Assistant Lecturer (Part-time), Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-philips-steve-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/philips-steve/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/philips-steve/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/philips-steve/",
+      "title": "建筑学院 · 园境建筑学部 · Phillips, Steve 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d166ffd884add848ed984ca12d51f684ed3cc8ee2927694cfc293f2f6e8634d8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Assistant Professor；官网研究方向/简介：revitalization schemes, he brings a collaborative and pragmatic approach to conservation. As an active member of Purcell’s sustainability group, Steve is focused on delivering high quality outcomes, that continue to rais"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-pryor-matthew-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/pryor-matthew/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/pryor-matthew/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/pryor-matthew/",
+      "title": "建筑学院 · 园境建筑学部 · Pryor, Mathew 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "76a1f9b79c0d12a32f1d176d850c6134ffd1c99fe38303c00de4de4950037bd0",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：of Teaching Contact HKU Scholars Hub Studios Research Mathew is a landscape architect with more than 30 years’ experience in nature-based landscape practice in Southeast Asia, the Middle East and the UK. He has led numer"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-ren-chao-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/ren-chao/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/ren-chao/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/ren-chao/",
+      "title": "建筑学院 · 园境建筑学部 · Ren, Chao 任超 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "14a695fefd4ae3fc20949c8d5a1047aa5dbeb4ad05ed3b8629cf501deebaadf9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Google Scholar ResearchGate HKU Scholars Hub Studios Dr. Chao REN is a Professor at the University of Hong Kong. She is the Programme Director of the Msc in Sustainable Environment Design . She specializes in climate res"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-robinson-james-ian-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/robinson-james-ian/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/robinson-james-ian/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/robinson-james-ian/",
+      "title": "建筑学院 · 园境建筑学部 · Robinson, James Ian 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f5464d6499bc09270f5efce2ee9bcc22eff98205f2aa98886b6d04d72819730a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Assistant Professor；官网研究方向/简介：Adjunct Assistant Professor, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-shetabi-linda-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/shetabi-linda/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/shetabi-linda/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/shetabi-linda/",
+      "title": "建筑学院 · 园境建筑学部 · Shetabi, Linda 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c80f0197cee4606f2dfcab1f9759b1e6294c447d1ba5a6bde20f74df24046b57",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Linda Shetabi is a Senior Lecturer and the Director of the MSc Conservation Programme at the Division of Landscape Architecture at the University of Hong Kong. Dr. Shetabi is a well-recognised international policy analys"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-shivers-william-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/shivers-william/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/shivers-william/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/shivers-william/",
+      "title": "建筑学院 · 园境建筑学部 · Shivers, William 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "43545c65eaed7baee46fedfae1230cf65ad1a735c28e08b92b17100d1c2463f4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Dr. William Shivers is an Assistant Professor in the Division of Landscape Architecture at the University of Hong Kong. His work approaches culturally and ecologically significant plant species as a means to agitate stan"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-shu-chang-xue-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/shu-chang-xue/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/shu-chang-xue/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/shu-chang-xue/",
+      "title": "建筑学院 · 园境建筑学部 · Shu, Changxue (Chang-Xue) 舒暢雪 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "191be97dfe953ed77ea762799032449de3ced46d139b34703d1d10d16c264291",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Visiting Senior Research Fellow；官网研究方向/简介：Prof. Shu for doctoral / postdoctoral proposals when you are devoted to an investigation in the above-mentioned areas of study."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-trumpf-susanne-elisabeth-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/trumpf-susanne-elisabeth/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/trumpf-susanne-elisabeth/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/trumpf-susanne-elisabeth/",
+      "title": "建筑学院 · 园境建筑学部 · Trumpf, Susanne Elisabeth 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2c8ccaa834cb227c30df82cf79d273abcd52e474db97c68c3150930627dae9de",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Studios Studios Landscape Peripheries: Transformational Approaches along the Coastal Trail Bin Jiang , Chao Ren , Michael Kokora & Susanne Trumpf MLA Studios 2022-23 Materials and Fabrication Susanne Trumpf PDLA Courses "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-unakul-montira-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/unakul-montira/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/unakul-montira/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/unakul-montira/",
+      "title": "建筑学院 · 园境建筑学部 · Unakul, Montira 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d8a97dbde82ab0949142f722afb9887149be2eb183c8cd29a6fb1e0ab430a82c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor of Practice Montira Horayangura；官网研究方向/简介：Unakul is Professor of Practice at the University of Hong Kong. For over 20 years, she managed programmes at UNESCO Bangkok related to heritage safeguarding and local sustainable development in the Asia-Pacific region. S"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-wong-kam-sing-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/wong-kam-sing/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/wong-kam-sing/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/wong-kam-sing/",
+      "title": "建筑学院 · 园境建筑学部 · Wong, Kam-sing GBS, JP 黃錦星 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fa1f3cf60ba0e4db942332a6ed904c44cea98bc35ec8a83f507daf67b0f071d4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Distinguished Fellow；官网研究方向/简介：Registered Architect (since the early 1990s) and former Secretary for the Environment (2012-2022), Hong Kong SAR Government. During his 10-year tenure as the Secretary for the Environment, Wong has launched a number of p"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-wu-roger-t-s-2-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/wu-roger-t-s-2/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/wu-roger-t-s-2/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/wu-roger-t-s-2/",
+      "title": "建筑学院 · 园境建筑学部 · Wu, Roger T.S. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "acbf23e072c4fc2f94733908fa3613f14ebfaa55211695e63f5e6af644cee8d1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Assistant Professor；官网研究方向/简介：Adjunct Assistant Professor, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-wu-shengbiao-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/wu-shengbiao/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/wu-shengbiao/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/wu-shengbiao/",
+      "title": "建筑学院 · 园境建筑学部 · Wu, Shengbiao 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6e470853d48ba0b61430559a21d0e2b1fbbe49cdc34ec50db9203fb215e7ee35",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Shengbiao Wu is currently a Postdoctoral Fellow in Dr. Bin Chen’s research team in the Faculty of Architecture. He received a B.S. degree in physical geography from Wuhan University in 2013, and a Ph.D. degree in Cartogr"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-yang-yiyang-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/yang-yiyang/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/yang-yiyang/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/yang-yiyang/",
+      "title": "建筑学院 · 园境建筑学部 · Yang, Yiyang 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4aa4b8c0b51fe229a10ffc153bd4ccceebeb860aff6bd5ebd2f25c498d2acab8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Fellow；官网研究方向/简介：mainly focuses on the impact of built environment on physical activity and health outcome, sustainable urban design, and healthy city development."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-zhang-lily-j-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/zhang-lily-j/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/zhang-lily-j/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/zhang-lily-j/",
+      "title": "建筑学院 · 园境建筑学部 · Zhang, Lily J. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3496153361429b37d0e870d422a34b7765f9b4bbe4edc4cf251d53a941e2f663",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Assistant Professor；官网研究方向/简介：Adjunct Assistant Professor, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-zhuang-yuan-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/zhuang-yuan/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/zhuang-yuan/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/zhuang-yuan/",
+      "title": "建筑学院 · 园境建筑学部 · Zhuang, Yuan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c1f5b218144a77415eea69055e6d257eb786c8bacd3a31ebb53b9293d64a6673",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer (Part-time)；官网研究方向/简介：Lecturer (Part-time), Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arch-la-zuo-long-profile-20261204",
+      "url": "https://www.arch.hku.hk/staff/dla/zuo-long/",
+      "originalUrl": "https://www.arch.hku.hk/staff/dla/zuo-long/",
+      "retrievedUrl": "https://www.arch.hku.hk/staff/dla/zuo-long/",
+      "title": "建筑学院 · 园境建筑学部 · Zuo, Long 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0a03d14d9acb5e907b37d07691f758e3946963d6bd10f65863b719b4d3462a29",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Assistant Professor；官网研究方向/简介：Adjunct Assistant Professor, Division of Landscape Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hku-arch-la-directory",
+      "universityId": "hku",
+      "unit": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）· 官方教职名录",
+      "url": "https://www.arch.hku.hk/people/la-staff/",
+      "sourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 59 个教职个人页链接已逐页核读（新增 59 位，更新 0 位，未读 0）。",
+      "profileLinksObserved": 59,
+      "census": {
+        "observedTotal": 59,
+        "profilesRead": 59,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Au, Benny P.N.",
+            "directoryPosition": "Adjunct Associate Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/au-benny-p-n/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-au-benny-p-n-profile-20261204",
+            "facultyId": "hku-arch-la-au-benny-p-n"
+          },
+          {
+            "name": "Bai, Xue",
+            "directoryPosition": "Teaching Assistant",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/bai-xue/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-bai-xue-profile-20261204",
+            "facultyId": "hku-arch-la-bai-xue"
+          },
+          {
+            "name": "Ban, Han",
+            "directoryPosition": "Teaching Assistant",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/ban-han/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-ban-han-profile-20261204",
+            "facultyId": "hku-arch-la-ban-han"
+          },
+          {
+            "name": "Brennan, Bernard",
+            "directoryPosition": "Adjunct Assistant Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/brennan-bernard/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-brennan-bernard-profile-20261204",
+            "facultyId": "hku-arch-la-brennan-bernard"
+          },
+          {
+            "name": "Cevallos Barragan, Francisco",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/cevallos-barragan-francisco/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-cevallos-barragan-francisco-profile-20261204",
+            "facultyId": "hku-arch-la-cevallos-barragan-francisco"
+          },
+          {
+            "name": "Chan, Eric P.W.",
+            "directoryPosition": "Lecturer (Part-time)",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/chan-eric-p-w/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-chan-eric-p-w-profile-20261204",
+            "facultyId": "hku-arch-la-chan-eric-p-w"
+          },
+          {
+            "name": "Chen, Bin 陳斌",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/chen-bin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-chen-bin-profile-20261204",
+            "facultyId": "hku-arch-la-chen-bin"
+          },
+          {
+            "name": "Cheung, Tony C.H.",
+            "directoryPosition": "Faculty, Division of Landscape Architecture",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/cheung-tony-c-h/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-cheung-tony-c-h-profile-20261204",
+            "facultyId": "hku-arch-la-cheung-tony-c-h"
+          },
+          {
+            "name": "Chui, Jack S.K.",
+            "directoryPosition": "Adjunct Assistant Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/chui-jack-s-k/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-chui-jack-s-k-profile-20261204",
+            "facultyId": "hku-arch-la-chui-jack-s-k"
+          },
+          {
+            "name": "Chung, Andy W.L.",
+            "directoryPosition": "Adjunct Associate Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/chung-andy-w-l/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-chung-andy-w-l-profile-20261204",
+            "facultyId": "hku-arch-la-chung-andy-w-l"
+          },
+          {
+            "name": "Coates, Gavin S.",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/coates-gavin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-coates-gavin-profile-20261204",
+            "facultyId": "hku-arch-la-coates-gavin"
+          },
+          {
+            "name": "Du, Jiani",
+            "directoryPosition": "Teaching Assistant",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/du-jiani/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-du-jiani-profile-20261204",
+            "facultyId": "hku-arch-la-du-jiani"
+          },
+          {
+            "name": "Geoghegan, Kevin",
+            "directoryPosition": "Lecturer (Part-time)",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/geoghegan-kevin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-geoghegan-kevin-profile-20261204",
+            "facultyId": "hku-arch-la-geoghegan-kevin"
+          },
+          {
+            "name": "Guo, Boya",
+            "directoryPosition": "Adjunct Assistant Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/guo-boya/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-guo-boya-profile-20261204",
+            "facultyId": "hku-arch-la-guo-boya"
+          },
+          {
+            "name": "Hilgefort, Jason",
+            "directoryPosition": "Adjunct Assistant Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/hilgefort-jason/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-hilgefort-jason-profile-20261204",
+            "facultyId": "hku-arch-la-hilgefort-jason"
+          },
+          {
+            "name": "Huang, Hana Q.",
+            "directoryPosition": "Adjunct Assistant Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/huang-hana-q/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-huang-hana-q-profile-20261204",
+            "facultyId": "hku-arch-la-huang-hana-q"
+          },
+          {
+            "name": "Huang, Limiao",
+            "directoryPosition": "Teaching Assistant",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/huang-limiao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-huang-limiao-profile-20261204",
+            "facultyId": "hku-arch-la-huang-limiao"
+          },
+          {
+            "name": "Jia, Siqi",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/jia-siqi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-jia-siqi-profile-20261204",
+            "facultyId": "hku-arch-la-jia-siqi"
+          },
+          {
+            "name": "Jiang, Bin 姜斌",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/jiang-bin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-jiang-bin-profile-20261204",
+            "facultyId": "hku-arch-la-jiang-bin"
+          },
+          {
+            "name": "Jin, Johnson Q.",
+            "directoryPosition": "Teaching Assistant",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/jin-johnson-q/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-jin-johnson-q-profile-20261204",
+            "facultyId": "hku-arch-la-jin-johnson-q"
+          },
+          {
+            "name": "John Pendlebury",
+            "directoryPosition": "Honorary Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/john-pendlebury/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-john-pendlebury-profile-20261204",
+            "facultyId": "hku-arch-la-john-pendlebury"
+          },
+          {
+            "name": "Jung, David D.",
+            "directoryPosition": "Adjunct Associate Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/jung-david-d/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-jung-david-d-profile-20261204",
+            "facultyId": "hku-arch-la-jung-david-d"
+          },
+          {
+            "name": "Kehrer, Jutta",
+            "directoryPosition": "Adjunct Associate Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/kehrer-jutta/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-kehrer-jutta-profile-20261204",
+            "facultyId": "hku-arch-la-kehrer-jutta"
+          },
+          {
+            "name": "Kelly, Ashley Scott",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/kelly-ashley-scott/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-kelly-ashley-scott-profile-20261204",
+            "facultyId": "hku-arch-la-kelly-ashley-scott"
+          },
+          {
+            "name": "Ko, Kiki O.Y.",
+            "directoryPosition": "Adjunct Assistant Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/ko-kiki-o-y/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-ko-kiki-o-y-profile-20261204",
+            "facultyId": "hku-arch-la-ko-kiki-o-y"
+          },
+          {
+            "name": "Kokora, Michael",
+            "directoryPosition": "Adjunct Assistant Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/kokora-michael/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-kokora-michael-profile-20261204",
+            "facultyId": "hku-arch-la-kokora-michael"
+          },
+          {
+            "name": "Lam, Kin Che",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/lam-kin-che/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-lam-kin-che-profile-20261204",
+            "facultyId": "hku-arch-la-lam-kin-che"
+          },
+          {
+            "name": "Lam, May M.M.",
+            "directoryPosition": "Faculty, Division of Landscape Architecture",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/lam-may-m-m/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-lam-may-m-m-profile-20261204",
+            "facultyId": "hku-arch-la-lam-may-m-m"
+          },
+          {
+            "name": "Lau, Kate H. Y.",
+            "directoryPosition": "Lecturer (Part-time)",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/lau-kate-h-y/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-lau-kate-h-y-profile-20261204",
+            "facultyId": "hku-arch-la-lau-kate-h-y"
+          },
+          {
+            "name": "Lee, Esther S.T.",
+            "directoryPosition": "Faculty, Division of Landscape Architecture",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/lee-esther-s-t/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-lee-esther-s-t-profile-20261204",
+            "facultyId": "hku-arch-la-lee-esther-s-t"
+          },
+          {
+            "name": "Leung, Athena W.M.",
+            "directoryPosition": "Faculty, Division of Landscape Architecture",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/leung-athena-w-m/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-leung-athena-w-m-profile-20261204",
+            "facultyId": "hku-arch-la-leung-athena-w-m"
+          },
+          {
+            "name": "Leung, Chi Fung",
+            "directoryPosition": "Adjunct Associate Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/leung-chi-fung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-leung-chi-fung-profile-20261204",
+            "facultyId": "hku-arch-la-leung-chi-fung"
+          },
+          {
+            "name": "Leung, Man Kit",
+            "directoryPosition": "Adjunct Associate Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/leung-man-kit/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-leung-man-kit-profile-20261204",
+            "facultyId": "hku-arch-la-leung-man-kit"
+          },
+          {
+            "name": "Li, Jiali",
+            "directoryPosition": "Lecturer (Part-time)",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/li-jiali/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-li-jiali-profile-20261204",
+            "facultyId": "hku-arch-la-li-jiali"
+          },
+          {
+            "name": "Liang, Ting",
+            "directoryPosition": "Lecturer (Part-time)",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/liang-ting/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-liang-ting-profile-20261204",
+            "facultyId": "hku-arch-la-liang-ting"
+          },
+          {
+            "name": "Liu, Olly Y.",
+            "directoryPosition": "Teaching Assistant",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/liu-olly-y/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-liu-olly-y-profile-20261204",
+            "facultyId": "hku-arch-la-liu-olly-y"
+          },
+          {
+            "name": "LIU, Xueming",
+            "directoryPosition": "Fellow",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/liu-xueming/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-liu-xueming-profile-20261204",
+            "facultyId": "hku-arch-la-liu-xueming"
+          },
+          {
+            "name": "Liu, Zeqi",
+            "directoryPosition": "Lecturer (Part-time)",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/liu-zeqi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-liu-zeqi-profile-20261204",
+            "facultyId": "hku-arch-la-liu-zeqi"
+          },
+          {
+            "name": "Lung, David P.Y. SBS, MBE, JP 龍炳頤",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/lung-david-p-y/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-lung-david-p-y-profile-20261204",
+            "facultyId": "hku-arch-la-lung-david-p-y"
+          },
+          {
+            "name": "Luo, Vincent Z.",
+            "directoryPosition": "Visiting Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/luo-vincent-z/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-luo-vincent-z-profile-20261204",
+            "facultyId": "hku-arch-la-luo-vincent-z"
+          },
+          {
+            "name": "Mak, Vincci W.S. 麥詠詩",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/mak-vincci-w-s/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-mak-vincci-w-s-profile-20261204",
+            "facultyId": "hku-arch-la-mak-vincci-w-s"
+          },
+          {
+            "name": "Minasiewicz, Natasza",
+            "directoryPosition": "Lecturer (Part-time)",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/minasiewicz-natasza/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-minasiewicz-natasza-profile-20261204",
+            "facultyId": "hku-arch-la-minasiewicz-natasza"
+          },
+          {
+            "name": "Nwe, Sandra S.Y.",
+            "directoryPosition": "Assistant Lecturer (Part-time)",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/nwe-sandra-s-y/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-nwe-sandra-s-y-profile-20261204",
+            "facultyId": "hku-arch-la-nwe-sandra-s-y"
+          },
+          {
+            "name": "Phillips, Steve",
+            "directoryPosition": "Adjunct Assistant Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/philips-steve/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-philips-steve-profile-20261204",
+            "facultyId": "hku-arch-la-philips-steve"
+          },
+          {
+            "name": "Pryor, Mathew",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/pryor-matthew/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-pryor-matthew-profile-20261204",
+            "facultyId": "hku-arch-la-pryor-matthew"
+          },
+          {
+            "name": "Ren, Chao 任超",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/ren-chao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-ren-chao-profile-20261204",
+            "facultyId": "hku-arch-la-ren-chao"
+          },
+          {
+            "name": "Robinson, James Ian",
+            "directoryPosition": "Adjunct Assistant Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/robinson-james-ian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-robinson-james-ian-profile-20261204",
+            "facultyId": "hku-arch-la-robinson-james-ian"
+          },
+          {
+            "name": "Shetabi, Linda",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/shetabi-linda/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-shetabi-linda-profile-20261204",
+            "facultyId": "hku-arch-la-shetabi-linda"
+          },
+          {
+            "name": "Shivers, William",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/shivers-william/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-shivers-william-profile-20261204",
+            "facultyId": "hku-arch-la-shivers-william"
+          },
+          {
+            "name": "Shu, Changxue (Chang-Xue) 舒暢雪",
+            "directoryPosition": "Visiting Senior Research Fellow",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/shu-chang-xue/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-shu-chang-xue-profile-20261204",
+            "facultyId": "hku-arch-la-shu-chang-xue"
+          },
+          {
+            "name": "Trumpf, Susanne Elisabeth",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/trumpf-susanne-elisabeth/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-trumpf-susanne-elisabeth-profile-20261204",
+            "facultyId": "hku-arch-la-trumpf-susanne-elisabeth"
+          },
+          {
+            "name": "Unakul, Montira",
+            "directoryPosition": "Professor of Practice Montira Horayangura",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/unakul-montira/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-unakul-montira-profile-20261204",
+            "facultyId": "hku-arch-la-unakul-montira"
+          },
+          {
+            "name": "Wong, Kam-sing GBS, JP 黃錦星",
+            "directoryPosition": "Distinguished Fellow",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/wong-kam-sing/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-wong-kam-sing-profile-20261204",
+            "facultyId": "hku-arch-la-wong-kam-sing"
+          },
+          {
+            "name": "Wu, Roger T.S.",
+            "directoryPosition": "Adjunct Assistant Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/wu-roger-t-s-2/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-wu-roger-t-s-2-profile-20261204",
+            "facultyId": "hku-arch-la-wu-roger-t-s-2"
+          },
+          {
+            "name": "Wu, Shengbiao",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/wu-shengbiao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-wu-shengbiao-profile-20261204",
+            "facultyId": "hku-arch-la-wu-shengbiao"
+          },
+          {
+            "name": "Yang, Yiyang",
+            "directoryPosition": "Fellow",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/yang-yiyang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-yang-yiyang-profile-20261204",
+            "facultyId": "hku-arch-la-yang-yiyang"
+          },
+          {
+            "name": "Zhang, Lily J.",
+            "directoryPosition": "Adjunct Assistant Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/zhang-lily-j/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-zhang-lily-j-profile-20261204",
+            "facultyId": "hku-arch-la-zhang-lily-j"
+          },
+          {
+            "name": "Zhuang, Yuan",
+            "directoryPosition": "Lecturer (Part-time)",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/zhuang-yuan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-zhuang-yuan-profile-20261204",
+            "facultyId": "hku-arch-la-zhuang-yuan"
+          },
+          {
+            "name": "Zuo, Long",
+            "directoryPosition": "Adjunct Assistant Professor",
+            "profileUrl": "https://www.arch.hku.hk/staff/dla/zuo-long/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arch-la-zuo-long-profile-20261204",
+            "facultyId": "hku-arch-la-zuo-long"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）· 官方教职名录",
+      "url": "https://www.arch.hku.hk/people/la-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "scopeNote": "全部 59 个名录链接逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hku-arch-la-au-benny-p-n",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Au, Benny P.N.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Associate Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/au-benny-p-n/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/au-benny-p-n/",
+      "summary": "官网研究方向/简介：Adjunct Associate Professor, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Adjunct Associate Professor",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-au-benny-p-n-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-au-benny-p-n-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-au-benny-p-n-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Associate Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-bai-xue",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Bai, Xue",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Teaching Assistant",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/bai-xue/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/bai-xue/",
+      "summary": "官网研究方向/简介：Teaching Assistant, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Teaching Assistant",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-bai-xue-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-bai-xue-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-bai-xue-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching Assistant（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-ban-han",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Ban, Han",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Teaching Assistant",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/ban-han/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/ban-han/",
+      "summary": "官网研究方向/简介：Teaching Assistant, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Teaching Assistant",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-ban-han-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-ban-han-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-ban-han-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching Assistant（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-brennan-bernard",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Brennan, Bernard",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Assistant Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/brennan-bernard/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/brennan-bernard/",
+      "summary": "官网研究方向/简介：in the Faculty of Architecture at the University of Hong Kong where he has taught courses in design studio, urbanisation & habitation and cultural landscapes. Originally from Ireland, he studied architecture in Dublin (TU Dublin) and…",
+      "researchKeywords": [
+        "urbanisation & habitation",
+        "cultural landscapes. Originally from Ireland",
+        "he studied archi"
+      ],
+      "topics": [
+        "设计与创意",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-arch-la-brennan-bernard-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-brennan-bernard-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-brennan-bernard-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Assistant Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-cevallos-barragan-francisco",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Cevallos Barragan, Francisco",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/cevallos-barragan-francisco/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/cevallos-barragan-francisco/",
+      "summary": "官网研究方向/简介：on the ontological displacement of nature in the Global South and advocates for intergenerational equity. He obtained his postgraduate degree with distinction in Hong Kong where he was conferred with the HKILA Student Excellence Award. He…",
+      "researchKeywords": [
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-cevallos-barragan-francisco-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-cevallos-barragan-francisco-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-cevallos-barragan-francisco-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-chan-eric-p-w",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Chan, Eric P.W.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Lecturer (Part-time)",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/chan-eric-p-w/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/chan-eric-p-w/",
+      "summary": "官网研究方向/简介：Lecturer (Part-time), Division of Landscape Architecture",
+      "researchKeywords": [
+        "Lecturer (Part-time)",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-chan-eric-p-w-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-chan-eric-p-w-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-chan-eric-p-w-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer (Part-time)（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-chen-bin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Chen, Bin 陳斌",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/chen-bin/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/chen-bin/",
+      "summary": "官网研究方向/简介：Remote Sensing and Data-Model Fusion Geographic Information Systems (GIS) and Geospatial Big Data Analysis Urban Environmental and Public Health Human-Environment Spatiotemporal Interaction Sustainable Development Goals (SDGs) Major",
+      "researchKeywords": [
+        "Remote Sensing",
+        "Data-Model Fusion Geographic Information Systems (GIS)",
+        "Geospatial Big Data Analysis Urban Environmental"
+      ],
+      "topics": [
+        "环境与可持续发展",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-arch-la-chen-bin-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-chen-bin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-chen-bin-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arch-la-cheung-tony-c-h",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Cheung, Tony C.H.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Faculty, Division of Landscape Architecture",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/cheung-tony-c-h/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/cheung-tony-c-h/",
+      "summary": "官网研究方向/简介：Administer MSc(Con) and MSc(SED) programmes",
+      "researchKeywords": [
+        "Administer MSc(Con)",
+        "MSc(SED) programmes"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-cheung-tony-c-h-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-cheung-tony-c-h-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-cheung-tony-c-h-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Landscape Architecture（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-chui-jack-s-k",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Chui, Jack S.K.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Assistant Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/chui-jack-s-k/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/chui-jack-s-k/",
+      "summary": "官网研究方向/简介：in the MSc Conservation Programme at the Division of Landscape Architecture at the University of Hong Kong. He is a senior architectural conservationist in the Hong Kong office of Purcell. He felt a strong responsibility to conserve the…",
+      "researchKeywords": [
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-chui-jack-s-k-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-chui-jack-s-k-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-chui-jack-s-k-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Assistant Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-chung-andy-w-l",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Chung, Andy W.L.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Associate Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/chung-andy-w-l/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/chung-andy-w-l/",
+      "summary": "官网研究方向/简介：Adjunct Associate Professor, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Adjunct Associate Professor",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-chung-andy-w-l-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-chung-andy-w-l-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-chung-andy-w-l-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Associate Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-coates-gavin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Coates, Gavin S.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/coates-gavin/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/coates-gavin/",
+      "summary": "官网研究方向/简介：Studios Gavin Coates is a Senior Lecturer at HKU’s Division of Landscape Architecture teaching Planting Design and Drawing Landscapes. He is a Registered Landscape Architect in Hong Kong, Fellow of the Hong Kong Institute of Landscape…",
+      "researchKeywords": [
+        "Fellow of th"
+      ],
+      "topics": [
+        "设计与创意",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-arch-la-coates-gavin-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-coates-gavin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-coates-gavin-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-du-jiani",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Du, Jiani",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Teaching Assistant",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/du-jiani/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/du-jiani/",
+      "summary": "官网研究方向/简介：Teaching Assistant, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Teaching Assistant",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-du-jiani-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-du-jiani-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-du-jiani-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching Assistant（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-geoghegan-kevin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Geoghegan, Kevin",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Lecturer (Part-time)",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/geoghegan-kevin/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/geoghegan-kevin/",
+      "summary": "官网研究方向/简介：Lecturer (Part-time), Division of Landscape Architecture",
+      "researchKeywords": [
+        "Lecturer (Part-time)",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-geoghegan-kevin-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-geoghegan-kevin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-geoghegan-kevin-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer (Part-time)（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-guo-boya",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Guo, Boya",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Assistant Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/guo-boya/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/guo-boya/",
+      "summary": "官网研究方向/简介：Adjunct Assistant Professor, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Adjunct Assistant Professor",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-guo-boya-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-guo-boya-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-guo-boya-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Assistant Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-hilgefort-jason",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Hilgefort, Jason",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Assistant Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/hilgefort-jason/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/hilgefort-jason/",
+      "summary": "官网研究方向/简介：Adjunct Assistant Professor, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Adjunct Assistant Professor",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-hilgefort-jason-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-hilgefort-jason-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-hilgefort-jason-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Assistant Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-huang-hana-q",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Huang, Hana Q.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Assistant Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/huang-hana-q/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/huang-hana-q/",
+      "summary": "官网研究方向/简介：Adjunct Assistant Professor, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Adjunct Assistant Professor",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-huang-hana-q-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-huang-hana-q-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-huang-hana-q-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Assistant Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-huang-limiao",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Huang, Limiao",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Teaching Assistant",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/huang-limiao/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/huang-limiao/",
+      "summary": "官网研究方向/简介：Teaching Assistant, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Teaching Assistant",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-huang-limiao-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-huang-limiao-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-huang-limiao-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching Assistant（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-jia-siqi",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Jia, Siqi",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/jia-siqi/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/jia-siqi/",
+      "summary": "官网研究方向/简介：Google Scholar ResearchGate JIA Siqi, Jessie is currently a Research Assistant Professor in the Division of Landscape Architecture at the University of Hong Kong. Before joining HKU, she was a Postdoctoral Researcher at the Hong Kong…",
+      "researchKeywords": [
+        "Google Scholar ResearchGate JIA Siqi",
+        "she was a Postdoc"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-jia-siqi-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-jia-siqi-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-jia-siqi-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arch-la-jiang-bin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Jiang, Bin 姜斌",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/jiang-bin/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/jiang-bin/",
+      "summary": "官网研究方向/简介：C.V. WWW HKU Scholars Hub Studios Research Dr Bin JIANG is Associate Professor in Landscape Architecture at the University of Hong Kong. He has a PhD from the University of Illinois at Urbana-Champaign and is an advocate of the ‘Healthy…",
+      "researchKeywords": [
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-arch-la-jiang-bin-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-jiang-bin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-jiang-bin-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arch-la-jin-johnson-q",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Jin, Johnson Q.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Teaching Assistant",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/jin-johnson-q/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/jin-johnson-q/",
+      "summary": "官网研究方向/简介：Teaching Assistant, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Teaching Assistant",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-jin-johnson-q-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-jin-johnson-q-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-jin-johnson-q-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching Assistant（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-john-pendlebury",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "John Pendlebury",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Honorary Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/john-pendlebury/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/john-pendlebury/",
+      "summary": "官网研究方向/简介：John Pendlebury is Emeritus Professor of Urban Conservation, School of Architecture, Planning & Landscape, Newcastle University, UK. He is Honorary Professor in Urban Conservation at Bartlett School of Planning, UCL He teaches and…",
+      "researchKeywords": [
+        "John Pendlebury is Emeritus Professor of Urban Conservation",
+        "School of Architecture",
+        "Planning & Landscape",
+        "Newcastle University"
+      ],
+      "topics": [
+        "设计与创意",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-arch-la-john-pendlebury-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-john-pendlebury-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-john-pendlebury-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Honorary Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-jung-david-d",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Jung, David D.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Associate Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/jung-david-d/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/jung-david-d/",
+      "summary": "官网研究方向/简介：Adjunct Associate Professor, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Adjunct Associate Professor",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-jung-david-d-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-jung-david-d-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-jung-david-d-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Associate Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-kehrer-jutta",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Kehrer, Jutta",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Associate Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/kehrer-jutta/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/kehrer-jutta/",
+      "summary": "官网研究方向/简介：Adjunct Associate Professor, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Adjunct Associate Professor",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-kehrer-jutta-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-kehrer-jutta-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-kehrer-jutta-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Associate Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-kelly-ashley-scott",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Kelly, Ashley Scott",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/kelly-ashley-scott/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/kelly-ashley-scott/",
+      "summary": "官网研究方向/简介：WWW HKU Scholars Hub Studios Research Ashley Scott Kelly is a landscape planner and expert in geographic information systems at the University of Hong Kong. His research and practice focus on scenario-building and filling knowledge gaps…",
+      "researchKeywords": [
+        "practice focus on scenario"
+      ],
+      "topics": [
+        "设计与创意",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "hku-arch-la-kelly-ashley-scott-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-kelly-ashley-scott-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-kelly-ashley-scott-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arch-la-ko-kiki-o-y",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Ko, Kiki O.Y.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Assistant Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/ko-kiki-o-y/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/ko-kiki-o-y/",
+      "summary": "官网研究方向/简介：Adjunct Assistant Professor, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Adjunct Assistant Professor",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-ko-kiki-o-y-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-ko-kiki-o-y-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-ko-kiki-o-y-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Assistant Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-kokora-michael",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Kokora, Michael",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Assistant Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/kokora-michael/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/kokora-michael/",
+      "summary": "官网研究方向/简介：Adjunct Assistant Professor, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Adjunct Assistant Professor",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-kokora-michael-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-kokora-michael-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-kokora-michael-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Assistant Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-lam-kin-che",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Lam, Kin Che",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/lam-kin-che/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/lam-kin-che/",
+      "summary": "官网研究方向/简介：Adjunct Professor, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Adjunct Professor",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-lam-kin-che-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-lam-kin-che-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-lam-kin-che-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-lam-may-m-m",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Lam, May M.M.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Faculty, Division of Landscape Architecture",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/lam-may-m-m/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/lam-may-m-m/",
+      "summary": "官网研究方向/简介：Lam, May M.M. Office Attendant Undertake cleaning work of the offices Perform pantry duties Collect, assemble, record and deliver mail Undertake errands inside and outside the University Serve drinks & refreshments for meetings and events…",
+      "researchKeywords": [
+        "Lam",
+        "assemble",
+        "record",
+        "deliver mail Undertake errands inside",
+        "outside the University Serve drinks"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-lam-may-m-m-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-lam-may-m-m-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-lam-may-m-m-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Landscape Architecture（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-lau-kate-h-y",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Lau, Kate H. Y.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Lecturer (Part-time)",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/lau-kate-h-y/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/lau-kate-h-y/",
+      "summary": "官网研究方向/简介：Lecturer (Part-time), Division of Landscape Architecture",
+      "researchKeywords": [
+        "Lecturer (Part-time)",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-lau-kate-h-y-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-lau-kate-h-y-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-lau-kate-h-y-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer (Part-time)（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-lee-esther-s-t",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Lee, Esther S.T.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Faculty, Division of Landscape Architecture",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/lee-esther-s-t/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/lee-esther-s-t/",
+      "summary": "官网研究方向/简介：Assist the Head with overall DLA administration and operations, finances and human resources matters and programme management.",
+      "researchKeywords": [
+        "Assist the Head with overall DLA administration",
+        "operations",
+        "finances",
+        "human resources matters",
+        "programme management"
+      ],
+      "topics": [
+        "设计与创意",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hku-arch-la-lee-esther-s-t-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-lee-esther-s-t-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-lee-esther-s-t-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Landscape Architecture（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-leung-athena-w-m",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Leung, Athena W.M.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Faculty, Division of Landscape Architecture",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/leung-athena-w-m/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/leung-athena-w-m/",
+      "summary": "官网研究方向/简介：Administer BA(LS), PDLA and MLA programmes Act as Fire Warden for 6/F",
+      "researchKeywords": [
+        "Administer BA(LS)",
+        "PDLA",
+        "MLA programmes Act as Fire Warden for 6"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-leung-athena-w-m-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-leung-athena-w-m-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-leung-athena-w-m-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Landscape Architecture（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-leung-chi-fung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Leung, Chi Fung",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Associate Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/leung-chi-fung/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/leung-chi-fung/",
+      "summary": "官网研究方向/简介：Adjunct Associate Professor, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Adjunct Associate Professor",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-leung-chi-fung-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-leung-chi-fung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-leung-chi-fung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Associate Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-leung-man-kit",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Leung, Man Kit",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Associate Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/leung-man-kit/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/leung-man-kit/",
+      "summary": "官网研究方向/简介：Adjunct Associate Professor, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Adjunct Associate Professor",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-leung-man-kit-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-leung-man-kit-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-leung-man-kit-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Associate Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-li-jiali",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Li, Jiali",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Lecturer (Part-time)",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/li-jiali/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/li-jiali/",
+      "summary": "官网研究方向/简介：Lecturer (Part-time), Division of Landscape Architecture",
+      "researchKeywords": [
+        "Lecturer (Part-time)",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-li-jiali-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-li-jiali-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-li-jiali-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer (Part-time)（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-liang-ting",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Liang, Ting",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Lecturer (Part-time)",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/liang-ting/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/liang-ting/",
+      "summary": "官网研究方向/简介：Lecturer (Part-time), Division of Landscape Architecture",
+      "researchKeywords": [
+        "Lecturer (Part-time)",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-liang-ting-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-liang-ting-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-liang-ting-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer (Part-time)（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-liu-olly-y",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Liu, Olly Y.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Teaching Assistant",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/liu-olly-y/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/liu-olly-y/",
+      "summary": "官网研究方向/简介：Teaching Assistant, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Teaching Assistant",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-liu-olly-y-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-liu-olly-y-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-liu-olly-y-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching Assistant（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-liu-xueming",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "LIU, Xueming",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Fellow",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/liu-xueming/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/liu-xueming/",
+      "summary": "官网研究方向/简介：include evidence-based healthy landscape design: investigating the mechanisms and “dose-response” relationships between urban green infrastructure and human health, with a focus on mental restoration, suicide prevention; urban environment…",
+      "researchKeywords": [
+        "human health",
+        "with a focus on mental restoration"
+      ],
+      "topics": [
+        "设计与创意",
+        "环境与可持续发展",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "hku-arch-la-liu-xueming-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-liu-xueming-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-liu-xueming-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Fellow（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-liu-zeqi",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Liu, Zeqi",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Lecturer (Part-time)",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/liu-zeqi/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/liu-zeqi/",
+      "summary": "官网研究方向/简介：Lecturer (Part-time), Division of Landscape Architecture",
+      "researchKeywords": [
+        "Lecturer (Part-time)",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-liu-zeqi-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-liu-zeqi-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-liu-zeqi-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer (Part-time)（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-lung-david-p-y",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Lung, David P.Y. SBS, MBE, JP 龍炳頤",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/lung-david-p-y/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/lung-david-p-y/",
+      "summary": "官网研究方向/简介：Registered Architect, Honorary Professor of Architecture, and past holder of Lady Edith Kotewall Professor in the Built Environment at The University of Hong Kong, Professor David Lung also served as Dean of the Faculty of Architecture at…",
+      "researchKeywords": [
+        "Registered Architect",
+        "Honorary Professor of Architecture",
+        "Professor David Lung also served as"
+      ],
+      "topics": [
+        "设计与创意",
+        "环境与可持续发展",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-arch-la-lung-david-p-y-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-lung-david-p-y-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-lung-david-p-y-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arch-la-luo-vincent-z",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Luo, Vincent Z.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Visiting Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/luo-vincent-z/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/luo-vincent-z/",
+      "summary": "官网研究方向/简介：Visiting Professor, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Visiting Professor",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-luo-vincent-z-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-luo-vincent-z-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-luo-vincent-z-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Visiting Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-mak-vincci-w-s",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Mak, Vincci W.S. 麥詠詩",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/mak-vincci-w-s/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/mak-vincci-w-s/",
+      "summary": "官网研究方向/简介：HKU Scholars Hub Studios Research Vincci Mak is a Senior Lecturer in the Division of Landscape Architecture at the University of Hong Kong. Mak received her architectural training and obtained a Bachelor of Architecture (B.Arch.) degree…",
+      "researchKeywords": [
+        "obtained a Bache"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-mak-vincci-w-s-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-mak-vincci-w-s-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-mak-vincci-w-s-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-minasiewicz-natasza",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Minasiewicz, Natasza",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Lecturer (Part-time)",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/minasiewicz-natasza/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/minasiewicz-natasza/",
+      "summary": "官网研究方向/简介：Lecturer (Part-time), Division of Landscape Architecture",
+      "researchKeywords": [
+        "Lecturer (Part-time)",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-minasiewicz-natasza-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-minasiewicz-natasza-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-minasiewicz-natasza-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer (Part-time)（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-nwe-sandra-s-y",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Nwe, Sandra S.Y.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Assistant Lecturer (Part-time)",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/nwe-sandra-s-y/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/nwe-sandra-s-y/",
+      "summary": "官网研究方向/简介：Assistant Lecturer (Part-time), Division of Landscape Architecture",
+      "researchKeywords": [
+        "Assistant Lecturer (Part-time)",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-nwe-sandra-s-y-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-nwe-sandra-s-y-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-nwe-sandra-s-y-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Assistant Lecturer (Part-time)（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-philips-steve",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Phillips, Steve",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Assistant Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/philips-steve/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/philips-steve/",
+      "summary": "官网研究方向/简介：revitalization schemes, he brings a collaborative and pragmatic approach to conservation. As an active member of Purcell’s sustainability group, Steve is focused on delivering high quality outcomes, that continue to raise the standard of…",
+      "researchKeywords": [
+        "revitalization schemes",
+        "he brings a collaborative",
+        "Steve is focused on delivering high quality outcomes"
+      ],
+      "topics": [
+        "设计与创意",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-arch-la-philips-steve-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-philips-steve-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-philips-steve-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Assistant Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-pryor-matthew",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Pryor, Mathew",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/pryor-matthew/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/pryor-matthew/",
+      "summary": "官网研究方向/简介：of Teaching Contact HKU Scholars Hub Studios Research Mathew is a landscape architect with more than 30 years’ experience in nature-based landscape practice in Southeast Asia, the Middle East and the UK. He has led numerous landscape…",
+      "researchKeywords": [
+        "the Middle East",
+        "the"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-pryor-matthew-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-pryor-matthew-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-pryor-matthew-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arch-la-ren-chao",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Ren, Chao 任超",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/ren-chao/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/ren-chao/",
+      "summary": "官网研究方向/简介：Google Scholar ResearchGate HKU Scholars Hub Studios Dr. Chao REN is a Professor at the University of Hong Kong. She is the Programme Director of the Msc in Sustainable Environment Design . She specializes in climate responsive design,…",
+      "researchKeywords": [
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-arch-la-ren-chao-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-ren-chao-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-ren-chao-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arch-la-robinson-james-ian",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Robinson, James Ian",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Assistant Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/robinson-james-ian/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/robinson-james-ian/",
+      "summary": "官网研究方向/简介：Adjunct Assistant Professor, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Adjunct Assistant Professor",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-robinson-james-ian-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-robinson-james-ian-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-robinson-james-ian-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Assistant Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-shetabi-linda",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Shetabi, Linda",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/shetabi-linda/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/shetabi-linda/",
+      "summary": "官网研究方向/简介：Linda Shetabi is a Senior Lecturer and the Director of the MSc Conservation Programme at the Division of Landscape Architecture at the University of Hong Kong. Dr. Shetabi is a well-recognised international policy analyst with expertise in…",
+      "researchKeywords": [
+        "Linda Shetabi is a Senior Lecturer"
+      ],
+      "topics": [
+        "设计与创意",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hku-arch-la-shetabi-linda-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-shetabi-linda-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-shetabi-linda-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-shivers-william",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Shivers, William",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/shivers-william/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/shivers-william/",
+      "summary": "官网研究方向/简介：Dr. William Shivers is an Assistant Professor in the Division of Landscape Architecture at the University of Hong Kong. His work approaches culturally and ecologically significant plant species as a means to agitate standardized…",
+      "researchKeywords": [
+        "ecologically significant plant species as a m"
+      ],
+      "topics": [
+        "设计与创意",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-arch-la-shivers-william-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-shivers-william-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-shivers-william-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arch-la-shu-chang-xue",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Shu, Changxue (Chang-Xue) 舒暢雪",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Visiting Senior Research Fellow",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/shu-chang-xue/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/shu-chang-xue/",
+      "summary": "官网研究方向/简介：Prof. Shu for doctoral / postdoctoral proposals when you are devoted to an investigation in the above-mentioned areas of study.",
+      "researchKeywords": [
+        "Prof. Shu for doctoral"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-shu-chang-xue-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-shu-chang-xue-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-shu-chang-xue-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Visiting Senior Research Fellow（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-trumpf-susanne-elisabeth",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Trumpf, Susanne Elisabeth",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/trumpf-susanne-elisabeth/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/trumpf-susanne-elisabeth/",
+      "summary": "官网研究方向/简介：Studios Studios Landscape Peripheries: Transformational Approaches along the Coastal Trail Bin Jiang , Chao Ren , Michael Kokora & Susanne Trumpf MLA Studios 2022-23 Materials and Fabrication Susanne Trumpf PDLA Courses 2022-23 Man-made…",
+      "researchKeywords": [
+        "Chao Ren",
+        "Fabrication Susanne"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-trumpf-susanne-elisabeth-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-trumpf-susanne-elisabeth-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-trumpf-susanne-elisabeth-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-unakul-montira",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Unakul, Montira",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Professor of Practice Montira Horayangura",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/unakul-montira/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/unakul-montira/",
+      "summary": "官网研究方向/简介：Unakul is Professor of Practice at the University of Hong Kong. For over 20 years, she managed programmes at UNESCO Bangkok related to heritage safeguarding and local sustainable development in the Asia-Pacific region. She has advised…",
+      "researchKeywords": [
+        "local sustainable development in the As"
+      ],
+      "topics": [
+        "设计与创意",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-arch-la-unakul-montira-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-unakul-montira-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-unakul-montira-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professor of Practice Montira Horayangura（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-wong-kam-sing",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Wong, Kam-sing GBS, JP 黃錦星",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Distinguished Fellow",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/wong-kam-sing/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/wong-kam-sing/",
+      "summary": "官网研究方向/简介：Registered Architect (since the early 1990s) and former Secretary for the Environment (2012-2022), Hong Kong SAR Government. During his 10-year tenure as the Secretary for the Environment, Wong has launched a number of policy blueprints on…",
+      "researchKeywords": [
+        "Registered Architect (since the early 1990s)",
+        "former Secretary for the Environment (2012-2022)",
+        "Wong has la"
+      ],
+      "topics": [
+        "环境与可持续发展",
+        "经济与管理",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-arch-la-wong-kam-sing-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-wong-kam-sing-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-wong-kam-sing-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Distinguished Fellow（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-wu-roger-t-s-2",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Wu, Roger T.S.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Assistant Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/wu-roger-t-s-2/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/wu-roger-t-s-2/",
+      "summary": "官网研究方向/简介：Adjunct Assistant Professor, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Adjunct Assistant Professor",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-wu-roger-t-s-2-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-wu-roger-t-s-2-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-wu-roger-t-s-2-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Assistant Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-wu-shengbiao",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Wu, Shengbiao",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/wu-shengbiao/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/wu-shengbiao/",
+      "summary": "官网研究方向/简介：Shengbiao Wu is currently a Postdoctoral Fellow in Dr. Bin Chen’s research team in the Faculty of Architecture. He received a B.S. degree in physical geography from Wuhan University in 2013, and a Ph.D. degree in Cartography and Geographic…",
+      "researchKeywords": [
+        "a Ph"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arch-la-wu-shengbiao-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-wu-shengbiao-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-wu-shengbiao-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arch-la-yang-yiyang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Yang, Yiyang",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Fellow",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/yang-yiyang/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/yang-yiyang/",
+      "summary": "官网研究方向/简介：mainly focuses on the impact of built environment on physical activity and health outcome, sustainable urban design, and healthy city development.",
+      "researchKeywords": [
+        "health outcome",
+        "sustainable urban design",
+        "healthy city development"
+      ],
+      "topics": [
+        "设计与创意",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-arch-la-yang-yiyang-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-yang-yiyang-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-yang-yiyang-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Fellow（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-zhang-lily-j",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Zhang, Lily J.",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Assistant Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/zhang-lily-j/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/zhang-lily-j/",
+      "summary": "官网研究方向/简介：Adjunct Assistant Professor, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Adjunct Assistant Professor",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-zhang-lily-j-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-zhang-lily-j-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-zhang-lily-j-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Assistant Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-zhuang-yuan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Zhuang, Yuan",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Lecturer (Part-time)",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/zhuang-yuan/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/zhuang-yuan/",
+      "summary": "官网研究方向/简介：Lecturer (Part-time), Division of Landscape Architecture",
+      "researchKeywords": [
+        "Lecturer (Part-time)",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-zhuang-yuan-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-zhuang-yuan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-zhuang-yuan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer (Part-time)（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arch-la-zuo-long",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-1"
+      ],
+      "name": "Zuo, Long",
+      "department": "建筑学院 · 园境建筑学部（Division of Landscape Architecture）",
+      "directoryRole": "Adjunct Assistant Professor",
+      "profileUrl": "https://www.arch.hku.hk/staff/dla/zuo-long/",
+      "reviewedProfileUrl": "https://www.arch.hku.hk/staff/dla/zuo-long/",
+      "summary": "官网研究方向/简介：Adjunct Assistant Professor, Division of Landscape Architecture",
+      "researchKeywords": [
+        "Adjunct Assistant Professor",
+        "Division of Landscape Architecture"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-arch-la-zuo-long-profile-20261204",
+        "hku-arch-la-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arch-la-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arch-la-zuo-long-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arch-la-zuo-long-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Assistant Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    }
+  ],
+  "facultyUpdates": []
+}

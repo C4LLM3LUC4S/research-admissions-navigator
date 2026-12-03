@@ -1,0 +1,2513 @@
+{
+  "collegeUnitId": "hkustgz-5",
+  "sources": [
+    {
+      "id": "hkustgz-ces-dir-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/page?page=1&size=500",
+      "title": "港科大（广州）教育科学学院（College of Education Sciences）· 官方师资目录接口",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "461f0193743630d7076927b3a5981e5cea720b4eb94b6b41d94c1955946b0850",
+      "scope": "官方 Faculty Profiles 公开接口中教育科学学院共 40 位教师中 35 位已逐人核读接口正文，5 位接口超时暂留待补读。",
+      "claims": [
+        "官方师资公开接口返回教育科学学院共 40 位教师，已实读核验其中 35 位。"
+      ],
+      "knownIssues": [
+        "名录列名及实践/讲师/研究系列岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=496",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=135",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=369",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=347",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=645",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=443",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=764",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=591",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=730",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=565",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=228",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=229",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=226",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=412",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=395",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=480",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=329",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=708",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=385",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=652",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=624",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=545",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=679",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=519",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=232",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=387",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=719",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=663",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=346",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=637",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=605",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=271",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=474",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=331",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=731",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=534",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=692",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=734",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=463",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=231"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-496-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=496",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=496",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/496",
+      "title": "港科大（广州）教育科学学院 · TAI KAI NG（吴大琪） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0a47863ea19e1b50e603207ef48ffde989e2c6089e6f4a870acf2760300c2185",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of STEM Education · Chair Professor；官网研究方向：condensed matter physics, in particular application of Quantum Field Theory to condensed matter systems. Topics of interests include strong correlated electrons, non-equilibrium mesoscopic transports, quantum topological"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-369-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=369",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=369",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/369",
+      "title": "港科大（广州）教育科学学院 · Bei CAO（曹蓓） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5b1198a50c2876d5270da5da5fa15aa27297de8bd79818c5b08818c1896e1da9",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of STEM Education · Senior Lecturer；官网研究方向：Pillar of STEM Education (Senior Lecturer)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-347-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=347",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=347",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/347",
+      "title": "港科大（广州）教育科学学院 · Jiao GUO（郭娇） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5d5e099083959dd0b4d719e843d7a84641b5ef39363ec20d9ba1dae61921443c",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of General Education · Senior Lecturer；官网研究方向：Pillar of General Education (Senior Lecturer)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-645-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=645",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=645",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/645",
+      "title": "港科大（广州）教育科学学院 · Mario JUN BO HUANG 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7b3a15f21bb12d4d031917a05d629f7630e7d11ffbe53cdc6383305bf35712a5",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of STEM Education · Senior Lecturer；官网研究方向：Graph Theory; Algebraic Combinatorics"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-591-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=591",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=591",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/591",
+      "title": "港科大（广州）教育科学学院 · Bing LI（李兵） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "32cc276716a641ae0d7fcb8f4e16a45366fbd39db6e03838b3878bb3ac6bc7a8",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of Language Education · Senior Lecturer；官网研究方向：Pillar of Language Education (Senior Lecturer)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-730-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=730",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=730",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/730",
+      "title": "港科大（广州）教育科学学院 · TIANYUAN LI（李田园） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "928f062c31f56bc128330bf90fd04164bc74c67767016ccd36aeb703267e3e0d",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of General Education · Senior Lecturer；官网研究方向：Mental health; Interpersonal relationships; Adult development"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-565-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=565",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=565",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/565",
+      "title": "港科大（广州）教育科学学院 · Wenye LI（李文烨） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5e6340f954b94c977aa2438065d230dae707064a14f6e3ac817a8a0140c2a3f4",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of STEM Education · Senior Lecturer；官网研究方向：Pillar of STEM Education (Senior Lecturer)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-229-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=229",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=229",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/229",
+      "title": "港科大（广州）教育科学学院 · JAEUK PARK 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "85f13713d626f1dd767c259b43aa8c38132e2c3f5f5af9c87f72927afbaeb560",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of Language Education · Senior Lecturer；官网研究方向：Second Language Acquisition (SLA)；Computer-Assisted Language Learning (CALL)；English for Academic Purposes (EAP)； multimodality and interactional competence"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-226-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=226",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=226",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/226",
+      "title": "港科大（广州）教育科学学院 · Claire Qingqing XING（邢清清） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9757fbd67fad51074b78ce34853425a599d4941e9881004fbc34b9610072885a",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of Language Education · Senior Lecturer；官网研究方向：Science Communication; Education Sciences; Language Education"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-412-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=412",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=412",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/412",
+      "title": "港科大（广州）教育科学学院 · Junyu XU（许均瑜） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4fc659202b945144cf554e2a2c63b57e1755b2edad161195c292f7633695f39e",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of STEM Education · Senior Lecturer；官网研究方向：Molecular-cellular-neural circuitry mechanisms of Autism; Synapse formation and cognition"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-395-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=395",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=395",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/395",
+      "title": "港科大（广州）教育科学学院 · Tun HAO（郝暾） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "30672408f0e3c954d7aa13abf12797da20d3238229207afa6470118388ff3fb7",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of Language Education · Lecturer I；官网研究方向：Psycholinguistics; Grammar; Applied Linguistics"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-329-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=329",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=329",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/329",
+      "title": "港科大（广州）教育科学学院 · Ran LI（李然） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c2c6952720605c8cfc5269d84708e9300f9fe83c33a00b7171397c9e49a79cdf",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of General Education · Lecturer I；官网研究方向：Pillar of General Education (Lecturer I)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-708-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=708",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=708",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/708",
+      "title": "港科大（广州）教育科学学院 · Dan LIN（林丹） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "18c9cf38151734fe18d9af8102daba76de971d532734d5a83832ef1568886f2d",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of General Education · Lecturer I；官网研究方向：migration and globalisation; ethnic and racial relations; everyday multiculturalism; everyday Sino-African relations; ethnographic methods; migration and education"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-385-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=385",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=385",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/385",
+      "title": "港科大（广州）教育科学学院 · Yuanbao LIN（林源宝） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2966187e4982bc14cfe30423488f09fd14741ea2829c7de9a94475fbc32cc4a9",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of STEM Education · Lecturer I；官网研究方向：Pillar of STEM Education (Lecturer I)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-652-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=652",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=652",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/652",
+      "title": "港科大（广州）教育科学学院 · Dan LIU（刘丹） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b9a02a399742b4b7c16cad9dde8b58a9b9fdfd28678707b3244459a20b4dcbad",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of Language Education · Lecturer I；官网研究方向：Pillar of Language Education (Lecturer I)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-624-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=624",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=624",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/624",
+      "title": "港科大（广州）教育科学学院 · Echo Fanqin MENG（孟繁秦） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "27565d5592b53279b341ce842e1937ed6b31c813fe7cb02c03b471a4dcc6d848",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of General Education · Lecturer I；官网研究方向：Pillar of General Education (Lecturer I)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-545-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=545",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=545",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/545",
+      "title": "港科大（广州）教育科学学院 · Guang RAO（饶广） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dd351a6e5a8f68e2643829586623a4e7d0386d4355ba79a2639562973f3a4520",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of STEM Education · Lecturer I；官网研究方向：Pillar of STEM Education (Lecturer I)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-679-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=679",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=679",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/679",
+      "title": "港科大（广州）教育科学学院 · Joey Jing ZHANG（张婧） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8309ae913532b6f79281b0c4cae53ff5185b0091a96cbe5dcc249cea94e24f58",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of Language Education · Lecturer I；官网研究方向：Pillar of Language Education (Lecturer I)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-519-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=519",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=519",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/519",
+      "title": "港科大（广州）教育科学学院 · TIEFU ZHANG 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "50aab6a3f064f4e69a9b95be6da4318da1780d10ff9b0a7fb5e0afb0b8e7f9a6",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of Language Education · Lecturer I；官网研究方向：Pillar of Language Education (Lecturer I)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-232-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=232",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=232",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/232",
+      "title": "港科大（广州）教育科学学院 · Xuning ZHANG（张栩宁） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c0efe904ae0b5d4fb40d0c5c3afd42c1472a5107dcd12964868e73ff13245650",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of STEM Education · Lecturer I；官网研究方向：Pillar of STEM Education (Lecturer I)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-387-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=387",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=387",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/387",
+      "title": "港科大（广州）教育科学学院 · Junhua ZHU（朱俊华） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a29e1f96e9dbd19653e46dc30565f3a336438f979afaac292ee2f486ac60ebd1",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of General Education · Lecturer I；官网研究方向：大学治理与创业型大学转型 University Governance and Entrepreneurial Transformation; 新型研究型大学与区域创新生态系统 Neo-type Research Universities and Regional Innovation Ecosystems; 融合学科教育与创新型人才培养 Trans-disciplinary Education and Innovative Talent"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-719-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=719",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=719",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/719",
+      "title": "港科大（广州）教育科学学院 · Yu Bai 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "efb22218c94fc86ff758fc0bff4cb35576ffef700017c412e9a433b8674a876c",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of General Education · Lecturer II；官网研究方向：Pillar of General Education (Lecturer II)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-663-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=663",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=663",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/663",
+      "title": "港科大（广州）教育科学学院 · Beiyan CAO（曹孛嫣） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "228e9c2ce897658aec11f50a53ae16dee525d40251f13e5573f18ddef8e74aab",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of STEM Education · Lecturer II；官网研究方向：Human-Computer Interaction; Accessibility and Assistive Technology; Online Social Platforms and Live-Streaming; Intergenerational Communication in Digital Environments; Emotional Support and Well-being in Digital Communi"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-346-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=346",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=346",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/346",
+      "title": "港科大（广州）教育科学学院 · Bo FANG（方博） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "063c4e2633577ee30f46d5b79d2d2552ca9b61a78808c3587c4751b349837334",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of General Education · Lecturer II；官网研究方向：Pillar of General Education (Lecturer II)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-637-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=637",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=637",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/637",
+      "title": "港科大（广州）教育科学学院 · Xuancu HONG（洪瑄粗） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "96a28ec2d3a56358f8a7916507209e03dba88a8d214b446f2eda094712fc740e",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of Language Education · Lecturer II；官网研究方向：Language Acquisition; Multimodal Lingustics; Gestural Studies; Language Learning in Interaction"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-605-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=605",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=605",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/605",
+      "title": "港科大（广州）教育科学学院 · Yuqing HUANG（黄雨晴） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7716fdb790bef90138179e8ee64d4ad18617996420a59e4f8591a3e6e98a3435",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of Language Education · Lecturer II；官网研究方向：Pillar of Language Education (Lecturer II)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-271-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=271",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=271",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/271",
+      "title": "港科大（广州）教育科学学院 · Simei LIAO（廖思梅） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7c1045f98d630d9c42e562359bd12619040bc6cee32efeb6aa54f52bf875a37e",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of Language Education · Lecturer II；官网研究方向：Pillar of Language Education (Lecturer II)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-474-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=474",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=474",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/474",
+      "title": "港科大（广州）教育科学学院 · Moxuan LUO（罗墨轩） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "608f58763582d1f89927cd5e1f96717ee91642751813708f042e8b10dca30394",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of General Education · Lecturer II；官网研究方向：Chinese Classical Literature; Literature from Song to Qing Dynasty; Chinese Classical Fictions; Chinese Classical Poems"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-331-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=331",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=331",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/331",
+      "title": "港科大（广州）教育科学学院 · Dongye LYU（吕东烨） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8f4d0995faeff7cbafd921831c71a69923112604f5b6c135cecd80f8d6547c12",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of General Education · Lecturer II；官网研究方向：Sports Media & Technology; Health Communication & Physical Activity; Olympics and Sports Culture; Sports Business & Intelletual Marketing; Celebrity Studies"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-731-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=731",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=731",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/731",
+      "title": "港科大（广州）教育科学学院 · Jiajun MAI（麦嘉俊） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "36cb08264ec75ee163671619197565b1a9929698bbae4d529dc2674c6fbf9b09",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of STEM Education · Lecturer II；官网研究方向：Non/Semi-Parametric Statistics; Bayesian Non-Parametric Statistics"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-534-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=534",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=534",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/534",
+      "title": "港科大（广州）教育科学学院 · ZHIJUN REN 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fdfb43401e63177e44d25af4d810132bb0cb51171eefd9f02f6ba8c357512370",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of General Education · Lecturer II；官网研究方向：Pillar of General Education (Lecturer II)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-692-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=692",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=692",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/692",
+      "title": "港科大（广州）教育科学学院 · De YANG（杨德） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "76664d9a957110543cf7a4236b0dc34dce3a0a45ddf9f81038ea762189d7219d",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of General Education · Lecturer II；官网研究方向：Pillar of General Education (Lecturer II)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-734-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=734",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=734",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/734",
+      "title": "港科大（广州）教育科学学院 · DONGSHAN ZHANG（张东山） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7d38c8e5dbf6b15b6c1c59551ff99f1afbf2b7e8620cf0402f643ff152fcc788",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of General Education · Lecturer II；官网研究方向：Pillar of General Education (Lecturer II)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-463-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=463",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=463",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/463",
+      "title": "港科大（广州）教育科学学院 · Mei ZHANG（张玫） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "49857cda45e4da94404efb03febf38bd95ab87bec239d671c3e2f32a5bc34347",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of General Education · Lecturer II；官网研究方向：Pillar of General Education (Lecturer II)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-231-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=231",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=231",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/231",
+      "title": "港科大（广州）教育科学学院 · Wei ZHANG（张蔚） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "af4d5732d417c19c97ebba7ed16863bee21facf83caa60410cc8f043a5f4a975",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Pillar of Language Education · Lecturer II；官网研究方向：Pillar of Language Education (Lecturer II)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hkustgz-ces-directory",
+      "universityId": "hkustgz",
+      "unit": "教育科学学院（College of Education Sciences）· Faculty Profiles",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/",
+      "sourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官方 Faculty Profiles 公开接口中教育科学学院共 40 位教师：35 位已核读入库/关联，5 位接口超时暂标未读。",
+      "profileLinksObserved": 40,
+      "census": {
+        "observedTotal": 40,
+        "profilesRead": 35,
+        "profilesFailed": 5,
+        "pendingReasonCounts": {
+          "api_timeout": 5
+        },
+        "entries": [
+          {
+            "name": "TAI KAI NG（吴大琪）",
+            "directoryPosition": "Chair Professor (Pillar of STEM Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=496",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-496-profile-20261203",
+            "facultyId": "hkustgz-function-496"
+          },
+          {
+            "name": "Bei CAO（曹蓓）",
+            "directoryPosition": "Senior Lecturer (Pillar of STEM Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=369",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-369-profile-20261203",
+            "facultyId": "hkustgz-ces-369"
+          },
+          {
+            "name": "Jiao GUO（郭娇）",
+            "directoryPosition": "Senior Lecturer (Pillar of General Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=347",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-347-profile-20261203",
+            "facultyId": "hkustgz-ces-347"
+          },
+          {
+            "name": "Mario JUN BO HUANG",
+            "directoryPosition": "Senior Lecturer (Pillar of STEM Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=645",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-645-profile-20261203",
+            "facultyId": "hkustgz-ces-645"
+          },
+          {
+            "name": "Bing LI（李兵）",
+            "directoryPosition": "Senior Lecturer (Pillar of Language Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=591",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-591-profile-20261203",
+            "facultyId": "hkustgz-ces-591"
+          },
+          {
+            "name": "TIANYUAN LI（李田园）",
+            "directoryPosition": "Senior Lecturer (Pillar of General Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=730",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-730-profile-20261203",
+            "facultyId": "hkustgz-ces-730"
+          },
+          {
+            "name": "Wenye LI（李文烨）",
+            "directoryPosition": "Senior Lecturer (Pillar of STEM Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=565",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-565-profile-20261203",
+            "facultyId": "hkustgz-ces-565"
+          },
+          {
+            "name": "JAEUK PARK",
+            "directoryPosition": "Senior Lecturer (Pillar of Language Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=229",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-229-profile-20261203",
+            "facultyId": "hkustgz-ces-229"
+          },
+          {
+            "name": "Claire Qingqing XING（邢清清）",
+            "directoryPosition": "Senior Lecturer (Pillar of Language Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=226",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-226-profile-20261203",
+            "facultyId": "hkustgz-ces-226"
+          },
+          {
+            "name": "Junyu XU（许均瑜）",
+            "directoryPosition": "Senior Lecturer (Pillar of STEM Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=412",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-412-profile-20261203",
+            "facultyId": "hkustgz-ces-412"
+          },
+          {
+            "name": "Tun HAO（郝暾）",
+            "directoryPosition": "Lecturer I (Pillar of Language Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=395",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-395-profile-20261203",
+            "facultyId": "hkustgz-ces-395"
+          },
+          {
+            "name": "Ran LI（李然）",
+            "directoryPosition": "Lecturer I (Pillar of General Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=329",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-329-profile-20261203",
+            "facultyId": "hkustgz-ces-329"
+          },
+          {
+            "name": "Dan LIN（林丹）",
+            "directoryPosition": "Lecturer I (Pillar of General Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=708",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-708-profile-20261203",
+            "facultyId": "hkustgz-ces-708"
+          },
+          {
+            "name": "Yuanbao LIN（林源宝）",
+            "directoryPosition": "Lecturer I (Pillar of STEM Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=385",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-385-profile-20261203",
+            "facultyId": "hkustgz-ces-385"
+          },
+          {
+            "name": "Dan LIU（刘丹）",
+            "directoryPosition": "Lecturer I (Pillar of Language Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=652",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-652-profile-20261203",
+            "facultyId": "hkustgz-ces-652"
+          },
+          {
+            "name": "Echo Fanqin MENG（孟繁秦）",
+            "directoryPosition": "Lecturer I (Pillar of General Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=624",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-624-profile-20261203",
+            "facultyId": "hkustgz-ces-624"
+          },
+          {
+            "name": "Guang RAO（饶广）",
+            "directoryPosition": "Lecturer I (Pillar of STEM Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=545",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-545-profile-20261203",
+            "facultyId": "hkustgz-ces-545"
+          },
+          {
+            "name": "Joey Jing ZHANG（张婧）",
+            "directoryPosition": "Lecturer I (Pillar of Language Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=679",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-679-profile-20261203",
+            "facultyId": "hkustgz-ces-679"
+          },
+          {
+            "name": "TIEFU ZHANG",
+            "directoryPosition": "Lecturer I (Pillar of Language Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=519",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-519-profile-20261203",
+            "facultyId": "hkustgz-ces-519"
+          },
+          {
+            "name": "Xuning ZHANG（张栩宁）",
+            "directoryPosition": "Lecturer I (Pillar of STEM Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=232",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-232-profile-20261203",
+            "facultyId": "hkustgz-ces-232"
+          },
+          {
+            "name": "Junhua ZHU（朱俊华）",
+            "directoryPosition": "Lecturer I (Pillar of General Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=387",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-387-profile-20261203",
+            "facultyId": "hkustgz-ces-387"
+          },
+          {
+            "name": "Yu Bai",
+            "directoryPosition": "Lecturer II (Pillar of General Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=719",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-719-profile-20261203",
+            "facultyId": "hkustgz-ces-719"
+          },
+          {
+            "name": "Beiyan CAO（曹孛嫣）",
+            "directoryPosition": "Lecturer II (Pillar of STEM Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=663",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-663-profile-20261203",
+            "facultyId": "hkustgz-ces-663"
+          },
+          {
+            "name": "Bo FANG（方博）",
+            "directoryPosition": "Lecturer II (Pillar of General Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=346",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-346-profile-20261203",
+            "facultyId": "hkustgz-ces-346"
+          },
+          {
+            "name": "Xuancu HONG（洪瑄粗）",
+            "directoryPosition": "Lecturer II (Pillar of Language Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=637",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-637-profile-20261203",
+            "facultyId": "hkustgz-ces-637"
+          },
+          {
+            "name": "Yuqing HUANG（黄雨晴）",
+            "directoryPosition": "Lecturer II (Pillar of Language Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=605",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-605-profile-20261203",
+            "facultyId": "hkustgz-ces-605"
+          },
+          {
+            "name": "Simei LIAO（廖思梅）",
+            "directoryPosition": "Lecturer II (Pillar of Language Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=271",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-271-profile-20261203",
+            "facultyId": "hkustgz-ces-271"
+          },
+          {
+            "name": "Moxuan LUO（罗墨轩）",
+            "directoryPosition": "Lecturer II (Pillar of General Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=474",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-474-profile-20261203",
+            "facultyId": "hkustgz-ces-474"
+          },
+          {
+            "name": "Dongye LYU（吕东烨）",
+            "directoryPosition": "Lecturer II (Pillar of General Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=331",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-331-profile-20261203",
+            "facultyId": "hkustgz-ces-331"
+          },
+          {
+            "name": "Jiajun MAI（麦嘉俊）",
+            "directoryPosition": "Lecturer II (Pillar of STEM Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=731",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-731-profile-20261203",
+            "facultyId": "hkustgz-ces-731"
+          },
+          {
+            "name": "ZHIJUN REN",
+            "directoryPosition": "Lecturer II (Pillar of General Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=534",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-534-profile-20261203",
+            "facultyId": "hkustgz-ces-534"
+          },
+          {
+            "name": "De YANG（杨德）",
+            "directoryPosition": "Lecturer II (Pillar of General Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=692",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-692-profile-20261203",
+            "facultyId": "hkustgz-ces-692"
+          },
+          {
+            "name": "DONGSHAN ZHANG（张东山）",
+            "directoryPosition": "Lecturer II (Pillar of General Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=734",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-734-profile-20261203",
+            "facultyId": "hkustgz-ces-734"
+          },
+          {
+            "name": "Mei ZHANG（张玫）",
+            "directoryPosition": "Lecturer II (Pillar of General Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=463",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-463-profile-20261203",
+            "facultyId": "hkustgz-ces-463"
+          },
+          {
+            "name": "Wei ZHANG（张蔚）",
+            "directoryPosition": "Lecturer II (Pillar of Language Education)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=231",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-ces-231-profile-20261203",
+            "facultyId": "hkustgz-ces-231"
+          },
+          {
+            "name": "Yunlong ZI",
+            "directoryPosition": "College of Education Sciences",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=135",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人资料接口响应超时，暂留待补读。"
+          },
+          {
+            "name": "YI-LUNG KUO",
+            "directoryPosition": "College of Education Sciences",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=443",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人资料接口响应超时，暂留待补读。"
+          },
+          {
+            "name": "Sara LAI KWAN LAI",
+            "directoryPosition": "College of Education Sciences",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=764",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人资料接口响应超时，暂留待补读。"
+          },
+          {
+            "name": "Marina Jinyuan MA",
+            "directoryPosition": "College of Education Sciences",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=228",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人资料接口响应超时，暂留待补读。"
+          },
+          {
+            "name": "Qiao HE",
+            "directoryPosition": "College of Education Sciences",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=480",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人资料接口响应超时，暂留待补读。"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "教育科学学院（College of Education Sciences）· Faculty Profiles",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "scopeNote": "40 位中 35 位已核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hkustgz-ces-369",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Bei CAO（曹蓓）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Senior Lecturer · Pillar of STEM Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=369",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=369",
+      "summary": "官网研究方向：Pillar of STEM Education (Senior Lecturer)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-369-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-369-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-369-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-347",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Jiao GUO（郭娇）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Senior Lecturer · Pillar of General Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=347",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=347",
+      "summary": "官网研究方向：Pillar of General Education (Senior Lecturer)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-347-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-347-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-347-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-645",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Mario JUN BO HUANG",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Senior Lecturer · Pillar of STEM Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=645",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=645",
+      "summary": "官网研究方向：Graph Theory; Algebraic Combinatorics",
+      "researchKeywords": [
+        "Graph Theory",
+        "Algebraic Combinatorics"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-645-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-645-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-645-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-591",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Bing LI（李兵）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Senior Lecturer · Pillar of Language Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=591",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=591",
+      "summary": "官网研究方向：Pillar of Language Education (Senior Lecturer)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-591-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-591-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-591-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-730",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "TIANYUAN LI（李田园）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Senior Lecturer · Pillar of General Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=730",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=730",
+      "summary": "官网研究方向：Mental health; Interpersonal relationships; Adult development",
+      "researchKeywords": [
+        "Mental health",
+        "Interpersonal relationships",
+        "Adult development"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-730-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-730-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-730-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-565",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Wenye LI（李文烨）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Senior Lecturer · Pillar of STEM Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=565",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=565",
+      "summary": "官网研究方向：Pillar of STEM Education (Senior Lecturer)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-565-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-565-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-565-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-229",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "JAEUK PARK",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Senior Lecturer · Pillar of Language Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=229",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=229",
+      "summary": "官网研究方向：Second Language Acquisition (SLA)；Computer-Assisted Language Learning (CALL)；English for Academic Purposes (EAP)； multimodality and interactional competence",
+      "researchKeywords": [
+        "Second Language Acquisition (SLA)；Computer-Assisted Language Learning "
+      ],
+      "topics": [
+        "教育学",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-229-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-229-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-229-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-226",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Claire Qingqing XING（邢清清）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Senior Lecturer · Pillar of Language Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=226",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=226",
+      "summary": "官网研究方向：Science Communication; Education Sciences; Language Education",
+      "researchKeywords": [
+        "Science Communication; Education Sciences; Language Education"
+      ],
+      "topics": [
+        "教育学",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-226-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-226-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-226-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-412",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Junyu XU（许均瑜）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Senior Lecturer · Pillar of STEM Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=412",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=412",
+      "summary": "官网研究方向：Molecular-cellular-neural circuitry mechanisms of Autism; Synapse formation and cognition",
+      "researchKeywords": [
+        "Molecular-cellular-neural circuitry mechanisms of Autism",
+        "Synapse formation and cognition"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-412-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-412-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-412-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-395",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Tun HAO（郝暾）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer I · Pillar of Language Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=395",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=395",
+      "summary": "官网研究方向：Psycholinguistics; Grammar; Applied Linguistics",
+      "researchKeywords": [
+        "Psycholinguistics",
+        "Grammar",
+        "Applied Linguistics"
+      ],
+      "topics": [
+        "教育学",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-395-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-395-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-395-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer I（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-329",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Ran LI（李然）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer I · Pillar of General Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=329",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=329",
+      "summary": "官网研究方向：Pillar of General Education (Lecturer I)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-329-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-329-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-329-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer I（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-708",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Dan LIN（林丹）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer I · Pillar of General Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=708",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=708",
+      "summary": "官网研究方向：migration and globalisation; ethnic and racial relations; everyday multiculturalism; everyday Sino-African relations; ethnographic methods; migration and education",
+      "researchKeywords": [
+        "migration and globalisation",
+        "ethnic and racial relations",
+        "everyday multiculturalism",
+        "everyday Sino-African relations",
+        "ethnographic methods"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-708-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-708-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-708-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer I（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-385",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Yuanbao LIN（林源宝）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer I · Pillar of STEM Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=385",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=385",
+      "summary": "官网研究方向：Pillar of STEM Education (Lecturer I)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-385-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-385-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-385-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer I（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-652",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Dan LIU（刘丹）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer I · Pillar of Language Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=652",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=652",
+      "summary": "官网研究方向：Pillar of Language Education (Lecturer I)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-652-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-652-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-652-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer I（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-624",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Echo Fanqin MENG（孟繁秦）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer I · Pillar of General Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=624",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=624",
+      "summary": "官网研究方向：Pillar of General Education (Lecturer I)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-624-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-624-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-624-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer I（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-545",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Guang RAO（饶广）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer I · Pillar of STEM Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=545",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=545",
+      "summary": "官网研究方向：Pillar of STEM Education (Lecturer I)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-545-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-545-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-545-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer I（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-679",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Joey Jing ZHANG（张婧）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer I · Pillar of Language Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=679",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=679",
+      "summary": "官网研究方向：Pillar of Language Education (Lecturer I)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-679-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-679-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-679-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer I（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-519",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "TIEFU ZHANG",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer I · Pillar of Language Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=519",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=519",
+      "summary": "官网研究方向：Pillar of Language Education (Lecturer I)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-519-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-519-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-519-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer I（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-232",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Xuning ZHANG（张栩宁）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer I · Pillar of STEM Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=232",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=232",
+      "summary": "官网研究方向：Pillar of STEM Education (Lecturer I)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-232-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-232-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-232-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer I（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-387",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Junhua ZHU（朱俊华）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer I · Pillar of General Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=387",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=387",
+      "summary": "官网研究方向：大学治理与创业型大学转型 University Governance and Entrepreneurial Transformation; 新型研究型大学与区域创新生态系统 Neo-type Research Universities and Regional Innovation Ecosystems; 融合学科教育与创新型人才培养 Trans-disciplinary Education and Innovative Talent Development; 通识教育、创",
+      "researchKeywords": [
+        "大学治理与创业型大学转型 University Governance and Entrepreneurial Transformation",
+        "新型研究型大学与区域创新生态系统 Neo-type Research Universities and Regional Innovatio",
+        "融合学科教育与创新型人才培养 Trans-disciplinary Education and Innovative Talent Deve",
+        "通识教育、创业教育与可迁移能力发展 General Education, Entrepreneurship Education and Tr",
+        "生成式人工智能、自我调节学习与人机协同教学 Generative AI, Self-Regulated Learning and AI–Hu"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-387-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-387-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-387-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer I（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-719",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Yu Bai",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer II · Pillar of General Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=719",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=719",
+      "summary": "官网研究方向：Pillar of General Education (Lecturer II)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-719-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-719-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-719-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer II（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-663",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Beiyan CAO（曹孛嫣）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer II · Pillar of STEM Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=663",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=663",
+      "summary": "官网研究方向：Human-Computer Interaction; Accessibility and Assistive Technology; Online Social Platforms and Live-Streaming; Intergenerational Communication in Digital Environments; Emotional Support and Well-being in Digital Communities",
+      "researchKeywords": [
+        "Human-Computer Interaction",
+        "Accessibility and Assistive Technology",
+        "Online Social Platforms and Live-Streaming",
+        "Intergenerational Communication in Digital Environments",
+        "Emotional Support and Well-being in Digital Communities"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-663-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-663-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-663-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer II（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-346",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Bo FANG（方博）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer II · Pillar of General Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=346",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=346",
+      "summary": "官网研究方向：Pillar of General Education (Lecturer II)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-346-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-346-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-346-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer II（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-637",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Xuancu HONG（洪瑄粗）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer II · Pillar of Language Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=637",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=637",
+      "summary": "官网研究方向：Language Acquisition; Multimodal Lingustics; Gestural Studies; Language Learning in Interaction",
+      "researchKeywords": [
+        "Language Acquisition",
+        "Multimodal Lingustics",
+        "Gestural Studies",
+        "Language Learning in Interaction"
+      ],
+      "topics": [
+        "教育学",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-637-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-637-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-637-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer II（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-605",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Yuqing HUANG（黄雨晴）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer II · Pillar of Language Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=605",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=605",
+      "summary": "官网研究方向：Pillar of Language Education (Lecturer II)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-605-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-605-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-605-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer II（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-271",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Simei LIAO（廖思梅）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer II · Pillar of Language Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=271",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=271",
+      "summary": "官网研究方向：Pillar of Language Education (Lecturer II)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-271-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-271-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-271-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer II（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-474",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Moxuan LUO（罗墨轩）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer II · Pillar of General Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=474",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=474",
+      "summary": "官网研究方向：Chinese Classical Literature; Literature from Song to Qing Dynasty; Chinese Classical Fictions; Chinese Classical Poems",
+      "researchKeywords": [
+        "Chinese Classical Literature",
+        "Literature from Song to Qing Dynasty",
+        "Chinese Classical Fictions",
+        "Chinese Classical Poems"
+      ],
+      "topics": [
+        "教育学",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-474-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-474-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-474-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer II（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-331",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Dongye LYU（吕东烨）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer II · Pillar of General Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=331",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=331",
+      "summary": "官网研究方向：Sports Media & Technology; Health Communication & Physical Activity; Olympics and Sports Culture; Sports Business & Intelletual Marketing; Celebrity Studies",
+      "researchKeywords": [
+        "Sports Media & Technology",
+        "Health Communication & Physical Activity",
+        "Olympics and Sports Culture",
+        "Sports Business & Intelletual Marketing",
+        "Celebrity Studies"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-331-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-331-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-331-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer II（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-731",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Jiajun MAI（麦嘉俊）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer II · Pillar of STEM Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=731",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=731",
+      "summary": "官网研究方向：Non/Semi-Parametric Statistics; Bayesian Non-Parametric Statistics",
+      "researchKeywords": [
+        "Non/Semi-Parametric Statistics",
+        "Bayesian Non-Parametric Statistics"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-731-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-731-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-731-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer II（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-534",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "ZHIJUN REN",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer II · Pillar of General Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=534",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=534",
+      "summary": "官网研究方向：Pillar of General Education (Lecturer II)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-534-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-534-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-534-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer II（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-692",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "De YANG（杨德）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer II · Pillar of General Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=692",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=692",
+      "summary": "官网研究方向：Pillar of General Education (Lecturer II)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-692-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-692-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-692-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer II（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-734",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "DONGSHAN ZHANG（张东山）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer II · Pillar of General Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=734",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=734",
+      "summary": "官网研究方向：Pillar of General Education (Lecturer II)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-734-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-734-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-734-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer II（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-463",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Mei ZHANG（张玫）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer II · Pillar of General Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=463",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=463",
+      "summary": "官网研究方向：Pillar of General Education (Lecturer II)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-463-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-463-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-463-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer II（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-ces-231",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "name": "Wei ZHANG（张蔚）",
+      "department": "教育科学学院（College of Education Sciences）",
+      "directoryRole": "Lecturer II · Pillar of Language Education",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=231",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=231",
+      "summary": "官网研究方向：Pillar of Language Education (Lecturer II)",
+      "researchKeywords": [
+        "Education Sciences"
+      ],
+      "topics": [
+        "教育学",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkustgz-ces-231-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-231-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-ces-231-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer II（具体硕博指导资格须以港科大（广州）研究生院及教育科学学院确认为准）。"
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "hkustgz-function-496",
+      "sourceIds": [
+        "hkustgz-ces-496-profile-20261203",
+        "hkustgz-ces-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-ces-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-ces-496-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkustgz-5"
+      ],
+      "researchKeywords": [
+        "condensed matter physics, in particular application of Quantum Field T"
+      ],
+      "topics": [
+        "教育学",
+        "人工智能"
+      ]
+    }
+  ]
+}

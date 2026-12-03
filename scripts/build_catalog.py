@@ -14,7 +14,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-CHECKED = "2026-12-03"
+CHECKED = "2026-12-04"
 BASE_SOURCE_DATE = "2026-10-26"
 CYCLE = "2027/28"
 TAGS = ("人工智能", "机器学习", "计算机视觉", "自然语言处理", "机器人与控制", "数据挖掘", "网络与系统", "理论与优化", "数学与统计", "金融与精算", "生物医学与健康", "软件工程与编程语言", "网络安全", "人机交互", "数据库与数据系统", "计算机图形学", "计算机音乐与音频", "环境与可持续发展", "物理与化学", "材料与能源", "土木与机械工程", "经济与管理", "人文与社会科学", "教育学", "设计与创意", "旅游与酒店管理", "电子与集成电路", "生命科学与生物工程", "化学工程")
@@ -4756,7 +4756,11 @@ def build_catalog():
                   "hkust-sbm-acct-faculty-20261203.json", "hkust-sbm-fina-faculty-20261203.json",
                   "hkust-sosc-faculty-20261203.json", "hkust-huma-faculty-20261203.json",
                   "hku-law-faculty-20261203.json", "cuhk-soc-faculty-20261203.json",
-                  "cuhk-swk-faculty-20261203.json"):
+                  "cuhk-swk-faculty-20261203.json",
+                  "hkustgz-ces-faculty-20261203.json",
+                  "hku-arch-arch-faculty-20261204.json", "hku-arch-la-faculty-20261204.json",
+                  "hku-arch-rec-faculty-20261204.json", "hku-arch-upad-faculty-20261204.json",
+                  "cuhksz-spp-faculty-20261204.json", "cuhksz-music-faculty-20261204.json"):
         batch = load(fname)
         catalog["sources"].extend(batch["sources"])
         catalog["directories"].extend(batch["directories"])
@@ -5488,7 +5492,7 @@ def browser_catalog_script(catalog):
 
     count_strings(catalog)
     strings = [value for value, count in counts.items()
-               if count > 1 and len(value.encode("utf-8")) > 24]
+               if count > 1 and len(value.encode("utf-8")) > 14]
     indices = {value: index for index, value in enumerate(strings)}
 
     def encode(value):
