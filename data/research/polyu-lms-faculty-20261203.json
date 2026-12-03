@@ -1,0 +1,4215 @@
+{
+  "collegeUnitId": "polyu-1",
+  "sources": [
+    {
+      "id": "polyu-lms-staff-dir-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/",
+      "title": "港理工物流及航运学系（Department of Logistics and Maritime Studies）· Academic Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d097d3bfd9f266684e9f6f8df2bda37d0165f9df7c05744221589638bb5edd0f",
+      "scope": "学系官网 Academic Staff 页面共 62 条个人页链接已逐页核读（成功读取者入库或关联既有档案，无法访问者保留未读状态）。",
+      "claims": [
+        "官网 Academic Staff 页面共列 62 条个人页链接，已逐页核读可访问之官方个人页原始 HTTP 正文。"
+      ],
+      "knownIssues": [
+        "名录列名及实务教授/教学系列/临床导师/研究助理教授岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.polyu.edu.hk/lms/people/academic-staff/achim-czerny/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/andy-yeung/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/anthony-pang/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/bin-tian/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/changmin-jiang/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/chengkun-li/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/chris-lo/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/daniel-ng/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/dong-yang/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/edwin-cheng/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/enoch-lee/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/fei-li/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/guang-xiao/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/haiying-jia/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/hans-wang/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/haoqing-wang/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/hq-ye/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/jacky-hau/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/jasmine-lam/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/jimmy-jin/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/jing-gao/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/jingwen-xu/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/jinzhi-bu/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/judy-tong/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/kai-pan/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/lei-li/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/ling-zhu/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/lu-li/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/miao-song/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/mike-lai/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/mingzhao-zhang/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/patrick-tsang/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/paul-jung/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/qinghe-sun/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/raymond-wong/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/sarah-wan/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/shenyang-jiang/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/shining-wu/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/stephen-li/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/surinder-brrar/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/t-l-yip/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/xiaomeng-guo/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/xiaoyu-wang/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/xingyu-bai/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/xinyi-guan/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/xuecheng-tian/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/y-h-hung/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/yan-liu/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/yang-xia/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/yijie-zheng/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/yineng-wang/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/yingying-zou/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/yiwei-wu/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/yulan-wang/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/yusheng-wang/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/yusheng-zhou/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/zepeng-chen/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/zhangyuan-he/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/zhenxiao-chen/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/zhichao-feng/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/zhiyuan-ouyang/",
+        "https://www.polyu.edu.hk/lms/people/academic-staff/zhou-xu/"
+      ]
+    },
+    {
+      "id": "polyu-lms-achim-czerny-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/achim-czerny/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/achim-czerny/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/achim-czerny/",
+      "title": "港理工物流及航运学系 · Achim I. CZERNY 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2f0f6bd4bfb7f1bf9aa61ae513488f735e53b4fb4c53e3a5d710cd5980936b08",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-andy-yeung-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/andy-yeung/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/andy-yeung/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/andy-yeung/",
+      "title": "港理工物流及航运学系 · Andy C. L. YEUNG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a7215922ecc052ee2793cb0ec299c693155dfda0ce3d733ab77cfce226017ddc",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-anthony-pang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/anthony-pang/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/anthony-pang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/anthony-pang/",
+      "title": "港理工物流及航运学系 · Anthony PANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "12ed7561cca6901a46836c612f77a8310dc918cce8539aef3bd166ca64b52177",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-bin-tian-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/bin-tian/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/bin-tian/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/bin-tian/",
+      "title": "港理工物流及航运学系 · Dr TIAN Bin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "977940ff70261516c503d54e0e25553f2e752b7fd3130f72ae7dd23d9536e265",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-changmin-jiang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/changmin-jiang/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/changmin-jiang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/changmin-jiang/",
+      "title": "港理工物流及航运学系 · JIANG Changmin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cf624a07c0853eaf4a3d97df35a2a51c78a28cc2a3f59ede86ce5386fb508f5b",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-chengkun-li-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/chengkun-li/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/chengkun-li/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/chengkun-li/",
+      "title": "港理工物流及航运学系 · Dr LI Chengkun 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c97ee16cc8ccea9296957aa8f03a011c448c021696655bf63821487b4cacf4b5",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-chris-lo-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/chris-lo/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/chris-lo/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/chris-lo/",
+      "title": "港理工物流及航运学系 · Chris K. Y. LO 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "91cb74a82f089536e06faf2d66bc8801b2e75bea3db3f66c29d0beadddfd2344",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-daniel-ng-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/daniel-ng/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/daniel-ng/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/daniel-ng/",
+      "title": "港理工物流及航运学系 · Daniel NG Chi-to 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "22c42995a90990574dbbdd8504a60b65040e544198232f9ffc43c8e28c94b2e2",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-dong-yang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/dong-yang/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/dong-yang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/dong-yang/",
+      "title": "港理工物流及航运学系 · YANG Dong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "99009d13560d010eb9fc5d36f8f0c4b3912e050c0be7df5fed61d814517cdf10",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-edwin-cheng-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/edwin-cheng/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/edwin-cheng/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/edwin-cheng/",
+      "title": "港理工物流及航运学系 · T.C. Edwin CHENG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5b5f3f8ab36b872ceb33ff06d7bae6c258a9f912c34bda8a11a41078aa9af4da",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-enoch-lee-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/enoch-lee/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/enoch-lee/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/enoch-lee/",
+      "title": "港理工物流及航运学系 · Dr Enoch LEE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4fa5c7b67318bd3b82eac83a784d8a2445d71065636132848c9ef2dbd6801350",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-fei-li-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/fei-li/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/fei-li/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/fei-li/",
+      "title": "港理工物流及航运学系 · Dr LI Fei 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e223ef3e73f1a29384eb9d49934ed6eab63422d0297aab47b492a3d7d9f6dd8b",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-guang-xiao-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/guang-xiao/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/guang-xiao/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/guang-xiao/",
+      "title": "港理工物流及航运学系 · XIAO Guang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "79635e4029d649696a9274a6e3e5e111a9b05583d0b631403d6cd8d8da513f26",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-haiying-jia-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/haiying-jia/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/haiying-jia/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/haiying-jia/",
+      "title": "港理工物流及航运学系 · Jackie JIA Haiying 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "731525b6e97c96adb177593d7d74f311edb6f1f6fad03a715dd4fede1dde1cb0",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-hans-wang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/hans-wang/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/hans-wang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/hans-wang/",
+      "title": "港理工物流及航运学系 · Hans WANG Shuaian 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "abad727143f4bf8ed2bc7da72b843a137342dcc6ae4bb8c235ba4bf3ec2f7f8b",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-haoqing-wang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/haoqing-wang/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/haoqing-wang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/haoqing-wang/",
+      "title": "港理工物流及航运学系 · Dr WANG Haoqing 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bf390a980440b1bb2e577c99622185c57e726984857a0daa445f0cc704536861",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-hq-ye-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/hq-ye/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/hq-ye/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/hq-ye/",
+      "title": "港理工物流及航运学系 · YE Hengqing 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c54d23c16e8e884f90e809c9288453760c52f76d646852445eb7a701d7b9b1c8",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-jacky-hau-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/jacky-hau/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jacky-hau/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jacky-hau/",
+      "title": "港理工物流及航运学系 · Dr Jacky HAU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d1a5638f08e5afd82505d9b66059aaea24d912f10c53a9f3dba54c6d0cc8e80a",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-jasmine-lam-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/jasmine-lam/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jasmine-lam/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jasmine-lam/",
+      "title": "港理工物流及航运学系 · Jasmine LAM Siu-lee 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "12c87cc1de6b0d113ab38582db746ab36dd003ae90093a2b4d2ccb4344ebb9da",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-jimmy-jin-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/jimmy-jin/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jimmy-jin/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jimmy-jin/",
+      "title": "港理工物流及航运学系 · Jimmy JIN Yong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "298672ce38445ef79be939fe50cd7bf165589a5e0ed8212efc1daff9d14fa681",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-jing-gao-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/jing-gao/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jing-gao/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jing-gao/",
+      "title": "港理工物流及航运学系 · Dr GAO Jing 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "486e6143ee95bc923daf4e510de933279019ce1e830cd5278212f107d0996916",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-jingwen-xu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/jingwen-xu/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jingwen-xu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jingwen-xu/",
+      "title": "港理工物流及航运学系 · Dr XU Jingwen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8408b3dc5a226e10a864449e480518917c5e872ebd84e6fcaee3ef383c27564e",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-jinzhi-bu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/jinzhi-bu/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jinzhi-bu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jinzhi-bu/",
+      "title": "港理工物流及航运学系 · BU Jinzhi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "59a080a948c9fc5eb222856f6e7953147d00c106d53001d568adec8d87bde5a5",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-judy-tong-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/judy-tong/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/judy-tong/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/judy-tong/",
+      "title": "港理工物流及航运学系 · Dr Judy TONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ed2758764a1516a2232e0d69c26d22a7cc129e2a82fea6ce89b5d7af3dac396f",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-kai-pan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/kai-pan/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/kai-pan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/kai-pan/",
+      "title": "港理工物流及航运学系 · PAN Kai 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7955e9ce5b091e1f86134b46598cce47a1a1f564fd18a8190b56ee3560f7ca87",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-lei-li-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/lei-li/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/lei-li/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/lei-li/",
+      "title": "港理工物流及航运学系 · LI Lei 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a8bb03b35dfba4183b2816434b01b53846a2c64570c81c4a867e1996b8f63d50",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-ling-zhu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/ling-zhu/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/ling-zhu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/ling-zhu/",
+      "title": "港理工物流及航运学系 · ZHU Ling 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a1c816ef22fc28f5fea1f3461cdab5c2b45b319a06cdc2f00ac95a9c5fdb76f5",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-lu-li-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/lu-li/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/lu-li/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/lu-li/",
+      "title": "港理工物流及航运学系 · Dr LI Lu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5c082bf6fd093fa1a38c9fcaf5a957540d27aebae36af9ba3449b55ce7d3fb86",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-miao-song-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/miao-song/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/miao-song/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/miao-song/",
+      "title": "港理工物流及航运学系 · SONG Miao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "58d3854616ac0ab7faf20fcaf1cf11f33008ff3e0a6c63069d42085339c09cdf",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-mike-lai-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/mike-lai/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/mike-lai/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/mike-lai/",
+      "title": "港理工物流及航运学系 · Mike LAI Kee-hung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b7c74c3d18769c957ac05f09b1a9b3b5f3ff14e4a7b142efe991a42707ca34ce",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-mingzhao-zhang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/mingzhao-zhang/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/mingzhao-zhang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/mingzhao-zhang/",
+      "title": "港理工物流及航运学系 · Dr ZHANG Mingzhao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "27e37db564ef153d94296acc1c84fcc85a9254716075057e99ac983ca77c24ff",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-patrick-tsang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/patrick-tsang/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/patrick-tsang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/patrick-tsang/",
+      "title": "港理工物流及航运学系 · Dr Patrick TSANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c9958b81d7fe25fa6cf83e58a80e7cb3c93244f761021c843682a218709801fd",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-paul-jung-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/paul-jung/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/paul-jung/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/paul-jung/",
+      "title": "港理工物流及航运学系 · Paul JUNG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e21f0a1309c4e1edd75c05349156ee528c945ccf0df12c998f93550815573be6",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-qinghe-sun-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/qinghe-sun/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/qinghe-sun/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/qinghe-sun/",
+      "title": "港理工物流及航运学系 · SUN Qinghe 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9bf35d3b840478d97bd07f66b03e28a59ac5a8e80bad65dcaeb89cebaebbfe73",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-raymond-wong-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/raymond-wong/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/raymond-wong/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/raymond-wong/",
+      "title": "港理工物流及航运学系 · Raymond WONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b32365b5d055b3f5a542637f2a9fe8b9008d214f750843b8c6c35620c2fe15c3",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-sarah-wan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/sarah-wan/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/sarah-wan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/sarah-wan/",
+      "title": "港理工物流及航运学系 · Sarah WAN Yulai 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ef5d965fd0267119e5939de8dc180669affae9f00da011f8121984128d9b437f",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-shenyang-jiang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/shenyang-jiang/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/shenyang-jiang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/shenyang-jiang/",
+      "title": "港理工物流及航运学系 · JIANG Shenyang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8d07407bf117ce7b58d5a5af3f2a4c8b870ebb8bda6a657b8836f0d431212d1b",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-shining-wu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/shining-wu/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/shining-wu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/shining-wu/",
+      "title": "港理工物流及航运学系 · WU Shining 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d982750919b66878bcbe3aa3022a822ad3fa9e9c91e17a3480a6537622dada89",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-stephen-li-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/stephen-li/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/stephen-li/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/stephen-li/",
+      "title": "港理工物流及航运学系 · Stephen LI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "463b28783a3dd0c72767cff7422765b2c227658ede590ce60d110a6b610e4fcd",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-surinder-brrar-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/surinder-brrar/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/surinder-brrar/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/surinder-brrar/",
+      "title": "港理工物流及航运学系 · Surinder BRRAR 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6069a76b22b94b608e6d5d84d2c41ef802ca10db345a12e90860b4aedc91abc6",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-t-l-yip-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/t-l-yip/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/t-l-yip/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/t-l-yip/",
+      "title": "港理工物流及航运学系 · T. L. YIP 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0eea90f21bde6aea7c38e0c3e2bf21eaa31950c0efe5ac5ba2cf6058f7e7fc81",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-xiaomeng-guo-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/xiaomeng-guo/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xiaomeng-guo/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xiaomeng-guo/",
+      "title": "港理工物流及航运学系 · GUO Xiaomeng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "547a2be4678c78a2508aa051cf764547267e4bea934e69d9d643aa7ee1663358",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-xiaoyu-wang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/xiaoyu-wang/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xiaoyu-wang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xiaoyu-wang/",
+      "title": "港理工物流及航运学系 · WANG Xiaoyu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9a2f19d40ba5c531f47297ec786aafc62636f75ca5edfa8142c58c5bcf21eb71",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-xingyu-bai-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/xingyu-bai/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xingyu-bai/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xingyu-bai/",
+      "title": "港理工物流及航运学系 · BAI Xingyu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2709c0fe453983dcca28a80fec492085c2d63852b3135035b2d7391646f1675d",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-xinyi-guan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/xinyi-guan/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xinyi-guan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xinyi-guan/",
+      "title": "港理工物流及航运学系 · GUAN Xinyi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "32c758da153ce6a792eb95201588e9a3ab0f358ab91a3d831afb23e1dc3f2d67",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-xuecheng-tian-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/xuecheng-tian/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xuecheng-tian/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xuecheng-tian/",
+      "title": "港理工物流及航运学系 · Dr TIAN Xuecheng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "021b095705f05e7478ecd6b43701e197d5737c64f52f2dc6eab151bfb54c8dbe",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-y-h-hung-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/y-h-hung/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/y-h-hung/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/y-h-hung/",
+      "title": "港理工物流及航运学系 · HUNG Yick-hin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "44efb4810f06a3401aba5b6bd2bd79ecdd77230c1bcc601f087d1d6f9ebe91aa",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-yan-liu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/yan-liu/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yan-liu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yan-liu/",
+      "title": "港理工物流及航运学系 · LIU Yan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e7ef070bd24db4ea3544185dcfe28b428894be0407ee59f375fdec6e7f728a36",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-yang-xia-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/yang-xia/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yang-xia/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yang-xia/",
+      "title": "港理工物流及航运学系 · Dr XIA Yang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "356072295578dc672efeb0bf2cd72dd6864ae6f112b97495cae29baf678e357a",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-yijie-zheng-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/yijie-zheng/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yijie-zheng/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yijie-zheng/",
+      "title": "港理工物流及航运学系 · Dr ZHENG Yijie 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c49d7b437b4f5d46e165f7675eeb4431cbbb2b5f3e5c3218c0a7bf46cf028ab6",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-yineng-wang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/yineng-wang/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yineng-wang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yineng-wang/",
+      "title": "港理工物流及航运学系 · Dr WANG Yineng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b0b1c7150a94665fac4d7bdf922ecf9b95e05b2fa506c9bcc189603aca46bde9",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-yingying-zou-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/yingying-zou/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yingying-zou/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yingying-zou/",
+      "title": "港理工物流及航运学系 · ZOU Yingying 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7eefcf6bac0436619a6b3e48ae758b97e303cf6add035f57eb8af6183fbc7412",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-yiwei-wu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/yiwei-wu/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yiwei-wu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yiwei-wu/",
+      "title": "港理工物流及航运学系 · Dr WU Yiwei 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "faedfb1541d35f16f74ebdccc343267f2d17801ab39e041004a9cf154b91d473",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-yulan-wang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/yulan-wang/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yulan-wang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yulan-wang/",
+      "title": "港理工物流及航运学系 · Amanda WANG Yulan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c089f5895e76bf4ba242efd6543fe98e237d216f131ef6eecfb99633bb399230",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-yusheng-wang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/yusheng-wang/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yusheng-wang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yusheng-wang/",
+      "title": "港理工物流及航运学系 · Dr WANG Yusheng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b335e5fa0fad34b002f4b73616b72c59b0284b8cf7e5939011b03b6d6f176c82",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-yusheng-zhou-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/yusheng-zhou/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yusheng-zhou/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yusheng-zhou/",
+      "title": "港理工物流及航运学系 · ZHOU Yusheng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6509991149d6bce65b0e1b41b4d53069b2cb9d3d31f05e87c816d89b85296537",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-zepeng-chen-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/zepeng-chen/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zepeng-chen/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zepeng-chen/",
+      "title": "港理工物流及航运学系 · Dr CHEN Zepeng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e9d38ae54bfc538e437d887737cc8982cf5916c98aa7fcb50d074f0dfc8743e7",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-zhangyuan-he-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/zhangyuan-he/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhangyuan-he/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhangyuan-he/",
+      "title": "港理工物流及航运学系 · Dr HE Zhangyuan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f5fe58be67f8dfb1b7c39f9ec66007289518c8d582fb82e7dfbdfb0df6696692",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-zhenxiao-chen-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/zhenxiao-chen/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhenxiao-chen/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhenxiao-chen/",
+      "title": "港理工物流及航运学系 · Dr CHEN Zhenxiao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c1d5a5366d6737d74ac05c5ca2f537f1f6527f21242f964979e446349a0d313c",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-zhichao-feng-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/zhichao-feng/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhichao-feng/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhichao-feng/",
+      "title": "港理工物流及航运学系 · FENG Zhichao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8d103eed053d654f6b1a579098c04c625094a62dde9b6f765d626d94c7572a89",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-zhiyuan-ouyang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/zhiyuan-ouyang/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhiyuan-ouyang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhiyuan-ouyang/",
+      "title": "港理工物流及航运学系 · Dr OUYANG Zhiyuan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c54d9c26c5262d0057d7b47b565e8aeb1f3748a8332669ca13956052361d050c",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lms-zhou-xu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/zhou-xu/",
+      "originalUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhou-xu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhou-xu/",
+      "title": "港理工物流及航运学系 · XU Zhou 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4984157d384b75c398abb79b2cfe615a9fc0776b811036c0e4b020633eb3b752",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "polyu-lms-academic-staff",
+      "universityId": "polyu",
+      "unit": "物流及航运学系（Department of Logistics and Maritime Studies）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/",
+      "sourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Academic Staff 页面共 62 条链接：62 位已逐页实读核验入库/关联，0 条未返回正文暂标未读。",
+      "profileLinksObserved": 62,
+      "census": {
+        "observedTotal": 62,
+        "profilesRead": 62,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Achim I. CZERNY",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/achim-czerny/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-achim-czerny-profile-20261203",
+            "facultyId": "polyu-lms-achim-czerny"
+          },
+          {
+            "name": "Andy C. L. YEUNG",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/andy-yeung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-andy-yeung-profile-20261203",
+            "facultyId": "polyu-lms-andy-yeung"
+          },
+          {
+            "name": "Anthony PANG",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/anthony-pang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-anthony-pang-profile-20261203",
+            "facultyId": "polyu-lms-anthony-pang"
+          },
+          {
+            "name": "Dr TIAN Bin",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/bin-tian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-bin-tian-profile-20261203",
+            "facultyId": "polyu-lms-bin-tian"
+          },
+          {
+            "name": "JIANG Changmin",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/changmin-jiang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-changmin-jiang-profile-20261203",
+            "facultyId": "polyu-lms-changmin-jiang"
+          },
+          {
+            "name": "Dr LI Chengkun",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/chengkun-li/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-chengkun-li-profile-20261203",
+            "facultyId": "polyu-lms-chengkun-li"
+          },
+          {
+            "name": "Chris K. Y. LO",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/chris-lo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-chris-lo-profile-20261203",
+            "facultyId": "polyu-lms-chris-lo"
+          },
+          {
+            "name": "Daniel NG Chi-to",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/daniel-ng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-daniel-ng-profile-20261203",
+            "facultyId": "polyu-lms-daniel-ng"
+          },
+          {
+            "name": "YANG Dong",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/dong-yang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-dong-yang-profile-20261203",
+            "facultyId": "polyu-lms-dong-yang"
+          },
+          {
+            "name": "T.C. Edwin CHENG",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/edwin-cheng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-edwin-cheng-profile-20261203",
+            "facultyId": "polyu-lms-edwin-cheng"
+          },
+          {
+            "name": "Dr Enoch LEE",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/enoch-lee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-enoch-lee-profile-20261203",
+            "facultyId": "polyu-lms-enoch-lee"
+          },
+          {
+            "name": "Dr LI Fei",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/fei-li/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-fei-li-profile-20261203",
+            "facultyId": "polyu-lms-fei-li"
+          },
+          {
+            "name": "XIAO Guang",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/guang-xiao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-guang-xiao-profile-20261203",
+            "facultyId": "polyu-lms-guang-xiao"
+          },
+          {
+            "name": "Jackie JIA Haiying",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/haiying-jia/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-haiying-jia-profile-20261203",
+            "facultyId": "polyu-lms-haiying-jia"
+          },
+          {
+            "name": "Hans WANG Shuaian",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/hans-wang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-hans-wang-profile-20261203",
+            "facultyId": "polyu-lms-hans-wang"
+          },
+          {
+            "name": "Dr WANG Haoqing",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/haoqing-wang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-haoqing-wang-profile-20261203",
+            "facultyId": "polyu-lms-haoqing-wang"
+          },
+          {
+            "name": "YE Hengqing",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/hq-ye/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-hq-ye-profile-20261203",
+            "facultyId": "polyu-lms-hq-ye"
+          },
+          {
+            "name": "Dr Jacky HAU",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jacky-hau/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-jacky-hau-profile-20261203",
+            "facultyId": "polyu-lms-jacky-hau"
+          },
+          {
+            "name": "Jasmine LAM Siu-lee",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jasmine-lam/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-jasmine-lam-profile-20261203",
+            "facultyId": "polyu-lms-jasmine-lam"
+          },
+          {
+            "name": "Jimmy JIN Yong",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jimmy-jin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-jimmy-jin-profile-20261203",
+            "facultyId": "polyu-lms-jimmy-jin"
+          },
+          {
+            "name": "Dr GAO Jing",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jing-gao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-jing-gao-profile-20261203",
+            "facultyId": "polyu-lms-jing-gao"
+          },
+          {
+            "name": "Dr XU Jingwen",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jingwen-xu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-jingwen-xu-profile-20261203",
+            "facultyId": "polyu-lms-jingwen-xu"
+          },
+          {
+            "name": "BU Jinzhi",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jinzhi-bu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-jinzhi-bu-profile-20261203",
+            "facultyId": "polyu-lms-jinzhi-bu"
+          },
+          {
+            "name": "Dr Judy TONG",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/judy-tong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-judy-tong-profile-20261203",
+            "facultyId": "polyu-lms-judy-tong"
+          },
+          {
+            "name": "PAN Kai",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/kai-pan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-kai-pan-profile-20261203",
+            "facultyId": "polyu-lms-kai-pan"
+          },
+          {
+            "name": "LI Lei",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/lei-li/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-lei-li-profile-20261203",
+            "facultyId": "polyu-lms-lei-li"
+          },
+          {
+            "name": "ZHU Ling",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/ling-zhu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-ling-zhu-profile-20261203",
+            "facultyId": "polyu-lms-ling-zhu"
+          },
+          {
+            "name": "Dr LI Lu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/lu-li/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-lu-li-profile-20261203",
+            "facultyId": "polyu-lms-lu-li"
+          },
+          {
+            "name": "SONG Miao",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/miao-song/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-miao-song-profile-20261203",
+            "facultyId": "polyu-lms-miao-song"
+          },
+          {
+            "name": "Mike LAI Kee-hung",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/mike-lai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-mike-lai-profile-20261203",
+            "facultyId": "polyu-lms-mike-lai"
+          },
+          {
+            "name": "Dr ZHANG Mingzhao",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/mingzhao-zhang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-mingzhao-zhang-profile-20261203",
+            "facultyId": "polyu-lms-mingzhao-zhang"
+          },
+          {
+            "name": "Dr Patrick TSANG",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/patrick-tsang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-patrick-tsang-profile-20261203",
+            "facultyId": "polyu-lms-patrick-tsang"
+          },
+          {
+            "name": "Paul JUNG",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/paul-jung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-paul-jung-profile-20261203",
+            "facultyId": "polyu-lms-paul-jung"
+          },
+          {
+            "name": "SUN Qinghe",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/qinghe-sun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-qinghe-sun-profile-20261203",
+            "facultyId": "polyu-lms-qinghe-sun"
+          },
+          {
+            "name": "Raymond WONG",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/raymond-wong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-raymond-wong-profile-20261203",
+            "facultyId": "polyu-lms-raymond-wong"
+          },
+          {
+            "name": "Sarah WAN Yulai",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/sarah-wan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-sarah-wan-profile-20261203",
+            "facultyId": "polyu-lms-sarah-wan"
+          },
+          {
+            "name": "JIANG Shenyang",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/shenyang-jiang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-shenyang-jiang-profile-20261203",
+            "facultyId": "polyu-lms-shenyang-jiang"
+          },
+          {
+            "name": "WU Shining",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/shining-wu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-shining-wu-profile-20261203",
+            "facultyId": "polyu-lms-shining-wu"
+          },
+          {
+            "name": "Stephen LI",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/stephen-li/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-stephen-li-profile-20261203",
+            "facultyId": "polyu-lms-stephen-li"
+          },
+          {
+            "name": "Surinder BRRAR",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/surinder-brrar/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-surinder-brrar-profile-20261203",
+            "facultyId": "polyu-lms-surinder-brrar"
+          },
+          {
+            "name": "T. L. YIP",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/t-l-yip/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-t-l-yip-profile-20261203",
+            "facultyId": "polyu-lms-t-l-yip"
+          },
+          {
+            "name": "GUO Xiaomeng",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xiaomeng-guo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-xiaomeng-guo-profile-20261203",
+            "facultyId": "polyu-lms-xiaomeng-guo"
+          },
+          {
+            "name": "WANG Xiaoyu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xiaoyu-wang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-xiaoyu-wang-profile-20261203",
+            "facultyId": "polyu-lms-xiaoyu-wang"
+          },
+          {
+            "name": "BAI Xingyu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xingyu-bai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-xingyu-bai-profile-20261203",
+            "facultyId": "polyu-lms-xingyu-bai"
+          },
+          {
+            "name": "GUAN Xinyi",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xinyi-guan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-xinyi-guan-profile-20261203",
+            "facultyId": "polyu-lms-xinyi-guan"
+          },
+          {
+            "name": "Dr TIAN Xuecheng",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xuecheng-tian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-xuecheng-tian-profile-20261203",
+            "facultyId": "polyu-lms-xuecheng-tian"
+          },
+          {
+            "name": "HUNG Yick-hin",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/y-h-hung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-y-h-hung-profile-20261203",
+            "facultyId": "polyu-lms-y-h-hung"
+          },
+          {
+            "name": "LIU Yan",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yan-liu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-yan-liu-profile-20261203",
+            "facultyId": "polyu-lms-yan-liu"
+          },
+          {
+            "name": "Dr XIA Yang",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yang-xia/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-yang-xia-profile-20261203",
+            "facultyId": "polyu-lms-yang-xia"
+          },
+          {
+            "name": "Dr ZHENG Yijie",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yijie-zheng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-yijie-zheng-profile-20261203",
+            "facultyId": "polyu-lms-yijie-zheng"
+          },
+          {
+            "name": "Dr WANG Yineng",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yineng-wang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-yineng-wang-profile-20261203",
+            "facultyId": "polyu-lms-yineng-wang"
+          },
+          {
+            "name": "ZOU Yingying",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yingying-zou/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-yingying-zou-profile-20261203",
+            "facultyId": "polyu-lms-yingying-zou"
+          },
+          {
+            "name": "Dr WU Yiwei",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yiwei-wu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-yiwei-wu-profile-20261203",
+            "facultyId": "polyu-lms-yiwei-wu"
+          },
+          {
+            "name": "Amanda WANG Yulan",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yulan-wang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-yulan-wang-profile-20261203",
+            "facultyId": "polyu-lms-yulan-wang"
+          },
+          {
+            "name": "Dr WANG Yusheng",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yusheng-wang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-yusheng-wang-profile-20261203",
+            "facultyId": "polyu-lms-yusheng-wang"
+          },
+          {
+            "name": "ZHOU Yusheng",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yusheng-zhou/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-yusheng-zhou-profile-20261203",
+            "facultyId": "polyu-lms-yusheng-zhou"
+          },
+          {
+            "name": "Dr CHEN Zepeng",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zepeng-chen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-zepeng-chen-profile-20261203",
+            "facultyId": "polyu-lms-zepeng-chen"
+          },
+          {
+            "name": "Dr HE Zhangyuan",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhangyuan-he/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-zhangyuan-he-profile-20261203",
+            "facultyId": "polyu-lms-zhangyuan-he"
+          },
+          {
+            "name": "Dr CHEN Zhenxiao",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhenxiao-chen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-zhenxiao-chen-profile-20261203",
+            "facultyId": "polyu-lms-zhenxiao-chen"
+          },
+          {
+            "name": "FENG Zhichao",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhichao-feng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-zhichao-feng-profile-20261203",
+            "facultyId": "polyu-lms-zhichao-feng"
+          },
+          {
+            "name": "Dr OUYANG Zhiyuan",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhiyuan-ouyang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-zhiyuan-ouyang-profile-20261203",
+            "facultyId": "polyu-lms-zhiyuan-ouyang"
+          },
+          {
+            "name": "XU Zhou",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhou-xu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lms-zhou-xu-profile-20261203",
+            "facultyId": "polyu-lms-zhou-xu"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "物流及航运学系（Department of Logistics and Maritime Studies）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/lms/people/academic-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "scopeNote": "62 条中 62 位逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "polyu-lms-achim-czerny",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Achim I. CZERNY",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/achim-czerny/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/achim-czerny/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-achim-czerny-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-achim-czerny-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-achim-czerny-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-andy-yeung",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Andy C. L. YEUNG",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/andy-yeung/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/andy-yeung/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-andy-yeung-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-andy-yeung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-andy-yeung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-anthony-pang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Anthony PANG",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/anthony-pang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/anthony-pang/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-anthony-pang-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-anthony-pang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-anthony-pang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-bin-tian",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr TIAN Bin",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/bin-tian/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/bin-tian/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-bin-tian-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-bin-tian-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-bin-tian-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-changmin-jiang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "JIANG Changmin",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/changmin-jiang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/changmin-jiang/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-changmin-jiang-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-changmin-jiang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-changmin-jiang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-chengkun-li",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr LI Chengkun",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/chengkun-li/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/chengkun-li/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-chengkun-li-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-chengkun-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-chengkun-li-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-chris-lo",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Chris K. Y. LO",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/chris-lo/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/chris-lo/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-chris-lo-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-chris-lo-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-chris-lo-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-daniel-ng",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Daniel NG Chi-to",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/daniel-ng/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/daniel-ng/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-daniel-ng-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-daniel-ng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-daniel-ng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-dong-yang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "YANG Dong",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/dong-yang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/dong-yang/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-dong-yang-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-dong-yang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-dong-yang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-edwin-cheng",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "T.C. Edwin CHENG",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/edwin-cheng/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/edwin-cheng/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-edwin-cheng-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-edwin-cheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-edwin-cheng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-enoch-lee",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr Enoch LEE",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/enoch-lee/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/enoch-lee/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-enoch-lee-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-enoch-lee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-enoch-lee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-fei-li",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr LI Fei",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/fei-li/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/fei-li/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-fei-li-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-fei-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-fei-li-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-guang-xiao",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "XIAO Guang",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/guang-xiao/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/guang-xiao/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-guang-xiao-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-guang-xiao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-guang-xiao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-haiying-jia",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Jackie JIA Haiying",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/haiying-jia/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/haiying-jia/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-haiying-jia-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-haiying-jia-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-haiying-jia-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-hans-wang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Hans WANG Shuaian",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/hans-wang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/hans-wang/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-hans-wang-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-hans-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-hans-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-haoqing-wang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr WANG Haoqing",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/haoqing-wang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/haoqing-wang/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-haoqing-wang-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-haoqing-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-haoqing-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-hq-ye",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "YE Hengqing",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/hq-ye/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/hq-ye/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-hq-ye-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-hq-ye-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-hq-ye-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-jacky-hau",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr Jacky HAU",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jacky-hau/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jacky-hau/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-jacky-hau-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-jacky-hau-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-jacky-hau-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-jasmine-lam",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Jasmine LAM Siu-lee",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jasmine-lam/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jasmine-lam/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-jasmine-lam-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-jasmine-lam-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-jasmine-lam-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-jimmy-jin",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Jimmy JIN Yong",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jimmy-jin/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jimmy-jin/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-jimmy-jin-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-jimmy-jin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-jimmy-jin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-jing-gao",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr GAO Jing",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jing-gao/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jing-gao/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-jing-gao-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-jing-gao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-jing-gao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-jingwen-xu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr XU Jingwen",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jingwen-xu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jingwen-xu/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-jingwen-xu-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-jingwen-xu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-jingwen-xu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-jinzhi-bu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "BU Jinzhi",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jinzhi-bu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/jinzhi-bu/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-jinzhi-bu-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-jinzhi-bu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-jinzhi-bu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-judy-tong",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr Judy TONG",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/judy-tong/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/judy-tong/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-judy-tong-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-judy-tong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-judy-tong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-kai-pan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "PAN Kai",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/kai-pan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/kai-pan/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-kai-pan-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-kai-pan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-kai-pan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-lei-li",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "LI Lei",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/lei-li/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/lei-li/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-lei-li-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-lei-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-lei-li-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-ling-zhu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "ZHU Ling",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/ling-zhu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/ling-zhu/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-ling-zhu-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-ling-zhu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-ling-zhu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-lu-li",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr LI Lu",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/lu-li/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/lu-li/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-lu-li-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-lu-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-lu-li-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-miao-song",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "SONG Miao",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/miao-song/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/miao-song/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-miao-song-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-miao-song-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-miao-song-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-mike-lai",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Mike LAI Kee-hung",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/mike-lai/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/mike-lai/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-mike-lai-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-mike-lai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-mike-lai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-mingzhao-zhang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr ZHANG Mingzhao",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/mingzhao-zhang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/mingzhao-zhang/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-mingzhao-zhang-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-mingzhao-zhang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-mingzhao-zhang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-patrick-tsang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr Patrick TSANG",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/patrick-tsang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/patrick-tsang/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-patrick-tsang-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-patrick-tsang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-patrick-tsang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-paul-jung",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Paul JUNG",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/paul-jung/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/paul-jung/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-paul-jung-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-paul-jung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-paul-jung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-qinghe-sun",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "SUN Qinghe",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/qinghe-sun/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/qinghe-sun/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-qinghe-sun-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-qinghe-sun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-qinghe-sun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-raymond-wong",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Raymond WONG",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/raymond-wong/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/raymond-wong/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-raymond-wong-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-raymond-wong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-raymond-wong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-sarah-wan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Sarah WAN Yulai",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/sarah-wan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/sarah-wan/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-sarah-wan-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-sarah-wan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-sarah-wan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-shenyang-jiang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "JIANG Shenyang",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/shenyang-jiang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/shenyang-jiang/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-shenyang-jiang-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-shenyang-jiang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-shenyang-jiang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-shining-wu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "WU Shining",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/shining-wu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/shining-wu/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-shining-wu-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-shining-wu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-shining-wu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-stephen-li",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Stephen LI",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/stephen-li/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/stephen-li/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-stephen-li-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-stephen-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-stephen-li-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-surinder-brrar",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Surinder BRRAR",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/surinder-brrar/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/surinder-brrar/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-surinder-brrar-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-surinder-brrar-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-surinder-brrar-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-t-l-yip",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "T. L. YIP",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/t-l-yip/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/t-l-yip/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-t-l-yip-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-t-l-yip-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-t-l-yip-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-xiaomeng-guo",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "GUO Xiaomeng",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xiaomeng-guo/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xiaomeng-guo/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-xiaomeng-guo-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-xiaomeng-guo-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-xiaomeng-guo-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-xiaoyu-wang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "WANG Xiaoyu",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xiaoyu-wang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xiaoyu-wang/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-xiaoyu-wang-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-xiaoyu-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-xiaoyu-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-xingyu-bai",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "BAI Xingyu",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xingyu-bai/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xingyu-bai/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-xingyu-bai-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-xingyu-bai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-xingyu-bai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-xinyi-guan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "GUAN Xinyi",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xinyi-guan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xinyi-guan/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-xinyi-guan-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-xinyi-guan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-xinyi-guan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-xuecheng-tian",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr TIAN Xuecheng",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xuecheng-tian/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/xuecheng-tian/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-xuecheng-tian-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-xuecheng-tian-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-xuecheng-tian-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-y-h-hung",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "HUNG Yick-hin",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/y-h-hung/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/y-h-hung/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-y-h-hung-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-y-h-hung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-y-h-hung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-yan-liu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "LIU Yan",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yan-liu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yan-liu/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-yan-liu-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-yan-liu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-yan-liu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-yang-xia",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr XIA Yang",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yang-xia/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yang-xia/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-yang-xia-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-yang-xia-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-yang-xia-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-yijie-zheng",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr ZHENG Yijie",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yijie-zheng/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yijie-zheng/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-yijie-zheng-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-yijie-zheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-yijie-zheng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-yineng-wang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr WANG Yineng",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yineng-wang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yineng-wang/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-yineng-wang-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-yineng-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-yineng-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-yingying-zou",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "ZOU Yingying",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yingying-zou/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yingying-zou/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-yingying-zou-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-yingying-zou-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-yingying-zou-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-yiwei-wu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr WU Yiwei",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yiwei-wu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yiwei-wu/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-yiwei-wu-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-yiwei-wu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-yiwei-wu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-yulan-wang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Amanda WANG Yulan",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yulan-wang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yulan-wang/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-yulan-wang-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-yulan-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-yulan-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-yusheng-wang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr WANG Yusheng",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yusheng-wang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yusheng-wang/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-yusheng-wang-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-yusheng-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-yusheng-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-yusheng-zhou",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "ZHOU Yusheng",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yusheng-zhou/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/yusheng-zhou/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-yusheng-zhou-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-yusheng-zhou-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-yusheng-zhou-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-zepeng-chen",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr CHEN Zepeng",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zepeng-chen/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zepeng-chen/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-zepeng-chen-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-zepeng-chen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-zepeng-chen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-zhangyuan-he",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr HE Zhangyuan",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhangyuan-he/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhangyuan-he/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-zhangyuan-he-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-zhangyuan-he-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-zhangyuan-he-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-zhenxiao-chen",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr CHEN Zhenxiao",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhenxiao-chen/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhenxiao-chen/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-zhenxiao-chen-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-zhenxiao-chen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-zhenxiao-chen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-zhichao-feng",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "FENG Zhichao",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhichao-feng/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhichao-feng/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-zhichao-feng-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-zhichao-feng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-zhichao-feng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-zhiyuan-ouyang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "Dr OUYANG Zhiyuan",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhiyuan-ouyang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhiyuan-ouyang/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-zhiyuan-ouyang-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-zhiyuan-ouyang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-zhiyuan-ouyang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lms-zhou-xu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-1"
+      ],
+      "name": "XU Zhou",
+      "department": "物流及航运学系（Department of Logistics and Maritime Studies）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhou-xu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lms/people/academic-staff/zhou-xu/",
+      "summary": "官网研究概述：PolyU PolyU A to Z Research at PolyU Study at PolyU Menu People External Advisors Academic Staff Part-time Academics Administrative Staff Research Students Student Ambassadors LMS Student Ambassadors Sharing from Student Ambassadors Student",
+      "researchKeywords": [
+        "Department of Logistics and Maritime Studies"
+      ],
+      "topics": [
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-lms-zhou-xu-profile-20261203",
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lms-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lms-zhou-xu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lms-zhou-xu-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": []
+}
