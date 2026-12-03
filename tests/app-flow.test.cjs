@@ -1325,9 +1325,17 @@ test('law reader restores a dated administrative declaration without turning it 
  const law=h.walk(el('academic-coverage')).find(n=>n.className==='academic-unit'&&n.children[0]?.textContent.includes('Faculty of Law'));assert.ok(law);assert.match(law.textContent,/2024年9月1日/);assert.match(law.textContent,/教学安排保持不变/);assert.match(law.textContent,/不说明研究生录取由谁决定/);assert.ok(h.walk(law).some(n=>n.tagName==='a'&&n.href==='https://www.law.hku.hk/news/hku-law-as-a-unitary-faculty/'));assert.equal(h.networkCalls(),0);
 });
 
-test('business reader gets five actually supplied HTTPS department entrances and keeps failed original URLs',async()=>{
+test('business reader gets current department links while the original readings stay in the history',async()=>{
  const h=harness(),el=id=>h.byId.get(id);h.select('cityu','PhD',[]);await el('profile-form').emit('input');await el('show-directories').emit('click');const cb=h.walk(el('academic-coverage')).find(n=>n.className==='academic-unit'&&n.children[0]?.textContent.includes('College of Business'));assert.ok(cb);assert.match(cb.textContent,/六个学术系/);assert.match(cb.textContent,/原HTTP入口和读取记录保留/);
- for(const slug of ['ac','ef','is','mgt','mkt']){const a=h.walk(cb).find(n=>n.tagName==='a'&&n.href==='https://www.cb.cityu.edu.hk/'+slug+'/');assert.ok(a);assert.match(a.textContent,/正文待核/);}
+ for(const slug of ['ac','dao','ef','is','mgt','mkt']){
+  const homepage='https://www.cb.cityu.edu.hk/'+slug+'/';
+  const row=h.walk(cb).find(n=>n.tagName==='li'&&n.children[0]?.href===homepage);
+  assert.ok(row,homepage);
+  assert.match(row.textContent,/已读单位正文/);
+  assert.equal(row.children.filter(n=>n.tagName==='a'&&n.href===homepage).length,1);
+ }
+ assert.match(cb.textContent,/查看此前的学院核查/);
+ assert.ok(h.walk(cb).some(n=>n.tagName==='a'&&n.href==='https://www.cb.cityu.edu.hk/ac/people/academic/'));
  assert.ok(!h.walk(cb).some(n=>n.tagName==='a'&&n.href==='https://www.cityu.edu.hk/ac/'));assert.ok(h.walk(cb).some(n=>n.tagName==='a'&&n.href==='https://www.cb.cityu.edu.hk/en/people/faculty-directory'));assert.equal(h.networkCalls(),0);
 });
 
