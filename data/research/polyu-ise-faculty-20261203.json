@@ -1,0 +1,3520 @@
+{
+  "collegeUnitId": "polyu-4",
+  "sources": [
+    {
+      "id": "polyu-ise-academic-staff-dir-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/",
+      "title": "港理工工业及系统工程学系（ISE）· Academic Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "99fd6c7e84633e4a63d716d37a7a7c3af563aa740460e3dce5db515945e71e17",
+      "scope": "学系官网 Academic Staff 页面全部 46 位教职人员（含 8 位讲座教授、2 位教授、11 位副教授、11 位助理教授、11 位研究助理教授及 3 位教学系列人员）已逐页核读并入库。",
+      "claims": [
+        "官网 Academic Staff 页面共列 46 位教职人员，全部 46 个官方个人页原始 HTTP 正文已实读。"
+      ],
+      "knownIssues": [
+        "名录列名、研究助理教授及教学系列岗位均不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.polyu.edu.hk/ise/people/academic-staff/xiaowen-fu/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/hc-man/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/kc-chan/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/benny-cf-cheung/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/george-huang/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/jianguo-lin/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/lihui-wang/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/kl-yung/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/tang-chak-yin/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/nick-sh-chung/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/sandy-to/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/wing-cheung-roy-law/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/carman-km-lee/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/haibao-liu/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/jz-ren/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/gary-cp-tsui/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/xiewen-wen/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/min-xu/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/zhenglong-xu/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/xusheng-yang/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/pai-zheng/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/zi-bin-chen/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/lh-lee/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/ming-li/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/zhe-peng/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/chunjin-wang/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/kun-wang/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/windy-wen/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/lidong-yang/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/lenny-ws-yip/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/xiaoge-zhang/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/zhiheng-zhao/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/chengkai-dai/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/runsheng-li/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/xingchen-liu/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/jiaxin-lv/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/zaixin-song/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/shuaiming-su/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/chenpeng-tong/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/wei-wu/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/liqiao-xia/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/li-zhang/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/ruiqiang-zhang/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/ym-tang/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/yungpo-tsang/",
+        "https://www.polyu.edu.hk/ise/people/academic-staff/albert-ck-choi/"
+      ]
+    },
+    {
+      "id": "polyu-ise-xiaowen-fu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/xiaowen-fu/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xiaowen-fu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xiaowen-fu/",
+      "title": "港理工工业及系统工程学系 · FU, Xiaowen (符嘯文) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "70d50c850ff76533a18165ec24913b5c725ca63e4950b202a6ba3e236ed8e578",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Chair Professor of Logistics Engineering and Head of Department；研究交通与物流工程、新技术产业影响、竞争政策与政府规制、效率基准评估、交通需求建模与产业组织。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-hc-man-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/hc-man/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/hc-man/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/hc-man/",
+      "title": "港理工工业及系统工程学系 · MAN, H.C. (文効忠) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1935926495f679d3a2a215108123b37abf4f7211478cbb9e30332602a78b744e",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Cheng Yick-chi Chair Professor in Manufacturing Engineering; Chair Professor of Materials Engineering; Dean of Faculty of Engineering；研究高功率激光焊接、切割与表面工程、先进制造技术、3D打印、腐蚀防护与材料技术。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-kc-chan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/kc-chan/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/kc-chan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/kc-chan/",
+      "title": "港理工工业及系统工程学系 · CHAN, Keith K.C. (陳鏡昌) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "904f6345b2d02ab46018cbf4abb07910457a2760bacec795cac56eb8b1517ca1",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Chair Professor of Manufacturing Engineering and Associate Dean of Faculty of Engineering；研究材料工程与先进制造技术，涵盖高性能合金、功能材料与制造工艺。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-benny-cf-cheung-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/benny-cf-cheung/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/benny-cf-cheung/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/benny-cf-cheung/",
+      "title": "港理工工业及系统工程学系 · CHEUNG, Benny C.F. (張志輝) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f5fdebf12da2f239196a109fda49d674692aad2792be66c0b5dd1fd327ad39b0",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Chair Professor of Ultra-precision Machining and Metrology; Director of State Key Laboratory of Ultra-precision Machining Technology；研究超精密加工、精密计量与仪器仪表、智能精密制造以及知识与技术管理。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-george-huang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/george-huang/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/george-huang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/george-huang/",
+      "title": "港理工工业及系统工程学系 · HUANG, George Q. (黃國全) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8b08a234d27b98f20cb48adbc29f7f3d4837c97a08de016c8770f4f8697dbb26",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Limin Professor in Smart Manufacturing; Chair Professor of Smart Manufacturing；研究智能制造、智能物流与建造，依托物联网赋能的信息物理互联网与系统分析。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-jianguo-lin-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/jianguo-lin/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/jianguo-lin/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/jianguo-lin/",
+      "title": "港理工工业及系统工程学系 · LIN, Jianguo (林建国) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c2e92d04ff3a9e7c92521c48a6be69910ed37d3716dc1a3f3dda6e2a5bbacf4b",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Chair Professor of Materials Technologies; Director of Research Centre for Materials Processing Technologies；研究金属成形工艺与材料本构建模、轻量化工程构件成形技术、高温蠕变与疲劳力学。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-lihui-wang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/lihui-wang/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lihui-wang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lihui-wang/",
+      "title": "港理工工业及系统工程学系 · WANG, Lihui (王力翬) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1dc5eb2a5e3f4fd5aec26080150704efed59d69eff0870e6f69ffa4ee621fd64",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Chair Professor of Industrial Embodied Intelligence；研究工业具身智能、可持续与智能制造、机器人化生产系统与计算机集成制造。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-kl-yung-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/kl-yung/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/kl-yung/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/kl-yung/",
+      "title": "港理工工业及系统工程学系 · YUNG, K.L. (容啓亮) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fd23f571ce7bdd8938d167b156316dc726795dfd72ece43202e10ef5724a97ac",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Sir Sze-yuen Chung Professor in Precision Engineering; Chair Professor of Precision Engineering and Associate Head；研究深空探测精密仪器与采样系统、精密工程与自动控制系统。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-tang-chak-yin-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/tang-chak-yin/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/tang-chak-yin/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/tang-chak-yin/",
+      "title": "港理工工业及系统工程学系 · TANG, Chak-yin (鄧澤賢) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f74a1e0ee1670d700430eb51d0997e19b03c67db0ce4cc26ef4adb49eef75f51",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Professor and Associate Head；研究损伤力学、材料与工艺建模、镁铝合金板材成形、钛合金微波烧结及生物医学复合材料。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-nick-sh-chung-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/nick-sh-chung/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/nick-sh-chung/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/nick-sh-chung/",
+      "title": "港理工工业及系统工程学系 · CHUNG, Nick Sai-Ho (鍾世豪) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1834168cb438c031cccc7d07683c13435355bd18a8dd73c9e2dbee78dd4567e8",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Associate Professor and Associate Head；研究运筹优化与机器学习在航空运营、物流、供应链管理、制造系统与集装箱码头调度中的应用。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-sandy-to-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/sandy-to/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/sandy-to/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/sandy-to/",
+      "title": "港理工工业及系统工程学系 · TO, Sandy Suet (杜雪) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4111ad1751c99a1c1cf9ed864658ad14ac54cd5c1791b80198436e819eab93a6",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Professor; Associate Director of State Key Laboratory of Ultra-precision Machining Technology；研究微纳结构功能表面超精密加工、多场辅助难加工材料超精密加工与智能超精密制造。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-wing-cheung-roy-law-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/wing-cheung-roy-law/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/wing-cheung-roy-law/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/wing-cheung-roy-law/",
+      "title": "港理工工业及系统工程学系 · LAW, Roy Wing-Cheung (羅永祥) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "642890802d3393c235d6887581114ca24018abf96cc0075da28f06bb7b43c1bf",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Associate Professor；研究量子点与等离激元纳米晶体、纳米治疗系统、癌症研究用微纳3D支架、光学传感及人工智能辅助可持续系统。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-carman-km-lee-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/carman-km-lee/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/carman-km-lee/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/carman-km-lee/",
+      "title": "港理工工业及系统工程学系 · LEE, Carman Ka Man (李嘉敏) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "830f1e6b8d69419de28f74244bc4553a41a0dbdb6392d12d57df07e64b8ef3c8",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Associate Professor；研究制造业与物流中的人工智能与强化学习优化、数字孪生、区块链、深度学习故障诊断及可持续冷链与智能制造。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-haibao-liu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/haibao-liu/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/haibao-liu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/haibao-liu/",
+      "title": "港理工工业及系统工程学系 · LIU, Haibao (刘海宝) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "377bc9c5f59282c01f8d6db4f6b3ce1d483497f472852c1c746f7fe13b9365e0",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Associate Professor；研究先进材料表征实验方法、高保真计算建模与损伤预测以及数据驱动多尺度材料设计与优化。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-jz-ren-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/jz-ren/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/jz-ren/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/jz-ren/",
+      "title": "港理工工业及系统工程学系 · REN, Jingzheng (任競爭) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5313c83e92a8fd378fddcdd481cd0461832ee97b01786f9a208a46cd7f69b6eb",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Associate Professor；研究面向能源、环境与可持续发展的过程系统工程、碳中和工业系统优化模型与可持续决策方法。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-gary-cp-tsui-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/gary-cp-tsui/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/gary-cp-tsui/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/gary-cp-tsui/",
+      "title": "港理工工业及系统工程学系 · TSUI, Gary Chi-Pong (崔智邦) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6c7f826e61c68953e2a851279a0cbc6a63ba8239956ede3673fc1d84048fa116",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Associate Professor；研究聚合物复合材料制造、双光子聚合微纳光刻、3D/4D打印摩擦纳米发电机与微执行器及有限元分析。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-xiewen-wen-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/xiewen-wen/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xiewen-wen/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xiewen-wen/",
+      "title": "港理工工业及系统工程学系 · WEN, Xiewen Sitman (溫燮文) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "37b8883446eccc192491dd2c8c307f313d1f84271cd90b59287d289e287f35c5",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Associate Professor; Director of PolyU-CSU Joint Research Center for Space Manufacturing Technologies；研究融合先进材料、精密装备、光学传感、机器人与人工智能的智能制造系统、在线监测与闭环控制及太空制造技术。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-min-xu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/min-xu/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/min-xu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/min-xu/",
+      "title": "港理工工业及系统工程学系 · XU, Min (許敏) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7ed14bda285675938981bb107e67a06bed9892cc916eb0a3f1337fceece99bc8",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Associate Professor；研究运筹优化与数据驱动机器学习在智能决策、人机交互、博弈策略学习、网联自动驾驶及交通物流系统中的应用。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-zhenglong-xu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/zhenglong-xu/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zhenglong-xu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zhenglong-xu/",
+      "title": "港理工工业及系统工程学系 · XU, Zheng-Long (徐正龍) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d5c0d2b1209f7c49861ea39b2e59dcf1204a8d73c31ac238a7dd2d5dea6b5e16",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Associate Professor；研究先进能源材料与可充电电池器件设计制造，以及原位电镜与同步辐射X射线等多模态表征。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-xusheng-yang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/xusheng-yang/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xusheng-yang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xusheng-yang/",
+      "title": "港理工工业及系统工程学系 · YANG, Xusheng (楊許生) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e2821c30d6300f091f183edb1bc25dd9d1fb1218bde941c85d5013ecc9d13d9b",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Associate Professor; Associate Director of COMAC-PolyU Research Institute for Large Aircraft；研究高性能异质纳米结构金属与高熵合金、原子尺度构效关系、激光增材制造、表面处理与力学行为。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-pai-zheng-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/pai-zheng/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/pai-zheng/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/pai-zheng/",
+      "title": "港理工工业及系统工程学系 · ZHENG, Pai (鄭湃) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "43a00708574b059113ca5b6e55209981c74e8f9b724c785f3ff3dec4afc7d539",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Associate Professor; Wong Tit Shing Young Scholar in Smart Robotics；研究人机协作、智能产品服务系统（Smart PSS）与工业具身智能。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-zi-bin-chen-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/zi-bin-chen/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zi-bin-chen/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zi-bin-chen/",
+      "title": "港理工工业及系统工程学系 · CHEN, Zi-Bin (陳子斌) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "573be976b309b18fb0b2a0d5c72aea70ee73d18cf8cbbb928bd54e39a9c342bc",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Assistant Professor；研究人工智能辅助材料设计、金属合金增材制造、铁电与多铁材料及原位电子显微表征。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-lh-lee-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/lh-lee/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lh-lee/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lh-lee/",
+      "title": "港理工工业及系统工程学系 · LEE, Lik-Hang (李力恒) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1d5bd87a4c25446ae1c658c8786b3e4746038fb3dd51d176211aefa8f3872336",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Assistant Professor；研究以人为中心的计算系统，重点关注增强现实与虚拟现实（AR/VR）交互及沉浸式媒体系统。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-ming-li-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/ming-li/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/ming-li/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/ming-li/",
+      "title": "港理工工业及系统工程学系 · LI, Ming (李明) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "02728deb30e43135a08cf786cfb4029ea8b9a345f8fb5f0fb1668c05807c4e48",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Assistant Professor; Assistant Director of PolyU Academy for Artificial Intelligence；研究大语言模型、区块链与安全多方计算、数字孪生/信息物理系统及ESG技术。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-zhe-peng-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/zhe-peng/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zhe-peng/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zhe-peng/",
+      "title": "港理工工业及系统工程学系 · PENG, Zhe (彭喆) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b0d2d5939c94108ca8352ae9953ff92c57ae71eefa7ac9e98509fd2aa686d028",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Assistant Professor；研究数据驱动工业智能，包括区块链与Web3、可信机器学习、自主系统及数据安全与隐私保护。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-chunjin-wang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/chunjin-wang/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/chunjin-wang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/chunjin-wang/",
+      "title": "港理工工业及系统工程学系 · WANG, Chunjin (王春錦) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "af9aea4d7dd0e8be1f0367265f51929611f13992b83eadbee00a93ecb140dd65",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Assistant Professor；研究精密抛光、超精密加工装备与仪器、智能制造、超快激光微纳加工及功能表面工程。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-kun-wang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/kun-wang/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/kun-wang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/kun-wang/",
+      "title": "港理工工业及系统工程学系 · WANG, Kun (王焜) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e9bedb191a783354fe14838aa60b3c214bf52cec056b3e6e07ce11c1670f3e1b",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Assistant Professor；研究航空运输管理、国际海运与物流、多式联运竞争政策及绿色供应链与物流管理。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-windy-wen-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/windy-wen/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/windy-wen/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/windy-wen/",
+      "title": "港理工工业及系统工程学系 · WEN, Xin Windy (溫馨) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d1cdab59ff7eeefe504a1216c17418181eab9e88bad8666436184f1cb9faf590",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Assistant Professor；研究航空运营管理、航班与机组调度、航空物流及物流工程与供应链管理。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-lidong-yang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/lidong-yang/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lidong-yang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lidong-yang/",
+      "title": "港理工工业及系统工程学系 · YANG, Lidong (楊立冬) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "169ac2e6214523f733f15603ec3a223ab8498978f731739d0ab57aa0e0d83bf6",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Assistant Professor；研究微纳机器人设计与制造、微机器人系统开发与控制及其生物医学应用。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-lenny-ws-yip-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/lenny-ws-yip/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lenny-ws-yip/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lenny-ws-yip/",
+      "title": "港理工工业及系统工程学系 · YIP, Lenny Wai Sze (葉惠思) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3d9470cd6a09e9bb9a24459654c0ed996c42b25d3ea20b67d2e997efb792109c",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Assistant Professor；研究超精密加工技术、可持续精密加工及精密制造可持续发展。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-xiaoge-zhang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/xiaoge-zhang/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xiaoge-zhang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xiaoge-zhang/",
+      "title": "港理工工业及系统工程学系 · ZHANG, Xiaoge (張曉革) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2ca27438c7effe1832cd0af30698fd61db00a5a33e20ca73e8951d6c0414a3c6",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Assistant Professor；研究可靠人工智能、自主系统可靠性、不确定性量化及面向关键领域的可信自主系统。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-zhiheng-zhao-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/zhiheng-zhao/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zhiheng-zhao/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zhiheng-zhao/",
+      "title": "港理工工业及系统工程学系 · ZHAO, Zhiheng Billy (趙之恒) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "25106689aa0c3fda2a7aa73cb672705fcf2333c9ae579b589a5d361f87603210",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Assistant Professor；研究数字孪生、工业物联网、时空数据分析以及智能制造与智慧物流系统。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-chengkai-dai-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/chengkai-dai/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/chengkai-dai/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/chengkai-dai/",
+      "title": "港理工工业及系统工程学系 · DAI, Chengkai (戴澄恺) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "638911da1892fd98624b6ce5be562f4c5e9f1fbad2b9f77019ab156b021d020f",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Research Assistant Professor；研究计算制造（融合几何计算、机器人与智能制造），开发复杂物理对象的计算设计与制造方法（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-runsheng-li-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/runsheng-li/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/runsheng-li/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/runsheng-li/",
+      "title": "港理工工业及系统工程学系 · LI, Runsheng (李潤聲) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2bfefdc2b5a4ce6fbb42f7d83555270e3b22a4b059b69609d0aa9e300c96428c",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Research Assistant Professor；研究增材制造、人工智能赋能制造（AI+Manufacturing）及航空航天制造技术（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-xingchen-liu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/xingchen-liu/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xingchen-liu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xingchen-liu/",
+      "title": "港理工工业及系统工程学系 · LIU, Xingchen (劉星辰) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d3083317fbb7db9c396a3ceceff052e71dec9d54d0f12196b243f1ef516951a0",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Research Assistant Professor；研究质量与可靠性工程、故障预测与健康管理（PHM）及机器学习退化建模（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-jiaxin-lv-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/jiaxin-lv/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/jiaxin-lv/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/jiaxin-lv/",
+      "title": "港理工工业及系统工程学系 · LV, Jiaxin (吕佳欣) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a01c148524a0ee06b9d5ea356babc340318cebe95348c6fd880d27a1016708d4",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Research Assistant Professor；研究先进金属成形制造技术（如宽幅挤压与柔性弯曲挤压）及多尺度物理材料建模（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-zaixin-song-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/zaixin-song/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zaixin-song/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zaixin-song/",
+      "title": "港理工工业及系统工程学系 · SONG, Zaixin (宋再新) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "62cac40e07f52839370956a2abcdf196e74eedf929ad402984b5188787c678aa",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Research Assistant Professor；研究现代电驱系统设计与控制、智能制造机器人驱动、可持续交通电推进、可再生能源发电管理及AI辅助设计与故障诊断（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-shuaiming-su-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/shuaiming-su/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/shuaiming-su/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/shuaiming-su/",
+      "title": "港理工工业及系统工程学系 · SU, Shuaiming (蘇帥鳴) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "69687d72503253fac9242c6a431899215c5d339e684ceb6af716755f11d094d2",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Research Assistant Professor；研究数字孪生、工业人工智能、物流优化、智能制造与逆向供应链管理（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-chenpeng-tong-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/chenpeng-tong/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/chenpeng-tong/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/chenpeng-tong/",
+      "title": "港理工工业及系统工程学系 · TONG, Chenpeng (童晨鵬) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f57ce15ff6c2d112b417957b737769b4a0df05e395073e4456eee72a8e22db22",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Research Assistant Professor；研究金属成形与制造工艺、材料加工与建模、轻量化结构件及材料微结构表征分析（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-wei-wu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/wei-wu/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/wei-wu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/wei-wu/",
+      "title": "港理工工业及系统工程学系 · WU, Wei Brave (吳畏) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d9fd3fae30bef396fd4830e871e4636ab3676985465fa0c13529e6e51271cbe1",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Research Assistant Professor；研究智慧工厂、数字孪生、信息物理系统、时空数据分析与工业人工智能（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-liqiao-xia-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/liqiao-xia/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/liqiao-xia/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/liqiao-xia/",
+      "title": "港理工工业及系统工程学系 · XIA, Liqiao (夏歷翹) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "91453354b288bf3bb5075ef8255256e3df8e97cc7263f253d99260c1fe78d95c",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Research Assistant Professor；研究人机协作、智能制造系统、故障预测与健康管理（PHM）及工业人工智能（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-li-zhang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/li-zhang/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/li-zhang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/li-zhang/",
+      "title": "港理工工业及系统工程学系 · ZHANG, Li (張力) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ce6c11b2c900424969611a4be74eea36b3179e9dadfb8b2fa9d1fe299de5afa2",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Research Assistant Professor；研究优化与强化学习结合方法在交通物流中的应用，涵盖韧性公共交通、共享出行及低空出行系统（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-ruiqiang-zhang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/ruiqiang-zhang/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/ruiqiang-zhang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/ruiqiang-zhang/",
+      "title": "港理工工业及系统工程学系 · ZHANG, Ruiqiang (張瑞强) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1cfd036a3b691a83e3d8dbf00b8e1fef6f868de9b0e23b85c02e78ca9f026be4",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Research Assistant Professor；研究金属材料多轴加载实验测试、热冲压与增材制造工艺、晶体塑性有限元建模及原位微观结构表征（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-ym-tang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/ym-tang/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/ym-tang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/ym-tang/",
+      "title": "港理工工业及系统工程学系 · TANG, Yuk Ming (鄧育明) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "76fab9ecef93cf30dc0b8912a5aecb3a1de8d4407144719d4cf9321afe273328",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Senior Lecturer；研究人工智能、虚拟现实（VR）、物联网、数字孪生、区块链、工业4.0可持续技术及医疗健康应用（高级讲师，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-yungpo-tsang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/yungpo-tsang/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/yungpo-tsang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/yungpo-tsang/",
+      "title": "港理工工业及系统工程学系 · TSANG, Yung Po Paul (曾榕波) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fa9026afa93187829907657141469ec090cacc4fe8cb6f73745dc580cc9e7c07",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Lecturer；研究数据驱动与以人为中心的决策、区块链、物联网与工业4.0技术及冷链与电商物流管理（讲师，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ise-albert-ck-choi-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/albert-ck-choi/",
+      "originalUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/albert-ck-choi/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/albert-ck-choi/",
+      "title": "港理工工业及系统工程学系 · CHOI, Albert C.K. (蔡志強) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "81242a583bbb5e7be91f2bf96a1d88e74e0bf91097c0cc840848591f6ed631fa",
+      "scope": "学系官方个人页列出的任职及研究方向/个人简介。",
+      "claims": [
+        "Teaching Fellow；从事工业自动化、产品与工艺设计及面向环境的设计教学与工程实践（教学研究员，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "polyu-ise-academic-staff",
+      "universityId": "polyu",
+      "unit": "工业及系统工程学系（ISE）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/",
+      "sourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Academic Staff 页面全部 46 位教职人员（含 11 位研究助理教授及 3 位教学系列）已完整列入并全部正文核读；兼任/客座人员另待核。",
+      "profileLinksObserved": 46,
+      "census": {
+        "observedTotal": 46,
+        "profilesRead": 46,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "FU, Xiaowen (符嘯文)",
+            "directoryPosition": "Chair Professor of Logistics Engineering and Head of Department",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xiaowen-fu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-xiaowen-fu-profile-20261203",
+            "facultyId": "polyu-ise-xiaowen-fu"
+          },
+          {
+            "name": "MAN, H.C. (文効忠)",
+            "directoryPosition": "Cheng Yick-chi Chair Professor in Manufacturing Engineering; Chair Professor of Materials Engineering; Dean of Faculty of Engineering",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/hc-man/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-hc-man-profile-20261203",
+            "facultyId": "polyu-ise-hc-man"
+          },
+          {
+            "name": "CHAN, Keith K.C. (陳鏡昌)",
+            "directoryPosition": "Chair Professor of Manufacturing Engineering and Associate Dean of Faculty of Engineering",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/kc-chan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-kc-chan-profile-20261203",
+            "facultyId": "polyu-ise-kc-chan"
+          },
+          {
+            "name": "CHEUNG, Benny C.F. (張志輝)",
+            "directoryPosition": "Chair Professor of Ultra-precision Machining and Metrology; Director of State Key Laboratory of Ultra-precision Machining Technology",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/benny-cf-cheung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-benny-cf-cheung-profile-20261203",
+            "facultyId": "polyu-ise-benny-cf-cheung"
+          },
+          {
+            "name": "HUANG, George Q. (黃國全)",
+            "directoryPosition": "Limin Professor in Smart Manufacturing; Chair Professor of Smart Manufacturing",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/george-huang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-george-huang-profile-20261203",
+            "facultyId": "polyu-ise-george-huang"
+          },
+          {
+            "name": "LIN, Jianguo (林建国)",
+            "directoryPosition": "Chair Professor of Materials Technologies; Director of Research Centre for Materials Processing Technologies",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/jianguo-lin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-jianguo-lin-profile-20261203",
+            "facultyId": "polyu-ise-jianguo-lin"
+          },
+          {
+            "name": "WANG, Lihui (王力翬)",
+            "directoryPosition": "Chair Professor of Industrial Embodied Intelligence",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lihui-wang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-lihui-wang-profile-20261203",
+            "facultyId": "polyu-ise-lihui-wang"
+          },
+          {
+            "name": "YUNG, K.L. (容啓亮)",
+            "directoryPosition": "Sir Sze-yuen Chung Professor in Precision Engineering; Chair Professor of Precision Engineering and Associate Head",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/kl-yung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-kl-yung-profile-20261203",
+            "facultyId": "polyu-ise-kl-yung"
+          },
+          {
+            "name": "TANG, Chak-yin (鄧澤賢)",
+            "directoryPosition": "Professor and Associate Head",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/tang-chak-yin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-tang-chak-yin-profile-20261203",
+            "facultyId": "polyu-ise-tang-chak-yin"
+          },
+          {
+            "name": "CHUNG, Nick Sai-Ho (鍾世豪)",
+            "directoryPosition": "Associate Professor and Associate Head",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/nick-sh-chung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-nick-sh-chung-profile-20261203",
+            "facultyId": "polyu-ise-nick-sh-chung"
+          },
+          {
+            "name": "TO, Sandy Suet (杜雪)",
+            "directoryPosition": "Professor; Associate Director of State Key Laboratory of Ultra-precision Machining Technology",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/sandy-to/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-sandy-to-profile-20261203",
+            "facultyId": "polyu-ise-sandy-to"
+          },
+          {
+            "name": "LAW, Roy Wing-Cheung (羅永祥)",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/wing-cheung-roy-law/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-wing-cheung-roy-law-profile-20261203",
+            "facultyId": "polyu-ise-wing-cheung-roy-law"
+          },
+          {
+            "name": "LEE, Carman Ka Man (李嘉敏)",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/carman-km-lee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-carman-km-lee-profile-20261203",
+            "facultyId": "polyu-ise-carman-km-lee"
+          },
+          {
+            "name": "LIU, Haibao (刘海宝)",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/haibao-liu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-haibao-liu-profile-20261203",
+            "facultyId": "polyu-ise-haibao-liu"
+          },
+          {
+            "name": "REN, Jingzheng (任競爭)",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/jz-ren/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-jz-ren-profile-20261203",
+            "facultyId": "polyu-ise-jz-ren"
+          },
+          {
+            "name": "TSUI, Gary Chi-Pong (崔智邦)",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/gary-cp-tsui/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-gary-cp-tsui-profile-20261203",
+            "facultyId": "polyu-ise-gary-cp-tsui"
+          },
+          {
+            "name": "WEN, Xiewen Sitman (溫燮文)",
+            "directoryPosition": "Associate Professor; Director of PolyU-CSU Joint Research Center for Space Manufacturing Technologies",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xiewen-wen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-xiewen-wen-profile-20261203",
+            "facultyId": "polyu-ise-xiewen-wen"
+          },
+          {
+            "name": "XU, Min (許敏)",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/min-xu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-min-xu-profile-20261203",
+            "facultyId": "polyu-ise-min-xu"
+          },
+          {
+            "name": "XU, Zheng-Long (徐正龍)",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zhenglong-xu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-zhenglong-xu-profile-20261203",
+            "facultyId": "polyu-ise-zhenglong-xu"
+          },
+          {
+            "name": "YANG, Xusheng (楊許生)",
+            "directoryPosition": "Associate Professor; Associate Director of COMAC-PolyU Research Institute for Large Aircraft",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xusheng-yang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-xusheng-yang-profile-20261203",
+            "facultyId": "polyu-ise-xusheng-yang"
+          },
+          {
+            "name": "ZHENG, Pai (鄭湃)",
+            "directoryPosition": "Associate Professor; Wong Tit Shing Young Scholar in Smart Robotics",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/pai-zheng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-pai-zheng-profile-20261203",
+            "facultyId": "polyu-ise-pai-zheng"
+          },
+          {
+            "name": "CHEN, Zi-Bin (陳子斌)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zi-bin-chen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-zi-bin-chen-profile-20261203",
+            "facultyId": "polyu-ise-zi-bin-chen"
+          },
+          {
+            "name": "LEE, Lik-Hang (李力恒)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lh-lee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-lh-lee-profile-20261203",
+            "facultyId": "polyu-ise-lh-lee"
+          },
+          {
+            "name": "LI, Ming (李明)",
+            "directoryPosition": "Assistant Professor; Assistant Director of PolyU Academy for Artificial Intelligence",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/ming-li/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-ming-li-profile-20261203",
+            "facultyId": "polyu-ise-ming-li"
+          },
+          {
+            "name": "PENG, Zhe (彭喆)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zhe-peng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-zhe-peng-profile-20261203",
+            "facultyId": "polyu-ise-zhe-peng"
+          },
+          {
+            "name": "WANG, Chunjin (王春錦)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/chunjin-wang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-chunjin-wang-profile-20261203",
+            "facultyId": "polyu-ise-chunjin-wang"
+          },
+          {
+            "name": "WANG, Kun (王焜)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/kun-wang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-kun-wang-profile-20261203",
+            "facultyId": "polyu-ise-kun-wang"
+          },
+          {
+            "name": "WEN, Xin Windy (溫馨)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/windy-wen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-windy-wen-profile-20261203",
+            "facultyId": "polyu-ise-windy-wen"
+          },
+          {
+            "name": "YANG, Lidong (楊立冬)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lidong-yang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-lidong-yang-profile-20261203",
+            "facultyId": "polyu-ise-lidong-yang"
+          },
+          {
+            "name": "YIP, Lenny Wai Sze (葉惠思)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lenny-ws-yip/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-lenny-ws-yip-profile-20261203",
+            "facultyId": "polyu-ise-lenny-ws-yip"
+          },
+          {
+            "name": "ZHANG, Xiaoge (張曉革)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xiaoge-zhang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-xiaoge-zhang-profile-20261203",
+            "facultyId": "polyu-ise-xiaoge-zhang"
+          },
+          {
+            "name": "ZHAO, Zhiheng Billy (趙之恒)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zhiheng-zhao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-zhiheng-zhao-profile-20261203",
+            "facultyId": "polyu-ise-zhiheng-zhao"
+          },
+          {
+            "name": "DAI, Chengkai (戴澄恺)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/chengkai-dai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-chengkai-dai-profile-20261203",
+            "facultyId": "polyu-ise-chengkai-dai"
+          },
+          {
+            "name": "LI, Runsheng (李潤聲)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/runsheng-li/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-runsheng-li-profile-20261203",
+            "facultyId": "polyu-ise-runsheng-li"
+          },
+          {
+            "name": "LIU, Xingchen (劉星辰)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xingchen-liu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-xingchen-liu-profile-20261203",
+            "facultyId": "polyu-ise-xingchen-liu"
+          },
+          {
+            "name": "LV, Jiaxin (吕佳欣)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/jiaxin-lv/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-jiaxin-lv-profile-20261203",
+            "facultyId": "polyu-ise-jiaxin-lv"
+          },
+          {
+            "name": "SONG, Zaixin (宋再新)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zaixin-song/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-zaixin-song-profile-20261203",
+            "facultyId": "polyu-ise-zaixin-song"
+          },
+          {
+            "name": "SU, Shuaiming (蘇帥鳴)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/shuaiming-su/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-shuaiming-su-profile-20261203",
+            "facultyId": "polyu-ise-shuaiming-su"
+          },
+          {
+            "name": "TONG, Chenpeng (童晨鵬)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/chenpeng-tong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-chenpeng-tong-profile-20261203",
+            "facultyId": "polyu-ise-chenpeng-tong"
+          },
+          {
+            "name": "WU, Wei Brave (吳畏)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/wei-wu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-wei-wu-profile-20261203",
+            "facultyId": "polyu-ise-wei-wu"
+          },
+          {
+            "name": "XIA, Liqiao (夏歷翹)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/liqiao-xia/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-liqiao-xia-profile-20261203",
+            "facultyId": "polyu-ise-liqiao-xia"
+          },
+          {
+            "name": "ZHANG, Li (張力)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/li-zhang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-li-zhang-profile-20261203",
+            "facultyId": "polyu-ise-li-zhang"
+          },
+          {
+            "name": "ZHANG, Ruiqiang (張瑞强)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/ruiqiang-zhang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-ruiqiang-zhang-profile-20261203",
+            "facultyId": "polyu-ise-ruiqiang-zhang"
+          },
+          {
+            "name": "TANG, Yuk Ming (鄧育明)",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/ym-tang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-ym-tang-profile-20261203",
+            "facultyId": "polyu-ise-ym-tang"
+          },
+          {
+            "name": "TSANG, Yung Po Paul (曾榕波)",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/yungpo-tsang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-yungpo-tsang-profile-20261203",
+            "facultyId": "polyu-ise-yungpo-tsang"
+          },
+          {
+            "name": "CHOI, Albert C.K. (蔡志強)",
+            "directoryPosition": "Teaching Fellow",
+            "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/albert-ck-choi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ise-albert-ck-choi-profile-20261203",
+            "facultyId": "polyu-ise-albert-ck-choi"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "工业及系统工程学系（ISE）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/ise/people/academic-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "scopeNote": "全部 46 位教职人员（含 11 位研究助理教授及 3 位教学系列）已逐页核读入库；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "polyu-ise-xiaowen-fu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "FU, Xiaowen (符嘯文)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Chair Professor of Logistics Engineering and Head of Department",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xiaowen-fu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xiaowen-fu/",
+      "summary": "研究交通与物流工程、新技术产业影响、竞争政策与政府规制、效率基准评估、交通需求建模与产业组织。",
+      "researchKeywords": [
+        "Logistics engineering",
+        "Transport studies",
+        "Competition policy",
+        "Transport demand modelling",
+        "Industrial organization",
+        "物流工程",
+        "交通运输",
+        "需求建模"
+      ],
+      "topics": [
+        "经济与管理",
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-ise-xiaowen-fu-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-xiaowen-fu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-xiaowen-fu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-hc-man",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "MAN, H.C. (文効忠)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Cheng Yick-chi Chair Professor in Manufacturing Engineering; Chair Professor of Materials Engineering; Dean of Faculty of Engineering",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/hc-man/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/hc-man/",
+      "summary": "研究高功率激光焊接、切割与表面工程、先进制造技术、3D打印、腐蚀防护与材料技术。",
+      "researchKeywords": [
+        "Laser materials processing",
+        "Surface engineering",
+        "Advanced manufacturing",
+        "3D printing",
+        "Corrosion and materials",
+        "激光加工",
+        "先进制造",
+        "表面工程"
+      ],
+      "topics": [
+        "材料与能源",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-ise-hc-man-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-hc-man-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-hc-man-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-kc-chan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "CHAN, Keith K.C. (陳鏡昌)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Chair Professor of Manufacturing Engineering and Associate Dean of Faculty of Engineering",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/kc-chan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/kc-chan/",
+      "summary": "研究材料工程与先进制造技术，涵盖高性能合金、功能材料与制造工艺。",
+      "researchKeywords": [
+        "Materials engineering",
+        "Manufacturing technologies",
+        "Advanced materials",
+        "材料工程",
+        "先进制造"
+      ],
+      "topics": [
+        "材料与能源",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-ise-kc-chan-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-kc-chan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-kc-chan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-benny-cf-cheung",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "CHEUNG, Benny C.F. (張志輝)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Chair Professor of Ultra-precision Machining and Metrology; Director of State Key Laboratory of Ultra-precision Machining Technology",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/benny-cf-cheung/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/benny-cf-cheung/",
+      "summary": "研究超精密加工、精密计量与仪器仪表、智能精密制造以及知识与技术管理。",
+      "researchKeywords": [
+        "Ultra-precision machining",
+        "Precision metrology",
+        "Smart precision manufacturing",
+        "Knowledge and technology management",
+        "超精密加工",
+        "精密计量",
+        "智能制造"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "机器人与控制"
+      ],
+      "sourceIds": [
+        "polyu-ise-benny-cf-cheung-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-benny-cf-cheung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-benny-cf-cheung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-george-huang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "HUANG, George Q. (黃國全)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Limin Professor in Smart Manufacturing; Chair Professor of Smart Manufacturing",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/george-huang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/george-huang/",
+      "summary": "研究智能制造、智能物流与建造，依托物联网赋能的信息物理互联网与系统分析。",
+      "researchKeywords": [
+        "Smart manufacturing",
+        "Smart logistics",
+        "Cyber-physical internet",
+        "Systems analytics",
+        "Industrial IoT",
+        "智能制造",
+        "信息物理系统",
+        "智能物流"
+      ],
+      "topics": [
+        "人工智能",
+        "网络与系统",
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-ise-george-huang-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-george-huang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-george-huang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-jianguo-lin",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "LIN, Jianguo (林建国)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Chair Professor of Materials Technologies; Director of Research Centre for Materials Processing Technologies",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/jianguo-lin/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/jianguo-lin/",
+      "summary": "研究金属成形工艺与材料本构建模、轻量化工程构件成形技术、高温蠕变与疲劳力学。",
+      "researchKeywords": [
+        "Metal forming",
+        "Materials modelling",
+        "Lightweight engineering structures",
+        "Creep and fatigue",
+        "金属成形",
+        "材料建模",
+        "轻量化制造"
+      ],
+      "topics": [
+        "材料与能源",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-ise-jianguo-lin-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-jianguo-lin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-jianguo-lin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-lihui-wang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "WANG, Lihui (王力翬)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Chair Professor of Industrial Embodied Intelligence",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lihui-wang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lihui-wang/",
+      "summary": "研究工业具身智能、可持续与智能制造、机器人化生产系统与计算机集成制造。",
+      "researchKeywords": [
+        "Industrial embodied intelligence",
+        "Sustainable manufacturing",
+        "Smart manufacturing",
+        "Robotics in manufacturing",
+        "工业具身智能",
+        "智能制造",
+        "机器人制造"
+      ],
+      "topics": [
+        "机器人与控制",
+        "人工智能",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-ise-lihui-wang-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-lihui-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-lihui-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-kl-yung",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "YUNG, K.L. (容啓亮)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Sir Sze-yuen Chung Professor in Precision Engineering; Chair Professor of Precision Engineering and Associate Head",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/kl-yung/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/kl-yung/",
+      "summary": "研究深空探测精密仪器与采样系统、精密工程与自动控制系统。",
+      "researchKeywords": [
+        "Deep space exploration instruments",
+        "Precision engineering",
+        "Automatic control systems",
+        "深空探测仪器",
+        "精密工程",
+        "自动控制"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "机器人与控制"
+      ],
+      "sourceIds": [
+        "polyu-ise-kl-yung-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-kl-yung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-kl-yung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-tang-chak-yin",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "TANG, Chak-yin (鄧澤賢)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Professor and Associate Head",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/tang-chak-yin/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/tang-chak-yin/",
+      "summary": "研究损伤力学、材料与工艺建模、镁铝合金板材成形、钛合金微波烧结及生物医学复合材料。",
+      "researchKeywords": [
+        "Damage mechanics",
+        "Material and process modeling",
+        "Sheet metal forming",
+        "Bioengineering composites",
+        "损伤力学",
+        "材料建模",
+        "生物复合材料"
+      ],
+      "topics": [
+        "材料与能源",
+        "土木与机械工程",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "polyu-ise-tang-chak-yin-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-tang-chak-yin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-tang-chak-yin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-nick-sh-chung",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "CHUNG, Nick Sai-Ho (鍾世豪)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Associate Professor and Associate Head",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/nick-sh-chung/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/nick-sh-chung/",
+      "summary": "研究运筹优化与机器学习在航空运营、物流、供应链管理、制造系统与集装箱码头调度中的应用。",
+      "researchKeywords": [
+        "Operations research",
+        "Optimization",
+        "Machine learning",
+        "Aviation operations",
+        "Supply chain management",
+        "运筹优化",
+        "供应链管理",
+        "航空运营"
+      ],
+      "topics": [
+        "理论与优化",
+        "机器学习",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "polyu-ise-nick-sh-chung-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-nick-sh-chung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-nick-sh-chung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-sandy-to",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "TO, Sandy Suet (杜雪)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Professor; Associate Director of State Key Laboratory of Ultra-precision Machining Technology",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/sandy-to/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/sandy-to/",
+      "summary": "研究微纳结构功能表面超精密加工、多场辅助难加工材料超精密加工与智能超精密制造。",
+      "researchKeywords": [
+        "Ultra-precision machining",
+        "Micro-nano functional surfaces",
+        "Multi-field-assisted machining",
+        "Smart manufacturing",
+        "超精密加工",
+        "微纳制造",
+        "难加工材料"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "polyu-ise-sandy-to-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-sandy-to-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-sandy-to-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-wing-cheung-roy-law",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "LAW, Roy Wing-Cheung (羅永祥)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/wing-cheung-roy-law/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/wing-cheung-roy-law/",
+      "summary": "研究量子点与等离激元纳米晶体、纳米治疗系统、癌症研究用微纳3D支架、光学传感及人工智能辅助可持续系统。",
+      "researchKeywords": [
+        "Quantum dots",
+        "Plasmonic nanocrystals",
+        "Nanotherapeutics",
+        "Micro-nano 3D scaffolds",
+        "Optical sensing",
+        "量子点",
+        "纳米生物医学",
+        "光学传感"
+      ],
+      "topics": [
+        "材料与能源",
+        "生命科学与生物工程",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-ise-wing-cheung-roy-law-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-wing-cheung-roy-law-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-wing-cheung-roy-law-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-carman-km-lee",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "LEE, Carman Ka Man (李嘉敏)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/carman-km-lee/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/carman-km-lee/",
+      "summary": "研究制造业与物流中的人工智能与强化学习优化、数字孪生、区块链、深度学习故障诊断及可持续冷链与智能制造。",
+      "researchKeywords": [
+        "Industrial AI",
+        "Reinforcement learning",
+        "Digital twins",
+        "Blockchain",
+        "Fault diagnosis",
+        "Smart manufacturing",
+        "智能制造",
+        "强化学习",
+        "数字孪生"
+      ],
+      "topics": [
+        "人工智能",
+        "机器学习",
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-ise-carman-km-lee-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-carman-km-lee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-carman-km-lee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-haibao-liu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "LIU, Haibao (刘海宝)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/haibao-liu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/haibao-liu/",
+      "summary": "研究先进材料表征实验方法、高保真计算建模与损伤预测以及数据驱动多尺度材料设计与优化。",
+      "researchKeywords": [
+        "Materials characterisation",
+        "Computational modelling",
+        "Damage prediction",
+        "Multiscale material design",
+        "Composite structures",
+        "计算力学",
+        "损伤预测",
+        "多尺度材料设计"
+      ],
+      "topics": [
+        "材料与能源",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-ise-haibao-liu-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-haibao-liu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-haibao-liu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-jz-ren",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "REN, Jingzheng (任競爭)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/jz-ren/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/jz-ren/",
+      "summary": "研究面向能源、环境与可持续发展的过程系统工程、碳中和工业系统优化模型与可持续决策方法。",
+      "researchKeywords": [
+        "Process systems engineering",
+        "Energy and sustainability",
+        "Carbon-neutral industrial systems",
+        "Optimization and decision-making",
+        "过程系统工程",
+        "碳中和",
+        "可持续发展"
+      ],
+      "topics": [
+        "环境与可持续发展",
+        "材料与能源",
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-ise-jz-ren-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-jz-ren-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-jz-ren-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-gary-cp-tsui",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "TSUI, Gary Chi-Pong (崔智邦)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/gary-cp-tsui/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/gary-cp-tsui/",
+      "summary": "研究聚合物复合材料制造、双光子聚合微纳光刻、3D/4D打印摩擦纳米发电机与微执行器及有限元分析。",
+      "researchKeywords": [
+        "Polymer composites",
+        "Two-photon polymerization",
+        "Micro-nano fabrication",
+        "3D/4D printing",
+        "Triboelectric nanogenerators",
+        "复合材料",
+        "双光子微纳光刻",
+        "3D/4D打印"
+      ],
+      "topics": [
+        "材料与能源",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-ise-gary-cp-tsui-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-gary-cp-tsui-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-gary-cp-tsui-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-xiewen-wen",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "WEN, Xiewen Sitman (溫燮文)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Associate Professor; Director of PolyU-CSU Joint Research Center for Space Manufacturing Technologies",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xiewen-wen/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xiewen-wen/",
+      "summary": "研究融合先进材料、精密装备、光学传感、机器人与人工智能的智能制造系统、在线监测与闭环控制及太空制造技术。",
+      "researchKeywords": [
+        "Intelligent manufacturing",
+        "Space manufacturing",
+        "3D printing",
+        "Optical sensing",
+        "Closed-loop process control",
+        "智能制造",
+        "太空制造",
+        "精密装备"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "机器人与控制",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "polyu-ise-xiewen-wen-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-xiewen-wen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-xiewen-wen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-min-xu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "XU, Min (許敏)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/min-xu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/min-xu/",
+      "summary": "研究运筹优化与数据驱动机器学习在智能决策、人机交互、博弈策略学习、网联自动驾驶及交通物流系统中的应用。",
+      "researchKeywords": [
+        "Operations research",
+        "Machine learning",
+        "Connected and autonomous vehicles",
+        "Game-theoretic policy learning",
+        "Transportation and logistics",
+        "运筹优化",
+        "自动驾驶交通",
+        "智能决策"
+      ],
+      "topics": [
+        "理论与优化",
+        "机器学习",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-ise-min-xu-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-min-xu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-min-xu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-zhenglong-xu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "XU, Zheng-Long (徐正龍)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zhenglong-xu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zhenglong-xu/",
+      "summary": "研究先进能源材料与可充电电池器件设计制造，以及原位电镜与同步辐射X射线等多模态表征。",
+      "researchKeywords": [
+        "Energy materials",
+        "Rechargeable batteries",
+        "In-situ TEM",
+        "Operando synchrotron X-ray",
+        "Energy storage",
+        "新能源材料",
+        "二次电池",
+        "原位表征"
+      ],
+      "topics": [
+        "材料与能源",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "polyu-ise-zhenglong-xu-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-zhenglong-xu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-zhenglong-xu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-xusheng-yang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "YANG, Xusheng (楊許生)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Associate Professor; Associate Director of COMAC-PolyU Research Institute for Large Aircraft",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xusheng-yang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xusheng-yang/",
+      "summary": "研究高性能异质纳米结构金属与高熵合金、原子尺度构效关系、激光增材制造、表面处理与力学行为。",
+      "researchKeywords": [
+        "Hetero-nanostructured metals",
+        "High-entropy alloys",
+        "Laser additive manufacturing",
+        "Surface treatment",
+        "Mechanical behavior",
+        "高熵合金",
+        "增材制造",
+        "金属材料力学"
+      ],
+      "topics": [
+        "材料与能源",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-ise-xusheng-yang-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-xusheng-yang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-xusheng-yang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-pai-zheng",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "ZHENG, Pai (鄭湃)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Associate Professor; Wong Tit Shing Young Scholar in Smart Robotics",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/pai-zheng/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/pai-zheng/",
+      "summary": "研究人机协作、智能产品服务系统（Smart PSS）与工业具身智能。",
+      "researchKeywords": [
+        "Human-robot collaboration",
+        "Smart product-service systems",
+        "Industrial embodied intelligence",
+        "Smart robotics",
+        "人机协作",
+        "工业具身智能",
+        "智能机器人"
+      ],
+      "topics": [
+        "机器人与控制",
+        "人工智能",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "polyu-ise-pai-zheng-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-pai-zheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-pai-zheng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-zi-bin-chen",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "CHEN, Zi-Bin (陳子斌)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zi-bin-chen/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zi-bin-chen/",
+      "summary": "研究人工智能辅助材料设计、金属合金增材制造、铁电与多铁材料及原位电子显微表征。",
+      "researchKeywords": [
+        "AI for materials",
+        "Additive manufacturing",
+        "Metal alloys",
+        "Ferroelectric and multiferroic materials",
+        "Electron microscopy",
+        "AI材料设计",
+        "增材制造",
+        "铁电材料"
+      ],
+      "topics": [
+        "材料与能源",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-ise-zi-bin-chen-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-zi-bin-chen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-zi-bin-chen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-lh-lee",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "LEE, Lik-Hang (李力恒)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lh-lee/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lh-lee/",
+      "summary": "研究以人为中心的计算系统，重点关注增强现实与虚拟现实（AR/VR）交互及沉浸式媒体系统。",
+      "researchKeywords": [
+        "Human-centric computing",
+        "Augmented reality",
+        "Virtual reality",
+        "Human-computer interaction",
+        "增强现实",
+        "虚拟现实",
+        "人机交互"
+      ],
+      "topics": [
+        "人机交互",
+        "计算机图形学",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "polyu-ise-lh-lee-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-lh-lee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-lh-lee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-ming-li",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "LI, Ming (李明)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Assistant Professor; Assistant Director of PolyU Academy for Artificial Intelligence",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/ming-li/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/ming-li/",
+      "summary": "研究大语言模型、区块链与安全多方计算、数字孪生/信息物理系统及ESG技术。",
+      "researchKeywords": [
+        "Large language models",
+        "Blockchain",
+        "Secure multi-party computation",
+        "Digital twin",
+        "Cyber-physical systems",
+        "大语言模型",
+        "区块链",
+        "数字孪生"
+      ],
+      "topics": [
+        "人工智能",
+        "网络安全",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "polyu-ise-ming-li-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-ming-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-ming-li-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-zhe-peng",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "PENG, Zhe (彭喆)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zhe-peng/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zhe-peng/",
+      "summary": "研究数据驱动工业智能，包括区块链与Web3、可信机器学习、自主系统及数据安全与隐私保护。",
+      "researchKeywords": [
+        "Blockchain and Web3",
+        "Trustworthy machine learning",
+        "Autonomous systems",
+        "Data security and privacy",
+        "Industrial intelligence",
+        "可信机器学习",
+        "区块链",
+        "数据安全与隐私"
+      ],
+      "topics": [
+        "网络安全",
+        "机器学习",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-ise-zhe-peng-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-zhe-peng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-zhe-peng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-chunjin-wang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "WANG, Chunjin (王春錦)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/chunjin-wang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/chunjin-wang/",
+      "summary": "研究精密抛光、超精密加工装备与仪器、智能制造、超快激光微纳加工及功能表面工程。",
+      "researchKeywords": [
+        "Ultra-precision polishing",
+        "Ultra-precision machining equipment",
+        "Ultrafast laser micro/nano machining",
+        "Functional surface engineering",
+        "精密抛光",
+        "超快激光微纳加工",
+        "超精密装备"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "polyu-ise-chunjin-wang-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-chunjin-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-chunjin-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-kun-wang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "WANG, Kun (王焜)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/kun-wang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/kun-wang/",
+      "summary": "研究航空运输管理、国际海运与物流、多式联运竞争政策及绿色供应链与物流管理。",
+      "researchKeywords": [
+        "Aviation transport management",
+        "Maritime shipping",
+        "Intermodal competition",
+        "Green supply chain",
+        "Logistics management",
+        "航空运输管理",
+        "海运物流",
+        "绿色供应链"
+      ],
+      "topics": [
+        "经济与管理",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "polyu-ise-kun-wang-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-kun-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-kun-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-windy-wen",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "WEN, Xin Windy (溫馨)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/windy-wen/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/windy-wen/",
+      "summary": "研究航空运营管理、航班与机组调度、航空物流及物流工程与供应链管理。",
+      "researchKeywords": [
+        "Aviation operations",
+        "Airline scheduling",
+        "Air logistics",
+        "Logistics engineering",
+        "Supply chain management",
+        "航空运营",
+        "航班调度",
+        "供应链管理"
+      ],
+      "topics": [
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "polyu-ise-windy-wen-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-windy-wen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-windy-wen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-lidong-yang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "YANG, Lidong (楊立冬)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lidong-yang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lidong-yang/",
+      "summary": "研究微纳机器人设计与制造、微机器人系统开发与控制及其生物医学应用。",
+      "researchKeywords": [
+        "Micro-/nanorobots",
+        "Microrobotic control",
+        "Biomedical robotics",
+        "Robotics and automation",
+        "微纳机器人",
+        "机器人控制",
+        "生物医学机器人"
+      ],
+      "topics": [
+        "机器人与控制",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "polyu-ise-lidong-yang-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-lidong-yang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-lidong-yang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-lenny-ws-yip",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "YIP, Lenny Wai Sze (葉惠思)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lenny-ws-yip/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/lenny-ws-yip/",
+      "summary": "研究超精密加工技术、可持续精密加工及精密制造可持续发展。",
+      "researchKeywords": [
+        "Ultra-precision machining",
+        "Sustainable precision manufacturing",
+        "Micro-manufacturing",
+        "超精密加工",
+        "可持续制造"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "polyu-ise-lenny-ws-yip-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-lenny-ws-yip-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-lenny-ws-yip-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-xiaoge-zhang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "ZHANG, Xiaoge (張曉革)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xiaoge-zhang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xiaoge-zhang/",
+      "summary": "研究可靠人工智能、自主系统可靠性、不确定性量化及面向关键领域的可信自主系统。",
+      "researchKeywords": [
+        "Reliable AI",
+        "Reliability of autonomous systems",
+        "Uncertainty quantification",
+        "Assured autonomy",
+        "Operations research",
+        "可靠人工智能",
+        "不确定性量化",
+        "系统可靠性"
+      ],
+      "topics": [
+        "人工智能",
+        "理论与优化",
+        "机器学习"
+      ],
+      "sourceIds": [
+        "polyu-ise-xiaoge-zhang-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-xiaoge-zhang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-xiaoge-zhang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-zhiheng-zhao",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "ZHAO, Zhiheng Billy (趙之恒)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zhiheng-zhao/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zhiheng-zhao/",
+      "summary": "研究数字孪生、工业物联网、时空数据分析以及智能制造与智慧物流系统。",
+      "researchKeywords": [
+        "Digital twin",
+        "Industrial IoT",
+        "Spatial-temporal analytics",
+        "Smart manufacturing and logistics",
+        "数字孪生",
+        "工业物联网",
+        "时空分析"
+      ],
+      "topics": [
+        "网络与系统",
+        "数据挖掘",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-ise-zhiheng-zhao-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-zhiheng-zhao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-zhiheng-zhao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ise-chengkai-dai",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "DAI, Chengkai (戴澄恺)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/chengkai-dai/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/chengkai-dai/",
+      "summary": "研究计算制造（融合几何计算、机器人与智能制造），开发复杂物理对象的计算设计与制造方法（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Computational fabrication",
+        "Geometric computing",
+        "Robotics",
+        "Smart manufacturing",
+        "计算制造",
+        "几何计算",
+        "机器人制造"
+      ],
+      "topics": [
+        "计算机图形学",
+        "机器人与控制",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-ise-chengkai-dai-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-chengkai-dai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-chengkai-dai-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-ise-runsheng-li",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "LI, Runsheng (李潤聲)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/runsheng-li/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/runsheng-li/",
+      "summary": "研究增材制造、人工智能赋能制造（AI+Manufacturing）及航空航天制造技术（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Additive manufacturing",
+        "AI+Manufacturing",
+        "Space and aviation manufacturing",
+        "增材制造",
+        "航空航天制造",
+        "智能制造"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "人工智能",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "polyu-ise-runsheng-li-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-runsheng-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-runsheng-li-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-ise-xingchen-liu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "LIU, Xingchen (劉星辰)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xingchen-liu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/xingchen-liu/",
+      "summary": "研究质量与可靠性工程、故障预测与健康管理（PHM）及机器学习退化建模（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Quality and reliability engineering",
+        "Prognostics and health management",
+        "Machine learning",
+        "Degradation analysis",
+        "可靠性工程",
+        "故障预测与健康管理",
+        "机器学习"
+      ],
+      "topics": [
+        "机器学习",
+        "理论与优化",
+        "数据挖掘"
+      ],
+      "sourceIds": [
+        "polyu-ise-xingchen-liu-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-xingchen-liu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-xingchen-liu-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-ise-jiaxin-lv",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "LV, Jiaxin (吕佳欣)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/jiaxin-lv/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/jiaxin-lv/",
+      "summary": "研究先进金属成形制造技术（如宽幅挤压与柔性弯曲挤压）及多尺度物理材料建模（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Advanced manufacturing",
+        "Metal extrusion",
+        "Multiscale material modeling",
+        "Light-alloy forming",
+        "金属挤压成形",
+        "多尺度材料建模"
+      ],
+      "topics": [
+        "材料与能源",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-ise-jiaxin-lv-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-jiaxin-lv-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-jiaxin-lv-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-ise-zaixin-song",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "SONG, Zaixin (宋再新)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zaixin-song/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/zaixin-song/",
+      "summary": "研究现代电驱系统设计与控制、智能制造机器人驱动、可持续交通电推进、可再生能源发电管理及AI辅助设计与故障诊断（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Electric drives",
+        "Robotics drives",
+        "Sustainable transport propulsion",
+        "Renewable power management",
+        "AI-enabled fault diagnosis",
+        "电机驱动与控制",
+        "故障诊断"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "机器人与控制",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "polyu-ise-zaixin-song-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-zaixin-song-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-zaixin-song-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-ise-shuaiming-su",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "SU, Shuaiming (蘇帥鳴)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/shuaiming-su/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/shuaiming-su/",
+      "summary": "研究数字孪生、工业人工智能、物流优化、智能制造与逆向供应链管理（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Digital twins",
+        "Industrial AI",
+        "Logistics optimization",
+        "Smart manufacturing",
+        "Reverse supply chain",
+        "数字孪生",
+        "工业人工智能",
+        "物流优化"
+      ],
+      "topics": [
+        "人工智能",
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "polyu-ise-shuaiming-su-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-shuaiming-su-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-shuaiming-su-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-ise-chenpeng-tong",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "TONG, Chenpeng (童晨鵬)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/chenpeng-tong/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/chenpeng-tong/",
+      "summary": "研究金属成形与制造工艺、材料加工与建模、轻量化结构件及材料微结构表征分析（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Metal forming",
+        "Materials processing and modelling",
+        "Lightweight structural components",
+        "Microstructure analysis",
+        "金属成形",
+        "轻量化构件",
+        "微观结构分析"
+      ],
+      "topics": [
+        "材料与能源",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-ise-chenpeng-tong-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-chenpeng-tong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-chenpeng-tong-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-ise-wei-wu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "WU, Wei Brave (吳畏)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/wei-wu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/wei-wu/",
+      "summary": "研究智慧工厂、数字孪生、信息物理系统、时空数据分析与工业人工智能（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Smart factory",
+        "Digital twin",
+        "Cyber-physical systems",
+        "Spatial-temporal analytics",
+        "Industrial AI",
+        "智慧工厂",
+        "数字孪生",
+        "工业人工智能"
+      ],
+      "topics": [
+        "人工智能",
+        "网络与系统",
+        "数据挖掘"
+      ],
+      "sourceIds": [
+        "polyu-ise-wei-wu-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-wei-wu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-wei-wu-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-ise-liqiao-xia",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "XIA, Liqiao (夏歷翹)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/liqiao-xia/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/liqiao-xia/",
+      "summary": "研究人机协作、智能制造系统、故障预测与健康管理（PHM）及工业人工智能（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Human-robot collaboration",
+        "Smart manufacturing systems",
+        "Prognostics and health management",
+        "Industrial AI",
+        "人机协作",
+        "智能制造系统",
+        "故障预测与健康管理"
+      ],
+      "topics": [
+        "机器人与控制",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-ise-liqiao-xia-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-liqiao-xia-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-liqiao-xia-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-ise-li-zhang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "ZHANG, Li (張力)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/li-zhang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/li-zhang/",
+      "summary": "研究优化与强化学习结合方法在交通物流中的应用，涵盖韧性公共交通、共享出行及低空出行系统（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Optimization and reinforcement learning",
+        "Public transportation systems",
+        "Ridesharing",
+        "Low-altitude air mobility",
+        "Transportation and logistics",
+        "强化学习",
+        "交通优化",
+        "低空出行"
+      ],
+      "topics": [
+        "理论与优化",
+        "机器学习",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-ise-li-zhang-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-li-zhang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-li-zhang-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-ise-ruiqiang-zhang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "ZHANG, Ruiqiang (張瑞强)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/ruiqiang-zhang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/ruiqiang-zhang/",
+      "summary": "研究金属材料多轴加载实验测试、热冲压与增材制造工艺、晶体塑性有限元建模及原位微观结构表征（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Multi-axial testing",
+        "Hot stamping",
+        "Additive manufacturing",
+        "Crystal plasticity finite element",
+        "Metallic materials",
+        "晶体塑性有限元",
+        "金属增材制造",
+        "材料表征"
+      ],
+      "topics": [
+        "材料与能源",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-ise-ruiqiang-zhang-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-ruiqiang-zhang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-ruiqiang-zhang-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-ise-ym-tang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "TANG, Yuk Ming (鄧育明)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/ym-tang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/ym-tang/",
+      "summary": "研究人工智能、虚拟现实（VR）、物联网、数字孪生、区块链、工业4.0可持续技术及医疗健康应用（高级讲师，指导资格另核）。",
+      "researchKeywords": [
+        "Artificial intelligence",
+        "Virtual reality",
+        "Internet of things",
+        "Digital twin",
+        "Industry 4.0",
+        "Healthcare applications",
+        "虚拟现实",
+        "数字孪生",
+        "工业4.0"
+      ],
+      "topics": [
+        "人机交互",
+        "人工智能",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-ise-ym-tang-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-ym-tang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-ym-tang-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Senior Lecturer，保留原教学任职，不推断研究型硕博指导资格。"
+    },
+    {
+      "id": "polyu-ise-yungpo-tsang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "TSANG, Yung Po Paul (曾榕波)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/yungpo-tsang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/yungpo-tsang/",
+      "summary": "研究数据驱动与以人为中心的决策、区块链、物联网与工业4.0技术及冷链与电商物流管理（讲师，指导资格另核）。",
+      "researchKeywords": [
+        "Data-driven decision-making",
+        "Blockchain",
+        "Internet of things",
+        "Industry 4.0",
+        "Cold chain and e-commerce logistics",
+        "冷链物流",
+        "物联网",
+        "工业4.0"
+      ],
+      "topics": [
+        "网络与系统",
+        "理论与优化",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "polyu-ise-yungpo-tsang-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-yungpo-tsang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-yungpo-tsang-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer，保留原教学任职，不推断研究型硕博指导资格。"
+    },
+    {
+      "id": "polyu-ise-albert-ck-choi",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-4"
+      ],
+      "name": "CHOI, Albert C.K. (蔡志強)",
+      "department": "工业及系统工程学系（Department of Industrial and Systems Engineering）",
+      "directoryRole": "Teaching Fellow",
+      "profileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/albert-ck-choi/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ise/people/academic-staff/albert-ck-choi/",
+      "summary": "从事工业自动化、产品与工艺设计及面向环境的设计教学与工程实践（教学研究员，指导资格另核）。",
+      "researchKeywords": [
+        "Industrial automation",
+        "Product and process design",
+        "Design for environment",
+        "Flexible manufacturing systems",
+        "工业自动化",
+        "产品与工艺设计",
+        "绿色设计"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "polyu-ise-albert-ck-choi-profile-20261203",
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ise-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ise-albert-ck-choi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ise-albert-ck-choi-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Teaching Fellow，保留原教学任职，不推断研究型硕博指导资格。"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a73",
-  "stage": "alpha73_medical_unit_evidence",
+  "version": "0.1.0a74",
+  "stage": "alpha74_polyu_ise_ls_faculty",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -9,15 +9,15 @@
     "universities": 7,
     "programme_or_route_cards": 192,
     "degree_routes": 326,
-    "faculty": 2787,
-    "official_sources": 4621,
+    "faculty": 2858,
+    "official_sources": 4694,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
-    "official_directory_entries": 162,
+    "official_directory_entries": 164,
     "teacher_linked_sources": 963,
-    "total_sources": 5560,
+    "total_sources": 5633,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,9 +502,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "在港科大及港中深医学院五个条目的资料更新中链接官方名称与公开任职依据，并保留独立网址待核的状态。"
+    "香港理工大学工程学院工业及系统工程学系（ISE）全部 46 位教职与理学院生命科学学系（LS）25 位研究/实务系列官方个人页已逐一核读并入库（共新增 71 位理工科导师）。",
+    "研究助理教授、实务教授及教学系列均明确标注原岗位，LS 其余 5 位教学及行政人员在 30 人名录中保留未读状态；不推断指导资格与当期名额。"
   ],
-  "catalogue_snapshot": "sha256:4e65c42e6d61ef4cc1ef895547c995d327e2a8ea3c85141887f32150485a6a2c",
+  "catalogue_snapshot": "sha256:bd366a386b073706be229c723df75c4b25d67ed6b0053703306bf4ecfbe72338",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,

@@ -4726,6 +4726,17 @@ def build_catalog():
             child = next(item for item in school["children"] if item["name"] == proof["name"])
             child["organizationEvidence"] = {key: proof[key] for key in ("sourceId", "label", "note")}
 
+    for fname in ("polyu-ise-faculty-20261203.json", "polyu-ls-faculty-20261203.json"):
+        batch = load(fname)
+        catalog["sources"].extend(batch["sources"])
+        catalog["directories"].extend(batch["directories"])
+        catalog["faculty"].extend(batch["faculty"])
+        target_unit = next(u for row in catalog["academicCoverage"] for u in row["units"] if u["id"] == batch["collegeUnitId"])
+        target_unit["staffEntries"].extend(
+            dict(entry, enumerationComplete=False, teacherProfilesTotal=None, profileLeads=[])
+            for entry in batch["staffEntries"]
+        )
+
     return catalog
 
 
