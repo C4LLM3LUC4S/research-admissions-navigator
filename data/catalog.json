@@ -319039,6 +319039,61 @@
       "knownIssues": [
         "个人页未确认研究型硕博指导资格或当期招生名额。"
       ]
+    },
+    {
+      "id": "hkustgz-ces-about-20261203",
+      "url": "https://ces.hkust-gz.edu.cn/about/",
+      "originalUrl": "https://ces.hkust-gz.edu.cn/about/",
+      "retrievedUrl": "https://ces.hkust-gz.edu.cn/about/",
+      "title": "港科广教育科学学院介绍",
+      "claims": [
+        "学院介绍列四个教育基柱，并另列教学实验、体育和学院办公室。校级页面与学院介绍的列举范围有所不同。"
+      ],
+      "listedNames": [
+        "Pillar of Cognitive Sciences",
+        "Pillar of General Education",
+        "Pillar of STEM Education"
+      ],
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "9761c4faac1c3d49fec0f72d3efc512d2ea0f53d33a9be663877c98804a87dea",
+      "scope": "官网单页正文与明示分组。",
+      "discoveredLinks": [
+        "https://ces.hkust-gz.edu.cn/staff/"
+      ],
+      "knownIssues": [
+        "人员分组不确认指导资格、完整个人档案或招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-ces-staff-20261203",
+      "url": "https://ces.hkust-gz.edu.cn/staff/",
+      "originalUrl": "https://ces.hkust-gz.edu.cn/staff/",
+      "retrievedUrl": "https://ces.hkust-gz.edu.cn/staff/",
+      "title": "港科广教育科学学院 · 分组师资名录",
+      "claims": [
+        "学院在共用名录内分列认知科学、通识教育和数理教育等基柱，可打开同一页面按组查看。"
+      ],
+      "listedNames": [
+        "Pillar of Cognitive Sciences",
+        "Pillar of General Education",
+        "Pillar of STEM Education"
+      ],
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "4124529d00aa61d043d7d4cb00bf027ffe3b2dfe27dafd27a5497ce70646476c",
+      "scope": "官网单页正文与明示分组。",
+      "discoveredLinks": [],
+      "knownIssues": [
+        "人员分组不确认指导资格、完整个人档案或招生名额。"
+      ],
+      "providedBySourceId": "hkustgz-ces-about-20261203"
     }
   ],
   "funding": [
@@ -403950,7 +404005,20 @@
               "observedName": "Pillar of Cognitive Sciences",
               "parentEvidenceStatus": "body_read",
               "supervisionEligibility": "unknown",
-              "availability": "unknown"
+              "availability": "unknown",
+              "providedEntries": [
+                {
+                  "label": "学院共用分组名录",
+                  "url": "https://ces.hkust-gz.edu.cn/staff/",
+                  "bodyStatus": "not_read",
+                  "sourceIds": [
+                    "hkustgz-ces-about-20261203"
+                  ],
+                  "supervisionEligibility": "unknown",
+                  "availability": "unknown",
+                  "note": "学院介绍提供同一份师资名录入口。"
+                }
+              ]
             },
             {
               "name": "通识教育基柱（Pillar of General Education）",
@@ -403969,7 +404037,20 @@
               "observedName": "Pillar of General Education",
               "parentEvidenceStatus": "body_read",
               "supervisionEligibility": "unknown",
-              "availability": "unknown"
+              "availability": "unknown",
+              "providedEntries": [
+                {
+                  "label": "学院共用分组名录",
+                  "url": "https://ces.hkust-gz.edu.cn/staff/",
+                  "bodyStatus": "not_read",
+                  "sourceIds": [
+                    "hkustgz-ces-about-20261203"
+                  ],
+                  "supervisionEligibility": "unknown",
+                  "availability": "unknown",
+                  "note": "学院介绍提供同一份师资名录入口。"
+                }
+              ]
             },
             {
               "name": "语言教育基柱（Pillar of Language Education）",
@@ -404007,20 +404088,35 @@
               "observedName": "Pillar of STEM Education",
               "parentEvidenceStatus": "body_read",
               "supervisionEligibility": "unknown",
-              "availability": "unknown"
+              "availability": "unknown",
+              "providedEntries": [
+                {
+                  "label": "学院共用分组名录",
+                  "url": "https://ces.hkust-gz.edu.cn/staff/",
+                  "bodyStatus": "not_read",
+                  "sourceIds": [
+                    "hkustgz-ces-about-20261203"
+                  ],
+                  "supervisionEligibility": "unknown",
+                  "availability": "unknown",
+                  "note": "学院介绍提供同一份师资名录入口。"
+                }
+              ]
             }
           ],
           "staffEntries": [],
           "bodySha256": "63c99c5074821c0555684df12057b1bc311482791bff6ef21747c1e2f405137b",
           "retrievedUrl": "https://ces.hkust-gz.edu.cn/",
           "organizationReview": {
-            "checkedAt": "2026-10-29",
+            "checkedAt": "2026-12-03",
             "status": "conflicting_scopes",
             "sourceIds": [
               "organization-ces-home-20261029",
-              "organization-gz-education-20261029"
+              "organization-gz-education-20261029",
+              "hkustgz-ces-about-20261203",
+              "hkustgz-ces-staff-20261203"
             ],
-            "summary": "学院主页列四个教育基柱及本科教学实验支持，共五个部门；校级介绍另列学院办公室，共六个。两种页面口径分别保留。这里的“基柱”是学院采用的教育领域划分，教学与行政支持不混作研究学系。",
+            "summary": "学院介绍列四个教育基柱，另列教学实验室、体育中心和学院办公室。校级介绍与学院介绍的列举范围有所不同。认知科学、通识教育和数理教育在学院共用名录中分别列组。",
             "organizationComplete": false,
             "facultyComplete": false
           },
@@ -404068,6 +404164,19 @@
                 }
               ],
               "note": "校级介绍列六部门，学院主页列五部门；原页与核查日都保留，不擅自认定哪页已废止。"
+            }
+          ],
+          "organizationReviewHistory": [
+            {
+              "checkedAt": "2026-10-29",
+              "status": "conflicting_scopes",
+              "sourceIds": [
+                "organization-ces-home-20261029",
+                "organization-gz-education-20261029"
+              ],
+              "summary": "学院主页列四个教育基柱及本科教学实验支持，共五个部门；校级介绍另列学院办公室，共六个。两种页面口径分别保留。这里的“基柱”是学院采用的教育领域划分，教学与行政支持不混作研究学系。",
+              "organizationComplete": false,
+              "facultyComplete": false
             }
           ]
         },
@@ -408093,6 +408202,24 @@
           "supervisionEligibility": "unknown"
         }
       ]
+    },
+    {
+      "url": "https://ces.hkust-gz.edu.cn/staff/",
+      "retrievedUrl": "https://ces.hkust-gz.edu.cn/staff/",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "4124529d00aa61d043d7d4cb00bf027ffe3b2dfe27dafd27a5497ce70646476c",
+      "bodyStatus": "body_read",
+      "bodyScope": "shared_education_pillars",
+      "sourceIds": [
+        "hkustgz-ces-staff-20261203"
+      ],
+      "summary": "学院在共用名录内分列认知科学、通识教育和数理教育等基柱，可打开同一页面按组查看。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": []
     }
   ],
   "academicUnitNotes": [
@@ -408338,5 +408465,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:e9facd4c5e7cf0da6bab356725f9b883dd7921a1539059e7cb92196dfb3e1a4c"
+  "snapshotId": "sha256:a1cf644596afdc22bef69a0c8854090c79e1512e8894eac728ee98ccd0418a6e"
 }
