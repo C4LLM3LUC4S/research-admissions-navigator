@@ -4559,6 +4559,15 @@ def build_catalog():
             assert previous["bodyStatus"] == "read_failed"
             followups[old_index] = dict(followup, priorReadAttempt=previous)
 
+    arts = load("cuhk-arts-recovered-entrances-20261203.json")
+    cuhk = next(row for row in catalog["academicCoverage"] if row["universityId"] == "cuhk")
+    arts_unit = next(unit for unit in cuhk["units"] if unit["id"] == arts["collegeUnitId"])
+    assert {row["url"] for row in arts["followups"]} <= {
+        child["url"] for child in arts_unit["children"] if child["entryBodyStatus"] == "access_failed"
+    }
+    catalog["sources"].extend(arts["sources"])
+    catalog["academicEntryFollowups"].extend(arts["followups"])
+
     return catalog
 
 

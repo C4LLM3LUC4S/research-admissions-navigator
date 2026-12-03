@@ -310899,6 +310899,209 @@
         "以所核查的页面范围为限。导师名录、指导资格、入学轮次和学额需单独核查。"
       ],
       "discoveredLinks": []
+    },
+    {
+      "id": "cuhk-arts-ant-navigation-20261203",
+      "url": "https://www.arts.cuhk.edu.hk/~ant/en/",
+      "originalUrl": "https://www.arts.cuhk.edu.hk/~ant/en/",
+      "retrievedUrl": "https://www.arts.cuhk.edu.hk/~ant/en/",
+      "checkedAt": "2026-12-03",
+      "title": "港中文文学院原入口跳转页",
+      "evidenceLevel": "official_navigation_stub_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "045b25c0f421fa5fa9f092f1c09c821bc5649ae97a873faa03f49e320cf2d1e9",
+      "scope": "旧官网的 HTML 跳转指令。",
+      "claims": [
+        "旧入口的页面声明跳转到学系现行官网。"
+      ],
+      "knownIssues": [
+        "学系正文以跳转后的官网读取为依据。"
+      ],
+      "discoveredLinks": [
+        "https://anth.cuhk.edu.hk/"
+      ],
+      "declaredTarget": "https://anth.cuhk.edu.hk/"
+    },
+    {
+      "id": "cuhk-arts-ant-current-20261203",
+      "url": "https://anth.cuhk.edu.hk/",
+      "originalUrl": "https://www.arts.cuhk.edu.hk/~ant/en/",
+      "retrievedUrl": "https://anth.cuhk.edu.hk/",
+      "title": "港中文人类学系官网",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "d0b1f314c54696b9ae4bc96df68edf3042eff6cc3e61125e9a7e2390e1a906d1",
+      "scope": "对应学系官网的单页正文及其提供的链接。",
+      "claims": [
+        "文学院旧入口指向人类学系现行官网，已核读新官网和研究学位页。"
+      ],
+      "knownIssues": [
+        "完整师资、指导资格、入学轮次及当期余位需要查阅相应页面。"
+      ],
+      "discoveredLinks": [
+        "https://anth.cuhk.edu.hk/teaching-staff/",
+        "https://anth.cuhk.edu.hk/study/mphil-in-anthropology/",
+        "https://anth.cuhk.edu.hk/study/phd-in-anthropology/"
+      ],
+      "requestedUrl": "https://anth.cuhk.edu.hk/"
+    },
+    {
+      "id": "cuhk-arts-ant-mphil-20261203",
+      "url": "https://anth.cuhk.edu.hk/study/mphil-in-anthropology/overview/",
+      "originalUrl": "https://anth.cuhk.edu.hk/study/mphil-in-anthropology/",
+      "retrievedUrl": "https://anth.cuhk.edu.hk/study/mphil-in-anthropology/overview/",
+      "title": "港中文人类学系 · 人类学 MPhil",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "de5a420449f3988b751a98f9e749b5de4586ac0837f350826b31cb1c5c96b86b",
+      "scope": "对应学系官网的单页正文及其提供的链接。",
+      "claims": [
+        "项目首页进入 MPhil 概览。"
+      ],
+      "knownIssues": [
+        "完整师资、指导资格、入学轮次及当期余位需要查阅相应页面。"
+      ],
+      "discoveredLinks": []
+    },
+    {
+      "id": "cuhk-arts-ant-phd-20261203",
+      "url": "https://anth.cuhk.edu.hk/study/phd-in-anthropology/overview/",
+      "originalUrl": "https://anth.cuhk.edu.hk/study/phd-in-anthropology/",
+      "retrievedUrl": "https://anth.cuhk.edu.hk/study/phd-in-anthropology/overview/",
+      "title": "港中文人类学系 · 人类学 PhD",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "4f1c0a22159cff8e72aabe9a1433ef98ed97f9efc2130a61f603a22053c2a9f4",
+      "scope": "对应学系官网的单页正文及其提供的链接。",
+      "claims": [
+        "项目首页进入 PhD 概览。"
+      ],
+      "knownIssues": [
+        "完整师资、指导资格、入学轮次及当期余位需要查阅相应页面。"
+      ],
+      "discoveredLinks": []
+    },
+    {
+      "id": "cuhk-arts-fine-arts-original-20261203",
+      "url": "https://www.arts.cuhk.edu.hk/~fadept/",
+      "originalUrl": "https://www.arts.cuhk.edu.hk/~fadept/",
+      "retrievedUrl": "https://www.arts.cuhk.edu.hk/~fadept/",
+      "title": "港中文艺术系官网",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "cb589d48ee2e36077ea90ed79faba516b5136ce886f4468be13398421f42777f",
+      "scope": "对应学系官网的单页正文及其提供的链接。",
+      "claims": [
+        "艺术系官网已读，提供教师名录及研究学位入口。"
+      ],
+      "knownIssues": [
+        "完整师资、指导资格、入学轮次及当期余位需要查阅相应页面。"
+      ],
+      "discoveredLinks": [
+        "https://www.arts.cuhk.edu.hk/~fadept/people/academic-staff/",
+        "https://www.arts.cuhk.edu.hk/~fadept/programmes/m-phil-ph-d/"
+      ]
+    },
+    {
+      "id": "cuhk-arts-fine-arts-pg-20261203",
+      "url": "https://www.arts.cuhk.edu.hk/~fadept/programmes/m-phil-ph-d/",
+      "originalUrl": "https://www.arts.cuhk.edu.hk/~fadept/programmes/m-phil-ph-d/",
+      "retrievedUrl": "https://www.arts.cuhk.edu.hk/~fadept/programmes/m-phil-ph-d/",
+      "title": "港中文艺术系 · 中国艺术 MPhil 与 PhD",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "856b0a72be77cde61060e9ca61e6590a06dbc93c380cb662a462fea95a590e79",
+      "scope": "对应学系官网的单页正文及其提供的链接。",
+      "claims": [
+        "项目页列中国艺术 MPhil、PhD 的课程和入学说明。"
+      ],
+      "knownIssues": [
+        "完整师资、指导资格、入学轮次及当期余位需要查阅相应页面。"
+      ],
+      "discoveredLinks": []
+    },
+    {
+      "id": "cuhk-arts-music-navigation-20261203",
+      "url": "https://www.arts.cuhk.edu.hk/~music/",
+      "originalUrl": "https://www.arts.cuhk.edu.hk/~music/",
+      "retrievedUrl": "https://www.arts.cuhk.edu.hk/~music/",
+      "checkedAt": "2026-12-03",
+      "title": "港中文文学院原入口跳转页",
+      "evidenceLevel": "official_navigation_stub_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b683c9567c2d4a2ebcd3eb28764a2c71c3a3721cf5dd5dbfa3b53ec7cf33aabf",
+      "scope": "旧官网的 HTML 跳转指令。",
+      "claims": [
+        "旧入口的页面声明跳转到学系现行官网。"
+      ],
+      "knownIssues": [
+        "学系正文以跳转后的官网读取为依据。"
+      ],
+      "discoveredLinks": [
+        "https://mus.cuhk.edu.hk/"
+      ],
+      "declaredTarget": "https://mus.cuhk.edu.hk/"
+    },
+    {
+      "id": "cuhk-arts-music-current-20261203",
+      "url": "https://mus.cuhk.edu.hk/",
+      "originalUrl": "https://www.arts.cuhk.edu.hk/~music/",
+      "retrievedUrl": "https://mus.cuhk.edu.hk/",
+      "title": "港中文音乐系官网",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "877cfe9de5521150a14dfdb0cc454ad032a8b8b92b12a3325fac36c741750796",
+      "scope": "对应学系官网的单页正文及其提供的链接。",
+      "claims": [
+        "文学院旧入口指向音乐系现行官网，已核读新官网和研究学位页。"
+      ],
+      "knownIssues": [
+        "完整师资、指导资格、入学轮次及当期余位需要查阅相应页面。"
+      ],
+      "discoveredLinks": [
+        "https://mus.cuhk.edu.hk/people/faculty-directory/",
+        "https://mus.cuhk.edu.hk/study/research-postgraduate-programmes/overview/"
+      ],
+      "requestedUrl": "https://mus.cuhk.edu.hk/"
+    },
+    {
+      "id": "cuhk-arts-music-pg-20261203",
+      "url": "https://mus.cuhk.edu.hk/study/research-postgraduate-programmes/overview/",
+      "originalUrl": "https://mus.cuhk.edu.hk/study/research-postgraduate-programmes/overview/",
+      "retrievedUrl": "https://mus.cuhk.edu.hk/study/research-postgraduate-programmes/overview/",
+      "title": "港中文音乐系 · 音乐研究生课程概览",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "50ffe321a9466bd4d2975fa0b99f1d598f4d3c3e9edb45ceb78024df2cabae67",
+      "scope": "对应学系官网的单页正文及其提供的链接。",
+      "claims": [
+        "页面分别介绍音乐 MPhil／PhD 和作曲 MMus／DMus。"
+      ],
+      "knownIssues": [
+        "完整师资、指导资格、入学轮次及当期余位需要查阅相应页面。"
+      ],
+      "discoveredLinks": []
     }
   ],
   "funding": [
@@ -396861,6 +397064,143 @@
           "readNote": "学系博士介绍列项目培训与研究范围。"
         }
       ]
+    },
+    {
+      "url": "https://www.arts.cuhk.edu.hk/~ant/en/",
+      "retrievedUrl": "https://anth.cuhk.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "d0b1f314c54696b9ae4bc96df68edf3042eff6cc3e61125e9a7e2390e1a906d1",
+      "sourceIds": [
+        "cuhk-arts-ant-current-20261203"
+      ],
+      "summary": "文学院旧入口指向人类学系现行官网，已核读新官网和研究学位页。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "教师名录",
+          "url": "https://anth.cuhk.edu.hk/teaching-staff/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "人类学 MPhil",
+          "url": "https://anth.cuhk.edu.hk/study/mphil-in-anthropology/",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "cuhk-arts-ant-mphil-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "项目首页进入 MPhil 概览。"
+        },
+        {
+          "label": "人类学 PhD",
+          "url": "https://anth.cuhk.edu.hk/study/phd-in-anthropology/",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "cuhk-arts-ant-phd-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "项目首页进入 PhD 概览。"
+        }
+      ],
+      "unitNavigationChain": [
+        {
+          "sourceId": "cuhk-arts-ant-navigation-20261203",
+          "suppliedHref": "https://anth.cuhk.edu.hk/",
+          "declaredTarget": "https://anth.cuhk.edu.hk/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.arts.cuhk.edu.hk/~fadept/",
+      "retrievedUrl": "https://www.arts.cuhk.edu.hk/~fadept/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "cb589d48ee2e36077ea90ed79faba516b5136ce886f4468be13398421f42777f",
+      "sourceIds": [
+        "cuhk-arts-fine-arts-original-20261203"
+      ],
+      "summary": "艺术系官网已读，提供教师名录及研究学位入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "教师名录",
+          "url": "https://www.arts.cuhk.edu.hk/~fadept/people/academic-staff/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "中国艺术 MPhil 与 PhD",
+          "url": "https://www.arts.cuhk.edu.hk/~fadept/programmes/m-phil-ph-d/",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "cuhk-arts-fine-arts-pg-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "项目页列中国艺术 MPhil、PhD 的课程和入学说明。"
+        }
+      ]
+    },
+    {
+      "url": "https://www.arts.cuhk.edu.hk/~music/",
+      "retrievedUrl": "https://mus.cuhk.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "877cfe9de5521150a14dfdb0cc454ad032a8b8b92b12a3325fac36c741750796",
+      "sourceIds": [
+        "cuhk-arts-music-current-20261203"
+      ],
+      "summary": "文学院旧入口指向音乐系现行官网，已核读新官网和研究学位页。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "教师名录",
+          "url": "https://mus.cuhk.edu.hk/people/faculty-directory/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "音乐研究生课程概览",
+          "url": "https://mus.cuhk.edu.hk/study/research-postgraduate-programmes/overview/",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "cuhk-arts-music-pg-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "页面分别介绍音乐 MPhil／PhD 和作曲 MMus／DMus。"
+        }
+      ],
+      "unitNavigationChain": [
+        {
+          "sourceId": "cuhk-arts-music-navigation-20261203",
+          "suppliedHref": "https://mus.cuhk.edu.hk/",
+          "declaredTarget": "https://mus.cuhk.edu.hk/"
+        }
+      ]
     }
   ],
   "academicUnitNotes": [
@@ -397106,5 +397446,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:0fee64ddf15388a68f69e8ef79661482ab888f457d79e762d2fd80cdd1e710c6"
+  "snapshotId": "sha256:e8cee68dc3f754397c5144f2375a70545c3eae551523b677b086175fe9a31fa3"
 }
