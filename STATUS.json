@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a80",
-  "stage": "alpha80_polyu_best_cuhk_mae_faculty",
+  "version": "0.1.0a81",
+  "stage": "理工科导师名录补齐（港理工建筑学系 + 港大创新学院 + 港中大深圳数据科学学院）",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -9,15 +9,15 @@
     "universities": 7,
     "programme_or_route_cards": 192,
     "degree_routes": 326,
-    "faculty": 3262,
-    "official_sources": 5126,
+    "faculty": 3361,
+    "official_sources": 5249,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
-    "official_directory_entries": 177,
+    "official_directory_entries": 180,
     "teacher_linked_sources": 963,
-    "total_sources": 6065,
+    "total_sources": 6188,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,10 +502,11 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "港理工生物医学工程及运动科技学系（BEST，37人名录）与港中文机械与自动化工程学系（MAE，38人全量：24新增+14更新）官方个人页已逐页核读并入库，港理工工学院（5/5）与港中文工学院（6/6）全部学系实现 100% 导师覆盖。",
-    "无研究表述岗位在名录中保留未读，非常规教授岗位均通过 identityNote 标注原任职；不推断指导资格与当期名额。"
+    "港理工建筑学系（3/3）入库，实现港理工四大理工与建设学院 17/17 全覆盖",
+    "港大创新学院（14人名录：9新增+2跨院更新+3教学/研究支持未入库）核读入库",
+    "港中大（深圳）数据科学学院全分页 106 位教师（87新增+19跨院更新）逐页核读入库"
   ],
-  "catalogue_snapshot": "sha256:feb681ccff1e2d34baf50a015d45680a388fd68739147f196aa757c1d6ec2c59",
+  "catalogue_snapshot": "sha256:9eaea149e8f8f158861fd6fa25e9c57c44e5e1d7ba026b3020ef41861f617fb9",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,

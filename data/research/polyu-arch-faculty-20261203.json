@@ -1,0 +1,267 @@
+{
+  "collegeUnitId": "polyu-3",
+  "sources": [
+    {
+      "id": "polyu-arch-staff-dir-20261203",
+      "url": "https://www.polyu.edu.hk/arch/people/academic-staff/",
+      "originalUrl": "https://www.polyu.edu.hk/arch/people/academic-staff/",
+      "retrievedUrl": "https://www.polyu.edu.hk/arch/people/academic-staff/",
+      "title": "港理工建筑学系（Department of Architecture）· Academic Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a62595e0ae4a30a8f2013f98b1d3d213be5f13db2227437f0748059082ca3912",
+      "scope": "学系官网 Academic Staff 页面全部 3 位教职人员个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "官网 Academic Staff 页面共列 3 位教职人员，全部官方个人页原始 HTTP 正文已实读核验。"
+      ],
+      "knownIssues": [
+        "名录列名不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.polyu.edu.hk/arch/people/academic-staff/prof-ho-puay-peng/",
+        "https://www.polyu.edu.hk/arch/people/academic-staff/prof-tris-kee_yctriskee/",
+        "https://www.polyu.edu.hk/arch/people/academic-staff/prof-xie-yinrui/"
+      ]
+    },
+    {
+      "id": "polyu-arch-prof-ho-puay-peng-profile-20261203",
+      "url": "https://www.polyu.edu.hk/arch/people/academic-staff/prof-ho-puay-peng/",
+      "originalUrl": "https://www.polyu.edu.hk/arch/people/academic-staff/prof-ho-puay-peng/",
+      "retrievedUrl": "https://www.polyu.edu.hk/arch/people/academic-staff/prof-ho-puay-peng/",
+      "title": "港理工建筑学系 · HO Puay-peng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "71dd51fddcb4e2d705868f84bac44b190ed03dfed166530454a70c9344c52c6d",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Head and Chair Professor of Architectural Heritage Conservation；官网研究概述：Puay-peng Ho is currently Chair Professor of Architectural Heritage Conservation and Head of Department of Architecture at Hong Kong Polytechnic University. He also holds the UNESCO Chair on Architectural Heritage Conser"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-arch-prof-tris-kee-yctriskee-profile-20261203",
+      "url": "https://www.polyu.edu.hk/arch/people/academic-staff/prof-tris-kee_yctriskee/",
+      "originalUrl": "https://www.polyu.edu.hk/arch/people/academic-staff/prof-tris-kee_yctriskee/",
+      "retrievedUrl": "https://www.polyu.edu.hk/arch/people/academic-staff/prof-tris-kee_yctriskee/",
+      "title": "港理工建筑学系 · Tristance KEE Yee Chun 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5af6cebc04ac5f7fd23d45c8b84f6754c6368cb79c52383ce3bcac7f81edad47",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Associate Head (Teaching) and Associate Professor；官网研究概述：Ar. Professor Tris Kee is an Associate Professor in the Department of Architecture at the Hong Kong Polytechnic University. She obtained her PhD degree from the Department of Real Estate and Construction at the Universit"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-arch-prof-xie-yinrui-profile-20261203",
+      "url": "https://www.polyu.edu.hk/arch/people/academic-staff/prof-xie-yinrui/",
+      "originalUrl": "https://www.polyu.edu.hk/arch/people/academic-staff/prof-xie-yinrui/",
+      "retrievedUrl": "https://www.polyu.edu.hk/arch/people/academic-staff/prof-xie-yinrui/",
+      "title": "港理工建筑学系 · Yinrui XIE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a777c4ea076eb0c7b688856c98665d57726b7e7d8e71546cb288abb9fdcbda23",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Assistant Professor；官网研究概述：Yinrui Xie is an Assistant Professor in the Department of Architecture at The Hong Kong Polytechnic University. Before joining PolyU, he held academic positions in the United Kingdom and Australia. He holds a PhD from th"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "polyu-arch-academic-staff",
+      "universityId": "polyu",
+      "unit": "建筑学系（Department of Architecture）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/arch/people/academic-staff/",
+      "sourceIds": [
+        "polyu-arch-staff-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Academic Staff 页面全部 3 位教职人员已逐页实读入库。",
+      "profileLinksObserved": 3,
+      "census": {
+        "observedTotal": 3,
+        "profilesRead": 3,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "HO Puay-peng",
+            "directoryPosition": "Head and Chair Professor of Architectural Heritage Conservation",
+            "profileUrl": "https://www.polyu.edu.hk/arch/people/academic-staff/prof-ho-puay-peng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-arch-prof-ho-puay-peng-profile-20261203",
+            "facultyId": "polyu-arch-prof-ho-puay-peng"
+          },
+          {
+            "name": "Tristance KEE Yee Chun",
+            "directoryPosition": "Associate Head (Teaching) and Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/arch/people/academic-staff/prof-tris-kee_yctriskee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-arch-prof-tris-kee-yctriskee-profile-20261203",
+            "facultyId": "polyu-arch-prof-tris-kee-yctriskee"
+          },
+          {
+            "name": "Yinrui XIE",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/arch/people/academic-staff/prof-xie-yinrui/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-arch-prof-xie-yinrui-profile-20261203",
+            "facultyId": "polyu-arch-prof-xie-yinrui"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "建筑学系（Department of Architecture）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/arch/people/academic-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "polyu-arch-staff-dir-20261203"
+      ],
+      "scopeNote": "3 位教职人员全部逐页核读入库；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "polyu-arch-prof-ho-puay-peng",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "HO Puay-peng",
+      "department": "建筑学系（Department of Architecture）",
+      "directoryRole": "Head and Chair Professor of Architectural Heritage Conservation",
+      "profileUrl": "https://www.polyu.edu.hk/arch/people/academic-staff/prof-ho-puay-peng/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/arch/people/academic-staff/prof-ho-puay-peng/",
+      "summary": "官网研究概述：Puay-peng Ho is currently Chair Professor of Architectural Heritage Conservation and Head of Department of Architecture at Hong Kong Polytechnic University. He also holds the UNESCO Chair on Architectural Heritage Conservation and Managemen",
+      "researchKeywords": [
+        "Department of Architecture",
+        "College of Design and Engineering",
+        "National University of Singapore. Prior to joining NUS",
+        "Ho was Professor of Archi"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-arch-prof-ho-puay-peng-profile-20261203",
+        "polyu-arch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-arch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-arch-prof-ho-puay-peng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-arch-prof-ho-puay-peng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-arch-prof-tris-kee-yctriskee",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "Tristance KEE Yee Chun",
+      "department": "建筑学系（Department of Architecture）",
+      "directoryRole": "Associate Head (Teaching) and Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/arch/people/academic-staff/prof-tris-kee_yctriskee/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/arch/people/academic-staff/prof-tris-kee_yctriskee/",
+      "summary": "官网研究概述：Ar. Professor Tris Kee is an Associate Professor in the Department of Architecture at the Hong Kong Polytechnic University. She obtained her PhD degree from the Department of Real Estate and Construction at the University of Hong Kong and h",
+      "researchKeywords": [
+        "London",
+        "Vancou"
+      ],
+      "topics": [
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-arch-prof-tris-kee-yctriskee-profile-20261203",
+        "polyu-arch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-arch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-arch-prof-tris-kee-yctriskee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-arch-prof-tris-kee-yctriskee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-arch-prof-xie-yinrui",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "Yinrui XIE",
+      "department": "建筑学系（Department of Architecture）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/arch/people/academic-staff/prof-xie-yinrui/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/arch/people/academic-staff/prof-xie-yinrui/",
+      "summary": "官网研究概述：Yinrui Xie is an Assistant Professor in the Department of Architecture at The Hong Kong Polytechnic University. Before joining PolyU, he held academic positions in the United Kingdom and Australia. He holds a PhD from the University of Melb",
+      "researchKeywords": [
+        "the built e"
+      ],
+      "topics": [
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-arch-prof-xie-yinrui-profile-20261203",
+        "polyu-arch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-arch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-arch-prof-xie-yinrui-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-arch-prof-xie-yinrui-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": []
+}
