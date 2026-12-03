@@ -1,0 +1,2990 @@
+{
+  "collegeUnitId": "polyu-3",
+  "sources": [
+    {
+      "id": "polyu-lsgs-academic-staff-dir-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/",
+      "title": "港理工土地测量及地理资讯学系（LSGS）· Academic Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "daebe291360ddd640e938580007f66800995d4816fd34de8405c4bea1709f8de",
+      "scope": "学系官网 Academic Staff 页面共 42 位教职人员：39 位具明确研究概述的教授、研究助理教授及讲师已逐页核读并入库；其余 3 位个人页未载研究正文的人员在名录中保留未读状态。",
+      "claims": [
+        "官网 Academic Staff 页面共列 42 位教职人员；39 位官方个人页研究概述已实读入库，3 位个人页未载研究正文暂标未读。"
+      ],
+      "knownIssues": [
+        "名录列名、研究助理教授及讲师身份均不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-wu-chen/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-john-wenzhong-shi/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-qihao-weng/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-jianli-chen/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/sr-prof-charles-man-sing-wong/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/ir-prof-wallace-wai-lok-lai/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-yang-xu/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-joseph-awange/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-diansheng-guo/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-george-zhizhao-liu/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xintao-liu/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-robert-tenzer/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-shuo-wang/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaolin-zhu/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-jingcai-guo/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiao-li/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaolong-mi/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-guoqiang-shi/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-tiangang-yin/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-tony-chengxiang-zhuge/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-mengyu-ding/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-ran-duan/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-ali-ismaeel/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-sergey-krasilnikov/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-coco-yin-tung-kwok/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-pir-mohammad/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-majid-nazeer/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yufeng-nie/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-dongju-peng/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xuanyu-qu/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-farhan-saleem/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yangjie-sun/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xing-wang/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-songbo-wu/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yan-xu/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yang-yang/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xinyu-yu/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yue-yu/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/sr-dr-lawrence-lau/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaoli-ding/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-bo-wu/",
+        "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-sissi-si-chen/"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-wu-chen-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-wu-chen/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-wu-chen/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-wu-chen/",
+      "title": "港理工土地测量及地理资讯学系 · CHEN, Wu (陳武) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d19304ce4b34eb15a3b4b8cc1d1193dbd884ac2d55b7b6b736ff7e565da30a3a",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Head (LSGS) & Chair Professor of Satellite Navigation；研究全球导航卫星系统（GNSS）交通应用、动态GPS、软件接收机、车辆与个人导航系统及无线传感器网络。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-john-wenzhong-shi-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-john-wenzhong-shi/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-john-wenzhong-shi/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-john-wenzhong-shi/",
+      "title": "港理工土地测量及地理资讯学系 · SHI, John Wenzhong (史文中) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0f211cd0a579102514b39c4ae93d6cf2644e0c1fadb4a3243f58fbee56aa4d7f",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Chair Professor of Geographical Information Science and Remote Sensing；研究地理信息科学（GISci）、遥感与城市信息学，聚焦空间大数据分析与质量控制、目标提取与变化检测。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-qihao-weng-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-qihao-weng/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-qihao-weng/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-qihao-weng/",
+      "title": "港理工土地测量及地理资讯学系 · WENG, Qihao (翁齊浩) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "328f020eb3d3efec61a87580bc812a64fd2abb7f90276086298832ceb721b258",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Chair Professor of Geomatics and Artificial Intelligence & Global STEM Scholar；研究测绘与人工智能、城市与环境变化遥感观测及对地观测影像科学。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-jianli-chen-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-jianli-chen/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-jianli-chen/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-jianli-chen/",
+      "title": "港理工土地测量及地理资讯学系 · CHEN, Jianli (陳劍利) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3db8a754ef026a5c0ccdbb80aab43dcf5ed6e2a93d8261b5db0a3a68847b6602",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Chair Professor of Space Geodesy and Earth Sciences；研究空间大地测量学与地球科学应用、GRACE卫星重力测量、卫星测高与全球气候变化地球物理解译。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-charles-man-sing-wong-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/sr-prof-charles-man-sing-wong/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/sr-prof-charles-man-sing-wong/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/sr-prof-charles-man-sing-wong/",
+      "title": "港理工土地测量及地理资讯学系 · WONG, Charles Man Sing (黃文聲) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b844c1dccd321d783704dd48ff223c6d1ee71a9f70375a3bbe4bba571c7ae8af",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Associate Dean (CE) & Professor；研究遥感在城市热岛效应、植被生态、气溶胶反演与水质监测中的应用，以及智慧城市GIS树木管理。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-wallace-wai-lok-lai-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/ir-prof-wallace-wai-lok-lai/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/ir-prof-wallace-wai-lok-lai/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/ir-prof-wallace-wai-lok-lai/",
+      "title": "港理工土地测量及地理资讯学系 · LAI, Wallace Wai Lok (賴緯樂) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a5370e054244b782a66ffa21c35f559709429e51d36f511e23248e9cde9ccfa0",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Associate Head (Teaching) & Professor；研究工程结构与地下空间无损检测（NDE）、近地表地球物理成像技术及先进信号处理。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-yang-xu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-yang-xu/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-yang-xu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-yang-xu/",
+      "title": "港理工土地测量及地理资讯学系 · XU, Yang (徐陽) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b1862a02fdb792a21667b187443f17a3e254255a900b1c20757d0d63e99fa303",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Associate Head (Partnership) & Associate Professor；研究地理信息科学、城市信息学、人类移动性与交通大数据空间分析。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-joseph-awange-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-joseph-awange/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-joseph-awange/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-joseph-awange/",
+      "title": "港理工土地测量及地理资讯学系 · AWANGE, Joseph 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "29e7a8e399f3b267792945b386a8d35b62e011034443c6c5af120692a6c8b702",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Professor；研究环境地理信息学、大地测量与地球观测在环境监测中的应用。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-diansheng-guo-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-diansheng-guo/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-diansheng-guo/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-diansheng-guo/",
+      "title": "港理工土地测量及地理资讯学系 · GUO, Diansheng (郭殿升) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "22985c6821048acca586fe2b3b08d785a44e5d6eebe3aaa74661871c6de4f56e",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Professor；研究空间数据科学、地理人工智能（GeoAI）、大数据分析与城市信息学。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-george-zhizhao-liu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-george-zhizhao-liu/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-george-zhizhao-liu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-george-zhizhao-liu/",
+      "title": "港理工土地测量及地理资讯学系 · LIU, George Zhizhao (劉志趙) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "af58b5f9dd388ba7fbbc19bbcc0dadaa55e9e77cbdccc528e5a42dc9f4f0a9a9",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Professor；研究测绘工程、GNSS气象学、人工智能与数值天气预报结合的极端降雨预测及卫星导航。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-xintao-liu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xintao-liu/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xintao-liu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xintao-liu/",
+      "title": "港理工土地测量及地理资讯学系 · LIU, Xintao (劉信陶) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8fd200fd805db553c9e508d4ce736d2a13f891a86b7a55be31b451bb061b1a76",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Associate Professor；研究地理信息科学、复杂网络、交通地理学、城市计算与智慧城市空间算法。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-robert-tenzer-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-robert-tenzer/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-robert-tenzer/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-robert-tenzer/",
+      "title": "港理工土地测量及地理资讯学系 · TENZER, Robert 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6a5a6933edb5622fa1a7d704412e8eeb25c2142e18e6f0958f909096fecfc521",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Associate Professor；研究物理大地测量学、卫星大地测量、地球物理、地球动力学、重力测量与气候变化。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-shuo-wang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-shuo-wang/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-shuo-wang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-shuo-wang/",
+      "title": "港理工土地测量及地理资讯学系 · WANG, Shuo (王碩) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f3595d407075ee5f20813d929e551f4f70437a7ccb6364bcf45321f48c5b21cc",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Associate Professor；研究气候变化及其影响、气候信息学、气候适应与气候韧性评估。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-xiaolin-zhu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaolin-zhu/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaolin-zhu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaolin-zhu/",
+      "title": "港理工土地测量及地理资讯学系 · ZHU, Xiaolin (朱孝林) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "979af277a9024fd86a225434b4906a67a86531dbd1c216585e32f337d150d537",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Associate Professor；研究遥感与地理空间分析，涵盖缺失数据重构、时空数据融合、地物分类、变化检测与地表参数反演。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-jingcai-guo-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-jingcai-guo/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-jingcai-guo/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-jingcai-guo/",
+      "title": "港理工土地测量及地理资讯学系 · GUO, Jingcai (郭徑材) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "21f7ffcb89b005c4135e96475aee72f7ab6004cd7f6f9e32511801c635f10356",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Assistant Professor (Joint Appointment with COMP and LSGS)；研究高效边缘原生人工智能、资源受限数据与算力下的机器学习建模及其在智慧城市与交通中的应用。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-xiao-li-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiao-li/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiao-li/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiao-li/",
+      "title": "港理工土地测量及地理资讯学系 · LI, Xiao (李肖) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8f681bbeb6ea45e97500a714bb6f412fd738b1742654997ee19a1793c0479234",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Assistant Professor；研究地理信息科学、空间数据科学与交通地理学交叉领域，涵盖道路安全、自动驾驶交通影响与日常出行公平。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-xiaolong-mi-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaolong-mi/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaolong-mi/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaolong-mi/",
+      "title": "港理工土地测量及地理资讯学系 · MI, Xiaolong (糜晓龍) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e07e1e4c52b57871f7b9a872493750becb9bdb7e26cf62457c184a14ea641d59",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Assistant Professor；研究智能计算大地测量与弹性定位导航授时（PNT）、高精度GNSS与低轨卫星定轨、深空自主定位及多传感器融合导航。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-guoqiang-shi-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-guoqiang-shi/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-guoqiang-shi/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-guoqiang-shi/",
+      "title": "港理工土地测量及地理资讯学系 · SHI, Guoqiang (史國強) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "787b8371e80401f635221644c900297b66333a2802180b266c32335aafa7cfb2",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Assistant Professor；研究合成孔径雷达干涉测量（InSAR）遥感、城市地质灾害监测建模（滑坡/填海/地下水）及基础设施健康诊断。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-tiangang-yin-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-tiangang-yin/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-tiangang-yin/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-tiangang-yin/",
+      "title": "港理工土地测量及地理资讯学系 · YIN, Tiangang (殷天罡) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ca87f7163d9f0afcdf53aaa682e2213af373a39b639af01e9966d75a7e17a670",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Assistant Professor；研究定量遥感与物理引导人工智能，包括三维辐射传输建模（DART）、激光雷达森林重建与城市植被监测。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-tony-chengxiang-zhuge-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-tony-chengxiang-zhuge/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-tony-chengxiang-zhuge/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-tony-chengxiang-zhuge/",
+      "title": "港理工土地测量及地理资讯学系 · ZHUGE, Tony Chengxiang (諸葛承祥) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "473a7072b59305f1a73805fa38a3b12d5669a681cdb7600fca548c7e31fa135e",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Assistant Professor；研究空间分析与建模、基于活动的出行需求建模、土地利用与交通互动、多智能体建模及复杂城市系统。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-mengyu-ding-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-mengyu-ding/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-mengyu-ding/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-mengyu-ding/",
+      "title": "港理工土地测量及地理资讯学系 · DING, Mengyu (丁夢羽) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6dd96e3e59cc119b8bb7201cc82af9c722e0a6221786fdcea3d3b7a965104a4e",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究GNSS信号质量监测、抗干扰与抗欺骗韧性、机会信号PNT、GNSS/INS组合导航与室内定位（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-ran-duan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-ran-duan/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-ran-duan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-ran-duan/",
+      "title": "港理工土地测量及地理资讯学系 · DUAN, Ran (段然) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4a29b360128c88b11aae085e4e17f4e10ad1baa4f2f57efe429b304949a2a78e",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究视觉同步定位与建图（Visual SLAM）、智能视觉与无人机感知（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-ali-ismaeel-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-ali-ismaeel/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-ali-ismaeel/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-ali-ismaeel/",
+      "title": "港理工土地测量及地理资讯学系 · ISMAEEL, Ali 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "27c9522c59a3ddf91592e4a68aa43a5c0a652cb7c3ea1c6af508637c5be657a7",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究遥感数据与过程模型融合，应用于水文、空气污染建模、农田生态系统与森林微气候制图（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-sergey-krasilnikov-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-sergey-krasilnikov/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-sergey-krasilnikov/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-sergey-krasilnikov/",
+      "title": "港理工土地测量及地理资讯学系 · KRASILNIKOV, Sergey 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "52ff25b2eda0e22fc32df7b733f731c1b963b632e02ae4ff72155d60f479f5c4",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究月球、火星及小天体行星遥感与比较行星地貌学，为深空探测任务提供科学支持（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-coco-yin-tung-kwok-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-coco-yin-tung-kwok/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-coco-yin-tung-kwok/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-coco-yin-tung-kwok/",
+      "title": "港理工土地测量及地理资讯学系 · KWOK, Coco Yin Tung (郭彥彤) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9b38dcd37a3ad64da26caf8ca76e28735c9fe2aabbab14f62a40f15d7de6cc15",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究遥感与地理空间分析、植被分析、太阳能潜力估算、水质反演与室内定位（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-pir-mohammad-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-pir-mohammad/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-pir-mohammad/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-pir-mohammad/",
+      "title": "港理工土地测量及地理资讯学系 · MOHAMMAD, Pir 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2f311846413d44206d2d8e526c18a74cb76add5ff8b8ce49a49daf6e81001895",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究热红外遥感与城市热岛效应监测评估（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-majid-nazeer-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-majid-nazeer/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-majid-nazeer/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-majid-nazeer/",
+      "title": "港理工土地测量及地理资讯学系 · NAZEER, Majid 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f86f046e1d26238e149d0ad04a300ef6e2f4e2542ca97574bb4af0ffa9b3e5c1",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究遥感、海岸带环境科学与地理空间分析交叉领域（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-yufeng-nie-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yufeng-nie/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yufeng-nie/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yufeng-nie/",
+      "title": "港理工土地测量及地理资讯学系 · NIE, Yufeng (聶宇鋒) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4fa0764164cfe11985b1f2a3882dd50f60aa5569c8253b0647309915c4a227f4",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究卫星重力数据处理、海平面变化监测与大地测量气候变化应用（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-dongju-peng-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-dongju-peng/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-dongju-peng/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-dongju-peng/",
+      "title": "港理工土地测量及地理资讯学系 · PENG, Dongju (彭冬菊) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a5fd202caef5f2562364137f6d964c63aafdccd3482c43a0d2de284cfd8acf29",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究区域海平面变化检测与归因、GNSS干涉反射测量（GNSS-IR）及东南亚沿海海平面上升影响（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-xuanyu-qu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xuanyu-qu/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xuanyu-qu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xuanyu-qu/",
+      "title": "港理工土地测量及地理资讯学系 · QU, Xuanyu (曲軒宇) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "37e59a6b7710c98310dcf46e312d6af0e443e87c02a97211697a4cdaba9463ca",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究GNSS与多传感器融合定位、形变与结构健康监测、地质灾害监测及人工智能大地测量（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-farhan-saleem-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-farhan-saleem/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-farhan-saleem/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-farhan-saleem/",
+      "title": "港理工土地测量及地理资讯学系 · SALEEM, Farhan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1623a06105da4bad7220aa8e3ad519a6120b0ab73df367d204765cf6c1b8af5b",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究极端气候与复合气候事件、气候风险评估及人工智能与地理空间分析应用（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-yangjie-sun-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yangjie-sun/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yangjie-sun/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yangjie-sun/",
+      "title": "港理工土地测量及地理资讯学系 · SUN, Yangjie (孫洋傑) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "aa7c0e48ca864b00ab36cf238f03464ba082dd0b4f68bb60b8d7babf543ccfc4",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究遥感图像分割、深度学习与三维场景重建（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-xing-wang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xing-wang/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xing-wang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xing-wang/",
+      "title": "港理工土地测量及地理资讯学系 · WANG, Xing (王興) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7ee60c2b67afbbd7aff66039585ecaa44a61bfff3e01df72f625aefdd55a542d",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究月球与行星地质学及光谱学，结合轨道遥感与嫦娥五号/六号月壤样品解析月球演化与撞击盆地过程（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-songbo-wu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-songbo-wu/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-songbo-wu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-songbo-wu/",
+      "title": "港理工土地测量及地理资讯学系 · WU, Songbo (吳松波) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cf48ca31ccbf4a133ec55907cab14de9e00bb4b72ae2fd25087a534f3f0d97c9",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究先进InSAR算法、城市地质灾害InSAR监测以及深度学习在SAR影像中的应用（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-yan-xu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yan-xu/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yan-xu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yan-xu/",
+      "title": "港理工土地测量及地理资讯学系 · XU, Yan (許嚴) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5f6cff882b445b5baef21346db123d7b1c740d247aaa393b6de21ac61e904cf2",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究行星磁层与空间行星科学（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-yang-yang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yang-yang/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yang-yang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yang-yang/",
+      "title": "港理工土地测量及地理资讯学系 · YANG, Yang (楊揚) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1e12f972010aad03185f27d0b9293eb00adad16b5e399da09461f9f8a944f050",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究GNSS反射遥感、GNSS无源雷达与合成孔径雷达、软件无线电接收机及多路径分析（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-xinyu-yu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xinyu-yu/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xinyu-yu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xinyu-yu/",
+      "title": "港理工土地测量及地理资讯学系 · YU, Xinyu (于昕玉) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b19d60bf767480cd85553b086f133821c94d3b78f73a78b0e714cf3adab1bb5f",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究遥感反演、气溶胶光学厚度与空气污染监测（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-yue-yu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yue-yu/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yue-yu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yue-yu/",
+      "title": "港理工土地测量及地理资讯学系 · YU, Yue (余跃) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "22ae18215d9a86d63065060bcc154accfcfaae3394e435e607f4250d7af4127a",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究城市信息学、室内外无缝定位导航、移动测绘与地理空间大数据分析（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-lsgs-lawrence-lau-profile-20261203",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/sr-dr-lawrence-lau/",
+      "originalUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/sr-dr-lawrence-lau/",
+      "retrievedUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/sr-dr-lawrence-lau/",
+      "title": "港理工土地测量及地理资讯学系 · LAU, Lawrence (劉奇源) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ff6f0aae582bf2aaae0b4439215174fec93fffa410ec2bceb3c3d8a62fda530a",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Biography / Research Interests。",
+      "claims": [
+        "Lecturer；研究卫星定位与导航、GNSS高精度定位、空间大地测量、室内与泛在定位、传感器集成及形变监测（讲师，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "polyu-lsgs-academic-staff",
+      "universityId": "polyu",
+      "unit": "土地测量及地理资讯学系（LSGS）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/",
+      "sourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Academic Staff 页面 42 位人员已完整登记：39 位具明确研究概述的教授、研究助理教授及讲师已逐页核读并入库，其余 3 位个人页未载研究正文的人员留待后续核查。",
+      "profileLinksObserved": 42,
+      "census": {
+        "observedTotal": 42,
+        "profilesRead": 39,
+        "profilesFailed": 3,
+        "pendingReasonCounts": {
+          "not_read": 3
+        },
+        "entries": [
+          {
+            "name": "CHEN, Wu (陳武)",
+            "directoryPosition": "Head (LSGS) & Chair Professor of Satellite Navigation",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-wu-chen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-wu-chen-profile-20261203",
+            "facultyId": "polyu-lsgs-wu-chen"
+          },
+          {
+            "name": "SHI, John Wenzhong (史文中)",
+            "directoryPosition": "Chair Professor of Geographical Information Science and Remote Sensing",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-john-wenzhong-shi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-john-wenzhong-shi-profile-20261203",
+            "facultyId": "polyu-lsgs-john-wenzhong-shi"
+          },
+          {
+            "name": "WENG, Qihao (翁齊浩)",
+            "directoryPosition": "Chair Professor of Geomatics and Artificial Intelligence & Global STEM Scholar",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-qihao-weng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-qihao-weng-profile-20261203",
+            "facultyId": "polyu-lsgs-qihao-weng"
+          },
+          {
+            "name": "CHEN, Jianli (陳劍利)",
+            "directoryPosition": "Chair Professor of Space Geodesy and Earth Sciences",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-jianli-chen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-jianli-chen-profile-20261203",
+            "facultyId": "polyu-lsgs-jianli-chen"
+          },
+          {
+            "name": "WONG, Charles Man Sing (黃文聲)",
+            "directoryPosition": "Associate Dean (CE) & Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/sr-prof-charles-man-sing-wong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-charles-man-sing-wong-profile-20261203",
+            "facultyId": "polyu-lsgs-charles-man-sing-wong"
+          },
+          {
+            "name": "LAI, Wallace Wai Lok (賴緯樂)",
+            "directoryPosition": "Associate Head (Teaching) & Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/ir-prof-wallace-wai-lok-lai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-wallace-wai-lok-lai-profile-20261203",
+            "facultyId": "polyu-lsgs-wallace-wai-lok-lai"
+          },
+          {
+            "name": "XU, Yang (徐陽)",
+            "directoryPosition": "Associate Head (Partnership) & Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-yang-xu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-yang-xu-profile-20261203",
+            "facultyId": "polyu-lsgs-yang-xu"
+          },
+          {
+            "name": "AWANGE, Joseph",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-joseph-awange/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-joseph-awange-profile-20261203",
+            "facultyId": "polyu-lsgs-joseph-awange"
+          },
+          {
+            "name": "GUO, Diansheng (郭殿升)",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-diansheng-guo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-diansheng-guo-profile-20261203",
+            "facultyId": "polyu-lsgs-diansheng-guo"
+          },
+          {
+            "name": "LIU, George Zhizhao (劉志趙)",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-george-zhizhao-liu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-george-zhizhao-liu-profile-20261203",
+            "facultyId": "polyu-lsgs-george-zhizhao-liu"
+          },
+          {
+            "name": "LIU, Xintao (劉信陶)",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xintao-liu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-xintao-liu-profile-20261203",
+            "facultyId": "polyu-lsgs-xintao-liu"
+          },
+          {
+            "name": "TENZER, Robert",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-robert-tenzer/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-robert-tenzer-profile-20261203",
+            "facultyId": "polyu-lsgs-robert-tenzer"
+          },
+          {
+            "name": "WANG, Shuo (王碩)",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-shuo-wang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-shuo-wang-profile-20261203",
+            "facultyId": "polyu-lsgs-shuo-wang"
+          },
+          {
+            "name": "ZHU, Xiaolin (朱孝林)",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaolin-zhu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-xiaolin-zhu-profile-20261203",
+            "facultyId": "polyu-lsgs-xiaolin-zhu"
+          },
+          {
+            "name": "GUO, Jingcai (郭徑材)",
+            "directoryPosition": "Assistant Professor (Joint Appointment with COMP and LSGS)",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-jingcai-guo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-jingcai-guo-profile-20261203",
+            "facultyId": "polyu-lsgs-jingcai-guo"
+          },
+          {
+            "name": "LI, Xiao (李肖)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiao-li/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-xiao-li-profile-20261203",
+            "facultyId": "polyu-lsgs-xiao-li"
+          },
+          {
+            "name": "MI, Xiaolong (糜晓龍)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaolong-mi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-xiaolong-mi-profile-20261203",
+            "facultyId": "polyu-lsgs-xiaolong-mi"
+          },
+          {
+            "name": "SHI, Guoqiang (史國強)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-guoqiang-shi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-guoqiang-shi-profile-20261203",
+            "facultyId": "polyu-lsgs-guoqiang-shi"
+          },
+          {
+            "name": "YIN, Tiangang (殷天罡)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-tiangang-yin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-tiangang-yin-profile-20261203",
+            "facultyId": "polyu-lsgs-tiangang-yin"
+          },
+          {
+            "name": "ZHUGE, Tony Chengxiang (諸葛承祥)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-tony-chengxiang-zhuge/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-tony-chengxiang-zhuge-profile-20261203",
+            "facultyId": "polyu-lsgs-tony-chengxiang-zhuge"
+          },
+          {
+            "name": "DING, Mengyu (丁夢羽)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-mengyu-ding/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-mengyu-ding-profile-20261203",
+            "facultyId": "polyu-lsgs-mengyu-ding"
+          },
+          {
+            "name": "DUAN, Ran (段然)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-ran-duan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-ran-duan-profile-20261203",
+            "facultyId": "polyu-lsgs-ran-duan"
+          },
+          {
+            "name": "ISMAEEL, Ali",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-ali-ismaeel/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-ali-ismaeel-profile-20261203",
+            "facultyId": "polyu-lsgs-ali-ismaeel"
+          },
+          {
+            "name": "KRASILNIKOV, Sergey",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-sergey-krasilnikov/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-sergey-krasilnikov-profile-20261203",
+            "facultyId": "polyu-lsgs-sergey-krasilnikov"
+          },
+          {
+            "name": "KWOK, Coco Yin Tung (郭彥彤)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-coco-yin-tung-kwok/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-coco-yin-tung-kwok-profile-20261203",
+            "facultyId": "polyu-lsgs-coco-yin-tung-kwok"
+          },
+          {
+            "name": "MOHAMMAD, Pir",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-pir-mohammad/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-pir-mohammad-profile-20261203",
+            "facultyId": "polyu-lsgs-pir-mohammad"
+          },
+          {
+            "name": "NAZEER, Majid",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-majid-nazeer/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-majid-nazeer-profile-20261203",
+            "facultyId": "polyu-lsgs-majid-nazeer"
+          },
+          {
+            "name": "NIE, Yufeng (聶宇鋒)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yufeng-nie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-yufeng-nie-profile-20261203",
+            "facultyId": "polyu-lsgs-yufeng-nie"
+          },
+          {
+            "name": "PENG, Dongju (彭冬菊)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-dongju-peng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-dongju-peng-profile-20261203",
+            "facultyId": "polyu-lsgs-dongju-peng"
+          },
+          {
+            "name": "QU, Xuanyu (曲軒宇)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xuanyu-qu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-xuanyu-qu-profile-20261203",
+            "facultyId": "polyu-lsgs-xuanyu-qu"
+          },
+          {
+            "name": "SALEEM, Farhan",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-farhan-saleem/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-farhan-saleem-profile-20261203",
+            "facultyId": "polyu-lsgs-farhan-saleem"
+          },
+          {
+            "name": "SUN, Yangjie (孫洋傑)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yangjie-sun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-yangjie-sun-profile-20261203",
+            "facultyId": "polyu-lsgs-yangjie-sun"
+          },
+          {
+            "name": "WANG, Xing (王興)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xing-wang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-xing-wang-profile-20261203",
+            "facultyId": "polyu-lsgs-xing-wang"
+          },
+          {
+            "name": "WU, Songbo (吳松波)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-songbo-wu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-songbo-wu-profile-20261203",
+            "facultyId": "polyu-lsgs-songbo-wu"
+          },
+          {
+            "name": "XU, Yan (許嚴)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yan-xu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-yan-xu-profile-20261203",
+            "facultyId": "polyu-lsgs-yan-xu"
+          },
+          {
+            "name": "YANG, Yang (楊揚)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yang-yang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-yang-yang-profile-20261203",
+            "facultyId": "polyu-lsgs-yang-yang"
+          },
+          {
+            "name": "YU, Xinyu (于昕玉)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xinyu-yu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-xinyu-yu-profile-20261203",
+            "facultyId": "polyu-lsgs-xinyu-yu"
+          },
+          {
+            "name": "YU, Yue (余跃)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yue-yu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-yue-yu-profile-20261203",
+            "facultyId": "polyu-lsgs-yue-yu"
+          },
+          {
+            "name": "LAU, Lawrence (劉奇源)",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/sr-dr-lawrence-lau/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-lsgs-lawrence-lau-profile-20261203",
+            "facultyId": "polyu-lsgs-lawrence-lau"
+          },
+          {
+            "name": "DING, Xiaoli (丁曉利)",
+            "directoryPosition": "Interim Dean of Faculty of Construction and Environment & Chair Professor of Geomatics",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaoli-ding/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "WU, Bo (吳波)",
+            "directoryPosition": "Associate Head (Research) & Professor",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-bo-wu/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "CHEN, Sissi Si (陳斯)",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-sissi-si-chen/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "土地测量及地理资讯学系（LSGS）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "scopeNote": "42 位教职中 39 位具研究正文人员已逐页核读入库（研究助理教授与讲师已标注原岗位），3 位未载研究正文暂标未读；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "polyu-lsgs-wu-chen",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "CHEN, Wu (陳武)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Head (LSGS) & Chair Professor of Satellite Navigation",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-wu-chen/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-wu-chen/",
+      "summary": "研究全球导航卫星系统（GNSS）交通应用、动态GPS、软件接收机、车辆与个人导航系统及无线传感器网络。",
+      "researchKeywords": [
+        "GNSS",
+        "Satellite navigation",
+        "GPS software receiver",
+        "Vehicle navigation",
+        "Wireless sensor networks",
+        "卫星导航",
+        "GNSS定位"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-wu-chen-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-wu-chen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-wu-chen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-john-wenzhong-shi",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "SHI, John Wenzhong (史文中)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Chair Professor of Geographical Information Science and Remote Sensing",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-john-wenzhong-shi/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-john-wenzhong-shi/",
+      "summary": "研究地理信息科学（GISci）、遥感与城市信息学，聚焦空间大数据分析与质量控制、目标提取与变化检测。",
+      "researchKeywords": [
+        "GIScience",
+        "Remote sensing",
+        "Urban informatics",
+        "Spatial big data",
+        "Change detection",
+        "地理信息科学",
+        "遥感",
+        "城市信息学"
+      ],
+      "topics": [
+        "数据挖掘",
+        "计算机视觉",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-john-wenzhong-shi-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-john-wenzhong-shi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-john-wenzhong-shi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-qihao-weng",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "WENG, Qihao (翁齊浩)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Chair Professor of Geomatics and Artificial Intelligence & Global STEM Scholar",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-qihao-weng/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-qihao-weng/",
+      "summary": "研究测绘与人工智能、城市与环境变化遥感观测及对地观测影像科学。",
+      "researchKeywords": [
+        "Geomatics and AI",
+        "Remote sensing",
+        "Urban and environmental change",
+        "Earth observation",
+        "遥感",
+        "测绘人工智能",
+        "对地观测"
+      ],
+      "topics": [
+        "人工智能",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-qihao-weng-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-qihao-weng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-qihao-weng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-jianli-chen",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "CHEN, Jianli (陳劍利)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Chair Professor of Space Geodesy and Earth Sciences",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-jianli-chen/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-jianli-chen/",
+      "summary": "研究空间大地测量学与地球科学应用、GRACE卫星重力测量、卫星测高与全球气候变化地球物理解译。",
+      "researchKeywords": [
+        "Space geodesy",
+        "Satellite gravimetry",
+        "GRACE mission",
+        "Satellite altimetry",
+        "Global climate change",
+        "空间大地测量",
+        "卫星重力",
+        "气候变化"
+      ],
+      "topics": [
+        "环境与可持续发展",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-jianli-chen-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-jianli-chen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-jianli-chen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-charles-man-sing-wong",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "WONG, Charles Man Sing (黃文聲)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Associate Dean (CE) & Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/sr-prof-charles-man-sing-wong/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/sr-prof-charles-man-sing-wong/",
+      "summary": "研究遥感在城市热岛效应、植被生态、气溶胶反演与水质监测中的应用，以及智慧城市GIS树木管理。",
+      "researchKeywords": [
+        "Remote sensing",
+        "Urban heat island",
+        "Aerosol retrieval",
+        "Water quality monitoring",
+        "Smart city GIS",
+        "城市热岛",
+        "环境遥感",
+        "智慧城市GIS"
+      ],
+      "topics": [
+        "环境与可持续发展",
+        "数据挖掘"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-charles-man-sing-wong-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-charles-man-sing-wong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-charles-man-sing-wong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-wallace-wai-lok-lai",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "LAI, Wallace Wai Lok (賴緯樂)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Associate Head (Teaching) & Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/ir-prof-wallace-wai-lok-lai/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/ir-prof-wallace-wai-lok-lai/",
+      "summary": "研究工程结构与地下空间无损检测（NDE）、近地表地球物理成像技术及先进信号处理。",
+      "researchKeywords": [
+        "Nondestructive evaluation",
+        "Near-surface geophysics",
+        "Underground imaging",
+        "Signal processing",
+        "无损检测",
+        "地下空间成像",
+        "近地表地球物理"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-wallace-wai-lok-lai-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-wallace-wai-lok-lai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-wallace-wai-lok-lai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-yang-xu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "XU, Yang (徐陽)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Associate Head (Partnership) & Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-yang-xu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-yang-xu/",
+      "summary": "研究地理信息科学、城市信息学、人类移动性与交通大数据空间分析。",
+      "researchKeywords": [
+        "GIScience",
+        "Urban informatics",
+        "Human mobility",
+        "Transportation analytics",
+        "Urban big data",
+        "城市信息学",
+        "人类移动性",
+        "交通大数据"
+      ],
+      "topics": [
+        "数据挖掘",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-yang-xu-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-yang-xu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-yang-xu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-joseph-awange",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "AWANGE, Joseph",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-joseph-awange/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-joseph-awange/",
+      "summary": "研究环境地理信息学、大地测量与地球观测在环境监测中的应用。",
+      "researchKeywords": [
+        "Environmental geoinformatics",
+        "Geodesy",
+        "Earth observation",
+        "环境地理信息学",
+        "大地测量"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-joseph-awange-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-joseph-awange-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-joseph-awange-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-diansheng-guo",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "GUO, Diansheng (郭殿升)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-diansheng-guo/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-diansheng-guo/",
+      "summary": "研究空间数据科学、地理人工智能（GeoAI）、大数据分析与城市信息学。",
+      "researchKeywords": [
+        "Spatial data science",
+        "GeoAI",
+        "Big data analytics",
+        "Urban informatics",
+        "空间数据科学",
+        "地理人工智能",
+        "大数据分析"
+      ],
+      "topics": [
+        "人工智能",
+        "数据挖掘"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-diansheng-guo-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-diansheng-guo-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-diansheng-guo-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-george-zhizhao-liu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "LIU, George Zhizhao (劉志趙)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-george-zhizhao-liu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-george-zhizhao-liu/",
+      "summary": "研究测绘工程、GNSS气象学、人工智能与数值天气预报结合的极端降雨预测及卫星导航。",
+      "researchKeywords": [
+        "Geomatics",
+        "GNSS meteorology",
+        "Extreme rainfall forecasting",
+        "AI weather prediction",
+        "GNSS气象学",
+        "极端降雨预测",
+        "测绘工程"
+      ],
+      "topics": [
+        "环境与可持续发展",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-george-zhizhao-liu-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-george-zhizhao-liu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-george-zhizhao-liu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-xintao-liu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "LIU, Xintao (劉信陶)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xintao-liu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xintao-liu/",
+      "summary": "研究地理信息科学、复杂网络、交通地理学、城市计算与智慧城市空间算法。",
+      "researchKeywords": [
+        "GIScience",
+        "Complex networks",
+        "Transportation geography",
+        "Urban computing",
+        "Smart cities",
+        "城市计算",
+        "交通地理",
+        "复杂网络"
+      ],
+      "topics": [
+        "数据挖掘",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-xintao-liu-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-xintao-liu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-xintao-liu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-robert-tenzer",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "TENZER, Robert",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-robert-tenzer/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-robert-tenzer/",
+      "summary": "研究物理大地测量学、卫星大地测量、地球物理、地球动力学、重力测量与气候变化。",
+      "researchKeywords": [
+        "Physical geodesy",
+        "Satellite geodesy",
+        "Geophysics",
+        "Geodynamics",
+        "Gravimetry",
+        "物理大地测量",
+        "卫星大地测量",
+        "重力测量"
+      ],
+      "topics": [
+        "物理与化学",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-robert-tenzer-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-robert-tenzer-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-robert-tenzer-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-shuo-wang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "WANG, Shuo (王碩)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-shuo-wang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-shuo-wang/",
+      "summary": "研究气候变化及其影响、气候信息学、气候适应与气候韧性评估。",
+      "researchKeywords": [
+        "Climate change",
+        "Climate impacts",
+        "Climate informatics",
+        "Climate adaptation",
+        "Climate resilience",
+        "气候变化",
+        "气候信息学",
+        "气候韧性"
+      ],
+      "topics": [
+        "环境与可持续发展",
+        "数据挖掘"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-shuo-wang-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-shuo-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-shuo-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-xiaolin-zhu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "ZHU, Xiaolin (朱孝林)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaolin-zhu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaolin-zhu/",
+      "summary": "研究遥感与地理空间分析，涵盖缺失数据重构、时空数据融合、地物分类、变化检测与地表参数反演。",
+      "researchKeywords": [
+        "Remote sensing",
+        "Spatiotemporal data fusion",
+        "Change detection",
+        "Land surface retrieval",
+        "Urban and ecological remote sensing",
+        "时空数据融合",
+        "遥感反演",
+        "变化检测"
+      ],
+      "topics": [
+        "环境与可持续发展",
+        "数据挖掘"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-xiaolin-zhu-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-xiaolin-zhu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-xiaolin-zhu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-jingcai-guo",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "GUO, Jingcai (郭徑材)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Assistant Professor (Joint Appointment with COMP and LSGS)",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-jingcai-guo/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-jingcai-guo/",
+      "summary": "研究高效边缘原生人工智能、资源受限数据与算力下的机器学习建模及其在智慧城市与交通中的应用。",
+      "researchKeywords": [
+        "Edge-native AI",
+        "Resource-constrained machine learning",
+        "Smart cities",
+        "Mobility",
+        "边缘人工智能",
+        "高效机器学习",
+        "智慧城市"
+      ],
+      "topics": [
+        "人工智能",
+        "机器学习",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-jingcai-guo-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-jingcai-guo-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-jingcai-guo-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-xiao-li",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "LI, Xiao (李肖)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiao-li/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiao-li/",
+      "summary": "研究地理信息科学、空间数据科学与交通地理学交叉领域，涵盖道路安全、自动驾驶交通影响与日常出行公平。",
+      "researchKeywords": [
+        "Spatial data science in transport",
+        "GIS",
+        "Transport geography",
+        "Road safety",
+        "Autonomous vehicles",
+        "交通空间数据科学",
+        "道路安全",
+        "自动驾驶交通"
+      ],
+      "topics": [
+        "数据挖掘",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-xiao-li-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-xiao-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-xiao-li-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-xiaolong-mi",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "MI, Xiaolong (糜晓龍)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaolong-mi/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-xiaolong-mi/",
+      "summary": "研究智能计算大地测量与弹性定位导航授时（PNT）、高精度GNSS与低轨卫星定轨、深空自主定位及多传感器融合导航。",
+      "researchKeywords": [
+        "Computational geodesy",
+        "Resilient PNT",
+        "GNSS data processing",
+        "LEO satellite orbit determination",
+        "Multi-sensor fusion navigation",
+        "弹性定位导航",
+        "低轨卫星定轨",
+        "深空导航"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "机器人与控制",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-xiaolong-mi-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-xiaolong-mi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-xiaolong-mi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-guoqiang-shi",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "SHI, Guoqiang (史國強)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-guoqiang-shi/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-guoqiang-shi/",
+      "summary": "研究合成孔径雷达干涉测量（InSAR）遥感、城市地质灾害监测建模（滑坡/填海/地下水）及基础设施健康诊断。",
+      "researchKeywords": [
+        "InSAR remote sensing",
+        "Urban geo-hazards",
+        "Infrastructure monitoring",
+        "Urban geophysics",
+        "InSAR遥感",
+        "城市地质灾害",
+        "基础设施监测"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-guoqiang-shi-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-guoqiang-shi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-guoqiang-shi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-tiangang-yin",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "YIN, Tiangang (殷天罡)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-tiangang-yin/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-tiangang-yin/",
+      "summary": "研究定量遥感与物理引导人工智能，包括三维辐射传输建模（DART）、激光雷达森林重建与城市植被监测。",
+      "researchKeywords": [
+        "Quantitative remote sensing",
+        "Physics-guided AI",
+        "3D radiative transfer modeling",
+        "LiDAR forest reconstruction",
+        "定量遥感",
+        "三维辐射传输",
+        "激光雷达"
+      ],
+      "topics": [
+        "环境与可持续发展",
+        "人工智能",
+        "计算机视觉"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-tiangang-yin-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-tiangang-yin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-tiangang-yin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-tony-chengxiang-zhuge",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "ZHUGE, Tony Chengxiang (諸葛承祥)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-tony-chengxiang-zhuge/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-tony-chengxiang-zhuge/",
+      "summary": "研究空间分析与建模、基于活动的出行需求建模、土地利用与交通互动、多智能体建模及复杂城市系统。",
+      "researchKeywords": [
+        "Spatial analysis and modelling",
+        "Activity-based travel demand",
+        "Land use and transport interaction",
+        "Agent-based modelling",
+        "Smart cities",
+        "出行需求建模",
+        "多智能体建模",
+        "复杂城市系统"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "理论与优化",
+        "数据挖掘"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-tony-chengxiang-zhuge-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-tony-chengxiang-zhuge-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-tony-chengxiang-zhuge-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-lsgs-mengyu-ding",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "DING, Mengyu (丁夢羽)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-mengyu-ding/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-mengyu-ding/",
+      "summary": "研究GNSS信号质量监测、抗干扰与抗欺骗韧性、机会信号PNT、GNSS/INS组合导航与室内定位（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "GNSS signal quality monitoring",
+        "Jamming and spoofing resilience",
+        "Signals-of-opportunity PNT",
+        "GNSS/INS integration",
+        "Indoor positioning",
+        "GNSS抗干扰",
+        "组合导航",
+        "室内定位"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "网络安全"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-mengyu-ding-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-mengyu-ding-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-mengyu-ding-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-lsgs-ran-duan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "DUAN, Ran (段然)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-ran-duan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-ran-duan/",
+      "summary": "研究视觉同步定位与建图（Visual SLAM）、智能视觉与无人机感知（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Visual SLAM",
+        "Smart vision",
+        "UAVs",
+        "Computer vision",
+        "Robotics",
+        "视觉SLAM",
+        "无人机视觉"
+      ],
+      "topics": [
+        "计算机视觉",
+        "机器人与控制"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-ran-duan-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-ran-duan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-ran-duan-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-lsgs-ali-ismaeel",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "ISMAEEL, Ali",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-ali-ismaeel/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-ali-ismaeel/",
+      "summary": "研究遥感数据与过程模型融合，应用于水文、空气污染建模、农田生态系统与森林微气候制图（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Remote sensing",
+        "Air pollution modelling",
+        "Cropland ecosystem",
+        "Forest microclimate",
+        "Climate change impact",
+        "环境遥感",
+        "空气污染建模",
+        "森林微气候"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-ali-ismaeel-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-ali-ismaeel-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-ali-ismaeel-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-lsgs-sergey-krasilnikov",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "KRASILNIKOV, Sergey",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-sergey-krasilnikov/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-sergey-krasilnikov/",
+      "summary": "研究月球、火星及小天体行星遥感与比较行星地貌学，为深空探测任务提供科学支持（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Planetary remote sensing",
+        "Comparative planetology",
+        "Lunar and Mars geomorphology",
+        "Space exploration",
+        "行星遥感",
+        "月球与火星地貌"
+      ],
+      "topics": [
+        "物理与化学",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-sergey-krasilnikov-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-sergey-krasilnikov-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-sergey-krasilnikov-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-lsgs-coco-yin-tung-kwok",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "KWOK, Coco Yin Tung (郭彥彤)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-coco-yin-tung-kwok/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-coco-yin-tung-kwok/",
+      "summary": "研究遥感与地理空间分析、植被分析、太阳能潜力估算、水质反演与室内定位（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Remote sensing",
+        "Geospatial analysis",
+        "Vegetation analysis",
+        "Solar energy potential",
+        "Water quality retrieval",
+        "Indoor positioning",
+        "遥感分析",
+        "太阳能潜力",
+        "水质反演"
+      ],
+      "topics": [
+        "环境与可持续发展",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-coco-yin-tung-kwok-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-coco-yin-tung-kwok-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-coco-yin-tung-kwok-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-lsgs-pir-mohammad",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "MOHAMMAD, Pir",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-pir-mohammad/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-pir-mohammad/",
+      "summary": "研究热红外遥感与城市热岛效应监测评估（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Remote sensing",
+        "Urban heat island",
+        "Geoinformatics",
+        "城市热岛",
+        "遥感"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-pir-mohammad-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-pir-mohammad-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-pir-mohammad-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-lsgs-majid-nazeer",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "NAZEER, Majid",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-majid-nazeer/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-majid-nazeer/",
+      "summary": "研究遥感、海岸带环境科学与地理空间分析交叉领域（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Remote sensing",
+        "Coastal environmental science",
+        "Geospatial science",
+        "海岸带遥感",
+        "环境科学"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-majid-nazeer-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-majid-nazeer-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-majid-nazeer-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-lsgs-yufeng-nie",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "NIE, Yufeng (聶宇鋒)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yufeng-nie/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yufeng-nie/",
+      "summary": "研究卫星重力数据处理、海平面变化监测与大地测量气候变化应用（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Satellite gravimetry",
+        "Sea-level change",
+        "Geodetic data processing",
+        "Climate change",
+        "卫星重力",
+        "海平面变化"
+      ],
+      "topics": [
+        "环境与可持续发展",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-yufeng-nie-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-yufeng-nie-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-yufeng-nie-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-lsgs-dongju-peng",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "PENG, Dongju (彭冬菊)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-dongju-peng/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-dongju-peng/",
+      "summary": "研究区域海平面变化检测与归因、GNSS干涉反射测量（GNSS-IR）及东南亚沿海海平面上升影响（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Regional sea-level change",
+        "GNSS-IR",
+        "Satellite altimetry",
+        "Coastal hazards",
+        "海平面变化归因",
+        "GNSS反射测量"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-dongju-peng-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-dongju-peng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-dongju-peng-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-lsgs-xuanyu-qu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "QU, Xuanyu (曲軒宇)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xuanyu-qu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xuanyu-qu/",
+      "summary": "研究GNSS与多传感器融合定位、形变与结构健康监测、地质灾害监测及人工智能大地测量（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "GNSS",
+        "Multi-sensor fusion",
+        "Deformation monitoring",
+        "Structural health monitoring",
+        "AI for geodesy",
+        "形变监测",
+        "AI大地测量"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-xuanyu-qu-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-xuanyu-qu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-xuanyu-qu-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-lsgs-farhan-saleem",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "SALEEM, Farhan",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-farhan-saleem/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-farhan-saleem/",
+      "summary": "研究极端气候与复合气候事件、气候风险评估及人工智能与地理空间分析应用（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Climate extremes",
+        "Compound climate events",
+        "Climate risk assessment",
+        "GeoAI",
+        "极端气候",
+        "气候风险评估"
+      ],
+      "topics": [
+        "环境与可持续发展",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-farhan-saleem-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-farhan-saleem-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-farhan-saleem-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-lsgs-yangjie-sun",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "SUN, Yangjie (孫洋傑)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yangjie-sun/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yangjie-sun/",
+      "summary": "研究遥感图像分割、深度学习与三维场景重建（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Remote sensing image segmentation",
+        "Deep learning",
+        "3D scene reconstruction",
+        "Photogrammetry",
+        "遥感图像分割",
+        "三维场景重建",
+        "深度学习"
+      ],
+      "topics": [
+        "计算机视觉",
+        "机器学习"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-yangjie-sun-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-yangjie-sun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-yangjie-sun-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-lsgs-xing-wang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "WANG, Xing (王興)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xing-wang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xing-wang/",
+      "summary": "研究月球与行星地质学及光谱学，结合轨道遥感与嫦娥五号/六号月壤样品解析月球演化与撞击盆地过程（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Lunar and planetary geology",
+        "Planetary spectroscopy",
+        "Orbital remote sensing",
+        "Chang'E lunar samples",
+        "月球与行星地质",
+        "行星光谱学"
+      ],
+      "topics": [
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-xing-wang-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-xing-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-xing-wang-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-lsgs-songbo-wu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "WU, Songbo (吳松波)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-songbo-wu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-songbo-wu/",
+      "summary": "研究先进InSAR算法、城市地质灾害InSAR监测以及深度学习在SAR影像中的应用（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "InSAR technology",
+        "Urban geohazard monitoring",
+        "SAR deep learning",
+        "Photogrammetry and remote sensing",
+        "InSAR算法",
+        "SAR深度学习"
+      ],
+      "topics": [
+        "计算机视觉",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-songbo-wu-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-songbo-wu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-songbo-wu-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-lsgs-yan-xu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "XU, Yan (許嚴)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yan-xu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yan-xu/",
+      "summary": "研究行星磁层与空间行星科学（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Planetary magnetospheres",
+        "Planetary science",
+        "Space physics",
+        "行星磁层",
+        "行星科学"
+      ],
+      "topics": [
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-yan-xu-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-yan-xu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-yan-xu-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-lsgs-yang-yang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "YANG, Yang (楊揚)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yang-yang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yang-yang/",
+      "summary": "研究GNSS反射遥感、GNSS无源雷达与合成孔径雷达、软件无线电接收机及多路径分析（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "GNSS reflectometry",
+        "GNSS passive radar",
+        "GNSS SAR",
+        "Software-defined radio",
+        "GNSS multipath",
+        "GNSS反射遥感",
+        "无源雷达"
+      ],
+      "topics": [
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-yang-yang-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-yang-yang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-yang-yang-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-lsgs-xinyu-yu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "YU, Xinyu (于昕玉)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xinyu-yu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-xinyu-yu/",
+      "summary": "研究遥感反演、气溶胶光学厚度与空气污染监测（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Remote sensing",
+        "Aerosol optical depth",
+        "Air pollution",
+        "气溶胶光学厚度",
+        "空气污染遥感"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-xinyu-yu-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-xinyu-yu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-xinyu-yu-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-lsgs-yue-yu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "YU, Yue (余跃)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yue-yu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/dr-yue-yu/",
+      "summary": "研究城市信息学、室内外无缝定位导航、移动测绘与地理空间大数据分析（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Urban informatics",
+        "Seamless positioning and navigation",
+        "Mobile mapping",
+        "Geospatial data analytics",
+        "无缝定位导航",
+        "移动测绘",
+        "地理空间大数据"
+      ],
+      "topics": [
+        "数据挖掘",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-yue-yu-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-yue-yu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-yue-yu-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-lsgs-lawrence-lau",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-3"
+      ],
+      "name": "LAU, Lawrence (劉奇源)",
+      "department": "土地测量及地理资讯学系（Department of Land Surveying and Geospatial Science）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/sr-dr-lawrence-lau/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/lsgs/people/academic-staff/sr-dr-lawrence-lau/",
+      "summary": "研究卫星定位与导航、GNSS高精度定位、空间大地测量、室内与泛在定位、传感器集成及形变监测（讲师，指导资格另核）。",
+      "researchKeywords": [
+        "GNSS high-precision positioning",
+        "Space geodesy",
+        "Indoor positioning",
+        "Sensor integration",
+        "Deformation monitoring",
+        "高精度GNSS定位",
+        "室内定位",
+        "形变监测"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "polyu-lsgs-lawrence-lau-profile-20261203",
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-lsgs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-lsgs-lawrence-lau-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-lsgs-lawrence-lau-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer，保留原教学任职，不推断研究型硕博指导资格。"
+    }
+  ]
+}

@@ -1,0 +1,1606 @@
+{
+  "collegeUnitId": "cuhk-7",
+  "sources": [
+    {
+      "id": "cuhk-math-professors-dir-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/professors",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/professors",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/professors",
+      "title": "港中文数学系 · Professors 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b2e9bd3630d80851afb326c2761f52de2ef5d20c36355e17e43fee0c85da4abb",
+      "scope": "学系官网 Professors 页面全部 21 位教授（含 1 位杰出访问讲座教授、1 位访问教授、1 位客座教授与 1 位研究教授）已逐页核读并入库；讲师与博士后名录另待核。",
+      "claims": [
+        "官网 Professors 页面共列 21 位教授，全部 21 个官方个人页原始 HTTP 正文已实读。"
+      ],
+      "knownIssues": [
+        "名录列名及访问/客座/研究教授身份均不自动证明研究型硕博指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.math.cuhk.edu.hk/people/academic-staff/tschung",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/btjin",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/leung",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/zpxin",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/yau",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/jkyu",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/zou",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/mtwang",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/kwchan",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/rjduan",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/djfeng",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/yjlee",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/lmlui",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/xltan",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/yongyu",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/zeng",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/cluo",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/mcb",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/ztwu",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/lliu",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/lftam"
+      ]
+    },
+    {
+      "id": "cuhk-math-tschung-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/tschung",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/tschung",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/tschung",
+      "title": "港中文数学系 · CHUNG, Eric Tsz Shun 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "105071f72af7a9c6d3f673b5b16f22c5f64bdc83f640c700aaff4b1fde6c6b77",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Professor；研究高对比度多尺度流动与波动问题的多尺度数值方法、裂隙介质多尺度模型降阶、非线性升尺度与数据驱动多尺度方法。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-btjin-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/btjin",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/btjin",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/btjin",
+      "title": "港中文数学系 · JIN, Bangti 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "315f4e8326220e1060b7ff6382581090d900dfa49f2d8d0024a384c194f76c50",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Professor (Global STEM Scholar)；研究反问题、数值分析、科学计算以及机器学习在偏微分方程与反问题中的应用。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-leung-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/leung",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/leung",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/leung",
+      "title": "港中文数学系 · LEUNG, Conan Nai Chung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "348dac6a05b97f57222daadb7d8592abcbb991717ed0d39f5666ec6fab0f7f52",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Professor；研究卡拉比-丘几何、Gromov-Witten不变量、镜像对称SYZ猜想、Witten-Morse理论、量子化及超凯勒几何。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-zpxin-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/zpxin",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/zpxin",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/zpxin",
+      "title": "港中文数学系 · XIN, Zhouping 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c272cc7750292b7c3c9f986883a1ecfa4159230d986f24f0c65d20f204ebb59f",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "William M.W. Mong Professor of Mathematics；研究偏微分方程、流体动力学与非线性波动方程。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-yau-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/yau",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/yau",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/yau",
+      "title": "港中文数学系 · YAU, Shing Tung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "76ea9dd7adba8c1642a5ba295ccb200764765f02fdb3c6831b885856ff9d2928",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Distinguished Visiting Professor-at-Large；研究微分几何、微分方程与广义相对论（杰出访问讲座教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-jkyu-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/jkyu",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/jkyu",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/jkyu",
+      "title": "港中文数学系 · YU, Jiu Kang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d471a17b28a8395632b808d3f3c68634253acbd01304a40701ea42c9c406c1b3",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Lee Hysan Professor of Mathematics；研究数论、表示论与自守形式。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-zou-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/zou",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/zou",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/zou",
+      "title": "港中文数学系 · ZOU, Jun 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "27a07c6c859ec796e6628441d3a9d7182b7fb19dd2d6a3cdbe3db0cad2baf3be",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Chairman & Choh-Ming Li Professor of Mathematics；研究电磁Maxwell方程数值解、界面问题、不适定与反问题、预处理迭代法及区域分解方法。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-mtwang-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/mtwang",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/mtwang",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/mtwang",
+      "title": "港中文数学系 · WANG, Mu Tao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5084aafcf4232c51ce18f727df332eaa140599c645fc791885a571a956fb0015",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Visiting Professor；研究微分几何、离散群、偏微分方程与广义相对论（访问教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-kwchan-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/kwchan",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/kwchan",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/kwchan",
+      "title": "港中文数学系 · CHAN, Kwok Wai 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "49563c45be9609e694f58b80303a3676304b7b05c04f178635247ed63fc42afa",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Professor；研究复几何、镜像对称与量子化。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-rjduan-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/rjduan",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/rjduan",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/rjduan",
+      "title": "港中文数学系 · DUAN, Renjun 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b5a7435aec442a6091b21241f25a9861258cd2d68a1eed21cac6bf32afa2ab1d",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Professor；研究动理学方程与流体力学相关的偏微分方程（如Boltzmann与Navier-Stokes方程）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-djfeng-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/djfeng",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/djfeng",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/djfeng",
+      "title": "港中文数学系 · FENG, Dejun 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1a5b6c5f5dc3995a2a05c080f4cd8f9530979522e0749b66b8011d7239d76bfd",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Professor；研究分形几何、遍历理论与动力系统。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-yjlee-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/yjlee",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/yjlee",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/yjlee",
+      "title": "港中文数学系 · LEE, Yi Jen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5b7c039a2f40fa06557b9b0c430e417f1a19ca047f75223fc44cde519286e176",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Si Yuan Professor of Mathematics；研究规范场论与辛拓扑（如Seiberg-Witten理论）、Heegaard Floer同调与伪全纯曲线。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-lmlui-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/lmlui",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/lmlui",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/lmlui",
+      "title": "港中文数学系 · LUI, Ronald Lok Ming 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "474c821a0fbab87c12808975ec436c60613d1e4319c6d9b069b41c17eae6c814",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Professor；研究计算微分几何、数学几何处理、医学影像、计算机视觉、三维成像与曲面配准。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-xltan-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/xltan",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/xltan",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/xltan",
+      "title": "港中文数学系 · TAN, Xiaolu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cd8139be33995a2e613579480ca72490b72621c59a4c3f2090e288c98c84c5dd",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Professor；研究数理金融、随机分析、随机最优控制、随机微分方程数值模拟及非线性PDE与最优控制数值方法。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-yongyu-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/yongyu",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/yongyu",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/yongyu",
+      "title": "港中文数学系 · YU, Yong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "93e1c62764035ff4a6448e822ea7174f7fa176a5562eda7c1567517d88e0442a",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Professor；研究材料科学、天体物理与生物学中出现的偏微分方程。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-zeng-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/zeng",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/zeng",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/zeng",
+      "title": "港中文数学系 · ZENG, Tieyong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3e292f1be869a1ddddc6a75c4805ee595282ab158f55b5a0b533ccd505c74804",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Adjunct Professor；研究图像处理、优化理论、人工智能、科学计算、计算机视觉、机器学习与反问题（客座教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-cluo-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/cluo",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/cluo",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/cluo",
+      "title": "港中文数学系 · LUO, Chenyun 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7bd8a922a092eae3a42cc2a968aac39b4733dcb302e9f9a267a9b21625957614",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Associate Professor；研究偏微分方程，重点聚焦流体动力学中的自由边界问题。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-mcb-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/mcb",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/mcb",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/mcb",
+      "title": "港中文数学系 · McBREEN, Michael 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4cff59f0f2fb798887233d9bbc3348abe750885a126e80c3dcfc47db5e2f58fe",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Associate Professor；研究表示论、辛几何与数学物理交叉领域，重点关注共形场论、超对称规范场论与拓扑弦论。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-ztwu-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/ztwu",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/ztwu",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/ztwu",
+      "title": "港中文数学系 · WU, Zhongtao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9ee764599233afe98908b966633c3c28487293bf2f59d1127ee662d737ed1db3",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Associate Professor；研究纽结理论及其不变量、三维流形与Dehn手术、切触三维流形、光滑与辛四维流形及Heegaard Floer同调。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-lliu-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/lliu",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/lliu",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/lliu",
+      "title": "港中文数学系 · LIU, Liu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ce00ba3574ba6736b2c0c65a67ecdd9a8096492ab0c401c1cb33772c8c75a844",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Assistant Professor；研究应用数值分析、动理学理论、不确定性量化、量子动力学、多尺度高维数值算法以及数据驱动科学与机器学习。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-math-lftam-profile-20261203",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/lftam",
+      "originalUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/lftam",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/lftam",
+      "title": "港中文数学系 · TAM, Luen Fai 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "15cee21089a57ed9a2be4281ecfeb41a56a90e0bd5af2bae4f33901f6d217212",
+      "scope": "学系官方个人页列出的任职及 Fields of Interest。",
+      "claims": [
+        "Research Professor；研究微分几何、数学广义相对论与复几何（研究教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-math-professors",
+      "universityId": "cuhk",
+      "unit": "数学系 · Professors",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/professors",
+      "sourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Professors 页面全部 21 位教授已完整列入并逐页核读；讲师及荣休/兼任页面另待核。",
+      "profileLinksObserved": 21,
+      "census": {
+        "observedTotal": 21,
+        "profilesRead": 21,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "CHUNG, Eric Tsz Shun",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/tschung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-tschung-profile-20261203",
+            "facultyId": "cuhk-math-tschung"
+          },
+          {
+            "name": "JIN, Bangti",
+            "directoryPosition": "Professor (Global STEM Scholar)",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/btjin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-btjin-profile-20261203",
+            "facultyId": "cuhk-math-btjin"
+          },
+          {
+            "name": "LEUNG, Conan Nai Chung",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/leung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-leung-profile-20261203",
+            "facultyId": "cuhk-math-leung"
+          },
+          {
+            "name": "XIN, Zhouping",
+            "directoryPosition": "William M.W. Mong Professor of Mathematics",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/zpxin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-zpxin-profile-20261203",
+            "facultyId": "cuhk-math-zpxin"
+          },
+          {
+            "name": "YAU, Shing Tung",
+            "directoryPosition": "Distinguished Visiting Professor-at-Large",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/yau",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-yau-profile-20261203",
+            "facultyId": "cuhk-math-yau"
+          },
+          {
+            "name": "YU, Jiu Kang",
+            "directoryPosition": "Lee Hysan Professor of Mathematics",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/jkyu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-jkyu-profile-20261203",
+            "facultyId": "cuhk-math-jkyu"
+          },
+          {
+            "name": "ZOU, Jun",
+            "directoryPosition": "Chairman & Choh-Ming Li Professor of Mathematics",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/zou",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-zou-profile-20261203",
+            "facultyId": "cuhk-math-zou"
+          },
+          {
+            "name": "WANG, Mu Tao",
+            "directoryPosition": "Visiting Professor",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/mtwang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-mtwang-profile-20261203",
+            "facultyId": "cuhk-math-mtwang"
+          },
+          {
+            "name": "CHAN, Kwok Wai",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/kwchan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-kwchan-profile-20261203",
+            "facultyId": "cuhk-math-kwchan"
+          },
+          {
+            "name": "DUAN, Renjun",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/rjduan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-rjduan-profile-20261203",
+            "facultyId": "cuhk-math-rjduan"
+          },
+          {
+            "name": "FENG, Dejun",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/djfeng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-djfeng-profile-20261203",
+            "facultyId": "cuhk-math-djfeng"
+          },
+          {
+            "name": "LEE, Yi Jen",
+            "directoryPosition": "Si Yuan Professor of Mathematics",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/yjlee",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-yjlee-profile-20261203",
+            "facultyId": "cuhk-math-yjlee"
+          },
+          {
+            "name": "LUI, Ronald Lok Ming",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/lmlui",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-lmlui-profile-20261203",
+            "facultyId": "cuhk-math-lmlui"
+          },
+          {
+            "name": "TAN, Xiaolu",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/xltan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-xltan-profile-20261203",
+            "facultyId": "cuhk-math-xltan"
+          },
+          {
+            "name": "YU, Yong",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/yongyu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-yongyu-profile-20261203",
+            "facultyId": "cuhk-math-yongyu"
+          },
+          {
+            "name": "ZENG, Tieyong",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/zeng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-zeng-profile-20261203",
+            "facultyId": "cuhk-math-zeng"
+          },
+          {
+            "name": "LUO, Chenyun",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/cluo",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-cluo-profile-20261203",
+            "facultyId": "cuhk-math-cluo"
+          },
+          {
+            "name": "McBREEN, Michael",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/mcb",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-mcb-profile-20261203",
+            "facultyId": "cuhk-math-mcb"
+          },
+          {
+            "name": "WU, Zhongtao",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/ztwu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-ztwu-profile-20261203",
+            "facultyId": "cuhk-math-ztwu"
+          },
+          {
+            "name": "LIU, Liu",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/lliu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-lliu-profile-20261203",
+            "facultyId": "cuhk-math-lliu"
+          },
+          {
+            "name": "TAM, Luen Fai",
+            "directoryPosition": "Research Professor",
+            "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/lftam",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-math-lftam-profile-20261203",
+            "facultyId": "cuhk-math-lftam"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "数学系 · Professors",
+      "url": "https://www.math.cuhk.edu.hk/people/academic-staff/professors",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "scopeNote": "21 位教授已逐页核读入库（访问/客座/研究教授已标注原岗位）；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-math-tschung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "CHUNG, Eric Tsz Shun",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/tschung",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/tschung",
+      "summary": "研究高对比度多尺度流动与波动问题的多尺度数值方法、裂隙介质多尺度模型降阶、非线性升尺度与数据驱动多尺度方法。",
+      "researchKeywords": [
+        "Multiscale methods",
+        "Model reduction",
+        "Scientific computing",
+        "Data-driven multiscale methods",
+        "多尺度数值方法",
+        "模型降阶",
+        "科学计算"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-math-tschung-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-tschung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-tschung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-math-btjin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "JIN, Bangti",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Professor (Global STEM Scholar)",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/btjin",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/btjin",
+      "summary": "研究反问题、数值分析、科学计算以及机器学习在偏微分方程与反问题中的应用。",
+      "researchKeywords": [
+        "Inverse problems",
+        "Numerical analysis",
+        "Scientific computing",
+        "Machine learning",
+        "反问题",
+        "数值分析",
+        "科学计算"
+      ],
+      "topics": [
+        "数学与统计",
+        "机器学习"
+      ],
+      "sourceIds": [
+        "cuhk-math-btjin-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-btjin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-btjin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-math-leung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "LEUNG, Conan Nai Chung",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/leung",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/leung",
+      "summary": "研究卡拉比-丘几何、Gromov-Witten不变量、镜像对称SYZ猜想、Witten-Morse理论、量子化及超凯勒几何。",
+      "researchKeywords": [
+        "Calabi-Yau geometry",
+        "Mirror symmetry",
+        "Gromov-Witten invariants",
+        "Hyperkahler geometry",
+        "卡拉比-丘几何",
+        "镜像对称",
+        "微分几何"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-math-leung-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-leung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-leung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-math-zpxin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "XIN, Zhouping",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "William M.W. Mong Professor of Mathematics",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/zpxin",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/zpxin",
+      "summary": "研究偏微分方程、流体动力学与非线性波动方程。",
+      "researchKeywords": [
+        "Partial differential equations",
+        "Fluid dynamics",
+        "Nonlinear waves",
+        "偏微分方程",
+        "流体动力学",
+        "非线性波"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-math-zpxin-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-zpxin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-zpxin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-math-yau",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "YAU, Shing Tung",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Distinguished Visiting Professor-at-Large",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/yau",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/yau",
+      "summary": "研究微分几何、微分方程与广义相对论（杰出访问讲座教授，指导资格另核）。",
+      "researchKeywords": [
+        "Differential geometry",
+        "Differential equations",
+        "General relativity",
+        "微分几何",
+        "微分方程",
+        "广义相对论"
+      ],
+      "topics": [
+        "数学与统计",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "cuhk-math-yau-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-yau-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-yau-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Distinguished Visiting Professor-at-Large，保留原访问任职，不推断研究型硕博常规指导资格。"
+    },
+    {
+      "id": "cuhk-math-jkyu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "YU, Jiu Kang",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Lee Hysan Professor of Mathematics",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/jkyu",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/jkyu",
+      "summary": "研究数论、表示论与自守形式。",
+      "researchKeywords": [
+        "Number theory",
+        "Representation theory",
+        "Automorphic forms",
+        "数论",
+        "表示论",
+        "自守形式"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-math-jkyu-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-jkyu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-jkyu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-math-zou",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "ZOU, Jun",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Chairman & Choh-Ming Li Professor of Mathematics",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/zou",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/zou",
+      "summary": "研究电磁Maxwell方程数值解、界面问题、不适定与反问题、预处理迭代法及区域分解方法。",
+      "researchKeywords": [
+        "Numerical analysis",
+        "Electromagnetic Maxwell systems",
+        "Inverse problems",
+        "Domain decomposition",
+        "Iterative methods",
+        "数值分析",
+        "电磁场计算",
+        "反问题"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-math-zou-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-zou-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-zou-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-math-mtwang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "WANG, Mu Tao",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Visiting Professor",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/mtwang",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/mtwang",
+      "summary": "研究微分几何、离散群、偏微分方程与广义相对论（访问教授，指导资格另核）。",
+      "researchKeywords": [
+        "Differential geometry",
+        "Discrete groups",
+        "Partial differential equations",
+        "General relativity",
+        "微分几何",
+        "广义相对论"
+      ],
+      "topics": [
+        "数学与统计",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "cuhk-math-mtwang-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-mtwang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-mtwang-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Visiting Professor，保留原访问任职，不推断研究型硕博常规指导资格。"
+    },
+    {
+      "id": "cuhk-math-kwchan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "CHAN, Kwok Wai",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/kwchan",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/kwchan",
+      "summary": "研究复几何、镜像对称与量子化。",
+      "researchKeywords": [
+        "Complex geometry",
+        "Mirror symmetry",
+        "Quantization",
+        "复几何",
+        "镜像对称",
+        "量子化"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-math-kwchan-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-kwchan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-kwchan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-math-rjduan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "DUAN, Renjun",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/rjduan",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/rjduan",
+      "summary": "研究动理学方程与流体力学相关的偏微分方程（如Boltzmann与Navier-Stokes方程）。",
+      "researchKeywords": [
+        "Partial differential equations",
+        "Kinetic theory",
+        "Fluid dynamics",
+        "Boltzmann equation",
+        "动理学方程",
+        "偏微分方程",
+        "流体力学"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-math-rjduan-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-rjduan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-rjduan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-math-djfeng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "FENG, Dejun",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/djfeng",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/djfeng",
+      "summary": "研究分形几何、遍历理论与动力系统。",
+      "researchKeywords": [
+        "Fractal geometry",
+        "Ergodic theory",
+        "Dynamical systems",
+        "分形几何",
+        "遍历理论",
+        "动力系统"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-math-djfeng-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-djfeng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-djfeng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-math-yjlee",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "LEE, Yi Jen",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Si Yuan Professor of Mathematics",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/yjlee",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/yjlee",
+      "summary": "研究规范场论与辛拓扑（如Seiberg-Witten理论）、Heegaard Floer同调与伪全纯曲线。",
+      "researchKeywords": [
+        "Gauge theory",
+        "Symplectic topology",
+        "Seiberg-Witten theory",
+        "Heegaard Floer homology",
+        "规范场论",
+        "辛拓扑"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-math-yjlee-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-yjlee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-yjlee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-math-lmlui",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "LUI, Ronald Lok Ming",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/lmlui",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/lmlui",
+      "summary": "研究计算微分几何、数学几何处理、医学影像、计算机视觉、三维成像与曲面配准。",
+      "researchKeywords": [
+        "Computational differential geometry",
+        "Geometry processing",
+        "Medical imaging",
+        "Computer vision",
+        "3D surface registration",
+        "计算微分几何",
+        "医学影像",
+        "计算机视觉"
+      ],
+      "topics": [
+        "数学与统计",
+        "计算机视觉",
+        "计算机图形学"
+      ],
+      "sourceIds": [
+        "cuhk-math-lmlui-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-lmlui-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-lmlui-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-math-xltan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "TAN, Xiaolu",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/xltan",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/xltan",
+      "summary": "研究数理金融、随机分析、随机最优控制、随机微分方程数值模拟及非线性PDE与最优控制数值方法。",
+      "researchKeywords": [
+        "Mathematical finance",
+        "Stochastic analysis",
+        "Stochastic optimal control",
+        "SDE numerical simulation",
+        "Mean field games",
+        "数理金融",
+        "随机分析",
+        "随机最优控制"
+      ],
+      "topics": [
+        "数学与统计",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-math-xltan-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-xltan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-xltan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-math-yongyu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "YU, Yong",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/yongyu",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/yongyu",
+      "summary": "研究材料科学、天体物理与生物学中出现的偏微分方程。",
+      "researchKeywords": [
+        "Partial differential equations",
+        "Applied mathematics",
+        "Mathematical biology",
+        "偏微分方程",
+        "应用数学"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-math-yongyu-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-yongyu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-yongyu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-math-zeng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "ZENG, Tieyong",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/zeng",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/zeng",
+      "summary": "研究图像处理、优化理论、人工智能、科学计算、计算机视觉、机器学习与反问题（客座教授，指导资格另核）。",
+      "researchKeywords": [
+        "Image processing",
+        "Optimization",
+        "Artificial intelligence",
+        "Scientific computing",
+        "Computer vision",
+        "Machine learning",
+        "Inverse problems",
+        "图像处理",
+        "人工智能",
+        "优化"
+      ],
+      "topics": [
+        "数学与统计",
+        "人工智能",
+        "计算机视觉"
+      ],
+      "sourceIds": [
+        "cuhk-math-zeng-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-zeng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-zeng-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Adjunct Professor，保留原客座任职，不推断研究型硕博常规指导资格。"
+    },
+    {
+      "id": "cuhk-math-cluo",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "LUO, Chenyun",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/cluo",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/cluo",
+      "summary": "研究偏微分方程，重点聚焦流体动力学中的自由边界问题。",
+      "researchKeywords": [
+        "Partial differential equations",
+        "Fluid dynamics",
+        "Free-boundary problems",
+        "偏微分方程",
+        "自由边界问题",
+        "流体动力学"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-math-cluo-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-cluo-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-cluo-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-math-mcb",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "McBREEN, Michael",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/mcb",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/mcb",
+      "summary": "研究表示论、辛几何与数学物理交叉领域，重点关注共形场论、超对称规范场论与拓扑弦论。",
+      "researchKeywords": [
+        "Representation theory",
+        "Symplectic geometry",
+        "Mathematical physics",
+        "Conformal field theory",
+        "Topological string theory",
+        "表示论",
+        "辛几何",
+        "数学物理"
+      ],
+      "topics": [
+        "数学与统计",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "cuhk-math-mcb-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-mcb-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-mcb-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-math-ztwu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "WU, Zhongtao",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/ztwu",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/ztwu",
+      "summary": "研究纽结理论及其不变量、三维流形与Dehn手术、切触三维流形、光滑与辛四维流形及Heegaard Floer同调。",
+      "researchKeywords": [
+        "Knot theory",
+        "3-manifolds",
+        "4-manifolds",
+        "Heegaard Floer homology",
+        "Low-dimensional topology",
+        "低维拓扑",
+        "纽结理论"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-math-ztwu-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-ztwu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-ztwu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-math-lliu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "LIU, Liu",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/lliu",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/lliu",
+      "summary": "研究应用数值分析、动理学理论、不确定性量化、量子动力学、多尺度高维数值算法以及数据驱动科学与机器学习。",
+      "researchKeywords": [
+        "Numerical analysis",
+        "Kinetic theory",
+        "Uncertainty quantification",
+        "Quantum dynamics",
+        "Data-driven science",
+        "Machine learning",
+        "数值分析",
+        "不确定性量化",
+        "动理学理论"
+      ],
+      "topics": [
+        "数学与统计",
+        "机器学习"
+      ],
+      "sourceIds": [
+        "cuhk-math-lliu-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-lliu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-lliu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-math-lftam",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "TAM, Luen Fai",
+      "department": "数学系（Department of Mathematics）",
+      "directoryRole": "Research Professor",
+      "profileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/lftam",
+      "reviewedProfileUrl": "https://www.math.cuhk.edu.hk/people/academic-staff/lftam",
+      "summary": "研究微分几何、数学广义相对论与复几何（研究教授，指导资格另核）。",
+      "researchKeywords": [
+        "Differential geometry",
+        "Mathematical general relativity",
+        "Complex geometry",
+        "微分几何",
+        "广义相对论",
+        "复几何"
+      ],
+      "topics": [
+        "数学与统计",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "cuhk-math-lftam-profile-20261203",
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-math-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-math-lftam-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-math-lftam-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Professor，保留原研究任职，不推断研究型硕博常规指导资格。"
+    }
+  ]
+}
