@@ -1,0 +1,4249 @@
+{
+  "collegeUnitId": "polyu-8",
+  "sources": [
+    {
+      "id": "polyu-sd-staff-dir-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/",
+      "title": "港理工设计学院（School of Design）· Academic Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5a45721a4b86be3203bc5a6ccee26d79f5c0efa2bea94356afdeb35e09aed218",
+      "scope": "学系官网 Academic Staff 页面共 63 条个人页链接已逐页核读（成功读取者入库或关联既有档案，无法访问者保留未读状态）。",
+      "claims": [
+        "官网 Academic Staff 页面共列 63 条个人页链接，已逐页核读可访问之官方个人页原始 HTTP 正文。"
+      ],
+      "knownIssues": [
+        "名录列名及实务教授/教学系列/临床导师/研究助理教授岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.polyu.edu.hk/sd/people/academic-staff/bruyns-gerhardes/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/campbell-angus-donald/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/chan-amelie/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/chan-kam-fai/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/chan-michael/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/chataigner-marc/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/chen-yang/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/cheng-chun-hei/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/cheung-step/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/chin-scott/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/choi-donald/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/choi-hee-sun-sunny/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/choy-clifford/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/cunningham-austin-joel/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/duh-bl-henry/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/feast-luke/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/gutierrez-laurent/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/halliwell-james/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/ho-jeffrey/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/hoorn-johan/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/hung-francis/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/kan-alan/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/kong-pui-keung-anthony/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/kwok-brian/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/lau-wai-keung-martin/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/lee-brian/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/lee-kun-pyo/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/leong-benny/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/leung-dominicus/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/liu-sylvia/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/lo-paul/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/lo-sky/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/lu-qiuyu-luca/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/luximon-tina/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/ma-henry/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/mirocha-lukasz/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/najafi-hossein/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/ng-sandy/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/nitka-olgierd/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/oh-jae-eun/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/pan-horace/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/park-hyunyim-shera/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/park-jaehyun-jaden/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/poon-charis/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/shih-yi-teng/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/siu-man-leong-eric/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/siu-michael/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/sonntag-stefan/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/vega-luis/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/vilchis-roberto/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/wang-hailiang/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/wang-larina/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/wang-norah-xiaolu/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/wang-stephen-jia/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/wei-huaxin/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/woo-eunji/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/yim-eric/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/yip-chi-wing-alan/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/yiu-man-to/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/yu-junnan/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/zhang-feiran/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/zhibin-zhou/",
+        "https://www.polyu.edu.hk/sd/people/academic-staff/zhu-wangda/"
+      ]
+    },
+    {
+      "id": "polyu-sd-bruyns-gerhardes-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/bruyns-gerhardes/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/bruyns-gerhardes/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/bruyns-gerhardes/",
+      "title": "港理工设计学院 · Gerhard Bruyns 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "86ddab64b38c049e6822be3ea75928da2f9f8ceca4f92d9644ec43367e113312",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Dr Ir Gerhard Bruyns is an architect and urbanist. He is Associate Dean (Academic Programmes), Professor and Director of RPg Studies at The Hong Kong Polytechnic University, School of Design, Hong Kong SAR. Previously he"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-campbell-angus-donald-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/campbell-angus-donald/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/campbell-angus-donald/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/campbell-angus-donald/",
+      "title": "港理工设计学院 · Angus Donald Campbell 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "49c0e4f03cbbc0d8f2a3afc8c235eec79415c085ee0dba7fe1248994430d7ad5",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Prof. Angus Donald Campbell is a designer, educator and researcher who critically explores the power of design to creatively, collaboratively and sustainably innovate at the complex nexus of social, technological and eco"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-chan-amelie-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/chan-amelie/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chan-amelie/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chan-amelie/",
+      "title": "港理工设计学院 · Amelie Y. K. Chan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3a3a7815adb4f537bfc41c2f29591ead22cd6a7485c30e2bcdbf0957ae16c678",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-chan-kam-fai-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/chan-kam-fai/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chan-kam-fai/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chan-kam-fai/",
+      "title": "港理工设计学院 · Kam Fai Chan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d468af11920bcee5d181d411e74ebeed823b926b5058e65eb272cb761390da29",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-chan-michael-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/chan-michael/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chan-michael/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chan-michael/",
+      "title": "港理工设计学院 · Michael Chan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3a62f72832caa6230118ce91da48b2c53c693f39c67be73af6ddd6afd7315dc0",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-chataigner-marc-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/chataigner-marc/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chataigner-marc/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chataigner-marc/",
+      "title": "港理工设计学院 · Marc Chataigner 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a0ddf54c60cafcfb37c3a334a88febaf2679fec5aea67a3501e445777cb948ee",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-chen-yang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/chen-yang/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chen-yang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chen-yang/",
+      "title": "港理工设计学院 · Yang Chen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2937e77d8bb7191db2aa31e2380a40f089ad0e617bb0ffc9bc9a3004c5e71c37",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-cheng-chun-hei-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/cheng-chun-hei/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/cheng-chun-hei/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/cheng-chun-hei/",
+      "title": "港理工设计学院 · Chun Hei Cheng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1e4a15923e9306626d135d8abaa5e3d01e4909cf67c70451976365daf1a92a0d",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-cheung-step-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/cheung-step/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/cheung-step/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/cheung-step/",
+      "title": "港理工设计学院 · Step Cheung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ecf20d8e2038819b3246841c6a0bb1d193e90a65ea3b4e49d1a9493bce2953b6",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-chin-scott-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/chin-scott/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chin-scott/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chin-scott/",
+      "title": "港理工设计学院 · Scott Chin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e04d5cbd25cfad6161883ded5da58685a0b6a7741e367be5acd1f803277f32e5",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-choi-donald-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/choi-donald/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/choi-donald/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/choi-donald/",
+      "title": "港理工设计学院 · Donald Choi, JP 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "caa8a1a26ece57ed862af7934397ff4825400778d50b8410062f34116bec9cc0",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-choi-hee-sun-sunny-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/choi-hee-sun-sunny/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/choi-hee-sun-sunny/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/choi-hee-sun-sunny/",
+      "title": "港理工设计学院 · Sunny Choi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8b640e1483fb5f404d405ccbb916bf6bdb2cd92fe80ca28a6c03dc915ef8937d",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Dr Sunny Choi has been working at the Hong Kong Polytechnic University since 2020. Her education includes a BA from RMIT University, an MA from the Architectural Association School of Architecture, an MPhil from Universi"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-choy-clifford-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/choy-clifford/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/choy-clifford/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/choy-clifford/",
+      "title": "港理工设计学院 · Clifford Sze Tsan Choy 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3f7a0021096f9c23d4c43e8bbb161148f398bdbc62e1407dff16f8b2b45f2fcd",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Dr. Clifford CHOY received his BEng (Hons) and PhD in 1992 and 1998 respectively. From mid 1997 till end of 1999, he worked in a local software company in developing mission critical business applications and Internet ap"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-cunningham-austin-joel-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/cunningham-austin-joel/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/cunningham-austin-joel/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/cunningham-austin-joel/",
+      "title": "港理工设计学院 · Joel Cunningham 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "eb09437ab84aba3c31da17430bbf780f259f0861043ff3c3485868dfa99ea60e",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-duh-bl-henry-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/duh-bl-henry/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/duh-bl-henry/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/duh-bl-henry/",
+      "title": "港理工设计学院 · Henry B.L. Duh 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "94d8296bae4b2bdfce593cd60defa38f04cb6e4d03787957c091ce536b0b678c",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Prof. Henry B.L. Duh is the Interim Dean, Director of HK PolyU Research Centre for Cultural and Art Technology, Director of HK PolyU Creative Technology Research Centre (Beijing), Director of HK PolyU-NVIDIA Joint Resear"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-feast-luke-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/feast-luke/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/feast-luke/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/feast-luke/",
+      "title": "港理工设计学院 · Luke Feast 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "16881d44d4a42a82cd2449040188f33c73362b2842ed971263a70eec55113326",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-gutierrez-laurent-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/gutierrez-laurent/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/gutierrez-laurent/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/gutierrez-laurent/",
+      "title": "港理工设计学院 · Laurent Gutierrez 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9012513bb3e11b3406e4c32b51423382bea22324af006b8904945eeae26a2c16",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：The relation between bodies and territories. Geographical navigations of both real and imaginary territories include processes and techniques of mapping, such as observation, collection, cataloging and representation; as"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-halliwell-james-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/halliwell-james/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/halliwell-james/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/halliwell-james/",
+      "title": "港理工设计学院 · James Roha Halliwell 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a088325dbff2cc3beac097e138cbeba88fe80f7b3c0ce85c69126f06a5e979eb",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-ho-jeffrey-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/ho-jeffrey/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/ho-jeffrey/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/ho-jeffrey/",
+      "title": "港理工设计学院 · Jeffrey C. F. Ho 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e3c76a58b02bee9d7d1cc9d14ecf1c34f2fc5fd07aa0fe82b9b47f4e28065e1a",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Jeffrey Ho has been interested in adopting social science concepts to interaction designs that influence people’s attitude and behavior. Lately, He has been exploring possibilities with virtual reality (VR). His latest w"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-hoorn-johan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/hoorn-johan/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/hoorn-johan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/hoorn-johan/",
+      "title": "港理工设计学院 · Johan F. Hoorn 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "80cc51c764dd941f6bcd4278841580062c5d22616a30ea5ebd9ea97319835373",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Johan F. Hoorn holds two PhD degrees, one in General Literature and one in Computer Science from Vrije Universiteit Amsterdam. His unconventional career path reflects his ambitions to do pioneering research. Current rese"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-hung-francis-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/hung-francis/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/hung-francis/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/hung-francis/",
+      "title": "港理工设计学院 · Francis Hung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "77650d0de9ad5d96c40639fe2c796ca0f9915ccaefc3a1f94f3d79f896e94652",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-kan-alan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/kan-alan/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/kan-alan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/kan-alan/",
+      "title": "港理工设计学院 · Alan Kan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5e3035f8796fe0c4458ef38debbf766d81f0ee6cb633d5b98e7d9991fae08ca5",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-kong-pui-keung-anthony-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/kong-pui-keung-anthony/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/kong-pui-keung-anthony/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/kong-pui-keung-anthony/",
+      "title": "港理工设计学院 · Anthony Kong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a4709509acecc28028353be7025b1348965644ed1be0e881654cf50429a81b8b",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Prof. Anthony Kong is an Assistant Professor at School of Design, The Hong Kong Polytechnic University with extensive expertise in the transdisciplinary fields of design, technology, and service, he brings a wealth of kn"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-kwok-brian-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/kwok-brian/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/kwok-brian/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/kwok-brian/",
+      "title": "港理工设计学院 · Brian Kwok 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ab8793776485e6064af2cdce3757524dc1b46ab3b8d0f54e5433b325b7002392",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Brian Kwok is Associate Professor at the School of Design of the Hong Kong Polytechnic University (PolyU). He has more than a decade of teaching experience in design-related subjects, which includes ten years of post-qua"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-lau-wai-keung-martin-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/lau-wai-keung-martin/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lau-wai-keung-martin/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lau-wai-keung-martin/",
+      "title": "港理工设计学院 · Martin Lau 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "428011d1e90f8435baccb1e12c5c13422338d76253318ce1dea7631c975d22a9",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-lee-brian-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/lee-brian/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lee-brian/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lee-brian/",
+      "title": "港理工设计学院 · Brian Lee 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0adfa80ee8a05e74d73dea4f87ea5dd0950b73f07fe2b50557a11fee84b194c2",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Prof. Brian Lee is Assistant Dean (Resources & Infrastructure), an Associate Professor, Leader of Asian Lifestyle Design Lab, and Programme Leader of BA (Hons) in Product Design at Hong Kong Polytechnic University. He re"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-lee-kun-pyo-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/lee-kun-pyo/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lee-kun-pyo/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lee-kun-pyo/",
+      "title": "港理工设计学院 · Kun-Pyo Lee 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8692f0b9954ff837aef10898d25895b81da9727821c664f293d2c2a29d5eb5b1",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Prof. Kun-Pyo Lee graduated from the Chung-Ang University with a Bachelor of Fine Art degree. He then received a Master’s degree of Science in Design from the Institute of Design at the Illinois Institute of Technology i"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-leong-benny-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/leong-benny/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/leong-benny/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/leong-benny/",
+      "title": "港理工设计学院 · Benny Leong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8d37d83b58e755753f71d9e4ec0197afdafd1eb67a559be653c89182fcdcd00e",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Benny Leong is the Professor of Practice (Design Practice) in the School of Design at the Hong Kong Polytechnic University. Before rejoining PolyU Design, he once served the School as Assistant Professor, Leaders of the "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-leung-dominicus-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/leung-dominicus/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/leung-dominicus/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/leung-dominicus/",
+      "title": "港理工设计学院 · Dominicus Leung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "569a61cff729e43d48f265075a60ef600b2c00f6e1baa10b670987a9529372e8",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-liu-sylvia-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/liu-sylvia/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/liu-sylvia/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/liu-sylvia/",
+      "title": "港理工设计学院 · Sylvia Xihui Liu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3c72e68b4eb6c2dc254810b6de373f450d65da1bf0006406c541b6099d946cb3",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：With a wealth of industrial experience in design and management and a PhD degree in Design, Dr. Liu focuses on managing design in a business context. In 2020, her research impact case was evaluated as 4-stars in Research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-lo-paul-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/lo-paul/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lo-paul/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lo-paul/",
+      "title": "港理工设计学院 · Paul Lo 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "847a7fd35d6cd99f20b67016f3b721caf634c1d582fece1bd758ff808eee8e24",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-lo-sky-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/lo-sky/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lo-sky/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lo-sky/",
+      "title": "港理工设计学院 · Sky Lo 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5d297149f73643d9936f9461b3d1165dccc05db5c8fcc98de8eee99c84bf04ee",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Prof. Sky Lo Tian Tian is an Assistant Professor at the School of Design, The Hong Kong Polytechnic University. His research investigates spatial phygital interaction and the evolving relationship between virtual and phy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-lu-qiuyu-luca-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/lu-qiuyu-luca/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lu-qiuyu-luca/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lu-qiuyu-luca/",
+      "title": "港理工设计学院 · Qiuyu Luca Lu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2dded3c9b57ba1501a9791778d2e659a12d71cc36f31bbfab1c31c52acd52d82",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-luximon-tina-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/luximon-tina/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/luximon-tina/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/luximon-tina/",
+      "title": "港理工设计学院 · Yan Tina Luximon 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bcbc5eaff0533171bcd3274c286d7d7236184ec5af053a3bd8149ff9ee5ce11d",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Prof. Yan Tina Luximon is the Associate Dean (Research) and a Full Professor in School of Design at The Hong Kong Polytechnic University. She serves as Chair of School Research Committee, Leader for Asian Ergonomics Desi"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-ma-henry-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/ma-henry/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/ma-henry/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/ma-henry/",
+      "title": "港理工设计学院 · Henry Ma 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3604261a5bc99371b596f511fce35171478d85652bf53f2ea328da8b2ceb1bd4",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Prof. Henry Ma currently serves as Deputy Programme Leader of the Doctor of Design (DDes) programme, Leader of the Creativity and Design Education Lab at The Hong Kong Polytechnic University School of Design. Prof. Ma is"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-mirocha-lukasz-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/mirocha-lukasz/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/mirocha-lukasz/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/mirocha-lukasz/",
+      "title": "港理工设计学院 · Lukasz Mirocha 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "be45cb10e29d1d303ebe3de497851298bd8e9cc3c0b479c0f623858699d6158c",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-najafi-hossein-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/najafi-hossein/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/najafi-hossein/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/najafi-hossein/",
+      "title": "港理工设计学院 · Hossein Najafi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "351264700c630bc374d28d9e0888d01c5db2bfaa64004173e4ecbbd5d2406270",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-ng-sandy-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/ng-sandy/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/ng-sandy/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/ng-sandy/",
+      "title": "港理工设计学院 · Sandy Ng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6cd620cc4d627d9bc17c5f81dca3c5a77b72cb3686c2dedc434124deb37d790b",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Dr Sandy Ng is an art historian specializing in modern and contemporary Chinese art and visual culture. Her research investigates the complex intersections of gender, aesthetics, and identity in 20th-century China. She h"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-nitka-olgierd-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/nitka-olgierd/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/nitka-olgierd/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/nitka-olgierd/",
+      "title": "港理工设计学院 · Olgierd Nitka 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b81597f7a631177344f23d285ee2911eb40649f4a3c2d891f06bfdddf57b0926",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-oh-jae-eun-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/oh-jae-eun/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/oh-jae-eun/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/oh-jae-eun/",
+      "title": "港理工设计学院 · Jae-Eun Oh 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5f47f09b25be7648c203f8b481aa6533b0f56cae644a9f63b3c4e3af400589d4",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Dr. Jae-Eun Oh is Associate Professor and program leader for the BA (Hons) in Digital Media at The Hong Kong Polytechnic University School of Design. She received an MFA from the School of TV, Film and Media Department a"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-pan-horace-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/pan-horace/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/pan-horace/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/pan-horace/",
+      "title": "港理工设计学院 · Horace Pan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8a6c40f91d3a6533eb88ff98d78413a82ed527348868279f9810da679ef36742",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-park-hyunyim-shera-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/park-hyunyim-shera/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/park-hyunyim-shera/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/park-hyunyim-shera/",
+      "title": "港理工设计学院 · Shera Hyunyim Park 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7f0abf9416868bfc2bac4354524df6ca02bca8f850fc57d36ebf26fd9fb83e7d",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Prof. Shera Hyunyim Park is an Assistant Professor at The Hong Kong Polytechnic University School of Design. She is the founding programme leader of both the BA Service Design and the MDes Smart Service Design, and curre"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-park-jaehyun-jaden-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/park-jaehyun-jaden/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/park-jaehyun-jaden/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/park-jaehyun-jaden/",
+      "title": "港理工设计学院 · Jaehyun Jaden Park 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "03b930e71e86ed44bd76843a3df7e79e38506ff30c3f8f2940c147c5748767f8",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：* I am looking for new PhD students and Research Assistants to join my research team! As a socio-technical researcher, Dr Park’s research interest are condensed into three genres as interdisciplinary studies: (1) UX & Se"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-poon-charis-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/poon-charis/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/poon-charis/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/poon-charis/",
+      "title": "港理工设计学院 · Charis Poon 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6c14afb637ee97a80305c97608eb528c656062f41a56e5adb1bc3b6e489f0b90",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-shih-yi-teng-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/shih-yi-teng/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/shih-yi-teng/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/shih-yi-teng/",
+      "title": "港理工设计学院 · Yi-Teng Shih 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "45b7fb8dd319f742bad2e429dbb83fde1e13f7dff0f512ce43c05005514f6c67",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Dr Yi-Teng Shih has considerable industry experience and his portfolio ranges from consumer electronics to healthcare devices. These include projects for Brookstone, RadioShack, beurer, FORA and JustHerb so he has built "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-siu-man-leong-eric-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/siu-man-leong-eric/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/siu-man-leong-eric/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/siu-man-leong-eric/",
+      "title": "港理工设计学院 · Eric Siu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "04d12f6413d113d4a3f78589baa0cb9fa76158ababca09b8f1943a0792511292",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-siu-michael-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/siu-michael/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/siu-michael/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/siu-michael/",
+      "title": "港理工设计学院 · Kin Wai Michael Siu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1d0ffe1b711300c960cda993eef30aefabca10ebde20dd57b8ba8e2598333979",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Prof. Kin Wai Michael Siu is the endowed Eric C. Yim Professor in Inclusive Design and Chair Professor of Public Design. An established international authority at the intersection of technological innovation, engineering"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-sonntag-stefan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/sonntag-stefan/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/sonntag-stefan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/sonntag-stefan/",
+      "title": "港理工设计学院 · Stefan Sonntag 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7317e89dce9effbec5e1f53641df7997e072a69dfff5e4a2ce4a6b063f55adfa",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-vega-luis-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/vega-luis/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/vega-luis/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/vega-luis/",
+      "title": "港理工设计学院 · Luis Vega 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ce379165b4872f323f41291bdba823b1073e759c674dd8fcc13fa7700973a5cc",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Dr Luis Vega is a designer, researcher, and educator specializing in hands-on collaboration. With a focus on sociomaterial engagement, his work explores collective acts of making as sites of negotiation and inquiry. He r"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-vilchis-roberto-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/vilchis-roberto/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/vilchis-roberto/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/vilchis-roberto/",
+      "title": "港理工设计学院 · Roberto Vilchis 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "65e166cb53b427042aae3c3b8128694430f1007b6dca7b42c5d9060130b8e0f3",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-wang-hailiang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-hailiang/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-hailiang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-hailiang/",
+      "title": "港理工设计学院 · Hailiang Wang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "914371cefedab1796803c116e8242741aabf57b7266d87b3ce05be103590c60b",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Prof. Hailiang Wang is an Assistant Professor (Presidential Young Scholar) in the School of Design at The Hong Kong Polytechnic University. His research work mainly focuses on the application of human factors and ergonom"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-wang-larina-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-larina/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-larina/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-larina/",
+      "title": "港理工设计学院 · Larina Wang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f508f23e0c81f9772840880aab353d224381b4892dcb5f852b97fb2235304e2b",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-wang-norah-xiaolu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-norah-xiaolu/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-norah-xiaolu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-norah-xiaolu/",
+      "title": "港理工设计学院 · Norah Xiaolu Wang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e85f8a7501ebce299302e7b7bef45eafd497f2eacc4e5c5281f08389588170b9",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Dr Norah Wang’s research centers on three interdisciplinary areas: Social Innovation, Social Design, particularly the use of Living Lab methodology; Commons, Social Sustainability, Regeneration; Socio-technical Transitio"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-wang-stephen-jia-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-stephen-jia/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-stephen-jia/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-stephen-jia/",
+      "title": "港理工设计学院 · Stephen J. Wang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0bbed36f7ab90c50631c93959500ad52d38abbeeef486c0989d28eb593e56ef5",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Prof. Stephen J. Wang (PhD MA M.Eng BA, SFHEA) is Full Professor in UX Design & Design Intelligence at School of Design and Scheme Leader of Master of Design. He is currently appointed as Distinguished Visiting Professor"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-wei-huaxin-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/wei-huaxin/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wei-huaxin/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wei-huaxin/",
+      "title": "港理工设计学院 · Huaxin Wei 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b8b58a469032644001a01cb248a894f8b02d1c97ede95d334ae4b28f4bc7635d",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Huaxin Wei is an associate professor in the School of Design of The Hong Kong Polytechnic University where she teaches interaction design and game design. Her research centres on meaningful interactive experiences and in"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-woo-eunji-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/woo-eunji/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/woo-eunji/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/woo-eunji/",
+      "title": "港理工设计学院 · Eunji Woo 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "eb1931de662705a9032652b38b33343f4933839d278b56a603f6e5c0a488e5d1",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-yim-eric-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/yim-eric/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yim-eric/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yim-eric/",
+      "title": "港理工设计学院 · Eric Yim, JP 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0cd7a21adab701366fe39277452e3e7355f3132249687ea78b71a9f2dcd720e2",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-yip-chi-wing-alan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/yip-chi-wing-alan/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yip-chi-wing-alan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yip-chi-wing-alan/",
+      "title": "港理工设计学院 · Alan Yip 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ca440cc824d365d364f3cb693716f2d3149bfb7570053bbc0ac43895daf06081",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-yiu-man-to-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/yiu-man-to/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yiu-man-to/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yiu-man-to/",
+      "title": "港理工设计学院 · Man To Yiu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "91d5f1ff699908ed85c3147713a177a0fe8d7a10c7a300c4d2c73307014cb9ad",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Program"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-yu-junnan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/yu-junnan/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yu-junnan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yu-junnan/",
+      "title": "港理工设计学院 · Junnan Yu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "eec7c5c56e6cb7e5c9496e6d03124f25910ec3773a9a5856a3ce120b153bd7a8",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Dr Junnan Yu is an Assistant Professor in the School of Design at The Hong Kong Polytechnic University, where he directs the Little Design Group. He is a design and child-computer interaction scholar working across Desig"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-zhang-feiran-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/zhang-feiran/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/zhang-feiran/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/zhang-feiran/",
+      "title": "港理工设计学院 · Feiran Zhang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "de45e343b3a593e9992b8ed88c004d4ab66f0692fe3170cfe66e089fc40b8389",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Dr Feiran Zhang is currently a Research Assistant Professor at the School of Design at The Hong Kong Polytechnic University (PolyU). Previously, Dr Zhang was an ERCIM fellow and postdoctoral researcher at the Department "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-zhibin-zhou-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/zhibin-zhou/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/zhibin-zhou/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/zhibin-zhou/",
+      "title": "港理工设计学院 · Zhibin Zhou 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a56ebc45441c771eae6b1b3b9063f401d4892e9bf94aa47403950a1bd0a1ad5a",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Human-AI Interaction Design Methodology/Tools for AI-enhanced UX PolyU Scholars Hub Biography Dr Zhibin Zhou is currently an Assistant Professor (Presidential Young Scholar) at the School of Design, Hong Kong Polytechnic"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sd-zhu-wangda-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/zhu-wangda/",
+      "originalUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/zhu-wangda/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/zhu-wangda/",
+      "title": "港理工设计学院 · Wangda Zhu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b0e067a60c85747dee6b5b3cf715c10e49b8bf5c4d01b00bd39f91b13d4bbb24",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Dr Wangda Zhu is a doctoral supervisor in interaction design at The Hong Kong Polytechnic University. He received his Ph.D. in Human-Centered Design and M.Arch. from Cornell University, and his B.Eng. and B.Arch. from Zh"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "polyu-sd-academic-staff",
+      "universityId": "polyu",
+      "unit": "设计学院（School of Design）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/",
+      "sourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Academic Staff 页面共 63 条链接：63 位已逐页实读核验入库/关联，0 条未返回正文暂标未读。",
+      "profileLinksObserved": 63,
+      "census": {
+        "observedTotal": 63,
+        "profilesRead": 63,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Gerhard Bruyns",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/bruyns-gerhardes/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-bruyns-gerhardes-profile-20261203",
+            "facultyId": "polyu-sd-bruyns-gerhardes"
+          },
+          {
+            "name": "Angus Donald Campbell",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/campbell-angus-donald/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-campbell-angus-donald-profile-20261203",
+            "facultyId": "polyu-sd-campbell-angus-donald"
+          },
+          {
+            "name": "Amelie Y. K. Chan",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chan-amelie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-chan-amelie-profile-20261203",
+            "facultyId": "polyu-sd-chan-amelie"
+          },
+          {
+            "name": "Kam Fai Chan",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chan-kam-fai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-chan-kam-fai-profile-20261203",
+            "facultyId": "polyu-sd-chan-kam-fai"
+          },
+          {
+            "name": "Michael Chan",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chan-michael/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-chan-michael-profile-20261203",
+            "facultyId": "review-polyu-34bd4ce7cb3288"
+          },
+          {
+            "name": "Marc Chataigner",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chataigner-marc/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-chataigner-marc-profile-20261203",
+            "facultyId": "polyu-sd-chataigner-marc"
+          },
+          {
+            "name": "Yang Chen",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chen-yang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-chen-yang-profile-20261203",
+            "facultyId": "polyu-sd-chen-yang"
+          },
+          {
+            "name": "Chun Hei Cheng",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/cheng-chun-hei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-cheng-chun-hei-profile-20261203",
+            "facultyId": "polyu-sd-cheng-chun-hei"
+          },
+          {
+            "name": "Step Cheung",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/cheung-step/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-cheung-step-profile-20261203",
+            "facultyId": "polyu-sd-cheung-step"
+          },
+          {
+            "name": "Scott Chin",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chin-scott/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-chin-scott-profile-20261203",
+            "facultyId": "polyu-sd-chin-scott"
+          },
+          {
+            "name": "Donald Choi, JP",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/choi-donald/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-choi-donald-profile-20261203",
+            "facultyId": "polyu-sd-choi-donald"
+          },
+          {
+            "name": "Sunny Choi",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/choi-hee-sun-sunny/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-choi-hee-sun-sunny-profile-20261203",
+            "facultyId": "polyu-sd-choi-hee-sun-sunny"
+          },
+          {
+            "name": "Clifford Sze Tsan Choy",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/choy-clifford/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-choy-clifford-profile-20261203",
+            "facultyId": "polyu-sd-choy-clifford"
+          },
+          {
+            "name": "Joel Cunningham",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/cunningham-austin-joel/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-cunningham-austin-joel-profile-20261203",
+            "facultyId": "polyu-sd-cunningham-austin-joel"
+          },
+          {
+            "name": "Henry B.L. Duh",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/duh-bl-henry/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-duh-bl-henry-profile-20261203",
+            "facultyId": "polyu-sd-duh-bl-henry"
+          },
+          {
+            "name": "Luke Feast",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/feast-luke/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-feast-luke-profile-20261203",
+            "facultyId": "polyu-sd-feast-luke"
+          },
+          {
+            "name": "Laurent Gutierrez",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/gutierrez-laurent/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-gutierrez-laurent-profile-20261203",
+            "facultyId": "polyu-sd-gutierrez-laurent"
+          },
+          {
+            "name": "James Roha Halliwell",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/halliwell-james/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-halliwell-james-profile-20261203",
+            "facultyId": "polyu-sd-halliwell-james"
+          },
+          {
+            "name": "Jeffrey C. F. Ho",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/ho-jeffrey/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-ho-jeffrey-profile-20261203",
+            "facultyId": "polyu-sd-ho-jeffrey"
+          },
+          {
+            "name": "Johan F. Hoorn",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/hoorn-johan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-hoorn-johan-profile-20261203",
+            "facultyId": "polyu-fcms-8cf71bc59b5e48"
+          },
+          {
+            "name": "Francis Hung",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/hung-francis/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-hung-francis-profile-20261203",
+            "facultyId": "polyu-sd-hung-francis"
+          },
+          {
+            "name": "Alan Kan",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/kan-alan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-kan-alan-profile-20261203",
+            "facultyId": "polyu-sd-kan-alan"
+          },
+          {
+            "name": "Anthony Kong",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/kong-pui-keung-anthony/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-kong-pui-keung-anthony-profile-20261203",
+            "facultyId": "polyu-sd-kong-pui-keung-anthony"
+          },
+          {
+            "name": "Brian Kwok",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/kwok-brian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-kwok-brian-profile-20261203",
+            "facultyId": "polyu-sd-kwok-brian"
+          },
+          {
+            "name": "Martin Lau",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lau-wai-keung-martin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-lau-wai-keung-martin-profile-20261203",
+            "facultyId": "polyu-sd-lau-wai-keung-martin"
+          },
+          {
+            "name": "Brian Lee",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lee-brian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-lee-brian-profile-20261203",
+            "facultyId": "polyu-sd-lee-brian"
+          },
+          {
+            "name": "Kun-Pyo Lee",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lee-kun-pyo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-lee-kun-pyo-profile-20261203",
+            "facultyId": "polyu-sd-lee-kun-pyo"
+          },
+          {
+            "name": "Benny Leong",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/leong-benny/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-leong-benny-profile-20261203",
+            "facultyId": "polyu-sd-leong-benny"
+          },
+          {
+            "name": "Dominicus Leung",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/leung-dominicus/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-leung-dominicus-profile-20261203",
+            "facultyId": "polyu-sd-leung-dominicus"
+          },
+          {
+            "name": "Sylvia Xihui Liu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/liu-sylvia/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-liu-sylvia-profile-20261203",
+            "facultyId": "polyu-sd-liu-sylvia"
+          },
+          {
+            "name": "Paul Lo",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lo-paul/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-lo-paul-profile-20261203",
+            "facultyId": "polyu-sd-lo-paul"
+          },
+          {
+            "name": "Sky Lo",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lo-sky/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-lo-sky-profile-20261203",
+            "facultyId": "review-polyu-67ab4c91c55be0"
+          },
+          {
+            "name": "Qiuyu Luca Lu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lu-qiuyu-luca/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-lu-qiuyu-luca-profile-20261203",
+            "facultyId": "polyu-sd-lu-qiuyu-luca"
+          },
+          {
+            "name": "Yan Tina Luximon",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/luximon-tina/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-luximon-tina-profile-20261203",
+            "facultyId": "polyu-sd-luximon-tina"
+          },
+          {
+            "name": "Henry Ma",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/ma-henry/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-ma-henry-profile-20261203",
+            "facultyId": "polyu-sd-ma-henry"
+          },
+          {
+            "name": "Lukasz Mirocha",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/mirocha-lukasz/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-mirocha-lukasz-profile-20261203",
+            "facultyId": "polyu-sd-mirocha-lukasz"
+          },
+          {
+            "name": "Hossein Najafi",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/najafi-hossein/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-najafi-hossein-profile-20261203",
+            "facultyId": "polyu-sd-najafi-hossein"
+          },
+          {
+            "name": "Sandy Ng",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/ng-sandy/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-ng-sandy-profile-20261203",
+            "facultyId": "polyu-sd-ng-sandy"
+          },
+          {
+            "name": "Olgierd Nitka",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/nitka-olgierd/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-nitka-olgierd-profile-20261203",
+            "facultyId": "polyu-sd-nitka-olgierd"
+          },
+          {
+            "name": "Jae-Eun Oh",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/oh-jae-eun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-oh-jae-eun-profile-20261203",
+            "facultyId": "polyu-sd-oh-jae-eun"
+          },
+          {
+            "name": "Horace Pan",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/pan-horace/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-pan-horace-profile-20261203",
+            "facultyId": "polyu-sd-pan-horace"
+          },
+          {
+            "name": "Shera Hyunyim Park",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/park-hyunyim-shera/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-park-hyunyim-shera-profile-20261203",
+            "facultyId": "polyu-sd-park-hyunyim-shera"
+          },
+          {
+            "name": "Jaehyun Jaden Park",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/park-jaehyun-jaden/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-park-jaehyun-jaden-profile-20261203",
+            "facultyId": "polyu-sd-park-jaehyun-jaden"
+          },
+          {
+            "name": "Charis Poon",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/poon-charis/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-poon-charis-profile-20261203",
+            "facultyId": "polyu-sd-poon-charis"
+          },
+          {
+            "name": "Yi-Teng Shih",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/shih-yi-teng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-shih-yi-teng-profile-20261203",
+            "facultyId": "polyu-sd-shih-yi-teng"
+          },
+          {
+            "name": "Eric Siu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/siu-man-leong-eric/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-siu-man-leong-eric-profile-20261203",
+            "facultyId": "polyu-sd-siu-man-leong-eric"
+          },
+          {
+            "name": "Kin Wai Michael Siu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/siu-michael/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-siu-michael-profile-20261203",
+            "facultyId": "polyu-sd-siu-michael"
+          },
+          {
+            "name": "Stefan Sonntag",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/sonntag-stefan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-sonntag-stefan-profile-20261203",
+            "facultyId": "polyu-sd-sonntag-stefan"
+          },
+          {
+            "name": "Luis Vega",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/vega-luis/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-vega-luis-profile-20261203",
+            "facultyId": "polyu-sd-vega-luis"
+          },
+          {
+            "name": "Roberto Vilchis",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/vilchis-roberto/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-vilchis-roberto-profile-20261203",
+            "facultyId": "polyu-sd-vilchis-roberto"
+          },
+          {
+            "name": "Hailiang Wang",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-hailiang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-wang-hailiang-profile-20261203",
+            "facultyId": "polyu-sd-wang-hailiang"
+          },
+          {
+            "name": "Larina Wang",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-larina/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-wang-larina-profile-20261203",
+            "facultyId": "polyu-sd-wang-larina"
+          },
+          {
+            "name": "Norah Xiaolu Wang",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-norah-xiaolu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-wang-norah-xiaolu-profile-20261203",
+            "facultyId": "polyu-sd-wang-norah-xiaolu"
+          },
+          {
+            "name": "Stephen J. Wang",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-stephen-jia/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-wang-stephen-jia-profile-20261203",
+            "facultyId": "polyu-sd-wang-stephen-jia"
+          },
+          {
+            "name": "Huaxin Wei",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wei-huaxin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-wei-huaxin-profile-20261203",
+            "facultyId": "polyu-sd-wei-huaxin"
+          },
+          {
+            "name": "Eunji Woo",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/woo-eunji/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-woo-eunji-profile-20261203",
+            "facultyId": "polyu-sd-woo-eunji"
+          },
+          {
+            "name": "Eric Yim, JP",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yim-eric/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-yim-eric-profile-20261203",
+            "facultyId": "polyu-sd-yim-eric"
+          },
+          {
+            "name": "Alan Yip",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yip-chi-wing-alan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-yip-chi-wing-alan-profile-20261203",
+            "facultyId": "polyu-sd-yip-chi-wing-alan"
+          },
+          {
+            "name": "Man To Yiu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yiu-man-to/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-yiu-man-to-profile-20261203",
+            "facultyId": "polyu-sd-yiu-man-to"
+          },
+          {
+            "name": "Junnan Yu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yu-junnan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-yu-junnan-profile-20261203",
+            "facultyId": "polyu-sd-yu-junnan"
+          },
+          {
+            "name": "Feiran Zhang",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/zhang-feiran/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-zhang-feiran-profile-20261203",
+            "facultyId": "polyu-sd-zhang-feiran"
+          },
+          {
+            "name": "Zhibin Zhou",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/zhibin-zhou/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-zhibin-zhou-profile-20261203",
+            "facultyId": "polyu-sd-zhibin-zhou"
+          },
+          {
+            "name": "Wangda Zhu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/zhu-wangda/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sd-zhu-wangda-profile-20261203",
+            "facultyId": "polyu-sd-zhu-wangda"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "设计学院（School of Design）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/sd/people/academic-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "scopeNote": "63 条中 63 位逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "polyu-sd-bruyns-gerhardes",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Gerhard Bruyns",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/bruyns-gerhardes/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/bruyns-gerhardes/",
+      "summary": "官网研究概述：Dr Ir Gerhard Bruyns is an architect and urbanist. He is Associate Dean (Academic Programmes), Professor and Director of RPg Studies at The Hong Kong Polytechnic University, School of Design, Hong Kong SAR. Previously he held tenure at the ",
+      "researchKeywords": [
+        "School"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-bruyns-gerhardes-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-bruyns-gerhardes-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-bruyns-gerhardes-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-campbell-angus-donald",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Angus Donald Campbell",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/campbell-angus-donald/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/campbell-angus-donald/",
+      "summary": "官网研究概述：Prof. Angus Donald Campbell is a designer, educator and researcher who critically explores the power of design to creatively, collaboratively and sustainably innovate at the complex nexus of social, technological and ecological systems. He ",
+      "researchKeywords": [
+        "Prof. Angus Donald Campbell is a designer",
+        "collaboratively and sustainably innovate at the comple"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-campbell-angus-donald-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-campbell-angus-donald-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-campbell-angus-donald-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-chan-amelie",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Amelie Y. K. Chan",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chan-amelie/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chan-amelie/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-chan-amelie-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-chan-amelie-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-chan-amelie-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-chan-kam-fai",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Kam Fai Chan",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chan-kam-fai/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chan-kam-fai/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-chan-kam-fai-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-chan-kam-fai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-chan-kam-fai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-chataigner-marc",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Marc Chataigner",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chataigner-marc/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chataigner-marc/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-chataigner-marc-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-chataigner-marc-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-chataigner-marc-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-chen-yang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Yang Chen",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chen-yang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chen-yang/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-chen-yang-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-chen-yang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-chen-yang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-cheng-chun-hei",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Chun Hei Cheng",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/cheng-chun-hei/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/cheng-chun-hei/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-cheng-chun-hei-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-cheng-chun-hei-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-cheng-chun-hei-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-cheung-step",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Step Cheung",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/cheung-step/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/cheung-step/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-cheung-step-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-cheung-step-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-cheung-step-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-chin-scott",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Scott Chin",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chin-scott/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/chin-scott/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-chin-scott-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-chin-scott-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-chin-scott-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-choi-donald",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Donald Choi, JP",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/choi-donald/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/choi-donald/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-choi-donald-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-choi-donald-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-choi-donald-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-choi-hee-sun-sunny",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Sunny Choi",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/choi-hee-sun-sunny/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/choi-hee-sun-sunny/",
+      "summary": "官网研究概述：Dr Sunny Choi has been working at the Hong Kong Polytechnic University since 2020. Her education includes a BA from RMIT University, an MA from the Architectural Association School of Architecture, an MPhil from University College London, a",
+      "researchKeywords": [
+        "an MA from the Architectural Association School"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-choi-hee-sun-sunny-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-choi-hee-sun-sunny-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-choi-hee-sun-sunny-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-choy-clifford",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Clifford Sze Tsan Choy",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/choy-clifford/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/choy-clifford/",
+      "summary": "官网研究概述：Dr. Clifford CHOY received his BEng (Hons) and PhD in 1992 and 1998 respectively. From mid 1997 till end of 1999, he worked in a local software company in developing mission critical business applications and Internet applications for compa",
+      "researchKeywords": [
+        "he worked in a local software company in developing mission critic"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-choy-clifford-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-choy-clifford-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-choy-clifford-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-cunningham-austin-joel",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Joel Cunningham",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/cunningham-austin-joel/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/cunningham-austin-joel/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-cunningham-austin-joel-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-cunningham-austin-joel-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-cunningham-austin-joel-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-duh-bl-henry",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Henry B.L. Duh",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/duh-bl-henry/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/duh-bl-henry/",
+      "summary": "官网研究概述：Prof. Henry B.L. Duh is the Interim Dean, Director of HK PolyU Research Centre for Cultural and Art Technology, Director of HK PolyU Creative Technology Research Centre (Beijing), Director of HK PolyU-NVIDIA Joint Research Centre, and Full ",
+      "researchKeywords": [
+        "Prof. Henry B.L. Duh is the Interim Dean",
+        "Director of HK PolyU Research Centre for Cultural and Art Technology",
+        "Director of HK PolyU Creative Technology Research Centre (Beijing)"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-duh-bl-henry-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-duh-bl-henry-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-duh-bl-henry-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-feast-luke",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Luke Feast",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/feast-luke/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/feast-luke/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-feast-luke-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-feast-luke-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-feast-luke-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-gutierrez-laurent",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Laurent Gutierrez",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/gutierrez-laurent/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/gutierrez-laurent/",
+      "summary": "官网研究概述：The relation between bodies and territories. Geographical navigations of both real and imaginary territories include processes and techniques of mapping, such as observation, collection, cataloging and representation; as well as strategic a",
+      "researchKeywords": [
+        "such as observation",
+        "colle"
+      ],
+      "topics": [
+        "计算机视觉"
+      ],
+      "sourceIds": [
+        "polyu-sd-gutierrez-laurent-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-gutierrez-laurent-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-gutierrez-laurent-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-halliwell-james",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "James Roha Halliwell",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/halliwell-james/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/halliwell-james/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-halliwell-james-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-halliwell-james-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-halliwell-james-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-ho-jeffrey",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Jeffrey C. F. Ho",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/ho-jeffrey/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/ho-jeffrey/",
+      "summary": "官网研究概述：Jeffrey Ho has been interested in adopting social science concepts to interaction designs that influence people’s attitude and behavior. Lately, He has been exploring possibilities with virtual reality (VR). His latest works focuses on the ",
+      "researchKeywords": [
+        "He has been exploring possibilities"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-ho-jeffrey-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-ho-jeffrey-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-ho-jeffrey-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-hung-francis",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Francis Hung",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/hung-francis/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/hung-francis/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-hung-francis-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-hung-francis-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-hung-francis-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-kan-alan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Alan Kan",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/kan-alan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/kan-alan/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-kan-alan-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-kan-alan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-kan-alan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-kong-pui-keung-anthony",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Anthony Kong",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/kong-pui-keung-anthony/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/kong-pui-keung-anthony/",
+      "summary": "官网研究概述：Prof. Anthony Kong is an Assistant Professor at School of Design, The Hong Kong Polytechnic University with extensive expertise in the transdisciplinary fields of design, technology, and service, he brings a wealth of knowledge to his role.",
+      "researchKeywords": [
+        "Prof. Anthony Kong is an Assistant Professor at School of Design",
+        "technolog"
+      ],
+      "topics": [
+        "人工智能",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-kong-pui-keung-anthony-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-kong-pui-keung-anthony-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-kong-pui-keung-anthony-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-kwok-brian",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Brian Kwok",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/kwok-brian/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/kwok-brian/",
+      "summary": "官网研究概述：Brian Kwok is Associate Professor at the School of Design of the Hong Kong Polytechnic University (PolyU). He has more than a decade of teaching experience in design-related subjects, which includes ten years of post-qualification universit",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-kwok-brian-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-kwok-brian-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-kwok-brian-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-lau-wai-keung-martin",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Martin Lau",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lau-wai-keung-martin/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lau-wai-keung-martin/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-lau-wai-keung-martin-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-lau-wai-keung-martin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-lau-wai-keung-martin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-lee-brian",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Brian Lee",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lee-brian/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lee-brian/",
+      "summary": "官网研究概述：Prof. Brian Lee is Assistant Dean (Resources & Infrastructure), an Associate Professor, Leader of Asian Lifestyle Design Lab, and Programme Leader of BA (Hons) in Product Design at Hong Kong Polytechnic University. He researches and teaches",
+      "researchKeywords": [
+        "Prof. Brian Lee is Assistant Dean (Resources & Infrastructure)",
+        "an Associate Professor",
+        "Leader of Asian Lifestyle Design Lab",
+        "and Programme Leader of BA (Hons) in Product Design at"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-lee-brian-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-lee-brian-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-lee-brian-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-lee-kun-pyo",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Kun-Pyo Lee",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lee-kun-pyo/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lee-kun-pyo/",
+      "summary": "官网研究概述：Prof. Kun-Pyo Lee graduated from the Chung-Ang University with a Bachelor of Fine Art degree. He then received a Master’s degree of Science in Design from the Institute of Design at the Illinois Institute of Technology in USA where he was o",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-lee-kun-pyo-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-lee-kun-pyo-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-lee-kun-pyo-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-leong-benny",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Benny Leong",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/leong-benny/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/leong-benny/",
+      "summary": "官网研究概述：Benny Leong is the Professor of Practice (Design Practice) in the School of Design at the Hong Kong Polytechnic University. Before rejoining PolyU Design, he once served the School as Assistant Professor, Leaders of the Asian Lifestyle Desi",
+      "researchKeywords": [
+        "he once served the School"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-leong-benny-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-leong-benny-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-leong-benny-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-leung-dominicus",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Dominicus Leung",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/leung-dominicus/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/leung-dominicus/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-leung-dominicus-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-leung-dominicus-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-leung-dominicus-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-liu-sylvia",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Sylvia Xihui Liu",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/liu-sylvia/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/liu-sylvia/",
+      "summary": "官网研究概述：With a wealth of industrial experience in design and management and a PhD degree in Design, Dr. Liu focuses on managing design in a business context. In 2020, her research impact case was evaluated as 4-stars in Research Assessment Exercise",
+      "researchKeywords": [
+        "Dr. Liu focuses on managing design in a business context. In 2020",
+        "her research impact c"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-liu-sylvia-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-liu-sylvia-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-liu-sylvia-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-lo-paul",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Paul Lo",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lo-paul/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lo-paul/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-lo-paul-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-lo-paul-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-lo-paul-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-lu-qiuyu-luca",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Qiuyu Luca Lu",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lu-qiuyu-luca/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/lu-qiuyu-luca/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-lu-qiuyu-luca-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-lu-qiuyu-luca-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-lu-qiuyu-luca-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-luximon-tina",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Yan Tina Luximon",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/luximon-tina/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/luximon-tina/",
+      "summary": "官网研究概述：Prof. Yan Tina Luximon is the Associate Dean (Research) and a Full Professor in School of Design at The Hong Kong Polytechnic University. She serves as Chair of School Research Committee, Leader for Asian Ergonomics Design Lab (AEDLAB), Dep",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人机交互"
+      ],
+      "sourceIds": [
+        "polyu-sd-luximon-tina-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-luximon-tina-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-luximon-tina-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-ma-henry",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Henry Ma",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/ma-henry/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/ma-henry/",
+      "summary": "官网研究概述：Prof. Henry Ma currently serves as Deputy Programme Leader of the Doctor of Design (DDes) programme, Leader of the Creativity and Design Education Lab at The Hong Kong Polytechnic University School of Design. Prof. Ma is also Visiting Profe",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-ma-henry-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-ma-henry-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-ma-henry-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-mirocha-lukasz",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Lukasz Mirocha",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/mirocha-lukasz/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/mirocha-lukasz/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-mirocha-lukasz-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-mirocha-lukasz-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-mirocha-lukasz-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-najafi-hossein",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Hossein Najafi",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/najafi-hossein/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/najafi-hossein/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-najafi-hossein-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-najafi-hossein-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-najafi-hossein-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-ng-sandy",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Sandy Ng",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/ng-sandy/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/ng-sandy/",
+      "summary": "官网研究概述：Dr Sandy Ng is an art historian specializing in modern and contemporary Chinese art and visual culture. Her research investigates the complex intersections of gender, aesthetics, and identity in 20th-century China. She holds a PhD from the ",
+      "researchKeywords": [
+        "aesthetics"
+      ],
+      "topics": [
+        "计算机视觉",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-ng-sandy-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-ng-sandy-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-ng-sandy-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-nitka-olgierd",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Olgierd Nitka",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/nitka-olgierd/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/nitka-olgierd/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-nitka-olgierd-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-nitka-olgierd-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-nitka-olgierd-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-oh-jae-eun",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Jae-Eun Oh",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/oh-jae-eun/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/oh-jae-eun/",
+      "summary": "官网研究概述：Dr. Jae-Eun Oh is Associate Professor and program leader for the BA (Hons) in Digital Media at The Hong Kong Polytechnic University School of Design. She received an MFA from the School of TV, Film and Media Department at UCLA (University o",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-oh-jae-eun-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-oh-jae-eun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-oh-jae-eun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-pan-horace",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Horace Pan",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/pan-horace/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/pan-horace/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-pan-horace-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-pan-horace-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-pan-horace-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-park-hyunyim-shera",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Shera Hyunyim Park",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/park-hyunyim-shera/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/park-hyunyim-shera/",
+      "summary": "官网研究概述：Prof. Shera Hyunyim Park is an Assistant Professor at The Hong Kong Polytechnic University School of Design. She is the founding programme leader of both the BA Service Design and the MDes Smart Service Design, and currently serves as the S",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-park-hyunyim-shera-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-park-hyunyim-shera-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-park-hyunyim-shera-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-park-jaehyun-jaden",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Jaehyun Jaden Park",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/park-jaehyun-jaden/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/park-jaehyun-jaden/",
+      "summary": "官网研究概述：* I am looking for new PhD students and Research Assistants to join my research team! As a socio-technical researcher, Dr Park’s research interest are condensed into three genres as interdisciplinary studies: (1) UX & Service Design, Entrep",
+      "researchKeywords": [
+        "Dr Park’s research interest are condensed into three genres a"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-park-jaehyun-jaden-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-park-jaehyun-jaden-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-park-jaehyun-jaden-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-poon-charis",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Charis Poon",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/poon-charis/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/poon-charis/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-poon-charis-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-poon-charis-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-poon-charis-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-shih-yi-teng",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Yi-Teng Shih",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/shih-yi-teng/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/shih-yi-teng/",
+      "summary": "官网研究概述：Dr Yi-Teng Shih has considerable industry experience and his portfolio ranges from consumer electronics to healthcare devices. These include projects for Brookstone, RadioShack, beurer, FORA and JustHerb so he has built design project colla",
+      "researchKeywords": [
+        "RadioShack"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-sd-shih-yi-teng-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-shih-yi-teng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-shih-yi-teng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-siu-man-leong-eric",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Eric Siu",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/siu-man-leong-eric/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/siu-man-leong-eric/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-siu-man-leong-eric-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-siu-man-leong-eric-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-siu-man-leong-eric-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-siu-michael",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Kin Wai Michael Siu",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/siu-michael/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/siu-michael/",
+      "summary": "官网研究概述：Prof. Kin Wai Michael Siu is the endowed Eric C. Yim Professor in Inclusive Design and Chair Professor of Public Design. An established international authority at the intersection of technological innovation, engineering, and human-centred ",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-sd-siu-michael-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-siu-michael-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-siu-michael-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-sonntag-stefan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Stefan Sonntag",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/sonntag-stefan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/sonntag-stefan/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-sonntag-stefan-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-sonntag-stefan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-sonntag-stefan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-vega-luis",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Luis Vega",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/vega-luis/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/vega-luis/",
+      "summary": "官网研究概述：Dr Luis Vega is a designer, researcher, and educator specializing in hands-on collaboration. With a focus on sociomaterial engagement, his work explores collective acts of making as sites of negotiation and inquiry. He received his PhD from",
+      "researchKeywords": [
+        "Dr Luis Vega is a designer",
+        "researcher",
+        "his work explores collective acts of making a"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-vega-luis-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-vega-luis-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-vega-luis-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-vilchis-roberto",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Roberto Vilchis",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/vilchis-roberto/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/vilchis-roberto/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-vilchis-roberto-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-vilchis-roberto-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-vilchis-roberto-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-wang-hailiang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Hailiang Wang",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-hailiang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-hailiang/",
+      "summary": "官网研究概述：Prof. Hailiang Wang is an Assistant Professor (Presidential Young Scholar) in the School of Design at The Hong Kong Polytechnic University. His research work mainly focuses on the application of human factors and ergonomics, smart technolog",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "polyu-sd-wang-hailiang-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-wang-hailiang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-wang-hailiang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-wang-larina",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Larina Wang",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-larina/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-larina/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-wang-larina-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-wang-larina-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-wang-larina-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-wang-norah-xiaolu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Norah Xiaolu Wang",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-norah-xiaolu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-norah-xiaolu/",
+      "summary": "官网研究概述：Dr Norah Wang’s research centers on three interdisciplinary areas: Social Innovation, Social Design, particularly the use of Living Lab methodology; Commons, Social Sustainability, Regeneration; Socio-technical Transitions and Impact Econom",
+      "researchKeywords": [
+        "Social Design",
+        "particularly the use of Living Lab methodology",
+        "Commons",
+        "Social Sustainability"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-wang-norah-xiaolu-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-wang-norah-xiaolu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-wang-norah-xiaolu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-wang-stephen-jia",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Stephen J. Wang",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-stephen-jia/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wang-stephen-jia/",
+      "summary": "官网研究概述：Prof. Stephen J. Wang (PhD MA M.Eng BA, SFHEA) is Full Professor in UX Design & Design Intelligence at School of Design and Scheme Leader of Master of Design. He is currently appointed as Distinguished Visiting Professor of Tsinghua Univers",
+      "researchKeywords": [
+        "Prof. Stephen J. Wang (PhD MA M.Eng BA"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-wang-stephen-jia-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-wang-stephen-jia-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-wang-stephen-jia-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-wei-huaxin",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Huaxin Wei",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wei-huaxin/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/wei-huaxin/",
+      "summary": "官网研究概述：Huaxin Wei is an associate professor in the School of Design of The Hong Kong Polytechnic University where she teaches interaction design and game design. Her research centres on meaningful interactive experiences and investigates the ways ",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人机交互"
+      ],
+      "sourceIds": [
+        "polyu-sd-wei-huaxin-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-wei-huaxin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-wei-huaxin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-woo-eunji",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Eunji Woo",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/woo-eunji/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/woo-eunji/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-woo-eunji-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-woo-eunji-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-woo-eunji-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-yim-eric",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Eric Yim, JP",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yim-eric/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yim-eric/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-yim-eric-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-yim-eric-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-yim-eric-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-yip-chi-wing-alan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Alan Yip",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yip-chi-wing-alan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yip-chi-wing-alan/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-yip-chi-wing-alan-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-yip-chi-wing-alan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-yip-chi-wing-alan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-yiu-man-to",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Man To Yiu",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yiu-man-to/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yiu-man-to/",
+      "summary": "官网研究概述：PolyU Design Our History Brand Guide Jockey Club Innovation Tower Facilities and Resources Careers at PolyU Design Contact Us Study Study at PolyU Design Admissions BA (Hons) Scheme in Design 4-year Undergraduate Programmes - Senior Year Ta",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sd-yiu-man-to-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-yiu-man-to-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-yiu-man-to-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-yu-junnan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Junnan Yu",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yu-junnan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/yu-junnan/",
+      "summary": "官网研究概述：Dr Junnan Yu is an Assistant Professor in the School of Design at The Hong Kong Polytechnic University, where he directs the Little Design Group. He is a design and child-computer interaction scholar working across Design, Human-Computer In",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人机交互"
+      ],
+      "sourceIds": [
+        "polyu-sd-yu-junnan-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-yu-junnan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-yu-junnan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-zhang-feiran",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Feiran Zhang",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/zhang-feiran/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/zhang-feiran/",
+      "summary": "官网研究概述：Dr Feiran Zhang is currently a Research Assistant Professor at the School of Design at The Hong Kong Polytechnic University (PolyU). Previously, Dr Zhang was an ERCIM fellow and postdoctoral researcher at the Department of Computer Science ",
+      "researchKeywords": [
+        "Dr Zhang was an ERCIM fellow and po"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-zhang-feiran-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-zhang-feiran-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-zhang-feiran-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-zhibin-zhou",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Zhibin Zhou",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/zhibin-zhou/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/zhibin-zhou/",
+      "summary": "官网研究概述：Human-AI Interaction Design Methodology/Tools for AI-enhanced UX PolyU Scholars Hub Biography Dr Zhibin Zhou is currently an Assistant Professor (Presidential Young Scholar) at the School of Design, Hong Kong Polytechnic University (PolyU),",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-sd-zhibin-zhou-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-zhibin-zhou-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-zhibin-zhou-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sd-zhu-wangda",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "name": "Wangda Zhu",
+      "department": "设计学院（School of Design）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/zhu-wangda/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sd/people/academic-staff/zhu-wangda/",
+      "summary": "官网研究概述：Dr Wangda Zhu is a doctoral supervisor in interaction design at The Hong Kong Polytechnic University. He received his Ph.D. in Human-Centered Design and M.Arch. from Cornell University, and his B.Eng. and B.Arch. from Zhejiang University. B",
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "polyu-sd-zhu-wangda-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-zhu-wangda-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sd-zhu-wangda-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "review-polyu-34bd4ce7cb3288",
+      "sourceIds": [
+        "polyu-sd-chan-michael-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-chan-michael-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "polyu-fcms-8cf71bc59b5e48",
+      "sourceIds": [
+        "polyu-sd-hoorn-johan-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-hoorn-johan-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "researchKeywords": [
+        "Johan F. Hoorn holds two PhD degrees"
+      ],
+      "topics": [
+        "设计与创意"
+      ]
+    },
+    {
+      "id": "review-polyu-67ab4c91c55be0",
+      "sourceIds": [
+        "polyu-sd-lo-sky-profile-20261203",
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sd-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sd-lo-sky-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "polyu-8"
+      ],
+      "researchKeywords": [
+        "School of Design"
+      ],
+      "topics": [
+        "计算机视觉"
+      ]
+    }
+  ]
+}
