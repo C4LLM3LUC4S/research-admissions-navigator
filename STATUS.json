@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a92",
-  "stage": "突破 5,550+ 导师与 222 份名录：港科大广州教育科学学院、港大建筑学院全4系、港中大（深圳）公共政策与音乐学院 511 位教职补齐",
+  "version": "0.1.0a93",
+  "stage": "突破 5,760+ 导师与 224 份名录：港城大创意媒体学院（58/58）与港大教育学院（148/148）全名录补齐",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-04",
   "working_name": "研向",
@@ -9,15 +9,15 @@
     "universities": 7,
     "programme_or_route_cards": 192,
     "degree_routes": 326,
-    "faculty": 5559,
-    "official_sources": 7589,
+    "faculty": 5762,
+    "official_sources": 7798,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
-    "official_directory_entries": 222,
+    "official_directory_entries": 224,
     "teacher_linked_sources": 963,
-    "total_sources": 8528,
+    "total_sources": 8737,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,11 +502,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "港科大（广州）教育科学学院（35/40）入库，港科大广州全部教学学院 100% 覆盖",
-    "港大建筑学院全4系（建筑101、园境59、房地产及建设103、城市规划118）逐页核读入库",
-    "港中大（深圳）公共政策学院（12/12）、音乐学院（93/93）逐页核读入库"
+    "港城大创意媒体学院（56新增+2更新）逐页核读入库",
+    "港大教育学院（147新增+1更新）全部分页逐页核读入库"
   ],
-  "catalogue_snapshot": "sha256:41a4e3f5736cbc2f0ce4733004dcf7e8fea6ebdf4994e78893d002d0a08f4c41",
+  "catalogue_snapshot": "sha256:6537a67ea4efaa97eea09af759d28e1d0873b53df9cdf128b7d7bc3e7b5915dc",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
