@@ -4688,6 +4688,16 @@ def build_catalog():
 
     add_unit_followups(catalog, load("cuhk-sgps-recovered-20261203.json"))
 
+    hku_nursing = load("hku-nursing-faculty-20261203.json")
+    catalog["sources"].extend(hku_nursing["sources"])
+    catalog["directories"].extend(hku_nursing["directories"])
+    catalog["faculty"].extend(hku_nursing["faculty"])
+    med_unit = next(unit for unit in hku_overview["units"] if unit["id"] == hku_nursing["collegeUnitId"])
+    med_unit["staffEntries"].extend(
+        dict(entry, enumerationComplete=False, teacherProfilesTotal=None, profileLeads=[])
+        for entry in hku_nursing["staffEntries"]
+    )
+
     return catalog
 
 
