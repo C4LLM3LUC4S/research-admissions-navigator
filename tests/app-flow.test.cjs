@@ -1273,7 +1273,16 @@ test('scoped organization reader finds research degree links without invented de
 });
 test('scoped organization reader separates education pillars and conflicting support counts',async()=>{
  const h=harness(),el=id=>h.byId.get(id);h.select('hkustgz','PhD',[]);await el('profile-form').emit('input');await el('show-directories').emit('click');
- const u=h.walk(el('academic-coverage')).find(n=>n.tagName==='details'&&n.className==='academic-unit'&&n.children[0]?.textContent.startsWith('教育科学学院'));assert.ok(u);assert.match(u.textContent,/共五个部门/);assert.match(u.textContent,/共六个/);assert.match(u.textContent,/教学支持/);assert.match(u.textContent,/校级介绍另列的行政部门/);assert.match(u.textContent,/Pillar of Cognitive Sciences/);assert.match(u.textContent,/所读页未给独立网址/);assert.equal(h.networkCalls(),0);
+ const u=h.walk(el('academic-coverage')).find(n=>n.tagName==='details'&&n.className==='academic-unit'&&n.children[0]?.textContent.startsWith('教育科学学院'));
+ assert.ok(u);
+ assert.match(u.textContent,/共五个部门/);
+ assert.match(u.textContent,/共六个/);
+ assert.match(u.textContent,/教学支持/);
+ assert.match(u.textContent,/校级介绍另列的行政部门/);
+ assert.match(u.textContent,/Pillar of Cognitive Sciences/);
+ assert.match(u.textContent,/独立官网及完整个人档案仍待核/);
+ assert.equal(h.walk(u).filter(n=>n.href==='https://ces.hkust-gz.edu.cn/staff/'&&n.textContent.includes('打开学院分组名录')).length,3);
+ assert.equal(h.networkCalls(),0);
 });
 
 test('STEM college applicant finds material entry and supplied alternatives without erasing old failures',async()=>{

@@ -300,11 +300,14 @@
             const followup=(C.academicEntryFollowups||[]).find(r=>r.url===child.url);
             const sharedArea=followup?.bodyScope==='shared_academic_areas';
             const sharedRead=!followup?L.sharedSchoolRead(C,row.universityId,child):null;
-            const providedRead=(child.providedEntries||[]).some(e=>(C.academicEntryFollowups||[]).some(r=>r.url===e.url&&r.bodyStatus==='body_read'));
+            const providedRead=(C.academicEntryFollowups||[]).find(r=>r.bodyStatus==='body_read'&&
+              (child.providedEntries||[]).some(entry=>entry.url===r.url));
+            const providedStatus=providedRead?.bodyScope==='shared_education_pillars'
+              ? '已读学院共用分组名录' : '学院另给入口正文已读';
             const childTarget=(followup&&followup.retrievedUrl)||child.retrievedUrl||child.url,item=node('li');
             const followupStatus=followup?.bodyStatus==='body_read'
               ? (sharedArea?'已读学院共用的学术领域页':'已读单位正文') : '本次入口读取失败，待核';
-            const stateText=followup?followupStatus:providedRead?'学院另给入口正文已读':sharedRead?'同一官网已读，沿用原记录':child.entryBodyStatus==='body_read'?'已读单位正文':child.entryBodyStatus==='access_failed'?'入口读取失败，待核':child.parentEvidenceStatus==='body_read'?(child.url?'已核名单与所给链接；单位正文待核':'已核名单；所读页未给独立网址；单位正文待核'):'入口待核';
+            const stateText=followup?followupStatus:providedRead?providedStatus:sharedRead?'同一官网已读，沿用原记录':child.entryBodyStatus==='body_read'?'已读单位正文':child.entryBodyStatus==='access_failed'?'入口读取失败，待核':child.parentEvidenceStatus==='body_read'?(child.url?'已核名单与所给链接；单位正文待核':'已核名单；所读页未给独立网址；单位正文待核'):'入口待核';
             append(item,childTarget&&childTarget.startsWith('https://')?link(L.academicLabel(child.name)+' ↗',childTarget):academicTitle('span',child.name),node('details',null,'source-details child-entry-state'));const entryState=item.children[item.children.length-1];append(entryState,node('summary','资料更新'),node('p',stateText,'field-help'));if(child.relationship==='affiliated_school')append(item,node('span','关联学术单位','small-tag neutral'),node('details',null,'affiliation-details'));if(child.relationship==='affiliated_school')item.children[item.children.length-1].append(node('summary','查看关联关系'),node('p','关联学校：保留与本学院的关系，不算作它的直属学系。','field-help'));if(child.responseKind==='access_challenge'&&followup?.bodyStatus!=='body_read')item.append(node('p','入口返回访问检查页，尚未读到院系正文；保留原链接，待正常访问后再核。','field-help'));if(child.url&&child.url.startsWith('http://'))item.append(node('div','官网原链接为 HTTP，原地址保留供核对：'+child.url,'field-help'));
             const documentedUrls = new Set();
             for (const document of C.academicChildDocuments || []) {
@@ -365,6 +368,15 @@
               item.append(review);
             }
             (child.providedEntries||[]).forEach(entry=>{
+              if(providedRead?.url===entry.url&&providedRead.bodyScope==='shared_education_pillars'){
+                const group=node('div',null,'provided-college-entry');
+                const roster=link('打开学院分组名录 ↗',entry.url);
+                roster.setAttribute('aria-label',child.name+' · 学院分组名录');
+                append(group,roster,node('p','该基柱在学院共用名录中单列。独立官网及完整个人档案仍待核。','field-help'),
+                  evidence([...entry.sourceIds,...providedRead.sourceIds]));
+                item.append(group);
+                return;
+              }
               if(followup?.bodyStatus==='body_read'&&entry.url===followup.retrievedUrl){
                 const history=node('details',null,'source-details');
                 append(history,node('summary','查看此前的入口发现记录'),node('p',entry.note,'field-help'),evidence(entry.sourceIds));

@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a71",
-  "stage": "alpha71_hku_nursing_faculty",
+  "version": "0.1.0a72",
+  "stage": "alpha72_hkustgz_education_roster",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -10,14 +10,14 @@
     "programme_or_route_cards": 192,
     "degree_routes": 326,
     "faculty": 2787,
-    "official_sources": 4617,
+    "official_sources": 4619,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
     "official_directory_entries": 162,
     "teacher_linked_sources": 963,
-    "total_sources": 5556,
+    "total_sources": 5558,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,10 +502,9 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "港大李嘉诚医学院护理学院（School of Nursing）Research Faculty 名录全部 25 位研究教职人员官方个人页已逐一核读并入库。",
-    "6 位研究助理教授已明确标注原岗位身份，教学系列与兼任人员另待核；不推断指导资格与当期名额。"
+    "港科广认知科学、通识教育和数理教育基柱链接到学院共用师资名录，页面注明核读范围。"
   ],
-  "catalogue_snapshot": "sha256:e9facd4c5e7cf0da6bab356725f9b883dd7921a1539059e7cb92196dfb3e1a4c",
+  "catalogue_snapshot": "sha256:a1cf644596afdc22bef69a0c8854090c79e1512e8894eac728ee98ccd0418a6e",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,

@@ -4698,6 +4698,25 @@ def build_catalog():
         for entry in hku_nursing["staffEntries"]
     )
 
+    ces = load("hkustgz-ces-shared-roster-20261203.json")
+    college = next(unit for unit in gz_overview["units"] if unit["id"] == ces["unitId"])
+    roster = ces["sources"][1]
+    assert roster["listedNames"] == ces["scopeNames"]
+    for name in ces["scopeNames"]:
+        pillar = next(child for child in college["children"]
+                      if child["kind"] == "education_pillar" and child["name"].endswith(f"（{name}）"))
+        assert pillar["url"] is None
+        pillar.setdefault("providedEntries", []).append(ces["entry"])
+    previous_review = college["organizationReview"]
+    college.setdefault("organizationReviewHistory", []).append(previous_review)
+    college["organizationReview"] = dict(
+        previous_review, checkedAt=roster["checkedAt"],
+        sourceIds=previous_review["sourceIds"] + [source["id"] for source in ces["sources"]],
+        summary="学院介绍列四个教育基柱，另列教学实验室、体育中心和学院办公室。"
+                "校级介绍与学院介绍的列举范围有所不同。认知科学、通识教育和数理教育在学院共用名录中分别列组。",
+    )
+    add_unit_followups(catalog, ces)
+
     return catalog
 
 
