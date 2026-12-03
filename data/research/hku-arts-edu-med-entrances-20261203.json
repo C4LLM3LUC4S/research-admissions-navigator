@@ -1,0 +1,1076 @@
+{
+  "collegeUnitIds": [
+    "hku-2",
+    "hku-5",
+    "hku-8"
+  ],
+  "sources": [
+    {
+      "id": "hku-arts-faculty-page-20261203",
+      "title": "港大文学院校级介绍页",
+      "url": "https://www.hku.hk/en/academics/faculties/arts",
+      "originalUrl": "https://www.hku.hk/en/academics/faculties/arts",
+      "retrievedUrl": "https://www.hku.hk/en/academics/faculties/arts",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bed4dc09c56b43bc277c318a1301599a050b29f7dfbac6469e61d4e4012e6665",
+      "scope": "官网单页正文及其提供的五个下属学院与中心官网入口。",
+      "claims": [
+        "港大文学院校级介绍页提供四个下属学院及佛学研究中心官网入口。"
+      ],
+      "knownIssues": [
+        "完整师资名录、指导资格与当期申请要求需到各学院页面另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://web.chinese.hku.hk/en/",
+        "https://english.hku.hk/",
+        "https://soh.hku.hk/",
+        "https://www.web.smlc.hku.hk/",
+        "https://www.buddhism.hku.hk/"
+      ]
+    },
+    {
+      "id": "hku-edu-faculty-page-20261203",
+      "title": "港大教育学院校级介绍页",
+      "url": "https://www.hku.hk/en/academics/faculties/education",
+      "originalUrl": "https://www.hku.hk/en/academics/faculties/education",
+      "retrievedUrl": "https://www.hku.hk/en/academics/faculties/education",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4a74ce4a00e8ed8969d64f6d16dab2ad09180155e367108a27613079593268e8",
+      "scope": "官网单页正文及其提供的四个学术单位官方介绍页入口。",
+      "claims": [
+        "港大教育学院校级介绍页提供全部四个学术单位（LALE、HCLD、MST、SCAPE）官方介绍页链接。"
+      ],
+      "knownIssues": [
+        "完整师资名录、指导资格与当期申请要求需到学院及各学术单位页面另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://web.edu.hku.hk/unit/language-and-literacy-education/introduction",
+        "https://web.edu.hku.hk/unit/human-communication-learning-and-development/introduction",
+        "https://web.edu.hku.hk/unit/mathematics-science-and-technology",
+        "https://web.edu.hku.hk/unit/social-contexts-and-policies-of-education"
+      ]
+    },
+    {
+      "id": "hku-med-faculty-page-20261203",
+      "title": "港大李嘉诚医学院校级介绍页",
+      "url": "https://www.hku.hk/en/academics/faculties/medicine",
+      "originalUrl": "https://www.hku.hk/en/academics/faculties/medicine",
+      "retrievedUrl": "https://www.hku.hk/en/academics/faculties/medicine",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "26874497d5ebbb20d77f7d36fbb84a07e0454b848cf0a70779ee9e55d82478db",
+      "scope": "官网单页正文及其提供的七个下属学院与学系官网入口。",
+      "claims": [
+        "港大医学院校级介绍页提供全部六个下属学院及药理及药剂学系官网链接。"
+      ],
+      "knownIssues": [
+        "完整师资名录、指导资格与当期申请要求需到各学院及学系页面另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://www.sbms.hku.hk/",
+        "https://sbme.hku.hk/",
+        "https://scm.hku.hk/Views/Shared/English-Index.html",
+        "https://www.sclinmed.hku.hk/",
+        "https://nursing.hku.hk/",
+        "https://www.pharma.hku.hk/",
+        "https://sph.hku.hk/"
+      ]
+    },
+    {
+      "id": "hku-chinese-home-20261203",
+      "title": "港大中文学院官网",
+      "url": "https://web.chinese.hku.hk/en/",
+      "originalUrl": "https://web.chinese.hku.hk/en/",
+      "retrievedUrl": "https://web.chinese.hku.hk/en/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "395c3bc42df8ede8e18ecab46e6104dc81eebc1396017acf0e018a34470bf46c",
+      "providedBySourceId": "hku-arts-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与课程入口。",
+      "claims": [
+        "中文学院官网已读，提供学术人员名录及研究型研究生课程介绍入口。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://web.chinese.hku.hk/en/people/academic_staff/",
+        "https://web.chinese.hku.hk/en/postgraduate/programme_information/"
+      ]
+    },
+    {
+      "id": "hku-english-home-20261203",
+      "title": "港大英文学院官网",
+      "url": "https://english.hku.hk/",
+      "originalUrl": "https://english.hku.hk/",
+      "retrievedUrl": "https://english.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "12207daecb58a2dc2433fa1525bde8b726a9db5cf8f459b9ffb225de6b35c8c2",
+      "providedBySourceId": "hku-arts-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与课程入口。",
+      "claims": [
+        "英文学院官网已读，提供教职人员名录及 MPhil 与 PhD 申请人信息入口。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://english.hku.hk/people/Faculty",
+        "https://english.hku.hk/Postgraduate/MPhil_and_PhD/Information_for_Applicants"
+      ]
+    },
+    {
+      "id": "hku-soh-home-20261203",
+      "title": "港大人文学院官网",
+      "url": "https://soh.hku.hk/",
+      "originalUrl": "https://soh.hku.hk/",
+      "retrievedUrl": "https://soh.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "97bc17e6e738c67062bd5481d6817d069899fbd393d1aa86d50985b4ec2ff558",
+      "providedBySourceId": "hku-arts-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与课程入口。",
+      "claims": [
+        "人文学院官网已读，提供人员名录及下属学系与课程总览入口。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://soh.hku.hk/staff/",
+        "https://soh.hku.hk/departments-programmes/"
+      ]
+    },
+    {
+      "id": "hku-smlc-home-20261203",
+      "title": "港大现代语言及文化学院官网",
+      "url": "https://www.web.smlc.hku.hk/",
+      "originalUrl": "https://www.web.smlc.hku.hk/",
+      "retrievedUrl": "https://www.web.smlc.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "575622db6ceb735623eb7cb72723a0464241d0e933b9a0e8a00491c0e9ad7d83",
+      "providedBySourceId": "hku-arts-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与课程入口。",
+      "claims": [
+        "现代语言及文化学院官网已读，提供教学人员名录及研究型研究生（MPhil/PhD）入口。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://www.web.smlc.hku.hk/teachingstaff",
+        "https://www.web.smlc.hku.hk/postgraduate"
+      ]
+    },
+    {
+      "id": "hku-edu-lale-home-20261203",
+      "title": "港大教育学院语言与读写教育学部官网",
+      "url": "https://web.edu.hku.hk/unit/language-and-literacy-education/introduction",
+      "originalUrl": "https://web.edu.hku.hk/unit/language-and-literacy-education/introduction",
+      "retrievedUrl": "https://web.edu.hku.hk/unit/language-and-literacy-education/introduction",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "72c4968ee6bebc27314788ead115e601a8476d45332a1ca214de7072555fd11e",
+      "providedBySourceId": "hku-edu-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与课程入口。",
+      "claims": [
+        "语言与读写教育学部（LALE）官方介绍页已读，提供学院学术人员名录及课程总览入口。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://web.edu.hku.hk/faculty-academics",
+        "https://web.edu.hku.hk/programmes"
+      ]
+    },
+    {
+      "id": "hku-edu-hcld-home-20261203",
+      "title": "港大教育学院人类沟通、学习与发展学部官网",
+      "url": "https://web.edu.hku.hk/unit/human-communication-learning-and-development/introduction",
+      "originalUrl": "https://web.edu.hku.hk/unit/human-communication-learning-and-development/introduction",
+      "retrievedUrl": "https://web.edu.hku.hk/unit/human-communication-learning-and-development/introduction",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4a376f75289ea5c657013abe37acbff08c796e82f9688aedb6807c62f86c3f65",
+      "providedBySourceId": "hku-edu-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与课程入口。",
+      "claims": [
+        "人类沟通、学习与发展学部（HCLD）官方介绍页已读，提供学院学术人员名录及课程总览入口。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://web.edu.hku.hk/faculty-academics",
+        "https://web.edu.hku.hk/programmes"
+      ]
+    },
+    {
+      "id": "hku-edu-mst-home-20261203",
+      "title": "港大教育学院数学、科学与技术学部官网",
+      "url": "https://web.edu.hku.hk/unit/mathematics-science-and-technology",
+      "originalUrl": "https://web.edu.hku.hk/unit/mathematics-science-and-technology",
+      "retrievedUrl": "https://web.edu.hku.hk/unit/mathematics-science-and-technology",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2772738c79debe05935f1a25e38b0e1962f4f9198600cad128f85ca0c2928b7e",
+      "providedBySourceId": "hku-edu-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与课程入口。",
+      "claims": [
+        "数学、科学与技术学部（MST）官方介绍页已读，提供学院学术人员名录及课程总览入口。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://web.edu.hku.hk/faculty-academics",
+        "https://web.edu.hku.hk/programmes"
+      ]
+    },
+    {
+      "id": "hku-edu-scape-home-20261203",
+      "title": "港大教育学院教育社会背景与政策学部官网",
+      "url": "https://web.edu.hku.hk/unit/social-contexts-and-policies-of-education",
+      "originalUrl": "https://web.edu.hku.hk/unit/social-contexts-and-policies-of-education",
+      "retrievedUrl": "https://web.edu.hku.hk/unit/social-contexts-and-policies-of-education",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "07f26e22fd2baeecc2db61cb99cdbcf60d85abfa0de372d973fbbb3af1106fe9",
+      "providedBySourceId": "hku-edu-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与课程入口。",
+      "claims": [
+        "教育社会背景与政策学部（SCAPE）官方介绍页已读，提供学院学术人员名录及课程总览入口。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://web.edu.hku.hk/faculty-academics",
+        "https://web.edu.hku.hk/programmes"
+      ]
+    },
+    {
+      "id": "hku-sbms-home-20261203",
+      "title": "港大生物医学学院官网",
+      "url": "https://www.sbms.hku.hk/",
+      "originalUrl": "https://www.sbms.hku.hk/",
+      "retrievedUrl": "https://www.sbms.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f558c75c11c92be2f050be1aeba3034cb4e8fde769a95934d035b668eed3ee2e",
+      "providedBySourceId": "hku-med-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与课程入口。",
+      "claims": [
+        "生物医学学院官网已读，提供师资名录及研究型研究生介绍入口。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://www.sbms.hku.hk/faculty",
+        "https://www.sbms.hku.hk/study#study-research-postgraduate"
+      ]
+    },
+    {
+      "id": "hku-scm-home-20261203",
+      "title": "港大中医药学院官网",
+      "url": "https://scm.hku.hk/Views/Shared/English-Index.html",
+      "originalUrl": "https://scm.hku.hk/Views/Shared/English-Index.html",
+      "retrievedUrl": "https://scm.hku.hk/Views/Shared/English-Index.html",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6058e457199690e9c91b1d4579c85e05fe717516eb87e83bf0a24d5bb60f6287",
+      "providedBySourceId": "hku-med-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与课程入口。",
+      "claims": [
+        "中医药学院官网已读，提供教授级人员名录及 MPhil 与 PhD 研究型研究生课程入口。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://scm.hku.hk/Views/People/English-ProfessoriateStaff.html",
+        "https://scm.hku.hk/Views/Programme/English-MPhilPhD.html"
+      ]
+    },
+    {
+      "id": "hku-sclinmed-home-20261203",
+      "title": "港大临床医学学院官网",
+      "url": "https://www.sclinmed.hku.hk/",
+      "originalUrl": "https://www.sclinmed.hku.hk/",
+      "retrievedUrl": "https://www.sclinmed.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "61c0d227227599a2b3de6fca79da37a2d523acf51f2d69fb51a90e751e2b3aac",
+      "providedBySourceId": "hku-med-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与课程入口。",
+      "claims": [
+        "临床医学学院官网已读，首页提供医学院研究型研究生（RPg）入口。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://www.med.hku.hk/en/teaching-and-learning/postgraduate/rpg"
+      ]
+    },
+    {
+      "id": "hku-nursing-home-20261203",
+      "title": "港大护理学院官网",
+      "url": "https://nursing.hku.hk/",
+      "originalUrl": "https://nursing.hku.hk/",
+      "retrievedUrl": "https://nursing.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "062a6bbfff2cbe9f09dd3381004c326daa40bf2465500e6fe3d12cb0851acc77",
+      "providedBySourceId": "hku-med-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与课程入口。",
+      "claims": [
+        "护理学院官网已读，提供研究型教职人员及全体人员名录入口。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://nursing.hku.hk/people/research-faculty",
+        "https://nursing.hku.hk/staff"
+      ]
+    },
+    {
+      "id": "hku-pharma-home-20261203",
+      "title": "港大药理及药剂学系官网",
+      "url": "https://www.pharma.hku.hk/",
+      "originalUrl": "https://www.pharma.hku.hk/",
+      "retrievedUrl": "https://www.pharma.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2787e04c9e6ac2c2abc24e97ed1a55c6806ed3b43acad7f85ae27880845469d5",
+      "providedBySourceId": "hku-med-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与课程入口。",
+      "claims": [
+        "药理及药剂学系官网已读，提供教授级人员名录及研究型研究生招生入口。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://www.pharma.hku.hk/en/Our-People/Professoriate-Staff",
+        "https://www.pharma.hku.hk/en/Prospective-Student/Research-Postgraduates"
+      ]
+    },
+    {
+      "id": "hku-sph-home-20261203",
+      "title": "港大公共卫生学院官网",
+      "url": "https://sph.hku.hk/",
+      "originalUrl": "https://sph.hku.hk/",
+      "retrievedUrl": "https://sph.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0860e5a14616310e5166bd2118568442a64acdc220bba9a55aed745463167a17",
+      "providedBySourceId": "hku-med-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与课程入口。",
+      "claims": [
+        "公共卫生学院官网已读，提供学术人员名录及研究型研究生课程入口。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://sph.hku.hk/en/Faculty-And-Staff/Academic-Staff",
+        "https://sph.hku.hk/en/Teaching-and-Learning/Research-Postgraduate"
+      ]
+    }
+  ],
+  "providedEntries": [
+    {
+      "unitId": "hku-2",
+      "childName": "School of Chinese",
+      "entry": {
+        "label": "学院页面列出的单位官网",
+        "url": "https://web.chinese.hku.hk/en/",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-arts-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大对应学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-2",
+      "childName": "School of English",
+      "entry": {
+        "label": "学院页面列出的单位官网",
+        "url": "https://english.hku.hk/",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-arts-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大对应学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-2",
+      "childName": "School of Humanities",
+      "entry": {
+        "label": "学院页面列出的单位官网",
+        "url": "https://soh.hku.hk/",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-arts-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大对应学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-2",
+      "childName": "School of Modern Languages and Cultures",
+      "entry": {
+        "label": "学院页面列出的单位官网",
+        "url": "https://www.web.smlc.hku.hk/",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-arts-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大对应学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-5",
+      "childName": "Language and Literacy Education (LALE)",
+      "entry": {
+        "label": "学院页面列出的单位官网",
+        "url": "https://web.edu.hku.hk/unit/language-and-literacy-education/introduction",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-edu-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大对应学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-5",
+      "childName": "Human Communication, Learning, and Development (HCLD)",
+      "entry": {
+        "label": "学院页面列出的单位官网",
+        "url": "https://web.edu.hku.hk/unit/human-communication-learning-and-development/introduction",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-edu-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大对应学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-5",
+      "childName": "Mathematics, Science, and Technology (MST)",
+      "entry": {
+        "label": "学院页面列出的单位官网",
+        "url": "https://web.edu.hku.hk/unit/mathematics-science-and-technology",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-edu-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大对应学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-5",
+      "childName": "Social Contexts and Policies of Education (SCAPE)",
+      "entry": {
+        "label": "学院页面列出的单位官网",
+        "url": "https://web.edu.hku.hk/unit/social-contexts-and-policies-of-education",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-edu-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大对应学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-8",
+      "childName": "School of Biomedical Sciences",
+      "entry": {
+        "label": "学院页面列出的单位官网",
+        "url": "https://www.sbms.hku.hk/",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-med-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大对应学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-8",
+      "childName": "School of Chinese Medicine",
+      "entry": {
+        "label": "学院页面列出的单位官网",
+        "url": "https://scm.hku.hk/Views/Shared/English-Index.html",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-med-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大对应学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-8",
+      "childName": "School of Clinical Medicine",
+      "entry": {
+        "label": "学院页面列出的单位官网",
+        "url": "https://www.sclinmed.hku.hk/",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-med-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大对应学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-8",
+      "childName": "School of Nursing",
+      "entry": {
+        "label": "学院页面列出的单位官网",
+        "url": "https://nursing.hku.hk/",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-med-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大对应学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-8",
+      "childName": "Department of Pharmacology and Pharmacy",
+      "entry": {
+        "label": "学院页面列出的单位官网",
+        "url": "https://www.pharma.hku.hk/",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-med-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大对应学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-8",
+      "childName": "School of Public Health",
+      "entry": {
+        "label": "学院页面列出的单位官网",
+        "url": "https://sph.hku.hk/",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-med-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大对应学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-8",
+      "childName": "School of Biomedical Engineering",
+      "entry": {
+        "label": "学院页面列出的联合学院官网",
+        "url": "https://sbme.hku.hk/",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-med-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大医学院校级介绍页；复用既有的生物医学工程学院首页核读记录并保留原核查日期。"
+      }
+    },
+    {
+      "unitId": "hku-2",
+      "childName": "Centre of Buddhist Studies",
+      "entry": {
+        "label": "学院页面列出的中心官网",
+        "url": "https://www.buddhism.hku.hk/",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-arts-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大文学院校级介绍页；匿名 HTTP 读取返回 403，留待另行核查。"
+      }
+    }
+  ],
+  "followups": [
+    {
+      "url": "https://web.chinese.hku.hk/en/",
+      "retrievedUrl": "https://web.chinese.hku.hk/en/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "395c3bc42df8ede8e18ecab46e6104dc81eebc1396017acf0e018a34470bf46c",
+      "sourceIds": [
+        "hku-chinese-home-20261203"
+      ],
+      "summary": "中文学院官网已读，提供学术人员名录及研究型研究生课程介绍入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "学术人员名录",
+          "url": "https://web.chinese.hku.hk/en/people/academic_staff/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "研究型研究生课程信息",
+          "url": "https://web.chinese.hku.hk/en/postgraduate/programme_information/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://english.hku.hk/",
+      "retrievedUrl": "https://english.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "12207daecb58a2dc2433fa1525bde8b726a9db5cf8f459b9ffb225de6b35c8c2",
+      "sourceIds": [
+        "hku-english-home-20261203"
+      ],
+      "summary": "英文学院官网已读，提供教职人员名录及 MPhil 与 PhD 申请人信息入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "教职人员名录",
+          "url": "https://english.hku.hk/people/Faculty",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "英文学院 MPhil 与 PhD 申请信息",
+          "url": "https://english.hku.hk/Postgraduate/MPhil_and_PhD/Information_for_Applicants",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://soh.hku.hk/",
+      "retrievedUrl": "https://soh.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "97bc17e6e738c67062bd5481d6817d069899fbd393d1aa86d50985b4ec2ff558",
+      "sourceIds": [
+        "hku-soh-home-20261203"
+      ],
+      "summary": "人文学院官网已读，提供人员名录及下属学系与课程总览入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "人员名录",
+          "url": "https://soh.hku.hk/staff/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "下属学系与课程",
+          "url": "https://soh.hku.hk/departments-programmes/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://www.web.smlc.hku.hk/",
+      "retrievedUrl": "https://www.web.smlc.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "575622db6ceb735623eb7cb72723a0464241d0e933b9a0e8a00491c0e9ad7d83",
+      "sourceIds": [
+        "hku-smlc-home-20261203"
+      ],
+      "summary": "现代语言及文化学院官网已读，提供教学人员名录及研究型研究生（MPhil/PhD）入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "教学人员名录",
+          "url": "https://www.web.smlc.hku.hk/teachingstaff",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "研究型研究生（MPhil/PhD）",
+          "url": "https://www.web.smlc.hku.hk/postgraduate",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://web.edu.hku.hk/unit/language-and-literacy-education/introduction",
+      "retrievedUrl": "https://web.edu.hku.hk/unit/language-and-literacy-education/introduction",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "72c4968ee6bebc27314788ead115e601a8476d45332a1ca214de7072555fd11e",
+      "sourceIds": [
+        "hku-edu-lale-home-20261203"
+      ],
+      "summary": "语言与读写教育学部（LALE）官方介绍页已读，提供学院学术人员名录及课程总览入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "教育学院学术人员",
+          "url": "https://web.edu.hku.hk/faculty-academics",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "教育学院课程总览",
+          "url": "https://web.edu.hku.hk/programmes",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://web.edu.hku.hk/unit/human-communication-learning-and-development/introduction",
+      "retrievedUrl": "https://web.edu.hku.hk/unit/human-communication-learning-and-development/introduction",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4a376f75289ea5c657013abe37acbff08c796e82f9688aedb6807c62f86c3f65",
+      "sourceIds": [
+        "hku-edu-hcld-home-20261203"
+      ],
+      "summary": "人类沟通、学习与发展学部（HCLD）官方介绍页已读，提供学院学术人员名录及课程总览入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "教育学院学术人员",
+          "url": "https://web.edu.hku.hk/faculty-academics",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "教育学院课程总览",
+          "url": "https://web.edu.hku.hk/programmes",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://web.edu.hku.hk/unit/mathematics-science-and-technology",
+      "retrievedUrl": "https://web.edu.hku.hk/unit/mathematics-science-and-technology",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2772738c79debe05935f1a25e38b0e1962f4f9198600cad128f85ca0c2928b7e",
+      "sourceIds": [
+        "hku-edu-mst-home-20261203"
+      ],
+      "summary": "数学、科学与技术学部（MST）官方介绍页已读，提供学院学术人员名录及课程总览入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "教育学院学术人员",
+          "url": "https://web.edu.hku.hk/faculty-academics",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "教育学院课程总览",
+          "url": "https://web.edu.hku.hk/programmes",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://web.edu.hku.hk/unit/social-contexts-and-policies-of-education",
+      "retrievedUrl": "https://web.edu.hku.hk/unit/social-contexts-and-policies-of-education",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "07f26e22fd2baeecc2db61cb99cdbcf60d85abfa0de372d973fbbb3af1106fe9",
+      "sourceIds": [
+        "hku-edu-scape-home-20261203"
+      ],
+      "summary": "教育社会背景与政策学部（SCAPE）官方介绍页已读，提供学院学术人员名录及课程总览入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "教育学院学术人员",
+          "url": "https://web.edu.hku.hk/faculty-academics",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "教育学院课程总览",
+          "url": "https://web.edu.hku.hk/programmes",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sbms.hku.hk/",
+      "retrievedUrl": "https://www.sbms.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f558c75c11c92be2f050be1aeba3034cb4e8fde769a95934d035b668eed3ee2e",
+      "sourceIds": [
+        "hku-sbms-home-20261203"
+      ],
+      "summary": "生物医学学院官网已读，提供师资名录及研究型研究生介绍入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "学院师资",
+          "url": "https://www.sbms.hku.hk/faculty",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "研究型研究生",
+          "url": "https://www.sbms.hku.hk/study#study-research-postgraduate",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://scm.hku.hk/Views/Shared/English-Index.html",
+      "retrievedUrl": "https://scm.hku.hk/Views/Shared/English-Index.html",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6058e457199690e9c91b1d4579c85e05fe717516eb87e83bf0a24d5bb60f6287",
+      "sourceIds": [
+        "hku-scm-home-20261203"
+      ],
+      "summary": "中医药学院官网已读，提供教授级人员名录及 MPhil 与 PhD 研究型研究生课程入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "教授级人员名录",
+          "url": "https://scm.hku.hk/Views/People/English-ProfessoriateStaff.html",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "研究型研究生（MPhil/PhD）",
+          "url": "https://scm.hku.hk/Views/Programme/English-MPhilPhD.html",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sclinmed.hku.hk/",
+      "retrievedUrl": "https://www.sclinmed.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "61c0d227227599a2b3de6fca79da37a2d523acf51f2d69fb51a90e751e2b3aac",
+      "sourceIds": [
+        "hku-sclinmed-home-20261203"
+      ],
+      "summary": "临床医学学院官网已读，首页提供医学院研究型研究生（RPg）入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "医学院研究型研究生（RPg）",
+          "url": "https://www.med.hku.hk/en/teaching-and-learning/postgraduate/rpg",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://nursing.hku.hk/",
+      "retrievedUrl": "https://nursing.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "062a6bbfff2cbe9f09dd3381004c326daa40bf2465500e6fe3d12cb0851acc77",
+      "sourceIds": [
+        "hku-nursing-home-20261203"
+      ],
+      "summary": "护理学院官网已读，提供研究型教职人员及全体人员名录入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "研究型教职人员",
+          "url": "https://nursing.hku.hk/people/research-faculty",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "人员名录",
+          "url": "https://nursing.hku.hk/staff",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://www.pharma.hku.hk/",
+      "retrievedUrl": "https://www.pharma.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2787e04c9e6ac2c2abc24e97ed1a55c6806ed3b43acad7f85ae27880845469d5",
+      "sourceIds": [
+        "hku-pharma-home-20261203"
+      ],
+      "summary": "药理及药剂学系官网已读，提供教授级人员名录及研究型研究生招生入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "教授级人员名录",
+          "url": "https://www.pharma.hku.hk/en/Our-People/Professoriate-Staff",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "研究型研究生",
+          "url": "https://www.pharma.hku.hk/en/Prospective-Student/Research-Postgraduates",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://sph.hku.hk/",
+      "retrievedUrl": "https://sph.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0860e5a14616310e5166bd2118568442a64acdc220bba9a55aed745463167a17",
+      "sourceIds": [
+        "hku-sph-home-20261203"
+      ],
+      "summary": "公共卫生学院官网已读，提供学术人员名录及研究型研究生课程入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "学术人员名录",
+          "url": "https://sph.hku.hk/en/Faculty-And-Staff/Academic-Staff",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "研究型研究生",
+          "url": "https://sph.hku.hk/en/Teaching-and-Learning/Research-Postgraduate",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://www.buddhism.hku.hk/",
+      "retrievedUrl": null,
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "read_failed",
+      "failureKind": "http_403",
+      "httpStatus": 403,
+      "sourceIds": [],
+      "summary": "佛学研究中心官网匿名读取返回 HTTP 403，保留官方入口地址待另行核查。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": []
+    }
+  ]
+}
