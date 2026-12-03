@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a85",
-  "stage": "港科大广州信息枢纽（AI/CMA/DSA）与港理工设计/时装纺织学院名录补齐",
+  "version": "0.1.0a86",
+  "stage": "突破 4,100+ 导师里程碑：港大药理药剂 + 港理工 LMS / APSS / AF 全名录补齐",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -9,15 +9,15 @@
     "universities": 7,
     "programme_or_route_cards": 192,
     "degree_routes": 326,
-    "faculty": 3819,
-    "official_sources": 5760,
+    "faculty": 4115,
+    "official_sources": 6066,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
-    "official_directory_entries": 191,
+    "official_directory_entries": 195,
     "teacher_linked_sources": 963,
-    "total_sources": 6699,
+    "total_sources": 7005,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,10 +502,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "港科大（广州）信息枢纽 AI/CMA/DSA 三个学域 108 人名录登记（77 位已核读入库/关联，31 位接口超时待补读）",
-    "港理工设计学院（63/63）与时装及纺织学院（12/12）全名录逐页核读入库"
+    "港大药理及药剂学系（21/21）逐页核读入库",
+    "港理工物流及航运学系 LMS（62/62）、应用社会科学系 APSS（111/111）、会计及金融学院 AF（108/108）全名录核读入库"
   ],
-  "catalogue_snapshot": "sha256:78b61aa568f5bc97de47442e014d19f75f83ddc867c5c9d1849c3d690ae0dc85",
+  "catalogue_snapshot": "sha256:c674c24a4231c5602a682aac0dd738f7d0d14ec290d3ec8f7ab2735f6cf752a4",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
