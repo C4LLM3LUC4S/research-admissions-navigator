@@ -1,0 +1,1418 @@
+{
+  "collegeUnitId": "hkust-2",
+  "sources": [
+    {
+      "id": "hkust-ece-research-faculty-dir-20261203",
+      "url": "https://ece.hkust.edu.hk/people_list",
+      "originalUrl": "https://ece.hkust.edu.hk/people_list",
+      "retrievedUrl": "https://ece.hkust.edu.hk/people_list",
+      "title": "港科大电子及计算机工程学系（ECE）· Research Faculty 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e878e9d322b51556560663f99046b46fa9e3d7e065822009148a3c6ee9cb7dc6",
+      "scope": "学系官网 People 名录中全部 19 位 Research Faculty（研究副教授/研究助理教授）官方个人页原始 HTTP 正文已逐页核读并入库。",
+      "claims": [
+        "官网 Research Faculty 分类共列 19 位研究系列教职人员，全部 19 个官方个人页正文已实读。"
+      ],
+      "knownIssues": [
+        "研究副教授/研究助理教授岗位均保留原研究任职说明，不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://ece.hkust.edu.hk/eefrankie",
+        "https://ece.hkust.edu.hk/eemcken",
+        "https://ece.hkust.edu.hk/eejunqian",
+        "https://ece.hkust.edu.hk/eeguohuayan",
+        "https://ece.hkust.edu.hk/maolinwang",
+        "https://ece.hkust.edu.hk/eefengzhuli",
+        "https://ece.hkust.edu.hk/eezhouwp",
+        "https://ece.hkust.edu.hk/eejiajiaguo",
+        "https://ece.hkust.edu.hk/eewangzx",
+        "https://ece.hkust.edu.hk/eewushenghui",
+        "https://ece.hkust.edu.hk/eelyuxiaoxu",
+        "https://ece.hkust.edu.hk/eeentropy",
+        "https://ece.hkust.edu.hk/eetchen",
+        "https://ece.hkust.edu.hk/eeswapnadeep",
+        "https://ece.hkust.edu.hk/eeycheng",
+        "https://ece.hkust.edu.hk/songchenma",
+        "https://ece.hkust.edu.hk/eejrao",
+        "https://ece.hkust.edu.hk/eesijie",
+        "https://ece.hkust.edu.hk/eelinhong"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-eefrankie-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/eefrankie",
+      "originalUrl": "https://ece.hkust.edu.hk/eefrankie",
+      "retrievedUrl": "https://ece.hkust.edu.hk/eefrankie",
+      "title": "港科大 ECE（Research）· Frankie Chi Yuk CHIU 趙 慈 旭 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "15a41f12ece7d2b54c7bab32b04478cd4bbed7a3d8d72206c3336ed31f5d08b1",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Associate Professor；官网研究方向涵盖：Antenna design、Energy harvesting、Multiple-input multiple-output (MIMO)、Radio frequency (RF)、Wireless systems（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-eemcken-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/eemcken",
+      "originalUrl": "https://ece.hkust.edu.hk/eemcken",
+      "retrievedUrl": "https://ece.hkust.edu.hk/eemcken",
+      "title": "港科大 ECE（Research）· Man Chun TSENG 鄭 文 俊 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e17a2d4447c6913bde16847b9b5d117341172012cfd1d0bddb3890415e6ee084",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Photo-alignment technology、Advanced liquid crystal displays: fast respond display, green display, smart window（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-eejunqian-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/eejunqian",
+      "originalUrl": "https://ece.hkust.edu.hk/eejunqian",
+      "retrievedUrl": "https://ece.hkust.edu.hk/eejunqian",
+      "title": "港科大 ECE（Research）· Jun QIAN 千 珺 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ebb51a6053a311f68e535e83289f636fb5544753f0731c402b301bd2abf7d047",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Cooperative communication、Multiple-input multiple-output (MIMO)、Performance analysis、Wireless communications（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-eeguohuayan-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/eeguohuayan",
+      "originalUrl": "https://ece.hkust.edu.hk/eeguohuayan",
+      "retrievedUrl": "https://ece.hkust.edu.hk/eeguohuayan",
+      "title": "港科大 ECE（Research）· Huayan GUO 郭 化 鹽 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b9d03db44b64e367c29d5789c006b6d53f2c3d8ed8660b122879b29685953918",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Massive MIMO（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-maolinwang-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/maolinwang",
+      "originalUrl": "https://ece.hkust.edu.hk/maolinwang",
+      "retrievedUrl": "https://ece.hkust.edu.hk/maolinwang",
+      "title": "港科大 ECE（Research）· Maolin WANG 王 茂 林 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "200d24e96833e2d2ded6c50a65ecb9b57aa96db522b11676d363e6b0b618173d",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Computer Architecture、Convex Optimization Solvers、Neural Network Training、Imaging Flow Cytometry（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-eefengzhuli-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/eefengzhuli",
+      "originalUrl": "https://ece.hkust.edu.hk/eefengzhuli",
+      "retrievedUrl": "https://ece.hkust.edu.hk/eefengzhuli",
+      "title": "港科大 ECE（Research）· Fengzhu LI 李 鳳 珠 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e3100fbab0e70859be1a9542e021ff7c9f17d7ace34f658b841e204bb4e2c971",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Perovskite Solar Cells、Optoelectronics、Sustainable Energy and Materials（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-eezhouwp-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/eezhouwp",
+      "originalUrl": "https://ece.hkust.edu.hk/eezhouwp",
+      "retrievedUrl": "https://ece.hkust.edu.hk/eezhouwp",
+      "title": "港科大 ECE（Research）· Wenpeng ZHOU 周 文 鵬 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ad40ced5475dd17449cb8535005d1706d8ea0e20e39864a2b91a09c965df7fe5",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Wide-bandgap Semiconductor Technology、Power Semiconductor Devices、DC Grid Technology（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-eejiajiaguo-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/eejiajiaguo",
+      "originalUrl": "https://ece.hkust.edu.hk/eejiajiaguo",
+      "retrievedUrl": "https://ece.hkust.edu.hk/eejiajiaguo",
+      "title": "港科大 ECE（Research）· Jiajia GUO 郭 佳 佳 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b9871031499ded27b36fc1b3f1eeb59b6b6dc6f5b419e627ef61474d59b8cb7b",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：AI-native air interface、Large AI model、Massive MIMO、Integrated sensing and communication（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-eewangzx-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/eewangzx",
+      "originalUrl": "https://ece.hkust.edu.hk/eewangzx",
+      "retrievedUrl": "https://ece.hkust.edu.hk/eewangzx",
+      "title": "港科大 ECE（Research）· Zixin WANG 王 子 鑫 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ab3cb668765e41e331b7b67bc25edb65e947bb36f9fc556770fa11b7d2e80cd0",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Edge intelligence、Edge large AI model、Federated learning、Network optimization（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-eewushenghui-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/eewushenghui",
+      "originalUrl": "https://ece.hkust.edu.hk/eewushenghui",
+      "retrievedUrl": "https://ece.hkust.edu.hk/eewushenghui",
+      "title": "港科大 ECE（Research）· Shenghui WU 伍 聖 暉 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dfe042f758226d1db9563afb4d1187df0032ea2d2dab452e204c71d4b654a77b",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Brain-machine interfaces、Neural engineering、Reinforcement learning（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-eelyuxiaoxu-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/eelyuxiaoxu",
+      "originalUrl": "https://ece.hkust.edu.hk/eelyuxiaoxu",
+      "retrievedUrl": "https://ece.hkust.edu.hk/eelyuxiaoxu",
+      "title": "港科大 ECE（Research）· Xiaoxu LYU 呂 曉 旭 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9d7f71c5c7ed84b683b98bfc50bf3db26582ef82d87f69781fce529178391f98",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Distributed estimation and control、Data-driven systems、Multi-robot systems、Cooperative decision and planning（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-eeentropy-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/eeentropy",
+      "originalUrl": "https://ece.hkust.edu.hk/eeentropy",
+      "retrievedUrl": "https://ece.hkust.edu.hk/eeentropy",
+      "title": "港科大 ECE（Research）· Ceyu XU 徐 策 羽 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f4e52c62f4d9118a1abd0a48e1023627fbd0addb9c032e1e1b05e431906733cc",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Computer Architecture、AI Systems and Hardware Accelerators、CPU Microarchitecture、EDA & Logic Synthesis、Data Compression & Hardware Codecs（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-eetchen-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/eetchen",
+      "originalUrl": "https://ece.hkust.edu.hk/eetchen",
+      "retrievedUrl": "https://ece.hkust.edu.hk/eetchen",
+      "title": "港科大 ECE（Research）· Tao CHEN 陳 濤 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "df1bc3e610458b96b220eef1252ba44988bfb3ff1786a22924680e959fc29780",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Wide-bandgap semiconductor devices、Power semiconductor devices、Memory devices and neuromorphic computing（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-eeswapnadeep-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/eeswapnadeep",
+      "originalUrl": "https://ece.hkust.edu.hk/eeswapnadeep",
+      "retrievedUrl": "https://ece.hkust.edu.hk/eeswapnadeep",
+      "title": "港科大 ECE（Research）· Swapnadeep PODDAR 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c5695a5cca375daab70026b7f5718e743f0927b018b5b8b19b690f2696951dee",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Perovskite Materials、Memristors and Neuromorphic Computing、Optoelectronics（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-eeycheng-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/eeycheng",
+      "originalUrl": "https://ece.hkust.edu.hk/eeycheng",
+      "retrievedUrl": "https://ece.hkust.edu.hk/eeycheng",
+      "title": "港科大 ECE（Research）· Yan CHENG 成 妍 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9916f594ec7ab5a90afd8aab83f3e87fc43b2bef03ab3f5c2baa0cdac09f2045",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Gallium nitride (GaN)-based power and RF devices、High-frequency semiconductor devices、Wide-bandgap semiconductor devices and ICs、Power semiconductor device reliability（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-songchenma-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/songchenma",
+      "originalUrl": "https://ece.hkust.edu.hk/songchenma",
+      "retrievedUrl": "https://ece.hkust.edu.hk/songchenma",
+      "title": "港科大 ECE（Research）· Songchen MA 馬 松 辰 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2649512a6eb15607be768002f5c9b3fa2dcec29e61c364085c9b7bb9ac7b8132",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Computer architecture、VLSI、Brain-Inspired computing、Computing system for embodied AI（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-eejrao-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/eejrao",
+      "originalUrl": "https://ece.hkust.edu.hk/eejrao",
+      "retrievedUrl": "https://ece.hkust.edu.hk/eejrao",
+      "title": "港科大 ECE（Research）· Junhui RAO 饒 俊 輝 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6eb86bfc52abadfe6958bd2069f921863524567f4b8db0eb8c3a244746b0e1f3",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Electromagnetic modeling and design、Microwave and RF circuits and systems、Integrated circuits and systems、Reconfigurable antennas and surfaces、Wireless systems（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-eesijie-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/eesijie",
+      "originalUrl": "https://ece.hkust.edu.hk/eesijie",
+      "retrievedUrl": "https://ece.hkust.edu.hk/eesijie",
+      "title": "港科大 ECE（Research）· Sijie LIU 劉 思 捷 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "75603f997e514ca0fe1a972ccd1061ae43fa6d6e060c9c98190aa3b8b6aa7cef",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Ferroelectric chiral ordering、Sustainable cellulose-based frameworks for all-solid-state batteries（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-ece-res-eelinhong-profile-20261203",
+      "url": "https://ece.hkust.edu.hk/eelinhong",
+      "originalUrl": "https://ece.hkust.edu.hk/eelinhong",
+      "retrievedUrl": "https://ece.hkust.edu.hk/eelinhong",
+      "title": "港科大 ECE（Research）· Lin HONG 洪 林 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "098529f251d25799a1c619d120202f5d54b5554d5345bff73261688d52754d23",
+      "scope": "学系官方个人页及名录数据列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Marine robots、Robotic vision、Active perception、Sensorimotor policy learning（研究系列教职，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hkust-ece-research-faculty",
+      "universityId": "hkust",
+      "unit": "电子及计算机工程学系（ECE）· Research Faculty",
+      "url": "https://ece.hkust.edu.hk/people_list",
+      "sourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Research Faculty 分类全部 19 位研究系列教职已完整列入并逐页核读（均标注原研究任职）；Joint/Visiting/Adjunct/Emeritus 分类另待核。",
+      "profileLinksObserved": 19,
+      "census": {
+        "observedTotal": 19,
+        "profilesRead": 19,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Frankie Chi Yuk CHIU 趙 慈 旭",
+            "directoryPosition": "Research Associate Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/eefrankie",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-eefrankie-profile-20261203",
+            "facultyId": "hkust-ece-res-eefrankie"
+          },
+          {
+            "name": "Man Chun TSENG 鄭 文 俊",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/eemcken",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-eemcken-profile-20261203",
+            "facultyId": "hkust-ece-res-eemcken"
+          },
+          {
+            "name": "Jun QIAN 千 珺",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/eejunqian",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-eejunqian-profile-20261203",
+            "facultyId": "hkust-ece-res-eejunqian"
+          },
+          {
+            "name": "Huayan GUO 郭 化 鹽",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/eeguohuayan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-eeguohuayan-profile-20261203",
+            "facultyId": "hkust-ece-res-eeguohuayan"
+          },
+          {
+            "name": "Maolin WANG 王 茂 林",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/maolinwang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-maolinwang-profile-20261203",
+            "facultyId": "hkust-ece-res-maolinwang"
+          },
+          {
+            "name": "Fengzhu LI 李 鳳 珠",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/eefengzhuli",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-eefengzhuli-profile-20261203",
+            "facultyId": "hkust-ece-res-eefengzhuli"
+          },
+          {
+            "name": "Wenpeng ZHOU 周 文 鵬",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/eezhouwp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-eezhouwp-profile-20261203",
+            "facultyId": "hkust-ece-res-eezhouwp"
+          },
+          {
+            "name": "Jiajia GUO 郭 佳 佳",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/eejiajiaguo",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-eejiajiaguo-profile-20261203",
+            "facultyId": "hkust-ece-res-eejiajiaguo"
+          },
+          {
+            "name": "Zixin WANG 王 子 鑫",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/eewangzx",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-eewangzx-profile-20261203",
+            "facultyId": "hkust-ece-res-eewangzx"
+          },
+          {
+            "name": "Shenghui WU 伍 聖 暉",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/eewushenghui",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-eewushenghui-profile-20261203",
+            "facultyId": "hkust-ece-res-eewushenghui"
+          },
+          {
+            "name": "Xiaoxu LYU 呂 曉 旭",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/eelyuxiaoxu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-eelyuxiaoxu-profile-20261203",
+            "facultyId": "hkust-ece-res-eelyuxiaoxu"
+          },
+          {
+            "name": "Ceyu XU 徐 策 羽",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/eeentropy",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-eeentropy-profile-20261203",
+            "facultyId": "hkust-ece-res-eeentropy"
+          },
+          {
+            "name": "Tao CHEN 陳 濤",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/eetchen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-eetchen-profile-20261203",
+            "facultyId": "hkust-ece-res-eetchen"
+          },
+          {
+            "name": "Swapnadeep PODDAR",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/eeswapnadeep",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-eeswapnadeep-profile-20261203",
+            "facultyId": "hkust-ece-res-eeswapnadeep"
+          },
+          {
+            "name": "Yan CHENG 成 妍",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/eeycheng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-eeycheng-profile-20261203",
+            "facultyId": "hkust-ece-res-eeycheng"
+          },
+          {
+            "name": "Songchen MA 馬 松 辰",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/songchenma",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-songchenma-profile-20261203",
+            "facultyId": "hkust-ece-res-songchenma"
+          },
+          {
+            "name": "Junhui RAO 饒 俊 輝",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/eejrao",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-eejrao-profile-20261203",
+            "facultyId": "hkust-ece-res-eejrao"
+          },
+          {
+            "name": "Sijie LIU 劉 思 捷",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/eesijie",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-eesijie-profile-20261203",
+            "facultyId": "hkust-ece-res-eesijie"
+          },
+          {
+            "name": "Lin HONG 洪 林",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://ece.hkust.edu.hk/eelinhong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-ece-res-eelinhong-profile-20261203",
+            "facultyId": "hkust-ece-res-eelinhong"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "电子及计算机工程学系（ECE）· Research Faculty",
+      "url": "https://ece.hkust.edu.hk/people_list",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "scopeNote": "全部 19 位研究系列教职已逐页核读入库并标注原研究任职；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hkust-ece-res-eefrankie",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Frankie Chi Yuk CHIU 趙 慈 旭",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Associate Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/eefrankie",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/eefrankie",
+      "summary": "官网研究方向涵盖：Antenna design、Energy harvesting、Multiple-input multiple-output (MIMO)、Radio frequency (RF)、Wireless systems（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "Antenna design",
+        "Energy harvesting",
+        "Multiple-input multiple-output (MIMO)",
+        "Radio frequency (RF)",
+        "Wireless systems"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "网络与系统",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-eefrankie-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-eefrankie-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-eefrankie-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Associate Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hkust-ece-res-eemcken",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Man Chun TSENG 鄭 文 俊",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/eemcken",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/eemcken",
+      "summary": "官网研究方向涵盖：Photo-alignment technology、Advanced liquid crystal displays: fast respond display, green display, smart window（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "Photo-alignment technology",
+        "Advanced liquid crystal displays: fast respond display, green display, smart window"
+      ],
+      "topics": [
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-eemcken-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-eemcken-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-eemcken-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hkust-ece-res-eejunqian",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Jun QIAN 千 珺",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/eejunqian",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/eejunqian",
+      "summary": "官网研究方向涵盖：Cooperative communication、Multiple-input multiple-output (MIMO)、Performance analysis、Wireless communications（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "Cooperative communication",
+        "Multiple-input multiple-output (MIMO)",
+        "Performance analysis",
+        "Wireless communications"
+      ],
+      "topics": [
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-eejunqian-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-eejunqian-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-eejunqian-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hkust-ece-res-eeguohuayan",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Huayan GUO 郭 化 鹽",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/eeguohuayan",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/eeguohuayan",
+      "summary": "官网研究方向涵盖：Massive MIMO（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "Massive MIMO"
+      ],
+      "topics": [
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-eeguohuayan-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-eeguohuayan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-eeguohuayan-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hkust-ece-res-maolinwang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Maolin WANG 王 茂 林",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/maolinwang",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/maolinwang",
+      "summary": "官网研究方向涵盖：Computer Architecture、Convex Optimization Solvers、Neural Network Training、Imaging Flow Cytometry（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "Computer Architecture",
+        "Convex Optimization Solvers",
+        "Neural Network Training",
+        "Imaging Flow Cytometry"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "网络与系统",
+        "计算机视觉",
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-maolinwang-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-maolinwang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-maolinwang-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hkust-ece-res-eefengzhuli",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Fengzhu LI 李 鳳 珠",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/eefengzhuli",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/eefengzhuli",
+      "summary": "官网研究方向涵盖：Perovskite Solar Cells、Optoelectronics、Sustainable Energy and Materials（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "Perovskite Solar Cells",
+        "Optoelectronics",
+        "Sustainable Energy and Materials"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-eefengzhuli-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-eefengzhuli-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-eefengzhuli-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hkust-ece-res-eezhouwp",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Wenpeng ZHOU 周 文 鵬",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/eezhouwp",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/eezhouwp",
+      "summary": "官网研究方向涵盖：Wide-bandgap Semiconductor Technology、Power Semiconductor Devices、DC Grid Technology（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "Wide-bandgap Semiconductor Technology",
+        "Power Semiconductor Devices",
+        "DC Grid Technology"
+      ],
+      "topics": [
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-eezhouwp-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-eezhouwp-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-eezhouwp-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hkust-ece-res-eejiajiaguo",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Jiajia GUO 郭 佳 佳",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/eejiajiaguo",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/eejiajiaguo",
+      "summary": "官网研究方向涵盖：AI-native air interface、Large AI model、Massive MIMO、Integrated sensing and communication（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "AI-native air interface",
+        "Large AI model",
+        "Massive MIMO",
+        "Integrated sensing and communication"
+      ],
+      "topics": [
+        "人工智能",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-eejiajiaguo-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-eejiajiaguo-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-eejiajiaguo-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hkust-ece-res-eewangzx",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Zixin WANG 王 子 鑫",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/eewangzx",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/eewangzx",
+      "summary": "官网研究方向涵盖：Edge intelligence、Edge large AI model、Federated learning、Network optimization（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "Edge intelligence",
+        "Edge large AI model",
+        "Federated learning",
+        "Network optimization"
+      ],
+      "topics": [
+        "人工智能",
+        "网络与系统",
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-eewangzx-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-eewangzx-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-eewangzx-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hkust-ece-res-eewushenghui",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Shenghui WU 伍 聖 暉",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/eewushenghui",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/eewushenghui",
+      "summary": "官网研究方向涵盖：Brain-machine interfaces、Neural engineering、Reinforcement learning（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "Brain-machine interfaces",
+        "Neural engineering",
+        "Reinforcement learning"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-eewushenghui-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-eewushenghui-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-eewushenghui-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hkust-ece-res-eelyuxiaoxu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Xiaoxu LYU 呂 曉 旭",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/eelyuxiaoxu",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/eelyuxiaoxu",
+      "summary": "官网研究方向涵盖：Distributed estimation and control、Data-driven systems、Multi-robot systems、Cooperative decision and planning（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "Distributed estimation and control",
+        "Data-driven systems",
+        "Multi-robot systems",
+        "Cooperative decision and planning"
+      ],
+      "topics": [
+        "机器学习",
+        "网络与系统",
+        "机器人与控制"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-eelyuxiaoxu-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-eelyuxiaoxu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-eelyuxiaoxu-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hkust-ece-res-eeentropy",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Ceyu XU 徐 策 羽",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/eeentropy",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/eeentropy",
+      "summary": "官网研究方向涵盖：Computer Architecture、AI Systems and Hardware Accelerators、CPU Microarchitecture、EDA & Logic Synthesis、Data Compression & Hardware Codecs（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "Computer Architecture",
+        "AI Systems and Hardware Accelerators",
+        "CPU Microarchitecture",
+        "EDA & Logic Synthesis",
+        "Data Compression & Hardware Codecs"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-eeentropy-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-eeentropy-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-eeentropy-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hkust-ece-res-eetchen",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Tao CHEN 陳 濤",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/eetchen",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/eetchen",
+      "summary": "官网研究方向涵盖：Wide-bandgap semiconductor devices、Power semiconductor devices、Memory devices and neuromorphic computing（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "Wide-bandgap semiconductor devices",
+        "Power semiconductor devices",
+        "Memory devices and neuromorphic computing"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-eetchen-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-eetchen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-eetchen-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hkust-ece-res-eeswapnadeep",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Swapnadeep PODDAR",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/eeswapnadeep",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/eeswapnadeep",
+      "summary": "官网研究方向涵盖：Perovskite Materials、Memristors and Neuromorphic Computing、Optoelectronics（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "Perovskite Materials",
+        "Memristors and Neuromorphic Computing",
+        "Optoelectronics"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "人工智能",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-eeswapnadeep-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-eeswapnadeep-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-eeswapnadeep-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hkust-ece-res-eeycheng",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Yan CHENG 成 妍",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/eeycheng",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/eeycheng",
+      "summary": "官网研究方向涵盖：Gallium nitride (GaN)-based power and RF devices、High-frequency semiconductor devices、Wide-bandgap semiconductor devices and ICs、Power semiconductor device reliability（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "Gallium nitride (GaN)-based power and RF devices",
+        "High-frequency semiconductor devices",
+        "Wide-bandgap semiconductor devices and ICs",
+        "Power semiconductor device reliability"
+      ],
+      "topics": [
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-eeycheng-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-eeycheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-eeycheng-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hkust-ece-res-songchenma",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Songchen MA 馬 松 辰",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/songchenma",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/songchenma",
+      "summary": "官网研究方向涵盖：Computer architecture、VLSI、Brain-Inspired computing、Computing system for embodied AI（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "Computer architecture",
+        "VLSI",
+        "Brain-Inspired computing",
+        "Computing system for embodied AI"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-songchenma-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-songchenma-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-songchenma-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hkust-ece-res-eejrao",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Junhui RAO 饒 俊 輝",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/eejrao",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/eejrao",
+      "summary": "官网研究方向涵盖：Electromagnetic modeling and design、Microwave and RF circuits and systems、Integrated circuits and systems、Reconfigurable antennas and surfaces、Wireless systems（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "Electromagnetic modeling and design",
+        "Microwave and RF circuits and systems",
+        "Integrated circuits and systems",
+        "Reconfigurable antennas and surfaces",
+        "Wireless systems"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-eejrao-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-eejrao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-eejrao-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hkust-ece-res-eesijie",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Sijie LIU 劉 思 捷",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/eesijie",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/eesijie",
+      "summary": "官网研究方向涵盖：Ferroelectric chiral ordering、Sustainable cellulose-based frameworks for all-solid-state batteries（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "Ferroelectric chiral ordering",
+        "Sustainable cellulose-based frameworks for all-solid-state batteries"
+      ],
+      "topics": [
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-eesijie-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-eesijie-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-eesijie-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hkust-ece-res-eelinhong",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-2"
+      ],
+      "name": "Lin HONG 洪 林",
+      "department": "电子及计算机工程学系（Department of Electronic and Computer Engineering）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://ece.hkust.edu.hk/eelinhong",
+      "reviewedProfileUrl": "https://ece.hkust.edu.hk/eelinhong",
+      "summary": "官网研究方向涵盖：Marine robots、Robotic vision、Active perception、Sensorimotor policy learning（研究系列教职，指导资格另核）。",
+      "researchKeywords": [
+        "Marine robots",
+        "Robotic vision",
+        "Active perception",
+        "Sensorimotor policy learning"
+      ],
+      "topics": [
+        "机器人与控制",
+        "计算机视觉"
+      ],
+      "sourceIds": [
+        "hkust-ece-res-eelinhong-profile-20261203",
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-ece-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-ece-res-eelinhong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-ece-res-eelinhong-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    }
+  ]
+}
