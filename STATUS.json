@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a81",
-  "stage": "理工科导师名录补齐（港理工建筑学系 + 港大创新学院 + 港中大深圳数据科学学院）",
+  "version": "0.1.0a82",
+  "stage": "理工与生物医学导师名录补齐（港中文生物医学学院 72 人全名录）",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -9,15 +9,15 @@
     "universities": 7,
     "programme_or_route_cards": 192,
     "degree_routes": 326,
-    "faculty": 3361,
-    "official_sources": 5249,
+    "faculty": 3431,
+    "official_sources": 5322,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
-    "official_directory_entries": 180,
+    "official_directory_entries": 181,
     "teacher_linked_sources": 963,
-    "total_sources": 6188,
+    "total_sources": 6261,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,11 +502,9 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "港理工建筑学系（3/3）入库，实现港理工四大理工与建设学院 17/17 全覆盖",
-    "港大创新学院（14人名录：9新增+2跨院更新+3教学/研究支持未入库）核读入库",
-    "港中大（深圳）数据科学学院全分页 106 位教师（87新增+19跨院更新）逐页核读入库"
+    "港中文生物医学学院（School of Biomedical Sciences）全部 72 位教职人员（70新增+2跨院更新）逐页核读入库"
   ],
-  "catalogue_snapshot": "sha256:9eaea149e8f8f158861fd6fa25e9c57c44e5e1d7ba026b3020ef41861f617fb9",
+  "catalogue_snapshot": "sha256:515ce1a3ce2404206108c54f2cdc671034496d70662b036e413acf4fb50ac5ac",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
