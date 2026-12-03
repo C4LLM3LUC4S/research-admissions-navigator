@@ -4,34 +4,34 @@
   "counts": {
     "universities": 7,
     "programs": 192,
-    "faculty": 5559,
-    "sources": 8528,
+    "faculty": 5762,
+    "sources": 8737,
     "funding": 1,
     "degreeRoutes": 326,
     "facultyByUniversity": {
-      "hku": 1186,
+      "hku": 1333,
       "cuhk": 797,
       "hkust": 865,
       "hkustgz": 402,
       "polyu": 1451,
-      "cityu": 268,
+      "cityu": 324,
       "cuhksz": 590
     },
-    "unknownRecruitment": 5549,
+    "unknownRecruitment": 5752,
     "dateOnlyDeadlines": 225,
     "programsWithRequirements": 190,
     "requirementItems": 793,
     "programsWithFinances": 185,
     "financeItems": 382,
-    "officialDirectories": 222,
+    "officialDirectories": 224,
     "directoriesByUniversity": {
-      "hku": 51,
+      "hku": 52,
       "cuhk": 37,
       "hkust": 34,
       "hkustgz": 19,
       "cuhksz": 13,
       "polyu": 50,
-      "cityu": 18
+      "cityu": 19
     },
     "academicUnitRows": 66,
     "listedChildUnits": 235

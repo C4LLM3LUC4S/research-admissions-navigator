@@ -1,0 +1,4151 @@
+{
+  "collegeUnitId": "cityu-8",
+  "sources": [
+    {
+      "id": "cityu-scm-dir-20261204",
+      "url": "https://www.scm.cityu.edu.hk/people",
+      "originalUrl": "https://www.scm.cityu.edu.hk/people",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/people",
+      "title": "创意媒体学院（School of Creative Media）· 官方教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "31f6aeb3b05b5aa742323d6213985819e5ebb78a465d4f7c5432ea75bd43c4df",
+      "scope": "官网教职名录列出的 59 个教职个人页链接，已逐页读取原始 HTTP 正文。",
+      "claims": [
+        "官网教职名录共列 59 个教职个人页链接。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/实务/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.scm.cityu.edu.hk/en/people/aarseth-espen",
+        "https://www.scm.cityu.edu.hk/en/people/ariel-huang",
+        "https://www.scm.cityu.edu.hk/en/people/chan-cheuk-wah-charles",
+        "https://www.scm.cityu.edu.hk/en/people/chang-jing",
+        "https://www.scm.cityu.edu.hk/en/people/charrieras-damien",
+        "https://www.scm.cityu.edu.hk/en/people/cheng-nga-yan",
+        "https://www.scm.cityu.edu.hk/en/people/chu-ingrid-pui-yee",
+        "https://www.scm.cityu.edu.hk/en/people/fan-kattie",
+        "https://www.scm.cityu.edu.hk/en/people/guerrero-inti",
+        "https://www.scm.cityu.edu.hk/en/people/gui-ren",
+        "https://www.scm.cityu.edu.hk/en/people/hao-yu-morgan",
+        "https://www.scm.cityu.edu.hk/en/people/hattler-max",
+        "https://www.scm.cityu.edu.hk/en/people/holopainen-jussi-pekka",
+        "https://www.scm.cityu.edu.hk/en/people/ikeshiro-ryo",
+        "https://www.scm.cityu.edu.hk/en/people/ip-yuk-yiu",
+        "https://www.scm.cityu.edu.hk/en/people/jeff-leung",
+        "https://www.scm.cityu.edu.hk/en/people/jin-chen",
+        "https://www.scm.cityu.edu.hk/en/people/jones-rhys-gareth",
+        "https://www.scm.cityu.edu.hk/en/people/klein-tobias",
+        "https://www.scm.cityu.edu.hk/en/people/kwan-kam-pang-stanley",
+        "https://www.scm.cityu.edu.hk/en/people/lam-kin-ying-ryan",
+        "https://www.scm.cityu.edu.hk/en/people/lam-miu-ling",
+        "https://www.scm.cityu.edu.hk/en/people/lau-ho-chi",
+        "https://www.scm.cityu.edu.hk/en/people/law-nga-wing-wen-yau",
+        "https://www.scm.cityu.edu.hk/en/people/lee-sangjoon",
+        "https://www.scm.cityu.edu.hk/en/people/lee-suet-ying",
+        "https://www.scm.cityu.edu.hk/en/people/lee-yuk-ki-florence",
+        "https://www.scm.cityu.edu.hk/en/people/lei-qinyuan",
+        "https://www.scm.cityu.edu.hk/en/people/leino-olli-tapio",
+        "https://www.scm.cityu.edu.hk/en/people/leung-hiu-ming-eddie",
+        "https://www.scm.cityu.edu.hk/en/people/leung-pok-yin-victor",
+        "https://www.scm.cityu.edu.hk/en/people/liu-can",
+        "https://www.scm.cityu.edu.hk/en/people/lo-keng-chi-clayton",
+        "https://www.scm.cityu.edu.hk/en/people/man-ching-ying-phoebe",
+        "https://www.scm.cityu.edu.hk/en/people/ng-royce-hong-sheng",
+        "https://www.scm.cityu.edu.hk/en/people/ou-ying-nina",
+        "https://www.scm.cityu.edu.hk/en/people/park-ji-yun",
+        "https://www.scm.cityu.edu.hk/en/people/phd",
+        "https://www.scm.cityu.edu.hk/en/people/ray-lc",
+        "https://www.scm.cityu.edu.hk/en/people/reinhuber-elke-evelin",
+        "https://www.scm.cityu.edu.hk/en/people/s-louisa-wei",
+        "https://www.scm.cityu.edu.hk/en/people/shek-ming-fai-phil",
+        "https://www.scm.cityu.edu.hk/en/people/thung-kin-tung",
+        "https://www.scm.cityu.edu.hk/en/people/tong-ka-yan-amy",
+        "https://www.scm.cityu.edu.hk/en/people/tu-lang",
+        "https://www.scm.cityu.edu.hk/en/people/wagner-christian",
+        "https://www.scm.cityu.edu.hk/en/people/waliczky-tamas-pal",
+        "https://www.scm.cityu.edu.hk/en/people/wang-weixiang-wilson",
+        "https://www.scm.cityu.edu.hk/en/people/wong-pui-chung-tony",
+        "https://www.scm.cityu.edu.hk/en/people/xiao-leon",
+        "https://www.scm.cityu.edu.hk/en/people/yip-choi-fung-koala",
+        "https://www.scm.cityu.edu.hk/en/people/young-samson",
+        "https://www.scm.cityu.edu.hk/en/people/yu-yeuk-mui-cally",
+        "https://www.scm.cityu.edu.hk/en/people/zhang-riwen-ria",
+        "https://www.scm.cityu.edu.hk/en/people/zhang-xiaoyu",
+        "https://www.scm.cityu.edu.hk/en/people/zhao-jing-jamie",
+        "https://www.scm.cityu.edu.hk/en/people/zhao-shengdong",
+        "https://www.scm.cityu.edu.hk/en/people/zheng-bo",
+        "https://www.scm.cityu.edu.hk/en/people/zhu-kening"
+      ]
+    },
+    {
+      "id": "cityu-scm-aarseth-espen-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/aarseth-espen",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/aarseth-espen",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/aarseth-espen",
+      "title": "创意媒体学院 · AARSETH, Espen Johannes 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "803e67bd87f07a500be31e00eae4bf7b6bdeb569e163006fbb3d9df08928b085",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Chair professor of game studies and dean of the Sch；官网研究方向/简介：includes the study of games, digital culture and the history of media, transmedia, and character studies. About SCM School Overview Milestones Alumni Stories Labs & Facilities Enquiries and Request for Visit Student Even"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-ariel-huang-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/ariel-huang",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/ariel-huang",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/ariel-huang",
+      "title": "创意媒体学院 · HUANG, Ariel 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "187b674892bd9ba6eeb353a9a946c918bf6e8db67b15cfae5192a92166b228e7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：Hey, what's up? I'm Ariel. Third-culture-individual. I'm interested in music, and video games, and philosophy, and"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-chan-cheuk-wah-charles-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/chan-cheuk-wah-charles",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/chan-cheuk-wah-charles",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/chan-cheuk-wah-charles",
+      "title": "创意媒体学院 · CHAN, Cheuk Wah Charles 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "562a295eac043b8a3024c8d2e18daf7f226ff5457241f46ad30043a7fc4bba85",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：he is working with other colleagues to explore alternative music and sound production methods for emerging cinematic spatial sound formats, as well as different audio recording techniques. MORE ABOUT CHAN, Cheuk Wah Char"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-chang-jing-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/chang-jing",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/chang-jing",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/chang-jing",
+      "title": "创意媒体学院 · CHANG, Jing 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "37ab47b19989f71142a2770bab012fec0074bcf6fb6c5b40d134812d1f0aa762",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：Jing Chang is a designer, researcher, and educator working at the intersection of interactive spatial systems, computational design, and design intelligence. She holds a Master in Architecture from Harvard Graduate Schoo"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-charrieras-damien-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/charrieras-damien",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/charrieras-damien",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/charrieras-damien",
+      "title": "创意媒体学院 · CHARRIERAS, Damien 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "64014600159fe6e98640840a6d70b2bf6e8c0a3eee1c349de87c3eb1a8fb357f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Fellow；官网研究方向/简介：Dr. Damien Charrieras is a cultural studies scholar and a new media theorist. He is since 2019 Program Leader for the Master of Art in Creative Media , the third biggest MA program at CityUHK which attracts close to 4000"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-cheng-nga-yan-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/cheng-nga-yan",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/cheng-nga-yan",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/cheng-nga-yan",
+      "title": "创意媒体学院 · CHENG, Nga Yan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e95c3aeb1abe0e97507405cb5133d1a9eaaff2bf74e4581bb08fdde6c4a325b9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：CHENG, Nga Yan 鄭雅茵 Background Cheng Nga Yan is a Hong Kong-based media artist and performer whose interdisciplinary practice brings together interactive installations, sound, electronics, moving images and performance. S"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-chu-ingrid-pui-yee-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/chu-ingrid-pui-yee",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/chu-ingrid-pui-yee",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/chu-ingrid-pui-yee",
+      "title": "创意媒体学院 · CHU, Ingrid Pui Yee 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "40376dc7864d309cbb7754c836a15009166403abd3633daa3a195bd42c69f92b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：CHU, Ingrid Pui Yee 朱珮瑿 Background Ingrid Pui Yee CHU 朱珮瑿 is a Hong Kong born Chinese Canadian contemporary art curator, writer, and innovator who received her MA in Curatorial Studies from the Center for Curatorial Stud"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-fan-kattie-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/fan-kattie",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/fan-kattie",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/fan-kattie",
+      "title": "创意媒体学院 · FAN, Kattie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "243de6dc06b68ad7b1690fdd4257aa76445c19f61f05cca07cf3b480f103710e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：Kattie Fan is a curator, creative producer, festival organiser, and educator with over 20 years of experience in film, media arts, culture, and technology. From 2009 to 2023, she held a pivotal role at the Hong Kong Arts"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-guerrero-inti-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/guerrero-inti",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/guerrero-inti",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/guerrero-inti",
+      "title": "创意媒体学院 · GUERRERO, Inti 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f9fe36c0271c46979d8296e9fbfe17a127d908f526d7bfe19aa2506be99c2a07",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：at the MA Curatorial Programme of the Royal Academy of Fine Arts-KASK in Ghent (2020-2023). He has been a guest lecturer at universities and art schools across Asia, Europe, Latin America, and the United States, includin"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-gui-ren-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/gui-ren",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/gui-ren",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/gui-ren",
+      "title": "创意媒体学院 · GUI, Ren 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2970860ab5ee36bb86d746cd497fc4fedffc4e8831cc5fc4806bc67f2609b0ca",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：GUI, Ren 桂仁 Background GUI Ren is a sound artist, researcher, musician and curator whose interdisciplinary practice explores the relationships between sound, space, identity and gender. Holding a PhD in Sound Art from th"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-hao-yu-morgan-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/hao-yu-morgan",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/hao-yu-morgan",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/hao-yu-morgan",
+      "title": "创意媒体学院 · HAO, Yu Morgan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6f118f1a15b7c26a6e2ed799d20c3df41572f23253961a8edbc58c0e120578e6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：HAO, Yu Morgan Teaching Consultant HAO, Yu Morgan 郝雨 Background Morgan Yu Hao received her PhD in Creative Media from City University of Hong Kong. Her research explores the convergences of digital games, media philosoph"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-hattler-max-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/hattler-max",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/hattler-max",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/hattler-max",
+      "title": "创意媒体学院 · HATTLER, Max 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c930078c20e53b3b75d97c6b40e705bd9babb014273ce8c9d89a5bc9ec1ef57b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：es on visual music, optical sound and graphical sound, abstract and experimental animation, expanded stereoscopy, experimental animated documentary, and the use of generative AI in animation pedagogy. MORE ABOUT HATTLER,"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-holopainen-jussi-pekka-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/holopainen-jussi-pekka",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/holopainen-jussi-pekka",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/holopainen-jussi-pekka",
+      "title": "创意媒体学院 · HOLOPAINEN, Jussi Pekka 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ea0415d5c218f491f7c1d8301df26c987d997008ea05c2d7469dd6e92f1a6746",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：Dr Jussi Holopainen holds a PhD in Digital Game Development from Blekinge Institute of Technology in Sweden. He has been researching game design and gameplay experiences since 1998, having authored or co-authored scores "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-ikeshiro-ryo-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/ikeshiro-ryo",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/ikeshiro-ryo",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/ikeshiro-ryo",
+      "title": "创意媒体学院 · IKESHIRO, Ryo 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "afd4db9e6943d466ecf79757fc93bd28918e05409a795731bf29d1b89be915e2",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：IKESHIRO, Ryo 池城良 3442 7705 M6071 Keywords Sonic Art Experimental Music Electronic Music Sonification Ambisonics/Spatial Audio Field Recording Sound Studies Sound Art Sound and Image Visual Music Media Art Contemporary A"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-ip-yuk-yiu-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/ip-yuk-yiu",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/ip-yuk-yiu",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/ip-yuk-yiu",
+      "title": "创意媒体学院 · IP, Yuk Yiu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4b76e2f69c73943959bfd063faadf62d1af89607f97ea9273e8caffd19640274",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：IP, Yuk Yiu 葉旭耀 3442 2762 M7007 Keywords Visual Ethnography Video Art New Media Art Media Archeology Future Cinema Experimental Cinema Computer Game Background Ip Yuk-Yiu is an experimental filmmaker, media artist, art e"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-jeff-leung-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/jeff-leung",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/jeff-leung",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/jeff-leung",
+      "title": "创意媒体学院 · LEUNG, Chin Fung Jeff 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ffe01c74a05111d059109891fd12f266e068372f8fa4a23b5a1ef249cb60b92b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time lecturer；官网研究方向/简介：LEUNG Chin-fung, Jeff, is a part-time lecturer"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-jin-chen-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/jin-chen",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/jin-chen",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/jin-chen",
+      "title": "创意媒体学院 · JIN, Chen 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0a5914f66731b0b30cad3d703d65af9c209988d93412d9431c74181fd0af462d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：JIN, Chen TEACHING CONSULTANT JIN, Chen 金晨 About SCM School Overview Milestones Alumni Stories Labs & Facilities Enquiries and Request for Visit Student Event Team Opening Hours Contact Us Jobs at SCM Programmes Undergra"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-jones-rhys-gareth-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/jones-rhys-gareth",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/jones-rhys-gareth",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/jones-rhys-gareth",
+      "title": "创意媒体学院 · JONES, Rhys Gareth 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d9b00cf658026968cb42133119672aa5a02cd8cc796f659f86f9138a98a2cee2",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：are related to digital fandoms that arise around videogames that are not directly tied to videogames such as Let’s Plays and Livestreaming. In addition, he is interested in the local history and depictions of Hong Kong i"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-klein-tobias-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/klein-tobias",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/klein-tobias",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/klein-tobias",
+      "title": "创意媒体学院 · KLEIN, Tobias 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4e8fc421f5c5ecc7e2037dd2562486e3206af9fb7f9579747b3c7ca0ffc179a3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：KLEIN, Tobias 簡鳴謙 3442 2172 M7102 Keywords Architecture Augmented Materials Contemporary Art Digital Craft Extended Realities Installation 3D Printing Background Tobias Klein (簡鳴謙) is a trained Architect and Artist. His "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-kwan-kam-pang-stanley-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/kwan-kam-pang-stanley",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/kwan-kam-pang-stanley",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/kwan-kam-pang-stanley",
+      "title": "创意媒体学院 · KWAN, Kam Pang Stanley 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4d88a75c518abf43ac61a3cdc9b61a71e3d752e02572a476b0bc68149bf97af0",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：KWAN, Kam Pang Stanley 關錦鵬 3442 2847 M6070 Background Stanley Kwan is one of Hong Kong's most internationally renowned film directors. After studying at the Department of Communications at Baptist College, he joined Tele"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-lam-kin-ying-ryan-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/lam-kin-ying-ryan",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/lam-kin-ying-ryan",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/lam-kin-ying-ryan",
+      "title": "创意媒体学院 · LAM, Kin Ying Ryan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0f08321bbb308b4c86088818c13c60eeb6b5b014afd6881a289666720bb40c0f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：LAM, Kin Ying Ryan 林健英 3442 5724 M7012 Keywords Gaming Human-Computer Interaction Installation User Interface Web Design Background Mr Ryan Lam is a programmer, web designer and interactive media developer. He developed "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-lam-miu-ling-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/lam-miu-ling",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/lam-miu-ling",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/lam-miu-ling",
+      "title": "创意媒体学院 · LAM, Miu Ling 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "888f1524b55b804c720b82a43abb34cd6e0a266823f068bb3927342cdee99117",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Fellow；官网研究方向/简介：at the University of California Los Angeles specializing in nanotechnology and art-science. Her earlier research includes multi-fingered robotic grasp, geometric algorithms for wireless sensor network deployment, and obs"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-lau-ho-chi-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/lau-ho-chi",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/lau-ho-chi",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/lau-ho-chi",
+      "title": "创意媒体学院 · LAU, Ho Chi 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5b3fdb6dd05f002dbee9f4df928b6b8450f5f5281ad1647f271f2c7979dfffd9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Teaching Fellow；官网研究方向/简介：LAU, Ho Chi 劉浩知 3442 2209 M7103 About SCM School Overview Milestones Alumni Stories Labs & Facilities Enquiries and Request for Visit Student Event Team Opening Hours Contact Us Jobs at SCM Programmes Undergraduate Postg"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-law-nga-wing-wen-yau-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/law-nga-wing-wen-yau",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/law-nga-wing-wen-yau",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/law-nga-wing-wen-yau",
+      "title": "创意媒体学院 · LAW, Nga Wing (Wen Yau) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d25372142fc818000acae3a0eaaf74618df43032fdb3a731b3eca298525a9ac9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：LAW, Nga Wing (Wen Yau) 羅雅詠 (魂游) Background As a cross-media artist, researcher, curator and writer, wen yau completed her PhD thesis at the Academy of Visual Arts, Hong Kong Baptist University, which is an autoethnograp"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-lee-sangjoon-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/lee-sangjoon",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/lee-sangjoon",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/lee-sangjoon",
+      "title": "创意媒体学院 · LEE, Sangjoon 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6443d2445085f83b24aedbf8095ae0773f15e2c988508b8213bdea2a2006d129",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：LEE, Sangjoon 李尙埈 3442 6552 M7008 Keywords South Korean Cinema and Popular Culture Asian Cinema International Film Festival Cold War and Media Media and Creative Industries Platform Economy Background Dr Sangjoon Lee is "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-lee-suet-ying-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/lee-suet-ying",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/lee-suet-ying",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/lee-suet-ying",
+      "title": "创意媒体学院 · LEE, Suet Ying 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8523d2b1682de9e124ccd980997ddffa4b3c03587f6595691ffb5cc7d0513844",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "PART-TIME LECTURER；官网研究方向/简介：LEE, Suet Ying 李雪盈 Background Lee Suet-ying received her master's degree from Hong Kong Baptist University, explores the concept of territory and how nature reclaims it when not maintained. She also explores materials th"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-lee-yuk-ki-florence-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/lee-yuk-ki-florence",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/lee-yuk-ki-florence",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/lee-yuk-ki-florence",
+      "title": "创意媒体学院 · LEE, Yuk Ki Florence 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e0b36b001831d1a535b1641f4afab22b184eb89ef1acec992896b299a7940798",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：LEE, Yuk Ki Florence 李鈺淇 Background Florence Yuk-ki Lee is an artist and filmmaker whose art practice encompasses experimental animation, video sculpture, painting, and publishing. Assembling and staging ephemeral bodies"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-lei-qinyuan-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/lei-qinyuan",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/lei-qinyuan",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/lei-qinyuan",
+      "title": "创意媒体学院 · LEI, Qinyuan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "20854fa683350bfc41fe71ba623f8d5e8a6a33f6105f56faa7b5fb4371cf2e43",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：LEI, Qinyuan 雷沁圓 3442 4879 M6074 Keywords Film Documentary Human-Computer Interaction Ethnography Online Community Social Media CSCW Background Qinyuan Lei is a filmmaker and researcher. Her artistic practice and researc"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-leino-olli-tapio-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/leino-olli-tapio",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/leino-olli-tapio",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/leino-olli-tapio",
+      "title": "创意媒体学院 · LEINO, Olli Tapio 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a2c1807526434f2a20e488eb92846724eb3a4015ba0928277da25e0c27270fb9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：LEINO, Olli Tapio 連藹理 3442 4711 M6017 MORE ABOUT LEINO, Olli Tapio CityU Scholars About SCM School Overview Milestones Alumni Stories Labs & Facilities Enquiries and Request for Visit Student Event Team Opening Hours Con"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-leung-hiu-ming-eddie-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/leung-hiu-ming-eddie",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/leung-hiu-ming-eddie",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/leung-hiu-ming-eddie",
+      "title": "创意媒体学院 · LEUNG, Hiu Ming Eddie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "66562785dd4feabb972c16643745bdd7aa3dca65eed7a9e532ac55acedc6f30f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：LEUNG, Hiu Ming Eddie 梁曉明 3442 5949 M7072 Keywords 3DCG Animation Cinematography Computer Graphics Digital Composition Digital Imagery Filming Sound Design Storytelling Visual Effects Background Mr Leung Hiu Ming, Eddie "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-leung-pok-yin-victor-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/leung-pok-yin-victor",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/leung-pok-yin-victor",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/leung-pok-yin-victor",
+      "title": "创意媒体学院 · LEUNG, Pok Yin Victor 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6554c3207f52de96cc6b78892efca8b55b927885c4066d08a8e30a267b1f1bb2",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：at the School of Creative Media, where he teaches courses on interactive machines, computational design, and digital fabrication. Central to his work is a belief that automation should serve to enhance human potential, n"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-liu-can-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/liu-can",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/liu-can",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/liu-can",
+      "title": "创意媒体学院 · LIU, Can 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "13cf034a8d594f562c719cbda9431efb393f87c845dcbaa6074aff3d5ef93768",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：LIU, Can 劉燦 3442 2203 M7075 Keywords Human-Computer Interaction Large and multiple surfaces Augmented Space Voice Interfaces Collaborative Interaction Background Dr Can Liu is a researcher in Human-computer Interaction ("
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-lo-keng-chi-clayton-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/lo-keng-chi-clayton",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/lo-keng-chi-clayton",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/lo-keng-chi-clayton",
+      "title": "创意媒体学院 · LO Keng Chi, Clayton 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "77b28b6a6fa32bd0cbaafd0d87b8be0caf06b18c99b2cab4db8b5d875571ed89",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "PART-TIME LECTURER；官网研究方向/简介：LO Keng Chi, Clayton 盧勁馳 Background Dr. Lo is a visually impaired scholar and creative practitioner whose research bridges disability studies, feminist theory, and Sinophone cultural analysis. He holds a PhD in Cultural "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-man-ching-ying-phoebe-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/man-ching-ying-phoebe",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/man-ching-ying-phoebe",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/man-ching-ying-phoebe",
+      "title": "创意媒体学院 · MAN, Ching Ying Phoebe 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a6a8764fcc448fcdfd90c6899187f4677515018be90abe8599200c1e47ff405b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：MAN, Ching Ying Phoebe 文晶瑩 3442 2766 M7010 Keywords Community art Socially Engaged Art Conceptual Art Curatorial Studies Hong Kong Art Installation Video Art Women Art Background Phoebe Man is a multimedia artist and ind"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-ng-royce-hong-sheng-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/ng-royce-hong-sheng",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/ng-royce-hong-sheng",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/ng-royce-hong-sheng",
+      "title": "创意媒体学院 · CHANG, Jing 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "92c9d26c5ead84bda8c8470e12caa6877928c4c9e94ad6d0bf58e268d6bafd4b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：CHANG, Jing Personal Website Zheng Mahler ORCID About SCM School Overview Milestones Alumni Stories Labs & Facilities Enquiries and Request for Visit Student Event Team Opening Hours Contact Us Jobs at SCM Programmes Und"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-ou-ying-nina-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/ou-ying-nina",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/ou-ying-nina",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/ou-ying-nina",
+      "title": "创意媒体学院 · OU, Ying Nina 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e8fc73ad66156aced8a6fd2ca8ae12bf38afed4e91388ffc023c81b9d0473dae",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Visiting Fellow；官网研究方向/简介：includes Japanese language and literature, social work, and sociological research. Her doctoral training at The University of Hong Kong emphasised quantitative social research. She has since extended her work into design"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-park-ji-yun-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/park-ji-yun",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/park-ji-yun",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/park-ji-yun",
+      "title": "创意媒体学院 · PARK, Ji Yun 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "46ee1602ef5cda6f662c2436c9af5cf6b284cf550ecbdd0165d54f530bdeadf0",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：PARK, Ji Yun Background Dr Park Ji Yun is a multidisciplinary artist and researcher exploring the more-than-human ecosphere. With a focus on plant humanities, she experiments with moving image, illustration, and photogra"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-phd-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/phd",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/phd",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/phd",
+      "title": "创意媒体学院 · Phd Students 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a702c262f5534317b260f17a33021adeeff7989eb239c9d58c1f96a4f92d7930",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：(s) DEERY Callum John Fyffe Research Area(s) Games Regulation Gambling Game Accessibility DENG, Xinyue 鄧歆玥 Research Area(s) DU, Qian 杜潜 Research Area(s) Sinophone Cinema Film History Cine-Feminisms FONG, Andrew Hin Nam 方"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-ray-lc-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/ray-lc",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/ray-lc",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/ray-lc",
+      "title": "创意媒体学院 · RAY LC 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "12db49a614e523fc5e30891466d5d675acdb96f559cccf391a6f4cf97ecc59c9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：RAY LC 羅銳 3442 4615 M6067 Keywords Machine Learning Installation art Human-Computer Interaction Social Good Immersive Media Performance Fashion Technology Applied Neuroscience Speculative Fiction Background RAY LC’s prac"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-reinhuber-elke-evelin-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/reinhuber-elke-evelin",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/reinhuber-elke-evelin",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/reinhuber-elke-evelin",
+      "title": "创意媒体学院 · REINHUBER, Elke Evelin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "39d79faaa9a7ca67f0b5d45593319f0b3a7135fc4e3b497cac24a652f1544cdb",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：REINHUBER, Elke Evelin 3442 2311 M6016 Keywords Counterfactualism Stereoscopy Expanded Photography Media Art Conceptual Art Interventions Performance to Camera Virtual Reality Augmented Reality Immersive Media Narrative "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-s-louisa-wei-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/s-louisa-wei",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/s-louisa-wei",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/s-louisa-wei",
+      "title": "创意媒体学院 · S. Louisa Wei 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "70c78c4643abaedd61926a1cd061622f5a553c19b80b4cd4753e50dd8649feee",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Not Accepting PhD Students With a PhD in Film Studies from the University of Alberta (Canada) and a MA in Comparative Literature from Carleton University (Canada), Professor Wei joined the School of Creative Media in 200"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-shek-ming-fai-phil-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/shek-ming-fai-phil",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/shek-ming-fai-phil",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/shek-ming-fai-phil",
+      "title": "创意媒体学院 · SHEK, Ming Fai Phil 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "687a3c627fdc61029fcf4dbb081ec2d1d1b65aac45234700d22e5d71db74c8e9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Instructor；官网研究方向/简介：Mr Phil Shek is a photographic artist who focuses on the documentary attribute. In his work he explores the potentials of the photo medium from traditional aesthetics to digital immersive technology. He is now an instruc"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-thung-kin-tung-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/thung-kin-tung",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/thung-kin-tung",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/thung-kin-tung",
+      "title": "创意媒体学院 · THUNG, Kin Tung 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "208d00688c3a8462e7c6e7fb66bd8d89b97ce984afa19d7b5e099df7adf49ef6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：are on real-time rendering, fluid simulation and software defined radio (SDR). MORE ABOUT THUNG, Kin Tung Personal Website About SCM School Overview Milestones Alumni Stories Labs & Facilities Enquiries and Request for V"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-tong-ka-yan-amy-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/tong-ka-yan-amy",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/tong-ka-yan-amy",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/tong-ka-yan-amy",
+      "title": "创意媒体学院 · TONG, Ka-yan Amy 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "58ab4d187559833547c8b054d9d67d7617ed286acfba661de220ef437d357db8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "PART-TIME LECTURER；官网研究方向/简介：TONG, Ka-yan Amy 唐嘉欣 Background Amy Tong is a Hong Kong-based artist whose work explores themes of affect, migration, memory, and the intersections of personal and collective histories. Her practice is deeply rooted in h"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-tu-lang-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/tu-lang",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/tu-lang",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/tu-lang",
+      "title": "创意媒体学院 · TU, Lang Lena 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a527bcd912cc2da5c4adae2838049496ef45b7dff78924b3b7eb7aee203a6cba",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：TU, Lang Lena 涂朗 Background Tu Lang (Lena) is a visual artist, designer and researcher. Her media art practice and research examine the omnipresence of the Internet and how this infrastructure serves as a critical lens f"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-wagner-christian-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/wagner-christian",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/wagner-christian",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/wagner-christian",
+      "title": "创意媒体学院 · WAGNER, Christian 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d6a112200dd201d41c7dea9f1f1f24050b504e4151bc39e4df1e315c9313ccf1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Professor Christian Wagner has served on CityU's faculty for over 25 years. He is currently Chair Professor in the School of Creative Media. Professor Wagner started his academic career at the University of Southern Cali"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-waliczky-tamas-pal-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/waliczky-tamas-pal",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/waliczky-tamas-pal",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/waliczky-tamas-pal",
+      "title": "创意媒体学院 · WALICZKY, Tamas Pal 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "02c2b16c05052def8b21086fbabe560573ddbff87bd26edb55d5c536c3c6ff95",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Tamás Waliczky is an animation and new media artist. He started out by creating animations at the age of nine. Then he worked as a painter, illustrator and photographer. He began working with computers in 1983. He was ar"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-wang-weixiang-wilson-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/wang-weixiang-wilson",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/wang-weixiang-wilson",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/wang-weixiang-wilson",
+      "title": "创意媒体学院 · WANG, Weixiang Wilson 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2a9d7cb6dee0a509116529bbb625a2cabbbe882f99770aae454b242c3fcc017b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Visiting Assistant Professor；官网研究方向/简介：Wilson holds a PhD in Politics and an MA in Governance and Political Development from the University of Nottingham. His research examines the evolving relationships between politics, popular culture and digital media, wi"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-wong-pui-chung-tony-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/wong-pui-chung-tony",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/wong-pui-chung-tony",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/wong-pui-chung-tony",
+      "title": "创意媒体学院 · WONG, Pui Chung Tony 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3c602ca97fe981598efbaa678427f608b7f3a23e84f0a4e57493898cc27496ed",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "PART-TIME LECTURER；官网研究方向/简介：WONG, Pui Chung Tony 黃沛聰 3442 2136 Background Tony Wong is a researcher interested in Human-Computer Interaction (HCI) and novel input methods. He completed his PhD. in Creative Media, advised by Prof. Hongbo Fu and Dr. "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-xiao-leon-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/xiao-leon",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/xiao-leon",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/xiao-leon",
+      "title": "创意媒体学院 · XIAO, Leon 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7faccbc1cb21f540a848225905ebf3c17da600ba3ced645819ddb557b45d45f2",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：About SCM School Overview Milestones Alumni Stories Labs & Facilities Enquiries and Request for Visit Student Event Team Opening Hours"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-yip-choi-fung-koala-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/yip-choi-fung-koala",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/yip-choi-fung-koala",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/yip-choi-fung-koala",
+      "title": "创意媒体学院 · YIP, Choi Fung Koala 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c15bbf49667087bba31a459b72cc3c24713f83d8e7232bcda0ebaf8bf933a72f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：Personal Website CV About SCM School Overview Milestones Alumni Stories Labs & Facilities Enquiries and Request for Visit Student Event Team Opening Hours"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-young-samson-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/young-samson",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/young-samson",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/young-samson",
+      "title": "创意媒体学院 · YOUNG, Samson 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "230b1a3ec8708cb6393f7eaab2d3252481c7bd5eff2bb77129bd0191b674be4d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：YOUNG, Samson 楊嘉輝 3442 5723 M6030 Keywords Media Art Sound Art Contemporary Art Contemporary Music Performance Installation Background Samson Young works in sound, performance, video, and installation. In 2017 he represe"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-yu-yeuk-mui-cally-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/yu-yeuk-mui-cally",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/yu-yeuk-mui-cally",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/yu-yeuk-mui-cally",
+      "title": "创意媒体学院 · YU, Yeuk Mui Cally 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "605517165ad6dbae337aa679086e2362d7f5bef7a7bb82afa056001d5a0de5dd",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "PART-TIME LECTURER；官网研究方向/简介：Yeuk Mui (Cally), Yu holds a master degree in Cultural Studies and is a professional Chinese writer with a diverse portfolio that spans academic"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-zhang-riwen-ria-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/zhang-riwen-ria",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/zhang-riwen-ria",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/zhang-riwen-ria",
+      "title": "创意媒体学院 · ZHANG, Riwen Ria 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "759b7a40b364766f0230a32f072cb7e4c407b7d516b6c5e4867ccc48b858bb63",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Part-time Lecturer；官网研究方向/简介：include the shifting nature of personal identity in relation to geography and memory, the role of abstraction in a narrative-driven media culture, and she is currently developing her own visual instrument for performance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-zhang-xiaoyu-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/zhang-xiaoyu",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/zhang-xiaoyu",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/zhang-xiaoyu",
+      "title": "创意媒体学院 · ZHANG, Xiaoyu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "84fe9cc98cb9d8ac210e7da15098f41885db1deaa817f98ad496e99f064f156d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：ZHANG, Xiaoyu 張曉雨 3442 2765 M6066 Keywords Data Visualization Visual Analytics HCI Human-AI Collaboration NLP for Education Explainable AI Background Xiaoyu Zhang is a researcher at the intersection of computer science a"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-zhao-jing-jamie-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/zhao-jing-jamie",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/zhao-jing-jamie",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/zhao-jing-jamie",
+      "title": "创意媒体学院 · ZHAO, Jing Jamie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bba5f96212c0f66ecc7436e76fdb7e49ccfde3d70b57e554e133b9c27a574c80",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：in Media and Cultural Studies at SCM. She has studied widely in Mainland China, the United States, the United Kingdom, Australia and Hong Kong. Jamie has received two PhDs, one in Gender Studies (affiliated with Cultural"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-zhao-shengdong-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/zhao-shengdong",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/zhao-shengdong",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/zhao-shengdong",
+      "title": "创意媒体学院 · ZHAO, Shengdong 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a6ee6bf32d12736a956c2657c13c10a4034ff7ddedbee713b2123ce081927fc4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Full professor；官网研究方向/简介：lie in heads-up computing, which represents the next frontier in wearable intelligent assistants. This emerging interaction paradigm holds great potential for transforming the way we interact with technology. In his free"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-zheng-bo-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/zheng-bo",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/zheng-bo",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/zheng-bo",
+      "title": "创意媒体学院 · ZHENG, Bo 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4a07cafaaa7e7bc69a42ed8d4a1a8546dd46fa3da57dfc6d0108d685bae709ec",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Creative Media；官网研究方向/简介：Zheng Bo is an artist specializing in ecological practice. Their projects have been shown in Venice, Sydney, Liverpool, Yokohama, Taipei, Shanghai, and Guangzhou biennials and triennials. Their works are in the collectio"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-scm-zhu-kening-profile-20261204",
+      "url": "https://www.scm.cityu.edu.hk/en/people/zhu-kening",
+      "originalUrl": "https://www.scm.cityu.edu.hk/en/people/zhu-kening",
+      "retrievedUrl": "https://www.scm.cityu.edu.hk/en/people/zhu-kening",
+      "title": "创意媒体学院 · ZHU, Kening 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a425b9e7939f3d7b4c0d93bac5a13c735f8812d99815e7a41a6cdaba0ef77cc1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：cover various topics on human-computer interaction (HCI), including interaction design, tangible user interfaces and rapid prototyping. He is currently conducting research on designing novel interfaces for kids coding ed"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cityu-scm-directory",
+      "universityId": "cityu",
+      "unit": "创意媒体学院（School of Creative Media）· 官方教职名录",
+      "url": "https://www.scm.cityu.edu.hk/people",
+      "sourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 59 个教职个人页链接已逐页核读（新增 56 位，更新 2 位，未读 0）。",
+      "profileLinksObserved": 59,
+      "census": {
+        "observedTotal": 59,
+        "profilesRead": 59,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "AARSETH, Espen Johannes",
+            "directoryPosition": "Chair professor of game studies and dean of the Sch",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/aarseth-espen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-aarseth-espen-profile-20261204",
+            "facultyId": "cityu-scm-aarseth-espen"
+          },
+          {
+            "name": "HUANG, Ariel",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/ariel-huang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-ariel-huang-profile-20261204",
+            "facultyId": "cityu-scm-ariel-huang"
+          },
+          {
+            "name": "CHAN, Cheuk Wah Charles",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/chan-cheuk-wah-charles",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-chan-cheuk-wah-charles-profile-20261204",
+            "facultyId": "cityu-scm-chan-cheuk-wah-charles"
+          },
+          {
+            "name": "CHANG, Jing",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/chang-jing",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-chang-jing-profile-20261204",
+            "facultyId": "cityu-scm-chang-jing"
+          },
+          {
+            "name": "CHARRIERAS, Damien",
+            "directoryPosition": "Fellow",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/charrieras-damien",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-charrieras-damien-profile-20261204",
+            "facultyId": "cityu-scm-charrieras-damien"
+          },
+          {
+            "name": "CHENG, Nga Yan",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/cheng-nga-yan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-cheng-nga-yan-profile-20261204",
+            "facultyId": "cityu-scm-cheng-nga-yan"
+          },
+          {
+            "name": "CHU, Ingrid Pui Yee",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/chu-ingrid-pui-yee",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-chu-ingrid-pui-yee-profile-20261204",
+            "facultyId": "cityu-scm-chu-ingrid-pui-yee"
+          },
+          {
+            "name": "FAN, Kattie",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/fan-kattie",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-fan-kattie-profile-20261204",
+            "facultyId": "cityu-scm-fan-kattie"
+          },
+          {
+            "name": "GUERRERO, Inti",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/guerrero-inti",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-guerrero-inti-profile-20261204",
+            "facultyId": "cityu-scm-guerrero-inti"
+          },
+          {
+            "name": "GUI, Ren",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/gui-ren",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-gui-ren-profile-20261204",
+            "facultyId": "cityu-scm-gui-ren"
+          },
+          {
+            "name": "HAO, Yu Morgan",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/hao-yu-morgan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-hao-yu-morgan-profile-20261204",
+            "facultyId": "cityu-scm-hao-yu-morgan"
+          },
+          {
+            "name": "HATTLER, Max",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/hattler-max",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-hattler-max-profile-20261204",
+            "facultyId": "cityu-scm-hattler-max"
+          },
+          {
+            "name": "HOLOPAINEN, Jussi Pekka",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/holopainen-jussi-pekka",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-holopainen-jussi-pekka-profile-20261204",
+            "facultyId": "cityu-scm-holopainen-jussi-pekka"
+          },
+          {
+            "name": "IKESHIRO, Ryo",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/ikeshiro-ryo",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-ikeshiro-ryo-profile-20261204",
+            "facultyId": "cityu-scm-ikeshiro-ryo"
+          },
+          {
+            "name": "IP, Yuk Yiu",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/ip-yuk-yiu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-ip-yuk-yiu-profile-20261204",
+            "facultyId": "cityu-scm-ip-yuk-yiu"
+          },
+          {
+            "name": "LEUNG, Chin Fung Jeff",
+            "directoryPosition": "Part-time lecturer",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/jeff-leung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-jeff-leung-profile-20261204",
+            "facultyId": "cityu-scm-jeff-leung"
+          },
+          {
+            "name": "JIN, Chen",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/jin-chen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-jin-chen-profile-20261204",
+            "facultyId": "cityu-scm-jin-chen"
+          },
+          {
+            "name": "JONES, Rhys Gareth",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/jones-rhys-gareth",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-jones-rhys-gareth-profile-20261204",
+            "facultyId": "cityu-scm-jones-rhys-gareth"
+          },
+          {
+            "name": "KLEIN, Tobias",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/klein-tobias",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-klein-tobias-profile-20261204",
+            "facultyId": "cityu-scm-klein-tobias"
+          },
+          {
+            "name": "KWAN, Kam Pang Stanley",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/kwan-kam-pang-stanley",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-kwan-kam-pang-stanley-profile-20261204",
+            "facultyId": "cityu-scm-kwan-kam-pang-stanley"
+          },
+          {
+            "name": "LAM, Kin Ying Ryan",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/lam-kin-ying-ryan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-lam-kin-ying-ryan-profile-20261204",
+            "facultyId": "cityu-scm-lam-kin-ying-ryan"
+          },
+          {
+            "name": "LAM, Miu Ling",
+            "directoryPosition": "Fellow",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/lam-miu-ling",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-lam-miu-ling-profile-20261204",
+            "facultyId": "cityu-scm-lam-miu-ling"
+          },
+          {
+            "name": "LAU, Ho Chi",
+            "directoryPosition": "Teaching Fellow",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/lau-ho-chi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-lau-ho-chi-profile-20261204",
+            "facultyId": "cityu-scm-lau-ho-chi"
+          },
+          {
+            "name": "LAW, Nga Wing (Wen Yau)",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/law-nga-wing-wen-yau",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-law-nga-wing-wen-yau-profile-20261204",
+            "facultyId": "cityu-scm-law-nga-wing-wen-yau"
+          },
+          {
+            "name": "LEE, Sangjoon",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/lee-sangjoon",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-lee-sangjoon-profile-20261204",
+            "facultyId": "cityu-scm-lee-sangjoon"
+          },
+          {
+            "name": "LEE, Suet Ying",
+            "directoryPosition": "PART-TIME LECTURER",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/lee-suet-ying",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-lee-suet-ying-profile-20261204",
+            "facultyId": "cityu-scm-lee-suet-ying"
+          },
+          {
+            "name": "LEE, Yuk Ki Florence",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/lee-yuk-ki-florence",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-lee-yuk-ki-florence-profile-20261204",
+            "facultyId": "cityu-scm-lee-yuk-ki-florence"
+          },
+          {
+            "name": "LEI, Qinyuan",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/lei-qinyuan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-lei-qinyuan-profile-20261204",
+            "facultyId": "cityu-scm-lei-qinyuan"
+          },
+          {
+            "name": "LEINO, Olli Tapio",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/leino-olli-tapio",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-leino-olli-tapio-profile-20261204",
+            "facultyId": "cityu-scm-leino-olli-tapio"
+          },
+          {
+            "name": "LEUNG, Hiu Ming Eddie",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/leung-hiu-ming-eddie",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-leung-hiu-ming-eddie-profile-20261204",
+            "facultyId": "cityu-scm-leung-hiu-ming-eddie"
+          },
+          {
+            "name": "LEUNG, Pok Yin Victor",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/leung-pok-yin-victor",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-leung-pok-yin-victor-profile-20261204",
+            "facultyId": "cityu-scm-leung-pok-yin-victor"
+          },
+          {
+            "name": "LIU, Can",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/liu-can",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-liu-can-profile-20261204",
+            "facultyId": "cityu-scm-liu-can"
+          },
+          {
+            "name": "LO Keng Chi, Clayton",
+            "directoryPosition": "PART-TIME LECTURER",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/lo-keng-chi-clayton",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-lo-keng-chi-clayton-profile-20261204",
+            "facultyId": "cityu-scm-lo-keng-chi-clayton"
+          },
+          {
+            "name": "MAN, Ching Ying Phoebe",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/man-ching-ying-phoebe",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-man-ching-ying-phoebe-profile-20261204",
+            "facultyId": "cityu-scm-man-ching-ying-phoebe"
+          },
+          {
+            "name": "CHANG, Jing",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/ng-royce-hong-sheng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-ng-royce-hong-sheng-profile-20261204",
+            "facultyId": "cityu-scm-chang-jing"
+          },
+          {
+            "name": "OU, Ying Nina",
+            "directoryPosition": "Visiting Fellow",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/ou-ying-nina",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-ou-ying-nina-profile-20261204",
+            "facultyId": "cityu-scm-ou-ying-nina"
+          },
+          {
+            "name": "PARK, Ji Yun",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/park-ji-yun",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-park-ji-yun-profile-20261204",
+            "facultyId": "cityu-scm-park-ji-yun"
+          },
+          {
+            "name": "Phd Students",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/phd",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-phd-profile-20261204",
+            "facultyId": "cityu-scm-phd"
+          },
+          {
+            "name": "RAY LC",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/ray-lc",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-ray-lc-profile-20261204",
+            "facultyId": "cityu-scm-ray-lc"
+          },
+          {
+            "name": "REINHUBER, Elke Evelin",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/reinhuber-elke-evelin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-reinhuber-elke-evelin-profile-20261204",
+            "facultyId": "cityu-scm-reinhuber-elke-evelin"
+          },
+          {
+            "name": "S. Louisa Wei",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/s-louisa-wei",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-s-louisa-wei-profile-20261204",
+            "facultyId": "cityu-scm-s-louisa-wei"
+          },
+          {
+            "name": "SHEK, Ming Fai Phil",
+            "directoryPosition": "Instructor",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/shek-ming-fai-phil",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-shek-ming-fai-phil-profile-20261204",
+            "facultyId": "cityu-scm-shek-ming-fai-phil"
+          },
+          {
+            "name": "THUNG, Kin Tung",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/thung-kin-tung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-thung-kin-tung-profile-20261204",
+            "facultyId": "cityu-scm-thung-kin-tung"
+          },
+          {
+            "name": "TONG, Ka-yan Amy",
+            "directoryPosition": "PART-TIME LECTURER",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/tong-ka-yan-amy",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-tong-ka-yan-amy-profile-20261204",
+            "facultyId": "cityu-scm-tong-ka-yan-amy"
+          },
+          {
+            "name": "TU, Lang Lena",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/tu-lang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-tu-lang-profile-20261204",
+            "facultyId": "cityu-scm-tu-lang"
+          },
+          {
+            "name": "WAGNER, Christian",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/wagner-christian",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-wagner-christian-profile-20261204",
+            "facultyId": "cityu-scm-wagner-christian"
+          },
+          {
+            "name": "WALICZKY, Tamas Pal",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/waliczky-tamas-pal",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-waliczky-tamas-pal-profile-20261204",
+            "facultyId": "cityu-scm-waliczky-tamas-pal"
+          },
+          {
+            "name": "WANG, Weixiang Wilson",
+            "directoryPosition": "Visiting Assistant Professor",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/wang-weixiang-wilson",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-wang-weixiang-wilson-profile-20261204",
+            "facultyId": "cityu-scm-wang-weixiang-wilson"
+          },
+          {
+            "name": "WONG, Pui Chung Tony",
+            "directoryPosition": "PART-TIME LECTURER",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/wong-pui-chung-tony",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-wong-pui-chung-tony-profile-20261204",
+            "facultyId": "cityu-scm-wong-pui-chung-tony"
+          },
+          {
+            "name": "XIAO, Leon",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/xiao-leon",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-xiao-leon-profile-20261204",
+            "facultyId": "cityu-scm-xiao-leon"
+          },
+          {
+            "name": "YIP, Choi Fung Koala",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/yip-choi-fung-koala",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-yip-choi-fung-koala-profile-20261204",
+            "facultyId": "cityu-scm-yip-choi-fung-koala"
+          },
+          {
+            "name": "YOUNG, Samson",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/young-samson",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-young-samson-profile-20261204",
+            "facultyId": "cityu-scm-young-samson"
+          },
+          {
+            "name": "YU, Yeuk Mui Cally",
+            "directoryPosition": "PART-TIME LECTURER",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/yu-yeuk-mui-cally",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-yu-yeuk-mui-cally-profile-20261204",
+            "facultyId": "cityu-scm-yu-yeuk-mui-cally"
+          },
+          {
+            "name": "ZHANG, Riwen Ria",
+            "directoryPosition": "Part-time Lecturer",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/zhang-riwen-ria",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-zhang-riwen-ria-profile-20261204",
+            "facultyId": "cityu-scm-zhang-riwen-ria"
+          },
+          {
+            "name": "ZHANG, Xiaoyu",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/zhang-xiaoyu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-zhang-xiaoyu-profile-20261204",
+            "facultyId": "cityu-scm-zhang-xiaoyu"
+          },
+          {
+            "name": "ZHAO, Jing Jamie",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/zhao-jing-jamie",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-zhao-jing-jamie-profile-20261204",
+            "facultyId": "cityu-scm-zhao-jing-jamie"
+          },
+          {
+            "name": "ZHAO, Shengdong",
+            "directoryPosition": "Full professor",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/zhao-shengdong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-zhao-shengdong-profile-20261204",
+            "facultyId": "cityu-cs-zhao-shengdong"
+          },
+          {
+            "name": "ZHENG, Bo",
+            "directoryPosition": "Faculty, School of Creative Media",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/zheng-bo",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-zheng-bo-profile-20261204",
+            "facultyId": "cityu-scm-zheng-bo"
+          },
+          {
+            "name": "ZHU, Kening",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.scm.cityu.edu.hk/en/people/zhu-kening",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-scm-zhu-kening-profile-20261204",
+            "facultyId": "cityu-cs-zhu-kening"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "创意媒体学院（School of Creative Media）· 官方教职名录",
+      "url": "https://www.scm.cityu.edu.hk/people",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "scopeNote": "全部 59 个名录链接逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cityu-scm-aarseth-espen",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "AARSETH, Espen Johannes",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Chair professor of game studies and dean of the Sch",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/aarseth-espen",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/aarseth-espen",
+      "summary": "官网研究方向/简介：includes the study of games, digital culture and the history of media, transmedia, and character studies. About SCM School Overview Milestones Alumni Stories Labs & Facilities Enquiries and Request for Visit Student Event Team Opening Hours",
+      "researchKeywords": [
+        "includes the study of games",
+        "digital culture",
+        "the history of media",
+        "transmedia",
+        "Request fo"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cityu-scm-aarseth-espen-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-aarseth-espen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-aarseth-espen-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cityu-scm-ariel-huang",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "HUANG, Ariel",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/ariel-huang",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/ariel-huang",
+      "summary": "官网研究方向/简介：Hey, what's up? I'm Ariel. Third-culture-individual. I'm interested in music, and video games, and philosophy, and",
+      "researchKeywords": [
+        "Hey",
+        "video games",
+        "philosophy"
+      ],
+      "topics": [
+        "设计与创意",
+        "计算机音乐与音频",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-ariel-huang-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-ariel-huang-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-ariel-huang-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-chan-cheuk-wah-charles",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "CHAN, Cheuk Wah Charles",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/chan-cheuk-wah-charles",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/chan-cheuk-wah-charles",
+      "summary": "官网研究方向/简介：he is working with other colleagues to explore alternative music and sound production methods for emerging cinematic spatial sound formats, as well as different audio recording techniques. MORE ABOUT CHAN, Cheuk Wah Charles LinkedIn About…",
+      "researchKeywords": [
+        "as well as different audio recording techniques. MORE ABOUT"
+      ],
+      "topics": [
+        "设计与创意",
+        "计算机音乐与音频",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-chan-cheuk-wah-charles-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-chan-cheuk-wah-charles-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-chan-cheuk-wah-charles-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-chang-jing",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "CHANG, Jing",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/chang-jing",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/chang-jing",
+      "summary": "官网研究方向/简介：Jing Chang is a designer, researcher, and educator working at the intersection of interactive spatial systems, computational design, and design intelligence. She holds a Master in Architecture from Harvard Graduate School of Design and a…",
+      "researchKeywords": [
+        "Jing Chang is a designer",
+        "researcher",
+        "computational design"
+      ],
+      "topics": [
+        "设计与创意",
+        "人工智能",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-chang-jing-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-chang-jing-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-chang-jing-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-charrieras-damien",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "CHARRIERAS, Damien",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Fellow",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/charrieras-damien",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/charrieras-damien",
+      "summary": "官网研究方向/简介：Dr. Damien Charrieras is a cultural studies scholar and a new media theorist. He is since 2019 Program Leader for the Master of Art in Creative Media , the third biggest MA program at CityUHK which attracts close to 4000 applicants every…",
+      "researchKeywords": [
+        "Dr. Damien Charrieras is a cultural studies scholar",
+        "the third biggest MA program at CityUHK which at"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-charrieras-damien-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-charrieras-damien-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-charrieras-damien-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Fellow（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-cheng-nga-yan",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "CHENG, Nga Yan",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/cheng-nga-yan",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/cheng-nga-yan",
+      "summary": "官网研究方向/简介：CHENG, Nga Yan 鄭雅茵 Background Cheng Nga Yan is a Hong Kong-based media artist and performer whose interdisciplinary practice brings together interactive installations, sound, electronics, moving images and performance. She holds a BEng in…",
+      "researchKeywords": [
+        "CHENG",
+        "sound",
+        "electronics",
+        "moving image"
+      ],
+      "topics": [
+        "设计与创意",
+        "计算机音乐与音频",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-cheng-nga-yan-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-cheng-nga-yan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-cheng-nga-yan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-chu-ingrid-pui-yee",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "CHU, Ingrid Pui Yee",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/chu-ingrid-pui-yee",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/chu-ingrid-pui-yee",
+      "summary": "官网研究方向/简介：CHU, Ingrid Pui Yee 朱珮瑿 Background Ingrid Pui Yee CHU 朱珮瑿 is a Hong Kong born Chinese Canadian contemporary art curator, writer, and innovator who received her MA in Curatorial Studies from the Center for Curatorial Studies at Bard…",
+      "researchKeywords": [
+        "CHU",
+        "writer"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-chu-ingrid-pui-yee-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-chu-ingrid-pui-yee-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-chu-ingrid-pui-yee-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-fan-kattie",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "FAN, Kattie",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/fan-kattie",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/fan-kattie",
+      "summary": "官网研究方向/简介：Kattie Fan is a curator, creative producer, festival organiser, and educator with over 20 years of experience in film, media arts, culture, and technology. From 2009 to 2023, she held a pivotal role at the Hong Kong Arts Centre, where she…",
+      "researchKeywords": [
+        "Kattie Fan is a curator",
+        "creative producer",
+        "festival organiser",
+        "educator with over 20 years of experience in film",
+        "media arts"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cityu-scm-fan-kattie-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-fan-kattie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-fan-kattie-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-guerrero-inti",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "GUERRERO, Inti",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/guerrero-inti",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/guerrero-inti",
+      "summary": "官网研究方向/简介：at the MA Curatorial Programme of the Royal Academy of Fine Arts-KASK in Ghent (2020-2023). He has been a guest lecturer at universities and art schools across Asia, Europe, Latin America, and the United States, including Chelsea College…",
+      "researchKeywords": [
+        "art schools across Asia",
+        "Europe",
+        "Latin America",
+        "the Uni"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-guerrero-inti-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-guerrero-inti-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-guerrero-inti-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cityu-scm-gui-ren",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "GUI, Ren",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/gui-ren",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/gui-ren",
+      "summary": "官网研究方向/简介：GUI, Ren 桂仁 Background GUI Ren is a sound artist, researcher, musician and curator whose interdisciplinary practice explores the relationships between sound, space, identity and gender. Holding a PhD in Sound Art from the School of…",
+      "researchKeywords": [
+        "GUI",
+        "Ren 桂仁 Background GUI Ren is a sound artist",
+        "researcher",
+        "musician",
+        "space"
+      ],
+      "topics": [
+        "设计与创意",
+        "计算机音乐与音频",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-gui-ren-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-gui-ren-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-gui-ren-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-hao-yu-morgan",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "HAO, Yu Morgan",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/hao-yu-morgan",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/hao-yu-morgan",
+      "summary": "官网研究方向/简介：HAO, Yu Morgan Teaching Consultant HAO, Yu Morgan 郝雨 Background Morgan Yu Hao received her PhD in Creative Media from City University of Hong Kong. Her research explores the convergences of digital games, media philosophy, and…",
+      "researchKeywords": [
+        "HAO",
+        "Yu Morgan Teaching Consultant HAO"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cityu-scm-hao-yu-morgan-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-hao-yu-morgan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-hao-yu-morgan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-hattler-max",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "HATTLER, Max",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/hattler-max",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/hattler-max",
+      "summary": "官网研究方向/简介：es on visual music, optical sound and graphical sound, abstract and experimental animation, expanded stereoscopy, experimental animated documentary, and the use of generative AI in animation pedagogy. MORE ABOUT HATTLER, Max Official…",
+      "researchKeywords": [
+        "es on visual music",
+        "optical sound",
+        "graphical sound",
+        "abstract",
+        "experimental animation"
+      ],
+      "topics": [
+        "教育学",
+        "设计与创意",
+        "计算机音乐与音频"
+      ],
+      "sourceIds": [
+        "cityu-scm-hattler-max-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-hattler-max-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-hattler-max-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-holopainen-jussi-pekka",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "HOLOPAINEN, Jussi Pekka",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/holopainen-jussi-pekka",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/holopainen-jussi-pekka",
+      "summary": "官网研究方向/简介：Dr Jussi Holopainen holds a PhD in Digital Game Development from Blekinge Institute of Technology in Sweden. He has been researching game design and gameplay experiences since 1998, having authored or co-authored scores of academic",
+      "researchKeywords": [
+        "gameplay experiences since 1998",
+        "having authored or"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-holopainen-jussi-pekka-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-holopainen-jussi-pekka-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-holopainen-jussi-pekka-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-ikeshiro-ryo",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "IKESHIRO, Ryo",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/ikeshiro-ryo",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/ikeshiro-ryo",
+      "summary": "官网研究方向/简介：IKESHIRO, Ryo 池城良 3442 7705 M6071 Keywords Sonic Art Experimental Music Electronic Music Sonification Ambisonics/Spatial Audio Field Recording Sound Studies Sound Art Sound and Image Visual Music Media Art Contemporary Art…",
+      "researchKeywords": [
+        "IKESHIRO",
+        "Spatial Audio Field Recording Sound Studies Sound Art Sound",
+        "Image Visual Music Medi"
+      ],
+      "topics": [
+        "设计与创意",
+        "计算机音乐与音频",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-ikeshiro-ryo-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-ikeshiro-ryo-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-ikeshiro-ryo-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-ip-yuk-yiu",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "IP, Yuk Yiu",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/ip-yuk-yiu",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/ip-yuk-yiu",
+      "summary": "官网研究方向/简介：IP, Yuk Yiu 葉旭耀 3442 2762 M7007 Keywords Visual Ethnography Video Art New Media Art Media Archeology Future Cinema Experimental Cinema Computer Game Background Ip Yuk-Yiu is an experimental filmmaker, media artist, art educator and…",
+      "researchKeywords": [
+        "School of Creative Media"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-ip-yuk-yiu-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-ip-yuk-yiu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-ip-yuk-yiu-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-jeff-leung",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "LEUNG, Chin Fung Jeff",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Part-time lecturer",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/jeff-leung",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/jeff-leung",
+      "summary": "官网研究方向/简介：LEUNG Chin-fung, Jeff, is a part-time lecturer",
+      "researchKeywords": [
+        "LEUNG Chin-fung",
+        "Jeff",
+        "is a part-time lecturer"
+      ],
+      "topics": [
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-jeff-leung-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-jeff-leung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-jeff-leung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-jin-chen",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "JIN, Chen",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/jin-chen",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/jin-chen",
+      "summary": "官网研究方向/简介：JIN, Chen TEACHING CONSULTANT JIN, Chen 金晨 About SCM School Overview Milestones Alumni Stories Labs & Facilities Enquiries and Request for Visit Student Event Team Opening Hours Contact Us Jobs at SCM Programmes Undergraduate Postgraduate…",
+      "researchKeywords": [
+        "JIN",
+        "Chen TEACHING CONSULTANT JIN"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "cityu-scm-jin-chen-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-jin-chen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-jin-chen-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-jones-rhys-gareth",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "JONES, Rhys Gareth",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/jones-rhys-gareth",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/jones-rhys-gareth",
+      "summary": "官网研究方向/简介：are related to digital fandoms that arise around videogames that are not directly tied to videogames such as Let’s Plays and Livestreaming. In addition, he is interested in the local history and depictions of Hong Kong itself in…",
+      "researchKeywords": [
+        "Livestreaming. In addition",
+        "he is interested in the local history",
+        "depic"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cityu-scm-jones-rhys-gareth-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-jones-rhys-gareth-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-jones-rhys-gareth-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-klein-tobias",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "KLEIN, Tobias",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/klein-tobias",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/klein-tobias",
+      "summary": "官网研究方向/简介：KLEIN, Tobias 簡鳴謙 3442 2172 M7102 Keywords Architecture Augmented Materials Contemporary Art Digital Craft Extended Realities Installation 3D Printing Background Tobias Klein (簡鳴謙) is a trained Architect and Artist. His work articulates a…",
+      "researchKeywords": [
+        "KLEIN"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-klein-tobias-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-klein-tobias-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-klein-tobias-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-kwan-kam-pang-stanley",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "KWAN, Kam Pang Stanley",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/kwan-kam-pang-stanley",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/kwan-kam-pang-stanley",
+      "summary": "官网研究方向/简介：KWAN, Kam Pang Stanley 關錦鵬 3442 2847 M6070 Background Stanley Kwan is one of Hong Kong's most internationally renowned film directors. After studying at the Department of Communications at Baptist College, he joined Television Broadcasts…",
+      "researchKeywords": [
+        "KWAN"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-kwan-kam-pang-stanley-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-kwan-kam-pang-stanley-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-kwan-kam-pang-stanley-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-lam-kin-ying-ryan",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "LAM, Kin Ying Ryan",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/lam-kin-ying-ryan",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/lam-kin-ying-ryan",
+      "summary": "官网研究方向/简介：LAM, Kin Ying Ryan 林健英 3442 5724 M7012 Keywords Gaming Human-Computer Interaction Installation User Interface Web Design Background Mr Ryan Lam is a programmer, web designer and interactive media developer. He developed the touch screen…",
+      "researchKeywords": [
+        "LAM",
+        "web designer",
+        "interactive media deve"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-lam-kin-ying-ryan-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-lam-kin-ying-ryan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-lam-kin-ying-ryan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-lam-miu-ling",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "LAM, Miu Ling",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Fellow",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/lam-miu-ling",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/lam-miu-ling",
+      "summary": "官网研究方向/简介：at the University of California Los Angeles specializing in nanotechnology and art-science. Her earlier research includes multi-fingered robotic grasp, geometric algorithms for wireless sensor network deployment, and obstacle avoidance for…",
+      "researchKeywords": [
+        "geometric algorithms for wireless sensor network"
+      ],
+      "topics": [
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-lam-miu-ling-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-lam-miu-ling-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-lam-miu-ling-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Fellow（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-lau-ho-chi",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "LAU, Ho Chi",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Teaching Fellow",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/lau-ho-chi",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/lau-ho-chi",
+      "summary": "官网研究方向/简介：LAU, Ho Chi 劉浩知 3442 2209 M7103 About SCM School Overview Milestones Alumni Stories Labs & Facilities Enquiries and Request for Visit Student Event Team Opening Hours Contact Us Jobs at SCM Programmes Undergraduate Postgraduate Internship…",
+      "researchKeywords": [
+        "LAU"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "cityu-scm-lau-ho-chi-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-lau-ho-chi-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-lau-ho-chi-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching Fellow（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-law-nga-wing-wen-yau",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "LAW, Nga Wing (Wen Yau)",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/law-nga-wing-wen-yau",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/law-nga-wing-wen-yau",
+      "summary": "官网研究方向/简介：LAW, Nga Wing (Wen Yau) 羅雅詠 (魂游) Background As a cross-media artist, researcher, curator and writer, wen yau completed her PhD thesis at the Academy of Visual Arts, Hong Kong Baptist University, which is an autoethnography of performative…",
+      "researchKeywords": [
+        "LAW",
+        "researcher",
+        "curator",
+        "writer",
+        "Hong Kong Baptist University"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-law-nga-wing-wen-yau-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-law-nga-wing-wen-yau-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-law-nga-wing-wen-yau-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-lee-sangjoon",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "LEE, Sangjoon",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/lee-sangjoon",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/lee-sangjoon",
+      "summary": "官网研究方向/简介：LEE, Sangjoon 李尙埈 3442 6552 M7008 Keywords South Korean Cinema and Popular Culture Asian Cinema International Film Festival Cold War and Media Media and Creative Industries Platform Economy Background Dr Sangjoon Lee is a scholar of Asian…",
+      "researchKeywords": [
+        "LEE",
+        "Sangjoon 李尙埈 3442 6552 M7008 Keywords South Korean Cinema",
+        "Media Media",
+        "Creative Industries Platform Economy Background"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cityu-scm-lee-sangjoon-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-lee-sangjoon-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-lee-sangjoon-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-lee-suet-ying",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "LEE, Suet Ying",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "PART-TIME LECTURER",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/lee-suet-ying",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/lee-suet-ying",
+      "summary": "官网研究方向/简介：LEE, Suet Ying 李雪盈 Background Lee Suet-ying received her master's degree from Hong Kong Baptist University, explores the concept of territory and how nature reclaims it when not maintained. She also explores materials that undergo a period…",
+      "researchKeywords": [
+        "LEE",
+        "explores the concept of territory",
+        "how nature reclaims it when not maintained. She also e"
+      ],
+      "topics": [
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-lee-suet-ying-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-lee-suet-ying-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-lee-suet-ying-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：PART-TIME LECTURER（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-lee-yuk-ki-florence",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "LEE, Yuk Ki Florence",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/lee-yuk-ki-florence",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/lee-yuk-ki-florence",
+      "summary": "官网研究方向/简介：LEE, Yuk Ki Florence 李鈺淇 Background Florence Yuk-ki Lee is an artist and filmmaker whose art practice encompasses experimental animation, video sculpture, painting, and publishing. Assembling and staging ephemeral bodies, personal stories,…",
+      "researchKeywords": [
+        "LEE",
+        "video sculpture",
+        "painting",
+        "publishing. Assembling",
+        "stag"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-lee-yuk-ki-florence-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-lee-yuk-ki-florence-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-lee-yuk-ki-florence-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-lei-qinyuan",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "LEI, Qinyuan",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/lei-qinyuan",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/lei-qinyuan",
+      "summary": "官网研究方向/简介：LEI, Qinyuan 雷沁圓 3442 4879 M6074 Keywords Film Documentary Human-Computer Interaction Ethnography Online Community Social Media CSCW Background Qinyuan Lei is a filmmaker and researcher. Her artistic practice and research focus on the…",
+      "researchKeywords": [
+        "LEI",
+        "researcher. Her artistic"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-lei-qinyuan-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-lei-qinyuan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-lei-qinyuan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cityu-scm-leino-olli-tapio",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "LEINO, Olli Tapio",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/leino-olli-tapio",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/leino-olli-tapio",
+      "summary": "官网研究方向/简介：LEINO, Olli Tapio 連藹理 3442 4711 M6017 MORE ABOUT LEINO, Olli Tapio CityU Scholars About SCM School Overview Milestones Alumni Stories Labs & Facilities Enquiries and Request for Visit Student Event Team Opening Hours Contact Us Jobs at SCM…",
+      "researchKeywords": [
+        "LEINO",
+        "Olli Tapio 連藹理 3442 4711 M6017 MORE ABOUT LEINO",
+        "Request for Visit Student Event Te"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-leino-olli-tapio-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-leino-olli-tapio-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-leino-olli-tapio-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-leung-hiu-ming-eddie",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "LEUNG, Hiu Ming Eddie",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/leung-hiu-ming-eddie",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/leung-hiu-ming-eddie",
+      "summary": "官网研究方向/简介：LEUNG, Hiu Ming Eddie 梁曉明 3442 5949 M7072 Keywords 3DCG Animation Cinematography Computer Graphics Digital Composition Digital Imagery Filming Sound Design Storytelling Visual Effects Background Mr Leung Hiu Ming, Eddie has backgrounds in…",
+      "researchKeywords": [
+        "LEUNG"
+      ],
+      "topics": [
+        "设计与创意",
+        "计算机音乐与音频"
+      ],
+      "sourceIds": [
+        "cityu-scm-leung-hiu-ming-eddie-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-leung-hiu-ming-eddie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-leung-hiu-ming-eddie-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-leung-pok-yin-victor",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "LEUNG, Pok Yin Victor",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/leung-pok-yin-victor",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/leung-pok-yin-victor",
+      "summary": "官网研究方向/简介：at the School of Creative Media, where he teaches courses on interactive machines, computational design, and digital fabrication. Central to his work is a belief that automation should serve to enhance human potential, not replace it.…",
+      "researchKeywords": [
+        "at the School of Creative Media",
+        "where he teaches courses on interactive machines",
+        "computational design"
+      ],
+      "topics": [
+        "设计与创意",
+        "人工智能",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-leung-pok-yin-victor-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-leung-pok-yin-victor-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-leung-pok-yin-victor-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cityu-scm-liu-can",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "LIU, Can",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/liu-can",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/liu-can",
+      "summary": "官网研究方向/简介：LIU, Can 劉燦 3442 2203 M7075 Keywords Human-Computer Interaction Large and multiple surfaces Augmented Space Voice Interfaces Collaborative Interaction Background Dr Can Liu is a researcher in Human-computer Interaction (HCI). Her research…",
+      "researchKeywords": [
+        "LIU"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-liu-can-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-liu-can-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-liu-can-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-lo-keng-chi-clayton",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "LO Keng Chi, Clayton",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "PART-TIME LECTURER",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/lo-keng-chi-clayton",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/lo-keng-chi-clayton",
+      "summary": "官网研究方向/简介：LO Keng Chi, Clayton 盧勁馳 Background Dr. Lo is a visually impaired scholar and creative practitioner whose research bridges disability studies, feminist theory, and Sinophone cultural analysis. He holds a PhD in Cultural Studies from the…",
+      "researchKeywords": [
+        "LO Keng Chi",
+        "Clayton 盧勁馳 Background Dr. Lo is a visually impaired scholar",
+        "feminist theory",
+        "Sinophone cultural analysis. He hold"
+      ],
+      "topics": [
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-lo-keng-chi-clayton-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-lo-keng-chi-clayton-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-lo-keng-chi-clayton-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：PART-TIME LECTURER（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-man-ching-ying-phoebe",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "MAN, Ching Ying Phoebe",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/man-ching-ying-phoebe",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/man-ching-ying-phoebe",
+      "summary": "官网研究方向/简介：MAN, Ching Ying Phoebe 文晶瑩 3442 2766 M7010 Keywords Community art Socially Engaged Art Conceptual Art Curatorial Studies Hong Kong Art Installation Video Art Women Art Background Phoebe Man is a multimedia artist and independent curator.…",
+      "researchKeywords": [
+        "MAN"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-man-ching-ying-phoebe-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-man-ching-ying-phoebe-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-man-ching-ying-phoebe-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-ou-ying-nina",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "OU, Ying Nina",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Visiting Fellow",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/ou-ying-nina",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/ou-ying-nina",
+      "summary": "官网研究方向/简介：includes Japanese language and literature, social work, and sociological research. Her doctoral training at The University of Hong Kong emphasised quantitative social research. She has since extended her work into design and media studies…",
+      "researchKeywords": [
+        "includes Japanese language",
+        "literature",
+        "social work"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cityu-scm-ou-ying-nina-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-ou-ying-nina-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-ou-ying-nina-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Visiting Fellow（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-park-ji-yun",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "PARK, Ji Yun",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/park-ji-yun",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/park-ji-yun",
+      "summary": "官网研究方向/简介：PARK, Ji Yun Background Dr Park Ji Yun is a multidisciplinary artist and researcher exploring the more-than-human ecosphere. With a focus on plant humanities, she experiments with moving image, illustration, and photography to deconstruct…",
+      "researchKeywords": [
+        "PARK",
+        "she experiments with moving image",
+        "illust"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-park-ji-yun-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-park-ji-yun-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-park-ji-yun-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-phd",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "Phd Students",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/phd",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/phd",
+      "summary": "官网研究方向/简介：(s) DEERY Callum John Fyffe Research Area(s) Games Regulation Gambling Game Accessibility DENG, Xinyue 鄧歆玥 Research Area(s) DU, Qian 杜潜 Research Area(s) Sinophone Cinema Film History Cine-Feminisms FONG, Andrew Hin Nam 方顯楠 Research Area(s)…",
+      "researchKeywords": [
+        "Xinyue 鄧歆玥 Research Area(s) DU"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cityu-scm-phd-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-phd-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-phd-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-ray-lc",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "RAY LC",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/ray-lc",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/ray-lc",
+      "summary": "官网研究方向/简介：RAY LC 羅銳 3442 4615 M6067 Keywords Machine Learning Installation art Human-Computer Interaction Social Good Immersive Media Performance Fashion Technology Applied Neuroscience Speculative Fiction Background RAY LC’s practice explores how…",
+      "researchKeywords": [
+        "School of Creative Media"
+      ],
+      "topics": [
+        "设计与创意",
+        "人工智能",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-ray-lc-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-ray-lc-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-ray-lc-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-reinhuber-elke-evelin",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "REINHUBER, Elke Evelin",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/reinhuber-elke-evelin",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/reinhuber-elke-evelin",
+      "summary": "官网研究方向/简介：REINHUBER, Elke Evelin 3442 2311 M6016 Keywords Counterfactualism Stereoscopy Expanded Photography Media Art Conceptual Art Interventions Performance to Camera Virtual Reality Augmented Reality Immersive Media Narrative Structures Cultural…",
+      "researchKeywords": [
+        "REINHUBER"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-reinhuber-elke-evelin-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-reinhuber-elke-evelin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-reinhuber-elke-evelin-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-s-louisa-wei",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "S. Louisa Wei",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/s-louisa-wei",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/s-louisa-wei",
+      "summary": "官网研究方向/简介：Not Accepting PhD Students With a PhD in Film Studies from the University of Alberta (Canada) and a MA in Comparative Literature from Carleton University (Canada), Professor Wei joined the School of Creative Media in 2001 and has taught…",
+      "researchKeywords": [
+        "Professor Wei joined the School of C"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-s-louisa-wei-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-s-louisa-wei-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-s-louisa-wei-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cityu-scm-shek-ming-fai-phil",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "SHEK, Ming Fai Phil",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Instructor",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/shek-ming-fai-phil",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/shek-ming-fai-phil",
+      "summary": "官网研究方向/简介：Mr Phil Shek is a photographic artist who focuses on the documentary attribute. In his work he explores the potentials of the photo medium from traditional aesthetics to digital immersive technology. He is now an instructor of photography…",
+      "researchKeywords": [
+        "School of Creative Media"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-shek-ming-fai-phil-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-shek-ming-fai-phil-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-shek-ming-fai-phil-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Instructor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-thung-kin-tung",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "THUNG, Kin Tung",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/thung-kin-tung",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/thung-kin-tung",
+      "summary": "官网研究方向/简介：are on real-time rendering, fluid simulation and software defined radio (SDR). MORE ABOUT THUNG, Kin Tung Personal Website About SCM School Overview Milestones Alumni Stories Labs & Facilities Enquiries and Request for Visit Student Event…",
+      "researchKeywords": [
+        "are on real-time rendering",
+        "fluid simulation",
+        "software defined radio (SDR). MORE ABOUT THUNG"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-thung-kin-tung-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-thung-kin-tung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-thung-kin-tung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-tong-ka-yan-amy",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "TONG, Ka-yan Amy",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "PART-TIME LECTURER",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/tong-ka-yan-amy",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/tong-ka-yan-amy",
+      "summary": "官网研究方向/简介：TONG, Ka-yan Amy 唐嘉欣 Background Amy Tong is a Hong Kong-based artist whose work explores themes of affect, migration, memory, and the intersections of personal and collective histories. Her practice is deeply rooted in her extensive…",
+      "researchKeywords": [
+        "TONG",
+        "migration",
+        "memory",
+        "the intersections of personal",
+        "collective histories. Her practice i"
+      ],
+      "topics": [
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-tong-ka-yan-amy-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-tong-ka-yan-amy-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-tong-ka-yan-amy-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：PART-TIME LECTURER（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-tu-lang",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "TU, Lang Lena",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/tu-lang",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/tu-lang",
+      "summary": "官网研究方向/简介：TU, Lang Lena 涂朗 Background Tu Lang (Lena) is a visual artist, designer and researcher. Her media art practice and research examine the omnipresence of the Internet and how this infrastructure serves as a critical lens for examining the…",
+      "researchKeywords": [
+        "Lang Lena 涂朗 Background Tu Lang (Lena) is a visual artist",
+        "designer",
+        "researcher. Her media art practice",
+        "research examine the omnipresence of the Internet",
+        "how this infrastructure serves"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-tu-lang-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-tu-lang-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-tu-lang-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-wagner-christian",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "WAGNER, Christian",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/wagner-christian",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/wagner-christian",
+      "summary": "官网研究方向/简介：Professor Christian Wagner has served on CityU's faculty for over 25 years. He is currently Chair Professor in the School of Creative Media. Professor Wagner started his academic career at the University of Southern California after…",
+      "researchKeywords": [
+        "School of Creative Media"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-wagner-christian-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-wagner-christian-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-wagner-christian-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cityu-scm-waliczky-tamas-pal",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "WALICZKY, Tamas Pal",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/waliczky-tamas-pal",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/waliczky-tamas-pal",
+      "summary": "官网研究方向/简介：Tamás Waliczky is an animation and new media artist. He started out by creating animations at the age of nine. Then he worked as a painter, illustrator and photographer. He began working with computers in 1983. He was artist-in-residence…",
+      "researchKeywords": [
+        "Tamás Waliczky is an animation",
+        "illustrator",
+        "photographer. He began working with computer"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-waliczky-tamas-pal-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-waliczky-tamas-pal-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-waliczky-tamas-pal-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cityu-scm-wang-weixiang-wilson",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "WANG, Weixiang Wilson",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Visiting Assistant Professor",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/wang-weixiang-wilson",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/wang-weixiang-wilson",
+      "summary": "官网研究方向/简介：Wilson holds a PhD in Politics and an MA in Governance and Political Development from the University of Nottingham. His research examines the evolving relationships between politics, popular culture and digital media, with",
+      "researchKeywords": [
+        "Wilson holds a PhD in Politics",
+        "an MA in Governance",
+        "popular culture a"
+      ],
+      "topics": [
+        "人机交互",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cityu-scm-wang-weixiang-wilson-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-wang-weixiang-wilson-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-wang-weixiang-wilson-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Visiting Assistant Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-wong-pui-chung-tony",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "WONG, Pui Chung Tony",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "PART-TIME LECTURER",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/wong-pui-chung-tony",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/wong-pui-chung-tony",
+      "summary": "官网研究方向/简介：WONG, Pui Chung Tony 黃沛聰 3442 2136 Background Tony Wong is a researcher interested in Human-Computer Interaction (HCI) and novel input methods. He completed his PhD. in Creative Media, advised by Prof. Hongbo Fu and Dr. Kening Zhu at the…",
+      "researchKeywords": [
+        "WONG",
+        "novel input methods. He completed his PhD. in Creative Media",
+        "advised by Prof"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-wong-pui-chung-tony-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-wong-pui-chung-tony-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-wong-pui-chung-tony-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：PART-TIME LECTURER（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-xiao-leon",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "XIAO, Leon",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/xiao-leon",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/xiao-leon",
+      "summary": "官网研究方向/简介：About SCM School Overview Milestones Alumni Stories Labs & Facilities Enquiries and Request for Visit Student Event Team Opening Hours",
+      "researchKeywords": [
+        "Request for Visit Student Event Team Opening Hours"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "cityu-scm-xiao-leon-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-xiao-leon-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-xiao-leon-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-yip-choi-fung-koala",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "YIP, Choi Fung Koala",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/yip-choi-fung-koala",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/yip-choi-fung-koala",
+      "summary": "官网研究方向/简介：Personal Website CV About SCM School Overview Milestones Alumni Stories Labs & Facilities Enquiries and Request for Visit Student Event Team Opening Hours",
+      "researchKeywords": [
+        "Request for Visit Student Event Team Opening Hours"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "cityu-scm-yip-choi-fung-koala-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-yip-choi-fung-koala-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-yip-choi-fung-koala-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-young-samson",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "YOUNG, Samson",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/young-samson",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/young-samson",
+      "summary": "官网研究方向/简介：YOUNG, Samson 楊嘉輝 3442 5723 M6030 Keywords Media Art Sound Art Contemporary Art Contemporary Music Performance Installation Background Samson Young works in sound, performance, video, and installation. In 2017 he represented Hong Kong with…",
+      "researchKeywords": [
+        "YOUNG",
+        "performance",
+        "video",
+        "installation"
+      ],
+      "topics": [
+        "设计与创意",
+        "计算机音乐与音频",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-young-samson-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-young-samson-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-young-samson-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-yu-yeuk-mui-cally",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "YU, Yeuk Mui Cally",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "PART-TIME LECTURER",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/yu-yeuk-mui-cally",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/yu-yeuk-mui-cally",
+      "summary": "官网研究方向/简介：Yeuk Mui (Cally), Yu holds a master degree in Cultural Studies and is a professional Chinese writer with a diverse portfolio that spans academic",
+      "researchKeywords": [
+        "Yeuk Mui (Cally)",
+        "Yu holds a master degree in Cultural Studies"
+      ],
+      "topics": [
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-yu-yeuk-mui-cally-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-yu-yeuk-mui-cally-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-yu-yeuk-mui-cally-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：PART-TIME LECTURER（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-zhang-riwen-ria",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "ZHANG, Riwen Ria",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Part-time Lecturer",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/zhang-riwen-ria",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/zhang-riwen-ria",
+      "summary": "官网研究方向/简介：include the shifting nature of personal identity in relation to geography and memory, the role of abstraction in a narrative-driven media culture, and she is currently developing her own visual instrument for performance practice. Her…",
+      "researchKeywords": [
+        "memory",
+        "the role of abstraction in a narrative-driven media culture",
+        "she is currently developing her own visual instru"
+      ],
+      "topics": [
+        "人机交互",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cityu-scm-zhang-riwen-ria-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-zhang-riwen-ria-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-zhang-riwen-ria-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Part-time Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-zhang-xiaoyu",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "ZHANG, Xiaoyu",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/zhang-xiaoyu",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/zhang-xiaoyu",
+      "summary": "官网研究方向/简介：ZHANG, Xiaoyu 張曉雨 3442 2765 M6066 Keywords Data Visualization Visual Analytics HCI Human-AI Collaboration NLP for Education Explainable AI Background Xiaoyu Zhang is a researcher at the intersection of computer science and art design. Her…",
+      "researchKeywords": [
+        "ZHANG"
+      ],
+      "topics": [
+        "教育学",
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-zhang-xiaoyu-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-zhang-xiaoyu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-zhang-xiaoyu-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cityu-scm-zhao-jing-jamie",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "ZHAO, Jing Jamie",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/zhao-jing-jamie",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/zhao-jing-jamie",
+      "summary": "官网研究方向/简介：in Media and Cultural Studies at SCM. She has studied widely in Mainland China, the United States, the United Kingdom, Australia and Hong Kong. Jamie has received two PhDs, one in Gender Studies (affiliated with Cultural Studies) from the…",
+      "researchKeywords": [
+        "in Media",
+        "the United States",
+        "the United Kingdom",
+        "Australia",
+        "Hong Kong. Jamie has received two PhDs"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "cityu-scm-zhao-jing-jamie-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-zhao-jing-jamie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-zhao-jing-jamie-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cityu-scm-zheng-bo",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "name": "ZHENG, Bo",
+      "department": "创意媒体学院（School of Creative Media）",
+      "directoryRole": "Faculty, School of Creative Media",
+      "profileUrl": "https://www.scm.cityu.edu.hk/en/people/zheng-bo",
+      "reviewedProfileUrl": "https://www.scm.cityu.edu.hk/en/people/zheng-bo",
+      "summary": "官网研究方向/简介：Zheng Bo is an artist specializing in ecological practice. Their projects have been shown in Venice, Sydney, Liverpool, Yokohama, Taipei, Shanghai, and Guangzhou biennials and triennials. Their works are in the collections of Hong Kong…",
+      "researchKeywords": [
+        "Sydney",
+        "Liverpool",
+        "Yokohama",
+        "Taipei",
+        "Shanghai"
+      ],
+      "topics": [
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-scm-zheng-bo-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-zheng-bo-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-scm-zheng-bo-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Creative Media（具体硕博指导资格须以学院及研究生院确认为准）。"
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "cityu-cs-zhao-shengdong",
+      "sourceIds": [
+        "cityu-scm-zhao-shengdong-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-zhao-shengdong-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "researchKeywords": [
+        "lie in heads-up computing"
+      ],
+      "topics": [
+        "人机交互"
+      ]
+    },
+    {
+      "id": "cityu-cs-zhu-kening",
+      "sourceIds": [
+        "cityu-scm-zhu-kening-profile-20261204",
+        "cityu-scm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cityu-scm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cityu-scm-zhu-kening-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cityu-8"
+      ],
+      "researchKeywords": [
+        "cover various topics on human-computer interaction (HCI)",
+        "including interaction design",
+        "tangible user interfaces"
+      ],
+      "topics": [
+        "教育学",
+        "设计与创意",
+        "人机交互"
+      ]
+    }
+  ]
+}
