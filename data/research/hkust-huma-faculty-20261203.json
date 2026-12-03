@@ -1,0 +1,3225 @@
+{
+  "collegeUnitId": "hkust-4",
+  "sources": [
+    {
+      "id": "hkust-huma-dir-20261203",
+      "url": "https://huma.hkust.edu.hk/about/faculty",
+      "originalUrl": "https://huma.hkust.edu.hk/about/faculty",
+      "retrievedUrl": "https://huma.hkust.edu.hk/about/faculty",
+      "title": "人文社会科学学院 · 人文学部（Division of Humanities）· 官方教职名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9c70e0232e7ba52789d414c9c186ad221c6ae577cbad794320d9c11bd4776106",
+      "scope": "官网教职名录列出的 45 个教职个人页链接，已逐页读取原始 HTTP 正文。",
+      "claims": [
+        "官网教职名录共列 45 个教职个人页链接。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/访问/荣休/实务岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://huma.hkust.edu.hk/people/anna-yee-ngan-kwong",
+        "https://huma.hkust.edu.hk/people/baryon-tensor-posadas",
+        "https://huma.hkust.edu.hk/people/birdy-chu-zhuxun",
+        "https://huma.hkust.edu.hk/people/carine-yuk-man-yiu",
+        "https://huma.hkust.edu.hk/people/cathy-ping-pan",
+        "https://huma.hkust.edu.hk/people/chi-keung-chan-0",
+        "https://huma.hkust.edu.hk/people/daisy-yan-du",
+        "https://huma.hkust.edu.hk/people/david-cheng-chang",
+        "https://huma.hkust.edu.hk/people/dechao-li",
+        "https://huma.hkust.edu.hk/people/dennis-zhiming-tay",
+        "https://huma.hkust.edu.hk/people/dewulf-fons",
+        "https://huma.hkust.edu.hk/people/eric-s-nelson",
+        "https://huma.hkust.edu.hk/people/giulio-ongaro",
+        "https://huma.hkust.edu.hk/people/ilari-kaila",
+        "https://huma.hkust.edu.hk/people/isaac-d-droscha",
+        "https://huma.hkust.edu.hk/people/james-simpson",
+        "https://huma.hkust.edu.hk/people/jenny-hung",
+        "https://huma.hkust.edu.hk/people/jianmei-liu",
+        "https://huma.hkust.edu.hk/people/jianxiong-ma",
+        "https://huma.hkust.edu.hk/people/jin-huan",
+        "https://huma.hkust.edu.hk/people/joshua-derman",
+        "https://huma.hkust.edu.hk/people/junmin-liu",
+        "https://huma.hkust.edu.hk/people/k-t-wong",
+        "https://huma.hkust.edu.hk/people/lawrence-l-c-zhang",
+        "https://huma.hkust.edu.hk/people/lianke-yan",
+        "https://huma.hkust.edu.hk/people/marco-caboara",
+        "https://huma.hkust.edu.hk/people/mi-tian",
+        "https://huma.hkust.edu.hk/people/michael-chung",
+        "https://huma.hkust.edu.hk/people/min-zhang",
+        "https://huma.hkust.edu.hk/people/pip-freestone",
+        "https://huma.hkust.edu.hk/people/pui-yee-chee-liz",
+        "https://huma.hkust.edu.hk/people/quentin-z-qin",
+        "https://huma.hkust.edu.hk/people/sai-lok-nam",
+        "https://huma.hkust.edu.hk/people/shengqing-wu",
+        "https://huma.hkust.edu.hk/people/simon-man-ho-wong",
+        "https://huma.hkust.edu.hk/people/steve-hao-nan-ma",
+        "https://huma.hkust.edu.hk/people/steven-dewey-snowden",
+        "https://huma.hkust.edu.hk/people/thorben-pelzer-0",
+        "https://huma.hkust.edu.hk/people/tobias-b-zurn",
+        "https://huma.hkust.edu.hk/people/waldemar-brys",
+        "https://huma.hkust.edu.hk/people/xiaolu-ma",
+        "https://huma.hkust.edu.hk/people/yafeng-shan",
+        "https://huma.hkust.edu.hk/people/yifan-shao",
+        "https://huma.hkust.edu.hk/people/yishan-jiang",
+        "https://huma.hkust.edu.hk/people/zhiwen-hu"
+      ]
+    },
+    {
+      "id": "hkust-huma-anna-yee-ngan-kwong-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/anna-yee-ngan-kwong",
+      "originalUrl": "https://huma.hkust.edu.hk/people/anna-yee-ngan-kwong",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/anna-yee-ngan-kwong",
+      "title": "人文社会科学学院 · 人文学部 · Anna Yee Ngan KWONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "53947e09b053107049d7632010f7318424fba04e24de2794e0735b1dd58b2ee1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：Lingnan School Chinese Ink Painting (theory and practice); contemporary architecture; creative art education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-baryon-tensor-posadas-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/baryon-tensor-posadas",
+      "originalUrl": "https://huma.hkust.edu.hk/people/baryon-tensor-posadas",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/baryon-tensor-posadas",
+      "title": "人文社会科学学院 · 人文学部 · Baryon Tensor POSADAS 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d34c7c4c3631f09f85b3572cce0836ecf471217ae8d38ca29bbea39e7748edcc",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：at the Hong Kong University of Science and Technology. Prior to joining HKUST, he taught at the University of Minnesota, Twin Cities and was a Postdoctoral Fellow at McGill University. He completed his PhD in East Asian "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-birdy-chu-zhuxun-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/birdy-chu-zhuxun",
+      "originalUrl": "https://huma.hkust.edu.hk/people/birdy-chu-zhuxun",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/birdy-chu-zhuxun",
+      "title": "人文社会科学学院 · 人文学部 · Birdy CHU 朱迅 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "44cbcbd22f2b2a982b1a8fb44410431caa2998a5fd2aaa610659efb31752bdef",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：Photography / Video Art / Drawing / Chinese Calligraphy / VR"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-carine-yuk-man-yiu-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/carine-yuk-man-yiu",
+      "originalUrl": "https://huma.hkust.edu.hk/people/carine-yuk-man-yiu",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/carine-yuk-man-yiu",
+      "title": "人文社会科学学院 · 人文学部 · Carine Yuk-man YIU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d411d6b79af74174c62fdf51f2b8f7cc176fd649e3acc6eb77e96790881630d7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：Chinese linguistics with a focus on Cantonese; history of Chinese dialects; syntax, semantics, typology."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-cathy-ping-pan-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/cathy-ping-pan",
+      "originalUrl": "https://huma.hkust.edu.hk/people/cathy-ping-pan",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/cathy-ping-pan",
+      "title": "人文社会科学学院 · 人文学部 · Cathy Ping PAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6a203fd329617659a453957754ec842d673202d3a81cddacd97af97b5217fe8f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：Cross-cultural and intercultural pragmatics, linguistic politeness, English for academic purposes and second language writing, study abroad and intercultural communication, experiential pedagogy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-chi-keung-chan-0-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/chi-keung-chan-0",
+      "originalUrl": "https://huma.hkust.edu.hk/people/chi-keung-chan-0",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/chi-keung-chan-0",
+      "title": "人文社会科学学院 · 人文学部 · Chi Keung CHAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5d700da19c034e730fdfac5459a90d42438877c6c41c13c9c36d4d2cef6d2145",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Song–Ming Neo-Confucianism, Classical Confucianism, Contemporary New Confucianism, Chinese philosophy, comparative philosophy, and interdisciplinary studies."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-daisy-yan-du-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/daisy-yan-du",
+      "originalUrl": "https://huma.hkust.edu.hk/people/daisy-yan-du",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/daisy-yan-du",
+      "title": "人文社会科学学院 · 人文学部 · Daisy Yan DU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c40ad73dd2c25356fe7682e2590a9ab70e836462cd156cc74d9bf09d6d0fb921",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：animation, film, media, feminist film criticism, critical race/ethnicity studies, transnational film studies, modern Chinese literature and visual culture, women/children/animal/machine/technology, travel/migration/diasp"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-david-cheng-chang-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/david-cheng-chang",
+      "originalUrl": "https://huma.hkust.edu.hk/people/david-cheng-chang",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/david-cheng-chang",
+      "title": "人文社会科学学院 · 人文学部 · David Cheng CHANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a7a5dc2d153ce2c69686cbc69161a5ebf2f8c1a0a80f32c743ac5e01af763803",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Korean War; prisoners of war; China in WWII; history of translation and interpretation; Cold War international history; US-China relations"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-dechao-li-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/dechao-li",
+      "originalUrl": "https://huma.hkust.edu.hk/people/dechao-li",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/dechao-li",
+      "title": "人文社会科学学院 · 人文学部 · Dechao LI 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "18fad9a6a34dc6d33cc1dc1485d0b2a69f4cc408039b70c55748ce60a6582bfc",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：Dechao LI (李德超) Room No: 2338 Full CV Privacy Sitemap Copyright © The Hong Kong University of Science and Technology. All rights reserved. Follow HKUST on Facebook LinkedIn Instagram Youtube Wechat Copyright © The Hong K"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-dennis-zhiming-tay-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/dennis-zhiming-tay",
+      "originalUrl": "https://huma.hkust.edu.hk/people/dennis-zhiming-tay",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/dennis-zhiming-tay",
+      "title": "人文社会科学学院 · 人文学部 · Dennis Zhiming TAY 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "612420e5f9e8cfcb22e79b88adb4957eec8babdf19e4fc9a867545b55e3443dd",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：applied cognitive linguistics, metaphor theory, mental healthcare communication, discourse analysis, applications and pedagogy of AI, machine learning, and deep learning"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-dewulf-fons-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/dewulf-fons",
+      "originalUrl": "https://huma.hkust.edu.hk/people/dewulf-fons",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/dewulf-fons",
+      "title": "人文社会科学学院 · 人文学部 · DEWULF Fons 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7b8eef3854cdb5ca5e74a3e0cc73806bdfb07abc999900da0d6c882b56bbb1a0",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：In his research, professor Dewulf investigates the emergence of anglophone philosophy of science as an independent subdiscipline of professional philosophy and the impact of this emergence on the methods and aims of phil"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-eric-s-nelson-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/eric-s-nelson",
+      "originalUrl": "https://huma.hkust.edu.hk/people/eric-s-nelson",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/eric-s-nelson",
+      "title": "人文社会科学学院 · 人文学部 · Eric S NELSON 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5e1f15235870882a6021cf1a21cc63973df96eb892683beef9374f52947ca1d5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor of Humanities at the Hong Kong Un；官网研究方向/简介：Phenomenology, Hermeneutics, Critical Social Theory; Comparative/Intercultural Philosophy, Philosophy of Religion; Practical Philosophy, Philosophy of Nature and Environment"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-giulio-ongaro-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/giulio-ongaro",
+      "originalUrl": "https://huma.hkust.edu.hk/people/giulio-ongaro",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/giulio-ongaro",
+      "title": "人文社会科学学院 · 人文学部 · Giulio ONGARO 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "11116c5ae4c835e6ce976b6c484541f3d5a7619679a207e7da71bdf854036575",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：Ethnopsychiatry; Medical Anthropology; Shamanism; Ritual; Anthropological Theory; Ethnography of Laos. Philosophy of Psychiatry; Placebo and Nocebo Effects; Philosophy of Mind and Cognitive Science. Human history; Philos"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-ilari-kaila-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/ilari-kaila",
+      "originalUrl": "https://huma.hkust.edu.hk/people/ilari-kaila",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/ilari-kaila",
+      "title": "人文社会科学学院 · 人文学部 · Ilari KAILA 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b31f563cd74ed1941b8b09b89101f89e6e31c53f6c2b2183cb016f2582adbfbb",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：/Composer-in-Residence 23587762 Room No: Shaw Auditorium 218 Home Page / Full CV HKUST Research Portal Ilari Kaila is a Finnish-American composer who has written chamber, orchestral, vocal, and stage music. He joins the "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-isaac-d-droscha-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/isaac-d-droscha",
+      "originalUrl": "https://huma.hkust.edu.hk/people/isaac-d-droscha",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/isaac-d-droscha",
+      "title": "人文社会科学学院 · 人文学部 · Isaac D Droscha 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6f6c4cfd1ef566c466bd7ff5f1cec5e42393c7e1409108966d63b411377beb7c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：Isaac D Droscha (艾樂冊) DMA University of Michigan, 2014 23587768 Room No: 3024 Full CV HKUST Research Portal Isaac Droscha is an operatic Bass-Britone who has performed numerous roles with various regional companies in th"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-james-simpson-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/james-simpson",
+      "originalUrl": "https://huma.hkust.edu.hk/people/james-simpson",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/james-simpson",
+      "title": "人文社会科学学院 · 人文学部 · James SIMPSON 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "659f1ccb34574438bc83a2334070439b3ef668bf42a100be9c234ea06f5d95bc",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Language and migration, language education, multilingualism, language policy, creative inquiry in applied linguistics."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-jenny-hung-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/jenny-hung",
+      "originalUrl": "https://huma.hkust.edu.hk/people/jenny-hung",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/jenny-hung",
+      "title": "人文社会科学学院 · 人文学部 · Jenny Hung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bd440992c86c87d35752f8a883c7956214a67cc2ebc7128623b1180c66a1bc42",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Buddhism, Daoism, Philosophy of Mind, Metaphysics, Philosophy of Artificial Intelligence."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-jianmei-liu-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/jianmei-liu",
+      "originalUrl": "https://huma.hkust.edu.hk/people/jianmei-liu",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/jianmei-liu",
+      "title": "人文社会科学学院 · 人文学部 · Jianmei LIU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4cd227fdc606c453c0f97e5f0b8a7098574da9970e605b363440351ce5354c0a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：modern and contemporary Chinese fiction, gender studies, the relationship between literature and religion, popular culture, and films studies"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-jianxiong-ma-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/jianxiong-ma",
+      "originalUrl": "https://huma.hkust.edu.hk/people/jianxiong-ma",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/jianxiong-ma",
+      "title": "人文社会科学学院 · 人文学部 · Jianxiong MA 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7032f5e4f9d7c7d8eb52c083f7283df920f99890bcb2f47854eb0f35039e3114",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：Ethnicity; kinship; anthropology of borderland; ethnic minorities in China and in highland Southeast Asia."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-jin-huan-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/jin-huan",
+      "originalUrl": "https://huma.hkust.edu.hk/people/jin-huan",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/jin-huan",
+      "title": "人文社会科学学院 · 人文学部 · JIN Huan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f7c81ffa8259a74222f71fa6c18ae8324eb9c94391be00df947ae47f7e98b3d5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：Late imperial Chinese literature, Modern Chinese literature, history of the book, media studies"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-joshua-derman-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/joshua-derman",
+      "originalUrl": "https://huma.hkust.edu.hk/people/joshua-derman",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/joshua-derman",
+      "title": "人文社会科学学院 · 人文学部 · Joshua DERMAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "811c6ec0b3ddecf8ddb58e6f1475ba782204aa5f978a896110319cc43f777b05",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Fellow；官网研究方向/简介：Modern European history; history of political and social thought; world history"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-junmin-liu-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/junmin-liu",
+      "originalUrl": "https://huma.hkust.edu.hk/people/junmin-liu",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/junmin-liu",
+      "title": "人文社会科学学院 · 人文学部 · Junmin LIU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "489cd5d29bdbb7365e20b70d58786ebb7c41af515a19a8bde544d0d24605defa",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Cultural heritage, Migration and mobility, Ethnicity, Folklore, Urban anthropology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-k-t-wong-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/k-t-wong",
+      "originalUrl": "https://huma.hkust.edu.hk/people/k-t-wong",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/k-t-wong",
+      "title": "人文社会科学学院 · 人文学部 · K. T. WONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "56acc97e285dac0143be3383f57df5d7adadf14cf1e7b36a061d8457fbe32630",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：videogames, animation, digital media, media industries, nation states, regional production, Global South, postcolonialism"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-lawrence-l-c-zhang-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/lawrence-l-c-zhang",
+      "originalUrl": "https://huma.hkust.edu.hk/people/lawrence-l-c-zhang",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/lawrence-l-c-zhang",
+      "title": "人文社会科学学院 · 人文学部 · Lawrence L C ZHANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cc8bfb3bf57c218b9c5d40314cb53799b8e55607c9fae8267a017da385c9c866",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Late imperial and modern Chinese history; social mobility in China; office purchase in China; history of tea in East Asia."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-lianke-yan-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/lianke-yan",
+      "originalUrl": "https://huma.hkust.edu.hk/people/lianke-yan",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/lianke-yan",
+      "title": "人文社会科学学院 · 人文学部 · Lianke YAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6cc489d77484b5e5ad87ff7e61c40952fc8d91fa4421165f1b37ebd63691637e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：Lianke YAN (閻連科) 34692350 Room No: IAS 1016 HKUST Research Portal Privacy Sitemap Copyright © The Hong Kong University of Science and Technology. All rights reserved. Follow HKUST on Facebook LinkedIn Instagram Youtube W"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-marco-caboara-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/marco-caboara",
+      "originalUrl": "https://huma.hkust.edu.hk/people/marco-caboara",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/marco-caboara",
+      "title": "人文社会科学学院 · 人文学部 · Marco CABOARA 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9460ffc5e4d1e6f6b46c9fa463075bcada90ba547c1defcc2f63ca4ac7eb22e0",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：in the History of Cartography and the History of Science at the Hong Kong University of Science and Technology (HKUST). Until recently he has been the curator of the Western antique maps of China Collection in the HKUST "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-mi-tian-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/mi-tian",
+      "originalUrl": "https://huma.hkust.edu.hk/people/mi-tian",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/mi-tian",
+      "title": "人文社会科学学院 · 人文学部 · Mi TIAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fce4ae09e48fd1c886e07e5fb4a28ddaf734482db912db35d33a8d84b55b3fcf",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：Chinese painting and calligraphy, material culture, heritage conservation, artistic exchanges within East Asia (especially among China, Japan, and Korea), and cross-cultural interactions between East Asia and the West. P"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-michael-chung-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/michael-chung",
+      "originalUrl": "https://huma.hkust.edu.hk/people/michael-chung",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/michael-chung",
+      "title": "人文社会科学学院 · 人文学部 · Michael CHUNG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f5df2cac37bb64222274e8ed88365dd8de6753b8fc30d44c96017093e503499a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Qing history, Military history, Manchu Studies, Text-mining, AI/ML, Optical Character Recognition (OCR)"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-min-zhang-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/min-zhang",
+      "originalUrl": "https://huma.hkust.edu.hk/people/min-zhang",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/min-zhang",
+      "title": "人文社会科学学院 · 人文学部 · Min ZHANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "29d1835d7408c259a022fcd2aba6f275c6c7ee5f50427f4e204edb18561da0b1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Chinese linguistics; Chinese historical grammar; Chinese dialectology; cognitive semantics and syntax."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-pip-freestone-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/pip-freestone",
+      "originalUrl": "https://huma.hkust.edu.hk/people/pip-freestone",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/pip-freestone",
+      "title": "人文社会科学学院 · 人文学部 · Pip FREESTONE 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0d9e615a4d676ad685c07d843750615ccea4eb73a4f85d524cce73adc2eec072",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：In 2024, I was awarded a Hong Kong GRF research grant to investigate discourses of diversity in Hong Kong universities."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-pui-yee-chee-liz-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/pui-yee-chee-liz",
+      "originalUrl": "https://huma.hkust.edu.hk/people/pui-yee-chee-liz",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/pui-yee-chee-liz",
+      "title": "人文社会科学学院 · 人文学部 · Pui Yee CHEE (Liz) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "79e0049227603b1418ea0a9900d22113b24d9b8d2a5e895cb8e133ca6c74c821",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：STS, Chinese Medicine Studies, Animal Studies, Food Studies, History of Home Technologies"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-quentin-z-qin-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/quentin-z-qin",
+      "originalUrl": "https://huma.hkust.edu.hk/people/quentin-z-qin",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/quentin-z-qin",
+      "title": "人文社会科学学院 · 人文学部 · Quentin Z QIN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4011241d6091ef1f55ede9a91dbc1dff02e1926d319e33a942366a65a2dbb2ca",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Phonetics, Second Language Acquisition, Psycholinguistics, Perception and Processing of Chinese tones."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-sai-lok-nam-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/sai-lok-nam",
+      "originalUrl": "https://huma.hkust.edu.hk/people/sai-lok-nam",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/sai-lok-nam",
+      "title": "人文社会科学学院 · 人文学部 · Sai-lok NAM 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "159058cb99cdee55079897dc11ba18bc0240f02ec4bda034eefe3897467abe88",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：Sai-lok NAM (藍世樂) PhD The Hong Kong University of Science and Technology Academic Director of MA in Chinese Culture UG Coordinator (Humanities) 23587813 Room No: 2367 Full CV HKUST Research Portal Privacy Sitemap Copyrig"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-shengqing-wu-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/shengqing-wu",
+      "originalUrl": "https://huma.hkust.edu.hk/people/shengqing-wu",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/shengqing-wu",
+      "title": "人文社会科学学院 · 人文学部 · Shengqing WU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2c781af4f678b0620125dc6f0800922b773440ae2c403de6ee5dd26a3c2ef17b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Chinese literary and visual modernity; Media, visual, and verbal culture; Chinese poetry; History of photography in China."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-simon-man-ho-wong-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/simon-man-ho-wong",
+      "originalUrl": "https://huma.hkust.edu.hk/people/simon-man-ho-wong",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/simon-man-ho-wong",
+      "title": "人文社会科学学院 · 人文学部 · Simon Man-ho WONG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "165a486048d018d7dc624563f69944fafa143be0d041489971f18005d7c3c0c6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Confucianism; Neo-Confucianism; Taoism; Chinese Buddhism."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-steve-hao-nan-ma-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/steve-hao-nan-ma",
+      "originalUrl": "https://huma.hkust.edu.hk/people/steve-hao-nan-ma",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/steve-hao-nan-ma",
+      "title": "人文社会科学学院 · 人文学部 · Steve Hao-nan MA 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bc8e1d9b0ceb053b1137f9b82ddd81e6f7d1df15174b1fd149b6c1303d730aea",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：History of Scholarship , Intellectual History of China, Historical Geography, Pre-Qin and Han Dynasty Texts, Digital Humanities Privacy Sitemap"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-steven-dewey-snowden-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/steven-dewey-snowden",
+      "originalUrl": "https://huma.hkust.edu.hk/people/steven-dewey-snowden",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/steven-dewey-snowden",
+      "title": "人文社会科学学院 · 人文学部 · Steven Dewey SNOWDEN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "219fa3c563656c18143a8de81562b3d94db521c9acfe682bf4cab95521039623",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：Steven Dewey SNOWDEN 23587802 Room No: 3022 Full CV HKUST Research Portal The music of Steven Snowden (b. 1981) has been described as “A visceral evocation of raw communal memories” (GoldenPlec, Dublin), “Beguiling… comb"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-thorben-pelzer-0-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/thorben-pelzer-0",
+      "originalUrl": "https://huma.hkust.edu.hk/people/thorben-pelzer-0",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/thorben-pelzer-0",
+      "title": "人文社会科学学院 · 人文学部 · Thorben PELZER 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1bfa6fc66d4fa7d85103932770ddf7e24faefbfd03c92c175d7773be8231b576",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Republican China; global/transnational history; social history; history of science and technology; mobility studies; digital humanities; network analysis; spatial analysis; historical GIS"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-tobias-b-zurn-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/tobias-b-zurn",
+      "originalUrl": "https://huma.hkust.edu.hk/people/tobias-b-zurn",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/tobias-b-zurn",
+      "title": "人文社会科学学院 · 人文学部 · Tobias B ZÜRN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9a169975c0435d2a7837bbb19e26a3d3ee2a6314c92ce165b8306e1fac6f9e14",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：Professor Zürn only accepts graduate students whose research interests overlap with his expertise in premodern Chinese literature, religion, and literary theory (i."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-waldemar-brys-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/waldemar-brys",
+      "originalUrl": "https://huma.hkust.edu.hk/people/waldemar-brys",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/waldemar-brys",
+      "title": "人文社会科学学院 · 人文学部 · Waldemar BRYS 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c0664ea1f288552b7526eb9aec49673ad2d7a681975a2eeb093ac7d362358994",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：Confucianism, Normative Ethics (esp. Virtue Ethics), Epistemology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-xiaolu-ma-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/xiaolu-ma",
+      "originalUrl": "https://huma.hkust.edu.hk/people/xiaolu-ma",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/xiaolu-ma",
+      "title": "人文社会科学学院 · 人文学部 · Xiaolu MA 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9927b4c12c62d7f039762a9d5fcb988cc8e65c974039d8536b6443b93fcd4014",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：Xiaolu MA (馬筱璐) 23588921 Room No: 3353 Full CV HKUST Research Portal Privacy Sitemap Copyright © The Hong Kong University of Science and Technology. All rights reserved. Follow HKUST on Facebook LinkedIn Instagram Youtub"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-yafeng-shan-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/yafeng-shan",
+      "originalUrl": "https://huma.hkust.edu.hk/people/yafeng-shan",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/yafeng-shan",
+      "title": "人文社会科学学院 · 人文学部 · Yafeng SHAN 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4aa38ecfd87813149ce0d8ca2423e4d9263defedd0c8873d945700d5a6c4c5b1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：Philosophy of Science, Epistemology, Metaphysics, Metaphilosophy, History and Philosophy of Biology, Philosophy of Social Science"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-yifan-shao-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/yifan-shao",
+      "originalUrl": "https://huma.hkust.edu.hk/people/yifan-shao",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/yifan-shao",
+      "title": "人文社会科学学院 · 人文学部 · YiFan SHAO 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "eb4a7b2c696c5d146c951a6f48d6dbc327eea09d79e37510ce5db945e3efb1d4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：I / Artist-in-Residence Room No: 3020B Full CV HKUST Research Portal Dr. YiFan Shao (Gabbie) is a concert pianist, educator, and interdisciplinary researcher whose work bridges classical performance, theatrical expressio"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-yishan-jiang-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/yishan-jiang",
+      "originalUrl": "https://huma.hkust.edu.hk/people/yishan-jiang",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/yishan-jiang",
+      "title": "人文社会科学学院 · 人文学部 · Yishan JIANG 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d1dacfde560d3c6939b46ea72f39b15a3ae7cf906b66d0db96dd211485459741",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：Yishan JIANG (姜懿珊) Room No: 3358 Full CV Yishan Jiang received her PhD in Comparative Literature from University College London (UCL). Her research lies at the intersection of comparative literature, Chinese studies, and"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkust-huma-zhiwen-hu-profile-20261203",
+      "url": "https://huma.hkust.edu.hk/people/zhiwen-hu",
+      "originalUrl": "https://huma.hkust.edu.hk/people/zhiwen-hu",
+      "retrievedUrl": "https://huma.hkust.edu.hk/people/zhiwen-hu",
+      "title": "人文社会科学学院 · 人文学部 · Zhiwen HU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "444d8b257eb40bc92f88f4a5edaff7d7a7ff9518c498bb97934fa31d8bc6521f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Division of Humanities；官网研究方向/简介：His broader research interests include comparative science fiction, Chinese/Sinophone literature, Global Anglophone literature, Afrofuturism, environmental humanities, and the cultural history of science and technology."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hkust-huma-directory",
+      "universityId": "hkust",
+      "unit": "人文社会科学学院 · 人文学部（Division of Humanities）· 官方教职名录",
+      "url": "https://huma.hkust.edu.hk/about/faculty",
+      "sourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 45 个教职个人页链接已逐页核读（新增 44 位，更新 1 位，未读 0）。",
+      "profileLinksObserved": 45,
+      "census": {
+        "observedTotal": 45,
+        "profilesRead": 45,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Anna Yee Ngan KWONG",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/anna-yee-ngan-kwong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-anna-yee-ngan-kwong-profile-20261203",
+            "facultyId": "hkust-huma-anna-yee-ngan-kwong"
+          },
+          {
+            "name": "Baryon Tensor POSADAS",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://huma.hkust.edu.hk/people/baryon-tensor-posadas",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-baryon-tensor-posadas-profile-20261203",
+            "facultyId": "hkust-huma-baryon-tensor-posadas"
+          },
+          {
+            "name": "Birdy CHU 朱迅",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/birdy-chu-zhuxun",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-birdy-chu-zhuxun-profile-20261203",
+            "facultyId": "hkust-huma-birdy-chu-zhuxun"
+          },
+          {
+            "name": "Carine Yuk-man YIU",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/carine-yuk-man-yiu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-carine-yuk-man-yiu-profile-20261203",
+            "facultyId": "hkust-huma-carine-yuk-man-yiu"
+          },
+          {
+            "name": "Cathy Ping PAN",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/cathy-ping-pan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-cathy-ping-pan-profile-20261203",
+            "facultyId": "hkust-huma-cathy-ping-pan"
+          },
+          {
+            "name": "Chi Keung CHAN",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://huma.hkust.edu.hk/people/chi-keung-chan-0",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-chi-keung-chan-0-profile-20261203",
+            "facultyId": "hkust-huma-chi-keung-chan-0"
+          },
+          {
+            "name": "Daisy Yan DU",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://huma.hkust.edu.hk/people/daisy-yan-du",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-daisy-yan-du-profile-20261203",
+            "facultyId": "hkust-huma-daisy-yan-du"
+          },
+          {
+            "name": "David Cheng CHANG",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://huma.hkust.edu.hk/people/david-cheng-chang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-david-cheng-chang-profile-20261203",
+            "facultyId": "hkust-huma-david-cheng-chang"
+          },
+          {
+            "name": "Dechao LI",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/dechao-li",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-dechao-li-profile-20261203",
+            "facultyId": "hkust-huma-dechao-li"
+          },
+          {
+            "name": "Dennis Zhiming TAY",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://huma.hkust.edu.hk/people/dennis-zhiming-tay",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-dennis-zhiming-tay-profile-20261203",
+            "facultyId": "hkust-huma-dennis-zhiming-tay"
+          },
+          {
+            "name": "DEWULF Fons",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/dewulf-fons",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-dewulf-fons-profile-20261203",
+            "facultyId": "hkust-huma-dewulf-fons"
+          },
+          {
+            "name": "Eric S NELSON",
+            "directoryPosition": "Professor of Humanities at the Hong Kong Un",
+            "profileUrl": "https://huma.hkust.edu.hk/people/eric-s-nelson",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-eric-s-nelson-profile-20261203",
+            "facultyId": "hkust-huma-eric-s-nelson"
+          },
+          {
+            "name": "Giulio ONGARO",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/giulio-ongaro",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-giulio-ongaro-profile-20261203",
+            "facultyId": "hkust-huma-giulio-ongaro"
+          },
+          {
+            "name": "Ilari KAILA",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://huma.hkust.edu.hk/people/ilari-kaila",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-ilari-kaila-profile-20261203",
+            "facultyId": "hkust-huma-ilari-kaila"
+          },
+          {
+            "name": "Isaac D Droscha",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/isaac-d-droscha",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-isaac-d-droscha-profile-20261203",
+            "facultyId": "hkust-huma-isaac-d-droscha"
+          },
+          {
+            "name": "James SIMPSON",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://huma.hkust.edu.hk/people/james-simpson",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-james-simpson-profile-20261203",
+            "facultyId": "hkust-huma-james-simpson"
+          },
+          {
+            "name": "Jenny Hung",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://huma.hkust.edu.hk/people/jenny-hung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-jenny-hung-profile-20261203",
+            "facultyId": "hkust-huma-jenny-hung"
+          },
+          {
+            "name": "Jianmei LIU",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://huma.hkust.edu.hk/people/jianmei-liu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-jianmei-liu-profile-20261203",
+            "facultyId": "hkust-huma-jianmei-liu"
+          },
+          {
+            "name": "Jianxiong MA",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/jianxiong-ma",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-jianxiong-ma-profile-20261203",
+            "facultyId": "hkust-huma-jianxiong-ma"
+          },
+          {
+            "name": "JIN Huan",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/jin-huan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-jin-huan-profile-20261203",
+            "facultyId": "hkust-huma-jin-huan"
+          },
+          {
+            "name": "Joshua DERMAN",
+            "directoryPosition": "Fellow",
+            "profileUrl": "https://huma.hkust.edu.hk/people/joshua-derman",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-joshua-derman-profile-20261203",
+            "facultyId": "hkust-huma-joshua-derman"
+          },
+          {
+            "name": "Junmin LIU",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://huma.hkust.edu.hk/people/junmin-liu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-junmin-liu-profile-20261203",
+            "facultyId": "hkust-huma-junmin-liu"
+          },
+          {
+            "name": "K. T. WONG",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/k-t-wong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-k-t-wong-profile-20261203",
+            "facultyId": "hkust-huma-k-t-wong"
+          },
+          {
+            "name": "Lawrence L C ZHANG",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://huma.hkust.edu.hk/people/lawrence-l-c-zhang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-lawrence-l-c-zhang-profile-20261203",
+            "facultyId": "hkust-huma-lawrence-l-c-zhang"
+          },
+          {
+            "name": "Lianke YAN",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/lianke-yan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-lianke-yan-profile-20261203",
+            "facultyId": "hkust-huma-lianke-yan"
+          },
+          {
+            "name": "Marco CABOARA",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://huma.hkust.edu.hk/people/marco-caboara",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-marco-caboara-profile-20261203",
+            "facultyId": "hkust-huma-marco-caboara"
+          },
+          {
+            "name": "Mi TIAN",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/mi-tian",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-mi-tian-profile-20261203",
+            "facultyId": "hkust-huma-mi-tian"
+          },
+          {
+            "name": "Michael CHUNG",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://huma.hkust.edu.hk/people/michael-chung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-michael-chung-profile-20261203",
+            "facultyId": "hkust-huma-michael-chung"
+          },
+          {
+            "name": "Min ZHANG",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://huma.hkust.edu.hk/people/min-zhang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-min-zhang-profile-20261203",
+            "facultyId": "hkust-huma-min-zhang"
+          },
+          {
+            "name": "Pip FREESTONE",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/pip-freestone",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-pip-freestone-profile-20261203",
+            "facultyId": "hkust-huma-pip-freestone"
+          },
+          {
+            "name": "Pui Yee CHEE (Liz)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://huma.hkust.edu.hk/people/pui-yee-chee-liz",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-pui-yee-chee-liz-profile-20261203",
+            "facultyId": "hkust-huma-pui-yee-chee-liz"
+          },
+          {
+            "name": "Quentin Z QIN",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://huma.hkust.edu.hk/people/quentin-z-qin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-quentin-z-qin-profile-20261203",
+            "facultyId": "hkust-huma-quentin-z-qin"
+          },
+          {
+            "name": "Sai-lok NAM",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/sai-lok-nam",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-sai-lok-nam-profile-20261203",
+            "facultyId": "review-hkust-3ffad52cde082b"
+          },
+          {
+            "name": "Shengqing WU",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://huma.hkust.edu.hk/people/shengqing-wu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-shengqing-wu-profile-20261203",
+            "facultyId": "hkust-huma-shengqing-wu"
+          },
+          {
+            "name": "Simon Man-ho WONG",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://huma.hkust.edu.hk/people/simon-man-ho-wong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-simon-man-ho-wong-profile-20261203",
+            "facultyId": "hkust-huma-simon-man-ho-wong"
+          },
+          {
+            "name": "Steve Hao-nan MA",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/steve-hao-nan-ma",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-steve-hao-nan-ma-profile-20261203",
+            "facultyId": "hkust-huma-steve-hao-nan-ma"
+          },
+          {
+            "name": "Steven Dewey SNOWDEN",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/steven-dewey-snowden",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-steven-dewey-snowden-profile-20261203",
+            "facultyId": "hkust-huma-steven-dewey-snowden"
+          },
+          {
+            "name": "Thorben PELZER",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://huma.hkust.edu.hk/people/thorben-pelzer-0",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-thorben-pelzer-0-profile-20261203",
+            "facultyId": "hkust-huma-thorben-pelzer-0"
+          },
+          {
+            "name": "Tobias B ZÜRN",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/tobias-b-zurn",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-tobias-b-zurn-profile-20261203",
+            "facultyId": "hkust-huma-tobias-b-zurn"
+          },
+          {
+            "name": "Waldemar BRYS",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/waldemar-brys",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-waldemar-brys-profile-20261203",
+            "facultyId": "hkust-huma-waldemar-brys"
+          },
+          {
+            "name": "Xiaolu MA",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/xiaolu-ma",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-xiaolu-ma-profile-20261203",
+            "facultyId": "hkust-huma-xiaolu-ma"
+          },
+          {
+            "name": "Yafeng SHAN",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/yafeng-shan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-yafeng-shan-profile-20261203",
+            "facultyId": "hkust-huma-yafeng-shan"
+          },
+          {
+            "name": "YiFan SHAO",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://huma.hkust.edu.hk/people/yifan-shao",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-yifan-shao-profile-20261203",
+            "facultyId": "hkust-huma-yifan-shao"
+          },
+          {
+            "name": "Yishan JIANG",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/yishan-jiang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-yishan-jiang-profile-20261203",
+            "facultyId": "hkust-huma-yishan-jiang"
+          },
+          {
+            "name": "Zhiwen HU",
+            "directoryPosition": "Faculty, Division of Humanities",
+            "profileUrl": "https://huma.hkust.edu.hk/people/zhiwen-hu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkust-huma-zhiwen-hu-profile-20261203",
+            "facultyId": "hkust-huma-zhiwen-hu"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "人文社会科学学院 · 人文学部（Division of Humanities）· 官方教职名录",
+      "url": "https://huma.hkust.edu.hk/about/faculty",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "scopeNote": "全部 45 个名录链接逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hkust-huma-anna-yee-ngan-kwong",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Anna Yee Ngan KWONG",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/anna-yee-ngan-kwong",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/anna-yee-ngan-kwong",
+      "summary": "官网研究方向/简介：Lingnan School Chinese Ink Painting (theory and practice); contemporary architecture; creative art education",
+      "researchKeywords": [
+        "Lingnan School Chinese Ink Painting (theory",
+        "practice)",
+        "contemporary architecture",
+        "creative art education"
+      ],
+      "topics": [
+        "设计与创意",
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkust-huma-anna-yee-ngan-kwong-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-anna-yee-ngan-kwong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-anna-yee-ngan-kwong-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-baryon-tensor-posadas",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Baryon Tensor POSADAS",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://huma.hkust.edu.hk/people/baryon-tensor-posadas",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/baryon-tensor-posadas",
+      "summary": "官网研究方向/简介：at the Hong Kong University of Science and Technology. Prior to joining HKUST, he taught at the University of Minnesota, Twin Cities and was a Postdoctoral Fellow at McGill University. He completed his PhD in East Asian Studies at the…",
+      "researchKeywords": [
+        "at the Hong Kong University of Science",
+        "Technology. Prior to joining HKUST",
+        "he taught at the University of Minnesota",
+        "Twin Cities"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-baryon-tensor-posadas-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-baryon-tensor-posadas-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-baryon-tensor-posadas-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-huma-birdy-chu-zhuxun",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Birdy CHU 朱迅",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/birdy-chu-zhuxun",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/birdy-chu-zhuxun",
+      "summary": "官网研究方向/简介：Photography / Video Art / Drawing / Chinese Calligraphy / VR",
+      "researchKeywords": [
+        "Photography",
+        "Video Art",
+        "Drawing",
+        "Chinese Calligraphy"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hkust-huma-birdy-chu-zhuxun-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-birdy-chu-zhuxun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-birdy-chu-zhuxun-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-carine-yuk-man-yiu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Carine Yuk-man YIU",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/carine-yuk-man-yiu",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/carine-yuk-man-yiu",
+      "summary": "官网研究方向/简介：Chinese linguistics with a focus on Cantonese; history of Chinese dialects; syntax, semantics, typology.",
+      "researchKeywords": [
+        "Chinese linguistics with a focus on Cantonese",
+        "history of Chinese dialects",
+        "syntax",
+        "semantics",
+        "typology"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-carine-yuk-man-yiu-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-carine-yuk-man-yiu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-carine-yuk-man-yiu-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-cathy-ping-pan",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Cathy Ping PAN",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/cathy-ping-pan",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/cathy-ping-pan",
+      "summary": "官网研究方向/简介：Cross-cultural and intercultural pragmatics, linguistic politeness, English for academic purposes and second language writing, study abroad and intercultural communication, experiential pedagogy",
+      "researchKeywords": [
+        "Cross-cultural",
+        "intercultural pragmatics",
+        "linguistic politeness",
+        "English for academic purposes",
+        "second language writing"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkust-huma-cathy-ping-pan-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-cathy-ping-pan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-cathy-ping-pan-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-chi-keung-chan-0",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Chi Keung CHAN",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://huma.hkust.edu.hk/people/chi-keung-chan-0",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/chi-keung-chan-0",
+      "summary": "官网研究方向/简介：Song–Ming Neo-Confucianism, Classical Confucianism, Contemporary New Confucianism, Chinese philosophy, comparative philosophy, and interdisciplinary studies.",
+      "researchKeywords": [
+        "Song–Ming Neo-Confucianism",
+        "Classical Confucianism",
+        "Contemporary New Confucianism",
+        "Chinese philosophy",
+        "comparative philosophy"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-chi-keung-chan-0-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-chi-keung-chan-0-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-chi-keung-chan-0-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-huma-daisy-yan-du",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Daisy Yan DU",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://huma.hkust.edu.hk/people/daisy-yan-du",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/daisy-yan-du",
+      "summary": "官网研究方向/简介：animation, film, media, feminist film criticism, critical race/ethnicity studies, transnational film studies, modern Chinese literature and visual culture, women/children/animal/machine/technology, travel/migration/diaspora, and…",
+      "researchKeywords": [
+        "animation",
+        "film",
+        "media",
+        "feminist film criticism",
+        "critical race"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hkust-huma-daisy-yan-du-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-daisy-yan-du-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-daisy-yan-du-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-huma-david-cheng-chang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "David Cheng CHANG",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://huma.hkust.edu.hk/people/david-cheng-chang",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/david-cheng-chang",
+      "summary": "官网研究方向/简介：Korean War; prisoners of war; China in WWII; history of translation and interpretation; Cold War international history; US-China relations",
+      "researchKeywords": [
+        "Korean War",
+        "prisoners of war",
+        "China in WWII",
+        "history of translation",
+        "interpretation"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-david-cheng-chang-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-david-cheng-chang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-david-cheng-chang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-huma-dechao-li",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Dechao LI",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/dechao-li",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/dechao-li",
+      "summary": "官网研究方向/简介：Dechao LI (李德超) Room No: 2338 Full CV Privacy Sitemap Copyright © The Hong Kong University of Science and Technology. All rights reserved. Follow HKUST on Facebook LinkedIn Instagram Youtube Wechat Copyright © The Hong Kong University of…",
+      "researchKeywords": [
+        "Division of Humanities"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-dechao-li-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-dechao-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-dechao-li-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-dennis-zhiming-tay",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Dennis Zhiming TAY",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://huma.hkust.edu.hk/people/dennis-zhiming-tay",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/dennis-zhiming-tay",
+      "summary": "官网研究方向/简介：applied cognitive linguistics, metaphor theory, mental healthcare communication, discourse analysis, applications and pedagogy of AI, machine learning, and deep learning",
+      "researchKeywords": [
+        "applied cognitive linguistics",
+        "metaphor theory",
+        "mental healthcare communication",
+        "discourse analysis",
+        "applications"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hkust-huma-dennis-zhiming-tay-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-dennis-zhiming-tay-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-dennis-zhiming-tay-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-huma-dewulf-fons",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "DEWULF Fons",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/dewulf-fons",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/dewulf-fons",
+      "summary": "官网研究方向/简介：In his research, professor Dewulf investigates the emergence of anglophone philosophy of science as an independent subdiscipline of professional philosophy and the impact of this emergence on the methods and aims of philosophy (of science)…",
+      "researchKeywords": [
+        "In his research",
+        "the impact of this emergence on the meth"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-dewulf-fons-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-dewulf-fons-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-dewulf-fons-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-eric-s-nelson",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Eric S NELSON",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Professor of Humanities at the Hong Kong Un",
+      "profileUrl": "https://huma.hkust.edu.hk/people/eric-s-nelson",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/eric-s-nelson",
+      "summary": "官网研究方向/简介：Phenomenology, Hermeneutics, Critical Social Theory; Comparative/Intercultural Philosophy, Philosophy of Religion; Practical Philosophy, Philosophy of Nature and Environment",
+      "researchKeywords": [
+        "Phenomenology",
+        "Hermeneutics",
+        "Critical Social Theory",
+        "Comparative",
+        "Intercultural Philosophy"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hkust-huma-eric-s-nelson-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-eric-s-nelson-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-eric-s-nelson-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-huma-giulio-ongaro",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Giulio ONGARO",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/giulio-ongaro",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/giulio-ongaro",
+      "summary": "官网研究方向/简介：Ethnopsychiatry; Medical Anthropology; Shamanism; Ritual; Anthropological Theory; Ethnography of Laos. Philosophy of Psychiatry; Placebo and Nocebo Effects; Philosophy of Mind and Cognitive Science. Human history; Philosophy of History;…",
+      "researchKeywords": [
+        "Ethnopsychiatry",
+        "Medical Anthropology",
+        "Shamanism",
+        "Ritual",
+        "Anthropological Theory"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hkust-huma-giulio-ongaro-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-giulio-ongaro-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-giulio-ongaro-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-ilari-kaila",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Ilari KAILA",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://huma.hkust.edu.hk/people/ilari-kaila",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/ilari-kaila",
+      "summary": "官网研究方向/简介：/Composer-in-Residence 23587762 Room No: Shaw Auditorium 218 Home Page / Full CV HKUST Research Portal Ilari Kaila is a Finnish-American composer who has written chamber, orchestral, vocal, and stage music. He joins the faculty of HKUST…",
+      "researchKeywords": [
+        "orchestral",
+        "vocal",
+        "stage"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hkust-huma-ilari-kaila-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-ilari-kaila-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-ilari-kaila-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-isaac-d-droscha",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Isaac D Droscha",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/isaac-d-droscha",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/isaac-d-droscha",
+      "summary": "官网研究方向/简介：Isaac D Droscha (艾樂冊) DMA University of Michigan, 2014 23587768 Room No: 3024 Full CV HKUST Research Portal Isaac Droscha is an operatic Bass-Britone who has performed numerous roles with various regional companies in the United States,…",
+      "researchKeywords": [
+        "Isaac D Droscha (艾樂冊) DMA University of Michigan"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-isaac-d-droscha-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-isaac-d-droscha-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-isaac-d-droscha-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-james-simpson",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "James SIMPSON",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://huma.hkust.edu.hk/people/james-simpson",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/james-simpson",
+      "summary": "官网研究方向/简介：Language and migration, language education, multilingualism, language policy, creative inquiry in applied linguistics.",
+      "researchKeywords": [
+        "Language",
+        "migration",
+        "language education",
+        "multilingualism",
+        "language policy"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "设计与创意",
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkust-huma-james-simpson-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-james-simpson-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-james-simpson-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-huma-jenny-hung",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Jenny Hung",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://huma.hkust.edu.hk/people/jenny-hung",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/jenny-hung",
+      "summary": "官网研究方向/简介：Buddhism, Daoism, Philosophy of Mind, Metaphysics, Philosophy of Artificial Intelligence.",
+      "researchKeywords": [
+        "Buddhism",
+        "Daoism",
+        "Philosophy of Mind",
+        "Metaphysics",
+        "Philosophy of Artificial Intelligence"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hkust-huma-jenny-hung-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-jenny-hung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-jenny-hung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-huma-jianmei-liu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Jianmei LIU",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://huma.hkust.edu.hk/people/jianmei-liu",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/jianmei-liu",
+      "summary": "官网研究方向/简介：modern and contemporary Chinese fiction, gender studies, the relationship between literature and religion, popular culture, and films studies",
+      "researchKeywords": [
+        "modern",
+        "contemporary Chinese fiction",
+        "gender studies",
+        "the relationship between literature",
+        "religion"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hkust-huma-jianmei-liu-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-jianmei-liu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-jianmei-liu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-huma-jianxiong-ma",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Jianxiong MA",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/jianxiong-ma",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/jianxiong-ma",
+      "summary": "官网研究方向/简介：Ethnicity; kinship; anthropology of borderland; ethnic minorities in China and in highland Southeast Asia.",
+      "researchKeywords": [
+        "Ethnicity",
+        "kinship",
+        "anthropology of borderland",
+        "ethnic minorities in China",
+        "in highland Southeast Asia"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-jianxiong-ma-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-jianxiong-ma-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-jianxiong-ma-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-jin-huan",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "JIN Huan",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/jin-huan",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/jin-huan",
+      "summary": "官网研究方向/简介：Late imperial Chinese literature, Modern Chinese literature, history of the book, media studies",
+      "researchKeywords": [
+        "Late imperial Chinese literature",
+        "Modern Chinese literature",
+        "history of the book",
+        "media studies"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-jin-huan-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-jin-huan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-jin-huan-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-joshua-derman",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Joshua DERMAN",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Fellow",
+      "profileUrl": "https://huma.hkust.edu.hk/people/joshua-derman",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/joshua-derman",
+      "summary": "官网研究方向/简介：Modern European history; history of political and social thought; world history",
+      "researchKeywords": [
+        "Modern European history",
+        "history of political",
+        "social thought",
+        "world history"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-joshua-derman-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-joshua-derman-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-joshua-derman-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Fellow（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-junmin-liu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Junmin LIU",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://huma.hkust.edu.hk/people/junmin-liu",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/junmin-liu",
+      "summary": "官网研究方向/简介：Cultural heritage, Migration and mobility, Ethnicity, Folklore, Urban anthropology",
+      "researchKeywords": [
+        "Cultural heritage",
+        "Migration",
+        "mobility",
+        "Ethnicity",
+        "Folklore"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-junmin-liu-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-junmin-liu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-junmin-liu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-huma-k-t-wong",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "K. T. WONG",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/k-t-wong",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/k-t-wong",
+      "summary": "官网研究方向/简介：videogames, animation, digital media, media industries, nation states, regional production, Global South, postcolonialism",
+      "researchKeywords": [
+        "videogames",
+        "animation",
+        "digital media",
+        "media industries",
+        "nation states"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hkust-huma-k-t-wong-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-k-t-wong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-k-t-wong-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-lawrence-l-c-zhang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Lawrence L C ZHANG",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://huma.hkust.edu.hk/people/lawrence-l-c-zhang",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/lawrence-l-c-zhang",
+      "summary": "官网研究方向/简介：Late imperial and modern Chinese history; social mobility in China; office purchase in China; history of tea in East Asia.",
+      "researchKeywords": [
+        "Late imperial",
+        "modern Chinese history",
+        "social mobility in China",
+        "office purchase in China",
+        "history of tea in East Asia"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-lawrence-l-c-zhang-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-lawrence-l-c-zhang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-lawrence-l-c-zhang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-huma-lianke-yan",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Lianke YAN",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/lianke-yan",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/lianke-yan",
+      "summary": "官网研究方向/简介：Lianke YAN (閻連科) 34692350 Room No: IAS 1016 HKUST Research Portal Privacy Sitemap Copyright © The Hong Kong University of Science and Technology. All rights reserved. Follow HKUST on Facebook LinkedIn Instagram Youtube Wechat Copyright ©…",
+      "researchKeywords": [
+        "Division of Humanities"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-lianke-yan-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-lianke-yan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-lianke-yan-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-marco-caboara",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Marco CABOARA",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://huma.hkust.edu.hk/people/marco-caboara",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/marco-caboara",
+      "summary": "官网研究方向/简介：in the History of Cartography and the History of Science at the Hong Kong University of Science and Technology (HKUST). Until recently he has been the curator of the Western antique maps of China Collection in the HKUST Library. Growing up…",
+      "researchKeywords": [
+        "in the History of Cartography"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-marco-caboara-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-marco-caboara-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-marco-caboara-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-mi-tian",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Mi TIAN",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/mi-tian",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/mi-tian",
+      "summary": "官网研究方向/简介：Chinese painting and calligraphy, material culture, heritage conservation, artistic exchanges within East Asia (especially among China, Japan, and Korea), and cross-cultural interactions between East Asia and the West. Privacy Sitemap",
+      "researchKeywords": [
+        "Chinese painting",
+        "calligraphy",
+        "material culture",
+        "heritage conservation",
+        "artistic exchanges within East Asia (especially among China"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hkust-huma-mi-tian-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-mi-tian-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-mi-tian-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-michael-chung",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Michael CHUNG",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://huma.hkust.edu.hk/people/michael-chung",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/michael-chung",
+      "summary": "官网研究方向/简介：Qing history, Military history, Manchu Studies, Text-mining, AI/ML, Optical Character Recognition (OCR)",
+      "researchKeywords": [
+        "Qing history",
+        "Military history",
+        "Manchu Studies",
+        "Text-mining",
+        "Optical Character Recognition (OCR)"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-michael-chung-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-michael-chung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-michael-chung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-huma-min-zhang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Min ZHANG",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://huma.hkust.edu.hk/people/min-zhang",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/min-zhang",
+      "summary": "官网研究方向/简介：Chinese linguistics; Chinese historical grammar; Chinese dialectology; cognitive semantics and syntax.",
+      "researchKeywords": [
+        "Chinese linguistics",
+        "Chinese historical grammar",
+        "Chinese dialectology",
+        "cognitive semantics",
+        "syntax"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-min-zhang-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-min-zhang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-min-zhang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-huma-pip-freestone",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Pip FREESTONE",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/pip-freestone",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/pip-freestone",
+      "summary": "官网研究方向/简介：In 2024, I was awarded a Hong Kong GRF research grant to investigate discourses of diversity in Hong Kong universities.",
+      "researchKeywords": [
+        "In 2024"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-pip-freestone-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-pip-freestone-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-pip-freestone-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-pui-yee-chee-liz",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Pui Yee CHEE (Liz)",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://huma.hkust.edu.hk/people/pui-yee-chee-liz",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/pui-yee-chee-liz",
+      "summary": "官网研究方向/简介：STS, Chinese Medicine Studies, Animal Studies, Food Studies, History of Home Technologies",
+      "researchKeywords": [
+        "STS",
+        "Chinese Medicine Studies",
+        "Animal Studies",
+        "Food Studies",
+        "History of Home Technologies"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-pui-yee-chee-liz-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-pui-yee-chee-liz-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-pui-yee-chee-liz-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-huma-quentin-z-qin",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Quentin Z QIN",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://huma.hkust.edu.hk/people/quentin-z-qin",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/quentin-z-qin",
+      "summary": "官网研究方向/简介：Phonetics, Second Language Acquisition, Psycholinguistics, Perception and Processing of Chinese tones.",
+      "researchKeywords": [
+        "Phonetics",
+        "Second Language Acquisition",
+        "Psycholinguistics",
+        "Perception",
+        "Processing of Chinese tones"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "教育学"
+      ],
+      "sourceIds": [
+        "hkust-huma-quentin-z-qin-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-quentin-z-qin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-quentin-z-qin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-huma-shengqing-wu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Shengqing WU",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://huma.hkust.edu.hk/people/shengqing-wu",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/shengqing-wu",
+      "summary": "官网研究方向/简介：Chinese literary and visual modernity; Media, visual, and verbal culture; Chinese poetry; History of photography in China.",
+      "researchKeywords": [
+        "Chinese literary",
+        "visual modernity",
+        "Media",
+        "visual",
+        "verbal culture"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hkust-huma-shengqing-wu-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-shengqing-wu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-shengqing-wu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-huma-simon-man-ho-wong",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Simon Man-ho WONG",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://huma.hkust.edu.hk/people/simon-man-ho-wong",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/simon-man-ho-wong",
+      "summary": "官网研究方向/简介：Confucianism; Neo-Confucianism; Taoism; Chinese Buddhism.",
+      "researchKeywords": [
+        "Confucianism",
+        "Neo-Confucianism",
+        "Taoism",
+        "Chinese Buddhism"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-simon-man-ho-wong-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-simon-man-ho-wong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-simon-man-ho-wong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-huma-steve-hao-nan-ma",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Steve Hao-nan MA",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/steve-hao-nan-ma",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/steve-hao-nan-ma",
+      "summary": "官网研究方向/简介：History of Scholarship , Intellectual History of China, Historical Geography, Pre-Qin and Han Dynasty Texts, Digital Humanities Privacy Sitemap",
+      "researchKeywords": [
+        "History of Scholarship",
+        "Intellectual History of China",
+        "Historical Geography",
+        "Pre-Qin",
+        "Han Dynasty Texts"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-steve-hao-nan-ma-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-steve-hao-nan-ma-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-steve-hao-nan-ma-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-steven-dewey-snowden",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Steven Dewey SNOWDEN",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/steven-dewey-snowden",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/steven-dewey-snowden",
+      "summary": "官网研究方向/简介：Steven Dewey SNOWDEN 23587802 Room No: 3022 Full CV HKUST Research Portal The music of Steven Snowden (b. 1981) has been described as “A visceral evocation of raw communal memories” (GoldenPlec, Dublin), “Beguiling… combining force with…",
+      "researchKeywords": [
+        "Dubli"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hkust-huma-steven-dewey-snowden-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-steven-dewey-snowden-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-steven-dewey-snowden-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-thorben-pelzer-0",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Thorben PELZER",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://huma.hkust.edu.hk/people/thorben-pelzer-0",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/thorben-pelzer-0",
+      "summary": "官网研究方向/简介：Republican China; global/transnational history; social history; history of science and technology; mobility studies; digital humanities; network analysis; spatial analysis; historical GIS",
+      "researchKeywords": [
+        "Republican China",
+        "global",
+        "transnational history",
+        "social history",
+        "history of science"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-thorben-pelzer-0-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-thorben-pelzer-0-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-thorben-pelzer-0-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hkust-huma-tobias-b-zurn",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Tobias B ZÜRN",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/tobias-b-zurn",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/tobias-b-zurn",
+      "summary": "官网研究方向/简介：Professor Zürn only accepts graduate students whose research interests overlap with his expertise in premodern Chinese literature, religion, and literary theory (i.",
+      "researchKeywords": [
+        "religion",
+        "literary theory (i"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-tobias-b-zurn-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-tobias-b-zurn-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-tobias-b-zurn-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-waldemar-brys",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Waldemar BRYS",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/waldemar-brys",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/waldemar-brys",
+      "summary": "官网研究方向/简介：Confucianism, Normative Ethics (esp. Virtue Ethics), Epistemology",
+      "researchKeywords": [
+        "Confucianism",
+        "Normative Ethics (esp. Virtue Ethics)",
+        "Epistemology"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-waldemar-brys-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-waldemar-brys-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-waldemar-brys-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-xiaolu-ma",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Xiaolu MA",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/xiaolu-ma",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/xiaolu-ma",
+      "summary": "官网研究方向/简介：Xiaolu MA (馬筱璐) 23588921 Room No: 3353 Full CV HKUST Research Portal Privacy Sitemap Copyright © The Hong Kong University of Science and Technology. All rights reserved. Follow HKUST on Facebook LinkedIn Instagram Youtube Wechat Copyright…",
+      "researchKeywords": [
+        "Division of Humanities"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-xiaolu-ma-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-xiaolu-ma-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-xiaolu-ma-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-yafeng-shan",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Yafeng SHAN",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/yafeng-shan",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/yafeng-shan",
+      "summary": "官网研究方向/简介：Philosophy of Science, Epistemology, Metaphysics, Metaphilosophy, History and Philosophy of Biology, Philosophy of Social Science",
+      "researchKeywords": [
+        "Philosophy of Science",
+        "Epistemology",
+        "Metaphysics",
+        "Metaphilosophy",
+        "History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-yafeng-shan-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-yafeng-shan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-yafeng-shan-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-yifan-shao",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "YiFan SHAO",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://huma.hkust.edu.hk/people/yifan-shao",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/yifan-shao",
+      "summary": "官网研究方向/简介：I / Artist-in-Residence Room No: 3020B Full CV HKUST Research Portal Dr. YiFan Shao (Gabbie) is a concert pianist, educator, and interdisciplinary researcher whose work bridges classical performance, theatrical expression, and…",
+      "researchKeywords": [
+        "educator"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-yifan-shao-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-yifan-shao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-yifan-shao-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-yishan-jiang",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Yishan JIANG",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/yishan-jiang",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/yishan-jiang",
+      "summary": "官网研究方向/简介：Yishan JIANG (姜懿珊) Room No: 3358 Full CV Yishan Jiang received her PhD in Comparative Literature from University College London (UCL). Her research lies at the intersection of comparative literature, Chinese studies, and transcultural…",
+      "researchKeywords": [
+        "Division of Humanities"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hkust-huma-yishan-jiang-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-yishan-jiang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-yishan-jiang-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hkust-huma-zhiwen-hu",
+      "universityId": "hkust",
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "name": "Zhiwen HU",
+      "department": "人文社会科学学院 · 人文学部（Division of Humanities）",
+      "directoryRole": "Faculty, Division of Humanities",
+      "profileUrl": "https://huma.hkust.edu.hk/people/zhiwen-hu",
+      "reviewedProfileUrl": "https://huma.hkust.edu.hk/people/zhiwen-hu",
+      "summary": "官网研究方向/简介：His broader research interests include comparative science fiction, Chinese/Sinophone literature, Global Anglophone literature, Afrofuturism, environmental humanities, and the cultural history of science and technology.",
+      "researchKeywords": [
+        "Chinese",
+        "Sinophone literature",
+        "Global Anglophone literature",
+        "Afrofuturism",
+        "environmental humanities"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hkust-huma-zhiwen-hu-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-zhiwen-hu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkust-huma-zhiwen-hu-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Division of Humanities（具体硕博指导资格须以学院及研究生院确认为准）。"
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "review-hkust-3ffad52cde082b",
+      "sourceIds": [
+        "hkust-huma-sai-lok-nam-profile-20261203",
+        "hkust-huma-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkust-huma-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkust-huma-sai-lok-nam-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkust-4"
+      ],
+      "researchKeywords": [
+        "Sai-lok NAM (藍世樂) PhD The Hong Kong University of Science"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    }
+  ]
+}

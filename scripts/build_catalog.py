@@ -4753,7 +4753,10 @@ def build_catalog():
                   "cuhk-bus-acc-faculty-20261203.json", "cuhk-bus-mgt-faculty-20261203.json",
                   "cuhk-bus-mkt-faculty-20261203.json", "cuhk-bus-htm-faculty-20261203.json",
                   "hkust-sbm-isom-faculty-20261203.json", "hkust-sbm-econ-faculty-20261203.json",
-                  "hkust-sbm-acct-faculty-20261203.json", "hkust-sbm-fina-faculty-20261203.json"):
+                  "hkust-sbm-acct-faculty-20261203.json", "hkust-sbm-fina-faculty-20261203.json",
+                  "hkust-sosc-faculty-20261203.json", "hkust-huma-faculty-20261203.json",
+                  "hku-law-faculty-20261203.json", "cuhk-soc-faculty-20261203.json",
+                  "cuhk-swk-faculty-20261203.json"):
         batch = load(fname)
         catalog["sources"].extend(batch["sources"])
         catalog["directories"].extend(batch["directories"])

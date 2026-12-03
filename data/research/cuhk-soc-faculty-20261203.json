@@ -1,0 +1,1164 @@
+{
+  "collegeUnitId": "cuhk-8",
+  "sources": [
+    {
+      "id": "cuhk-soc-dir-20261203",
+      "url": "https://www.soc.cuhk.edu.hk/people/faculty/",
+      "originalUrl": "https://www.soc.cuhk.edu.hk/people/faculty/",
+      "retrievedUrl": "https://www.soc.cuhk.edu.hk/people/faculty/",
+      "title": "社会科学院 · 社会学系（Department of Sociology）· 官方教职名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "02eba042edeaec0048746cdb1f5fd65f3da1b780fac1471aaea6c8cb84740d4b",
+      "scope": "官网教职名录列出的 16 个教职个人页链接，已逐页读取原始 HTTP 正文。",
+      "claims": [
+        "官网教职名录共列 16 个教职个人页链接。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/访问/荣休/实务岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.soc.cuhk.edu.hk/profile/cheung-nicole-wai-ting/",
+        "https://www.soc.cuhk.edu.hk/profile/choi-susanne-yuk-ping/",
+        "https://www.soc.cuhk.edu.hk/profile/han-siqi/",
+        "https://www.soc.cuhk.edu.hk/profile/he-qian/",
+        "https://www.soc.cuhk.edu.hk/profile/ho-chris-ching-wai/",
+        "https://www.soc.cuhk.edu.hk/profile/jin-lei/",
+        "https://www.soc.cuhk.edu.hk/profile/lau-siu-lun/",
+        "https://www.soc.cuhk.edu.hk/profile/lee-jaemin/",
+        "https://www.soc.cuhk.edu.hk/profile/lee-king-wa/",
+        "https://www.soc.cuhk.edu.hk/profile/li-hang/",
+        "https://www.soc.cuhk.edu.hk/profile/qian-yue/",
+        "https://www.soc.cuhk.edu.hk/profile/shen-wensong/",
+        "https://www.soc.cuhk.edu.hk/profile/sun-jin/",
+        "https://www.soc.cuhk.edu.hk/profile/tong-yuying/",
+        "https://www.soc.cuhk.edu.hk/profile/zhong-sara-hua/",
+        "https://www.soc.cuhk.edu.hk/profile/zhu-ling/"
+      ]
+    },
+    {
+      "id": "cuhk-soc-cheung-nicole-wai-ting-profile-20261203",
+      "url": "https://www.soc.cuhk.edu.hk/profile/cheung-nicole-wai-ting/",
+      "originalUrl": "https://www.soc.cuhk.edu.hk/profile/cheung-nicole-wai-ting/",
+      "retrievedUrl": "https://www.soc.cuhk.edu.hk/profile/cheung-nicole-wai-ting/",
+      "title": "社会科学院 · 社会学系 · CHEUNG Nicole Wai-ting 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0a7836cd85f51bd467f1a3a7d31d05910cd0d30d49aea9273431218c4c9c41a7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Chair and Professor；官网研究方向/简介：Cheung’s main research interests lie in the sociology of deviance, the sociology of youth and addiction."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-choi-susanne-yuk-ping-profile-20261203",
+      "url": "https://www.soc.cuhk.edu.hk/profile/choi-susanne-yuk-ping/",
+      "originalUrl": "https://www.soc.cuhk.edu.hk/profile/choi-susanne-yuk-ping/",
+      "retrievedUrl": "https://www.soc.cuhk.edu.hk/profile/choi-susanne-yuk-ping/",
+      "title": "社会科学院 · 社会学系 · CHOI Susanne Yuk-ping 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "662a48f1382495c6fed7da53d6b428922f234139589a9d202b47723d3410cfec",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Susanne Choi is Professor of Sociology and Co-Director of the Gender Research Centre at The Chinese University of Hong Kong. Drawing on mixed methods, qualitative, and comparative research, her work investigates how larg"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-han-siqi-profile-20261203",
+      "url": "https://www.soc.cuhk.edu.hk/profile/han-siqi/",
+      "originalUrl": "https://www.soc.cuhk.edu.hk/profile/han-siqi/",
+      "retrievedUrl": "https://www.soc.cuhk.edu.hk/profile/han-siqi/",
+      "title": "社会科学院 · 社会学系 · HAN Siqi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a89b22d3ef39bdafab567aa6dd333bd24d4845d263427d8e05444ab8b8ef74c1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Social Stratification Science, Technology, and Society Computational Social Science"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-he-qian-profile-20261203",
+      "url": "https://www.soc.cuhk.edu.hk/profile/he-qian/",
+      "originalUrl": "https://www.soc.cuhk.edu.hk/profile/he-qian/",
+      "retrievedUrl": "https://www.soc.cuhk.edu.hk/profile/he-qian/",
+      "title": "社会科学院 · 社会学系 · HE Qian 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1cd8273376b2eb0d07f0ac8a55af2cc87e150bc463c02daa1b2cef41aa8c76b3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Qian He is the Vice-Chancellor Assistant Professor of Sociology at the Chinese University of Hong Kong. She was previously a postdoctoral research associate at the Center on Contemporary China at Princeton University. Sh"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-ho-chris-ching-wai-profile-20261203",
+      "url": "https://www.soc.cuhk.edu.hk/profile/ho-chris-ching-wai/",
+      "originalUrl": "https://www.soc.cuhk.edu.hk/profile/ho-chris-ching-wai/",
+      "retrievedUrl": "https://www.soc.cuhk.edu.hk/profile/ho-chris-ching-wai/",
+      "title": "社会科学院 · 社会学系 · HO Chris Ching-wai 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5eb4789602a74ebd1b4f53ee7cada4013706afdf1bf18164e7113d96ae9e987c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Current Research and Teaching Interests Sociology of education Social inequality and stratification Sociology of organization Contemporary Chinese Society Research methods (Qualitative, Quantitative, & Mixed) Environment"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-jin-lei-profile-20261203",
+      "url": "https://www.soc.cuhk.edu.hk/profile/jin-lei/",
+      "originalUrl": "https://www.soc.cuhk.edu.hk/profile/jin-lei/",
+      "retrievedUrl": "https://www.soc.cuhk.edu.hk/profile/jin-lei/",
+      "title": "社会科学院 · 社会学系 · JIN Lei 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "30d2d1d676fd1fad5229c08aeea316e3299a21781409adcca3f0ef700b1f2db1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Jin’s overarching research interest lies in the interplay of health, medicine and social systems."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-lau-siu-lun-profile-20261203",
+      "url": "https://www.soc.cuhk.edu.hk/profile/lau-siu-lun/",
+      "originalUrl": "https://www.soc.cuhk.edu.hk/profile/lau-siu-lun/",
+      "retrievedUrl": "https://www.soc.cuhk.edu.hk/profile/lau-siu-lun/",
+      "title": "社会科学院 · 社会学系 · LAU Siu-lun 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cabd433e9cb432cb180a76c7c7c846ff32fabfbdb6877f59ffe75717efa06350",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Current Research & Teaching Interests Hong Kong Society Sociology of Religon Selected Publications 2010 《天國．龍城：香港聖公會聖三一堂史（1890–2009）》香港：基督教中國宗教文化研究社（與邢福增著） 2007 ‘Converging in a Colonial Setting: The Experiences of Bapti"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-lee-jaemin-profile-20261203",
+      "url": "https://www.soc.cuhk.edu.hk/profile/lee-jaemin/",
+      "originalUrl": "https://www.soc.cuhk.edu.hk/profile/lee-jaemin/",
+      "retrievedUrl": "https://www.soc.cuhk.edu.hk/profile/lee-jaemin/",
+      "title": "社会科学院 · 社会学系 · LEE Jaemin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0b71df67214f5a2d2171c90ae4af0d239b008aaabf79e109be7501ed2942885a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：RESEARCH INTERESTS Social Networks Computational Social Science Mathematical Sociology Political Sociology SELECTED PUBLICATIONS : 0000-0002-4720-6597 Yue, Xiaoqian and Jaemin Lee *."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-lee-king-wa-profile-20261203",
+      "url": "https://www.soc.cuhk.edu.hk/profile/lee-king-wa/",
+      "originalUrl": "https://www.soc.cuhk.edu.hk/profile/lee-king-wa/",
+      "retrievedUrl": "https://www.soc.cuhk.edu.hk/profile/lee-king-wa/",
+      "title": "社会科学院 · 社会学系 · LEE King-wa 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bfd016ed760d0b0cc53fc55f05a17c2096dc6d03dc1510a3e4959d2fc0157388",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Current Research & Teaching Interests Criminology Social problem Globalization Policing Victimology Organized crime Social enterprise Selected publications 2017 “Crime Trends.” In Eric Wing-hong Chui and T. Wing Lo. Unde"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-li-hang-profile-20261203",
+      "url": "https://www.soc.cuhk.edu.hk/profile/li-hang/",
+      "originalUrl": "https://www.soc.cuhk.edu.hk/profile/li-hang/",
+      "retrievedUrl": "https://www.soc.cuhk.edu.hk/profile/li-hang/",
+      "title": "社会科学院 · 社会学系 · LI Hang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "86e9248f79fe857ec8062ad7b6c1b66e744e15cd7f682968acab3c79be454973",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Dr. Hang Li studies contentious politics and young people’s experiences in contemporary society. His research has been supported by competitive grants from the Research Grants Council. He has also led research on youth d"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-qian-yue-profile-20261203",
+      "url": "https://www.soc.cuhk.edu.hk/profile/qian-yue/",
+      "originalUrl": "https://www.soc.cuhk.edu.hk/profile/qian-yue/",
+      "retrievedUrl": "https://www.soc.cuhk.edu.hk/profile/qian-yue/",
+      "title": "社会科学院 · 社会学系 · QIAN Yue 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1e7022b57bb95c13c02e6a783e5b90c6373fc7a5a3bf55ebf22e8a7ff1e9e2a7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Dr. Yue QIAN (pronounced Yew-ay Chian) is a Professor of Sociology at the Chinese University of Hong Kong. She received her PhD in Sociology from The Ohio State University and began her career at the University of Britis"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-shen-wensong-profile-20261203",
+      "url": "https://www.soc.cuhk.edu.hk/profile/shen-wensong/",
+      "originalUrl": "https://www.soc.cuhk.edu.hk/profile/shen-wensong/",
+      "retrievedUrl": "https://www.soc.cuhk.edu.hk/profile/shen-wensong/",
+      "title": "社会科学院 · 社会学系 · SHEN Wensong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b68368df8155525f25618afd11a4af9a9bbd6a290b0d4c5a0c8710282a59fb46",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Sociology of"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-sun-jin-profile-20261203",
+      "url": "https://www.soc.cuhk.edu.hk/profile/sun-jin/",
+      "originalUrl": "https://www.soc.cuhk.edu.hk/profile/sun-jin/",
+      "retrievedUrl": "https://www.soc.cuhk.edu.hk/profile/sun-jin/",
+      "title": "社会科学院 · 社会学系 · SUN Jin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "552b23e9e14d1d6d8e227b86ee03664bd8736bf832fc2aa898c434e29ff129a8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：His research focuses on sociology, law, and global governance."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-tong-yuying-profile-20261203",
+      "url": "https://www.soc.cuhk.edu.hk/profile/tong-yuying/",
+      "originalUrl": "https://www.soc.cuhk.edu.hk/profile/tong-yuying/",
+      "retrievedUrl": "https://www.soc.cuhk.edu.hk/profile/tong-yuying/",
+      "title": "社会科学院 · 社会学系 · TONG Yuying 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c2ca12b85bcbde6350252e2f559afe0365dba2ce1abb4d5d95dab7cb3888bbf6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Her research areas span social demography, migration and immigration, family and life course, gender, as well as population health and well-being."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-zhong-sara-hua-profile-20261203",
+      "url": "https://www.soc.cuhk.edu.hk/profile/zhong-sara-hua/",
+      "originalUrl": "https://www.soc.cuhk.edu.hk/profile/zhong-sara-hua/",
+      "retrievedUrl": "https://www.soc.cuhk.edu.hk/profile/zhong-sara-hua/",
+      "title": "社会科学院 · 社会学系 · ZHONG Sara Hua 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e5acae79bd7bc7fd284e9fa32df8e6aff08734522dc053cf3e14db7b8aff8be8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Her primary research interest lies in how social development and modernization affect the patterns and trends of crime, delinquency, and victimization, with a focus on vulnerable social groups."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-zhu-ling-profile-20261203",
+      "url": "https://www.soc.cuhk.edu.hk/profile/zhu-ling/",
+      "originalUrl": "https://www.soc.cuhk.edu.hk/profile/zhu-ling/",
+      "retrievedUrl": "https://www.soc.cuhk.edu.hk/profile/zhu-ling/",
+      "title": "社会科学院 · 社会学系 · ZHU Ling 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fef577e776fb16b1ce847fbbef7423b572e5cd846a6feb3af350a395172f1217",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Chinese Society Computational Social Science Economic Sociology Organizations and Work Political Sociology Quantitative Methods Social Inequality and Stratification Social Networks"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-soc-directory",
+      "universityId": "cuhk",
+      "unit": "社会科学院 · 社会学系（Department of Sociology）· 官方教职名录",
+      "url": "https://www.soc.cuhk.edu.hk/people/faculty/",
+      "sourceIds": [
+        "cuhk-soc-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 16 个教职个人页链接已逐页核读（新增 16 位，更新 0 位，未读 0）。",
+      "profileLinksObserved": 16,
+      "census": {
+        "observedTotal": 16,
+        "profilesRead": 16,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "CHEUNG Nicole Wai-ting",
+            "directoryPosition": "Chair and Professor",
+            "profileUrl": "https://www.soc.cuhk.edu.hk/profile/cheung-nicole-wai-ting/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-cheung-nicole-wai-ting-profile-20261203",
+            "facultyId": "cuhk-soc-cheung-nicole-wai-ting"
+          },
+          {
+            "name": "CHOI Susanne Yuk-ping",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.soc.cuhk.edu.hk/profile/choi-susanne-yuk-ping/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-choi-susanne-yuk-ping-profile-20261203",
+            "facultyId": "cuhk-soc-choi-susanne-yuk-ping"
+          },
+          {
+            "name": "HAN Siqi",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.soc.cuhk.edu.hk/profile/han-siqi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-han-siqi-profile-20261203",
+            "facultyId": "cuhk-soc-han-siqi"
+          },
+          {
+            "name": "HE Qian",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.soc.cuhk.edu.hk/profile/he-qian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-he-qian-profile-20261203",
+            "facultyId": "cuhk-soc-he-qian"
+          },
+          {
+            "name": "HO Chris Ching-wai",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.soc.cuhk.edu.hk/profile/ho-chris-ching-wai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-ho-chris-ching-wai-profile-20261203",
+            "facultyId": "cuhk-soc-ho-chris-ching-wai"
+          },
+          {
+            "name": "JIN Lei",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.soc.cuhk.edu.hk/profile/jin-lei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-jin-lei-profile-20261203",
+            "facultyId": "cuhk-soc-jin-lei"
+          },
+          {
+            "name": "LAU Siu-lun",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.soc.cuhk.edu.hk/profile/lau-siu-lun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-lau-siu-lun-profile-20261203",
+            "facultyId": "cuhk-soc-lau-siu-lun"
+          },
+          {
+            "name": "LEE Jaemin",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.soc.cuhk.edu.hk/profile/lee-jaemin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-lee-jaemin-profile-20261203",
+            "facultyId": "cuhk-soc-lee-jaemin"
+          },
+          {
+            "name": "LEE King-wa",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.soc.cuhk.edu.hk/profile/lee-king-wa/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-lee-king-wa-profile-20261203",
+            "facultyId": "cuhk-soc-lee-king-wa"
+          },
+          {
+            "name": "LI Hang",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.soc.cuhk.edu.hk/profile/li-hang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-li-hang-profile-20261203",
+            "facultyId": "cuhk-soc-li-hang"
+          },
+          {
+            "name": "QIAN Yue",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.soc.cuhk.edu.hk/profile/qian-yue/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-qian-yue-profile-20261203",
+            "facultyId": "cuhk-soc-qian-yue"
+          },
+          {
+            "name": "SHEN Wensong",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.soc.cuhk.edu.hk/profile/shen-wensong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-shen-wensong-profile-20261203",
+            "facultyId": "cuhk-soc-shen-wensong"
+          },
+          {
+            "name": "SUN Jin",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.soc.cuhk.edu.hk/profile/sun-jin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-sun-jin-profile-20261203",
+            "facultyId": "cuhk-soc-sun-jin"
+          },
+          {
+            "name": "TONG Yuying",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.soc.cuhk.edu.hk/profile/tong-yuying/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-tong-yuying-profile-20261203",
+            "facultyId": "cuhk-soc-tong-yuying"
+          },
+          {
+            "name": "ZHONG Sara Hua",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.soc.cuhk.edu.hk/profile/zhong-sara-hua/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-zhong-sara-hua-profile-20261203",
+            "facultyId": "cuhk-soc-zhong-sara-hua"
+          },
+          {
+            "name": "ZHU Ling",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.soc.cuhk.edu.hk/profile/zhu-ling/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-zhu-ling-profile-20261203",
+            "facultyId": "cuhk-soc-zhu-ling"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "社会科学院 · 社会学系（Department of Sociology）· 官方教职名录",
+      "url": "https://www.soc.cuhk.edu.hk/people/faculty/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-soc-dir-20261203"
+      ],
+      "scopeNote": "全部 16 个名录链接逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-soc-cheung-nicole-wai-ting",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CHEUNG Nicole Wai-ting",
+      "department": "社会科学院 · 社会学系（Department of Sociology）",
+      "directoryRole": "Chair and Professor",
+      "profileUrl": "https://www.soc.cuhk.edu.hk/profile/cheung-nicole-wai-ting/",
+      "reviewedProfileUrl": "https://www.soc.cuhk.edu.hk/profile/cheung-nicole-wai-ting/",
+      "summary": "官网研究方向/简介：Cheung’s main research interests lie in the sociology of deviance, the sociology of youth and addiction.",
+      "researchKeywords": [
+        "the sociology of youth",
+        "addiction"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-cheung-nicole-wai-ting-profile-20261203",
+        "cuhk-soc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-cheung-nicole-wai-ting-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-cheung-nicole-wai-ting-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-soc-choi-susanne-yuk-ping",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CHOI Susanne Yuk-ping",
+      "department": "社会科学院 · 社会学系（Department of Sociology）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.soc.cuhk.edu.hk/profile/choi-susanne-yuk-ping/",
+      "reviewedProfileUrl": "https://www.soc.cuhk.edu.hk/profile/choi-susanne-yuk-ping/",
+      "summary": "官网研究方向/简介：Susanne Choi is Professor of Sociology and Co-Director of the Gender Research Centre at The Chinese University of Hong Kong. Drawing on mixed methods, qualitative, and comparative research, her work investigates how large-scale social…",
+      "researchKeywords": [
+        "Susanne Choi is Professor of Sociology",
+        "qualitative",
+        "comparative research",
+        "her work i"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-choi-susanne-yuk-ping-profile-20261203",
+        "cuhk-soc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-choi-susanne-yuk-ping-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-choi-susanne-yuk-ping-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-soc-han-siqi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "HAN Siqi",
+      "department": "社会科学院 · 社会学系（Department of Sociology）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.soc.cuhk.edu.hk/profile/han-siqi/",
+      "reviewedProfileUrl": "https://www.soc.cuhk.edu.hk/profile/han-siqi/",
+      "summary": "官网研究方向/简介：Social Stratification Science, Technology, and Society Computational Social Science",
+      "researchKeywords": [
+        "Social Stratification Science",
+        "Technology",
+        "Society Computational Social Science"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-han-siqi-profile-20261203",
+        "cuhk-soc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-han-siqi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-han-siqi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-soc-he-qian",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "HE Qian",
+      "department": "社会科学院 · 社会学系（Department of Sociology）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.soc.cuhk.edu.hk/profile/he-qian/",
+      "reviewedProfileUrl": "https://www.soc.cuhk.edu.hk/profile/he-qian/",
+      "summary": "官网研究方向/简介：Qian He is the Vice-Chancellor Assistant Professor of Sociology at the Chinese University of Hong Kong. She was previously a postdoctoral research associate at the Center on Contemporary China at Princeton University. She received her…",
+      "researchKeywords": [
+        "Department of Sociology"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-he-qian-profile-20261203",
+        "cuhk-soc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-he-qian-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-he-qian-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-soc-ho-chris-ching-wai",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "HO Chris Ching-wai",
+      "department": "社会科学院 · 社会学系（Department of Sociology）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.soc.cuhk.edu.hk/profile/ho-chris-ching-wai/",
+      "reviewedProfileUrl": "https://www.soc.cuhk.edu.hk/profile/ho-chris-ching-wai/",
+      "summary": "官网研究方向/简介：Current Research and Teaching Interests Sociology of education Social inequality and stratification Sociology of organization Contemporary Chinese Society Research methods (Qualitative, Quantitative, & Mixed) Environmental sociology…",
+      "researchKeywords": [
+        "Current Research",
+        "Teaching Interests Sociology of education Social inequality",
+        "Quantitative"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "教育学",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-soc-ho-chris-ching-wai-profile-20261203",
+        "cuhk-soc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-ho-chris-ching-wai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-ho-chris-ching-wai-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-jin-lei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "JIN Lei",
+      "department": "社会科学院 · 社会学系（Department of Sociology）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.soc.cuhk.edu.hk/profile/jin-lei/",
+      "reviewedProfileUrl": "https://www.soc.cuhk.edu.hk/profile/jin-lei/",
+      "summary": "官网研究方向/简介：Jin’s overarching research interest lies in the interplay of health, medicine and social systems.",
+      "researchKeywords": [
+        "medicine",
+        "social systems"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-soc-jin-lei-profile-20261203",
+        "cuhk-soc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-jin-lei-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-jin-lei-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-soc-lau-siu-lun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LAU Siu-lun",
+      "department": "社会科学院 · 社会学系（Department of Sociology）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.soc.cuhk.edu.hk/profile/lau-siu-lun/",
+      "reviewedProfileUrl": "https://www.soc.cuhk.edu.hk/profile/lau-siu-lun/",
+      "summary": "官网研究方向/简介：Current Research & Teaching Interests Hong Kong Society Sociology of Religon Selected Publications 2010 《天國．龍城：香港聖公會聖三一堂史（1890–2009）》香港：基督教中國宗教文化研究社（與邢福增著） 2007 ‘Converging in a Colonial Setting: The Experiences of Baptist College and…",
+      "researchKeywords": [
+        "Department of Sociology"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-lau-siu-lun-profile-20261203",
+        "cuhk-soc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-lau-siu-lun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-lau-siu-lun-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-lee-jaemin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LEE Jaemin",
+      "department": "社会科学院 · 社会学系（Department of Sociology）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.soc.cuhk.edu.hk/profile/lee-jaemin/",
+      "reviewedProfileUrl": "https://www.soc.cuhk.edu.hk/profile/lee-jaemin/",
+      "summary": "官网研究方向/简介：RESEARCH INTERESTS Social Networks Computational Social Science Mathematical Sociology Political Sociology SELECTED PUBLICATIONS : 0000-0002-4720-6597 Yue, Xiaoqian and Jaemin Lee *.",
+      "researchKeywords": [
+        "Xiaoqian",
+        "Jaemin Lee *"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-lee-jaemin-profile-20261203",
+        "cuhk-soc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-lee-jaemin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-lee-jaemin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-soc-lee-king-wa",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LEE King-wa",
+      "department": "社会科学院 · 社会学系（Department of Sociology）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.soc.cuhk.edu.hk/profile/lee-king-wa/",
+      "reviewedProfileUrl": "https://www.soc.cuhk.edu.hk/profile/lee-king-wa/",
+      "summary": "官网研究方向/简介：Current Research & Teaching Interests Criminology Social problem Globalization Policing Victimology Organized crime Social enterprise Selected publications 2017 “Crime Trends.” In Eric Wing-hong Chui and T. Wing Lo. Understanding Criminal…",
+      "researchKeywords": [
+        "Department of Sociology"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-lee-king-wa-profile-20261203",
+        "cuhk-soc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-lee-king-wa-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-lee-king-wa-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-li-hang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LI Hang",
+      "department": "社会科学院 · 社会学系（Department of Sociology）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.soc.cuhk.edu.hk/profile/li-hang/",
+      "reviewedProfileUrl": "https://www.soc.cuhk.edu.hk/profile/li-hang/",
+      "summary": "官网研究方向/简介：Dr. Hang Li studies contentious politics and young people’s experiences in contemporary society. His research has been supported by competitive grants from the Research Grants Council. He has also led research on youth drug risk…",
+      "researchKeywords": [
+        "Dr. Hang Li studies contentious politics"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-li-hang-profile-20261203",
+        "cuhk-soc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-li-hang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-li-hang-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-qian-yue",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "QIAN Yue",
+      "department": "社会科学院 · 社会学系（Department of Sociology）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.soc.cuhk.edu.hk/profile/qian-yue/",
+      "reviewedProfileUrl": "https://www.soc.cuhk.edu.hk/profile/qian-yue/",
+      "summary": "官网研究方向/简介：Dr. Yue QIAN (pronounced Yew-ay Chian) is a Professor of Sociology at the Chinese University of Hong Kong. She received her PhD in Sociology from The Ohio State University and began her career at the University of British Columbia in 2016,…",
+      "researchKeywords": [
+        "began her career at the"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-qian-yue-profile-20261203",
+        "cuhk-soc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-qian-yue-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-qian-yue-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-soc-shen-wensong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "SHEN Wensong",
+      "department": "社会科学院 · 社会学系（Department of Sociology）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.soc.cuhk.edu.hk/profile/shen-wensong/",
+      "reviewedProfileUrl": "https://www.soc.cuhk.edu.hk/profile/shen-wensong/",
+      "summary": "官网研究方向/简介：Sociology of",
+      "researchKeywords": [
+        "Sociology of"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-shen-wensong-profile-20261203",
+        "cuhk-soc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-shen-wensong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-shen-wensong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-soc-sun-jin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "SUN Jin",
+      "department": "社会科学院 · 社会学系（Department of Sociology）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.soc.cuhk.edu.hk/profile/sun-jin/",
+      "reviewedProfileUrl": "https://www.soc.cuhk.edu.hk/profile/sun-jin/",
+      "summary": "官网研究方向/简介：His research focuses on sociology, law, and global governance.",
+      "researchKeywords": [
+        "His research focuses on sociology",
+        "law",
+        "global governance"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-sun-jin-profile-20261203",
+        "cuhk-soc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-sun-jin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-sun-jin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-soc-tong-yuying",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "TONG Yuying",
+      "department": "社会科学院 · 社会学系（Department of Sociology）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.soc.cuhk.edu.hk/profile/tong-yuying/",
+      "reviewedProfileUrl": "https://www.soc.cuhk.edu.hk/profile/tong-yuying/",
+      "summary": "官网研究方向/简介：Her research areas span social demography, migration and immigration, family and life course, gender, as well as population health and well-being.",
+      "researchKeywords": [
+        "Her research areas span social demography",
+        "migration",
+        "immigration",
+        "family",
+        "life course"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-soc-tong-yuying-profile-20261203",
+        "cuhk-soc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-tong-yuying-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-tong-yuying-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-soc-zhong-sara-hua",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "ZHONG Sara Hua",
+      "department": "社会科学院 · 社会学系（Department of Sociology）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.soc.cuhk.edu.hk/profile/zhong-sara-hua/",
+      "reviewedProfileUrl": "https://www.soc.cuhk.edu.hk/profile/zhong-sara-hua/",
+      "summary": "官网研究方向/简介：Her primary research interest lies in how social development and modernization affect the patterns and trends of crime, delinquency, and victimization, with a focus on vulnerable social groups.",
+      "researchKeywords": [
+        "Her primary research interest lies in how social development",
+        "modernization affect the patterns",
+        "trends of crime",
+        "delinquency",
+        "victimization"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-zhong-sara-hua-profile-20261203",
+        "cuhk-soc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-zhong-sara-hua-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-zhong-sara-hua-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-soc-zhu-ling",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "ZHU Ling",
+      "department": "社会科学院 · 社会学系（Department of Sociology）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.soc.cuhk.edu.hk/profile/zhu-ling/",
+      "reviewedProfileUrl": "https://www.soc.cuhk.edu.hk/profile/zhu-ling/",
+      "summary": "官网研究方向/简介：Chinese Society Computational Social Science Economic Sociology Organizations and Work Political Sociology Quantitative Methods Social Inequality and Stratification Social Networks",
+      "researchKeywords": [
+        "Stratification Social Networks"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "经济与管理",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-soc-zhu-ling-profile-20261203",
+        "cuhk-soc-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-zhu-ling-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-zhu-ling-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": []
+}

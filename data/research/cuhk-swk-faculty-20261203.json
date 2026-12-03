@@ -1,0 +1,1887 @@
+{
+  "collegeUnitId": "cuhk-8",
+  "sources": [
+    {
+      "id": "cuhk-swk-dir-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff",
+      "title": "社会科学院 · 社会工作学系（Department of Social Work）· 官方教职名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1ecf9e598a41955c59ee6d48d87a83a6d0ad49688bd746b755ae63d6daedd68b",
+      "scope": "官网教职名录列出的 26 个教职个人页链接，已逐页读取原始 HTTP 正文。",
+      "claims": [
+        "官网教职名录共列 26 个教职个人页链接。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/访问/荣休/实务岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/118-prof-ma-lai-chong-joyce",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/132-mr-chan-kar-choi",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/134-prof-chen-ji-kang",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/136-prof-cheung-mei-chun",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/137-prof-dai-hai-jing",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/139-dr-ho-wai-ming-hannah",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/1427-dr-leung-kit-ting-joanne",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/144-prof-ngai-sek-yum-steven",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/160-prof-leung-yuk-ki-timothy",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/1887-dr-so-yuk-yan",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2157-prof-angela-cui",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2361-mr-din-wai-bun-alan",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2452-prof-dexia-kong",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2464-dr-law-yee-man-moon",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2466-dr-au-yeung-kwok-wai-eric",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2685-dr-ng-yuen-hang",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2696-ms-lee-wang-carina",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2698-prof-li-jia-jessica",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2708-prof-chen-mengtong-jenna",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2878-prof-peng-manman-mandy",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2881-dr-wong-chun-miao-anne",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2882-dr-renee-chiu",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2885-prof-chan-chun-ho-randolph",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/3170-prof-leung-kiu-yi-dara",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/3289-prof-wong-lok-yi-karen",
+        "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/491-prof-kim-minseop"
+      ]
+    },
+    {
+      "id": "cuhk-swk-118-prof-ma-lai-chong-joyce-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/118-prof-ma-lai-chong-joyce",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/118-prof-ma-lai-chong-joyce",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/118-prof-ma-lai-chong-joyce",
+      "title": "社会科学院 · 社会工作学系 · Ma Lai-chong, Joyce 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7018346f9c54dff88752f214484608097282a23ad1ae3c0f52887a2a0796d2f7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Emeritus Professor；官网研究方向/简介：Family therapy and multiple family therapy research Mental health with recent focus on attention deficit hyperactivity disorder and eating disorders Family studies and clinical social work practice and research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-132-mr-chan-kar-choi-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/132-mr-chan-kar-choi",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/132-mr-chan-kar-choi",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/132-mr-chan-kar-choi",
+      "title": "社会科学院 · 社会工作学系 · Chan Kar-choi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "33502c03c32525ee6ef5ce3cc790b2b7ea9db079323fc68f2376cdce95f256e5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Mental Health Geriatric Mental Health Dementia Care & Assessment Psychotherapy & Group Therapy Wellness & Holistic Health Inter-professional Care &"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-134-prof-chen-ji-kang-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/134-prof-chen-ji-kang",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/134-prof-chen-ji-kang",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/134-prof-chen-ji-kang",
+      "title": "社会科学院 · 社会工作学系 · Chen Ji-kang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9e13fb7426f8ba3c0011acc3e2bd9bfbe6e9debcdb5728b64d27baa520f54b38",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：School Violence and Bullying Cyber Bullying and Cyber Deviance among Children and Adolescents Cross-cultural and International Topics surrounding Interpersonal Violence Youth Delinquency Subjective Well-being and Mental "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-136-prof-cheung-mei-chun-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/136-prof-cheung-mei-chun",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/136-prof-cheung-mei-chun",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/136-prof-cheung-mei-chun",
+      "title": "社会科学院 · 社会工作学系 · Cheung Mei-chun 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d5fafbc9f175948a55d813e7af44926793c9d735a74471f7f98a37432e204132",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Clinical neuropsychology Clinical intervention Aging and dementia Autism Spectrum Disorder"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-137-prof-dai-hai-jing-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/137-prof-dai-hai-jing",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/137-prof-dai-hai-jing",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/137-prof-dai-hai-jing",
+      "title": "社会科学院 · 社会工作学系 · Dai Haijing 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a05b88f05cce0cee606897f2827a5d56738d2bd4bb9aeb2630ba199085c1c066",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Chairperson and Professor；官网研究方向/简介：Gender and social organization of care work Family dynamics and family care Work-family policies Community-based social welfare and social service Comparative welfare reforms Power inequality and social changes in post-s"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-139-dr-ho-wai-ming-hannah-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/139-dr-ho-wai-ming-hannah",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/139-dr-ho-wai-ming-hannah",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/139-dr-ho-wai-ming-hannah",
+      "title": "社会科学院 · 社会工作学系 · Ho Wai-ming, Hannah 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "992072bc39e9585478c9ff3e67cba7a797e1e3510fab4f4b76a20d97fdd4240e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Youth work School social work Clinical family counseling Clinical social work supervision in HK and Shenzhen Child and adolescent mental health"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-1427-dr-leung-kit-ting-joanne-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/1427-dr-leung-kit-ting-joanne",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/1427-dr-leung-kit-ting-joanne",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/1427-dr-leung-kit-ting-joanne",
+      "title": "社会科学院 · 社会工作学系 · Leung Kit-ting, Joanne 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f725dcf0d345b083c9546574a478cd7f72f990e472be2334bb688230c6c76593",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Social Work；官网研究方向/简介：Child Protection, provision and welfare Family-Based Intervention, Family Therapy and Clinical Social Work Families and children with illness, death and grief Palliative Care and Bereavement Work Social Work in Health Ca"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-144-prof-ngai-sek-yum-steven-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/144-prof-ngai-sek-yum-steven",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/144-prof-ngai-sek-yum-steven",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/144-prof-ngai-sek-yum-steven",
+      "title": "社会科学院 · 社会工作学系 · Ngai Sek-yum, Steven 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "32559f66b14d497cd8b70fa6c334be17e68c4f2795ce8f3c33c09f55971594ab",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Professor；官网研究方向/简介：My current research interests are in the areas of career and life development of disadvantaged youth, mutual aid and youth empowerment, and program evaluation and social impact assessment. In total, I have published over"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-160-prof-leung-yuk-ki-timothy-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/160-prof-leung-yuk-ki-timothy",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/160-prof-leung-yuk-ki-timothy",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/160-prof-leung-yuk-ki-timothy",
+      "title": "社会科学院 · 社会工作学系 · Leung Yuk-ki, Timothy 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dbb490b4d7c97f0e8198a919acd7d6422232cfdfa5aeb5a4799df03fb37ab044",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor of Practice in Social Work B So；官网研究方向/简介：Emotion Focused Intervention Gestalt Therapy Cognitive Behavioural Therapy Integrated Social Work Practice Therapeutic Group work and Family"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-1887-dr-so-yuk-yan-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/1887-dr-so-yuk-yan",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/1887-dr-so-yuk-yan",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/1887-dr-so-yuk-yan",
+      "title": "社会科学院 · 社会工作学系 · So Yuk Yan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6de0659a94e08be9912f0775e37e63aec278584611840b7a9730813dc2db3102",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Parenthood and Parent"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-2157-prof-angela-cui-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2157-prof-angela-cui",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2157-prof-angela-cui",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2157-prof-angela-cui",
+      "title": "社会科学院 · 社会工作学系 · Cui Jialiang, Angela 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3c8de00e369250d62565d0e72c773b523a036236f2750dc989c689288fd92d50",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Disability Service Design and Delivery Residential care Home and Belonging Empowerment-oriented Mental Health Practice Social work education and practice"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-2361-mr-din-wai-bun-alan-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2361-mr-din-wai-bun-alan",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2361-mr-din-wai-bun-alan",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2361-mr-din-wai-bun-alan",
+      "title": "社会科学院 · 社会工作学系 · Din Wai-bun, Alan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6b9a61e035fd92347344111f2bffac3ade607eae70808c976fbabbff51208597",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Casework Recovery and Mental Health Practice Narrative and Strengths Based Intervention Trauma and Trauma Informed Care Social Work plus Legal Knowledge and Practice Media and Policy Advocacy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-2452-prof-dexia-kong-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2452-prof-dexia-kong",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2452-prof-dexia-kong",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2452-prof-dexia-kong",
+      "title": "社会科学院 · 社会工作学系 · Dexia Kong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f0eb935030fbbfc29371088d7827d0e7123d70d4d0f2237a6b41fe55e05606b4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Dyadic health research Sociocultural determinants of health/ mental health in aging populations Family relationships and caregiving Aging and migration Chronic medical conditions in later life Longitudinal research metho"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-2464-dr-law-yee-man-moon-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2464-dr-law-yee-man-moon",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2464-dr-law-yee-man-moon",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2464-dr-law-yee-man-moon",
+      "title": "社会科学院 · 社会工作学系 · Law Yee-man, Moon 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9deb722175b184b0334105b741627d10615be709bff7f6b75dda0383c60b0fa9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Family factors and Parenting Children and Adolescent subjective well-being Program evaluation and project management School social work and school counseling Award Vice-Chancellor's Exemplary"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-2466-dr-au-yeung-kwok-wai-eric-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2466-dr-au-yeung-kwok-wai-eric",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2466-dr-au-yeung-kwok-wai-eric",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2466-dr-au-yeung-kwok-wai-eric",
+      "title": "社会科学院 · 社会工作学系 · Au Yeung Kwok-wai, Eric 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "328a34ba4ae2f0d8280ad8ded9a7aa45dd0a3eb15fbaaabe623be1879120d8a5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Youth empowerment Social mobility of disadvantaged groups and youth people Relationship between government, market and civil society Governance and sustainable development of NGO"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-2685-dr-ng-yuen-hang-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2685-dr-ng-yuen-hang",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2685-dr-ng-yuen-hang",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2685-dr-ng-yuen-hang",
+      "title": "社会科学院 · 社会工作学系 · Ng Yuen Hang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "755b3c98fac9a6b421691a008e501efc105333d69862d5e98f8fefbf4f96c0f3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Youth work Career and life development Quality of life and well-being"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-2696-ms-lee-wang-carina-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2696-ms-lee-wang-carina",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2696-ms-lee-wang-carina",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2696-ms-lee-wang-carina",
+      "title": "社会科学院 · 社会工作学系 · Lee Wang, Carina 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4b6d10eb312741f6c7ffa1335df28b76b3cff8123e55a080df10ce7312ef106b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Palliative care and End of life issues Bereavement Social Work in Health Care Gerontology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-2698-prof-li-jia-jessica-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2698-prof-li-jia-jessica",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2698-prof-li-jia-jessica",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2698-prof-li-jia-jessica",
+      "title": "社会科学院 · 社会工作学系 · Li Jia, Jessica 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "feb8bf4b6654bccd66e70f068788a022467f0e634819383b93f34d053af4170a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Ageism and Age-Friendly Environments Geron-technology Intergenerational Relationship and Family Caregiving Preventive Medicine and Lifestyle Intervention"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-2708-prof-chen-mengtong-jenna-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2708-prof-chen-mengtong-jenna",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2708-prof-chen-mengtong-jenna",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2708-prof-chen-mengtong-jenna",
+      "title": "社会科学院 · 社会工作学系 · Chen Mengtong, Jenna 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f3ce7a4948628d27da16c3ae7102fccae1375d889dd24069902c0f8238576c94",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Family structure change Internal migration Interpersonal Violence"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-2878-prof-peng-manman-mandy-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2878-prof-peng-manman-mandy",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2878-prof-peng-manman-mandy",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2878-prof-peng-manman-mandy",
+      "title": "社会科学院 · 社会工作学系 · Peng Manman, Mandy 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1d57984565e7a03e27035526f2f2e16a193bdeca469fdb4420e41b1a968d534a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Mental illness prevention and mental health promotion Informal care / family caregiving for people with severe mental disorders Mental health issues and long-term care of older adults Problem behaviors and mental health "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-2881-dr-wong-chun-miao-anne-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2881-dr-wong-chun-miao-anne",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2881-dr-wong-chun-miao-anne",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2881-dr-wong-chun-miao-anne",
+      "title": "社会科学院 · 社会工作学系 · Wong Chun-miao, Anne 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "abedd59851272188f19fea9af2d915d6ae21ce03f9e98c8bc9219e79d97d8a10",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Women Children People with disabilities Mother-child relationships Domestic violence Social work education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-2882-dr-renee-chiu-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2882-dr-renee-chiu",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2882-dr-renee-chiu",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2882-dr-renee-chiu",
+      "title": "社会科学院 · 社会工作学系 · Renee Chiu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f0fa7ff6f66c4504fc18adc5950cfecba507d57a155dbdc004111d70efdb539a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Marriage and Family Counselling (with a focus on Bowen Theory) Family-Based Trauma-Informed Practice Neuro-informed Mental Health Counselling (with a focus on Children and Families) Eye Movement Desensitization and Repro"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-2885-prof-chan-chun-ho-randolph-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2885-prof-chan-chun-ho-randolph",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2885-prof-chan-chun-ho-randolph",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2885-prof-chan-chun-ho-randolph",
+      "title": "社会科学院 · 社会工作学系 · Chan Chun-ho, Randolph 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "485136850fedbf3b96bcd691e58bdb60135b760b2a839aec7c4308820e934176",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Minority stress and resilience Mental health and well-being Behavioral health LGBTQ+ individuals and communities Gender and sexuality affirming services Socially marginalized populations Intersectionalities"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-3170-prof-leung-kiu-yi-dara-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/3170-prof-leung-kiu-yi-dara",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/3170-prof-leung-kiu-yi-dara",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/3170-prof-leung-kiu-yi-dara",
+      "title": "社会科学院 · 社会工作学系 · Leung Kiu-yi, Dara 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3da660d9425e8ef7a6dd9bb079e0cb73c40d8d7a9251ab48cf75f53f2cc2910b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Ageing and caregiving Buddhist psychology Dementia care Digital intervention Mental health and well-being"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-3289-prof-wong-lok-yi-karen-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/3289-prof-wong-lok-yi-karen",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/3289-prof-wong-lok-yi-karen",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/3289-prof-wong-lok-yi-karen",
+      "title": "社会科学院 · 社会工作学系 · Wong Lok Yi, Karen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6a4ecf1ea6f6683d23cd160e99ff5218924c35093a0aaab6595d15fd4db3d5fe",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Lived experience of dementia Elder care services, policies, and systems Family and formal caregiving Aging and cultural, racial, and language diversity Aging and technology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-swk-491-prof-kim-minseop-profile-20261203",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/491-prof-kim-minseop",
+      "originalUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/491-prof-kim-minseop",
+      "retrievedUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/491-prof-kim-minseop",
+      "title": "社会科学院 · 社会工作学系 · Kim Minseop 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e5364c7e1caf2e2887c6faeab7f843600adcff152f2b69438914307f97d57f20",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Work-Family Research Social Policy for Children and Youth Child Welfare/Protection Program Evaluation & Policy Analysis Quantitative Methodology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-swk-directory",
+      "universityId": "cuhk",
+      "unit": "社会科学院 · 社会工作学系（Department of Social Work）· 官方教职名录",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff",
+      "sourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 26 个教职个人页链接已逐页核读（新增 26 位，更新 0 位，未读 0）。",
+      "profileLinksObserved": 26,
+      "census": {
+        "observedTotal": 26,
+        "profilesRead": 26,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Ma Lai-chong, Joyce",
+            "directoryPosition": "Emeritus Professor",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/118-prof-ma-lai-chong-joyce",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-118-prof-ma-lai-chong-joyce-profile-20261203",
+            "facultyId": "cuhk-swk-118-prof-ma-lai-chong-joyce"
+          },
+          {
+            "name": "Chan Kar-choi",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/132-mr-chan-kar-choi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-132-mr-chan-kar-choi-profile-20261203",
+            "facultyId": "cuhk-swk-132-mr-chan-kar-choi"
+          },
+          {
+            "name": "Chen Ji-kang",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/134-prof-chen-ji-kang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-134-prof-chen-ji-kang-profile-20261203",
+            "facultyId": "cuhk-swk-134-prof-chen-ji-kang"
+          },
+          {
+            "name": "Cheung Mei-chun",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/136-prof-cheung-mei-chun",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-136-prof-cheung-mei-chun-profile-20261203",
+            "facultyId": "cuhk-swk-136-prof-cheung-mei-chun"
+          },
+          {
+            "name": "Dai Haijing",
+            "directoryPosition": "Chairperson and Professor",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/137-prof-dai-hai-jing",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-137-prof-dai-hai-jing-profile-20261203",
+            "facultyId": "cuhk-swk-137-prof-dai-hai-jing"
+          },
+          {
+            "name": "Ho Wai-ming, Hannah",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/139-dr-ho-wai-ming-hannah",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-139-dr-ho-wai-ming-hannah-profile-20261203",
+            "facultyId": "cuhk-swk-139-dr-ho-wai-ming-hannah"
+          },
+          {
+            "name": "Leung Kit-ting, Joanne",
+            "directoryPosition": "Faculty, Department of Social Work",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/1427-dr-leung-kit-ting-joanne",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-1427-dr-leung-kit-ting-joanne-profile-20261203",
+            "facultyId": "cuhk-swk-1427-dr-leung-kit-ting-joanne"
+          },
+          {
+            "name": "Ngai Sek-yum, Steven",
+            "directoryPosition": "Research Professor",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/144-prof-ngai-sek-yum-steven",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-144-prof-ngai-sek-yum-steven-profile-20261203",
+            "facultyId": "cuhk-swk-144-prof-ngai-sek-yum-steven"
+          },
+          {
+            "name": "Leung Yuk-ki, Timothy",
+            "directoryPosition": "Associate Professor of Practice in Social Work B So",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/160-prof-leung-yuk-ki-timothy",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-160-prof-leung-yuk-ki-timothy-profile-20261203",
+            "facultyId": "cuhk-swk-160-prof-leung-yuk-ki-timothy"
+          },
+          {
+            "name": "So Yuk Yan",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/1887-dr-so-yuk-yan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-1887-dr-so-yuk-yan-profile-20261203",
+            "facultyId": "cuhk-swk-1887-dr-so-yuk-yan"
+          },
+          {
+            "name": "Cui Jialiang, Angela",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2157-prof-angela-cui",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-2157-prof-angela-cui-profile-20261203",
+            "facultyId": "cuhk-swk-2157-prof-angela-cui"
+          },
+          {
+            "name": "Din Wai-bun, Alan",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2361-mr-din-wai-bun-alan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-2361-mr-din-wai-bun-alan-profile-20261203",
+            "facultyId": "cuhk-swk-2361-mr-din-wai-bun-alan"
+          },
+          {
+            "name": "Dexia Kong",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2452-prof-dexia-kong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-2452-prof-dexia-kong-profile-20261203",
+            "facultyId": "cuhk-swk-2452-prof-dexia-kong"
+          },
+          {
+            "name": "Law Yee-man, Moon",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2464-dr-law-yee-man-moon",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-2464-dr-law-yee-man-moon-profile-20261203",
+            "facultyId": "cuhk-swk-2464-dr-law-yee-man-moon"
+          },
+          {
+            "name": "Au Yeung Kwok-wai, Eric",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2466-dr-au-yeung-kwok-wai-eric",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-2466-dr-au-yeung-kwok-wai-eric-profile-20261203",
+            "facultyId": "cuhk-swk-2466-dr-au-yeung-kwok-wai-eric"
+          },
+          {
+            "name": "Ng Yuen Hang",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2685-dr-ng-yuen-hang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-2685-dr-ng-yuen-hang-profile-20261203",
+            "facultyId": "cuhk-swk-2685-dr-ng-yuen-hang"
+          },
+          {
+            "name": "Lee Wang, Carina",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2696-ms-lee-wang-carina",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-2696-ms-lee-wang-carina-profile-20261203",
+            "facultyId": "cuhk-swk-2696-ms-lee-wang-carina"
+          },
+          {
+            "name": "Li Jia, Jessica",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2698-prof-li-jia-jessica",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-2698-prof-li-jia-jessica-profile-20261203",
+            "facultyId": "cuhk-swk-2698-prof-li-jia-jessica"
+          },
+          {
+            "name": "Chen Mengtong, Jenna",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2708-prof-chen-mengtong-jenna",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-2708-prof-chen-mengtong-jenna-profile-20261203",
+            "facultyId": "cuhk-swk-2708-prof-chen-mengtong-jenna"
+          },
+          {
+            "name": "Peng Manman, Mandy",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2878-prof-peng-manman-mandy",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-2878-prof-peng-manman-mandy-profile-20261203",
+            "facultyId": "cuhk-swk-2878-prof-peng-manman-mandy"
+          },
+          {
+            "name": "Wong Chun-miao, Anne",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2881-dr-wong-chun-miao-anne",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-2881-dr-wong-chun-miao-anne-profile-20261203",
+            "facultyId": "cuhk-swk-2881-dr-wong-chun-miao-anne"
+          },
+          {
+            "name": "Renee Chiu",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2882-dr-renee-chiu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-2882-dr-renee-chiu-profile-20261203",
+            "facultyId": "cuhk-swk-2882-dr-renee-chiu"
+          },
+          {
+            "name": "Chan Chun-ho, Randolph",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2885-prof-chan-chun-ho-randolph",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-2885-prof-chan-chun-ho-randolph-profile-20261203",
+            "facultyId": "cuhk-swk-2885-prof-chan-chun-ho-randolph"
+          },
+          {
+            "name": "Leung Kiu-yi, Dara",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/3170-prof-leung-kiu-yi-dara",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-3170-prof-leung-kiu-yi-dara-profile-20261203",
+            "facultyId": "cuhk-swk-3170-prof-leung-kiu-yi-dara"
+          },
+          {
+            "name": "Wong Lok Yi, Karen",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/3289-prof-wong-lok-yi-karen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-3289-prof-wong-lok-yi-karen-profile-20261203",
+            "facultyId": "cuhk-swk-3289-prof-wong-lok-yi-karen"
+          },
+          {
+            "name": "Kim Minseop",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/491-prof-kim-minseop",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-swk-491-prof-kim-minseop-profile-20261203",
+            "facultyId": "cuhk-swk-491-prof-kim-minseop"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "社会科学院 · 社会工作学系（Department of Social Work）· 官方教职名录",
+      "url": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "scopeNote": "全部 26 个名录链接逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-swk-118-prof-ma-lai-chong-joyce",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Ma Lai-chong, Joyce",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Emeritus Professor",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/118-prof-ma-lai-chong-joyce",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/118-prof-ma-lai-chong-joyce",
+      "summary": "官网研究方向/简介：Family therapy and multiple family therapy research Mental health with recent focus on attention deficit hyperactivity disorder and eating disorders Family studies and clinical social work practice and research",
+      "researchKeywords": [
+        "Family therapy",
+        "eating disorders Family studies",
+        "clinical social work practice an"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-swk-118-prof-ma-lai-chong-joyce-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-118-prof-ma-lai-chong-joyce-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-118-prof-ma-lai-chong-joyce-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Emeritus Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-swk-132-mr-chan-kar-choi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Chan Kar-choi",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/132-mr-chan-kar-choi",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/132-mr-chan-kar-choi",
+      "summary": "官网研究方向/简介：Mental Health Geriatric Mental Health Dementia Care & Assessment Psychotherapy & Group Therapy Wellness & Holistic Health Inter-professional Care &",
+      "researchKeywords": [
+        "Department of Social Work"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-swk-132-mr-chan-kar-choi-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-132-mr-chan-kar-choi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-132-mr-chan-kar-choi-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-swk-134-prof-chen-ji-kang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Chen Ji-kang",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/134-prof-chen-ji-kang",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/134-prof-chen-ji-kang",
+      "summary": "官网研究方向/简介：School Violence and Bullying Cyber Bullying and Cyber Deviance among Children and Adolescents Cross-cultural and International Topics surrounding Interpersonal Violence Youth Delinquency Subjective Well-being and Mental Health of Children…",
+      "researchKeywords": [
+        "School Violence",
+        "Bullying Cyber Bullying",
+        "Cyber Deviance among Children",
+        "Adolescents Cross-cultural"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-swk-134-prof-chen-ji-kang-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-134-prof-chen-ji-kang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "advertised",
+        "cycle": null,
+        "text": "官方个人页原文：“Current Recruitment: I am currently recruiting PhD students.”。未注明申请年度、资助或剩余人数，不能当成所选轮次已确认名额。",
+        "sourceIds": [
+          "cuhk-swk-134-prof-chen-ji-kang-profile-20261203"
+        ],
+        "degrees": [
+          "PhD"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-swk-136-prof-cheung-mei-chun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Cheung Mei-chun",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/136-prof-cheung-mei-chun",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/136-prof-cheung-mei-chun",
+      "summary": "官网研究方向/简介：Clinical neuropsychology Clinical intervention Aging and dementia Autism Spectrum Disorder",
+      "researchKeywords": [
+        "Clinical neuropsychology Clinical intervention Aging",
+        "dementia Autism Spectrum Disorder"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-swk-136-prof-cheung-mei-chun-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-136-prof-cheung-mei-chun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-136-prof-cheung-mei-chun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-swk-137-prof-dai-hai-jing",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Dai Haijing",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Chairperson and Professor",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/137-prof-dai-hai-jing",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/137-prof-dai-hai-jing",
+      "summary": "官网研究方向/简介：Gender and social organization of care work Family dynamics and family care Work-family policies Community-based social welfare and social service Comparative welfare reforms Power inequality and social changes in post-socialist China…",
+      "researchKeywords": [
+        "Gender",
+        "social organization of care work Family dynamics",
+        "social service Comparative welfare reforms Power inequality",
+        "soci"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-swk-137-prof-dai-hai-jing-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-137-prof-dai-hai-jing-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-137-prof-dai-hai-jing-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-swk-139-dr-ho-wai-ming-hannah",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Ho Wai-ming, Hannah",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/139-dr-ho-wai-ming-hannah",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/139-dr-ho-wai-ming-hannah",
+      "summary": "官网研究方向/简介：Youth work School social work Clinical family counseling Clinical social work supervision in HK and Shenzhen Child and adolescent mental health",
+      "researchKeywords": [
+        "Shenzhen Child",
+        "adolescent mental health"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-swk-139-dr-ho-wai-ming-hannah-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-139-dr-ho-wai-ming-hannah-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-139-dr-ho-wai-ming-hannah-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-swk-1427-dr-leung-kit-ting-joanne",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Leung Kit-ting, Joanne",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Faculty, Department of Social Work",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/1427-dr-leung-kit-ting-joanne",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/1427-dr-leung-kit-ting-joanne",
+      "summary": "官网研究方向/简介：Child Protection, provision and welfare Family-Based Intervention, Family Therapy and Clinical Social Work Families and children with illness, death and grief Palliative Care and Bereavement Work Social Work in Health Care Youth with…",
+      "researchKeywords": [
+        "Child Protection",
+        "provision",
+        "welfare Family-Based Intervention",
+        "Family Therapy",
+        "Clinical Social Work Families"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-swk-1427-dr-leung-kit-ting-joanne-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-1427-dr-leung-kit-ting-joanne-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-1427-dr-leung-kit-ting-joanne-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Social Work（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-swk-144-prof-ngai-sek-yum-steven",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Ngai Sek-yum, Steven",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Research Professor",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/144-prof-ngai-sek-yum-steven",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/144-prof-ngai-sek-yum-steven",
+      "summary": "官网研究方向/简介：My current research interests are in the areas of career and life development of disadvantaged youth, mutual aid and youth empowerment, and program evaluation and social impact assessment. In total, I have published over 200 articles on…",
+      "researchKeywords": [
+        "My current research interests are in the areas of career",
+        "life development of disadvantaged youth",
+        "mutual aid",
+        "youth empowerment",
+        "program evaluation"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-swk-144-prof-ngai-sek-yum-steven-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-144-prof-ngai-sek-yum-steven-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-144-prof-ngai-sek-yum-steven-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-swk-160-prof-leung-yuk-ki-timothy",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Leung Yuk-ki, Timothy",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Associate Professor of Practice in Social Work B So",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/160-prof-leung-yuk-ki-timothy",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/160-prof-leung-yuk-ki-timothy",
+      "summary": "官网研究方向/简介：Emotion Focused Intervention Gestalt Therapy Cognitive Behavioural Therapy Integrated Social Work Practice Therapeutic Group work and Family",
+      "researchKeywords": [
+        "Family"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-swk-160-prof-leung-yuk-ki-timothy-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-160-prof-leung-yuk-ki-timothy-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-160-prof-leung-yuk-ki-timothy-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Associate Professor of Practice in Social Work B So（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-swk-1887-dr-so-yuk-yan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "So Yuk Yan",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/1887-dr-so-yuk-yan",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/1887-dr-so-yuk-yan",
+      "summary": "官网研究方向/简介：Parenthood and Parent",
+      "researchKeywords": [
+        "Parenthood",
+        "Parent"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-swk-1887-dr-so-yuk-yan-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-1887-dr-so-yuk-yan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-1887-dr-so-yuk-yan-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-swk-2157-prof-angela-cui",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Cui Jialiang, Angela",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2157-prof-angela-cui",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2157-prof-angela-cui",
+      "summary": "官网研究方向/简介：Disability Service Design and Delivery Residential care Home and Belonging Empowerment-oriented Mental Health Practice Social work education and practice",
+      "researchKeywords": [
+        "Disability Service Design",
+        "Delivery Residential care Home",
+        "practice"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康",
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-swk-2157-prof-angela-cui-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-2157-prof-angela-cui-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-2157-prof-angela-cui-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-swk-2361-mr-din-wai-bun-alan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Din Wai-bun, Alan",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2361-mr-din-wai-bun-alan",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2361-mr-din-wai-bun-alan",
+      "summary": "官网研究方向/简介：Casework Recovery and Mental Health Practice Narrative and Strengths Based Intervention Trauma and Trauma Informed Care Social Work plus Legal Knowledge and Practice Media and Policy Advocacy",
+      "researchKeywords": [
+        "Casework Recovery",
+        "Mental Health Practice Narrative",
+        "Strengths Based Intervention Trauma",
+        "Trauma Informed Care Social Work plus Legal Knowledge",
+        "Practice Media"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-swk-2361-mr-din-wai-bun-alan-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-2361-mr-din-wai-bun-alan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-2361-mr-din-wai-bun-alan-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-swk-2452-prof-dexia-kong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Dexia Kong",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2452-prof-dexia-kong",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2452-prof-dexia-kong",
+      "summary": "官网研究方向/简介：Dyadic health research Sociocultural determinants of health/ mental health in aging populations Family relationships and caregiving Aging and migration Chronic medical conditions in later life Longitudinal research methods and intervention…",
+      "researchKeywords": [
+        "Dyadic health research Sociocultural determinants of health",
+        "mental health in aging populations Family relationships",
+        "caregiving Aging",
+        "migration Chronic medical conditions in later life Longitu"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-swk-2452-prof-dexia-kong-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-2452-prof-dexia-kong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-2452-prof-dexia-kong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-swk-2464-dr-law-yee-man-moon",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Law Yee-man, Moon",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2464-dr-law-yee-man-moon",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2464-dr-law-yee-man-moon",
+      "summary": "官网研究方向/简介：Family factors and Parenting Children and Adolescent subjective well-being Program evaluation and project management School social work and school counseling Award Vice-Chancellor's Exemplary",
+      "researchKeywords": [
+        "Family factors",
+        "Parenting Children",
+        "Adolescent subjective well-being Program evaluation",
+        "project management School social work",
+        "school counseling Award Vice-Chancellor's Exemplary"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-swk-2464-dr-law-yee-man-moon-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-2464-dr-law-yee-man-moon-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-2464-dr-law-yee-man-moon-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-swk-2466-dr-au-yeung-kwok-wai-eric",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Au Yeung Kwok-wai, Eric",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2466-dr-au-yeung-kwok-wai-eric",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2466-dr-au-yeung-kwok-wai-eric",
+      "summary": "官网研究方向/简介：Youth empowerment Social mobility of disadvantaged groups and youth people Relationship between government, market and civil society Governance and sustainable development of NGO",
+      "researchKeywords": [
+        "Youth empowerment Social mobility of disadvantaged groups",
+        "youth people Relationship between government",
+        "market",
+        "civil society Governance",
+        "sustainable development of NGO"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-swk-2466-dr-au-yeung-kwok-wai-eric-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-2466-dr-au-yeung-kwok-wai-eric-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-2466-dr-au-yeung-kwok-wai-eric-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-swk-2685-dr-ng-yuen-hang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Ng Yuen Hang",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2685-dr-ng-yuen-hang",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2685-dr-ng-yuen-hang",
+      "summary": "官网研究方向/简介：Youth work Career and life development Quality of life and well-being",
+      "researchKeywords": [
+        "Youth work Career",
+        "life development Quality of life",
+        "well-being"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-swk-2685-dr-ng-yuen-hang-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-2685-dr-ng-yuen-hang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-2685-dr-ng-yuen-hang-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-swk-2696-ms-lee-wang-carina",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Lee Wang, Carina",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2696-ms-lee-wang-carina",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2696-ms-lee-wang-carina",
+      "summary": "官网研究方向/简介：Palliative care and End of life issues Bereavement Social Work in Health Care Gerontology",
+      "researchKeywords": [
+        "Palliative care"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-swk-2696-ms-lee-wang-carina-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-2696-ms-lee-wang-carina-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-2696-ms-lee-wang-carina-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-swk-2698-prof-li-jia-jessica",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Li Jia, Jessica",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2698-prof-li-jia-jessica",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2698-prof-li-jia-jessica",
+      "summary": "官网研究方向/简介：Ageism and Age-Friendly Environments Geron-technology Intergenerational Relationship and Family Caregiving Preventive Medicine and Lifestyle Intervention",
+      "researchKeywords": [
+        "Ageism",
+        "Family Caregiving Preventive Medicine",
+        "Lifestyle Intervention"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-swk-2698-prof-li-jia-jessica-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-2698-prof-li-jia-jessica-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-2698-prof-li-jia-jessica-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-swk-2708-prof-chen-mengtong-jenna",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Chen Mengtong, Jenna",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2708-prof-chen-mengtong-jenna",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2708-prof-chen-mengtong-jenna",
+      "summary": "官网研究方向/简介：Family structure change Internal migration Interpersonal Violence",
+      "researchKeywords": [
+        "Department of Social Work"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-swk-2708-prof-chen-mengtong-jenna-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-2708-prof-chen-mengtong-jenna-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-2708-prof-chen-mengtong-jenna-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-swk-2878-prof-peng-manman-mandy",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Peng Manman, Mandy",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2878-prof-peng-manman-mandy",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2878-prof-peng-manman-mandy",
+      "summary": "官网研究方向/简介：Mental illness prevention and mental health promotion Informal care / family caregiving for people with severe mental disorders Mental health issues and long-term care of older adults Problem behaviors and mental health issues of…",
+      "researchKeywords": [
+        "Mental illness prevention",
+        "mental health promotion Informal care",
+        "long-term care of older adults Problem behavior"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-swk-2878-prof-peng-manman-mandy-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-2878-prof-peng-manman-mandy-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-2878-prof-peng-manman-mandy-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-swk-2881-dr-wong-chun-miao-anne",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Wong Chun-miao, Anne",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2881-dr-wong-chun-miao-anne",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2881-dr-wong-chun-miao-anne",
+      "summary": "官网研究方向/简介：Women Children People with disabilities Mother-child relationships Domestic violence Social work education",
+      "researchKeywords": [
+        "Department of Social Work"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-swk-2881-dr-wong-chun-miao-anne-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-2881-dr-wong-chun-miao-anne-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-2881-dr-wong-chun-miao-anne-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-swk-2882-dr-renee-chiu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Renee Chiu",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2882-dr-renee-chiu",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2882-dr-renee-chiu",
+      "summary": "官网研究方向/简介：Marriage and Family Counselling (with a focus on Bowen Theory) Family-Based Trauma-Informed Practice Neuro-informed Mental Health Counselling (with a focus on Children and Families) Eye Movement Desensitization and Reprocessing (EMDR)…",
+      "researchKeywords": [
+        "Marriage",
+        "Families) Eye Movement Desen"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-swk-2882-dr-renee-chiu-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-2882-dr-renee-chiu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-2882-dr-renee-chiu-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-swk-2885-prof-chan-chun-ho-randolph",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Chan Chun-ho, Randolph",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2885-prof-chan-chun-ho-randolph",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/2885-prof-chan-chun-ho-randolph",
+      "summary": "官网研究方向/简介：Minority stress and resilience Mental health and well-being Behavioral health LGBTQ+ individuals and communities Gender and sexuality affirming services Socially marginalized populations Intersectionalities",
+      "researchKeywords": [
+        "Minority stress",
+        "resilience Mental health",
+        "well-being Behavioral health LGBTQ+ individuals",
+        "communities Gender"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-swk-2885-prof-chan-chun-ho-randolph-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-2885-prof-chan-chun-ho-randolph-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-2885-prof-chan-chun-ho-randolph-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-swk-3170-prof-leung-kiu-yi-dara",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Leung Kiu-yi, Dara",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/3170-prof-leung-kiu-yi-dara",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/3170-prof-leung-kiu-yi-dara",
+      "summary": "官网研究方向/简介：Ageing and caregiving Buddhist psychology Dementia care Digital intervention Mental health and well-being",
+      "researchKeywords": [
+        "Ageing",
+        "well-being"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-swk-3170-prof-leung-kiu-yi-dara-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-3170-prof-leung-kiu-yi-dara-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-3170-prof-leung-kiu-yi-dara-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-swk-3289-prof-wong-lok-yi-karen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Wong Lok Yi, Karen",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/3289-prof-wong-lok-yi-karen",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/3289-prof-wong-lok-yi-karen",
+      "summary": "官网研究方向/简介：Lived experience of dementia Elder care services, policies, and systems Family and formal caregiving Aging and cultural, racial, and language diversity Aging and technology",
+      "researchKeywords": [
+        "Lived experience of dementia Elder care services",
+        "policies",
+        "systems Family",
+        "formal caregiving Aging",
+        "cultural"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-swk-3289-prof-wong-lok-yi-karen-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-3289-prof-wong-lok-yi-karen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-3289-prof-wong-lok-yi-karen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-swk-491-prof-kim-minseop",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "Kim Minseop",
+      "department": "社会科学院 · 社会工作学系（Department of Social Work）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/491-prof-kim-minseop",
+      "reviewedProfileUrl": "https://web.swk.cuhk.edu.hk/en-gb/people/full-time-teaching-staff/491-prof-kim-minseop",
+      "summary": "官网研究方向/简介：Work-Family Research Social Policy for Children and Youth Child Welfare/Protection Program Evaluation & Policy Analysis Quantitative Methodology",
+      "researchKeywords": [
+        "Work-Family Research Social Policy for Children",
+        "Youth Child Welfare"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-swk-491-prof-kim-minseop-profile-20261203",
+        "cuhk-swk-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-swk-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-swk-491-prof-kim-minseop-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-swk-491-prof-kim-minseop-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": []
+}
