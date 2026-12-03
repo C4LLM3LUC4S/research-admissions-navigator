@@ -1,0 +1,839 @@
+{
+  "collegeUnitId": "hku-6",
+  "sources": [
+    {
+      "id": "hku-ischool-people-dir-20261203",
+      "url": "https://i-school.hku.hk/people/",
+      "originalUrl": "https://i-school.hku.hk/people/",
+      "retrievedUrl": "https://i-school.hku.hk/people/",
+      "title": "港大创新学院（School of Innovation）· People 官方名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "573046fb0128f3d1c905fbe4dc94bc265fc93d5b95a862dd165f65cb43ce6265",
+      "scope": "学院官网 People 页面全部 14 位人员个人页原始 HTTP 正文已逐页核读；其中教职人员入库或关联既有档案，教学/研究助理保留未入库状态。",
+      "claims": [
+        "官网 People 页面共列 14 位人员，全部官方个人页原始 HTTP 正文已实读核验。"
+      ],
+      "knownIssues": [
+        "名录列名及 courtesy / practice / adjunct / teaching 岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://i-school.hku.hk/people/elam/",
+        "https://i-school.hku.hk/people/fang-nicholas/",
+        "https://i-school.hku.hk/people/han-isla/",
+        "https://i-school.hku.hk/people/hso/",
+        "https://i-school.hku.hk/people/jason-woodard/",
+        "https://i-school.hku.hk/people/jordan-jay/",
+        "https://i-school.hku.hk/people/lee-connie-k-w/",
+        "https://i-school.hku.hk/people/li-fanny/",
+        "https://i-school.hku.hk/people/lui-rachel-k-w/",
+        "https://i-school.hku.hk/people/schuldenfrei-eric-h/",
+        "https://i-school.hku.hk/people/tang-kengie/",
+        "https://i-school.hku.hk/people/telford-rachel/",
+        "https://i-school.hku.hk/people/william-cheung/",
+        "https://i-school.hku.hk/people/zhou-chris/"
+      ]
+    },
+    {
+      "id": "hku-ischool-elam-profile-20261203",
+      "url": "https://i-school.hku.hk/people/elam/",
+      "originalUrl": "https://i-school.hku.hk/people/elam/",
+      "retrievedUrl": "https://i-school.hku.hk/people/elam/",
+      "title": "港大创新学院（School of Innovation）· Edmund Y.M. Lam 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7808fbd02b5318d04e61d34ac78b4a1097b82262b929f346a8bf3b4467885ab3",
+      "scope": "学院官方个人页列出的任职、跨院系关联与简介。",
+      "claims": [
+        "Professor (by courtesy) Electrical & Computer Engineering；官网简介：B.S., M.S., Ph.D. Stanford University eymlam@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ischool-fang-nicholas-profile-20261203",
+      "url": "https://i-school.hku.hk/people/fang-nicholas/",
+      "originalUrl": "https://i-school.hku.hk/people/fang-nicholas/",
+      "retrievedUrl": "https://i-school.hku.hk/people/fang-nicholas/",
+      "title": "港大创新学院（School of Innovation）· Nicholas Fang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ec98178ccf9c40e7e16ed93b102c2da5bf0e083fc50dce26eea35f5ba0588d89",
+      "scope": "学院官方个人页列出的任职、跨院系关联与简介。",
+      "claims": [
+        "Associate Director (Research), School of Innovation Chair Professor of Photonics Innovation, Mechanical Engineering；官网简介：), School of Innovation Chair Professor of Photonics Innovation, Mechanical Engineering Affiliations // Department of Mechanical Engineering // School of Innovation Credentials nicxfang@hku.hk teaching staff Academic sta"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ischool-han-isla-profile-20261203",
+      "url": "https://i-school.hku.hk/people/han-isla/",
+      "originalUrl": "https://i-school.hku.hk/people/han-isla/",
+      "retrievedUrl": "https://i-school.hku.hk/people/han-isla/",
+      "title": "港大创新学院（School of Innovation）· Isla X. Han 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "63f948b49a0c4c58c2f5801aa679f57e4cffb89b53d8ecd0077001608a2a6e9c",
+      "scope": "学院官方个人页列出的任职、跨院系关联与简介。",
+      "claims": [
+        "Assistant Professor, School of Innovation；官网简介：Ph.D., M.Arch. (Princeton); B.S. (UVA) xihan@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ischool-hso-profile-20261203",
+      "url": "https://i-school.hku.hk/people/hso/",
+      "originalUrl": "https://i-school.hku.hk/people/hso/",
+      "retrievedUrl": "https://i-school.hku.hk/people/hso/",
+      "title": "港大创新学院（School of Innovation）· Hayden K.H. So 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3ee7974d2a536af78376de5b0877148b82b0fae29dc85c75181b17132d980687",
+      "scope": "学院官方个人页列出的任职、跨院系关联与简介。",
+      "claims": [
+        "Director, Associate Professor, School of Innovation Associate Professor (by courtesy), Electrical & Computer Engineering Associate Professor (by courtesy),；官网简介：Ph.D., M.S., B.S. (UC Berkeley) skhay@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF A"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ischool-jason-woodard-profile-20261203",
+      "url": "https://i-school.hku.hk/people/jason-woodard/",
+      "originalUrl": "https://i-school.hku.hk/people/jason-woodard/",
+      "retrievedUrl": "https://i-school.hku.hk/people/jason-woodard/",
+      "title": "港大创新学院（School of Innovation）· C. Jason Woodard 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e99f75bbd0781e1cd1b24ce6fba6e46042c267fe72395689e04651d3ffff5ad0",
+      "scope": "学院官方个人页列出的任职、跨院系关联与简介。",
+      "claims": [
+        "Co-Director, School of Innovation；官网简介：Ph.D., Harvard University; A.B., Princeton University jwoodard@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACADEM"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ischool-lee-connie-k-w-profile-20261203",
+      "url": "https://i-school.hku.hk/people/lee-connie-k-w/",
+      "originalUrl": "https://i-school.hku.hk/people/lee-connie-k-w/",
+      "retrievedUrl": "https://i-school.hku.hk/people/lee-connie-k-w/",
+      "title": "港大创新学院（School of Innovation）· Connie K.W. Lee 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "79938bdc65c0cbf8ded63b859468b905af07a4f395d8b32b185c124ea44cf2cd",
+      "scope": "学院官方个人页列出的任职、跨院系关联与简介。",
+      "claims": [
+        "Associate Professor of Practice, School of Innovation；官网简介：cleekw@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF Expertise Interdi"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ischool-li-fanny-profile-20261203",
+      "url": "https://i-school.hku.hk/people/li-fanny/",
+      "originalUrl": "https://i-school.hku.hk/people/li-fanny/",
+      "retrievedUrl": "https://i-school.hku.hk/people/li-fanny/",
+      "title": "港大创新学院（School of Innovation）· Fanny Li 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2d602dc7532f21124e4f796d2a3719e070001ad3324f31af56c4c258770b670e",
+      "scope": "学院官方个人页列出的任职、跨院系关联与简介。",
+      "claims": [
+        "Assistant Professor, School of Innovation；官网简介：Ph.D. (MIT) Master, B.S. (Tsinghua) zhuoxli@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC S"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ischool-lui-rachel-k-w-profile-20261203",
+      "url": "https://i-school.hku.hk/people/lui-rachel-k-w/",
+      "originalUrl": "https://i-school.hku.hk/people/lui-rachel-k-w/",
+      "retrievedUrl": "https://i-school.hku.hk/people/lui-rachel-k-w/",
+      "title": "港大创新学院（School of Innovation）· Rachel K.W. Lui 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8202a0cb37d42925c0eaae95cce492d4f56d06efcb3128d3f7a8b69e0bdcf8d2",
+      "scope": "学院官方个人页列出的任职、跨院系关联与简介。",
+      "claims": [
+        "Assistant Dean (e-Learning), Associate Professor of Teaching, Faculty of Science；官网简介：PhD, SFHEA lui2012@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF Exper"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ischool-schuldenfrei-eric-h-profile-20261203",
+      "url": "https://i-school.hku.hk/people/schuldenfrei-eric-h/",
+      "originalUrl": "https://i-school.hku.hk/people/schuldenfrei-eric-h/",
+      "retrievedUrl": "https://i-school.hku.hk/people/schuldenfrei-eric-h/",
+      "title": "港大创新学院（School of Innovation）· Eric H. Schuldenfrei 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "496fb4535d7f08ce1bbcb0796a793ac93ca673b0f94fc492dcf4d719f682f9a7",
+      "scope": "学院官方个人页列出的任职、跨院系关联与简介。",
+      "claims": [
+        "Associate Professor, School of Innovation Joint appointment, Associate Professor, Department of Architecture；官网简介：BArch Cornell; MPhil Cambridge; PhD Cambridge; AssocAIA eschulde@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACAD"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ischool-william-cheung-profile-20261203",
+      "url": "https://i-school.hku.hk/people/william-cheung/",
+      "originalUrl": "https://i-school.hku.hk/people/william-cheung/",
+      "retrievedUrl": "https://i-school.hku.hk/people/william-cheung/",
+      "title": "港大创新学院（School of Innovation）· William Cheung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f60af8f20f8c6bc52b40ccbb355c2912b2ab6d1ae7ad3e7bd97a7f4ff72073e9",
+      "scope": "学院官方个人页列出的任职、跨院系关联与简介。",
+      "claims": [
+        "Principal Lecturer, School of Innovation；官网简介：PhD (U of Toronto), BEng (HKU, 1st class honour), SFHEA willmyc@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACADE"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ischool-zhou-chris-profile-20261203",
+      "url": "https://i-school.hku.hk/people/zhou-chris/",
+      "originalUrl": "https://i-school.hku.hk/people/zhou-chris/",
+      "retrievedUrl": "https://i-school.hku.hk/people/zhou-chris/",
+      "title": "港大创新学院（School of Innovation）· Chris Zhou 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a9a489a07b6b4ce99c5e178c359db54a9ca5a5f7d7b2dd3a202ec65234ae5071",
+      "scope": "学院官方个人页列出的任职、跨院系关联与简介。",
+      "claims": [
+        "Adjunct Assistant Professor, School of Innovation；官网简介：yulunzhou@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF Expertise Appl"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hku-ischool-people",
+      "universityId": "hku",
+      "unit": "创新学院（School of Innovation）· People",
+      "url": "https://i-school.hku.hk/people/",
+      "sourceIds": [
+        "hku-ischool-people-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学院官网 People 页面共 14 人：其中 11 位教职人员已逐页实读入库或关联既有档案，3 位教学/研究支持岗位保留未入库状态。",
+      "profileLinksObserved": 14,
+      "census": {
+        "observedTotal": 14,
+        "profilesRead": 11,
+        "profilesFailed": 3,
+        "pendingReasonCounts": {
+          "teaching_or_support_staff": 3
+        },
+        "entries": [
+          {
+            "name": "Edmund Y.M. Lam",
+            "directoryPosition": "Professor (by courtesy) Electrical & Computer Engineering",
+            "profileUrl": "https://i-school.hku.hk/people/elam/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ischool-elam-profile-20261203",
+            "facultyId": "hku-sbme-edmundyinmunlam"
+          },
+          {
+            "name": "Nicholas Fang",
+            "directoryPosition": "Associate Director (Research), School of Innovation Chair Professor of Photonics Innovation, Mechanical Engineering",
+            "profileUrl": "https://i-school.hku.hk/people/fang-nicholas/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ischool-fang-nicholas-profile-20261203",
+            "facultyId": "hku-mse-nicxfang"
+          },
+          {
+            "name": "Isla X. Han",
+            "directoryPosition": "Assistant Professor, School of Innovation",
+            "profileUrl": "https://i-school.hku.hk/people/han-isla/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ischool-han-isla-profile-20261203",
+            "facultyId": "hku-ischool-han-isla"
+          },
+          {
+            "name": "Hayden K.H. So",
+            "directoryPosition": "Director, Associate Professor, School of Innovation Associate Professor (by courtesy), Electrical & Computer Engineering Associate Professor (by courtesy),",
+            "profileUrl": "https://i-school.hku.hk/people/hso/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ischool-hso-profile-20261203",
+            "facultyId": "hku-ischool-hso"
+          },
+          {
+            "name": "C. Jason Woodard",
+            "directoryPosition": "Co-Director, School of Innovation",
+            "profileUrl": "https://i-school.hku.hk/people/jason-woodard/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ischool-jason-woodard-profile-20261203",
+            "facultyId": "hku-ischool-jason-woodard"
+          },
+          {
+            "name": "Jay Jordan",
+            "directoryPosition": "Senior Research Assistant, School of Innovation",
+            "profileUrl": "https://i-school.hku.hk/people/jordan-jay/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官网标注为教学/研究支持岗位（Senior Research Assistant, School of Innovation），未纳入研究型导师检索库。"
+          },
+          {
+            "name": "Connie K.W. Lee",
+            "directoryPosition": "Associate Professor of Practice, School of Innovation",
+            "profileUrl": "https://i-school.hku.hk/people/lee-connie-k-w/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ischool-lee-connie-k-w-profile-20261203",
+            "facultyId": "hku-ischool-lee-connie-k-w"
+          },
+          {
+            "name": "Fanny Li",
+            "directoryPosition": "Assistant Professor, School of Innovation",
+            "profileUrl": "https://i-school.hku.hk/people/li-fanny/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ischool-li-fanny-profile-20261203",
+            "facultyId": "hku-ischool-li-fanny"
+          },
+          {
+            "name": "Rachel K.W. Lui",
+            "directoryPosition": "Assistant Dean (e-Learning), Associate Professor of Teaching, Faculty of Science",
+            "profileUrl": "https://i-school.hku.hk/people/lui-rachel-k-w/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ischool-lui-rachel-k-w-profile-20261203",
+            "facultyId": "hku-ischool-lui-rachel-k-w"
+          },
+          {
+            "name": "Eric H. Schuldenfrei",
+            "directoryPosition": "Associate Professor, School of Innovation Joint appointment, Associate Professor, Department of Architecture",
+            "profileUrl": "https://i-school.hku.hk/people/schuldenfrei-eric-h/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ischool-schuldenfrei-eric-h-profile-20261203",
+            "facultyId": "hku-ischool-schuldenfrei-eric-h"
+          },
+          {
+            "name": "Kengie Tang",
+            "directoryPosition": "Teaching Assistant, School of Innovation",
+            "profileUrl": "https://i-school.hku.hk/people/tang-kengie/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官网标注为教学/研究支持岗位（Teaching Assistant, School of Innovation），未纳入研究型导师检索库。"
+          },
+          {
+            "name": "Rachel Telford",
+            "directoryPosition": "Teaching Assistant, School of Innovation",
+            "profileUrl": "https://i-school.hku.hk/people/telford-rachel/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官网标注为教学/研究支持岗位（Teaching Assistant, School of Innovation），未纳入研究型导师检索库。"
+          },
+          {
+            "name": "William Cheung",
+            "directoryPosition": "Principal Lecturer, School of Innovation",
+            "profileUrl": "https://i-school.hku.hk/people/william-cheung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ischool-william-cheung-profile-20261203",
+            "facultyId": "hku-ischool-william-cheung"
+          },
+          {
+            "name": "Chris Zhou",
+            "directoryPosition": "Adjunct Assistant Professor, School of Innovation",
+            "profileUrl": "https://i-school.hku.hk/people/zhou-chris/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ischool-zhou-chris-profile-20261203",
+            "facultyId": "hku-ischool-zhou-chris"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "创新学院（School of Innovation）· People",
+      "url": "https://i-school.hku.hk/people/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hku-ischool-people-dir-20261203"
+      ],
+      "scopeNote": "14 位人员中 11 位教职已核读入库/关联，3 位教学或研究助理暂标未读；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hku-ischool-han-isla",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Isla X. Han",
+      "department": "创新学院（School of Innovation）",
+      "directoryRole": "Assistant Professor, School of Innovation",
+      "profileUrl": "https://i-school.hku.hk/people/han-isla/",
+      "reviewedProfileUrl": "https://i-school.hku.hk/people/han-isla/",
+      "summary": "官网简介：Ph.D., M.Arch. (Princeton); B.S. (UVA) xihan@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF",
+      "researchKeywords": [
+        "Ph.D",
+        "M.Arch. (Princeton)",
+        "Human-Robot Interaction",
+        "Creative AI",
+        "Computational Design"
+      ],
+      "topics": [
+        "机器人与控制",
+        "设计与创意",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "hku-ischool-han-isla-profile-20261203",
+        "hku-ischool-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ischool-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ischool-han-isla-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ischool-han-isla-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ischool-hso",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Hayden K.H. So",
+      "department": "创新学院（School of Innovation）",
+      "directoryRole": "Director, Associate Professor, School of Innovation Associate Professor (by courtesy), Electrical & Computer Engineering Associate Professor (by courtesy),",
+      "profileUrl": "https://i-school.hku.hk/people/hso/",
+      "reviewedProfileUrl": "https://i-school.hku.hk/people/hso/",
+      "summary": "官网简介：Ph.D., M.S., B.S. (UC Berkeley) skhay@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF Expert",
+      "researchKeywords": [
+        "Ph.D",
+        "M.S",
+        "Hardware/Software Co-design",
+        "Computer Architecture",
+        "Sustainable Computing"
+      ],
+      "topics": [
+        "网络与系统",
+        "电子与集成电路",
+        "土木与机械工程",
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-ischool-hso-profile-20261203",
+        "hku-ischool-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ischool-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ischool-hso-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ischool-hso-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Director, Associate Professor, School of Innovation Associate Professor (by courtesy), Electrical & Computer Engineering Associate Professor (by courtesy),（具体硕博指导资格须以港大研究生院及所属学院确认为准）。"
+    },
+    {
+      "id": "hku-ischool-jason-woodard",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "C. Jason Woodard",
+      "department": "创新学院（School of Innovation）",
+      "directoryRole": "Co-Director, School of Innovation",
+      "profileUrl": "https://i-school.hku.hk/people/jason-woodard/",
+      "reviewedProfileUrl": "https://i-school.hku.hk/people/jason-woodard/",
+      "summary": "官网简介：Ph.D., Harvard University; A.B., Princeton University jwoodard@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC ST",
+      "researchKeywords": [
+        "Ph.D",
+        "Harvard University",
+        "A.B",
+        "Economics of platform ecosystems"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-ischool-jason-woodard-profile-20261203",
+        "hku-ischool-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ischool-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ischool-jason-woodard-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ischool-jason-woodard-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ischool-lee-connie-k-w",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Connie K.W. Lee",
+      "department": "创新学院（School of Innovation）",
+      "directoryRole": "Associate Professor of Practice, School of Innovation",
+      "profileUrl": "https://i-school.hku.hk/people/lee-connie-k-w/",
+      "reviewedProfileUrl": "https://i-school.hku.hk/people/lee-connie-k-w/",
+      "summary": "官网简介：cleekw@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF Expertise Interdisciplinary Design-Te",
+      "researchKeywords": [
+        "Deep Tech Translation & Commercialization",
+        "Digital Food Manufacturing",
+        "Venture Building"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-ischool-lee-connie-k-w-profile-20261203",
+        "hku-ischool-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ischool-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ischool-lee-connie-k-w-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ischool-lee-connie-k-w-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Associate Professor of Practice, School of Innovation（具体硕博指导资格须以港大研究生院及所属学院确认为准）。"
+    },
+    {
+      "id": "hku-ischool-li-fanny",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Fanny Li",
+      "department": "创新学院（School of Innovation）",
+      "directoryRole": "Assistant Professor, School of Innovation",
+      "profileUrl": "https://i-school.hku.hk/people/li-fanny/",
+      "reviewedProfileUrl": "https://i-school.hku.hk/people/li-fanny/",
+      "summary": "官网简介：Ph.D. (MIT) Master, B.S. (Tsinghua) zhuoxli@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ",
+      "researchKeywords": [
+        "Ph.D. (MIT) Master",
+        "Entrepreneurship Interests: AI-empowered innovation process",
+        "Institutional theory",
+        "Entrepreneurial evaluation",
+        "Crowdfunding"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-ischool-li-fanny-profile-20261203",
+        "hku-ischool-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ischool-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ischool-li-fanny-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ischool-li-fanny-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ischool-lui-rachel-k-w",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Rachel K.W. Lui",
+      "department": "创新学院（School of Innovation）",
+      "directoryRole": "Assistant Dean (e-Learning), Associate Professor of Teaching, Faculty of Science",
+      "profileUrl": "https://i-school.hku.hk/people/lui-rachel-k-w/",
+      "reviewedProfileUrl": "https://i-school.hku.hk/people/lui-rachel-k-w/",
+      "summary": "官网简介：PhD, SFHEA lui2012@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF Expertise Data Science; A",
+      "researchKeywords": [
+        "PhD",
+        "Artificial Intelligence Interests Data Science"
+      ],
+      "topics": [
+        "人工智能",
+        "数据挖掘"
+      ],
+      "sourceIds": [
+        "hku-ischool-lui-rachel-k-w-profile-20261203",
+        "hku-ischool-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ischool-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ischool-lui-rachel-k-w-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ischool-lui-rachel-k-w-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Assistant Dean (e-Learning), Associate Professor of Teaching, Faculty of Science（具体硕博指导资格须以港大研究生院及所属学院确认为准）。"
+    },
+    {
+      "id": "hku-ischool-schuldenfrei-eric-h",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Eric H. Schuldenfrei",
+      "department": "创新学院（School of Innovation）",
+      "directoryRole": "Associate Professor, School of Innovation Joint appointment, Associate Professor, Department of Architecture",
+      "profileUrl": "https://i-school.hku.hk/people/schuldenfrei-eric-h/",
+      "reviewedProfileUrl": "https://i-school.hku.hk/people/schuldenfrei-eric-h/",
+      "summary": "官网简介：BArch Cornell; MPhil Cambridge; PhD Cambridge; AssocAIA eschulde@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC ",
+      "researchKeywords": [
+        "BArch Cornell",
+        "MPhil Cambridge",
+        "PhD Cambridge",
+        "from 2018 to 2024. Rece"
+      ],
+      "topics": [
+        "土木与机械工程",
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-ischool-schuldenfrei-eric-h-profile-20261203",
+        "hku-ischool-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ischool-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ischool-schuldenfrei-eric-h-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ischool-schuldenfrei-eric-h-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ischool-william-cheung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "William Cheung",
+      "department": "创新学院（School of Innovation）",
+      "directoryRole": "Principal Lecturer, School of Innovation",
+      "profileUrl": "https://i-school.hku.hk/people/william-cheung/",
+      "reviewedProfileUrl": "https://i-school.hku.hk/people/william-cheung/",
+      "summary": "官网简介：PhD (U of Toronto), BEng (HKU, 1st class honour), SFHEA willmyc@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC S",
+      "researchKeywords": [
+        "PhD (U of Toronto)",
+        "BEng (HKU",
+        "1st class honour)",
+        "Digital literacy and Digital learn"
+      ],
+      "topics": [
+        "人工智能",
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-ischool-william-cheung-profile-20261203",
+        "hku-ischool-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ischool-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ischool-william-cheung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ischool-william-cheung-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Principal Lecturer, School of Innovation（具体硕博指导资格须以港大研究生院及所属学院确认为准）。"
+    },
+    {
+      "id": "hku-ischool-zhou-chris",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Chris Zhou",
+      "department": "创新学院（School of Innovation）",
+      "directoryRole": "Adjunct Assistant Professor, School of Innovation",
+      "profileUrl": "https://i-school.hku.hk/people/zhou-chris/",
+      "reviewedProfileUrl": "https://i-school.hku.hk/people/zhou-chris/",
+      "summary": "官网简介：yulunzhou@hku.hk teaching staff Academic staff technical staff Administrative staff supporting staff Academic staff teaching staff ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF ACADEMIC STAFF Expertise Applied Data Science and",
+      "researchKeywords": [
+        "an AI-driven startup speciali"
+      ],
+      "topics": [
+        "人工智能",
+        "数据挖掘",
+        "生物医学与健康",
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hku-ischool-zhou-chris-profile-20261203",
+        "hku-ischool-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ischool-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ischool-zhou-chris-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ischool-zhou-chris-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Assistant Professor, School of Innovation（具体硕博指导资格须以港大研究生院及所属学院确认为准）。"
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "hku-sbme-edmundyinmunlam",
+      "sourceIds": [
+        "hku-ischool-elam-profile-20261203",
+        "hku-ischool-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ischool-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ischool-elam-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "researchKeywords": [
+        "B.S",
+        "M.S"
+      ],
+      "topics": [
+        "设计与创意"
+      ]
+    },
+    {
+      "id": "hku-mse-nicxfang",
+      "sourceIds": [
+        "hku-ischool-fang-nicholas-profile-20261203",
+        "hku-ischool-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ischool-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ischool-fang-nicholas-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "researchKeywords": [
+        "School of Innovation Chair Professor of Photonics Innovation",
+        "Advanced manufa"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "设计与创意"
+      ]
+    }
+  ]
+}
