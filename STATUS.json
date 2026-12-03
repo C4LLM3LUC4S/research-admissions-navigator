@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a78",
-  "stage": "alpha78_cuhk_ee_hku_biosch_faculty",
+  "version": "0.1.0a79",
+  "stage": "alpha79_hkust_ece_cityu_cs_research_faculty",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -9,15 +9,15 @@
     "universities": 7,
     "programme_or_route_cards": 192,
     "degree_routes": 326,
-    "faculty": 3176,
-    "official_sources": 5022,
+    "faculty": 3201,
+    "official_sources": 5049,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
-    "official_directory_entries": 173,
+    "official_directory_entries": 175,
     "teacher_linked_sources": 963,
-    "total_sources": 5961,
+    "total_sources": 5988,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,10 +502,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "港中文工学院电子工程学系（EE，40人名录中35位可访问页实读：34新增+1更新）与港大理学院生物科学学院（49人名录全量实读：47新增+2更新）共净新增 81 位理工科导师。",
-    "CUHK EE 5 个访问受限页面在名录中保留未读，非常规教授岗位均通过 identityNote 标注原任职；不推断指导资格与当期名额。"
+    "港科大 ECE Research Faculty（19位）与港城大 CS Research Professors（6位）全部 25 位研究系列官方个人页已逐页核读并入库，七校导师总数突破 3,200（至 3,201）。",
+    "全部 25 位研究系列教职均已通过 identityNote 标注原研究任职；不推断研究型硕博独立指导资格与当期名额。"
   ],
-  "catalogue_snapshot": "sha256:c72be544c881d64f743b53fc932f2c35e9b2560d9d32016f12342d98c01bd689",
+  "catalogue_snapshot": "sha256:388e1f775e79a3d4d584bc47e61452528626485edc247e64a84d66b050096289",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,

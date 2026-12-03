@@ -1,0 +1,487 @@
+{
+  "collegeUnitId": "cityu-3",
+  "sources": [
+    {
+      "id": "cityu-cs-research-professors-dir-20261203",
+      "url": "https://www.cs.cityu.edu.hk/en/people/research-professors",
+      "originalUrl": "https://www.cs.cityu.edu.hk/en/people/research-professors",
+      "retrievedUrl": "https://www.cs.cityu.edu.hk/en/people/research-professors",
+      "title": "港城大计算机科学学系（CS）· Research Professors 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "281522c3b6b968a6728d36fc4b920d481d23ebf6dd96fa9425ba3785c8e2fe86",
+      "scope": "学系官网 Research Professors 页面全部 6 位研究助理教授及 CityU Scholars 官方个人页原始 HTTP 正文已逐页核读并入库。",
+      "claims": [
+        "官网 Research Professors 页面共列 6 位研究助理教授，全部 6 个 CityU Scholars 官方个人页正文已实读。"
+      ],
+      "knownIssues": [
+        "研究助理教授岗位均保留原研究任职说明，不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://scholars.cityu.edu.hk/en/persons/plchen3/",
+        "https://scholars.cityu.edu.hk/en/persons/yufeichen8/",
+        "https://scholars.cityu.edu.hk/en/persons/jie-li-5/",
+        "https://scholars.cityu.edu.hk/en/persons/xiaoyue-ma/",
+        "https://scholars.cityu.edu.hk/en/persons/haodwang/",
+        "https://scholars.cityu.edu.hk/en/persons/qxu223/"
+      ]
+    },
+    {
+      "id": "cityu-cs-res-chen-peilin-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/plchen3/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/plchen3/",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/plchen3/",
+      "title": "港城大 CS（Research）· CHEN, Peilin 陳培林 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f19db8bcc11d16ab352b67eeb06cfe42ec80a254e1e39922b3952511c81ce5ee",
+      "scope": "CityU Scholars 官方个人页及 CS Research Professors 名录列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Visual Computing、Multimodal Learning、Scalable and Trustworthy AI、AI for Science（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-res-chen-yufei-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/yufeichen8/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/yufeichen8/",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/yufeichen8/",
+      "title": "港城大 CS（Research）· CHEN, Yufei 陳宇飛 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c95095f2182cb88fa14a19d53437fdbf5ee09945afe14d921ef9b17c6d5be8d0",
+      "scope": "CityU Scholars 官方个人页及 CS Research Professors 名录列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Security & Privacy of Machine Learning、Machine Learning for Security & Privacy（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-res-li-jie-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/jie-li-5/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/jie-li-5/",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/jie-li-5/",
+      "title": "港城大 CS（Research）· LI, Jie 李傑 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0e39d8fbade75bf30a78fcac0efc70bd870897b3e89c4a5174bbe37a80357e52",
+      "scope": "CityU Scholars 官方个人页及 CS Research Professors 名录列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Distributed Storage Systems、Information and Coding Theory、Coded Computing、Distributed LLM Training（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-res-ma-xiaoyue-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/xiaoyue-ma/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/xiaoyue-ma/",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/xiaoyue-ma/",
+      "title": "港城大 CS（Research）· MA, Xiaoyue 馬曉玥 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "09e3866965630582d9043afc2d101b7b32e61b2d441b5fc345e33ad64ced4801",
+      "scope": "CityU Scholars 官方个人页及 CS Research Professors 名录列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Mobile, Embedded, and IoT Systems Security、Trustworthy AIoT and Agentic AI Systems（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-res-wang-haodi-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/haodwang/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/haodwang/",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/haodwang/",
+      "title": "港城大 CS（Research）· WANG, Haodi 王昊笛 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b2588cb7c57133024e52b54eaa360d889caad4d6d0e5a20cc3d266aeec6c3b5e",
+      "scope": "CityU Scholars 官方个人页及 CS Research Professors 名录列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Privacy-Preserving Computation、Trustworthy AI、AI Privacy、Zero-Knowledge Proofs（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-res-xu-qian-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/qxu223/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/qxu223/",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/qxu223/",
+      "title": "港城大 CS（Research）· XU, Qian 徐倩 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4060b7ffa0305592e86666b426e225a8c54f89a01e7e7264b6a9056d2b1505ff",
+      "scope": "CityU Scholars 官方个人页及 CS Research Professors 名录列出的研究任职与研究方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向涵盖：Autonomous Driving、Intelligent Transportation、Network Slicing and Resource Management（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博独立指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cityu-cs-research-professors",
+      "universityId": "cityu",
+      "unit": "计算机科学学系（CS）· Research Professors",
+      "url": "https://www.cs.cityu.edu.hk/en/people/research-professors",
+      "sourceIds": [
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Research Professors 页面全部 6 位研究助理教授已完整列入并逐页实读（均标注原研究任职）。",
+      "profileLinksObserved": 6,
+      "census": {
+        "observedTotal": 6,
+        "profilesRead": 6,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "CHEN, Peilin 陳培林",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/plchen3/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-res-chen-peilin-profile-20261203",
+            "facultyId": "cityu-cs-res-chen-peilin"
+          },
+          {
+            "name": "CHEN, Yufei 陳宇飛",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/yufeichen8/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-res-chen-yufei-profile-20261203",
+            "facultyId": "cityu-cs-res-chen-yufei"
+          },
+          {
+            "name": "LI, Jie 李傑",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/jie-li-5/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-res-li-jie-profile-20261203",
+            "facultyId": "cityu-cs-res-li-jie"
+          },
+          {
+            "name": "MA, Xiaoyue 馬曉玥",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/xiaoyue-ma/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-res-ma-xiaoyue-profile-20261203",
+            "facultyId": "cityu-cs-res-ma-xiaoyue"
+          },
+          {
+            "name": "WANG, Haodi 王昊笛",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/haodwang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-res-wang-haodi-profile-20261203",
+            "facultyId": "cityu-cs-res-wang-haodi"
+          },
+          {
+            "name": "XU, Qian 徐倩",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/qxu223/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-res-xu-qian-profile-20261203",
+            "facultyId": "cityu-cs-res-xu-qian"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "计算机科学学系（CS）· Research Professors",
+      "url": "https://www.cs.cityu.edu.hk/en/people/research-professors",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "scopeNote": "全部 6 位研究助理教授已逐页核读入库并标注原研究任职；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cityu-cs-res-chen-peilin",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "CHEN, Peilin 陳培林",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/plchen3/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/plchen3/",
+      "summary": "官网研究方向涵盖：Visual Computing、Multimodal Learning、Scalable and Trustworthy AI、AI for Science（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Visual Computing",
+        "Multimodal Learning",
+        "Scalable and Trustworthy AI",
+        "AI for Science"
+      ],
+      "topics": [
+        "人工智能",
+        "计算机视觉"
+      ],
+      "sourceIds": [
+        "cityu-cs-res-chen-peilin-profile-20261203",
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-res-chen-peilin-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "cityu-cs-res-chen-yufei",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "CHEN, Yufei 陳宇飛",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/yufeichen8/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/yufeichen8/",
+      "summary": "官网研究方向涵盖：Security & Privacy of Machine Learning、Machine Learning for Security & Privacy（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Security & Privacy of Machine Learning",
+        "Machine Learning for Security & Privacy"
+      ],
+      "topics": [
+        "机器学习",
+        "网络安全"
+      ],
+      "sourceIds": [
+        "cityu-cs-res-chen-yufei-profile-20261203",
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-res-chen-yufei-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "cityu-cs-res-li-jie",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "LI, Jie 李傑",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/jie-li-5/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/jie-li-5/",
+      "summary": "官网研究方向涵盖：Distributed Storage Systems、Information and Coding Theory、Coded Computing、Distributed LLM Training（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Distributed Storage Systems",
+        "Information and Coding Theory",
+        "Coded Computing",
+        "Distributed LLM Training"
+      ],
+      "topics": [
+        "网络与系统",
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "cityu-cs-res-li-jie-profile-20261203",
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-res-li-jie-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "cityu-cs-res-ma-xiaoyue",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "MA, Xiaoyue 馬曉玥",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/xiaoyue-ma/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/xiaoyue-ma/",
+      "summary": "官网研究方向涵盖：Mobile, Embedded, and IoT Systems Security、Trustworthy AIoT and Agentic AI Systems（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Mobile, Embedded, and IoT Systems Security",
+        "Trustworthy AIoT and Agentic AI Systems"
+      ],
+      "topics": [
+        "人工智能",
+        "网络安全",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cityu-cs-res-ma-xiaoyue-profile-20261203",
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-res-ma-xiaoyue-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "cityu-cs-res-wang-haodi",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "WANG, Haodi 王昊笛",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/haodwang/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/haodwang/",
+      "summary": "官网研究方向涵盖：Privacy-Preserving Computation、Trustworthy AI、AI Privacy、Zero-Knowledge Proofs（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Privacy-Preserving Computation",
+        "Trustworthy AI",
+        "AI Privacy",
+        "Zero-Knowledge Proofs"
+      ],
+      "topics": [
+        "人工智能",
+        "网络安全"
+      ],
+      "sourceIds": [
+        "cityu-cs-res-wang-haodi-profile-20261203",
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-res-wang-haodi-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "cityu-cs-res-xu-qian",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "XU, Qian 徐倩",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/qxu223/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/qxu223/",
+      "summary": "官网研究方向涵盖：Autonomous Driving、Intelligent Transportation、Network Slicing and Resource Management（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Autonomous Driving",
+        "Intelligent Transportation",
+        "Network Slicing and Resource Management"
+      ],
+      "topics": [
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cityu-cs-res-xu-qian-profile-20261203",
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-research-professors-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-res-xu-qian-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    }
+  ]
+}
