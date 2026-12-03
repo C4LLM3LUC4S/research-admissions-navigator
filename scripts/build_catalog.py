@@ -4568,6 +4568,18 @@ def build_catalog():
     catalog["sources"].extend(arts["sources"])
     catalog["academicEntryFollowups"].extend(arts["followups"])
 
+    divisions = load("two-school-division-entrances-20261203.json")
+    pending_division_urls = {
+        child["url"]
+        for overview in catalog["academicCoverage"]
+        for unit in overview["units"] if unit["id"] in divisions["collegeUnitIds"]
+        for child in unit["children"]
+        if child.get("kind") == "division" and child["entryBodyStatus"] == "not_read"
+    }
+    assert {row["url"] for row in divisions["followups"]} == pending_division_urls
+    catalog["sources"].extend(divisions["sources"])
+    catalog["academicEntryFollowups"].extend(divisions["followups"])
+
     return catalog
 
 
