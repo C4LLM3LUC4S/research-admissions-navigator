@@ -241,7 +241,10 @@
       const school=node('details',null,'school-coverage'),u=university(row.universityId);
       const review=row.listReview, central=row.centralListReview;
       const schoolInfo=node('details',null,'source-details school-information');
-      append(school,node('summary',(u.short||u.name)+' · 学院与院系'),schoolInfo);
+      const readHomepages=row.units.filter(unit=>unit.entryBodyStatus==='body_read').length;
+      append(school,node('summary',(u.short||u.name)+' · 学院与院系'),
+        node('p','一级单位官网已核读 '+readHomepages+' / '+row.units.length+' 个','field-help coverage-homepages'),
+        schoolInfo);
       schoolInfo.append(node('summary','院系名单与更新说明'));
       if(central){
         const supportIds=new Set(review.supportUnitIds);
@@ -268,9 +271,10 @@
       if(row.units.some(unit=>unit.id===coverageTarget))school.open=true;const list=node('div',null,'academic-unit-list');
       row.units.forEach(unit=>{
         const section=node('details',null,'academic-unit');if(unit.id===coverageTarget){section.open=true;section.setAttribute('tabindex','-1');coverageTargetElement=section;}
-        const status=unit.entryBodyStatus==='body_read'?'已读学院入口':unit.entryBodyStatus==='access_failed'?'入口读取失败，待核':'入口待核';
         const supportUnit=['graduate_school','undergraduate_college'].includes(unit.kind);
-        const unitInfo=node('details',null,'source-details unit-information');append(section,academicTitle('summary',unit.name));append(unitInfo,node('summary','学院信息与来源'),node('p',status,'field-help'),node('p',supportUnit?'申请或教学服务入口。':'可从下方师资入口继续查看老师和研究方向。','field-help'));section.append(unitInfo);
+        const status=unit.entryBodyStatus==='body_read'?(supportUnit?'已读单位官网':'已读学院入口'):unit.entryBodyStatus==='access_failed'?'入口读取失败，待核':'入口待核';
+        const purpose=unit.kind==='graduate_school'?'研究生申请与培养服务。':unit.kind==='undergraduate_college'?'本科课程与教学支持。':'可从下方师资入口继续查看老师和研究方向。';
+        const unitInfo=node('details',null,'source-details unit-information');append(section,academicTitle('summary',unit.name));append(unitInfo,node('summary','单位信息与来源'),node('p',status,'field-help'),node('p',purpose,'field-help'));section.append(unitInfo);
         if(unit.url)section.append(link('打开这个单位的官方入口 ↗',unit.url));
         if(unit.researchPlatforms){
           const platforms=unit.researchPlatforms,panel=node('details',null,'source-details research-platforms'),items=node('ul');

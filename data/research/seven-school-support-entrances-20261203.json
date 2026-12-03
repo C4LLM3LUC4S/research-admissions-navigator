@@ -1,0 +1,203 @@
+[
+  {
+    "universityId": "cuhk",
+    "unitId": "cuhk-gs",
+    "source": {
+      "id": "cuhk-gs-home-20261203",
+      "url": "https://www.gs.cuhk.edu.hk/",
+      "originalUrl": "https://www.gs.cuhk.edu.hk/",
+      "retrievedUrl": "https://www.gs.cuhk.edu.hk/",
+      "title": "香港中文大学研究生院",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "fb63b39780b48adfa5c06627ae56eee79dded0900d0f5ad6bf65f4e21bfe7b86",
+      "scope": "官方单位首页及其提供的导航。",
+      "claims": [
+        "提供申请步骤、入学要求、所需文件及截止日期的导航。"
+      ],
+      "knownIssues": [
+        "仅核读首页。申请条件、日期、公告或课程以实际目标页为准。"
+      ],
+      "discoveredLinks": [
+        "https://www.gs.cuhk.edu.hk/admissions/how-to-apply",
+        "https://www.gs.cuhk.edu.hk/admissions/requirements",
+        "https://www.gs.cuhk.edu.hk/admissions/documents-required",
+        "https://www.gs.cuhk.edu.hk/admissions/application-deadline"
+      ]
+    },
+    "navigation": [
+      {
+        "name": "申请步骤",
+        "url": "https://www.gs.cuhk.edu.hk/admissions/how-to-apply"
+      },
+      {
+        "name": "入学要求",
+        "url": "https://www.gs.cuhk.edu.hk/admissions/requirements"
+      },
+      {
+        "name": "所需文件",
+        "url": "https://www.gs.cuhk.edu.hk/admissions/documents-required"
+      },
+      {
+        "name": "截止日期",
+        "url": "https://www.gs.cuhk.edu.hk/admissions/application-deadline"
+      }
+    ]
+  },
+  {
+    "universityId": "polyu",
+    "unitId": "polyu-gs",
+    "source": {
+      "id": "polyu-gs-home-20261203",
+      "url": "https://www.polyu.edu.hk/gs/",
+      "originalUrl": "https://www.polyu.edu.hk/gs/",
+      "retrievedUrl": "https://www.polyu.edu.hk/gs/",
+      "title": "香港理工大学研究生院",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "83ac02d095b55e052990323e0858662a491ff8153770e2a773e5bfec89838062",
+      "scope": "官方单位首页及其提供的导航。",
+      "claims": [
+        "提供研究学位申请步骤、要求、截止日期及在线申请入口。"
+      ],
+      "knownIssues": [
+        "仅核读首页。申请条件、日期、公告或课程以实际目标页为准。"
+      ],
+      "discoveredLinks": [
+        "https://www.polyu.edu.hk/gs/prospective-students/how-to-apply/",
+        "https://www.polyu.edu.hk/study/pg/research-postgraduate/admission-requirements-rpg",
+        "https://www.polyu.edu.hk/gs/prospective-students/how-to-apply/application-deadline/",
+        "https://rpgadmission.polyu.edu.hk/"
+      ]
+    },
+    "navigation": [
+      {
+        "name": "申请步骤",
+        "url": "https://www.polyu.edu.hk/gs/prospective-students/how-to-apply/"
+      },
+      {
+        "name": "研究学位入学要求",
+        "url": "https://www.polyu.edu.hk/study/pg/research-postgraduate/admission-requirements-rpg"
+      },
+      {
+        "name": "截止日期",
+        "url": "https://www.polyu.edu.hk/gs/prospective-students/how-to-apply/application-deadline/"
+      },
+      {
+        "name": "在线申请",
+        "url": "https://rpgadmission.polyu.edu.hk/"
+      }
+    ]
+  },
+  {
+    "universityId": "polyu",
+    "unitId": "polyu-cus",
+    "source": {
+      "id": "polyu-cus-home-20261203",
+      "url": "https://www.polyu.edu.hk/cus/",
+      "originalUrl": "https://www.polyu.edu.hk/cus/",
+      "retrievedUrl": "https://www.polyu.edu.hk/cus/",
+      "title": "香港理工大学本科生院",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "34acbe3680ade3aa1042a3babf3f80e81106f8b7d8498ab005635722a341e411",
+      "scope": "官方单位首页及其提供的导航。",
+      "claims": [
+        "提供本科课程框架及通识教育要求。"
+      ],
+      "knownIssues": [
+        "仅核读首页。申请条件、日期、公告或课程以实际目标页为准。"
+      ],
+      "discoveredLinks": [
+        "https://www.polyu.edu.hk/cus/student/4-year-undergraduate-student/curriculum-framework/",
+        "https://www.polyu.edu.hk/cus/student/4-year-undergraduate-student/general-university-requirements/"
+      ]
+    },
+    "navigation": []
+  },
+  {
+    "universityId": "cuhksz",
+    "unitId": "cuhksz-gs",
+    "source": {
+      "id": "cuhksz-gs-home-20261203",
+      "url": "https://gs.cuhk.edu.cn/",
+      "originalUrl": "https://gs.cuhk.edu.cn/",
+      "retrievedUrl": "https://gs.cuhk.edu.cn/",
+      "title": "香港中文大学（深圳）研究生院",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "dd2b8510899e2bd3eb34f9cd709e87f302c17640a0401ec814637403ccafc2ec",
+      "scope": "官方单位首页及其提供的导航。",
+      "claims": [
+        "首页提供研究生申请系统入口。"
+      ],
+      "knownIssues": [
+        "仅核读首页。申请条件、日期、公告或课程以实际目标页为准。"
+      ],
+      "discoveredLinks": [
+        "https://pgapply.cuhk.edu.cn/"
+      ]
+    },
+    "navigation": [
+      {
+        "name": "研究生申请系统",
+        "url": "https://pgapply.cuhk.edu.cn/"
+      }
+    ]
+  },
+  {
+    "universityId": "hkustgz",
+    "unitId": "hkustgz-gs",
+    "source": {
+      "id": "hkustgz-gs-home-20261203",
+      "url": "https://fytgs.hkust-gz.edu.cn/",
+      "originalUrl": "https://fytgs.hkust-gz.edu.cn/",
+      "retrievedUrl": "https://fytgs.hkust-gz.edu.cn/",
+      "title": "香港科技大学（广州）霍英东研究生院",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "361d0236d63af52e03f7ff275b06388440ad004a0b7d4eda662e3cda475982c0",
+      "scope": "官方单位首页及其提供的导航。",
+      "claims": [
+        "提供申请说明、在线申请及研究生项目目录。"
+      ],
+      "knownIssues": [
+        "仅核读首页。申请条件、日期、公告或课程以实际目标页为准。"
+      ],
+      "discoveredLinks": [
+        "https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application",
+        "https://fytgs.hkust-gz.edu.cn/admissions/apply-now",
+        "https://fytgs.hkust-gz.edu.cn/postgraduate-programs/postgraduate-program-catalog"
+      ]
+    },
+    "navigation": [
+      {
+        "name": "提交申请前",
+        "url": "https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application"
+      },
+      {
+        "name": "在线申请",
+        "url": "https://fytgs.hkust-gz.edu.cn/admissions/apply-now"
+      },
+      {
+        "name": "研究生项目目录",
+        "url": "https://fytgs.hkust-gz.edu.cn/postgraduate-programs/postgraduate-program-catalog"
+      }
+    ]
+  }
+]

@@ -310497,6 +310497,130 @@
       "knownIssues": [
         "清单为 BMS2/P 博士网申材料，不作为录取结果或实时名额依据。"
       ]
+    },
+    {
+      "id": "cuhk-gs-home-20261203",
+      "url": "https://www.gs.cuhk.edu.hk/",
+      "originalUrl": "https://www.gs.cuhk.edu.hk/",
+      "retrievedUrl": "https://www.gs.cuhk.edu.hk/",
+      "title": "香港中文大学研究生院",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "fb63b39780b48adfa5c06627ae56eee79dded0900d0f5ad6bf65f4e21bfe7b86",
+      "scope": "官方单位首页及其提供的导航。",
+      "claims": [
+        "提供申请步骤、入学要求、所需文件及截止日期的导航。"
+      ],
+      "knownIssues": [
+        "仅核读首页。申请条件、日期、公告或课程以实际目标页为准。"
+      ],
+      "discoveredLinks": [
+        "https://www.gs.cuhk.edu.hk/admissions/how-to-apply",
+        "https://www.gs.cuhk.edu.hk/admissions/requirements",
+        "https://www.gs.cuhk.edu.hk/admissions/documents-required",
+        "https://www.gs.cuhk.edu.hk/admissions/application-deadline"
+      ]
+    },
+    {
+      "id": "polyu-gs-home-20261203",
+      "url": "https://www.polyu.edu.hk/gs/",
+      "originalUrl": "https://www.polyu.edu.hk/gs/",
+      "retrievedUrl": "https://www.polyu.edu.hk/gs/",
+      "title": "香港理工大学研究生院",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "83ac02d095b55e052990323e0858662a491ff8153770e2a773e5bfec89838062",
+      "scope": "官方单位首页及其提供的导航。",
+      "claims": [
+        "提供研究学位申请步骤、要求、截止日期及在线申请入口。"
+      ],
+      "knownIssues": [
+        "仅核读首页。申请条件、日期、公告或课程以实际目标页为准。"
+      ],
+      "discoveredLinks": [
+        "https://www.polyu.edu.hk/gs/prospective-students/how-to-apply/",
+        "https://www.polyu.edu.hk/study/pg/research-postgraduate/admission-requirements-rpg",
+        "https://www.polyu.edu.hk/gs/prospective-students/how-to-apply/application-deadline/",
+        "https://rpgadmission.polyu.edu.hk/"
+      ]
+    },
+    {
+      "id": "polyu-cus-home-20261203",
+      "url": "https://www.polyu.edu.hk/cus/",
+      "originalUrl": "https://www.polyu.edu.hk/cus/",
+      "retrievedUrl": "https://www.polyu.edu.hk/cus/",
+      "title": "香港理工大学本科生院",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "34acbe3680ade3aa1042a3babf3f80e81106f8b7d8498ab005635722a341e411",
+      "scope": "官方单位首页及其提供的导航。",
+      "claims": [
+        "提供本科课程框架及通识教育要求。"
+      ],
+      "knownIssues": [
+        "仅核读首页。申请条件、日期、公告或课程以实际目标页为准。"
+      ],
+      "discoveredLinks": [
+        "https://www.polyu.edu.hk/cus/student/4-year-undergraduate-student/curriculum-framework/",
+        "https://www.polyu.edu.hk/cus/student/4-year-undergraduate-student/general-university-requirements/"
+      ]
+    },
+    {
+      "id": "cuhksz-gs-home-20261203",
+      "url": "https://gs.cuhk.edu.cn/",
+      "originalUrl": "https://gs.cuhk.edu.cn/",
+      "retrievedUrl": "https://gs.cuhk.edu.cn/",
+      "title": "香港中文大学（深圳）研究生院",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "dd2b8510899e2bd3eb34f9cd709e87f302c17640a0401ec814637403ccafc2ec",
+      "scope": "官方单位首页及其提供的导航。",
+      "claims": [
+        "首页提供研究生申请系统入口。"
+      ],
+      "knownIssues": [
+        "仅核读首页。申请条件、日期、公告或课程以实际目标页为准。"
+      ],
+      "discoveredLinks": [
+        "https://pgapply.cuhk.edu.cn/"
+      ]
+    },
+    {
+      "id": "hkustgz-gs-home-20261203",
+      "url": "https://fytgs.hkust-gz.edu.cn/",
+      "originalUrl": "https://fytgs.hkust-gz.edu.cn/",
+      "retrievedUrl": "https://fytgs.hkust-gz.edu.cn/",
+      "title": "香港科技大学（广州）霍英东研究生院",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "361d0236d63af52e03f7ff275b06388440ad004a0b7d4eda662e3cda475982c0",
+      "scope": "官方单位首页及其提供的导航。",
+      "claims": [
+        "提供申请说明、在线申请及研究生项目目录。"
+      ],
+      "knownIssues": [
+        "仅核读首页。申请条件、日期、公告或课程以实际目标页为准。"
+      ],
+      "discoveredLinks": [
+        "https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application",
+        "https://fytgs.hkust-gz.edu.cn/admissions/apply-now",
+        "https://fytgs.hkust-gz.edu.cn/postgraduate-programs/postgraduate-program-catalog"
+      ]
     }
   ],
   "funding": [
@@ -357515,15 +357639,72 @@
           "name": "Graduate School",
           "kind": "graduate_school",
           "url": "https://www.gs.cuhk.edu.hk/",
-          "entryBodyStatus": "not_read",
-          "readMethod": null,
+          "entryBodyStatus": "body_read",
+          "readMethod": "web_reader",
           "sourceIds": [
-            "academic-map-cuhk-structure"
+            "academic-map-cuhk-structure",
+            "cuhk-gs-home-20261203"
           ],
           "teacherProfilesTotal": null,
           "teacherReviewStatus": "not_applicable",
           "children": [],
-          "staffEntries": []
+          "staffEntries": [],
+          "relatedNavigationGroups": [
+            {
+              "kind": "research_degree_navigation",
+              "title": "研究学位申请入口",
+              "note": "这些链接由研究生院首页提供。申请资格、材料和日期以学校和目标项目的页面为准。",
+              "sourceIds": [
+                "cuhk-gs-home-20261203"
+              ],
+              "entries": [
+                {
+                  "name": "申请步骤",
+                  "url": "https://www.gs.cuhk.edu.hk/admissions/how-to-apply",
+                  "kind": "research_degree_navigation",
+                  "sourceIds": [
+                    "cuhk-gs-home-20261203"
+                  ],
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown"
+                },
+                {
+                  "name": "入学要求",
+                  "url": "https://www.gs.cuhk.edu.hk/admissions/requirements",
+                  "kind": "research_degree_navigation",
+                  "sourceIds": [
+                    "cuhk-gs-home-20261203"
+                  ],
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown"
+                },
+                {
+                  "name": "所需文件",
+                  "url": "https://www.gs.cuhk.edu.hk/admissions/documents-required",
+                  "kind": "research_degree_navigation",
+                  "sourceIds": [
+                    "cuhk-gs-home-20261203"
+                  ],
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown"
+                },
+                {
+                  "name": "截止日期",
+                  "url": "https://www.gs.cuhk.edu.hk/admissions/application-deadline",
+                  "kind": "research_degree_navigation",
+                  "sourceIds": [
+                    "cuhk-gs-home-20261203"
+                  ],
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown"
+                }
+              ]
+            }
+          ]
         }
       ],
       "coverageComplete": false,
@@ -378467,25 +378648,83 @@
           "name": "Graduate School",
           "kind": "graduate_school",
           "url": "https://www.polyu.edu.hk/gs/",
-          "entryBodyStatus": "not_read",
-          "readMethod": null,
+          "entryBodyStatus": "body_read",
+          "readMethod": "web_reader",
           "sourceIds": [
-            "academic-map-polyu-structure"
+            "academic-map-polyu-structure",
+            "polyu-gs-home-20261203"
           ],
           "teacherProfilesTotal": null,
           "teacherReviewStatus": "not_applicable",
           "children": [],
-          "staffEntries": []
+          "staffEntries": [],
+          "relatedNavigationGroups": [
+            {
+              "kind": "research_degree_navigation",
+              "title": "研究学位申请入口",
+              "note": "这些链接由研究生院首页提供。申请资格、材料和日期以学校和目标项目的页面为准。",
+              "sourceIds": [
+                "polyu-gs-home-20261203"
+              ],
+              "entries": [
+                {
+                  "name": "申请步骤",
+                  "url": "https://www.polyu.edu.hk/gs/prospective-students/how-to-apply/",
+                  "kind": "research_degree_navigation",
+                  "sourceIds": [
+                    "polyu-gs-home-20261203"
+                  ],
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown"
+                },
+                {
+                  "name": "研究学位入学要求",
+                  "url": "https://www.polyu.edu.hk/study/pg/research-postgraduate/admission-requirements-rpg",
+                  "kind": "research_degree_navigation",
+                  "sourceIds": [
+                    "polyu-gs-home-20261203"
+                  ],
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown"
+                },
+                {
+                  "name": "截止日期",
+                  "url": "https://www.polyu.edu.hk/gs/prospective-students/how-to-apply/application-deadline/",
+                  "kind": "research_degree_navigation",
+                  "sourceIds": [
+                    "polyu-gs-home-20261203"
+                  ],
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown"
+                },
+                {
+                  "name": "在线申请",
+                  "url": "https://rpgadmission.polyu.edu.hk/",
+                  "kind": "research_degree_navigation",
+                  "sourceIds": [
+                    "polyu-gs-home-20261203"
+                  ],
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "polyu-cus",
           "name": "College of Undergraduate Studies",
           "kind": "undergraduate_college",
           "url": "https://www.polyu.edu.hk/cus/",
-          "entryBodyStatus": "not_read",
-          "readMethod": null,
+          "entryBodyStatus": "body_read",
+          "readMethod": "web_reader",
           "sourceIds": [
-            "academic-map-polyu-structure"
+            "academic-map-polyu-structure",
+            "polyu-cus-home-20261203"
           ],
           "teacherProfilesTotal": null,
           "teacherReviewStatus": "not_applicable",
@@ -389572,15 +389811,39 @@
           "name": "研究生院",
           "kind": "graduate_school",
           "url": "https://gs.cuhk.edu.cn/",
-          "entryBodyStatus": "not_read",
-          "readMethod": null,
+          "entryBodyStatus": "body_read",
+          "readMethod": "web_reader",
           "sourceIds": [
-            "academic-map-cuhksz-structure"
+            "academic-map-cuhksz-structure",
+            "cuhksz-gs-home-20261203"
           ],
           "teacherProfilesTotal": null,
           "teacherReviewStatus": "not_applicable",
           "children": [],
-          "staffEntries": []
+          "staffEntries": [],
+          "relatedNavigationGroups": [
+            {
+              "kind": "research_degree_navigation",
+              "title": "研究学位申请入口",
+              "note": "这些链接由研究生院首页提供。申请资格、材料和日期以学校和目标项目的页面为准。",
+              "sourceIds": [
+                "cuhksz-gs-home-20261203"
+              ],
+              "entries": [
+                {
+                  "name": "研究生申请系统",
+                  "url": "https://pgapply.cuhk.edu.cn/",
+                  "kind": "research_degree_navigation",
+                  "sourceIds": [
+                    "cuhksz-gs-home-20261203"
+                  ],
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown"
+                }
+              ]
+            }
+          ]
         }
       ],
       "coverageComplete": false,
@@ -394064,15 +394327,61 @@
           "name": "研究生院",
           "kind": "graduate_school",
           "url": "https://fytgs.hkust-gz.edu.cn/",
-          "entryBodyStatus": "not_read",
-          "readMethod": null,
+          "entryBodyStatus": "body_read",
+          "readMethod": "web_reader",
           "sourceIds": [
-            "academic-map-hkustgz-structure"
+            "academic-map-hkustgz-structure",
+            "hkustgz-gs-home-20261203"
           ],
           "teacherProfilesTotal": null,
           "teacherReviewStatus": "not_applicable",
           "children": [],
-          "staffEntries": []
+          "staffEntries": [],
+          "relatedNavigationGroups": [
+            {
+              "kind": "research_degree_navigation",
+              "title": "研究学位申请入口",
+              "note": "这些链接由研究生院首页提供。申请资格、材料和日期以学校和目标项目的页面为准。",
+              "sourceIds": [
+                "hkustgz-gs-home-20261203"
+              ],
+              "entries": [
+                {
+                  "name": "提交申请前",
+                  "url": "https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application",
+                  "kind": "research_degree_navigation",
+                  "sourceIds": [
+                    "hkustgz-gs-home-20261203"
+                  ],
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown"
+                },
+                {
+                  "name": "在线申请",
+                  "url": "https://fytgs.hkust-gz.edu.cn/admissions/apply-now",
+                  "kind": "research_degree_navigation",
+                  "sourceIds": [
+                    "hkustgz-gs-home-20261203"
+                  ],
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown"
+                },
+                {
+                  "name": "研究生项目目录",
+                  "url": "https://fytgs.hkust-gz.edu.cn/postgraduate-programs/postgraduate-program-catalog",
+                  "kind": "research_degree_navigation",
+                  "sourceIds": [
+                    "hkustgz-gs-home-20261203"
+                  ],
+                  "entryBodyStatus": "not_read",
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown"
+                }
+              ]
+            }
+          ]
         }
       ],
       "coverageComplete": false,
@@ -396297,5 +396606,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:e320a51e99de0ec55f653a9f241eee8a6d6604e459dc484ffcf855e09a8727a3"
+  "snapshotId": "sha256:7ee882bf06fd13a3bde20415c0cd91223010aaf89d836800ebd67b5643f02231"
 }
