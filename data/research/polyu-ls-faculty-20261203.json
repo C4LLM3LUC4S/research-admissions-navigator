@@ -1,0 +1,1960 @@
+{
+  "collegeUnitId": "polyu-7",
+  "sources": [
+    {
+      "id": "polyu-ls-academic-staff-dir-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/",
+      "title": "港理工生命科学学系（LS）· Academic Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5c08cbceb4409cdf6232f9a2a97acba6732dcf28020d996f5f553eee3b7b4875",
+      "scope": "学系官网 Academic Staff 页面共 30 位教职人员：25 位教授系列/研究助理教授/实务教授已逐页核读并入库，其余 5 位教学及课程行政人员（未列研究概述）在名录中保留未入库状态。",
+      "claims": [
+        "官网 Academic Staff 页面共列 30 位人员；25 位具研究概述的教授/研究/实务系列官方个人页已实读入库，5 位教学及行政人员暂标未读。"
+      ],
+      "knownIssues": [
+        "名录列名、研究助理教授及实务教授岗位均不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-chow-mc-larry/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-xing-bengang/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-yx/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-terence-lee/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-yao-zhong-ping/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-leung-yc-thomas/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-xin/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhou-lei/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-chua-song-lin/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-keng-w-vincent/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ko-cb-ben/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ma-cong/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-wong-wing-leung/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-qian/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-li-xiuyuan/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-mu-quanhua/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-tai-cs-william/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-tan-zhiwu/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-wong-tsun-ting-clarence/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ye-chang/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-yu-xiulian/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/dr-ng-chuek-chi/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/dr-yang-xian/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-pele-chong/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/prof-raymond-yeung/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/dr-ho-cf-susan/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/dr-cheung-cm/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/dr-yan-sau-woon-clare/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/dr-wong-wai-ting/",
+        "https://www.polyu.edu.hk/ls/people/academic-staff/mr-chan-chung-yan-alex/"
+      ]
+    },
+    {
+      "id": "polyu-ls-larry-chow-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-chow-mc-larry/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-chow-mc-larry/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-chow-mc-larry/",
+      "title": "港理工生命科学学系 · CHOW, Ming-cheung Larry 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "26daa79d9d59a6f40117ff4b12ab3b8856bb0173b8f54e05e3e63fc60ad3cc69",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Interim Head (LS) & Professor；研究癌症与寄生虫病耐药分子机制，以及逆转耐药性的小分子药物早期设计。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-bengang-xing-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-xing-bengang/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-xing-bengang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-xing-bengang/",
+      "title": "港理工生命科学学系 · XING, Bengang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c57befee96bef0d3b5c0f8865d67516e8b200cee33fafeb3ab098d77ae31c84a",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Chair Professor of Chemical Biology (Global STEM Professorship Scheme)；研究化学生物学、分子探针与生物成像、生物医学标记、分子治疗及纳米诊疗一体化。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-yanxiang-zhao-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-yx/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-yx/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-yx/",
+      "title": "港理工生命科学学系 · ZHAO, Yanxiang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a4d7827b5abddd6afabaa4008df9cf3d69ce7648231412bd11d9c8eba4ca0cc4",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Associate Head (LS) & Chair Professor of Biochemistry and Biotechnology；研究重要细胞信号蛋白及蛋白复合物在响应环境刺激、调控细胞稳态与发育中的结构与功能机制。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-terence-lee-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-terence-lee/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-terence-lee/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-terence-lee/",
+      "title": "港理工生命科学学系 · LEE, Kin-wah Terence 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9504d16a584749764082da0d40b200fe43c540a9c1e668e32fd36b30ee1bb391",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Associate Head (LS) & Professor；以肝细胞癌（HCC）为模型开展转化肿瘤研究，聚焦肝肿瘤干细胞识别、微环境互作及靶向治疗。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-zhongping-yao-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-yao-zhong-ping/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-yao-zhong-ping/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-yao-zhong-ping/",
+      "title": "港理工生命科学学系 · YAO, Zhongping 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0860d538cff3fe956f2b74d39b502a22d8dae402b3a196b31897035575847854",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Associate Head (LS) & Professor；开发并应用质谱（MS）交叉方法，解决化学、生物学、药学、医学、信息科学与食品科学中的基础与应用问题。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-thomas-leung-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-leung-yc-thomas/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-leung-yc-thomas/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-leung-yc-thomas/",
+      "title": "港理工生命科学学系 · LEUNG, Yun-chung Thomas 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2673d2fd7341da987fff3430568214e00994cb9b8791d1902007962d518ef028",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Lo Ka Chung Charitable Foundation Professor in Pharmaceutical Sciences & Professor；研究基于蛋白质工程与化学生物学的抗癌药物理性设计，以及面向药物发现的超快生物传感器设计。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-xin-zhao-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-xin/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-xin/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-xin/",
+      "title": "港理工生命科学学系 · ZHAO, Xin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "494778cce3e012b764a89a26f92115981e545b1d884615d584d98c2d6b18959b",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Limin Young Scholar in Biomaterials and Tissue Engineering & Professor；研究转化再生医学，融合材料科学、细胞生物学、工程与医学手段调控细胞微环境并推动组织修复。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-lei-zhou-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhou-lei/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhou-lei/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhou-lei/",
+      "title": "港理工生命科学学系 · ZHOU, Lei 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6e9bced12c29279b308632fdc6844de51f7ec531a0f9fc663993c2c79dde06b7",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Professor；研究基于质谱的蛋白质组学与代谢组学，关联分子跨组学特征与临床表型以发现疾病生物标志物与新靶点。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-song-lin-chua-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-chua-song-lin/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-chua-song-lin/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-chua-song-lin/",
+      "title": "港理工生命科学学系 · CHUA, Song-lin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1504733635d9cede87941cac9c43ed4f025ff1c044d07159ac81991a8834bc9e",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Associate Professor；研究微生物生理学以及微生物、宿主与环境之间的复杂互作，衔接基础微生物学与转化应用。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-vincent-keng-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-keng-w-vincent/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-keng-w-vincent/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-keng-w-vincent/",
+      "title": "港理工生命科学学系 · KENG, Wee-keong Vincent 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c6795513ed0f44b0d34a38ff5299384ad06ba8f129a9fcd6138ddf6c216da39d",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Associate Professor；研究多种人类癌症的遗传与分子机制，推动疾病预防、诊断与有效治疗方案的转化。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-ben-ko-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ko-cb-ben/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ko-cb-ben/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ko-cb-ben/",
+      "title": "港理工生命科学学系 · KO, Chi-bun Ben 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f0cd0309b443358557b3c920aee63f197e1393faa7173b3e051ada87e99b76b9",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Associate Professor；研究化学生物学与多组学解析天然产物靶点、肝细胞癌药物发现与机制以及细胞渗透压适应机制。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-cong-ma-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ma-cong/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ma-cong/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ma-cong/",
+      "title": "港理工生命科学学系 · MA, Cong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d683e2684a58cc86797dc30f59ee3f91b86b48106c4d3f41b1aaf119b1c93e5a",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Associate Professor；结合化学、生物学与计算方法开展药物化学、人工智能驱动药物设计及创新诊断与治疗工具研发。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-wing-leung-wong-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-wong-wing-leung/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-wong-wing-leung/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-wong-wing-leung/",
+      "title": "港理工生命科学学系 · WONG, Wing-leung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b3f47f3c7a503b8a874c6fdcb2b0a04c285482ec1771e2314af7c19a5bca2940",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Associate Professor；开发靶向G-四链体等非经典RNA/DNA二级结构及NDM-1、FtsZ等关键细菌蛋白靶点的新型荧光小分子配体。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-qian-zhao-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-qian/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-qian/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-qian/",
+      "title": "港理工生命科学学系 · ZHAO, Qian 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "936f2f54eb8a092aad18fde2b8998c48c2ad11e3da31a1e9d7b3bc41529aa79b",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Associate Professor；系统发现与表征sORF编码的新型天然肽与免疫肽，并开发新一代化学蛋白质组学与多组学方法。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-xiuyuan-li-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-li-xiuyuan/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-li-xiuyuan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-li-xiuyuan/",
+      "title": "港理工生命科学学系 · LI, Xiuyuan Ted 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3bb68c18b27015a7254411b2805b37da41d30a720d90dc34e611c7f85119fcc7",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Assistant Professor (Presidential Young Scholar)；开发神经受体原位可视化化学生物学探针、难成药膜蛋白抗体与多肽工程，并结合冷冻关联成像与多组学解析突触机制。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-quanhua-mu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-mu-quanhua/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-mu-quanhua/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-mu-quanhua/",
+      "title": "港理工生命科学学系 · MU, Quanhua 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6840443517a997f0f0ada2a5ddd31c319c273db1246599ed05d6cf5c359a3f42",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Assistant Professor；开发与应用生物信息学及癌症多组学计算方法，揭示调控肿瘤进展与药物响应的关键因子以推进精准诊疗。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-william-tai-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-tai-cs-william/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-tai-cs-william/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-tai-cs-william/",
+      "title": "港理工生命科学学系 · TAI, Chi-shing William 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "887b3149f605060a529946ebf38c66ae6c47e3102ac0e0fc787a28a21d07af51",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Assistant Professor；研究天然化合物与益生菌的抗癌抗炎临床前研发、外泌体在癌症与炎症发病中的作用及BK多瘤病毒机制。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-zhiwu-tan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-tan-zhiwu/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-tan-zhiwu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-tan-zhiwu/",
+      "title": "港理工生命科学学系 · TAN, Zhiwu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e636221d4af6b4b6b12cfff0c10eebb9faee7d4ff1a95f738105ca17b01eb98c",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Assistant Professor；研究T细胞介导抗肿瘤保护与治疗性免疫的分子与细胞机制，并据此开发新型癌症免疫疗法。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-clarence-wong-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-wong-tsun-ting-clarence/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-wong-tsun-ting-clarence/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-wong-tsun-ting-clarence/",
+      "title": "港理工生命科学学系 · WONG, Tsun-ting Clarence 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a18d0074e11aad3db86dadb91cce39a8fcf7912c9d1827e0895b89fb531b2a5f",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Assistant Professor；运用先进多肽与蛋白质化学调控生物系统，开发免疫治疗用多功能抗体及细胞治疗的化学调控策略。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-chang-ye-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ye-chang/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ye-chang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ye-chang/",
+      "title": "港理工生命科学学系 · YE, Chang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "279969529153eba84d577e4c2000ff8859643173038d202285b616ae995062f9",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Assistant Professor (Presidential Young Scholar)；解码表观遗传标记、RNA结构与细胞谱系等生物系统动态信息，开发基于化学生物学的高精度测序技术。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-xiulian-yu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-yu-xiulian/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-yu-xiulian/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-yu-xiulian/",
+      "title": "港理工生命科学学系 · YU, Xiulian 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cdb35d2894e288ac5e485b8e78594ff1ac6ffd96658ab4ede8900d7899db7f1a",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Assistant Professor；运用冷冻电镜（cryoEM）、冷冻电子断层扫描（cryoET）等结构生物学技术研究宿主防御与病原体入侵中的成孔蛋白分子机制。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-cheuk-chi-ng-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/dr-ng-chuek-chi/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/dr-ng-chuek-chi/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/dr-ng-chuek-chi/",
+      "title": "港理工生命科学学系 · NG, Cheuk-chi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c012c91865e54d56f656da5816da2ac323527acf66a430f7ba19e58774f5bcda",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究质谱分析、多肽库构建以及基于蛋白质/多肽序列编码的分子数据存储技术（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-xian-yang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/dr-yang-xian/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/dr-yang-xian/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/dr-yang-xian/",
+      "title": "港理工生命科学学系 · YANG, Xian 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "245c27eac8550a538e553fefbbe8893cb0865ef7c2443a3928902d0a808f10ad",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Research Assistant Professor；研究布氏锥虫Shelterin复合物的生物化学与结构特征，阐明其维持端粒完整性及调控VSG表面蛋白转换的机制（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-pele-chong-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-pele-chong/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-pele-chong/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-pele-chong/",
+      "title": "港理工生命科学学系 · CHONG, Choi-sing Pele 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2ffafbba8eb6cb6ea71e78fe6505425dc3aead423bc981f9503678a50844fca5",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Professor of Practice (Biotechnology)；研究先进疗法制品（ATP）与生物制剂研发、生产质量保证与生物技术转化实务（实务教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-ls-raymond-yeung-profile-20261203",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-raymond-yeung/",
+      "originalUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-raymond-yeung/",
+      "retrievedUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-raymond-yeung/",
+      "title": "港理工生命科学学系 · YEUNG, Hung-to Raymond 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "59493adc4cce1f3261e0963f3fd9d8ea8367b935f77645f2da0c7410f4ce5feb",
+      "scope": "学系官方个人页列出的任职及 Research Overview / Research Interests。",
+      "claims": [
+        "Professor of Practice (Biotechnology)；研究药物研发生产力与效率机制，以及人工智能在生物技术与制药工业中的应用（实务教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "polyu-ls-academic-staff",
+      "universityId": "polyu",
+      "unit": "生命科学学系（LS）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/",
+      "sourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Academic Staff 页面 30 位人员已完整登记：25 位教授/研究/实务系列已逐页核读并入库，其余 5 位教学及课程行政人员（个人页无研究概述）留待后续核查。",
+      "profileLinksObserved": 30,
+      "census": {
+        "observedTotal": 30,
+        "profilesRead": 25,
+        "profilesFailed": 5,
+        "pendingReasonCounts": {
+          "not_read": 5
+        },
+        "entries": [
+          {
+            "name": "CHOW, Ming-cheung Larry",
+            "directoryPosition": "Interim Head (LS) & Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-chow-mc-larry/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-larry-chow-profile-20261203",
+            "facultyId": "polyu-ls-larry-chow"
+          },
+          {
+            "name": "XING, Bengang",
+            "directoryPosition": "Chair Professor of Chemical Biology (Global STEM Professorship Scheme)",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-xing-bengang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-bengang-xing-profile-20261203",
+            "facultyId": "polyu-ls-bengang-xing"
+          },
+          {
+            "name": "ZHAO, Yanxiang",
+            "directoryPosition": "Associate Head (LS) & Chair Professor of Biochemistry and Biotechnology",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-yx/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-yanxiang-zhao-profile-20261203",
+            "facultyId": "polyu-ls-yanxiang-zhao"
+          },
+          {
+            "name": "LEE, Kin-wah Terence",
+            "directoryPosition": "Associate Head (LS) & Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-terence-lee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-terence-lee-profile-20261203",
+            "facultyId": "polyu-ls-terence-lee"
+          },
+          {
+            "name": "YAO, Zhongping",
+            "directoryPosition": "Associate Head (LS) & Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-yao-zhong-ping/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-zhongping-yao-profile-20261203",
+            "facultyId": "polyu-ls-zhongping-yao"
+          },
+          {
+            "name": "LEUNG, Yun-chung Thomas",
+            "directoryPosition": "Lo Ka Chung Charitable Foundation Professor in Pharmaceutical Sciences & Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-leung-yc-thomas/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-thomas-leung-profile-20261203",
+            "facultyId": "polyu-ls-thomas-leung"
+          },
+          {
+            "name": "ZHAO, Xin",
+            "directoryPosition": "Limin Young Scholar in Biomaterials and Tissue Engineering & Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-xin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-xin-zhao-profile-20261203",
+            "facultyId": "polyu-ls-xin-zhao"
+          },
+          {
+            "name": "ZHOU, Lei",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhou-lei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-lei-zhou-profile-20261203",
+            "facultyId": "polyu-ls-lei-zhou"
+          },
+          {
+            "name": "CHUA, Song-lin",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-chua-song-lin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-song-lin-chua-profile-20261203",
+            "facultyId": "polyu-ls-song-lin-chua"
+          },
+          {
+            "name": "KENG, Wee-keong Vincent",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-keng-w-vincent/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-vincent-keng-profile-20261203",
+            "facultyId": "polyu-ls-vincent-keng"
+          },
+          {
+            "name": "KO, Chi-bun Ben",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ko-cb-ben/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-ben-ko-profile-20261203",
+            "facultyId": "polyu-ls-ben-ko"
+          },
+          {
+            "name": "MA, Cong",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ma-cong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-cong-ma-profile-20261203",
+            "facultyId": "polyu-ls-cong-ma"
+          },
+          {
+            "name": "WONG, Wing-leung",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-wong-wing-leung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-wing-leung-wong-profile-20261203",
+            "facultyId": "polyu-ls-wing-leung-wong"
+          },
+          {
+            "name": "ZHAO, Qian",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-qian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-qian-zhao-profile-20261203",
+            "facultyId": "polyu-ls-qian-zhao"
+          },
+          {
+            "name": "LI, Xiuyuan Ted",
+            "directoryPosition": "Assistant Professor (Presidential Young Scholar)",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-li-xiuyuan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-xiuyuan-li-profile-20261203",
+            "facultyId": "polyu-ls-xiuyuan-li"
+          },
+          {
+            "name": "MU, Quanhua",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-mu-quanhua/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-quanhua-mu-profile-20261203",
+            "facultyId": "polyu-ls-quanhua-mu"
+          },
+          {
+            "name": "TAI, Chi-shing William",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-tai-cs-william/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-william-tai-profile-20261203",
+            "facultyId": "polyu-ls-william-tai"
+          },
+          {
+            "name": "TAN, Zhiwu",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-tan-zhiwu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-zhiwu-tan-profile-20261203",
+            "facultyId": "polyu-ls-zhiwu-tan"
+          },
+          {
+            "name": "WONG, Tsun-ting Clarence",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-wong-tsun-ting-clarence/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-clarence-wong-profile-20261203",
+            "facultyId": "polyu-ls-clarence-wong"
+          },
+          {
+            "name": "YE, Chang",
+            "directoryPosition": "Assistant Professor (Presidential Young Scholar)",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ye-chang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-chang-ye-profile-20261203",
+            "facultyId": "polyu-ls-chang-ye"
+          },
+          {
+            "name": "YU, Xiulian",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-yu-xiulian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-xiulian-yu-profile-20261203",
+            "facultyId": "polyu-ls-xiulian-yu"
+          },
+          {
+            "name": "NG, Cheuk-chi",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/dr-ng-chuek-chi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-cheuk-chi-ng-profile-20261203",
+            "facultyId": "polyu-ls-cheuk-chi-ng"
+          },
+          {
+            "name": "YANG, Xian",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/dr-yang-xian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-xian-yang-profile-20261203",
+            "facultyId": "polyu-ls-xian-yang"
+          },
+          {
+            "name": "CHONG, Choi-sing Pele",
+            "directoryPosition": "Professor of Practice (Biotechnology)",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-pele-chong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-pele-chong-profile-20261203",
+            "facultyId": "polyu-ls-pele-chong"
+          },
+          {
+            "name": "YEUNG, Hung-to Raymond",
+            "directoryPosition": "Professor of Practice (Biotechnology)",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-raymond-yeung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-ls-raymond-yeung-profile-20261203",
+            "facultyId": "polyu-ls-raymond-yeung"
+          },
+          {
+            "name": "HO, Chi-fong Susan",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/dr-ho-cf-susan/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "CHEUNG, Ching-mei Chartia",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/dr-cheung-cm/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "YAN, Sau-woon Clare",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/dr-yan-sau-woon-clare/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "WONG, Wai-ting",
+            "directoryPosition": "Instructor",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/dr-wong-wai-ting/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "CHAN, Chung-yan Alex",
+            "directoryPosition": "Programme Officer",
+            "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/mr-chan-chung-yan-alex/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "生命科学学系（LS）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/ls/people/academic-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "scopeNote": "30 位人员中 25 位教授/研究/实务系列已逐页核读入库，5 位教学及行政人员暂标未读；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "polyu-ls-larry-chow",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "CHOW, Ming-cheung Larry",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Interim Head (LS) & Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-chow-mc-larry/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-chow-mc-larry/",
+      "summary": "研究癌症与寄生虫病耐药分子机制，以及逆转耐药性的小分子药物早期设计。",
+      "researchKeywords": [
+        "Drug resistance",
+        "Cancer biology",
+        "Parasitic diseases",
+        "Small molecule drug design",
+        "癌症耐药机制",
+        "寄生虫耐药",
+        "药物设计"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-ls-larry-chow-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-larry-chow-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-larry-chow-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-bengang-xing",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "XING, Bengang",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Chair Professor of Chemical Biology (Global STEM Professorship Scheme)",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-xing-bengang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-xing-bengang/",
+      "summary": "研究化学生物学、分子探针与生物成像、生物医学标记、分子治疗及纳米诊疗一体化。",
+      "researchKeywords": [
+        "Chemical biology",
+        "Molecular probes and imaging",
+        "Biomedical labeling",
+        "Molecular therapy",
+        "Nano-theranostics",
+        "化学生物学",
+        "分子成像",
+        "纳米诊疗"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "物理与化学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-ls-bengang-xing-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-bengang-xing-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-bengang-xing-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-yanxiang-zhao",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "ZHAO, Yanxiang",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Associate Head (LS) & Chair Professor of Biochemistry and Biotechnology",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-yx/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-yx/",
+      "summary": "研究重要细胞信号蛋白及蛋白复合物在响应环境刺激、调控细胞稳态与发育中的结构与功能机制。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Biotechnology",
+        "Cellular signaling proteins",
+        "Cellular homeostasis",
+        "Protein complexes",
+        "生物化学",
+        "细胞信号调控",
+        "蛋白复合物"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "polyu-ls-yanxiang-zhao-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-yanxiang-zhao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-yanxiang-zhao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-terence-lee",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "LEE, Kin-wah Terence",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Associate Head (LS) & Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-terence-lee/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-terence-lee/",
+      "summary": "以肝细胞癌（HCC）为模型开展转化肿瘤研究，聚焦肝肿瘤干细胞识别、微环境互作及靶向治疗。",
+      "researchKeywords": [
+        "Translational cancer research",
+        "Hepatocellular carcinoma",
+        "Liver tumor-initiating cells",
+        "Tumor microenvironment",
+        "肝癌转化医学",
+        "肿瘤微环境",
+        "靶向治疗"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-ls-terence-lee-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-terence-lee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-terence-lee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-zhongping-yao",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "YAO, Zhongping",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Associate Head (LS) & Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-yao-zhong-ping/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-yao-zhong-ping/",
+      "summary": "开发并应用质谱（MS）交叉方法，解决化学、生物学、药学、医学、信息科学与食品科学中的基础与应用问题。",
+      "researchKeywords": [
+        "Mass spectrometry",
+        "Analytical chemistry",
+        "Proteomics",
+        "Chemical biology",
+        "Biomedical analysis",
+        "质谱分析",
+        "蛋白质组学",
+        "分析化学"
+      ],
+      "topics": [
+        "物理与化学",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "polyu-ls-zhongping-yao-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-zhongping-yao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-zhongping-yao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-thomas-leung",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "LEUNG, Yun-chung Thomas",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Lo Ka Chung Charitable Foundation Professor in Pharmaceutical Sciences & Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-leung-yc-thomas/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-leung-yc-thomas/",
+      "summary": "研究基于蛋白质工程与化学生物学的抗癌药物理性设计，以及面向药物发现的超快生物传感器设计。",
+      "researchKeywords": [
+        "Protein engineering",
+        "Chemical biology",
+        "Cancer drug design",
+        "Ultrafast biosensors",
+        "Drug discovery",
+        "蛋白质工程",
+        "抗癌药物设计",
+        "生物传感器"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "polyu-ls-thomas-leung-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-thomas-leung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-thomas-leung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-xin-zhao",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "ZHAO, Xin",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Limin Young Scholar in Biomaterials and Tissue Engineering & Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-xin/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-xin/",
+      "summary": "研究转化再生医学，融合材料科学、细胞生物学、工程与医学手段调控细胞微环境并推动组织修复。",
+      "researchKeywords": [
+        "Translational regenerative medicine",
+        "Biomaterials",
+        "Tissue engineering",
+        "Cell microenvironment",
+        "生物材料",
+        "组织工程",
+        "再生医学"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "polyu-ls-xin-zhao-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-xin-zhao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-xin-zhao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-lei-zhou",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "ZHOU, Lei",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhou-lei/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhou-lei/",
+      "summary": "研究基于质谱的蛋白质组学与代谢组学，关联分子跨组学特征与临床表型以发现疾病生物标志物与新靶点。",
+      "researchKeywords": [
+        "Mass spectrometry",
+        "Proteomics",
+        "Metabolomics",
+        "Disease biomarkers",
+        "Multi-omics",
+        "蛋白质组学",
+        "代谢组学",
+        "疾病生物标志物"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-ls-lei-zhou-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-lei-zhou-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-lei-zhou-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-song-lin-chua",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "CHUA, Song-lin",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-chua-song-lin/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-chua-song-lin/",
+      "summary": "研究微生物生理学以及微生物、宿主与环境之间的复杂互作，衔接基础微生物学与转化应用。",
+      "researchKeywords": [
+        "Microbial physiology",
+        "Host-microbe interactions",
+        "Microbiology",
+        "Antimicrobial resistance",
+        "微生物学",
+        "宿主-微生物互作"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "polyu-ls-song-lin-chua-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-song-lin-chua-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-song-lin-chua-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-vincent-keng",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "KENG, Wee-keong Vincent",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-keng-w-vincent/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-keng-w-vincent/",
+      "summary": "研究多种人类癌症的遗传与分子机制，推动疾病预防、诊断与有效治疗方案的转化。",
+      "researchKeywords": [
+        "Cancer genetics",
+        "Molecular oncology",
+        "Cancer prevention and therapy",
+        "癌症遗传学",
+        "肿瘤分子机制"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-ls-vincent-keng-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-vincent-keng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-vincent-keng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-ben-ko",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "KO, Chi-bun Ben",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ko-cb-ben/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ko-cb-ben/",
+      "summary": "研究化学生物学与多组学解析天然产物靶点、肝细胞癌药物发现与机制以及细胞渗透压适应机制。",
+      "researchKeywords": [
+        "Natural product target elucidation",
+        "Chemical biology",
+        "Multi-omics",
+        "Hepatocellular carcinoma",
+        "Cellular tonicity adaptation",
+        "天然产物靶点",
+        "肝癌药物发现"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "polyu-ls-ben-ko-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-ben-ko-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-ben-ko-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-cong-ma",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "MA, Cong",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ma-cong/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ma-cong/",
+      "summary": "结合化学、生物学与计算方法开展药物化学、人工智能驱动药物设计及创新诊断与治疗工具研发。",
+      "researchKeywords": [
+        "Medicinal chemistry",
+        "AI-driven drug design",
+        "Therapeutics and diagnostics",
+        "Computational drug discovery",
+        "药物化学",
+        "AI药物设计"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "物理与化学",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-ls-cong-ma-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-cong-ma-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-cong-ma-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-wing-leung-wong",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "WONG, Wing-leung",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-wong-wing-leung/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-wong-wing-leung/",
+      "summary": "开发靶向G-四链体等非经典RNA/DNA二级结构及NDM-1、FtsZ等关键细菌蛋白靶点的新型荧光小分子配体。",
+      "researchKeywords": [
+        "Fluorescent small-molecule ligands",
+        "G-quadruplexes",
+        "Nucleic acid targeting",
+        "Antibacterial targets",
+        "荧光探针",
+        "核酸二级结构",
+        "抗菌药物靶点"
+      ],
+      "topics": [
+        "物理与化学",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "polyu-ls-wing-leung-wong-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-wing-leung-wong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-wing-leung-wong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-qian-zhao",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "ZHAO, Qian",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-qian/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-zhao-qian/",
+      "summary": "系统发现与表征sORF编码的新型天然肽与免疫肽，并开发新一代化学蛋白质组学与多组学方法。",
+      "researchKeywords": [
+        "Natural peptides",
+        "Immunopeptides",
+        "sORF-encoded peptides",
+        "Chemical proteomics",
+        "Multi-omics",
+        "化学蛋白质组学",
+        "免疫肽",
+        "多组学"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "polyu-ls-qian-zhao-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-qian-zhao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-qian-zhao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-xiuyuan-li",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "LI, Xiuyuan Ted",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Assistant Professor (Presidential Young Scholar)",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-li-xiuyuan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-li-xiuyuan/",
+      "summary": "开发神经受体原位可视化化学生物学探针、难成药膜蛋白抗体与多肽工程，并结合冷冻关联成像与多组学解析突触机制。",
+      "researchKeywords": [
+        "Chemical biology probes",
+        "Neural receptors",
+        "Membrane protein antibodies",
+        "Cryogenic correlative imaging",
+        "Synaptic biology",
+        "化学生物学探针",
+        "神经受体成像",
+        "膜蛋白抗体"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "polyu-ls-xiuyuan-li-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-xiuyuan-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-xiuyuan-li-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-quanhua-mu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "MU, Quanhua",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-mu-quanhua/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-mu-quanhua/",
+      "summary": "开发与应用生物信息学及癌症多组学计算方法，揭示调控肿瘤进展与药物响应的关键因子以推进精准诊疗。",
+      "researchKeywords": [
+        "Bioinformatics",
+        "Cancer multi-omics",
+        "Computational biology",
+        "Precision oncology",
+        "Drug response prediction",
+        "生物信息学",
+        "癌症多组学",
+        "精准肿瘤学"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "人工智能",
+        "数据挖掘"
+      ],
+      "sourceIds": [
+        "polyu-ls-quanhua-mu-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-quanhua-mu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-quanhua-mu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-william-tai",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "TAI, Chi-shing William",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-tai-cs-william/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-tai-cs-william/",
+      "summary": "研究天然化合物与益生菌的抗癌抗炎临床前研发、外泌体在癌症与炎症发病中的作用及BK多瘤病毒机制。",
+      "researchKeywords": [
+        "Anti-cancer therapeutics",
+        "Natural compounds and probiotics",
+        "Exosomes",
+        "Inflammatory diseases",
+        "BK polyomavirus",
+        "外泌体",
+        "抗癌天然产物",
+        "益生菌"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-ls-william-tai-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-william-tai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-william-tai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-zhiwu-tan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "TAN, Zhiwu",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-tan-zhiwu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-tan-zhiwu/",
+      "summary": "研究T细胞介导抗肿瘤保护与治疗性免疫的分子与细胞机制，并据此开发新型癌症免疫疗法。",
+      "researchKeywords": [
+        "T cell immunity",
+        "Cancer immunotherapy",
+        "Tumor immunology",
+        "Cellular immunology",
+        "T细胞免疫",
+        "癌症免疫治疗"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-ls-zhiwu-tan-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-zhiwu-tan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-zhiwu-tan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-clarence-wong",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "WONG, Tsun-ting Clarence",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-wong-tsun-ting-clarence/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-wong-tsun-ting-clarence/",
+      "summary": "运用先进多肽与蛋白质化学调控生物系统，开发免疫治疗用多功能抗体及细胞治疗的化学调控策略。",
+      "researchKeywords": [
+        "Peptide and protein chemistry",
+        "Multifunctional antibodies",
+        "Immunotherapy",
+        "Cell-based therapeutics",
+        "多肽与蛋白化学",
+        "多功能抗体",
+        "免疫治疗"
+      ],
+      "topics": [
+        "物理与化学",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "polyu-ls-clarence-wong-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-clarence-wong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-clarence-wong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-chang-ye",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "YE, Chang",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Assistant Professor (Presidential Young Scholar)",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ye-chang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-ye-chang/",
+      "summary": "解码表观遗传标记、RNA结构与细胞谱系等生物系统动态信息，开发基于化学生物学的高精度测序技术。",
+      "researchKeywords": [
+        "Epigenetics",
+        "RNA structure",
+        "Cell lineage tracing",
+        "Chemical biology sequencing",
+        "表观遗传学",
+        "RNA结构",
+        "高通量测序技术"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "polyu-ls-chang-ye-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-chang-ye-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-chang-ye-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-xiulian-yu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "YU, Xiulian",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-yu-xiulian/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-yu-xiulian/",
+      "summary": "运用冷冻电镜（cryoEM）、冷冻电子断层扫描（cryoET）等结构生物学技术研究宿主防御与病原体入侵中的成孔蛋白分子机制。",
+      "researchKeywords": [
+        "Structural biology",
+        "CryoEM",
+        "CryoET",
+        "Pore-forming proteins",
+        "Host-pathogen interaction",
+        "结构生物学",
+        "冷冻电镜",
+        "宿主-病原体互作"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "polyu-ls-xiulian-yu-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-xiulian-yu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-xiulian-yu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-ls-cheuk-chi-ng",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "NG, Cheuk-chi",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/dr-ng-chuek-chi/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/dr-ng-chuek-chi/",
+      "summary": "研究质谱分析、多肽库构建以及基于蛋白质/多肽序列编码的分子数据存储技术（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Mass spectrometry",
+        "Peptide library",
+        "Protein data storage",
+        "质谱分析",
+        "多肽库",
+        "蛋白质数据存储"
+      ],
+      "topics": [
+        "物理与化学",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "polyu-ls-cheuk-chi-ng-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-cheuk-chi-ng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-cheuk-chi-ng-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-ls-xian-yang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "YANG, Xian",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/dr-yang-xian/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/dr-yang-xian/",
+      "summary": "研究布氏锥虫Shelterin复合物的生物化学与结构特征，阐明其维持端粒完整性及调控VSG表面蛋白转换的机制（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Telomere biology",
+        "Shelterin complex",
+        "Trypanosoma brucei",
+        "Structural biochemistry",
+        "端粒生物学",
+        "结构生物化学"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "polyu-ls-xian-yang-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-xian-yang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-xian-yang-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-ls-pele-chong",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "CHONG, Choi-sing Pele",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Professor of Practice (Biotechnology)",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-pele-chong/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-pele-chong/",
+      "summary": "研究先进疗法制品（ATP）与生物制剂研发、生产质量保证与生物技术转化实务（实务教授，指导资格另核）。",
+      "researchKeywords": [
+        "Advanced therapy products",
+        "Biologics development",
+        "Biotechnology manufacturing",
+        "Quality assurance",
+        "先进疗法制品",
+        "生物制剂研发"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "polyu-ls-pele-chong-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-pele-chong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-pele-chong-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Professor of Practice (Biotechnology)，保留原实务教授任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "polyu-ls-raymond-yeung",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-7"
+      ],
+      "name": "YEUNG, Hung-to Raymond",
+      "department": "生命科学学系（Department of Life Sciences）",
+      "directoryRole": "Professor of Practice (Biotechnology)",
+      "profileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-raymond-yeung/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/ls/people/academic-staff/prof-raymond-yeung/",
+      "summary": "研究药物研发生产力与效率机制，以及人工智能在生物技术与制药工业中的应用（实务教授，指导资格另核）。",
+      "researchKeywords": [
+        "Drug R&D productivity",
+        "AI in biotech and pharma",
+        "Biotechnology",
+        "药物研发效率",
+        "人工智能制药"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "polyu-ls-raymond-yeung-profile-20261203",
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-ls-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-ls-raymond-yeung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-ls-raymond-yeung-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Professor of Practice (Biotechnology)，保留原实务教授任职，不推断研究型硕博独立指导资格。"
+    }
+  ]
+}
