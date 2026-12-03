@@ -1,0 +1,3625 @@
+{
+  "collegeUnitId": "polyu-6",
+  "sources": [
+    {
+      "id": "polyu-engl-staff-dir-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/",
+      "title": "港理工英文及传意学系（Department of English and Communication）· Academic Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "93500b558ee2829cd2fdb9d12f8484319243b0912eea43db14992cfd3d68be21",
+      "scope": "学系官网 Academic Staff 页面共 56 条个人页链接已逐页核读（成功读取者入库或关联既有档案，无法访问者保留未读状态）。",
+      "claims": [
+        "官网 Academic Staff 页面共列 56 条个人页链接，已逐页核读可访问之官方个人页原始 HTTP 正文。"
+      ],
+      "knownIssues": [
+        "名录列名及实务教授/教学系列/临床导师/研究助理教授岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.polyu.edu.hk/engl/people/academic-staff/560x860/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/560x860/david-qian--560x860/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/560x860/madhu-560x860/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-amy-suen/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-azar-tajabadi/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-bruce-morrison/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-bruce-xiao-wang/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-christelle-davis/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-dongmei-mo/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-dunn-iii-max-shaw/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-fengkai-liu/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-ganaah-john/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-hassan-nejadghanbar/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-hyejeong-kim/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jane-lockwood/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jin-ying/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jo-shan-fu/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-john-scott-daly/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-julia-chen/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-linda-lin/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-lucas-john-peltonen/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-max-diaz/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-neupane-bastola-madhu/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-ozgehan-ustuk/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-qiaomei-lu/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-rickey-lu/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-sopuruchi-christian-aboh/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-tobias-lee/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-xiang-meng/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/dr-xu-shaoxiong-brian/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-anne-schluter/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-bernadette-m-watson/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-christy-xuyan-qiu/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-david-qian/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-di-zou/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-eric-friginal/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-guangwei-hu/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-howard-giles/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-jenifer-ho/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-john-edwards/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-john-rogers/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-kathleen-ahrens/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-louise-cummings/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-lydia-catedral/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-margo-turnbull/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-ming-curran/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-oktavianus-jeffry/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-paul-baker/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-phoebe-ms-lin/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-phoenix-lam/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-renia-lopez/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-shaofeng-li/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-stefano-occhipinti/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-steve-marshall/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-tony-mcenery/",
+        "https://www.polyu.edu.hk/engl/people/academic-staff/prof-william-dezheng-feng/"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-amy-suen-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-amy-suen/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-amy-suen/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-amy-suen/",
+      "title": "港理工英文及传意学系 · Dr Amy Suen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "da2756edfbd4985a06cc86f9803bbb456f72ba4e6fbf2d91d7ba7009776d8df1",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-azar-tajabadi-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-azar-tajabadi/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-azar-tajabadi/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-azar-tajabadi/",
+      "title": "港理工英文及传意学系 · Dr Azar Tajabadi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "47cf0cf43078b5d20799bf39d6e26b53cf42fa1ec5596312790cc87ac145d2e7",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-bruce-morrison-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-bruce-morrison/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-bruce-morrison/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-bruce-morrison/",
+      "title": "港理工英文及传意学系 · Dr Bruce Morrison 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "60ce5d63692e422671e4e4a554b5b3f0dda40d055b1fc98b54ed5108097b5322",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-bruce-xiao-wang-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-bruce-xiao-wang/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-bruce-xiao-wang/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-bruce-xiao-wang/",
+      "title": "港理工英文及传意学系 · Bruce Xiao Wang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dd29f203aa9644bd6c057765a1f471876fac75b58085acf4a3cea70cc5f20671",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-christelle-davis-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-christelle-davis/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-christelle-davis/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-christelle-davis/",
+      "title": "港理工英文及传意学系 · Dr Christelle Davis 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e005e80a9b557bdb102e31b5a5724ae11d192745e00635c28e271d94fde7d16d",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-dongmei-mo-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-dongmei-mo/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-dongmei-mo/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-dongmei-mo/",
+      "title": "港理工英文及传意学系 · Dr Dongmei Mo 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "74c79de3c44b5325a15679e1c3f8129e9d357c03e65e92aa24b5a5ea33db5931",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-dunn-iii-max-shaw-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-dunn-iii-max-shaw/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-dunn-iii-max-shaw/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-dunn-iii-max-shaw/",
+      "title": "港理工英文及传意学系 · Dr DUNN III Max Shaw 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c79fb7dc4e58dc12709df45adff98becad982c260cfa1fe0ccf222e245e44390",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-fengkai-liu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-fengkai-liu/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-fengkai-liu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-fengkai-liu/",
+      "title": "港理工英文及传意学系 · Dr Fengkai Liu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3a1b8ce1ab7dbab4250b993c23f2fe606079e9337f9983a241d4c4a7e99a6088",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-ganaah-john-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-ganaah-john/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-ganaah-john/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-ganaah-john/",
+      "title": "港理工英文及传意学系 · Dr John Ganaah 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8434c3186ccd2a28e18b8aed0d2a9da0cbf10fcea342785fe4f9d535474e8420",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-hassan-nejadghanbar-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-hassan-nejadghanbar/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-hassan-nejadghanbar/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-hassan-nejadghanbar/",
+      "title": "港理工英文及传意学系 · Dr Hassan Nejadghanbar 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d6a61a66131f09ad59c975fd6cfbde4a2abbf72af764466fbac14be1ca776ebb",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-hyejeong-kim-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-hyejeong-kim/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-hyejeong-kim/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-hyejeong-kim/",
+      "title": "港理工英文及传意学系 · Dr Hyejeong Kim 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f1b267a7b21270f4831ca39d699613a36efff3872496d9201bf6e228818fdd3b",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-jane-lockwood-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jane-lockwood/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jane-lockwood/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jane-lockwood/",
+      "title": "港理工英文及传意学系 · Dr Jane Lockwood 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b55664bbbfe4653b884ded5bc9ab5292da23bbe67eb465717d4bbb302303cdc7",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-jin-ying-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jin-ying/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jin-ying/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jin-ying/",
+      "title": "港理工英文及传意学系 · Dr Blair Ying Jin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "44369a90770b0dc9e64d2bbcecbeee1239a151135b7e71b95661b0f0499c4c37",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-jo-shan-fu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jo-shan-fu/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jo-shan-fu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jo-shan-fu/",
+      "title": "港理工英文及传意学系 · Dr Jo Shan Fu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b248153cd24c96249429b600d610d046b38bde041a33082e7619d0fc5e6328c2",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-john-scott-daly-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-john-scott-daly/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-john-scott-daly/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-john-scott-daly/",
+      "title": "港理工英文及传意学系 · Dr John Scott Daly 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a74c30985a5bea7c258275cee3d34abd9ad00f79caebabc26c1f7eee9fde3d1c",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-julia-chen-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-julia-chen/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-julia-chen/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-julia-chen/",
+      "title": "港理工英文及传意学系 · Dr Julia Chen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "467eeab57513f7f7ada2376697f9513e12edf09f86c7334cd89e50fb38839523",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-linda-lin-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-linda-lin/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-linda-lin/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-linda-lin/",
+      "title": "港理工英文及传意学系 · Dr Linda Lin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "af59c0cd05504a1d1aedefe060a6626b279bfeaaf6fcef05e04dcbb56fea210a",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-lucas-john-peltonen-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-lucas-john-peltonen/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-lucas-john-peltonen/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-lucas-john-peltonen/",
+      "title": "港理工英文及传意学系 · Dr Lucas John Peltonen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c9823b6bf15c856a1735eec44dadf58d882ef949be373935d492eef912be3550",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-max-diaz-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-max-diaz/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-max-diaz/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-max-diaz/",
+      "title": "港理工英文及传意学系 · Dr Max Diaz 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "03c603546b0da58d35cbf10109192c28ca9ad165ba3f4c1cbf183d3266758536",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-neupane-bastola-madhu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-neupane-bastola-madhu/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-neupane-bastola-madhu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-neupane-bastola-madhu/",
+      "title": "港理工英文及传意学系 · Dr Neupane Bastola Madhu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c770f42433f74f2324e1411da0faa721e40bee92b0cca773be9321d048bf2e93",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-ozgehan-ustuk-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-ozgehan-ustuk/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-ozgehan-ustuk/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-ozgehan-ustuk/",
+      "title": "港理工英文及传意学系 · Dr Ozgehan Uştuk 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fb4f5badf3d34752061416bace824a9151a6bbaa7e05bd18226d8e2b0037d7dd",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-qiaomei-lu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-qiaomei-lu/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-qiaomei-lu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-qiaomei-lu/",
+      "title": "港理工英文及传意学系 · Dr Qiaomei Lu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7a06c1576a4f4e35864bdbb00f636dd484c4d9921ff8eb8660c45112839a32b9",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-rickey-lu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-rickey-lu/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-rickey-lu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-rickey-lu/",
+      "title": "港理工英文及传意学系 · Dr Rickey Lu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8d764c7513060a7821b906664154206b4172802b8c9160b43f640d1dc05abca3",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-sopuruchi-christian-aboh-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-sopuruchi-christian-aboh/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-sopuruchi-christian-aboh/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-sopuruchi-christian-aboh/",
+      "title": "港理工英文及传意学系 · Dr Sopuruchi Christian Aboh 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b26e9258ec92c0ebef7099fd498abc9df9657749030cedb2b3dca88a3fd13da7",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-tobias-lee-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-tobias-lee/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-tobias-lee/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-tobias-lee/",
+      "title": "港理工英文及传意学系 · Dr Tobias Lee 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2d9a18ca70dcf69faf479beb06fe91f4413a4d9d3af6b591661733c9877832a1",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-xiang-meng-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-xiang-meng/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-xiang-meng/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-xiang-meng/",
+      "title": "港理工英文及传意学系 · Dr Xiang Meng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f2a4b7e51a46e1635697c082a338635832a422e0513721d9c3fa87da7d4a2fe0",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-dr-xu-shaoxiong-brian-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-xu-shaoxiong-brian/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-xu-shaoxiong-brian/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-xu-shaoxiong-brian/",
+      "title": "港理工英文及传意学系 · Dr Shaoxiong Brian Xu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "299afa75b1cfd03aaa3ab99aea8476b79bc0d1f2b97dee6c08a226ccea980ec0",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-anne-schluter-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-anne-schluter/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-anne-schluter/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-anne-schluter/",
+      "title": "港理工英文及传意学系 · Anne Ambler Schluter 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "90cae97d59ebd8566bac416a167dbf2b65b5a2b02e1fa6c2913b6ac2eeddd5bc",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述："
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-bernadette-m-watson-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-bernadette-m-watson/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-bernadette-m-watson/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-bernadette-m-watson/",
+      "title": "港理工英文及传意学系 · Bernadette Maria Watson 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a339de7fffec57580739d3b19eeccca784b195cc2da52a73b97f8a56fa907ecc",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述："
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-christy-xuyan-qiu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-christy-xuyan-qiu/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-christy-xuyan-qiu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-christy-xuyan-qiu/",
+      "title": "港理工英文及传意学系 · Christy Xuyan Qiu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9acf2184d23939c093fce80532059c09ef331ee56396cab64dd34137988b8ba8",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-david-qian-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-david-qian/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-david-qian/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-david-qian/",
+      "title": "港理工英文及传意学系 · David Qian 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "34319307c60000ab0da89710c930cd287ec31aa1d5bbe95e9312ab7790609171",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-di-zou-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-di-zou/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-di-zou/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-di-zou/",
+      "title": "港理工英文及传意学系 · Di Zou 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "424f2c3a621eec63a1b0b4c67d7bcf088e5b27e528e75c324d2b06e8deaa2ff7",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-eric-friginal-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-eric-friginal/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-eric-friginal/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-eric-friginal/",
+      "title": "港理工英文及传意学系 · Eric Friginal 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "effa0548e08ae79c75055e81fff8cdeea1cbea8d6eedd280df4ace4fd209da92",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-guangwei-hu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-guangwei-hu/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-guangwei-hu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-guangwei-hu/",
+      "title": "港理工英文及传意学系 · Guangwei Hu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ce7a7be7d722bc7887e2e2ba455ac59732c7d6afec7a5df2038b26d392b736eb",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述："
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-howard-giles-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-howard-giles/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-howard-giles/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-howard-giles/",
+      "title": "港理工英文及传意学系 · Howard Giles 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "aea935f64da7878eae0d729f7833b41033bb25e5fc29a69eef5e1ee31c889b92",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-jenifer-ho-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-jenifer-ho/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-jenifer-ho/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-jenifer-ho/",
+      "title": "港理工英文及传意学系 · Jenifer Ho 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e619f7917d2f3e68e773e35e298c03361d71d8cb04eb01eda48a89dedad7528d",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-john-edwards-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-john-edwards/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-john-edwards/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-john-edwards/",
+      "title": "港理工英文及传意学系 · John Edwards 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d6fe7756e3307375038bd87d0a699301bd0954f78b0d041bdd3dd1017c623341",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-john-rogers-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-john-rogers/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-john-rogers/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-john-rogers/",
+      "title": "港理工英文及传意学系 · John Rogers 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b68a3e077043a29084db096478643536263699afd6002c622d5a9998374d7a38",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-kathleen-ahrens-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-kathleen-ahrens/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-kathleen-ahrens/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-kathleen-ahrens/",
+      "title": "港理工英文及传意学系 · Kathleen Ahrens 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2afb12666b661d468be68595bde265f797274de12972efadca9dc23b1a833fa9",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-louise-cummings-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-louise-cummings/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-louise-cummings/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-louise-cummings/",
+      "title": "港理工英文及传意学系 · Louise Cummings 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cbf6ed3379b597f4d4f076e36c25bc7a7e54b7733f4a52cb9b789508413cb3d2",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-lydia-catedral-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-lydia-catedral/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-lydia-catedral/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-lydia-catedral/",
+      "title": "港理工英文及传意学系 · Lydia Catedral 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "99a5cddafb6c600e08b249c2133490cba254e031be948ac7632a813df7c8d550",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-margo-turnbull-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-margo-turnbull/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-margo-turnbull/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-margo-turnbull/",
+      "title": "港理工英文及传意学系 · Margo Louise Turnbull 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "76ac013586a2f1f646ee4899f0a9688f2943be85086e52ce2e07e8e41795a1e3",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述："
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-ming-curran-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-ming-curran/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-ming-curran/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-ming-curran/",
+      "title": "港理工英文及传意学系 · Nate Ming Curran 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ad96ba27ad274a40466bdd34c3577b5bcfd48a4b1e9cd34873059e9750f15f9c",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述："
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-oktavianus-jeffry-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-oktavianus-jeffry/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-oktavianus-jeffry/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-oktavianus-jeffry/",
+      "title": "港理工英文及传意学系 · Jeffry Oktavianus 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7dba1e4a308463dbfe25ace8519042cbda0fb22d4f823e7eaae7052fe0a8a0c5",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-paul-baker-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-paul-baker/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-paul-baker/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-paul-baker/",
+      "title": "港理工英文及传意学系 · Paul Baker 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "32974836d7d1b05ff3e8428276abcbf782fc4e179bf22ea30faf3e9e56ffda10",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-phoebe-ms-lin-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-phoebe-ms-lin/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-phoebe-ms-lin/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-phoebe-ms-lin/",
+      "title": "港理工英文及传意学系 · Phoebe Lin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6dc42edd1d7527c15fc3b8e231a21a1454d70fa5a0103f8cfdd8f005899e181a",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述："
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-phoenix-lam-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-phoenix-lam/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-phoenix-lam/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-phoenix-lam/",
+      "title": "港理工英文及传意学系 · Phoenix Lam 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "94832c979bdaa6e61c7f1cfef4238a2652f2af22fa362372c5bd65425ecf7a6f",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述："
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-renia-lopez-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-renia-lopez/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-renia-lopez/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-renia-lopez/",
+      "title": "港理工英文及传意学系 · Renia Lopez 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "35b0046b0fa2afebfbf1a42c48bcf06d7d29376b44972458075b9290a029714d",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述："
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-shaofeng-li-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-shaofeng-li/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-shaofeng-li/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-shaofeng-li/",
+      "title": "港理工英文及传意学系 · Shaofeng Li 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2254be40616cadadcbabfd9364b057f06995908d0c08749197a161b3acbb3174",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-stefano-occhipinti-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-stefano-occhipinti/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-stefano-occhipinti/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-stefano-occhipinti/",
+      "title": "港理工英文及传意学系 · Stefano Occhipinti 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "be5b5f8281ff6ca3439d49209bd1612ee0587072c37c058330c96fc81de79bcd",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-steve-marshall-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-steve-marshall/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-steve-marshall/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-steve-marshall/",
+      "title": "港理工英文及传意学系 · Steve Marshall 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f2569370a76cfa2070cc42bfa25d4f6410826abbc9286a23441af1ad39d1e139",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-tony-mcenery-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-tony-mcenery/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-tony-mcenery/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-tony-mcenery/",
+      "title": "港理工英文及传意学系 · Anthony Mark McEnery 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "84973734977ecac5c6a0491927b677797777ce0e9d720053f779381b39511477",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-engl-prof-william-dezheng-feng-profile-20261203",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-william-dezheng-feng/",
+      "originalUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-william-dezheng-feng/",
+      "retrievedUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-william-dezheng-feng/",
+      "title": "港理工英文及传意学系 · William Dezheng Feng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "367dce1c869e4fcb0b036ac1118397961f9aeadda56c307dc6b00c91948e27c8",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes B"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "polyu-engl-academic-staff",
+      "universityId": "polyu",
+      "unit": "英文及传意学系（Department of English and Communication）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/",
+      "sourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Academic Staff 页面共 56 条链接：53 位已逐页实读核验入库/关联，3 条未返回正文暂标未读。",
+      "profileLinksObserved": 56,
+      "census": {
+        "observedTotal": 56,
+        "profilesRead": 53,
+        "profilesFailed": 3,
+        "pendingReasonCounts": {
+          "http_fetch_error": 3
+        },
+        "entries": [
+          {
+            "name": "560X860",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/560x860/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人页 HTTP 请求未返回正文（HTTP Error 404: Not Found）。"
+          },
+          {
+            "name": "David Qian  560X860",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/560x860/david-qian--560x860/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人页 HTTP 请求未返回正文（HTTP Error 404: Not Found）。"
+          },
+          {
+            "name": "Madhu 560X860",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/560x860/madhu-560x860/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人页 HTTP 请求未返回正文（HTTP Error 404: Not Found）。"
+          },
+          {
+            "name": "Dr Amy Suen",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-amy-suen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-amy-suen-profile-20261203",
+            "facultyId": "polyu-engl-dr-amy-suen"
+          },
+          {
+            "name": "Dr Azar Tajabadi",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-azar-tajabadi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-azar-tajabadi-profile-20261203",
+            "facultyId": "polyu-engl-dr-azar-tajabadi"
+          },
+          {
+            "name": "Dr Bruce Morrison",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-bruce-morrison/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-bruce-morrison-profile-20261203",
+            "facultyId": "polyu-engl-dr-bruce-morrison"
+          },
+          {
+            "name": "Bruce Xiao Wang",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-bruce-xiao-wang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-bruce-xiao-wang-profile-20261203",
+            "facultyId": "polyu-engl-dr-bruce-xiao-wang"
+          },
+          {
+            "name": "Dr Christelle Davis",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-christelle-davis/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-christelle-davis-profile-20261203",
+            "facultyId": "polyu-engl-dr-christelle-davis"
+          },
+          {
+            "name": "Dr Dongmei Mo",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-dongmei-mo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-dongmei-mo-profile-20261203",
+            "facultyId": "polyu-engl-dr-dongmei-mo"
+          },
+          {
+            "name": "Dr DUNN III Max Shaw",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-dunn-iii-max-shaw/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-dunn-iii-max-shaw-profile-20261203",
+            "facultyId": "polyu-engl-dr-dunn-iii-max-shaw"
+          },
+          {
+            "name": "Dr Fengkai Liu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-fengkai-liu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-fengkai-liu-profile-20261203",
+            "facultyId": "polyu-engl-dr-fengkai-liu"
+          },
+          {
+            "name": "Dr John Ganaah",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-ganaah-john/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-ganaah-john-profile-20261203",
+            "facultyId": "polyu-engl-dr-ganaah-john"
+          },
+          {
+            "name": "Dr Hassan Nejadghanbar",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-hassan-nejadghanbar/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-hassan-nejadghanbar-profile-20261203",
+            "facultyId": "polyu-engl-dr-hassan-nejadghanbar"
+          },
+          {
+            "name": "Dr Hyejeong Kim",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-hyejeong-kim/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-hyejeong-kim-profile-20261203",
+            "facultyId": "polyu-engl-dr-hyejeong-kim"
+          },
+          {
+            "name": "Dr Jane Lockwood",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jane-lockwood/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-jane-lockwood-profile-20261203",
+            "facultyId": "polyu-engl-dr-jane-lockwood"
+          },
+          {
+            "name": "Dr Blair Ying Jin",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jin-ying/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-jin-ying-profile-20261203",
+            "facultyId": "polyu-engl-dr-jin-ying"
+          },
+          {
+            "name": "Dr Jo Shan Fu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jo-shan-fu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-jo-shan-fu-profile-20261203",
+            "facultyId": "polyu-engl-dr-jo-shan-fu"
+          },
+          {
+            "name": "Dr John Scott Daly",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-john-scott-daly/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-john-scott-daly-profile-20261203",
+            "facultyId": "polyu-engl-dr-john-scott-daly"
+          },
+          {
+            "name": "Dr Julia Chen",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-julia-chen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-julia-chen-profile-20261203",
+            "facultyId": "polyu-engl-dr-julia-chen"
+          },
+          {
+            "name": "Dr Linda Lin",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-linda-lin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-linda-lin-profile-20261203",
+            "facultyId": "polyu-engl-dr-linda-lin"
+          },
+          {
+            "name": "Dr Lucas John Peltonen",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-lucas-john-peltonen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-lucas-john-peltonen-profile-20261203",
+            "facultyId": "polyu-engl-dr-lucas-john-peltonen"
+          },
+          {
+            "name": "Dr Max Diaz",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-max-diaz/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-max-diaz-profile-20261203",
+            "facultyId": "polyu-engl-dr-max-diaz"
+          },
+          {
+            "name": "Dr Neupane Bastola Madhu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-neupane-bastola-madhu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-neupane-bastola-madhu-profile-20261203",
+            "facultyId": "polyu-engl-dr-neupane-bastola-madhu"
+          },
+          {
+            "name": "Dr Ozgehan Uştuk",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-ozgehan-ustuk/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-ozgehan-ustuk-profile-20261203",
+            "facultyId": "polyu-engl-dr-ozgehan-ustuk"
+          },
+          {
+            "name": "Dr Qiaomei Lu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-qiaomei-lu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-qiaomei-lu-profile-20261203",
+            "facultyId": "polyu-engl-dr-qiaomei-lu"
+          },
+          {
+            "name": "Dr Rickey Lu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-rickey-lu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-rickey-lu-profile-20261203",
+            "facultyId": "polyu-engl-dr-rickey-lu"
+          },
+          {
+            "name": "Dr Sopuruchi Christian Aboh",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-sopuruchi-christian-aboh/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-sopuruchi-christian-aboh-profile-20261203",
+            "facultyId": "polyu-engl-dr-sopuruchi-christian-aboh"
+          },
+          {
+            "name": "Dr Tobias Lee",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-tobias-lee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-tobias-lee-profile-20261203",
+            "facultyId": "polyu-engl-dr-tobias-lee"
+          },
+          {
+            "name": "Dr Xiang Meng",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-xiang-meng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-xiang-meng-profile-20261203",
+            "facultyId": "polyu-engl-dr-xiang-meng"
+          },
+          {
+            "name": "Dr Shaoxiong Brian Xu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-xu-shaoxiong-brian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-dr-xu-shaoxiong-brian-profile-20261203",
+            "facultyId": "polyu-engl-dr-xu-shaoxiong-brian"
+          },
+          {
+            "name": "Anne Ambler Schluter",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-anne-schluter/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-anne-schluter-profile-20261203",
+            "facultyId": "polyu-engl-prof-anne-schluter"
+          },
+          {
+            "name": "Bernadette Maria Watson",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-bernadette-m-watson/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-bernadette-m-watson-profile-20261203",
+            "facultyId": "polyu-engl-prof-bernadette-m-watson"
+          },
+          {
+            "name": "Christy Xuyan Qiu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-christy-xuyan-qiu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-christy-xuyan-qiu-profile-20261203",
+            "facultyId": "polyu-engl-prof-christy-xuyan-qiu"
+          },
+          {
+            "name": "David Qian",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-david-qian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-david-qian-profile-20261203",
+            "facultyId": "polyu-engl-prof-david-qian"
+          },
+          {
+            "name": "Di Zou",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-di-zou/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-di-zou-profile-20261203",
+            "facultyId": "polyu-aih-di-zou"
+          },
+          {
+            "name": "Eric Friginal",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-eric-friginal/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-eric-friginal-profile-20261203",
+            "facultyId": "polyu-engl-prof-eric-friginal"
+          },
+          {
+            "name": "Guangwei Hu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-guangwei-hu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-guangwei-hu-profile-20261203",
+            "facultyId": "polyu-engl-prof-guangwei-hu"
+          },
+          {
+            "name": "Howard Giles",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-howard-giles/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-howard-giles-profile-20261203",
+            "facultyId": "polyu-engl-prof-howard-giles"
+          },
+          {
+            "name": "Jenifer Ho",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-jenifer-ho/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-jenifer-ho-profile-20261203",
+            "facultyId": "polyu-engl-prof-jenifer-ho"
+          },
+          {
+            "name": "John Edwards",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-john-edwards/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-john-edwards-profile-20261203",
+            "facultyId": "polyu-engl-prof-john-edwards"
+          },
+          {
+            "name": "John Rogers",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-john-rogers/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-john-rogers-profile-20261203",
+            "facultyId": "polyu-engl-prof-john-rogers"
+          },
+          {
+            "name": "Kathleen Ahrens",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-kathleen-ahrens/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-kathleen-ahrens-profile-20261203",
+            "facultyId": "polyu-engl-prof-kathleen-ahrens"
+          },
+          {
+            "name": "Louise Cummings",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-louise-cummings/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-louise-cummings-profile-20261203",
+            "facultyId": "polyu-engl-prof-louise-cummings"
+          },
+          {
+            "name": "Lydia Catedral",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-lydia-catedral/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-lydia-catedral-profile-20261203",
+            "facultyId": "polyu-engl-prof-lydia-catedral"
+          },
+          {
+            "name": "Margo Louise Turnbull",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-margo-turnbull/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-margo-turnbull-profile-20261203",
+            "facultyId": "polyu-engl-prof-margo-turnbull"
+          },
+          {
+            "name": "Nate Ming Curran",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-ming-curran/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-ming-curran-profile-20261203",
+            "facultyId": "polyu-engl-prof-ming-curran"
+          },
+          {
+            "name": "Jeffry Oktavianus",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-oktavianus-jeffry/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-oktavianus-jeffry-profile-20261203",
+            "facultyId": "polyu-engl-prof-oktavianus-jeffry"
+          },
+          {
+            "name": "Paul Baker",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-paul-baker/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-paul-baker-profile-20261203",
+            "facultyId": "polyu-engl-prof-paul-baker"
+          },
+          {
+            "name": "Phoebe Lin",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-phoebe-ms-lin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-phoebe-ms-lin-profile-20261203",
+            "facultyId": "polyu-engl-prof-phoebe-ms-lin"
+          },
+          {
+            "name": "Phoenix Lam",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-phoenix-lam/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-phoenix-lam-profile-20261203",
+            "facultyId": "polyu-engl-prof-phoenix-lam"
+          },
+          {
+            "name": "Renia Lopez",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-renia-lopez/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-renia-lopez-profile-20261203",
+            "facultyId": "polyu-engl-prof-renia-lopez"
+          },
+          {
+            "name": "Shaofeng Li",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-shaofeng-li/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-shaofeng-li-profile-20261203",
+            "facultyId": "polyu-engl-prof-shaofeng-li"
+          },
+          {
+            "name": "Stefano Occhipinti",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-stefano-occhipinti/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-stefano-occhipinti-profile-20261203",
+            "facultyId": "polyu-engl-prof-stefano-occhipinti"
+          },
+          {
+            "name": "Steve Marshall",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-steve-marshall/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-steve-marshall-profile-20261203",
+            "facultyId": "polyu-engl-prof-steve-marshall"
+          },
+          {
+            "name": "Anthony Mark McEnery",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-tony-mcenery/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-tony-mcenery-profile-20261203",
+            "facultyId": "polyu-engl-prof-tony-mcenery"
+          },
+          {
+            "name": "William Dezheng Feng",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-william-dezheng-feng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-engl-prof-william-dezheng-feng-profile-20261203",
+            "facultyId": "polyu-engl-prof-william-dezheng-feng"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "英文及传意学系（Department of English and Communication）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/engl/people/academic-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "scopeNote": "56 条中 53 位逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "polyu-engl-dr-amy-suen",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Amy Suen",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-amy-suen/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-amy-suen/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-amy-suen-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-amy-suen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-amy-suen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-azar-tajabadi",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Azar Tajabadi",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-azar-tajabadi/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-azar-tajabadi/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-azar-tajabadi-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-azar-tajabadi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-azar-tajabadi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-bruce-morrison",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Bruce Morrison",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-bruce-morrison/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-bruce-morrison/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-bruce-morrison-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-bruce-morrison-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-bruce-morrison-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-bruce-xiao-wang",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Bruce Xiao Wang",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-bruce-xiao-wang/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-bruce-xiao-wang/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-bruce-xiao-wang-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-bruce-xiao-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-bruce-xiao-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-christelle-davis",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Christelle Davis",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-christelle-davis/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-christelle-davis/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-christelle-davis-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-christelle-davis-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-christelle-davis-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-dongmei-mo",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Dongmei Mo",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-dongmei-mo/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-dongmei-mo/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-dongmei-mo-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-dongmei-mo-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-dongmei-mo-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-dunn-iii-max-shaw",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr DUNN III Max Shaw",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-dunn-iii-max-shaw/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-dunn-iii-max-shaw/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-dunn-iii-max-shaw-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-dunn-iii-max-shaw-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-dunn-iii-max-shaw-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-fengkai-liu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Fengkai Liu",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-fengkai-liu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-fengkai-liu/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-fengkai-liu-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-fengkai-liu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-fengkai-liu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-ganaah-john",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr John Ganaah",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-ganaah-john/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-ganaah-john/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-ganaah-john-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-ganaah-john-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-ganaah-john-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-hassan-nejadghanbar",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Hassan Nejadghanbar",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-hassan-nejadghanbar/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-hassan-nejadghanbar/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-hassan-nejadghanbar-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-hassan-nejadghanbar-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-hassan-nejadghanbar-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-hyejeong-kim",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Hyejeong Kim",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-hyejeong-kim/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-hyejeong-kim/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-hyejeong-kim-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-hyejeong-kim-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-hyejeong-kim-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-jane-lockwood",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Jane Lockwood",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jane-lockwood/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jane-lockwood/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-jane-lockwood-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-jane-lockwood-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-jane-lockwood-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-jin-ying",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Blair Ying Jin",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jin-ying/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jin-ying/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-jin-ying-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-jin-ying-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-jin-ying-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-jo-shan-fu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Jo Shan Fu",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jo-shan-fu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-jo-shan-fu/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-jo-shan-fu-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-jo-shan-fu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-jo-shan-fu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-john-scott-daly",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr John Scott Daly",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-john-scott-daly/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-john-scott-daly/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-john-scott-daly-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-john-scott-daly-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-john-scott-daly-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-julia-chen",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Julia Chen",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-julia-chen/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-julia-chen/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-julia-chen-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-julia-chen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-julia-chen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-linda-lin",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Linda Lin",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-linda-lin/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-linda-lin/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-linda-lin-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-linda-lin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-linda-lin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-lucas-john-peltonen",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Lucas John Peltonen",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-lucas-john-peltonen/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-lucas-john-peltonen/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-lucas-john-peltonen-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-lucas-john-peltonen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-lucas-john-peltonen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-max-diaz",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Max Diaz",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-max-diaz/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-max-diaz/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-max-diaz-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-max-diaz-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-max-diaz-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-neupane-bastola-madhu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Neupane Bastola Madhu",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-neupane-bastola-madhu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-neupane-bastola-madhu/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-neupane-bastola-madhu-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-neupane-bastola-madhu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-neupane-bastola-madhu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-ozgehan-ustuk",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Ozgehan Uştuk",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-ozgehan-ustuk/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-ozgehan-ustuk/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-ozgehan-ustuk-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-ozgehan-ustuk-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-ozgehan-ustuk-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-qiaomei-lu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Qiaomei Lu",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-qiaomei-lu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-qiaomei-lu/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-qiaomei-lu-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-qiaomei-lu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-qiaomei-lu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-rickey-lu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Rickey Lu",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-rickey-lu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-rickey-lu/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-rickey-lu-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-rickey-lu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-rickey-lu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-sopuruchi-christian-aboh",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Sopuruchi Christian Aboh",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-sopuruchi-christian-aboh/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-sopuruchi-christian-aboh/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-sopuruchi-christian-aboh-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-sopuruchi-christian-aboh-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-sopuruchi-christian-aboh-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-tobias-lee",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Tobias Lee",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-tobias-lee/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-tobias-lee/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-tobias-lee-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-tobias-lee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-tobias-lee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-xiang-meng",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Xiang Meng",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-xiang-meng/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-xiang-meng/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-xiang-meng-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-xiang-meng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-xiang-meng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-dr-xu-shaoxiong-brian",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Dr Shaoxiong Brian Xu",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-xu-shaoxiong-brian/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/dr-xu-shaoxiong-brian/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-dr-xu-shaoxiong-brian-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-dr-xu-shaoxiong-brian-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-dr-xu-shaoxiong-brian-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-anne-schluter",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Anne Ambler Schluter",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-anne-schluter/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-anne-schluter/",
+      "summary": "官网研究概述：",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-anne-schluter-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-anne-schluter-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-anne-schluter-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-bernadette-m-watson",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Bernadette Maria Watson",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-bernadette-m-watson/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-bernadette-m-watson/",
+      "summary": "官网研究概述：",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-bernadette-m-watson-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-bernadette-m-watson-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-bernadette-m-watson-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-christy-xuyan-qiu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Christy Xuyan Qiu",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-christy-xuyan-qiu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-christy-xuyan-qiu/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-christy-xuyan-qiu-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-christy-xuyan-qiu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-christy-xuyan-qiu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-david-qian",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "David Qian",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-david-qian/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-david-qian/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-david-qian-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-david-qian-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-david-qian-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-eric-friginal",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Eric Friginal",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-eric-friginal/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-eric-friginal/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-eric-friginal-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-eric-friginal-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-eric-friginal-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-guangwei-hu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Guangwei Hu",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-guangwei-hu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-guangwei-hu/",
+      "summary": "官网研究概述：",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-guangwei-hu-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-guangwei-hu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-guangwei-hu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-howard-giles",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Howard Giles",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-howard-giles/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-howard-giles/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-howard-giles-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-howard-giles-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-howard-giles-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-jenifer-ho",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Jenifer Ho",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-jenifer-ho/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-jenifer-ho/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-jenifer-ho-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-jenifer-ho-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-jenifer-ho-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-john-edwards",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "John Edwards",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-john-edwards/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-john-edwards/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-john-edwards-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-john-edwards-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-john-edwards-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-john-rogers",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "John Rogers",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-john-rogers/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-john-rogers/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-john-rogers-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-john-rogers-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-john-rogers-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-kathleen-ahrens",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Kathleen Ahrens",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-kathleen-ahrens/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-kathleen-ahrens/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-kathleen-ahrens-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-kathleen-ahrens-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-kathleen-ahrens-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-louise-cummings",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Louise Cummings",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-louise-cummings/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-louise-cummings/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-louise-cummings-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-louise-cummings-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-louise-cummings-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-lydia-catedral",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Lydia Catedral",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-lydia-catedral/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-lydia-catedral/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-lydia-catedral-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-lydia-catedral-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-lydia-catedral-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-margo-turnbull",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Margo Louise Turnbull",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-margo-turnbull/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-margo-turnbull/",
+      "summary": "官网研究概述：",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-margo-turnbull-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-margo-turnbull-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-margo-turnbull-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-ming-curran",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Nate Ming Curran",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-ming-curran/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-ming-curran/",
+      "summary": "官网研究概述：",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-ming-curran-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-ming-curran-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-ming-curran-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-oktavianus-jeffry",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Jeffry Oktavianus",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-oktavianus-jeffry/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-oktavianus-jeffry/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-oktavianus-jeffry-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-oktavianus-jeffry-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-oktavianus-jeffry-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-paul-baker",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Paul Baker",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-paul-baker/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-paul-baker/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-paul-baker-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-paul-baker-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-paul-baker-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-phoebe-ms-lin",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Phoebe Lin",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-phoebe-ms-lin/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-phoebe-ms-lin/",
+      "summary": "官网研究概述：",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-phoebe-ms-lin-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-phoebe-ms-lin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-phoebe-ms-lin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-phoenix-lam",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Phoenix Lam",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-phoenix-lam/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-phoenix-lam/",
+      "summary": "官网研究概述：",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-phoenix-lam-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-phoenix-lam-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-phoenix-lam-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-renia-lopez",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Renia Lopez",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-renia-lopez/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-renia-lopez/",
+      "summary": "官网研究概述：",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-renia-lopez-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-renia-lopez-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-renia-lopez-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-shaofeng-li",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Shaofeng Li",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-shaofeng-li/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-shaofeng-li/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-shaofeng-li-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-shaofeng-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-shaofeng-li-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-stefano-occhipinti",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Stefano Occhipinti",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-stefano-occhipinti/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-stefano-occhipinti/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-stefano-occhipinti-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-stefano-occhipinti-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-stefano-occhipinti-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-steve-marshall",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Steve Marshall",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-steve-marshall/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-steve-marshall/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-steve-marshall-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-steve-marshall-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-steve-marshall-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-tony-mcenery",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "Anthony Mark McEnery",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-tony-mcenery/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-tony-mcenery/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-tony-mcenery-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-tony-mcenery-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-tony-mcenery-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-engl-prof-william-dezheng-feng",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "name": "William Dezheng Feng",
+      "department": "英文及传意学系（Department of English and Communication）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-william-dezheng-feng/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/engl/people/academic-staff/prof-william-dezheng-feng/",
+      "summary": "官网研究概述：PolyU Campus Map PolyU A to Z Research at PolyU Study at PolyU Menu People Academic Staff Research Staff Research Students Support Staff In Memory of Professor Stephen Evans Study Undergraduate Programmes BA Programmes BA (Hons) in English ",
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "polyu-engl-prof-william-dezheng-feng-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-william-dezheng-feng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-engl-prof-william-dezheng-feng-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "polyu-aih-di-zou",
+      "sourceIds": [
+        "polyu-engl-prof-di-zou-profile-20261203",
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-engl-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-engl-prof-di-zou-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "polyu-6"
+      ],
+      "researchKeywords": [
+        "Department of English and Communication"
+      ],
+      "topics": [
+        "自然语言处理"
+      ]
+    }
+  ]
+}
