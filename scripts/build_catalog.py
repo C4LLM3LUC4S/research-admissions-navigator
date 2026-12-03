@@ -726,6 +726,52 @@ def build_catalog():
             add_cityu_college_entrances(catalog, cityu_overview, college_entrances)
     jcc_entrances = load("cityu-jcc-research-entrances-20261203.json")
     add_cityu_college_entrances(catalog, cityu_overview, jcc_entrances)
+    standalone_entrances = load("cityu-standalone-academic-entrances-20261203.json")
+    catalog["sources"].extend(standalone_entrances["sources"])
+    standalone_sources = {source["id"]: source for source in standalone_entrances["sources"]}
+    standalone_units = (
+        ("cityu-8", "cityu-scm-home", "创意媒体学院博士", "cityu-scm-phd",
+         "查看意向导师的同意要求和各申请方向的材料。"),
+        ("cityu-9", "cityu-see-home", None, None, None),
+        ("cityu-10", "cityu-law-home", "法律学院 MPhil 与 PhD", "cityu-law-degree",
+         "查看研究计划、学院英语要求及 2027 入学时间。"),
+        ("cityu-gs", "cityu-sgs-home", None, None, None),
+        ("cityu-innovation", "cityu-innovation-home", "常规博士申请中的创新博士选项", "cityu-innovation-phd",
+         "申请常规博士时选择创新博士选项，在读博士可按 CAI01 办理。"),
+    )
+    for uid, home_key, label, next_key, scope_note in standalone_units:
+        unit = next(item for item in cityu_overview["units"] if item["id"] == uid)
+        source = standalone_sources[home_key + "-20261203"]
+        assert unit["url"] == source["originalUrl"] and not unit["children"]
+        unit.update(url=source["url"], entryBodyStatus="body_read", readMethod=source["readMethod"])
+        unit.pop("accessNote", None)
+        unit["sourceIds"].append(source["id"])
+        if next_key:
+            next_source = standalone_sources[next_key + "-20261203"]
+            assert next_source["url"] in source["discoveredLinks"]
+            unit["organizationReview"] = dict(
+                status="not_listed_in_reviewed_pages", checkedAt=source["checkedAt"],
+                sourceIds=[source["id"], next_source["id"]], summary=source["claims"][0],
+                organizationComplete=False, facultyComplete=False,
+            )
+            unit["reviewedNavigation"] = [dict(
+                kind="research_admission_notice", label=label, sourceId=next_source["id"], scope=scope_note,
+            )]
+        if uid in {"cityu-8", "cityu-9", "cityu-10"}:
+            unit["staffEntries"].append(dict(
+                label="学院人员入口", url=source["discoveredLinks"][0], entryBodyStatus="not_read",
+                sourceIds=[source["id"]], enumerationComplete=False, teacherProfilesTotal=None, profileLeads=[],
+            ))
+        if uid == "cityu-gs":
+            unit["relatedNavigationGroups"] = [dict(
+                kind="research_degree_navigation", title="校级研究学位申请",
+                note="研究生院提供校级要求和申请系统。学系另列的材料和联系要求请按项目核对。",
+                sourceIds=[source["id"]],
+                entries=[dict(name=label, kind="research_degree_navigation", url=url,
+                              sourceIds=[source["id"]], entryBodyStatus="not_read",
+                              availability="unknown", supervisionEligibility="unknown")
+                         for label, url in zip(("校级研究学位入口", "在线申请"), source["discoveredLinks"], strict=True)],
+            )]
     cityu_cbm["staffEntries"].extend(
         dict(entry, enumerationComplete=False, teacherProfilesTotal=None, profileLeads=[])
         for entry in cityu_bme["staffEntries"]
@@ -4396,6 +4442,45 @@ def build_catalog():
             label="学系博士培养安排", text=training, action=action, sourceIds=source_ids,
         )])
         catalog["programs"].append(route)
+
+    scm_source = standalone_sources["cityu-scm-phd-20261203"]
+    scm_ids = [scm_source["id"]]
+    scm = program(
+        "cityu-scm-phd", "cityu", "创意媒体博士", ["PhD"],
+        "创意媒体学院博士，分人文与社会科学、艺术与研究、计算机图形学与人机交互三个方向。",
+        "required", "先联系意向导师并取得同意，在研究计划信息表填写其姓名。", scm_ids,
+        "按方向准备履历、研究方向说明，以及写作样本或作品集等材料。", scm_ids, [], scm_ids,
+        "学院页面提供申请步骤，当前申请轮次待核。", cycle=None,
+    )
+    scm.update(entryUrl=scm_source["url"], cycleVerified=False, requirements=[
+        dict(label="导师同意与研究计划信息表", text="学院要求先取得意向导师同意，并在研究计划信息表写明导师姓名。",
+             action="选定研究方向后向意向导师提交对应材料。", sourceIds=scm_ids),
+        dict(label="按研究方向准备材料",
+             text="人文与社会科学方向需写作样本，艺术与研究方向需作品集。计算机图形学与人机交互方向的材料见学院原表。",
+             action="打开学院申请页，按对应方向逐项核对。", url=scm_source["url"], sourceIds=scm_ids),
+    ])
+    catalog["programs"].append(scm)
+
+    law_source = standalone_sources["cityu-law-degree-20261203"]
+    law_ids = [law_source["id"]]
+    law = program(
+        "cityu-law-rpg-2027", "cityu", "法律研究学位", ["MPhil", "PhD"],
+        "香港城市大学法律学院 2027 入学。MPhil 和 PhD 分别包含研究项目、课程和论文答辩。",
+        "recommended", "学院强烈建议申请前联系意向导师。", law_ids,
+        "申请 MPhil 或 PhD 均须提交研究计划。", law_ids,
+        [deadline("法学院研究学位申请截止", "2026-12-01", law_ids, clock="23:59"),
+         deadline("HKPFS 初步申请截止", "2026-12-01", law_ids, clock="12:00", degree="PhD", route="HKPFS")],
+        law_ids, "2027 入学主轮已过。请查看校级申请系统及学院当前安排。",
+    )
+    law.update(entryUrl=law_source["url"], requirements=[
+        dict(label="法学院研究计划", text="MPhil 和 PhD 均须提交研究计划。已发表作品最多可附三项，非英语作品须附英文摘要。",
+             action="查看学院给出的研究计划指引并准备材料。", url=law_source["url"], sourceIds=law_ids),
+        dict(label="法学院专属高标准英语要求",
+             text="适用于入学资格来自非英语授课院校的申请人。学院列 IELTS 7、TOEFL iBT 97（2026-01-21 前）或 5（该日起），以及三年内 CET-6 520。雅思和托福须在提交时仍处于两年有效期。",
+             action="申请香港博士研究生奖学金计划时核对其单独语言规则。学院页列托福或雅思，符合英语授课证明的申请人可按说明办理。",
+             sourceIds=law_ids),
+    ])
+    catalog["programs"].append(law)
 
     for project in catalog["programs"]:
         if project["universityId"] != "cityu" or project.get("cycleVerified") is False:

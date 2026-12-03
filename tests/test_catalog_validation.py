@@ -426,7 +426,7 @@ class ProgrammeUniquenessChecks(unittest.TestCase):
     def test_cityu_stem_energy_bme_programmes_keep_department_differences_and_2027_scope(self):
         catalog = builder.build_catalog()
         by_id = {p['id']: p for p in catalog['programs']}
-        self.assertEqual(len([p for p in catalog['programs'] if p['universityId'] == 'cityu']), 18)
+        self.assertEqual(len([p for p in catalog['programs'] if p['universityId'] == 'cityu']), 20)
         sye = by_id['cityu-sye-rpg-2027']
         see = by_id['cityu-see-rpg-2027']
         ma = by_id['cityu-ma-rpg-2027']
@@ -460,6 +460,14 @@ class ProgrammeUniquenessChecks(unittest.TestCase):
             self.assertFalse(route['cycleVerified'])
             self.assertIsNone(route['cycle'])
             self.assertEqual(route['deadlines'], [])
+        creative_media = by_id['cityu-scm-phd']
+        law = by_id['cityu-law-rpg-2027']
+        self.assertEqual(creative_media['contact']['status'], 'required')
+        self.assertIsNone(creative_media['cycle'])
+        self.assertEqual(law['contact']['status'], 'recommended')
+        self.assertEqual(law['degrees'], ['MPhil', 'PhD'])
+        self.assertTrue(any(d['route'] == 'HKPFS' and d['degree'] == 'PhD' for d in law['deadlines']))
+        self.assertTrue(any(r['label'] == '法学院专属高标准英语要求' and 'IELTS 7' in r['text'] for r in law['requirements']))
 
 
 if __name__ == "__main__":
