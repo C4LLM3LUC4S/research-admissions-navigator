@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a59",
-  "stage": "alpha59_cuhk_other_department_entrances",
+  "version": "0.1.0a60",
+  "stage": "alpha60_hkustgz_unit_entrances",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -10,14 +10,14 @@
     "programme_or_route_cards": 192,
     "degree_routes": 326,
     "faculty": 2691,
-    "official_sources": 4469,
+    "official_sources": 4476,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
     "official_directory_entries": 158,
     "teacher_linked_sources": 963,
-    "total_sources": 5408,
+    "total_sources": 5415,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,10 +502,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "复核港中文教育心理、机械与自动化工程、数学、新闻与传播、心理五个单位的现行网址。",
-    "保留数学系此前的访问记录。管治与政策科学学院官网仍待读，新闻与传播学院的研究学位独立站仍待复核。"
+    "核读港科广微电子、创新创业与公共政策、城市治理与设计及语言教育基柱的官网。",
+    "社会枢纽两学域的 MPhil 与 PhD 页面注明为 2026/27 课程目录。语言教育条目标为官网核查。"
   ],
-  "catalogue_snapshot": "sha256:eab417a91a2c163d70d33c75e78b0c5e772d4eb64b8ae0ac20ad153354201363",
+  "catalogue_snapshot": "sha256:373cc219c1d0bba1ec8bb4f94e1b49a58f34126265b9e4033b5895642caad72d",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,

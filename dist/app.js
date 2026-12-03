@@ -332,7 +332,8 @@
             if (followup) {
               const review = node('details', null, 'source-details unit-entry-followup');
               const summary = documentedUrls.size ? '首页核查（' + followup.checkedAt + '）：' + followup.summary : followup.summary;
-              append(review, node('summary', '师资与研究学位入口'), node('p', summary, 'evidence-note'));
+              const detailsLabel = followup.nextEntries?.length ? '师资与研究学位入口' : '官网核查';
+              append(review, node('summary', detailsLabel), node('p', summary, 'evidence-note'));
               if (!documentedUrls.size) review.append(node('p', '原入口和原读取记录保留；这次核查不代表院系或完整师资已收齐。', 'field-help'));
               for (const entry of followup.nextEntries || []) {
                 if (entry.bodyStatus === 'not_read' && documentedUrls.has(entry.url)) continue;
