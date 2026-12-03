@@ -311677,6 +311677,127 @@
         "申请轮次、导师指导资格和当期余位仍待各校核对。"
       ],
       "discoveredLinks": []
+    },
+    {
+      "id": "hku-ece-home-20261203",
+      "title": "港大电机与计算机工程系官网",
+      "url": "https://ece.hku.hk/",
+      "originalUrl": "https://ece.hku.hk/",
+      "retrievedUrl": "https://ece.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "a006d686f872a7129b1db774a5e7c6f06573e11567b83037bbdf29382c4c14a9",
+      "scope": "官网单页正文及其提供的链接。",
+      "claims": [
+        "电机与计算机工程系官网已读，提供学术人员入口及研究型研究生说明。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请信息需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://ece.hku.hk/people/",
+        "https://ece.hku.hk/study/rpg/"
+      ]
+    },
+    {
+      "id": "hku-ece-rpg-20261203",
+      "title": "港大电机与计算机工程系 · 研究型研究生",
+      "url": "https://ece.hku.hk/study/rpg/",
+      "originalUrl": "https://ece.hku.hk/study/rpg/",
+      "retrievedUrl": "https://ece.hku.hk/study/rpg/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "9eceb960f1e87b16ab14f9dbf30f82e6951c9f461cdb3eb86830b1c7d6e14c84",
+      "scope": "官网单页正文及其提供的链接。",
+      "claims": [
+        "学系介绍列 MPhil 和 PhD、研究领域及一般申请资格。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请信息需另行核查。"
+      ],
+      "discoveredLinks": []
+    },
+    {
+      "id": "hku-hkubs-academic-areas-20261203",
+      "title": "港大经管学院 · 学术领域",
+      "url": "https://www.hkubs.hku.hk/research/academic-areas/",
+      "originalUrl": "https://www.hkubs.hku.hk/research/academic-areas/",
+      "retrievedUrl": "https://www.hkubs.hku.hk/research/academic-areas/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "f9e26abd168cf69b8d87a22af9be3f644175b6ca6420b0595c1aa8f13a016a1a",
+      "scope": "官网单页正文及其提供的链接。",
+      "claims": [
+        "经管学院官网在一张共用页面列六个学术领域，并在各段提供相应教授筛选入口。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请信息需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://www.hkubs.hku.hk/people/?pg=1&staff_type=faculty&subject_area=accounting&track=professoriate",
+        "https://www.hkubs.hku.hk/people/?pg=1&staff_type=faculty&subject_area=economics&track=professoriate",
+        "https://www.hkubs.hku.hk/people/?pg=1&staff_type=faculty&subject_area=finance&track=professoriate",
+        "https://www.hkubs.hku.hk/people/?pg=1&staff_type=faculty&subject_area=innovation-and-information-management&track=professoriate",
+        "https://www.hkubs.hku.hk/people/?pg=1&staff_type=faculty&subject_area=management&track=professoriate",
+        "https://www.hkubs.hku.hk/people/?pg=1&staff_type=faculty&subject_area=marketing&track=professoriate",
+        "https://phd.hkubs.hku.hk/"
+      ],
+      "academicAreaFacultyLinks": [
+        {
+          "name": "Accounting and Law",
+          "url": "https://www.hkubs.hku.hk/people/?pg=1&staff_type=faculty&subject_area=accounting&track=professoriate"
+        },
+        {
+          "name": "Economics",
+          "url": "https://www.hkubs.hku.hk/people/?pg=1&staff_type=faculty&subject_area=economics&track=professoriate"
+        },
+        {
+          "name": "Finance",
+          "url": "https://www.hkubs.hku.hk/people/?pg=1&staff_type=faculty&subject_area=finance&track=professoriate"
+        },
+        {
+          "name": "Innovation and Information Management",
+          "url": "https://www.hkubs.hku.hk/people/?pg=1&staff_type=faculty&subject_area=innovation-and-information-management&track=professoriate"
+        },
+        {
+          "name": "Management and Strategy",
+          "url": "https://www.hkubs.hku.hk/people/?pg=1&staff_type=faculty&subject_area=management&track=professoriate"
+        },
+        {
+          "name": "Marketing",
+          "url": "https://www.hkubs.hku.hk/people/?pg=1&staff_type=faculty&subject_area=marketing&track=professoriate"
+        }
+      ]
+    },
+    {
+      "id": "hku-hkubs-phd-20261203",
+      "title": "港大经管学院 · PhD 与 MPhil",
+      "url": "https://phd.hkubs.hku.hk/",
+      "originalUrl": "https://phd.hkubs.hku.hk/",
+      "retrievedUrl": "https://phd.hkubs.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "c32c82e04a07b83aba10f2d9f7ac5f9f6e4647d5459cce3b0f267b5142ef14e2",
+      "scope": "官网单页正文及其提供的链接。",
+      "claims": [
+        "经管学院官网提供研究学位总览及课程入口。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请信息需另行核查。"
+      ],
+      "discoveredLinks": []
     }
   ],
   "funding": [
@@ -398267,6 +398388,122 @@
       "organizationComplete": false,
       "facultyComplete": false,
       "nextEntries": []
+    },
+    {
+      "url": "https://ece.hku.hk/",
+      "retrievedUrl": "https://ece.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "a006d686f872a7129b1db774a5e7c6f06573e11567b83037bbdf29382c4c14a9",
+      "sourceIds": [
+        "hku-ece-home-20261203"
+      ],
+      "summary": "电机与计算机工程系官网已读，提供学术人员入口及研究型研究生说明。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "学术人员",
+          "url": "https://ece.hku.hk/people/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "电机与计算机工程 MPhil 与 PhD",
+          "url": "https://ece.hku.hk/study/rpg/",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "hku-ece-rpg-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "学系介绍列 MPhil 和 PhD、研究领域及一般申请资格。"
+        }
+      ]
+    },
+    {
+      "url": "https://www.hkubs.hku.hk/research/academic-areas/",
+      "retrievedUrl": "https://www.hkubs.hku.hk/research/academic-areas/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "f9e26abd168cf69b8d87a22af9be3f644175b6ca6420b0595c1aa8f13a016a1a",
+      "sourceIds": [
+        "hku-hkubs-academic-areas-20261203"
+      ],
+      "summary": "经管学院官网在一张共用页面列六个学术领域，并在各段提供相应教授筛选入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "会计及法律领域教授",
+          "url": "https://www.hkubs.hku.hk/people/?pg=1&staff_type=faculty&subject_area=accounting&track=professoriate",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "academicAreaName": "Accounting and Law"
+        },
+        {
+          "label": "经济学领域教授",
+          "url": "https://www.hkubs.hku.hk/people/?pg=1&staff_type=faculty&subject_area=economics&track=professoriate",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "academicAreaName": "Economics"
+        },
+        {
+          "label": "金融学领域教授",
+          "url": "https://www.hkubs.hku.hk/people/?pg=1&staff_type=faculty&subject_area=finance&track=professoriate",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "academicAreaName": "Finance"
+        },
+        {
+          "label": "创新与信息管理领域教授",
+          "url": "https://www.hkubs.hku.hk/people/?pg=1&staff_type=faculty&subject_area=innovation-and-information-management&track=professoriate",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "academicAreaName": "Innovation and Information Management"
+        },
+        {
+          "label": "管理与战略领域教授",
+          "url": "https://www.hkubs.hku.hk/people/?pg=1&staff_type=faculty&subject_area=management&track=professoriate",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "academicAreaName": "Management and Strategy"
+        },
+        {
+          "label": "市场学领域教授",
+          "url": "https://www.hkubs.hku.hk/people/?pg=1&staff_type=faculty&subject_area=marketing&track=professoriate",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "academicAreaName": "Marketing"
+        },
+        {
+          "label": "学院研究学位总览",
+          "url": "https://phd.hkubs.hku.hk/",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "hku-hkubs-phd-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "经管学院官网提供研究学位总览及课程入口。"
+        }
+      ],
+      "bodyScope": "shared_academic_areas"
     }
   ],
   "academicUnitNotes": [
@@ -398512,5 +398749,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:373cc219c1d0bba1ec8bb4f94e1b49a58f34126265b9e4033b5895642caad72d"
+  "snapshotId": "sha256:d8fe65a86be55d18c143231622d6d521194db3b522007e325092e1a303fb907d"
 }

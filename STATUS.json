@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a60",
-  "stage": "alpha60_hkustgz_unit_entrances",
+  "version": "0.1.0a61",
+  "stage": "alpha61_hku_ece_business_entrances",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -10,14 +10,14 @@
     "programme_or_route_cards": 192,
     "degree_routes": 326,
     "faculty": 2691,
-    "official_sources": 4476,
+    "official_sources": 4480,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
     "official_directory_entries": 158,
     "teacher_linked_sources": 963,
-    "total_sources": 5415,
+    "total_sources": 5419,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,10 +502,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "核读港科广微电子、创新创业与公共政策、城市治理与设计及语言教育基柱的官网。",
-    "社会枢纽两学域的 MPhil 与 PhD 页面注明为 2026/27 课程目录。语言教育条目标为官网核查。"
+    "核读港大电机与计算机工程系官网，提供学术人员及 MPhil 与 PhD 入口。",
+    "核读港大经管学院六个共用学术领域。每个领域只显示该领域的教授入口和学院的研究学位总览。"
   ],
-  "catalogue_snapshot": "sha256:373cc219c1d0bba1ec8bb4f94e1b49a58f34126265b9e4033b5895642caad72d",
+  "catalogue_snapshot": "sha256:d8fe65a86be55d18c143231622d6d521194db3b522007e325092e1a303fb907d",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
