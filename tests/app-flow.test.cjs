@@ -451,8 +451,22 @@ test('deadline cards show each date once while retaining tentative batches, expi
  assert.ok(dates.some(n=>n.textContent.includes('暂定')));assert.ok(dates.some(n=>n.className.includes('expired')&&n.textContent.includes('这个日期已过')));assert.equal(h.networkCalls(),0);
 });
 
-test('AIS reader sees scoped unit entrances, different AMC degree years and PPOL roles without marking the dynamic ENVR shell read',async()=>{
- const h=harness(),el=id=>h.byId.get(id);h.select('hkust','PhD',[]);await el('profile-form').emit('input');await el('show-directories').emit('click');const unit=h.walk(el('academic-coverage')).find(n=>n.className==='academic-unit'&&n.children[0]?.textContent.includes('Academy of Interdisciplinary Studies')),reviews=h.walk(unit).filter(n=>n.className==='source-details unit-entry-followup');assert.equal(reviews.length,4);assert.match(unit.textContent,/MA、MFA.*2027\/28.*MPhil \/ PhD.*2026\/27/);assert.match(unit.textContent,/三个研究领域不是三个下属学系/);assert.match(unit.textContent,/关联身份不自动变成广州校区的指导资格/);assert.equal(h.networkCalls(),0);
+test('AIS reader sees scoped unit entrances, ENVR research degrees, AMC degree years and PPOL roles',async()=>{
+ const h=harness(),el=id=>h.byId.get(id);
+ h.select('hkust','PhD',[]);
+ await el('profile-form').emit('input');
+ await el('show-directories').emit('click');
+ const unit=h.walk(el('academic-coverage')).find(n=>n.className==='academic-unit'&&n.children[0]?.textContent.includes('Academy of Interdisciplinary Studies'));
+ const reviews=h.walk(unit).filter(n=>n.className==='source-details unit-entry-followup');
+ assert.equal(reviews.length,5);
+ const envr=reviews.find(n=>n.textContent.includes('学部官网提供人员名录和两条研究学位路径'));
+ assert.ok(envr);
+ assert.match(envr.textContent,/大气环境科学 MPhil 与 PhD/);
+ assert.match(envr.textContent,/环境科学、政策与管理 MPhil 与 PhD/);
+ assert.match(unit.textContent,/MA、MFA.*2027\/28.*MPhil \/ PhD.*2026\/27/);
+ assert.match(unit.textContent,/三个研究领域不是三个下属学系/);
+ assert.match(unit.textContent,/关联身份不自动变成广州校区的指导资格/);
+ assert.equal(h.networkCalls(),0);
 });
 
 test('applicants can follow the nursing, public health and separate environment unit pages',async()=>{
