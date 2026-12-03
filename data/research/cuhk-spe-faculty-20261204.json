@@ -1,0 +1,1244 @@
+{
+  "collegeUnitId": "cuhk-3",
+  "sources": [
+    {
+      "id": "cuhk-spe-dir-20261204",
+      "url": "https://www.spe.cuhk.edu.hk/",
+      "originalUrl": "https://www.spe.cuhk.edu.hk/",
+      "retrievedUrl": "https://www.spe.cuhk.edu.hk/",
+      "title": "港中文教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）· 官方教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b7dc977241e44644fd2b726396e2722d87e7de2153b626184d79de05d095a9b0",
+      "scope": "官网英文版教职名录全部 17 位教职个人页原始 HTTP 正文已逐页核读（已过滤研究生与行政条目）。",
+      "claims": [
+        "官网英文版教职名录共含 17 位教职人员。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://spe.cuhk.edu.hk/staff/prof-jozo-grgic/",
+        "https://spe.cuhk.edu.hk/staff/dr-xiao-ping-zheng%e9%84%ad%e7%80%9f%e5%b9%b3%e5%8d%9a%e5%a3%ab/",
+        "https://spe.cuhk.edu.hk/staff/ms-zi-wei-zeng/",
+        "https://spe.cuhk.edu.hk/staff/mr-oscar-cheuk-yin-ho-%e4%bd%95%e5%8d%93%e8%ab%ba/",
+        "https://spe.cuhk.edu.hk/staff/prof-andy-choi-yeung-tse-%e8%ac%9d%e9%87%87%e6%8f%9a/",
+        "https://spe.cuhk.edu.hk/staff/ms-simone-sze-man-tam-%e8%ad%9a%e6%80%9d%e6%95%8f/",
+        "https://spe.cuhk.edu.hk/staff/dr-john-oreilly-%e4%bd%95%e7%a6%ae%e6%a8%82/",
+        "https://spe.cuhk.edu.hk/staff/dr-rosetta-suet-ying-mui-%e6%a2%85%e9%9b%aa%e7%91%a9/",
+        "https://spe.cuhk.edu.hk/staff/ms-wendy-sau-ying-li-%e6%9d%8e%e7%a7%80%e7%91%a9/",
+        "https://spe.cuhk.edu.hk/staff/ms-margo-man-sum-ma-%e6%9d%8e%e7%a7%80%e7%91%a9/",
+        "https://spe.cuhk.edu.hk/staff/dr-juanita-sin-ting-cheung-%e5%bc%b5%e5%96%84%e5%a9%b7/",
+        "https://spe.cuhk.edu.hk/staff/prof-angus-pak-hung-yu-%e8%8c%b9%e6%9f%8f%e9%b4%bb/",
+        "https://spe.cuhk.edu.hk/staff/prof-yi-jian-yang-%e6%a5%8a%e6%87%8c%e5%81%a5/",
+        "https://spe.cuhk.edu.hk/staff/prof-eric-tsz-chun-poon-%e6%bd%98%e6%a2%93%e7%ab%a3/",
+        "https://spe.cuhk.edu.hk/staff/prof-cindy-hui-ping-sit-%e8%96%9b%e6%85%a7%e8%90%8d/",
+        "https://spe.cuhk.edu.hk/staff/prof-stephen-heung-sang-wong-%e7%8e%8b%e9%a6%99%e7%94%9f/",
+        "https://spe.cuhk.edu.hk/staff/prof-raymond-kim-wai-sum-%e6%b2%88%e5%8a%8d%e5%a8%81/"
+      ]
+    },
+    {
+      "id": "cuhk-spe-prof-jozo-grgic-profile-20261204",
+      "url": "https://spe.cuhk.edu.hk/staff/prof-jozo-grgic/",
+      "originalUrl": "https://spe.cuhk.edu.hk/staff/prof-jozo-grgic/",
+      "retrievedUrl": "https://spe.cuhk.edu.hk/staff/prof-jozo-grgic/",
+      "title": "港中文教育学院 · 体育运动科学系 · Jozo GRGIC 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e62afdf450774d9f04838b6b0b89f6246c3610d26f20228c031fc4adeb03dbac",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Assistant Professor, Department of Sports Science and Physical Education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-spe-dr-xiao-ping-zheng-e9-84-ad-e7-80-9f-e5-b9-b3-e5-profile-20261204",
+      "url": "https://spe.cuhk.edu.hk/staff/dr-xiao-ping-zheng%e9%84%ad%e7%80%9f%e5%b9%b3%e5%8d%9a%e5%a3%ab/",
+      "originalUrl": "https://spe.cuhk.edu.hk/staff/dr-xiao-ping-zheng%e9%84%ad%e7%80%9f%e5%b9%b3%e5%8d%9a%e5%a3%ab/",
+      "retrievedUrl": "https://spe.cuhk.edu.hk/staff/dr-xiao-ping-zheng%e9%84%ad%e7%80%9f%e5%b9%b3%e5%8d%9a%e5%a3%ab/",
+      "title": "港中文教育学院 · 体育运动科学系 · Xiaoping ZHENG (鄭瀟平博士) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "022c05464fd8de89e5f03d4c16a63b15f13a9d1a5197e4026612c7233fdf21ed",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Fellow；官网研究方向/简介：Fellow, Department of Sports Science and Physical Education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-spe-ms-zi-wei-zeng-profile-20261204",
+      "url": "https://spe.cuhk.edu.hk/staff/ms-zi-wei-zeng/",
+      "originalUrl": "https://spe.cuhk.edu.hk/staff/ms-zi-wei-zeng/",
+      "retrievedUrl": "https://spe.cuhk.edu.hk/staff/ms-zi-wei-zeng/",
+      "title": "港中文教育学院 · 体育运动科学系 · Zi-wei ZENG (曾紫薇) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f67d02fc802cc9ed3dcd802bce81b138eadfdfdad2897d24a1d6a680df82cac3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Sports Science and Physical Education；官网研究方向/简介：Faculty, Department of Sports Science and Physical Education, Department of Sports Science and Physical Education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-spe-mr-oscar-cheuk-yin-ho-e4-bd-95-e5-8d-93-e8-ab-ba-profile-20261204",
+      "url": "https://spe.cuhk.edu.hk/staff/mr-oscar-cheuk-yin-ho-%e4%bd%95%e5%8d%93%e8%ab%ba/",
+      "originalUrl": "https://spe.cuhk.edu.hk/staff/mr-oscar-cheuk-yin-ho-%e4%bd%95%e5%8d%93%e8%ab%ba/",
+      "retrievedUrl": "https://spe.cuhk.edu.hk/staff/mr-oscar-cheuk-yin-ho-%e4%bd%95%e5%8d%93%e8%ab%ba/",
+      "title": "港中文教育学院 · 体育运动科学系 · Oscar Cheuk-yin HO (何卓諺) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "152e1e3b3e41311da50c1018548d72ff425d29a79147523b86789f9beeebdb22",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Sports Science and Physical Education；官网研究方向/简介：Faculty, Department of Sports Science and Physical Education, Department of Sports Science and Physical Education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-spe-prof-andy-choi-yeung-tse-e8-ac-9d-e9-87-87-e6-8f-profile-20261204",
+      "url": "https://spe.cuhk.edu.hk/staff/prof-andy-choi-yeung-tse-%e8%ac%9d%e9%87%87%e6%8f%9a/",
+      "originalUrl": "https://spe.cuhk.edu.hk/staff/prof-andy-choi-yeung-tse-%e8%ac%9d%e9%87%87%e6%8f%9a/",
+      "retrievedUrl": "https://spe.cuhk.edu.hk/staff/prof-andy-choi-yeung-tse-%e8%ac%9d%e9%87%87%e6%8f%9a/",
+      "title": "港中文教育学院 · 体育运动科学系 · Andy Choi-yeung TSE (謝采揚) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c8bf34d66a8d73800ef67d437ff9f47de1a15bb47228014c9323d46c65bf96a2",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Associate Professor, Department of Sports Science and Physical Education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-spe-ms-simone-sze-man-tam-e8-ad-9a-e6-80-9d-e6-95-8f-profile-20261204",
+      "url": "https://spe.cuhk.edu.hk/staff/ms-simone-sze-man-tam-%e8%ad%9a%e6%80%9d%e6%95%8f/",
+      "originalUrl": "https://spe.cuhk.edu.hk/staff/ms-simone-sze-man-tam-%e8%ad%9a%e6%80%9d%e6%95%8f/",
+      "retrievedUrl": "https://spe.cuhk.edu.hk/staff/ms-simone-sze-man-tam-%e8%ad%9a%e6%80%9d%e6%95%8f/",
+      "title": "港中文教育学院 · 体育运动科学系 · Simone Sze-man TAM (譚思敏) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "04a7966584a69963ebfc7498f29240daf5d8b2b929748a83a1ae88b7c3e2f2d4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, Department of Sports Science and Physical Education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-spe-dr-john-oreilly-e4-bd-95-e7-a6-ae-e6-a8-82-profile-20261204",
+      "url": "https://spe.cuhk.edu.hk/staff/dr-john-oreilly-%e4%bd%95%e7%a6%ae%e6%a8%82/",
+      "originalUrl": "https://spe.cuhk.edu.hk/staff/dr-john-oreilly-%e4%bd%95%e7%a6%ae%e6%a8%82/",
+      "retrievedUrl": "https://spe.cuhk.edu.hk/staff/dr-john-oreilly-%e4%bd%95%e7%a6%ae%e6%a8%82/",
+      "title": "港中文教育学院 · 体育运动科学系 · John O’REILLY (何禮樂) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1affdffa40dfe12c71496dca5a19d87da4cd5f18521d2c2e1a46a0ae04a980a8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, Department of Sports Science and Physical Education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-spe-dr-rosetta-suet-ying-mui-e6-a2-85-e9-9b-aa-e7-91-profile-20261204",
+      "url": "https://spe.cuhk.edu.hk/staff/dr-rosetta-suet-ying-mui-%e6%a2%85%e9%9b%aa%e7%91%a9/",
+      "originalUrl": "https://spe.cuhk.edu.hk/staff/dr-rosetta-suet-ying-mui-%e6%a2%85%e9%9b%aa%e7%91%a9/",
+      "retrievedUrl": "https://spe.cuhk.edu.hk/staff/dr-rosetta-suet-ying-mui-%e6%a2%85%e9%9b%aa%e7%91%a9/",
+      "title": "港中文教育学院 · 体育运动科学系 · Rosetta Suet-ying MUI (梅雪瑩) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "150be20b39bd3c647282092db97cbfb64e57490a22dc5d523ccdc4fb9b15641b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, Department of Sports Science and Physical Education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-spe-ms-wendy-sau-ying-li-e6-9d-8e-e7-a7-80-e7-91-a9-profile-20261204",
+      "url": "https://spe.cuhk.edu.hk/staff/ms-wendy-sau-ying-li-%e6%9d%8e%e7%a7%80%e7%91%a9/",
+      "originalUrl": "https://spe.cuhk.edu.hk/staff/ms-wendy-sau-ying-li-%e6%9d%8e%e7%a7%80%e7%91%a9/",
+      "retrievedUrl": "https://spe.cuhk.edu.hk/staff/ms-wendy-sau-ying-li-%e6%9d%8e%e7%a7%80%e7%91%a9/",
+      "title": "港中文教育学院 · 体育运动科学系 · Wendy Sau-ying LI  (李秀瑩) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3c4ea9b21b4d7cd9f57344ef7d0fc7cd8b6b5b022f0118944c32af52ff9e63af",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, Department of Sports Science and Physical Education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-spe-ms-margo-man-sum-ma-e6-9d-8e-e7-a7-80-e7-91-a9-profile-20261204",
+      "url": "https://spe.cuhk.edu.hk/staff/ms-margo-man-sum-ma-%e6%9d%8e%e7%a7%80%e7%91%a9/",
+      "originalUrl": "https://spe.cuhk.edu.hk/staff/ms-margo-man-sum-ma-%e6%9d%8e%e7%a7%80%e7%91%a9/",
+      "retrievedUrl": "https://spe.cuhk.edu.hk/staff/ms-margo-man-sum-ma-%e6%9d%8e%e7%a7%80%e7%91%a9/",
+      "title": "港中文教育学院 · 体育运动科学系 · Margo Man-sum MA (馬文心) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9b8ad17143c859d3d3332377b785208816af4ed458e95cb420be796bde3fa6da",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Lecturer；官网研究方向/简介：Assistant Lecturer, Department of Sports Science and Physical Education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-spe-dr-juanita-sin-ting-cheung-e5-bc-b5-e5-96-84-e5--profile-20261204",
+      "url": "https://spe.cuhk.edu.hk/staff/dr-juanita-sin-ting-cheung-%e5%bc%b5%e5%96%84%e5%a9%b7/",
+      "originalUrl": "https://spe.cuhk.edu.hk/staff/dr-juanita-sin-ting-cheung-%e5%bc%b5%e5%96%84%e5%a9%b7/",
+      "retrievedUrl": "https://spe.cuhk.edu.hk/staff/dr-juanita-sin-ting-cheung-%e5%bc%b5%e5%96%84%e5%a9%b7/",
+      "title": "港中文教育学院 · 体育运动科学系 · Juanita Sin-ting CHEUNG  (張善婷) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6e713604c2db2c52c3ffd35c69b5f5004fef6afe0f7246e83ff3ba54f21b3eeb",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Senior Lecturer, Department of Sports Science and Physical Education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-spe-prof-angus-pak-hung-yu-e8-8c-b9-e6-9f-8f-e9-b4-b-profile-20261204",
+      "url": "https://spe.cuhk.edu.hk/staff/prof-angus-pak-hung-yu-%e8%8c%b9%e6%9f%8f%e9%b4%bb/",
+      "originalUrl": "https://spe.cuhk.edu.hk/staff/prof-angus-pak-hung-yu-%e8%8c%b9%e6%9f%8f%e9%b4%bb/",
+      "retrievedUrl": "https://spe.cuhk.edu.hk/staff/prof-angus-pak-hung-yu-%e8%8c%b9%e6%9f%8f%e9%b4%bb/",
+      "title": "港中文教育学院 · 体育运动科学系 · Angus Pak-hung YU (茹柏鴻) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2e3859eadbaf976a65bad529b4eeaf2fcb270b76f203d8f8f5168b22822acad4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Research Assistant Professor, Department of Sports Science and Physical Education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-spe-prof-yi-jian-yang-e6-a5-8a-e6-87-8c-e5-81-a5-profile-20261204",
+      "url": "https://spe.cuhk.edu.hk/staff/prof-yi-jian-yang-%e6%a5%8a%e6%87%8c%e5%81%a5/",
+      "originalUrl": "https://spe.cuhk.edu.hk/staff/prof-yi-jian-yang-%e6%a5%8a%e6%87%8c%e5%81%a5/",
+      "retrievedUrl": "https://spe.cuhk.edu.hk/staff/prof-yi-jian-yang-%e6%a5%8a%e6%87%8c%e5%81%a5/",
+      "title": "港中文教育学院 · 体育运动科学系 · Yi-jian YANG (楊懌健) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3176d2061b46f73ed03ebbe7c9aaf93dd98f6698136509025f2b2bd6a17f31f3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Associate Professor, Department of Sports Science and Physical Education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-spe-prof-eric-tsz-chun-poon-e6-bd-98-e6-a2-93-e7-ab--profile-20261204",
+      "url": "https://spe.cuhk.edu.hk/staff/prof-eric-tsz-chun-poon-%e6%bd%98%e6%a2%93%e7%ab%a3/",
+      "originalUrl": "https://spe.cuhk.edu.hk/staff/prof-eric-tsz-chun-poon-%e6%bd%98%e6%a2%93%e7%ab%a3/",
+      "retrievedUrl": "https://spe.cuhk.edu.hk/staff/prof-eric-tsz-chun-poon-%e6%bd%98%e6%a2%93%e7%ab%a3/",
+      "title": "港中文教育学院 · 体育运动科学系 · Eric Tsz-chun POON (潘梓竣) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0d97e6f1af3edf6b51fac64daf62646b66991049fa245590a119d248c02021e0",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Assistant Professor, Department of Sports Science and Physical Education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-spe-prof-cindy-hui-ping-sit-e8-96-9b-e6-85-a7-e8-90--profile-20261204",
+      "url": "https://spe.cuhk.edu.hk/staff/prof-cindy-hui-ping-sit-%e8%96%9b%e6%85%a7%e8%90%8d/",
+      "originalUrl": "https://spe.cuhk.edu.hk/staff/prof-cindy-hui-ping-sit-%e8%96%9b%e6%85%a7%e8%90%8d/",
+      "retrievedUrl": "https://spe.cuhk.edu.hk/staff/prof-cindy-hui-ping-sit-%e8%96%9b%e6%85%a7%e8%90%8d/",
+      "title": "港中文教育学院 · 体育运动科学系 · Cindy Hui-ping SIT (薛慧萍) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1fd5c57d1dbb09807289165f6a0c966ab68c90314dd0c168e56c3f4511ea5155",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Professor, Department of Sports Science and Physical Education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-spe-prof-stephen-heung-sang-wong-e7-8e-8b-e9-a6-99-e-profile-20261204",
+      "url": "https://spe.cuhk.edu.hk/staff/prof-stephen-heung-sang-wong-%e7%8e%8b%e9%a6%99%e7%94%9f/",
+      "originalUrl": "https://spe.cuhk.edu.hk/staff/prof-stephen-heung-sang-wong-%e7%8e%8b%e9%a6%99%e7%94%9f/",
+      "retrievedUrl": "https://spe.cuhk.edu.hk/staff/prof-stephen-heung-sang-wong-%e7%8e%8b%e9%a6%99%e7%94%9f/",
+      "title": "港中文教育学院 · 体育运动科学系 · Stephen Heung-sang WONG (王香生) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "15f42fb11fce18dd2dc939ed783edfcd80bc2be57ca1e931e635985525c77cf8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Professor, Department of Sports Science and Physical Education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-spe-prof-raymond-kim-wai-sum-e6-b2-88-e5-8a-8d-e5-a8-profile-20261204",
+      "url": "https://spe.cuhk.edu.hk/staff/prof-raymond-kim-wai-sum-%e6%b2%88%e5%8a%8d%e5%a8%81/",
+      "originalUrl": "https://spe.cuhk.edu.hk/staff/prof-raymond-kim-wai-sum-%e6%b2%88%e5%8a%8d%e5%a8%81/",
+      "retrievedUrl": "https://spe.cuhk.edu.hk/staff/prof-raymond-kim-wai-sum-%e6%b2%88%e5%8a%8d%e5%a8%81/",
+      "title": "港中文教育学院 · 体育运动科学系 · Raymond Kim-wai SUM (沈劍威) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "add1a7d9bc7e43cfb87059d3ac41436306e1c887e861921d5b8c89ba7a830b74",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Chairperson and Professor；官网研究方向/简介：Chairperson and Professor, Department of Sports Science and Physical Education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-spe-directory",
+      "universityId": "cuhk",
+      "unit": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）· 官方教职名录",
+      "url": "https://www.spe.cuhk.edu.hk/",
+      "sourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网英文版教职名录全部 17 位教职个人页已逐页核读（新增 17 位，更新 0 位）。",
+      "profileLinksObserved": 17,
+      "census": {
+        "observedTotal": 17,
+        "profilesRead": 17,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Jozo GRGIC",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://spe.cuhk.edu.hk/staff/prof-jozo-grgic/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-spe-prof-jozo-grgic-profile-20261204",
+            "facultyId": "cuhk-spe-prof-jozo-grgic"
+          },
+          {
+            "name": "Xiaoping ZHENG (鄭瀟平博士)",
+            "directoryPosition": "Fellow",
+            "profileUrl": "https://spe.cuhk.edu.hk/staff/dr-xiao-ping-zheng%e9%84%ad%e7%80%9f%e5%b9%b3%e5%8d%9a%e5%a3%ab/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-spe-dr-xiao-ping-zheng-e9-84-ad-e7-80-9f-e5-b9-b3-e5-profile-20261204",
+            "facultyId": "cuhk-spe-dr-xiao-ping-zheng-e9-84-ad-e7-80-9f-e5-b9-b3-e5"
+          },
+          {
+            "name": "Zi-wei ZENG (曾紫薇)",
+            "directoryPosition": "Faculty, Department of Sports Science and Physical Education",
+            "profileUrl": "https://spe.cuhk.edu.hk/staff/ms-zi-wei-zeng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-spe-ms-zi-wei-zeng-profile-20261204",
+            "facultyId": "cuhk-spe-ms-zi-wei-zeng"
+          },
+          {
+            "name": "Oscar Cheuk-yin HO (何卓諺)",
+            "directoryPosition": "Faculty, Department of Sports Science and Physical Education",
+            "profileUrl": "https://spe.cuhk.edu.hk/staff/mr-oscar-cheuk-yin-ho-%e4%bd%95%e5%8d%93%e8%ab%ba/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-spe-mr-oscar-cheuk-yin-ho-e4-bd-95-e5-8d-93-e8-ab-ba-profile-20261204",
+            "facultyId": "cuhk-spe-mr-oscar-cheuk-yin-ho-e4-bd-95-e5-8d-93-e8-ab-ba"
+          },
+          {
+            "name": "Andy Choi-yeung TSE (謝采揚)",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://spe.cuhk.edu.hk/staff/prof-andy-choi-yeung-tse-%e8%ac%9d%e9%87%87%e6%8f%9a/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-spe-prof-andy-choi-yeung-tse-e8-ac-9d-e9-87-87-e6-8f-profile-20261204",
+            "facultyId": "cuhk-spe-prof-andy-choi-yeung-tse-e8-ac-9d-e9-87-87-e6-8f"
+          },
+          {
+            "name": "Simone Sze-man TAM (譚思敏)",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://spe.cuhk.edu.hk/staff/ms-simone-sze-man-tam-%e8%ad%9a%e6%80%9d%e6%95%8f/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-spe-ms-simone-sze-man-tam-e8-ad-9a-e6-80-9d-e6-95-8f-profile-20261204",
+            "facultyId": "cuhk-spe-ms-simone-sze-man-tam-e8-ad-9a-e6-80-9d-e6-95-8f"
+          },
+          {
+            "name": "John O’REILLY (何禮樂)",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://spe.cuhk.edu.hk/staff/dr-john-oreilly-%e4%bd%95%e7%a6%ae%e6%a8%82/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-spe-dr-john-oreilly-e4-bd-95-e7-a6-ae-e6-a8-82-profile-20261204",
+            "facultyId": "cuhk-spe-dr-john-oreilly-e4-bd-95-e7-a6-ae-e6-a8-82"
+          },
+          {
+            "name": "Rosetta Suet-ying MUI (梅雪瑩)",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://spe.cuhk.edu.hk/staff/dr-rosetta-suet-ying-mui-%e6%a2%85%e9%9b%aa%e7%91%a9/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-spe-dr-rosetta-suet-ying-mui-e6-a2-85-e9-9b-aa-e7-91-profile-20261204",
+            "facultyId": "cuhk-spe-dr-rosetta-suet-ying-mui-e6-a2-85-e9-9b-aa-e7-91"
+          },
+          {
+            "name": "Wendy Sau-ying LI  (李秀瑩)",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://spe.cuhk.edu.hk/staff/ms-wendy-sau-ying-li-%e6%9d%8e%e7%a7%80%e7%91%a9/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-spe-ms-wendy-sau-ying-li-e6-9d-8e-e7-a7-80-e7-91-a9-profile-20261204",
+            "facultyId": "cuhk-spe-ms-wendy-sau-ying-li-e6-9d-8e-e7-a7-80-e7-91-a9"
+          },
+          {
+            "name": "Margo Man-sum MA (馬文心)",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://spe.cuhk.edu.hk/staff/ms-margo-man-sum-ma-%e6%9d%8e%e7%a7%80%e7%91%a9/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-spe-ms-margo-man-sum-ma-e6-9d-8e-e7-a7-80-e7-91-a9-profile-20261204",
+            "facultyId": "cuhk-spe-ms-margo-man-sum-ma-e6-9d-8e-e7-a7-80-e7-91-a9"
+          },
+          {
+            "name": "Juanita Sin-ting CHEUNG  (張善婷)",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://spe.cuhk.edu.hk/staff/dr-juanita-sin-ting-cheung-%e5%bc%b5%e5%96%84%e5%a9%b7/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-spe-dr-juanita-sin-ting-cheung-e5-bc-b5-e5-96-84-e5--profile-20261204",
+            "facultyId": "cuhk-spe-dr-juanita-sin-ting-cheung-e5-bc-b5-e5-96-84-e5-"
+          },
+          {
+            "name": "Angus Pak-hung YU (茹柏鴻)",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://spe.cuhk.edu.hk/staff/prof-angus-pak-hung-yu-%e8%8c%b9%e6%9f%8f%e9%b4%bb/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-spe-prof-angus-pak-hung-yu-e8-8c-b9-e6-9f-8f-e9-b4-b-profile-20261204",
+            "facultyId": "cuhk-spe-prof-angus-pak-hung-yu-e8-8c-b9-e6-9f-8f-e9-b4-b"
+          },
+          {
+            "name": "Yi-jian YANG (楊懌健)",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://spe.cuhk.edu.hk/staff/prof-yi-jian-yang-%e6%a5%8a%e6%87%8c%e5%81%a5/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-spe-prof-yi-jian-yang-e6-a5-8a-e6-87-8c-e5-81-a5-profile-20261204",
+            "facultyId": "cuhk-spe-prof-yi-jian-yang-e6-a5-8a-e6-87-8c-e5-81-a5"
+          },
+          {
+            "name": "Eric Tsz-chun POON (潘梓竣)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://spe.cuhk.edu.hk/staff/prof-eric-tsz-chun-poon-%e6%bd%98%e6%a2%93%e7%ab%a3/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-spe-prof-eric-tsz-chun-poon-e6-bd-98-e6-a2-93-e7-ab--profile-20261204",
+            "facultyId": "cuhk-spe-prof-eric-tsz-chun-poon-e6-bd-98-e6-a2-93-e7-ab-"
+          },
+          {
+            "name": "Cindy Hui-ping SIT (薛慧萍)",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://spe.cuhk.edu.hk/staff/prof-cindy-hui-ping-sit-%e8%96%9b%e6%85%a7%e8%90%8d/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-spe-prof-cindy-hui-ping-sit-e8-96-9b-e6-85-a7-e8-90--profile-20261204",
+            "facultyId": "cuhk-spe-prof-cindy-hui-ping-sit-e8-96-9b-e6-85-a7-e8-90-"
+          },
+          {
+            "name": "Stephen Heung-sang WONG (王香生)",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://spe.cuhk.edu.hk/staff/prof-stephen-heung-sang-wong-%e7%8e%8b%e9%a6%99%e7%94%9f/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-spe-prof-stephen-heung-sang-wong-e7-8e-8b-e9-a6-99-e-profile-20261204",
+            "facultyId": "cuhk-spe-prof-stephen-heung-sang-wong-e7-8e-8b-e9-a6-99-e"
+          },
+          {
+            "name": "Raymond Kim-wai SUM (沈劍威)",
+            "directoryPosition": "Chairperson and Professor",
+            "profileUrl": "https://spe.cuhk.edu.hk/staff/prof-raymond-kim-wai-sum-%e6%b2%88%e5%8a%8d%e5%a8%81/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-spe-prof-raymond-kim-wai-sum-e6-b2-88-e5-8a-8d-e5-a8-profile-20261204",
+            "facultyId": "cuhk-spe-prof-raymond-kim-wai-sum-e6-b2-88-e5-8a-8d-e5-a8"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）· 官方教职名录",
+      "url": "https://www.spe.cuhk.edu.hk/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "scopeNote": "全部 17 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-spe-prof-jozo-grgic",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Jozo GRGIC",
+      "department": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://spe.cuhk.edu.hk/staff/prof-jozo-grgic/",
+      "reviewedProfileUrl": "https://spe.cuhk.edu.hk/staff/prof-jozo-grgic/",
+      "summary": "官网研究方向/简介：Assistant Professor, Department of Sports Science and Physical Education",
+      "researchKeywords": [
+        "Assistant Professor",
+        "Department of Sports Science",
+        "Physical Education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-spe-prof-jozo-grgic-profile-20261204",
+        "cuhk-spe-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-spe-prof-jozo-grgic-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-spe-prof-jozo-grgic-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-spe-dr-xiao-ping-zheng-e9-84-ad-e7-80-9f-e5-b9-b3-e5",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Xiaoping ZHENG (鄭瀟平博士)",
+      "department": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）",
+      "directoryRole": "Fellow",
+      "profileUrl": "https://spe.cuhk.edu.hk/staff/dr-xiao-ping-zheng%e9%84%ad%e7%80%9f%e5%b9%b3%e5%8d%9a%e5%a3%ab/",
+      "reviewedProfileUrl": "https://spe.cuhk.edu.hk/staff/dr-xiao-ping-zheng%e9%84%ad%e7%80%9f%e5%b9%b3%e5%8d%9a%e5%a3%ab/",
+      "summary": "官网研究方向/简介：Fellow, Department of Sports Science and Physical Education",
+      "researchKeywords": [
+        "Fellow",
+        "Department of Sports Science",
+        "Physical Education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-spe-dr-xiao-ping-zheng-e9-84-ad-e7-80-9f-e5-b9-b3-e5-profile-20261204",
+        "cuhk-spe-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-spe-dr-xiao-ping-zheng-e9-84-ad-e7-80-9f-e5-b9-b3-e5-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-spe-dr-xiao-ping-zheng-e9-84-ad-e7-80-9f-e5-b9-b3-e5-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Fellow（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-spe-ms-zi-wei-zeng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Zi-wei ZENG (曾紫薇)",
+      "department": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）",
+      "directoryRole": "Faculty, Department of Sports Science and Physical Education",
+      "profileUrl": "https://spe.cuhk.edu.hk/staff/ms-zi-wei-zeng/",
+      "reviewedProfileUrl": "https://spe.cuhk.edu.hk/staff/ms-zi-wei-zeng/",
+      "summary": "官网研究方向/简介：Faculty, Department of Sports Science and Physical Education, Department of Sports Science and Physical Education",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Sports Science",
+        "Physical Education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-spe-ms-zi-wei-zeng-profile-20261204",
+        "cuhk-spe-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-spe-ms-zi-wei-zeng-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-spe-ms-zi-wei-zeng-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Sports Science and Physical Education（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-spe-mr-oscar-cheuk-yin-ho-e4-bd-95-e5-8d-93-e8-ab-ba",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Oscar Cheuk-yin HO (何卓諺)",
+      "department": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）",
+      "directoryRole": "Faculty, Department of Sports Science and Physical Education",
+      "profileUrl": "https://spe.cuhk.edu.hk/staff/mr-oscar-cheuk-yin-ho-%e4%bd%95%e5%8d%93%e8%ab%ba/",
+      "reviewedProfileUrl": "https://spe.cuhk.edu.hk/staff/mr-oscar-cheuk-yin-ho-%e4%bd%95%e5%8d%93%e8%ab%ba/",
+      "summary": "官网研究方向/简介：Faculty, Department of Sports Science and Physical Education, Department of Sports Science and Physical Education",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Sports Science",
+        "Physical Education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-spe-mr-oscar-cheuk-yin-ho-e4-bd-95-e5-8d-93-e8-ab-ba-profile-20261204",
+        "cuhk-spe-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-spe-mr-oscar-cheuk-yin-ho-e4-bd-95-e5-8d-93-e8-ab-ba-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-spe-mr-oscar-cheuk-yin-ho-e4-bd-95-e5-8d-93-e8-ab-ba-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Sports Science and Physical Education（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-spe-prof-andy-choi-yeung-tse-e8-ac-9d-e9-87-87-e6-8f",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Andy Choi-yeung TSE (謝采揚)",
+      "department": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://spe.cuhk.edu.hk/staff/prof-andy-choi-yeung-tse-%e8%ac%9d%e9%87%87%e6%8f%9a/",
+      "reviewedProfileUrl": "https://spe.cuhk.edu.hk/staff/prof-andy-choi-yeung-tse-%e8%ac%9d%e9%87%87%e6%8f%9a/",
+      "summary": "官网研究方向/简介：Associate Professor, Department of Sports Science and Physical Education",
+      "researchKeywords": [
+        "Associate Professor",
+        "Department of Sports Science",
+        "Physical Education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-spe-prof-andy-choi-yeung-tse-e8-ac-9d-e9-87-87-e6-8f-profile-20261204",
+        "cuhk-spe-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-spe-prof-andy-choi-yeung-tse-e8-ac-9d-e9-87-87-e6-8f-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-spe-prof-andy-choi-yeung-tse-e8-ac-9d-e9-87-87-e6-8f-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-spe-ms-simone-sze-man-tam-e8-ad-9a-e6-80-9d-e6-95-8f",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Simone Sze-man TAM (譚思敏)",
+      "department": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://spe.cuhk.edu.hk/staff/ms-simone-sze-man-tam-%e8%ad%9a%e6%80%9d%e6%95%8f/",
+      "reviewedProfileUrl": "https://spe.cuhk.edu.hk/staff/ms-simone-sze-man-tam-%e8%ad%9a%e6%80%9d%e6%95%8f/",
+      "summary": "官网研究方向/简介：Lecturer, Department of Sports Science and Physical Education",
+      "researchKeywords": [
+        "Lecturer",
+        "Department of Sports Science",
+        "Physical Education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-spe-ms-simone-sze-man-tam-e8-ad-9a-e6-80-9d-e6-95-8f-profile-20261204",
+        "cuhk-spe-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-spe-ms-simone-sze-man-tam-e8-ad-9a-e6-80-9d-e6-95-8f-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-spe-ms-simone-sze-man-tam-e8-ad-9a-e6-80-9d-e6-95-8f-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-spe-dr-john-oreilly-e4-bd-95-e7-a6-ae-e6-a8-82",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "John O’REILLY (何禮樂)",
+      "department": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://spe.cuhk.edu.hk/staff/dr-john-oreilly-%e4%bd%95%e7%a6%ae%e6%a8%82/",
+      "reviewedProfileUrl": "https://spe.cuhk.edu.hk/staff/dr-john-oreilly-%e4%bd%95%e7%a6%ae%e6%a8%82/",
+      "summary": "官网研究方向/简介：Lecturer, Department of Sports Science and Physical Education",
+      "researchKeywords": [
+        "Lecturer",
+        "Department of Sports Science",
+        "Physical Education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-spe-dr-john-oreilly-e4-bd-95-e7-a6-ae-e6-a8-82-profile-20261204",
+        "cuhk-spe-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-spe-dr-john-oreilly-e4-bd-95-e7-a6-ae-e6-a8-82-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-spe-dr-john-oreilly-e4-bd-95-e7-a6-ae-e6-a8-82-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-spe-dr-rosetta-suet-ying-mui-e6-a2-85-e9-9b-aa-e7-91",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Rosetta Suet-ying MUI (梅雪瑩)",
+      "department": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://spe.cuhk.edu.hk/staff/dr-rosetta-suet-ying-mui-%e6%a2%85%e9%9b%aa%e7%91%a9/",
+      "reviewedProfileUrl": "https://spe.cuhk.edu.hk/staff/dr-rosetta-suet-ying-mui-%e6%a2%85%e9%9b%aa%e7%91%a9/",
+      "summary": "官网研究方向/简介：Lecturer, Department of Sports Science and Physical Education",
+      "researchKeywords": [
+        "Lecturer",
+        "Department of Sports Science",
+        "Physical Education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-spe-dr-rosetta-suet-ying-mui-e6-a2-85-e9-9b-aa-e7-91-profile-20261204",
+        "cuhk-spe-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-spe-dr-rosetta-suet-ying-mui-e6-a2-85-e9-9b-aa-e7-91-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-spe-dr-rosetta-suet-ying-mui-e6-a2-85-e9-9b-aa-e7-91-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-spe-ms-wendy-sau-ying-li-e6-9d-8e-e7-a7-80-e7-91-a9",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Wendy Sau-ying LI  (李秀瑩)",
+      "department": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://spe.cuhk.edu.hk/staff/ms-wendy-sau-ying-li-%e6%9d%8e%e7%a7%80%e7%91%a9/",
+      "reviewedProfileUrl": "https://spe.cuhk.edu.hk/staff/ms-wendy-sau-ying-li-%e6%9d%8e%e7%a7%80%e7%91%a9/",
+      "summary": "官网研究方向/简介：Lecturer, Department of Sports Science and Physical Education",
+      "researchKeywords": [
+        "Lecturer",
+        "Department of Sports Science",
+        "Physical Education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-spe-ms-wendy-sau-ying-li-e6-9d-8e-e7-a7-80-e7-91-a9-profile-20261204",
+        "cuhk-spe-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-spe-ms-wendy-sau-ying-li-e6-9d-8e-e7-a7-80-e7-91-a9-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-spe-ms-wendy-sau-ying-li-e6-9d-8e-e7-a7-80-e7-91-a9-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-spe-ms-margo-man-sum-ma-e6-9d-8e-e7-a7-80-e7-91-a9",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Margo Man-sum MA (馬文心)",
+      "department": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://spe.cuhk.edu.hk/staff/ms-margo-man-sum-ma-%e6%9d%8e%e7%a7%80%e7%91%a9/",
+      "reviewedProfileUrl": "https://spe.cuhk.edu.hk/staff/ms-margo-man-sum-ma-%e6%9d%8e%e7%a7%80%e7%91%a9/",
+      "summary": "官网研究方向/简介：Assistant Lecturer, Department of Sports Science and Physical Education",
+      "researchKeywords": [
+        "Assistant Lecturer",
+        "Department of Sports Science",
+        "Physical Education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-spe-ms-margo-man-sum-ma-e6-9d-8e-e7-a7-80-e7-91-a9-profile-20261204",
+        "cuhk-spe-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-spe-ms-margo-man-sum-ma-e6-9d-8e-e7-a7-80-e7-91-a9-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-spe-ms-margo-man-sum-ma-e6-9d-8e-e7-a7-80-e7-91-a9-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Assistant Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-spe-dr-juanita-sin-ting-cheung-e5-bc-b5-e5-96-84-e5-",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Juanita Sin-ting CHEUNG  (張善婷)",
+      "department": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://spe.cuhk.edu.hk/staff/dr-juanita-sin-ting-cheung-%e5%bc%b5%e5%96%84%e5%a9%b7/",
+      "reviewedProfileUrl": "https://spe.cuhk.edu.hk/staff/dr-juanita-sin-ting-cheung-%e5%bc%b5%e5%96%84%e5%a9%b7/",
+      "summary": "官网研究方向/简介：Senior Lecturer, Department of Sports Science and Physical Education",
+      "researchKeywords": [
+        "Senior Lecturer",
+        "Department of Sports Science",
+        "Physical Education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-spe-dr-juanita-sin-ting-cheung-e5-bc-b5-e5-96-84-e5--profile-20261204",
+        "cuhk-spe-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-spe-dr-juanita-sin-ting-cheung-e5-bc-b5-e5-96-84-e5--profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-spe-dr-juanita-sin-ting-cheung-e5-bc-b5-e5-96-84-e5--profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港中文学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-spe-prof-angus-pak-hung-yu-e8-8c-b9-e6-9f-8f-e9-b4-b",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Angus Pak-hung YU (茹柏鴻)",
+      "department": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://spe.cuhk.edu.hk/staff/prof-angus-pak-hung-yu-%e8%8c%b9%e6%9f%8f%e9%b4%bb/",
+      "reviewedProfileUrl": "https://spe.cuhk.edu.hk/staff/prof-angus-pak-hung-yu-%e8%8c%b9%e6%9f%8f%e9%b4%bb/",
+      "summary": "官网研究方向/简介：Research Assistant Professor, Department of Sports Science and Physical Education",
+      "researchKeywords": [
+        "Research Assistant Professor",
+        "Department of Sports Science",
+        "Physical Education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-spe-prof-angus-pak-hung-yu-e8-8c-b9-e6-9f-8f-e9-b4-b-profile-20261204",
+        "cuhk-spe-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-spe-prof-angus-pak-hung-yu-e8-8c-b9-e6-9f-8f-e9-b4-b-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-spe-prof-angus-pak-hung-yu-e8-8c-b9-e6-9f-8f-e9-b4-b-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-spe-prof-yi-jian-yang-e6-a5-8a-e6-87-8c-e5-81-a5",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Yi-jian YANG (楊懌健)",
+      "department": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://spe.cuhk.edu.hk/staff/prof-yi-jian-yang-%e6%a5%8a%e6%87%8c%e5%81%a5/",
+      "reviewedProfileUrl": "https://spe.cuhk.edu.hk/staff/prof-yi-jian-yang-%e6%a5%8a%e6%87%8c%e5%81%a5/",
+      "summary": "官网研究方向/简介：Associate Professor, Department of Sports Science and Physical Education",
+      "researchKeywords": [
+        "Associate Professor",
+        "Department of Sports Science",
+        "Physical Education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-spe-prof-yi-jian-yang-e6-a5-8a-e6-87-8c-e5-81-a5-profile-20261204",
+        "cuhk-spe-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-spe-prof-yi-jian-yang-e6-a5-8a-e6-87-8c-e5-81-a5-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-spe-prof-yi-jian-yang-e6-a5-8a-e6-87-8c-e5-81-a5-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-spe-prof-eric-tsz-chun-poon-e6-bd-98-e6-a2-93-e7-ab-",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Eric Tsz-chun POON (潘梓竣)",
+      "department": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://spe.cuhk.edu.hk/staff/prof-eric-tsz-chun-poon-%e6%bd%98%e6%a2%93%e7%ab%a3/",
+      "reviewedProfileUrl": "https://spe.cuhk.edu.hk/staff/prof-eric-tsz-chun-poon-%e6%bd%98%e6%a2%93%e7%ab%a3/",
+      "summary": "官网研究方向/简介：Assistant Professor, Department of Sports Science and Physical Education",
+      "researchKeywords": [
+        "Assistant Professor",
+        "Department of Sports Science",
+        "Physical Education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-spe-prof-eric-tsz-chun-poon-e6-bd-98-e6-a2-93-e7-ab--profile-20261204",
+        "cuhk-spe-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-spe-prof-eric-tsz-chun-poon-e6-bd-98-e6-a2-93-e7-ab--profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-spe-prof-eric-tsz-chun-poon-e6-bd-98-e6-a2-93-e7-ab--profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-spe-prof-cindy-hui-ping-sit-e8-96-9b-e6-85-a7-e8-90-",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Cindy Hui-ping SIT (薛慧萍)",
+      "department": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://spe.cuhk.edu.hk/staff/prof-cindy-hui-ping-sit-%e8%96%9b%e6%85%a7%e8%90%8d/",
+      "reviewedProfileUrl": "https://spe.cuhk.edu.hk/staff/prof-cindy-hui-ping-sit-%e8%96%9b%e6%85%a7%e8%90%8d/",
+      "summary": "官网研究方向/简介：Professor, Department of Sports Science and Physical Education",
+      "researchKeywords": [
+        "Professor",
+        "Department of Sports Science",
+        "Physical Education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-spe-prof-cindy-hui-ping-sit-e8-96-9b-e6-85-a7-e8-90--profile-20261204",
+        "cuhk-spe-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-spe-prof-cindy-hui-ping-sit-e8-96-9b-e6-85-a7-e8-90--profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-spe-prof-cindy-hui-ping-sit-e8-96-9b-e6-85-a7-e8-90--profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-spe-prof-stephen-heung-sang-wong-e7-8e-8b-e9-a6-99-e",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Stephen Heung-sang WONG (王香生)",
+      "department": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://spe.cuhk.edu.hk/staff/prof-stephen-heung-sang-wong-%e7%8e%8b%e9%a6%99%e7%94%9f/",
+      "reviewedProfileUrl": "https://spe.cuhk.edu.hk/staff/prof-stephen-heung-sang-wong-%e7%8e%8b%e9%a6%99%e7%94%9f/",
+      "summary": "官网研究方向/简介：Professor, Department of Sports Science and Physical Education",
+      "researchKeywords": [
+        "Professor",
+        "Department of Sports Science",
+        "Physical Education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-spe-prof-stephen-heung-sang-wong-e7-8e-8b-e9-a6-99-e-profile-20261204",
+        "cuhk-spe-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-spe-prof-stephen-heung-sang-wong-e7-8e-8b-e9-a6-99-e-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-spe-prof-stephen-heung-sang-wong-e7-8e-8b-e9-a6-99-e-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-spe-prof-raymond-kim-wai-sum-e6-b2-88-e5-8a-8d-e5-a8",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Raymond Kim-wai SUM (沈劍威)",
+      "department": "教育学院 · 体育运动科学系（Department of Sports Science and Physical Education）",
+      "directoryRole": "Chairperson and Professor",
+      "profileUrl": "https://spe.cuhk.edu.hk/staff/prof-raymond-kim-wai-sum-%e6%b2%88%e5%8a%8d%e5%a8%81/",
+      "reviewedProfileUrl": "https://spe.cuhk.edu.hk/staff/prof-raymond-kim-wai-sum-%e6%b2%88%e5%8a%8d%e5%a8%81/",
+      "summary": "官网研究方向/简介：Chairperson and Professor, Department of Sports Science and Physical Education",
+      "researchKeywords": [
+        "Chairperson",
+        "Professor",
+        "Department of Sports Science",
+        "Physical Education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-spe-prof-raymond-kim-wai-sum-e6-b2-88-e5-8a-8d-e5-a8-profile-20261204",
+        "cuhk-spe-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-spe-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-spe-prof-raymond-kim-wai-sum-e6-b2-88-e5-8a-8d-e5-a8-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-spe-prof-raymond-kim-wai-sum-e6-b2-88-e5-8a-8d-e5-a8-profile-20261204"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": []
+}
