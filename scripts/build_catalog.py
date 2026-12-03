@@ -4686,6 +4686,8 @@ def build_catalog():
         for entry in hku_psych["staffEntries"]
     )
 
+    add_unit_followups(catalog, load("cuhk-sgps-recovered-20261203.json"))
+
     return catalog
 
 
