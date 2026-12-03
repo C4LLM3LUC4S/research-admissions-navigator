@@ -1,0 +1,876 @@
+{
+  "collegeUnitId": "polyu-9",
+  "sources": [
+    {
+      "id": "polyu-sft-staff-dir-20261203",
+      "url": "https://www.polyu.edu.hk/sft/people/academic-staff/",
+      "originalUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/",
+      "title": "港理工时装及纺织学院（School of Fashion and Textiles）· Academic Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2e7c18a3d7d64ca34ed6a2b79ebec24b77f7355428d085a63315131e87d0e558",
+      "scope": "学系官网 Academic Staff 页面共 12 条个人页链接已逐页核读（成功读取者入库或关联既有档案，无法访问者保留未读状态）。",
+      "claims": [
+        "官网 Academic Staff 页面共列 12 条个人页链接，已逐页核读可访问之官方个人页原始 HTTP 正文。"
+      ],
+      "knownIssues": [
+        "名录列名及实务教授/教学系列/临床导师/研究助理教授岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.polyu.edu.hk/sft/people/academic-staff/dr-carrie-wong/",
+        "https://www.polyu.edu.hk/sft/people/academic-staff/dr-desmond-chau-kwok-pui/",
+        "https://www.polyu.edu.hk/sft/people/academic-staff/dr-ivonbony-hiu-sen-chan/",
+        "https://www.polyu.edu.hk/sft/people/academic-staff/dr-li-ziqi/",
+        "https://www.polyu.edu.hk/sft/people/academic-staff/dr-lo-ka-wai/",
+        "https://www.polyu.edu.hk/sft/people/academic-staff/dr-man-cheung/",
+        "https://www.polyu.edu.hk/sft/people/academic-staff/miss-mei-lai-leung/",
+        "https://www.polyu.edu.hk/sft/people/academic-staff/miss-nico-liu-pak-yiu/",
+        "https://www.polyu.edu.hk/sft/people/academic-staff/mr-ryan-houlton/",
+        "https://www.polyu.edu.hk/sft/people/academic-staff/ms-amana-wu/",
+        "https://www.polyu.edu.hk/sft/people/academic-staff/ms-uki-lau/",
+        "https://www.polyu.edu.hk/sft/people/academic-staff/prof-erin-cho/"
+      ]
+    },
+    {
+      "id": "polyu-sft-dr-carrie-wong-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-carrie-wong/",
+      "originalUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-carrie-wong/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-carrie-wong/",
+      "title": "港理工时装及纺织学院 · Dr Carrie Wong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b9db321a44a8c3f895e6005fb57bba31c425708477f95661e6c1e619d7518f6b",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sft-dr-desmond-chau-kwok-pui-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-desmond-chau-kwok-pui/",
+      "originalUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-desmond-chau-kwok-pui/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-desmond-chau-kwok-pui/",
+      "title": "港理工时装及纺织学院 · Dr Desmond Chau Kwok-pui 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d44ed2f0d5b4d16b14feee35cce6e482d0170c7d520852c44477df7c2ca0d5dc",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sft-dr-ivonbony-hiu-sen-chan-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-ivonbony-hiu-sen-chan/",
+      "originalUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-ivonbony-hiu-sen-chan/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-ivonbony-hiu-sen-chan/",
+      "title": "港理工时装及纺织学院 · Dr Ivonbony H. S. Chan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "edb6516ae2c677eedd0bba3e9d5ff850c72eb0b528f0e9ed50d79b64ab54d996",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sft-dr-li-ziqi-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-li-ziqi/",
+      "originalUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-li-ziqi/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-li-ziqi/",
+      "title": "港理工时装及纺织学院 · Dr Li Ziqi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2dd6e208cc23b388da357f7be468795f002a4b5325bb35f63f98abe3d16952a4",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sft-dr-lo-ka-wai-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-lo-ka-wai/",
+      "originalUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-lo-ka-wai/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-lo-ka-wai/",
+      "title": "港理工时装及纺织学院 · Dr Lo Ka-wai 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8ab5141bc86342ae2692ecfb43d21595fceed40565c09d51a873c0bf0cb87a4e",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sft-dr-man-cheung-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-man-cheung/",
+      "originalUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-man-cheung/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-man-cheung/",
+      "title": "港理工时装及纺织学院 · Dr Cheung Nga-man 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1156f1a14339554f6ed13d07711db29f52ec190c2fa543b72ca1122f20533164",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sft-miss-mei-lai-leung-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sft/people/academic-staff/miss-mei-lai-leung/",
+      "originalUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/miss-mei-lai-leung/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/miss-mei-lai-leung/",
+      "title": "港理工时装及纺织学院 · Dr Jackie Leung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cd0e66ffb279eab6ac55472610bb4bd16d21e959ca98ddfac93cc9d5edd3fc83",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sft-miss-nico-liu-pak-yiu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sft/people/academic-staff/miss-nico-liu-pak-yiu/",
+      "originalUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/miss-nico-liu-pak-yiu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/miss-nico-liu-pak-yiu/",
+      "title": "港理工时装及纺织学院 · Dr Nico Liu Pak-yiu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b2051a2a525bf88b86f096ad9794e8c730ac37bb0ae0848f85c8920a03041fc1",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sft-mr-ryan-houlton-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sft/people/academic-staff/mr-ryan-houlton/",
+      "originalUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/mr-ryan-houlton/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/mr-ryan-houlton/",
+      "title": "港理工时装及纺织学院 · Mr Ryan Houlton 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8a10a9567016e21ead741ed76cdd707a5cbdcc342a6b885e5c64da99dfff1644",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sft-ms-amana-wu-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sft/people/academic-staff/ms-amana-wu/",
+      "originalUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/ms-amana-wu/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/ms-amana-wu/",
+      "title": "港理工时装及纺织学院 · Ms Amana Wu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f3474b95e2130feefbf6772232828157ca72187de8211eecd88358ea6321c5c6",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sft-ms-uki-lau-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sft/people/academic-staff/ms-uki-lau/",
+      "originalUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/ms-uki-lau/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/ms-uki-lau/",
+      "title": "港理工时装及纺织学院 · Ms Uki Lau 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8116e5696da624ad0898e51eaf56ec041fb43176f04ea31be42614ead2b5f6ef",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "polyu-sft-prof-erin-cho-profile-20261203",
+      "url": "https://www.polyu.edu.hk/sft/people/academic-staff/prof-erin-cho/",
+      "originalUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/prof-erin-cho/",
+      "retrievedUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/prof-erin-cho/",
+      "title": "港理工时装及纺织学院 · Erin Cho 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d6c67a4389a1a446ab015a1ed48519e8faae18da1d5f5a18533702a9c0e8dc20",
+      "scope": "学系官方个人页列出的任职及研究概述。",
+      "claims": [
+        "Academic Staff；官网研究概述：Erin Cho is the Inaugural Executive Dean and Limin Professor in Integrated Strategies and Leadership at the School of Fashion and Textiles (SFT) at The Hong Kong Polytechnic University. SFT had existed under its engineer"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "polyu-sft-academic-staff",
+      "universityId": "polyu",
+      "unit": "时装及纺织学院（School of Fashion and Textiles）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/sft/people/academic-staff/",
+      "sourceIds": [
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Academic Staff 页面共 12 条链接：12 位已逐页实读核验入库/关联，0 条未返回正文暂标未读。",
+      "profileLinksObserved": 12,
+      "census": {
+        "observedTotal": 12,
+        "profilesRead": 12,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Dr Carrie Wong",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-carrie-wong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sft-dr-carrie-wong-profile-20261203",
+            "facultyId": "polyu-sft-dr-carrie-wong"
+          },
+          {
+            "name": "Dr Desmond Chau Kwok-pui",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-desmond-chau-kwok-pui/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sft-dr-desmond-chau-kwok-pui-profile-20261203",
+            "facultyId": "polyu-sft-dr-desmond-chau-kwok-pui"
+          },
+          {
+            "name": "Dr Ivonbony H. S. Chan",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-ivonbony-hiu-sen-chan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sft-dr-ivonbony-hiu-sen-chan-profile-20261203",
+            "facultyId": "polyu-sft-dr-ivonbony-hiu-sen-chan"
+          },
+          {
+            "name": "Dr Li Ziqi",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-li-ziqi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sft-dr-li-ziqi-profile-20261203",
+            "facultyId": "polyu-sft-dr-li-ziqi"
+          },
+          {
+            "name": "Dr Lo Ka-wai",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-lo-ka-wai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sft-dr-lo-ka-wai-profile-20261203",
+            "facultyId": "polyu-sft-dr-lo-ka-wai"
+          },
+          {
+            "name": "Dr Cheung Nga-man",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-man-cheung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sft-dr-man-cheung-profile-20261203",
+            "facultyId": "polyu-sft-dr-man-cheung"
+          },
+          {
+            "name": "Dr Jackie Leung",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/miss-mei-lai-leung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sft-miss-mei-lai-leung-profile-20261203",
+            "facultyId": "polyu-sft-miss-mei-lai-leung"
+          },
+          {
+            "name": "Dr Nico Liu Pak-yiu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/miss-nico-liu-pak-yiu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sft-miss-nico-liu-pak-yiu-profile-20261203",
+            "facultyId": "polyu-sft-miss-nico-liu-pak-yiu"
+          },
+          {
+            "name": "Mr Ryan Houlton",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/mr-ryan-houlton/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sft-mr-ryan-houlton-profile-20261203",
+            "facultyId": "polyu-sft-mr-ryan-houlton"
+          },
+          {
+            "name": "Ms Amana Wu",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/ms-amana-wu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sft-ms-amana-wu-profile-20261203",
+            "facultyId": "polyu-sft-ms-amana-wu"
+          },
+          {
+            "name": "Ms Uki Lau",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/ms-uki-lau/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sft-ms-uki-lau-profile-20261203",
+            "facultyId": "polyu-sft-ms-uki-lau"
+          },
+          {
+            "name": "Erin Cho",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/prof-erin-cho/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "polyu-sft-prof-erin-cho-profile-20261203",
+            "facultyId": "polyu-sft-prof-erin-cho"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "时装及纺织学院（School of Fashion and Textiles）· Academic Staff",
+      "url": "https://www.polyu.edu.hk/sft/people/academic-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "scopeNote": "12 条中 12 位逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "polyu-sft-dr-carrie-wong",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-9"
+      ],
+      "name": "Dr Carrie Wong",
+      "department": "时装及纺织学院（School of Fashion and Textiles）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-carrie-wong/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-carrie-wong/",
+      "summary": "官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures Contact Us People Ac",
+      "researchKeywords": [
+        "School of Fashion and Textiles"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sft-dr-carrie-wong-profile-20261203",
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sft-dr-carrie-wong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sft-dr-carrie-wong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sft-dr-desmond-chau-kwok-pui",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-9"
+      ],
+      "name": "Dr Desmond Chau Kwok-pui",
+      "department": "时装及纺织学院（School of Fashion and Textiles）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-desmond-chau-kwok-pui/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-desmond-chau-kwok-pui/",
+      "summary": "官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures Contact Us People Ac",
+      "researchKeywords": [
+        "School of Fashion and Textiles"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sft-dr-desmond-chau-kwok-pui-profile-20261203",
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sft-dr-desmond-chau-kwok-pui-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sft-dr-desmond-chau-kwok-pui-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sft-dr-ivonbony-hiu-sen-chan",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-9"
+      ],
+      "name": "Dr Ivonbony H. S. Chan",
+      "department": "时装及纺织学院（School of Fashion and Textiles）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-ivonbony-hiu-sen-chan/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-ivonbony-hiu-sen-chan/",
+      "summary": "官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures Contact Us People Ac",
+      "researchKeywords": [
+        "School of Fashion and Textiles"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sft-dr-ivonbony-hiu-sen-chan-profile-20261203",
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sft-dr-ivonbony-hiu-sen-chan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sft-dr-ivonbony-hiu-sen-chan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sft-dr-li-ziqi",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-9"
+      ],
+      "name": "Dr Li Ziqi",
+      "department": "时装及纺织学院（School of Fashion and Textiles）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-li-ziqi/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-li-ziqi/",
+      "summary": "官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures Contact Us People Ac",
+      "researchKeywords": [
+        "School of Fashion and Textiles"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sft-dr-li-ziqi-profile-20261203",
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sft-dr-li-ziqi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sft-dr-li-ziqi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sft-dr-lo-ka-wai",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-9"
+      ],
+      "name": "Dr Lo Ka-wai",
+      "department": "时装及纺织学院（School of Fashion and Textiles）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-lo-ka-wai/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-lo-ka-wai/",
+      "summary": "官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures Contact Us People Ac",
+      "researchKeywords": [
+        "School of Fashion and Textiles"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sft-dr-lo-ka-wai-profile-20261203",
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sft-dr-lo-ka-wai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sft-dr-lo-ka-wai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sft-dr-man-cheung",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-9"
+      ],
+      "name": "Dr Cheung Nga-man",
+      "department": "时装及纺织学院（School of Fashion and Textiles）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-man-cheung/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/dr-man-cheung/",
+      "summary": "官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures Contact Us People Ac",
+      "researchKeywords": [
+        "School of Fashion and Textiles"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sft-dr-man-cheung-profile-20261203",
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sft-dr-man-cheung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sft-dr-man-cheung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sft-miss-mei-lai-leung",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-9"
+      ],
+      "name": "Dr Jackie Leung",
+      "department": "时装及纺织学院（School of Fashion and Textiles）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/miss-mei-lai-leung/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/miss-mei-lai-leung/",
+      "summary": "官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures Contact Us People Ac",
+      "researchKeywords": [
+        "School of Fashion and Textiles"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sft-miss-mei-lai-leung-profile-20261203",
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sft-miss-mei-lai-leung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sft-miss-mei-lai-leung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sft-miss-nico-liu-pak-yiu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-9"
+      ],
+      "name": "Dr Nico Liu Pak-yiu",
+      "department": "时装及纺织学院（School of Fashion and Textiles）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/miss-nico-liu-pak-yiu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/miss-nico-liu-pak-yiu/",
+      "summary": "官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures Contact Us People Ac",
+      "researchKeywords": [
+        "School of Fashion and Textiles"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sft-miss-nico-liu-pak-yiu-profile-20261203",
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sft-miss-nico-liu-pak-yiu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sft-miss-nico-liu-pak-yiu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sft-mr-ryan-houlton",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-9"
+      ],
+      "name": "Mr Ryan Houlton",
+      "department": "时装及纺织学院（School of Fashion and Textiles）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/mr-ryan-houlton/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/mr-ryan-houlton/",
+      "summary": "官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures Contact Us People Ac",
+      "researchKeywords": [
+        "School of Fashion and Textiles"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sft-mr-ryan-houlton-profile-20261203",
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sft-mr-ryan-houlton-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sft-mr-ryan-houlton-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sft-ms-amana-wu",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-9"
+      ],
+      "name": "Ms Amana Wu",
+      "department": "时装及纺织学院（School of Fashion and Textiles）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/ms-amana-wu/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/ms-amana-wu/",
+      "summary": "官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures Contact Us People Ac",
+      "researchKeywords": [
+        "School of Fashion and Textiles"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sft-ms-amana-wu-profile-20261203",
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sft-ms-amana-wu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sft-ms-amana-wu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sft-ms-uki-lau",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-9"
+      ],
+      "name": "Ms Uki Lau",
+      "department": "时装及纺织学院（School of Fashion and Textiles）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/ms-uki-lau/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/ms-uki-lau/",
+      "summary": "官网研究概述：PolyU Campus Map Giving to PolyU Pao Yue-kong Library PolyU A to Z Privacy Policy Statement Menu About SFT Our History Vision and Mission Facilities The Fashion Gallery STORE by PolyU Fashion mint studio Facts & Figures Contact Us People Ac",
+      "researchKeywords": [
+        "School of Fashion and Textiles"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "polyu-sft-ms-uki-lau-profile-20261203",
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sft-ms-uki-lau-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sft-ms-uki-lau-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "polyu-sft-prof-erin-cho",
+      "universityId": "polyu",
+      "academicUnitIds": [
+        "polyu-9"
+      ],
+      "name": "Erin Cho",
+      "department": "时装及纺织学院（School of Fashion and Textiles）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/prof-erin-cho/",
+      "reviewedProfileUrl": "https://www.polyu.edu.hk/sft/people/academic-staff/prof-erin-cho/",
+      "summary": "官网研究概述：Erin Cho is the Inaugural Executive Dean and Limin Professor in Integrated Strategies and Leadership at the School of Fashion and Textiles (SFT) at The Hong Kong Polytechnic University. SFT had existed under its engineering school for over ",
+      "researchKeywords": [
+        "School of Fashion and Textiles"
+      ],
+      "topics": [
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "polyu-sft-prof-erin-cho-profile-20261203",
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "polyu-sft-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "polyu-sft-prof-erin-cho-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "polyu-sft-prof-erin-cho-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": []
+}
