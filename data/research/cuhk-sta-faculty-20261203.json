@@ -1,0 +1,1677 @@
+{
+  "collegeUnitId": "cuhk-7",
+  "sources": [
+    {
+      "id": "cuhk-sta-faculty-dir-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "title": "港中文统计与数据科学系 · Faculty 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1d1ab054ee02a238bf54f4978bbd562a3fa078a27029863491182beb23635ea2",
+      "scope": "学系官网 Faculty 页面共 38 位人员：全部 20 位在职教授系列及研究副教授个人页已逐页核读（18 位新入库 + 2 位沿用既有档案 ID 更新）；其余 18 位讲师/退休/荣誉/兼任/荣休教授在名录中保留未读状态。",
+      "claims": [
+        "官网 Faculty 页面共列 38 位人员；20 位在职教授及研究系列官方个人页已实读，18 位教学/退休/兼任/荣誉/荣休人员暂标未读。"
+      ],
+      "knownIssues": [
+        "名录列名及研究副教授身份均不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+        "https://www.sta.cuhk.edu.hk/peoples/xfan/",
+        "https://www.sta.cuhk.edu.hk/peoples/ylin/",
+        "https://www.sta.cuhk.edu.hk/peoples/wypoon/",
+        "https://www.sta.cuhk.edu.hk/peoples/tonysit/",
+        "https://www.sta.cuhk.edu.hk/peoples/xysong/",
+        "https://www.sta.cuhk.edu.hk/peoples/ywei/",
+        "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+        "https://www.sta.cuhk.edu.hk/peoples/scpy/",
+        "https://www.sta.cuhk.edu.hk/peoples/cyyau/",
+        "https://www.sta.cuhk.edu.hk/peoples/kwchan/",
+        "https://www.sta.cuhk.edu.hk/peoples/xfang/",
+        "https://www.sta.cuhk.edu.hk/peoples/zxlin/",
+        "https://www.sta.cuhk.edu.hk/peoples/dxia/",
+        "https://www.sta.cuhk.edu.hk/peoples/bdai/",
+        "https://www.sta.cuhk.edu.hk/peoples/ligen/",
+        "https://www.sta.cuhk.edu.hk/peoples/yingxinlin/",
+        "https://www.sta.cuhk.edu.hk/peoples/jiachengzh/",
+        "https://www.sta.cuhk.edu.hk/peoples/hczhu/",
+        "https://www.sta.cuhk.edu.hk/peoples/pschan/",
+        "https://www.sta.cuhk.edu.hk/peoples/jawright/",
+        "https://www.sta.cuhk.edu.hk/peoples/cmchan/",
+        "https://www.sta.cuhk.edu.hk/peoples/simonkc/",
+        "https://www.sta.cuhk.edu.hk/peoples/kwho/",
+        "https://www.sta.cuhk.edu.hk/peoples/shleung/",
+        "https://www.sta.cuhk.edu.hk/peoples/kyliu/",
+        "https://www.sta.cuhk.edu.hk/peoples/ouyangming/",
+        "https://www.sta.cuhk.edu.hk/peoples/twwong/",
+        "https://www.sta.cuhk.edu.hk/peoples/shcheung/",
+        "https://www.sta.cuhk.edu.hk/peoples/plleung/",
+        "https://www.sta.cuhk.edu.hk/peoples/khli/",
+        "https://www.sta.cuhk.edu.hk/peoples/khwu/",
+        "https://www.sta.cuhk.edu.hk/peoples/mazhiming/",
+        "https://www.sta.cuhk.edu.hk/peoples/xu-zongben/",
+        "https://www.sta.cuhk.edu.hk/peoples/whho/",
+        "https://www.sta.cuhk.edu.hk/peoples/qmshao/",
+        "https://www.sta.cuhk.edu.hk/peoples/wing-hung-wong/",
+        "https://www.sta.cuhk.edu.hk/peoples/nhchan/"
+      ]
+    },
+    {
+      "id": "cuhk-sta-jwang-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "title": "港中文统计与数据科学系 · WANG, Junhui (王軍輝) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c42c3e36eeef9560d020fa36852ae8df0c5ce3db106e8da39d65af01ae54b9ce",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Chair & Professor；研究因果推断、网络建模、统计机器学习与非结构化数据分析。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-xfan-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/xfan/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/xfan/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/xfan/",
+      "title": "港中文统计与数据科学系 · FAN, Xiaodan (樊曉丹) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9c75c03c80aeb20e8745da5ea47b626bcc007c30813b41f21586b52710d9e447",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Professor；研究计算生物学与生物信息学、模式识别与分类方法、概率建模与统计计算。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-ylin-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/ylin/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/ylin/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/ylin/",
+      "title": "港中文统计与数据科学系 · LIN, Yuanyuan (林媛媛) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "58e824f76c6f674bb870dcdb9eea36ff2d3aa2079b50ac94adea65f1163480de",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Professor；研究高维统计推断、半参数推断与统计机器学习。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-wypoon-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/wypoon/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/wypoon/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/wypoon/",
+      "title": "港中文统计与数据科学系 · POON, Wai Yin Isabella (潘偉賢) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4b1116e3bf36d2357054cc4551273a751a97dec652e92850754d7f751f33f313",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Provost; Wei Lun Professor of Statistics and Data Science；研究分类数据分析、影响分析、市场研究统计方法、排序数据与结构方程模型。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-tonysit-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/tonysit/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/tonysit/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/tonysit/",
+      "title": "港中文统计与数据科学系 · SIT, Tony (薛賢鴻) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2f8ef07ef25e9516a19c8eca1ad904dd1ea08c3fd2b1f05eecc32768c4b0b659",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Professor；研究生存与寿命数据分析、网络建模、风险管理与统计金融及半参数推断。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-xysong-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/xysong/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/xysong/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/xysong/",
+      "title": "港中文统计与数据科学系 · SONG, Xin Yuan (宋心遠) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f2def14c60f16f211896ba8e0a40d2cff1c2765323122651f38da8d295c56c15",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Professor；研究贝叶斯方法、潜变量模型、非参数与半参数方法、统计计算、统计诊断与生存分析。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-ywei-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/ywei/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/ywei/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/ywei/",
+      "title": "港中文统计与数据科学系 · WEI, Yingying (魏穎穎) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8f8121f43b5756350b5ca07d5c353347c998bcbccea54ff41bc7959977412e4d",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Professor；研究贝叶斯统计、大数据、多源数据整合与统计基因组学。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-hywong-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+      "title": "港中文统计与数据科学系 · WONG, Hoi Ying (王海嬰) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "161545b311f82ae7992c1a52624580f7778d6c7328c111040e196fcdd440b30d",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Professor；研究精算科学、数理金融、蒙特卡罗模拟、统计机器学习与随机控制。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-scpy-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/scpy/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/scpy/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/scpy/",
+      "title": "港中文统计与数据科学系 · YAM, Phillip (任尚智) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d982ad422d96468ec3b2881d076e38403061d96b3fcb794a95b64e579734e570",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Professor; Assistant Dean (Education); Co-director of QFRM；研究精算科学、应用数学、计量金融与风险管理以及重尾相依数据理论。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-cyyau-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/cyyau/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/cyyau/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/cyyau/",
+      "title": "港中文统计与数据科学系 · YAU, Chun Yip (邱俊業) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "aa1a2807efb89e6cd20a1ae75d8343ef8de77d5ee579031f4a4d82c169047587",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Professor；研究变点分析、环境统计、空间统计与时间序列分析。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-kwchan-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/kwchan/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/kwchan/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/kwchan/",
+      "title": "港中文统计与数据科学系 · CHAN, Kin Wai (陳健威) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7a77a186ca11d17d5071d4b5a2ca0f0f9799bb552a7058471384f905b774b11e",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Associate Professor；研究长期方差估计、缺失数据、多重插补、非参数方法与时间序列。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-xfang-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/xfang/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/xfang/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/xfang/",
+      "title": "港中文统计与数据科学系 · FANG, Xiao (方笑) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7cd2cf5bf232542748ed327cedaacf28f8fab67a59ca79ea06bb0a0b11633a4c",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Associate Professor；研究概率与统计渐近理论、变点分析及概率逼近Stein方法。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-zxlin-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/zxlin/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/zxlin/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/zxlin/",
+      "title": "港中文统计与数据科学系 · LIN, Zhixiang (林志翔) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d6de9406b04dbd64a574c72683ba412e8091e1294284afcb7c39fa2ef4265dd1",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Associate Professor；研究贝叶斯统计、大数据、计算生物学与生物信息学及统计机器学习。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-dxia-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/dxia/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/dxia/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/dxia/",
+      "title": "港中文统计与数据科学系 · XIA, Dong (夏冬) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6a936a6bd2937baaf7dfd1ea0bfdbc335ea43a1333c5ad043585aec082fa41c6",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Associate Professor；研究机器学习、优化理论、高维统计与张量补全统计推断。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-bdai-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/bdai/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/bdai/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/bdai/",
+      "title": "港中文统计与数据科学系 · DAI, Ben (戴奔) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6e8064f5362b8a9d53be586d7cd71de98840962b11612e23bc559af7b338e96d",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Assistant Professor；研究凸优化、Fisher一致性、图像分割统计方法与统计机器学习。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-ligen-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/ligen/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/ligen/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/ligen/",
+      "title": "港中文统计与数据科学系 · LI, Gen (李根) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "777822eac61e3764199fc273eb49968ba84d17b8204ea51e0d48e76e557a7761",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Assistant Professor；研究深度学习、生成式人工智能（扩散模型理论）、高维大规模统计分析、强化学习与统计机器学习。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-yingxinlin-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/yingxinlin/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/yingxinlin/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/yingxinlin/",
+      "title": "港中文统计与数据科学系 · LIN, Yingxin (林穎欣) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2cd3ca2f9e92f692a84bad87ff8a702195aafd3ebabbc5f8b7ede13951ef73bd",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Assistant Professor；研究大数据、计算生物学与生物信息学、多组学数据整合、统计基因组学与统计机器学习。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-jiachengzh-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/jiachengzh/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/jiachengzh/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/jiachengzh/",
+      "title": "港中文统计与数据科学系 · ZHANG, Jiacheng (張嘉成) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c258a6f4d98a0bce8e1fe1ecc91b4d903a7178dfdabe7dca4abcbfcd54ba9cf0",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Assistant Professor；研究数理金融、概率论与随机分析。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-hczhu-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/hczhu/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/hczhu/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/hczhu/",
+      "title": "港中文统计与数据科学系 · ZHU, Huichen (朱慧晨) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1f09cf63abfa7db1725ebd56492ac738f90feb76d9b45391d46999b73d791668",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Research Associate Professor；研究分位数回归、统计机器学习与多类型数据整合分析（研究副教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-sta-pschan-profile-20261203",
+      "url": "https://www.sta.cuhk.edu.hk/peoples/pschan/",
+      "originalUrl": "https://www.sta.cuhk.edu.hk/peoples/pschan/",
+      "retrievedUrl": "https://www.sta.cuhk.edu.hk/peoples/pschan/",
+      "title": "港中文统计与数据科学系 · CHAN, Ping Shing (陳炳城) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "992cd786d76559f3c23ebfa21f8b443f9522acf4db901d97fa287617d1ee0379",
+      "scope": "学系官方个人页列出的任职及 Research Interest。",
+      "claims": [
+        "Associate Professor；研究删失数据分析、次序统计量与稳健统计。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-sta-faculty",
+      "universityId": "cuhk",
+      "unit": "统计与数据科学系 · Faculty",
+      "url": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "sourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Faculty 页面 38 位人员已完整登记：20 位在职教授及研究副教授已逐页核读（18 位新入库 + 2 位沿用既有 ID 更新），其余 18 位讲师/退休/荣誉/兼任/荣休人员暂标未读。",
+      "profileLinksObserved": 38,
+      "census": {
+        "observedTotal": 38,
+        "profilesRead": 20,
+        "profilesFailed": 18,
+        "pendingReasonCounts": {
+          "not_read": 18
+        },
+        "entries": [
+          {
+            "name": "WANG, Junhui (王軍輝)",
+            "directoryPosition": "Chair & Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-jwang-profile-20261203",
+            "facultyId": "cuhk-sta-jwang"
+          },
+          {
+            "name": "FAN, Xiaodan (樊曉丹)",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/xfan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-xfan-profile-20261203",
+            "facultyId": "cuhk-sta-xfan"
+          },
+          {
+            "name": "LIN, Yuanyuan (林媛媛)",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/ylin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-ylin-profile-20261203",
+            "facultyId": "cuhk-sta-ylin"
+          },
+          {
+            "name": "POON, Wai Yin Isabella (潘偉賢)",
+            "directoryPosition": "Provost; Wei Lun Professor of Statistics and Data Science",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/wypoon/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-wypoon-profile-20261203",
+            "facultyId": "cuhk-sta-wypoon"
+          },
+          {
+            "name": "SIT, Tony (薛賢鴻)",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/tonysit/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-tonysit-profile-20261203",
+            "facultyId": "cuhk-sta-tonysit"
+          },
+          {
+            "name": "SONG, Xin Yuan (宋心遠)",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/xysong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-xysong-profile-20261203",
+            "facultyId": "cuhk-sta-xysong"
+          },
+          {
+            "name": "WEI, Yingying (魏穎穎)",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/ywei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-ywei-profile-20261203",
+            "facultyId": "cuhk-sta-ywei"
+          },
+          {
+            "name": "WONG, Hoi Ying (王海嬰)",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-hywong-profile-20261203",
+            "facultyId": "cuhk-sta-hywong"
+          },
+          {
+            "name": "YAM, Phillip (任尚智)",
+            "directoryPosition": "Professor; Assistant Dean (Education); Co-director of QFRM",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/scpy/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-scpy-profile-20261203",
+            "facultyId": "cuhk-sta-scpy"
+          },
+          {
+            "name": "YAU, Chun Yip (邱俊業)",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/cyyau/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-cyyau-profile-20261203",
+            "facultyId": "cuhk-sta-cyyau"
+          },
+          {
+            "name": "CHAN, Kin Wai (陳健威)",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/kwchan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-kwchan-profile-20261203",
+            "facultyId": "expand-cuhk-kin-wai-chan"
+          },
+          {
+            "name": "FANG, Xiao (方笑)",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/xfang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-xfang-profile-20261203",
+            "facultyId": "expand-cuhk-xiao-fang"
+          },
+          {
+            "name": "LIN, Zhixiang (林志翔)",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/zxlin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-zxlin-profile-20261203",
+            "facultyId": "cuhk-sta-zxlin"
+          },
+          {
+            "name": "XIA, Dong (夏冬)",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/dxia/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-dxia-profile-20261203",
+            "facultyId": "cuhk-sta-dxia"
+          },
+          {
+            "name": "DAI, Ben (戴奔)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/bdai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-bdai-profile-20261203",
+            "facultyId": "cuhk-sta-bdai"
+          },
+          {
+            "name": "LI, Gen (李根)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/ligen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-ligen-profile-20261203",
+            "facultyId": "cuhk-sta-ligen"
+          },
+          {
+            "name": "LIN, Yingxin (林穎欣)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/yingxinlin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-yingxinlin-profile-20261203",
+            "facultyId": "cuhk-sta-yingxinlin"
+          },
+          {
+            "name": "ZHANG, Jiacheng (張嘉成)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/jiachengzh/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-jiachengzh-profile-20261203",
+            "facultyId": "cuhk-sta-jiachengzh"
+          },
+          {
+            "name": "ZHU, Huichen (朱慧晨)",
+            "directoryPosition": "Research Associate Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/hczhu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-hczhu-profile-20261203",
+            "facultyId": "cuhk-sta-hczhu"
+          },
+          {
+            "name": "CHAN, Ping Shing (陳炳城)",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/pschan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-sta-pschan-profile-20261203",
+            "facultyId": "cuhk-sta-pschan"
+          },
+          {
+            "name": "WRIGHT, John Alexander (衛約翰)",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/jawright/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "CHAN, Chun Man (陳俊文)",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/cmchan/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "CHEUNG, King Chau (張敬秋)",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/simonkc/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "HO, Kwok Wah (何國華)",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/kwho/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "LEUNG, Sze Him Isaac (梁思謙)",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/shleung/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "LIU, Kin Yat (廖健壹)",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/kyliu/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "OUYANG, Ming (歐陽銘)",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/ouyangming/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "WONG, Tat Wing (王達榮)",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/twwong/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "CHEUNG, Siu Hung (張紹洪)",
+            "directoryPosition": "Retired Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/shcheung/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "LEUNG, Pui Lam (梁沛霖)",
+            "directoryPosition": "Retired Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/plleung/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "LI, Kim Hung (李劍鏗)",
+            "directoryPosition": "Retired Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/khli/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "WU, Ka Ho (胡家浩)",
+            "directoryPosition": "Retired Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/khwu/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "MA, Zhi-Ming (马志明)",
+            "directoryPosition": "Honorary Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/mazhiming/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "XU, Zongben (徐宗本)",
+            "directoryPosition": "Honorary Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/xu-zongben/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "HO, Wing Huen (何永煊)",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/whho/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "SHAO, Qi Man (邵啟滿)",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/qmshao/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "WONG, Wing Hung (王永雄)",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/wing-hung-wong/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "CHAN, Ngai Hang (陳毅恆)",
+            "directoryPosition": "Emeritus Professor",
+            "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/nhchan/",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "统计与数据科学系 · Faculty",
+      "url": "https://www.sta.cuhk.edu.hk/people/faculty/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "scopeNote": "38 位人员中 20 位在职教授及研究副教授已逐页核读（18 位新增 + 2 位沿用既有 ID），18 位讲师/退休/荣誉/兼任/荣休暂标未读；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-sta-jwang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "WANG, Junhui (王軍輝)",
+      "department": "统计与数据科学系（Department of Statistics and Data Science）",
+      "directoryRole": "Chair & Professor",
+      "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "reviewedProfileUrl": "https://www.sta.cuhk.edu.hk/peoples/jwang/",
+      "summary": "研究因果推断、网络建模、统计机器学习与非结构化数据分析。",
+      "researchKeywords": [
+        "Causal inference",
+        "Network modelling",
+        "Statistical machine learning",
+        "Unstructured data analysis",
+        "因果推断",
+        "网络建模",
+        "统计机器学习"
+      ],
+      "topics": [
+        "数学与统计",
+        "机器学习"
+      ],
+      "sourceIds": [
+        "cuhk-sta-jwang-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-jwang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-sta-jwang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-sta-xfan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "FAN, Xiaodan (樊曉丹)",
+      "department": "统计与数据科学系（Department of Statistics and Data Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/xfan/",
+      "reviewedProfileUrl": "https://www.sta.cuhk.edu.hk/peoples/xfan/",
+      "summary": "研究计算生物学与生物信息学、模式识别与分类方法、概率建模与统计计算。",
+      "researchKeywords": [
+        "Computational biology",
+        "Bioinformatics",
+        "Pattern recognition",
+        "Statistical modeling and computing",
+        "生物信息学",
+        "统计计算",
+        "模式识别"
+      ],
+      "topics": [
+        "数学与统计",
+        "生命科学与生物工程",
+        "机器学习"
+      ],
+      "sourceIds": [
+        "cuhk-sta-xfan-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-xfan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-sta-xfan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-sta-ylin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "LIN, Yuanyuan (林媛媛)",
+      "department": "统计与数据科学系（Department of Statistics and Data Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/ylin/",
+      "reviewedProfileUrl": "https://www.sta.cuhk.edu.hk/peoples/ylin/",
+      "summary": "研究高维统计推断、半参数推断与统计机器学习。",
+      "researchKeywords": [
+        "High-dimensional inference",
+        "Semiparametric inference",
+        "Statistical machine learning",
+        "高维统计推断",
+        "半参数推断",
+        "统计机器学习"
+      ],
+      "topics": [
+        "数学与统计",
+        "机器学习"
+      ],
+      "sourceIds": [
+        "cuhk-sta-ylin-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-ylin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-sta-ylin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-sta-wypoon",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "POON, Wai Yin Isabella (潘偉賢)",
+      "department": "统计与数据科学系（Department of Statistics and Data Science）",
+      "directoryRole": "Provost; Wei Lun Professor of Statistics and Data Science",
+      "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/wypoon/",
+      "reviewedProfileUrl": "https://www.sta.cuhk.edu.hk/peoples/wypoon/",
+      "summary": "研究分类数据分析、影响分析、市场研究统计方法、排序数据与结构方程模型。",
+      "researchKeywords": [
+        "Categorical data",
+        "Influence analysis",
+        "Ranking data",
+        "Structural equation models",
+        "分类数据分析",
+        "结构方程模型"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-sta-wypoon-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-wypoon-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-sta-wypoon-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-sta-tonysit",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "SIT, Tony (薛賢鴻)",
+      "department": "统计与数据科学系（Department of Statistics and Data Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/tonysit/",
+      "reviewedProfileUrl": "https://www.sta.cuhk.edu.hk/peoples/tonysit/",
+      "summary": "研究生存与寿命数据分析、网络建模、风险管理与统计金融及半参数推断。",
+      "researchKeywords": [
+        "Life-time data analysis",
+        "Network modelling",
+        "Risk management",
+        "Statistical finance",
+        "Semiparametric inference",
+        "生存分析",
+        "风险管理",
+        "统计金融"
+      ],
+      "topics": [
+        "数学与统计",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-sta-tonysit-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-tonysit-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-sta-tonysit-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-sta-xysong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "SONG, Xin Yuan (宋心遠)",
+      "department": "统计与数据科学系（Department of Statistics and Data Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/xysong/",
+      "reviewedProfileUrl": "https://www.sta.cuhk.edu.hk/peoples/xysong/",
+      "summary": "研究贝叶斯方法、潜变量模型、非参数与半参数方法、统计计算、统计诊断与生存分析。",
+      "researchKeywords": [
+        "Bayesian methods",
+        "Latent variable models",
+        "Nonparametric and semiparametric methods",
+        "Statistical computing",
+        "Survival analysis",
+        "贝叶斯统计",
+        "潜变量模型",
+        "生存分析"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-sta-xysong-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-xysong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-sta-xysong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-sta-ywei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "WEI, Yingying (魏穎穎)",
+      "department": "统计与数据科学系（Department of Statistics and Data Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/ywei/",
+      "reviewedProfileUrl": "https://www.sta.cuhk.edu.hk/peoples/ywei/",
+      "summary": "研究贝叶斯统计、大数据、多源数据整合与统计基因组学。",
+      "researchKeywords": [
+        "Bayesian statistics",
+        "Big data",
+        "Data integration",
+        "Statistical genomics",
+        "贝叶斯统计",
+        "统计基因组学",
+        "数据整合"
+      ],
+      "topics": [
+        "数学与统计",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cuhk-sta-ywei-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-ywei-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-sta-ywei-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-sta-hywong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "WONG, Hoi Ying (王海嬰)",
+      "department": "统计与数据科学系（Department of Statistics and Data Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+      "reviewedProfileUrl": "https://www.sta.cuhk.edu.hk/peoples/hywong/",
+      "summary": "研究精算科学、数理金融、蒙特卡罗模拟、统计机器学习与随机控制。",
+      "researchKeywords": [
+        "Actuarial science",
+        "Mathematical finance",
+        "Monte Carlo simulations",
+        "Statistical machine learning",
+        "Stochastic control",
+        "精算科学",
+        "数理金融",
+        "随机控制"
+      ],
+      "topics": [
+        "数学与统计",
+        "金融与精算",
+        "机器学习"
+      ],
+      "sourceIds": [
+        "cuhk-sta-hywong-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-hywong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-sta-hywong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-sta-scpy",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "YAM, Phillip (任尚智)",
+      "department": "统计与数据科学系（Department of Statistics and Data Science）",
+      "directoryRole": "Professor; Assistant Dean (Education); Co-director of QFRM",
+      "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/scpy/",
+      "reviewedProfileUrl": "https://www.sta.cuhk.edu.hk/peoples/scpy/",
+      "summary": "研究精算科学、应用数学、计量金融与风险管理以及重尾相依数据理论。",
+      "researchKeywords": [
+        "Actuarial science",
+        "Applied mathematics",
+        "Quantitative finance",
+        "Risk management",
+        "精算科学",
+        "计量金融",
+        "风险管理"
+      ],
+      "topics": [
+        "数学与统计",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-sta-scpy-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-scpy-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-sta-scpy-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-sta-cyyau",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "YAU, Chun Yip (邱俊業)",
+      "department": "统计与数据科学系（Department of Statistics and Data Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/cyyau/",
+      "reviewedProfileUrl": "https://www.sta.cuhk.edu.hk/peoples/cyyau/",
+      "summary": "研究变点分析、环境统计、空间统计与时间序列分析。",
+      "researchKeywords": [
+        "Change-point analysis",
+        "Environmental statistics",
+        "Spatial statistics",
+        "Time series",
+        "变点分析",
+        "空间统计",
+        "时间序列"
+      ],
+      "topics": [
+        "数学与统计",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhk-sta-cyyau-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-cyyau-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-sta-cyyau-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-sta-zxlin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "LIN, Zhixiang (林志翔)",
+      "department": "统计与数据科学系（Department of Statistics and Data Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/zxlin/",
+      "reviewedProfileUrl": "https://www.sta.cuhk.edu.hk/peoples/zxlin/",
+      "summary": "研究贝叶斯统计、大数据、计算生物学与生物信息学及统计机器学习。",
+      "researchKeywords": [
+        "Bayesian statistics",
+        "Big data",
+        "Computational biology",
+        "Bioinformatics",
+        "Statistical machine learning",
+        "生物信息学",
+        "统计机器学习",
+        "贝叶斯统计"
+      ],
+      "topics": [
+        "数学与统计",
+        "生命科学与生物工程",
+        "机器学习"
+      ],
+      "sourceIds": [
+        "cuhk-sta-zxlin-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-zxlin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-sta-zxlin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-sta-dxia",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "XIA, Dong (夏冬)",
+      "department": "统计与数据科学系（Department of Statistics and Data Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/dxia/",
+      "reviewedProfileUrl": "https://www.sta.cuhk.edu.hk/peoples/dxia/",
+      "summary": "研究机器学习、优化理论、高维统计与张量补全统计推断。",
+      "researchKeywords": [
+        "Machine learning",
+        "Optimization",
+        "High-dimensional statistics",
+        "Tensor completion",
+        "机器学习",
+        "优化理论",
+        "张量统计推断"
+      ],
+      "topics": [
+        "数学与统计",
+        "机器学习",
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "cuhk-sta-dxia-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-dxia-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-sta-dxia-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-sta-bdai",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "DAI, Ben (戴奔)",
+      "department": "统计与数据科学系（Department of Statistics and Data Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/bdai/",
+      "reviewedProfileUrl": "https://www.sta.cuhk.edu.hk/peoples/bdai/",
+      "summary": "研究凸优化、Fisher一致性、图像分割统计方法与统计机器学习。",
+      "researchKeywords": [
+        "Convex optimization",
+        "Fisher consistency",
+        "Segmentation",
+        "Statistical machine learning",
+        "凸优化",
+        "统计机器学习"
+      ],
+      "topics": [
+        "数学与统计",
+        "机器学习",
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "cuhk-sta-bdai-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-bdai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-sta-bdai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-sta-ligen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "LI, Gen (李根)",
+      "department": "统计与数据科学系（Department of Statistics and Data Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/ligen/",
+      "reviewedProfileUrl": "https://www.sta.cuhk.edu.hk/peoples/ligen/",
+      "summary": "研究深度学习、生成式人工智能（扩散模型理论）、高维大规模统计分析、强化学习与统计机器学习。",
+      "researchKeywords": [
+        "Deep learning",
+        "Generative AI",
+        "Diffusion models",
+        "High-dimensional statistics",
+        "Reinforcement learning",
+        "生成式AI",
+        "扩散模型",
+        "强化学习"
+      ],
+      "topics": [
+        "数学与统计",
+        "机器学习",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cuhk-sta-ligen-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-ligen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-sta-ligen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-sta-yingxinlin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "LIN, Yingxin (林穎欣)",
+      "department": "统计与数据科学系（Department of Statistics and Data Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/yingxinlin/",
+      "reviewedProfileUrl": "https://www.sta.cuhk.edu.hk/peoples/yingxinlin/",
+      "summary": "研究大数据、计算生物学与生物信息学、多组学数据整合、统计基因组学与统计机器学习。",
+      "researchKeywords": [
+        "Big data",
+        "Computational biology",
+        "Bioinformatics",
+        "Data integration",
+        "Statistical genomics",
+        "统计基因组学",
+        "多组学整合",
+        "生物信息学"
+      ],
+      "topics": [
+        "数学与统计",
+        "生命科学与生物工程",
+        "机器学习"
+      ],
+      "sourceIds": [
+        "cuhk-sta-yingxinlin-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-yingxinlin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-sta-yingxinlin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-sta-jiachengzh",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "ZHANG, Jiacheng (張嘉成)",
+      "department": "统计与数据科学系（Department of Statistics and Data Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/jiachengzh/",
+      "reviewedProfileUrl": "https://www.sta.cuhk.edu.hk/peoples/jiachengzh/",
+      "summary": "研究数理金融、概率论与随机分析。",
+      "researchKeywords": [
+        "Mathematical finance",
+        "Probability theory",
+        "Stochastic analysis",
+        "数理金融",
+        "概率论",
+        "随机分析"
+      ],
+      "topics": [
+        "数学与统计",
+        "金融与精算"
+      ],
+      "sourceIds": [
+        "cuhk-sta-jiachengzh-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-jiachengzh-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-sta-jiachengzh-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-sta-hczhu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "ZHU, Huichen (朱慧晨)",
+      "department": "统计与数据科学系（Department of Statistics and Data Science）",
+      "directoryRole": "Research Associate Professor",
+      "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/hczhu/",
+      "reviewedProfileUrl": "https://www.sta.cuhk.edu.hk/peoples/hczhu/",
+      "summary": "研究分位数回归、统计机器学习与多类型数据整合分析（研究副教授，指导资格另核）。",
+      "researchKeywords": [
+        "Quantile regression",
+        "Statistical machine learning",
+        "Integrative data analysis",
+        "分位数回归",
+        "统计机器学习"
+      ],
+      "topics": [
+        "数学与统计",
+        "机器学习"
+      ],
+      "sourceIds": [
+        "cuhk-sta-hczhu-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-hczhu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-sta-hczhu-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Associate Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "cuhk-sta-pschan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "name": "CHAN, Ping Shing (陳炳城)",
+      "department": "统计与数据科学系（Department of Statistics and Data Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.sta.cuhk.edu.hk/peoples/pschan/",
+      "reviewedProfileUrl": "https://www.sta.cuhk.edu.hk/peoples/pschan/",
+      "summary": "研究删失数据分析、次序统计量与稳健统计。",
+      "researchKeywords": [
+        "Analysis of censored data",
+        "Order statistics",
+        "Robustness",
+        "删失数据分析",
+        "次序统计量",
+        "稳健统计"
+      ],
+      "topics": [
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cuhk-sta-pschan-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-pschan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-sta-pschan-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "expand-cuhk-kin-wai-chan",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "directoryRole": "Associate Professor",
+      "sourceIds": [
+        "cuhk-sta-kwchan-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-kwchan-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Long-run variance",
+        "Missing data",
+        "Multiple imputation",
+        "Non-parametric methods",
+        "Time series",
+        "时间序列",
+        "缺失数据",
+        "非参数统计"
+      ],
+      "topics": [
+        "数学与统计"
+      ]
+    },
+    {
+      "id": "expand-cuhk-xiao-fang",
+      "academicUnitIds": [
+        "cuhk-7"
+      ],
+      "directoryRole": "Associate Professor",
+      "sourceIds": [
+        "cuhk-sta-xfang-profile-20261203",
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-sta-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-sta-xfang-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Asymptotic theory",
+        "Change-point analysis",
+        "Stein's method",
+        "Probability approximations",
+        "概率渐近理论",
+        "Stein方法",
+        "变点分析"
+      ],
+      "topics": [
+        "数学与统计"
+      ]
+    }
+  ]
+}
