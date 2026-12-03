@@ -1,0 +1,1060 @@
+{
+  "collegeUnitId": "hkustgz-6",
+  "sources": [
+    {
+      "id": "hkustgz-cft-redbird-dir-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/page?page=1&size=500",
+      "title": "港科大（广州）未来技术学院（College of Future Technology · 红鸟硕士基地）· 官方师资目录接口",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "461f0193743630d7076927b3a5981e5cea720b4eb94b6b41d94c1955946b0850",
+      "scope": "官方 Faculty Profiles 公开接口中未来技术学院（含红鸟硕士基地）共 25 位教师中 14 位已逐人核读接口正文，11 位接口超时暂留待补读。",
+      "claims": [
+        "官方师资公开接口返回未来技术学院（含红鸟硕士基地）共 25 位教师，已实读核验其中 14 位。"
+      ],
+      "knownIssues": [
+        "名录列名及实践/讲师/研究系列岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=12",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=33",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=117",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=326",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=384",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=393",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=352",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=230",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=353",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=422",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=440",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=345",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=328",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=236",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=522",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=651",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=386",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=653",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=361",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=448",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=469",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=6",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=330",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=394",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=425"
+      ]
+    },
+    {
+      "id": "hkustgz-cft-12-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=12",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=12",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/12",
+      "title": "港科大（广州）未来技术学院 · Jingshen WU（吴景深） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7ed47a272d6beb847c191e429fbe7c808e50fa94acb0e06e6b47a386f0e9d47a",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Base of Red Bird MPhil · Professor；官网研究方向：Base of Red Bird MPhil (Professor)"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-cft-326-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=326",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=326",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/326",
+      "title": "港科大（广州）未来技术学院 · Miaojun HUANG（黄淼俊） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fab71818aba4999fdd9416cce67dc103aa11a824613f2ac7523c99a8ad86461f",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Base of Red Bird MPhil · Senior Lecturer；官网研究方向：Higher Education and Innovation; Biomedical Development and Application"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-cft-230-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=230",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=230",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/230",
+      "title": "港科大（广州）未来技术学院 · Linxiao WANG（王林晓） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "28208e2071e929226ab54bd6abca4b228a318a787d3071e2546b0cbefeb95c69",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Base of Red Bird MPhil · Senior Lecturer；官网研究方向：My research interests are particularly focused on project-based learning and innovation in higher education, with a strong foundation in language education and assessment, cross-cultural communication, and the broader fi"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-cft-440-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=440",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=440",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/440",
+      "title": "港科大（广州）未来技术学院 · Jingwei YANG（杨经纬） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5f043dcff9e2ed93469714f5ea2207327a763700c756a343a4c2b5dba777e7f3",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Base of Red Bird MPhil · Senior Lecturer；官网研究方向：Requirements Engineering; Software Engineering; Knowledge Engineering; Quality Assurance of AI; Active Learning Pedagogies"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-cft-345-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=345",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=345",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/345",
+      "title": "港科大（广州）未来技术学院 · Qinghao HE（何庆浩） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2abaefd8ffc033d88e533bffd6bf11c63345674c3c022e07cccff901b99f7085",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Base of Red Bird MPhil · Lecturer I；官网研究方向：Design and manufacturing of advanced composites; Additive manufacturing of polymers and polymer composites; Application of recyclable fiber-reinforced composites"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-cft-328-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=328",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=328",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/328",
+      "title": "港科大（广州）未来技术学院 · Tongge HUANG（黄同舸） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "585bc3bc72ea9c648a7c849724178217d4230e40bcbe09cd47050e0b0f289cca",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Base of Red Bird MPhil · Lecturer I；官网研究方向：Applied AI Systems Engineering; Big Data-driven decision making; Autonomous driving system; Intelligent transportation system; Embodied Intelligence"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-cft-522-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=522",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=522",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/522",
+      "title": "港科大（广州）未来技术学院 · Ning LI（励宁） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d05ba5d2a679875093a61929510a22a200b297e5abf9111cf9effb76078eb34c",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Base of Red Bird MPhil · Lecturer I；官网研究方向：Interdisciplinary teaching and learning in bio-medical education; Advanced technologies for neuro-monitoring and rehabilitation; Therapeutic Strategies for Neurological Trauma Recovery"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-cft-651-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=651",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=651",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/651",
+      "title": "港科大（广州）未来技术学院 · Jing LIN（林菁） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1421302b942fc265027112a12679063a24cf677a28bdbcc360933fb7555ad905",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Base of Red Bird MPhil · Lecturer I；官网研究方向：Functional Foods and Bioactive Ingredients; Precision Nutrition and Personalized Dietary Intervention; Microbial Therapeutics and Probiotic Delivery; Sustainable Food Systems"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-cft-448-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=448",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=448",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/448",
+      "title": "港科大（广州）未来技术学院 · Qianqian WEI（韦芊芊） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7d186ea7e0588eccda6c3d0ddbe4224fd14a2bb39d561a3ce9c1d9c20ea78e06",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Base of Red Bird MPhil · Lecturer I；官网研究方向：Socio-technical transition; Urban and regional development; Governance for emerging technologies; Climate and environmental governance"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-cft-469-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=469",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=469",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/469",
+      "title": "港科大（广州）未来技术学院 · FELICIA YEN MYAN WONG 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dc32e8e54e8162614d9bf34fa8940a291afdac5e09e2573924c0d04b7adb1446",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Base of Red Bird MPhil · Lecturer I；官网研究方向：Antifouling technology using surface modification to prevent biofouling.; CFD simulation of micro-hydrodynamics to understand surface topology impact on biofouling.; Microfluidics for cell separation and agglomeration in"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-cft-6-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=6",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=6",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/6",
+      "title": "港科大（广州）未来技术学院 · Jenny Jinni ZHOU（周晋妮） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "98e15f964f7d0a79bec7e44f7d427cfb6f8edcaa62a2515d88d467fa7b404b7a",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Base of Red Bird MPhil · Lecturer I；官网研究方向：New Engineering Education Transformation (NEET), especially for Innovation and Entrepreneurship Education; Intelligent Robot Systems, especially for Unmanned Aerial Vehicle (UAV) Systems and Humanoid Robots; Embodied AI "
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-cft-330-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=330",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=330",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/330",
+      "title": "港科大（广州）未来技术学院 · Wenxun HU（胡文珣） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e3b76da89f30d875f4e68ce38fa133b2ce48b994c6e24144a7d19f14385a8c52",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Base of Red Bird MPhil · Lecturer II；官网研究方向：Intelligent Transportation Systems; Smart Cities; Urban Air Mobility; Emotional Intelligence and Mindfulness"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-cft-394-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=394",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=394",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/394",
+      "title": "港科大（广州）未来技术学院 · Lanhui LI（李岚慧） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "51d28e1d959d778ce14d1c97e561ceaced590e833751ea417c01155012356de1",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Base of Red Bird MPhil · Lecturer II；官网研究方向：Microsystems and Micro/Nanoengineering; Lab-on-Chip Microfluidic Sensors and Organ-on-Chip Systems; Artificial Intelligence-based Brain-on-Chip Platforms; Smart Materials and their Application in Microfluidic Devices; Te"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hkustgz-cft-425-profile-20261203",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=425",
+      "originalUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=425",
+      "retrievedUrl": "https://facultyprofiles.hkust-gz.edu.cn/api/itdcms-rpc/profile/primary/425",
+      "title": "港科大（广州）未来技术学院 · Yue WANG（王玥） 官方个人资料",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "98a380733a4c4b75defeb8a67746c17c45d037b5f2210f855346d430ec7337c1",
+      "scope": "官方个人资料公开接口列出的任职与研究方向。",
+      "claims": [
+        "Base of Red Bird MPhil · Lecturer II；官网研究方向：Assistive Technology; Circular economy in plastics; Mitigating environmental risks associated with microplastics; AI for polymer optimization; Structure-properties relationship for polyesters; Biodegradation/hydrolysis o"
+      ],
+      "knownIssues": [
+        "个人资料未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hkustgz-cft-redbird",
+      "universityId": "hkustgz",
+      "unit": "未来技术学院（College of Future Technology · 红鸟硕士基地）· Faculty Profiles",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/",
+      "sourceIds": [
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官方 Faculty Profiles 公开接口中未来技术学院（含红鸟硕士基地）共 25 位教师：14 位已核读入库/关联，11 位接口超时暂标未读。",
+      "profileLinksObserved": 25,
+      "census": {
+        "observedTotal": 25,
+        "profilesRead": 14,
+        "profilesFailed": 11,
+        "pendingReasonCounts": {
+          "api_timeout": 11
+        },
+        "entries": [
+          {
+            "name": "Jingshen WU（吴景深）",
+            "directoryPosition": "Professor (Base of Red Bird MPhil)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=12",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-cft-12-profile-20261203",
+            "facultyId": "hkustgz-smmg-roster-12"
+          },
+          {
+            "name": "Miaojun HUANG（黄淼俊）",
+            "directoryPosition": "Senior Lecturer (Base of Red Bird MPhil)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=326",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-cft-326-profile-20261203",
+            "facultyId": "hkustgz-bsbe-326"
+          },
+          {
+            "name": "Linxiao WANG（王林晓）",
+            "directoryPosition": "Senior Lecturer (Base of Red Bird MPhil)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=230",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-cft-230-profile-20261203",
+            "facultyId": "hkustgz-cft-230"
+          },
+          {
+            "name": "Jingwei YANG（杨经纬）",
+            "directoryPosition": "Senior Lecturer (Base of Red Bird MPhil)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=440",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-cft-440-profile-20261203",
+            "facultyId": "hkustgz-cft-440"
+          },
+          {
+            "name": "Qinghao HE（何庆浩）",
+            "directoryPosition": "Lecturer I (Base of Red Bird MPhil)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=345",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-cft-345-profile-20261203",
+            "facultyId": "hkustgz-function-345"
+          },
+          {
+            "name": "Tongge HUANG（黄同舸）",
+            "directoryPosition": "Lecturer I (Base of Red Bird MPhil)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=328",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-cft-328-profile-20261203",
+            "facultyId": "hkustgz-cft-328"
+          },
+          {
+            "name": "Ning LI（励宁）",
+            "directoryPosition": "Lecturer I (Base of Red Bird MPhil)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=522",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-cft-522-profile-20261203",
+            "facultyId": "hkustgz-cft-522"
+          },
+          {
+            "name": "Jing LIN（林菁）",
+            "directoryPosition": "Lecturer I (Base of Red Bird MPhil)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=651",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-cft-651-profile-20261203",
+            "facultyId": "hkustgz-cft-651"
+          },
+          {
+            "name": "Qianqian WEI（韦芊芊）",
+            "directoryPosition": "Lecturer I (Base of Red Bird MPhil)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=448",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-cft-448-profile-20261203",
+            "facultyId": "hkustgz-cft-448"
+          },
+          {
+            "name": "FELICIA YEN MYAN WONG",
+            "directoryPosition": "Lecturer I (Base of Red Bird MPhil)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=469",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-cft-469-profile-20261203",
+            "facultyId": "hkustgz-cft-469"
+          },
+          {
+            "name": "Jenny Jinni ZHOU（周晋妮）",
+            "directoryPosition": "Lecturer I (Base of Red Bird MPhil)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=6",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-cft-6-profile-20261203",
+            "facultyId": "hkustgz-roas-6"
+          },
+          {
+            "name": "Wenxun HU（胡文珣）",
+            "directoryPosition": "Lecturer II (Base of Red Bird MPhil)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=330",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-cft-330-profile-20261203",
+            "facultyId": "hkustgz-intr-330"
+          },
+          {
+            "name": "Lanhui LI（李岚慧）",
+            "directoryPosition": "Lecturer II (Base of Red Bird MPhil)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=394",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-cft-394-profile-20261203",
+            "facultyId": "hkustgz-cft-394"
+          },
+          {
+            "name": "Yue WANG（王玥）",
+            "directoryPosition": "Lecturer II (Base of Red Bird MPhil)",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=425",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hkustgz-cft-425-profile-20261203",
+            "facultyId": "hkustgz-cft-425"
+          },
+          {
+            "name": "Mingming FAN",
+            "directoryPosition": "College of Future Technology",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=33",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人资料接口响应超时，暂留待补读。"
+          },
+          {
+            "name": "Man CHAN",
+            "directoryPosition": "College of Future Technology",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=117",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人资料接口响应超时，暂留待补读。"
+          },
+          {
+            "name": "Landu JIANG",
+            "directoryPosition": "College of Future Technology",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=384",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人资料接口响应超时，暂留待补读。"
+          },
+          {
+            "name": "ARTHUR KAR LEUNG LIN",
+            "directoryPosition": "College of Future Technology",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=393",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人资料接口响应超时，暂留待补读。"
+          },
+          {
+            "name": "Dong LU",
+            "directoryPosition": "College of Future Technology",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=352",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人资料接口响应超时，暂留待补读。"
+          },
+          {
+            "name": "Lujia WANG",
+            "directoryPosition": "College of Future Technology",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=353",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人资料接口响应超时，暂留待补读。"
+          },
+          {
+            "name": "Ke XUE",
+            "directoryPosition": "College of Future Technology",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=422",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人资料接口响应超时，暂留待补读。"
+          },
+          {
+            "name": "Beijinni LI",
+            "directoryPosition": "College of Future Technology",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=236",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人资料接口响应超时，暂留待补读。"
+          },
+          {
+            "name": "Xiaojie LU",
+            "directoryPosition": "College of Future Technology",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=386",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人资料接口响应超时，暂留待补读。"
+          },
+          {
+            "name": "ZHENG LUO",
+            "directoryPosition": "College of Future Technology",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=653",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人资料接口响应超时，暂留待补读。"
+          },
+          {
+            "name": "Xiaoyan WANG",
+            "directoryPosition": "College of Future Technology",
+            "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=361",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "reason": "官方个人资料接口响应超时，暂留待补读。"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "未来技术学院（College of Future Technology · 红鸟硕士基地）· Faculty Profiles",
+      "url": "https://facultyprofiles.hkust-gz.edu.cn/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "scopeNote": "25 位中 14 位已核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hkustgz-cft-230",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-6"
+      ],
+      "name": "Linxiao WANG（王林晓）",
+      "department": "未来技术学院 · 红鸟硕士基地（College of Future Technology）",
+      "directoryRole": "Senior Lecturer · Base of Red Bird MPhil",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=230",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=230",
+      "summary": "官网研究方向：My research interests are particularly focused on project-based learning and innovation in higher education, with a strong foundation in language education and assessment, cross-cultural communication, and the broader field of educational p",
+      "researchKeywords": [
+        "My research interests are particularly focused on project-based learni"
+      ],
+      "topics": [
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hkustgz-cft-230-profile-20261203",
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-cft-230-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-cft-230-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港科大（广州）研究生院及未来技术学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-cft-440",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-6"
+      ],
+      "name": "Jingwei YANG（杨经纬）",
+      "department": "未来技术学院 · 红鸟硕士基地（College of Future Technology）",
+      "directoryRole": "Senior Lecturer · Base of Red Bird MPhil",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=440",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=440",
+      "summary": "官网研究方向：Requirements Engineering; Software Engineering; Knowledge Engineering; Quality Assurance of AI; Active Learning Pedagogies",
+      "researchKeywords": [
+        "Requirements Engineering",
+        "Software Engineering",
+        "Knowledge Engineering",
+        "Quality Assurance of AI",
+        "Active Learning Pedagogies"
+      ],
+      "topics": [
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hkustgz-cft-440-profile-20261203",
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-cft-440-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-cft-440-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以港科大（广州）研究生院及未来技术学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-cft-328",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-6"
+      ],
+      "name": "Tongge HUANG（黄同舸）",
+      "department": "未来技术学院 · 红鸟硕士基地（College of Future Technology）",
+      "directoryRole": "Lecturer I · Base of Red Bird MPhil",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=328",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=328",
+      "summary": "官网研究方向：Applied AI Systems Engineering; Big Data-driven decision making; Autonomous driving system; Intelligent transportation system; Embodied Intelligence",
+      "researchKeywords": [
+        "Applied AI Systems Engineering",
+        "Big Data-driven decision making",
+        "Autonomous driving system",
+        "Intelligent transportation system",
+        "Embodied Intelligence"
+      ],
+      "topics": [
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hkustgz-cft-328-profile-20261203",
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-cft-328-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-cft-328-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer I（具体硕博指导资格须以港科大（广州）研究生院及未来技术学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-cft-522",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-6"
+      ],
+      "name": "Ning LI（励宁）",
+      "department": "未来技术学院 · 红鸟硕士基地（College of Future Technology）",
+      "directoryRole": "Lecturer I · Base of Red Bird MPhil",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=522",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=522",
+      "summary": "官网研究方向：Interdisciplinary teaching and learning in bio-medical education; Advanced technologies for neuro-monitoring and rehabilitation; Therapeutic Strategies for Neurological Trauma Recovery",
+      "researchKeywords": [
+        "Interdisciplinary teaching and learning in bio-medical education",
+        "Advanced technologies for neuro-monitoring and rehabilitation",
+        "Therapeutic Strategies for Neurological Trauma Recovery"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hkustgz-cft-522-profile-20261203",
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-cft-522-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-cft-522-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer I（具体硕博指导资格须以港科大（广州）研究生院及未来技术学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-cft-651",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-6"
+      ],
+      "name": "Jing LIN（林菁）",
+      "department": "未来技术学院 · 红鸟硕士基地（College of Future Technology）",
+      "directoryRole": "Lecturer I · Base of Red Bird MPhil",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=651",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=651",
+      "summary": "官网研究方向：Functional Foods and Bioactive Ingredients; Precision Nutrition and Personalized Dietary Intervention; Microbial Therapeutics and Probiotic Delivery; Sustainable Food Systems",
+      "researchKeywords": [
+        "Functional Foods and Bioactive Ingredients",
+        "Precision Nutrition and Personalized Dietary Intervention",
+        "Microbial Therapeutics and Probiotic Delivery",
+        "Sustainable Food Systems"
+      ],
+      "topics": [
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hkustgz-cft-651-profile-20261203",
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-cft-651-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-cft-651-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer I（具体硕博指导资格须以港科大（广州）研究生院及未来技术学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-cft-448",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-6"
+      ],
+      "name": "Qianqian WEI（韦芊芊）",
+      "department": "未来技术学院 · 红鸟硕士基地（College of Future Technology）",
+      "directoryRole": "Lecturer I · Base of Red Bird MPhil",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=448",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=448",
+      "summary": "官网研究方向：Socio-technical transition; Urban and regional development; Governance for emerging technologies; Climate and environmental governance",
+      "researchKeywords": [
+        "Socio-technical transition",
+        "Urban and regional development",
+        "Governance for emerging technologies",
+        "Climate and environmental governance"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hkustgz-cft-448-profile-20261203",
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-cft-448-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-cft-448-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer I（具体硕博指导资格须以港科大（广州）研究生院及未来技术学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-cft-469",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-6"
+      ],
+      "name": "FELICIA YEN MYAN WONG",
+      "department": "未来技术学院 · 红鸟硕士基地（College of Future Technology）",
+      "directoryRole": "Lecturer I · Base of Red Bird MPhil",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=469",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=469",
+      "summary": "官网研究方向：Antifouling technology using surface modification to prevent biofouling.; CFD simulation of micro-hydrodynamics to understand surface topology impact on biofouling.; Microfluidics for cell separation and agglomeration in biomedical applicat",
+      "researchKeywords": [
+        "Antifouling technology using surface modification to prevent biofoulin",
+        "CFD simulation of micro-hydrodynamics to understand surface topology i",
+        "Microfluidics for cell separation and agglomeration in biomedical appl",
+        "Soft lithography for designing modified surfaces for various applicati",
+        "Educational research on the impact of educational technology and innov"
+      ],
+      "topics": [
+        "设计与创意"
+      ],
+      "sourceIds": [
+        "hkustgz-cft-469-profile-20261203",
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-cft-469-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-cft-469-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer I（具体硕博指导资格须以港科大（广州）研究生院及未来技术学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-cft-394",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-6"
+      ],
+      "name": "Lanhui LI（李岚慧）",
+      "department": "未来技术学院 · 红鸟硕士基地（College of Future Technology）",
+      "directoryRole": "Lecturer II · Base of Red Bird MPhil",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=394",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=394",
+      "summary": "官网研究方向：Microsystems and Micro/Nanoengineering; Lab-on-Chip Microfluidic Sensors and Organ-on-Chip Systems; Artificial Intelligence-based Brain-on-Chip Platforms; Smart Materials and their Application in Microfluidic Devices; Teaching, Learning and",
+      "researchKeywords": [
+        "Microsystems and Micro/Nanoengineering",
+        "Lab-on-Chip Microfluidic Sensors and Organ-on-Chip Systems",
+        "Artificial Intelligence-based Brain-on-Chip Platforms",
+        "Smart Materials and their Application in Microfluidic Devices",
+        "Teaching, Learning and Assessment in Innovative Higher Education"
+      ],
+      "topics": [
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hkustgz-cft-394-profile-20261203",
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-cft-394-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-cft-394-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer II（具体硕博指导资格须以港科大（广州）研究生院及未来技术学院确认为准）。"
+    },
+    {
+      "id": "hkustgz-cft-425",
+      "universityId": "hkustgz",
+      "academicUnitIds": [
+        "hkustgz-6"
+      ],
+      "name": "Yue WANG（王玥）",
+      "department": "未来技术学院 · 红鸟硕士基地（College of Future Technology）",
+      "directoryRole": "Lecturer II · Base of Red Bird MPhil",
+      "profileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=425",
+      "reviewedProfileUrl": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=425",
+      "summary": "官网研究方向：Assistive Technology; Circular economy in plastics; Mitigating environmental risks associated with microplastics; AI for polymer optimization; Structure-properties relationship for polyesters; Biodegradation/hydrolysis on (bio)plastics",
+      "researchKeywords": [
+        "Assistive Technology",
+        "Circular economy in plastics",
+        "Mitigating environmental risks associated with microplastics",
+        "AI for polymer optimization",
+        "Structure-properties relationship for polyesters"
+      ],
+      "topics": [
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hkustgz-cft-425-profile-20261203",
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-cft-425-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hkustgz-cft-425-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer II（具体硕博指导资格须以港科大（广州）研究生院及未来技术学院确认为准）。"
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "hkustgz-smmg-roster-12",
+      "sourceIds": [
+        "hkustgz-cft-12-profile-20261203",
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-cft-12-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkustgz-6"
+      ],
+      "researchKeywords": [
+        "Interdisciplinary Future Technology"
+      ],
+      "topics": [
+        "设计与创意"
+      ]
+    },
+    {
+      "id": "hkustgz-bsbe-326",
+      "sourceIds": [
+        "hkustgz-cft-326-profile-20261203",
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-cft-326-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkustgz-6"
+      ],
+      "researchKeywords": [
+        "Higher Education and Innovation",
+        "Biomedical Development and Application"
+      ],
+      "topics": [
+        "设计与创意"
+      ]
+    },
+    {
+      "id": "hkustgz-function-345",
+      "sourceIds": [
+        "hkustgz-cft-345-profile-20261203",
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-cft-345-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkustgz-6"
+      ],
+      "researchKeywords": [
+        "Design and manufacturing of advanced composites",
+        "Additive manufacturing of polymers and polymer composites",
+        "Application of recyclable fiber-reinforced composites"
+      ],
+      "topics": [
+        "设计与创意"
+      ]
+    },
+    {
+      "id": "hkustgz-roas-6",
+      "sourceIds": [
+        "hkustgz-cft-6-profile-20261203",
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-cft-6-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkustgz-6"
+      ],
+      "researchKeywords": [
+        "New Engineering Education Transformation (NEET), especially for Innova",
+        "Intelligent Robot Systems, especially for Unmanned Aerial Vehicle (UAV",
+        "Embodied AI for Future Applications"
+      ],
+      "topics": [
+        "人工智能"
+      ]
+    },
+    {
+      "id": "hkustgz-intr-330",
+      "sourceIds": [
+        "hkustgz-cft-330-profile-20261203",
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hkustgz-cft-redbird-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hkustgz-cft-330-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hkustgz-6"
+      ],
+      "researchKeywords": [
+        "Intelligent Transportation Systems",
+        "Smart Cities",
+        "Urban Air Mobility"
+      ],
+      "topics": [
+        "人工智能"
+      ]
+    }
+  ]
+}
