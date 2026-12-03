@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a61",
-  "stage": "alpha61_hku_ece_business_entrances",
+  "version": "0.1.0a62",
+  "stage": "alpha62_hku_socsc_unit_entrances",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -10,14 +10,14 @@
     "programme_or_route_cards": 192,
     "degree_routes": 326,
     "faculty": 2691,
-    "official_sources": 4480,
+    "official_sources": 4488,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
     "official_directory_entries": 158,
     "teacher_linked_sources": 963,
-    "total_sources": 5419,
+    "total_sources": 5427,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,10 +502,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "核读港大电机与计算机工程系官网，提供学术人员及 MPhil 与 PhD 入口。",
-    "核读港大经管学院六个共用学术领域。每个领域只显示该领域的教授入口和学院的研究学位总览。"
+    "接通港大社会科学学院全部七个下属单位官网（地理、政治与公共行政、心理学、社会工作及社会行政、社会学、治理与政策学院、未来媒体学院）。",
+    "逐一核读七个单位官方首页并补齐师资名录及研究型研究生入口（治理与政策学院首页仅列授课型 MGP，如实保留）。"
   ],
-  "catalogue_snapshot": "sha256:d8fe65a86be55d18c143231622d6d521194db3b522007e325092e1a303fb907d",
+  "catalogue_snapshot": "sha256:f3543e9e49cb0e735bfbd57aa7ae7f0d37a2e167e739995abc0b81bce56ea02e",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,

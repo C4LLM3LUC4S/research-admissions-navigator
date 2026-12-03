@@ -4613,6 +4613,19 @@ def build_catalog():
     assert sorted(area_names) == sorted(listed_areas), "One direct faculty link is required for each listed area"
     add_unit_followups(catalog, hku_units)
 
+    hku_socsc = load("hku-socsc-unit-entrances-20261203.json")
+    socsc_unit = next(unit for unit in hku_overview["units"] if unit["id"] == hku_socsc["collegeUnitId"])
+    for supplied in hku_socsc["providedEntries"]:
+        assert supplied["unitId"] == hku_socsc["collegeUnitId"]
+        child = next(c for c in socsc_unit["children"] if c["name"] == supplied["childName"])
+        entries = child.setdefault("providedEntries", [])
+        assert not any(e["url"] == supplied["entry"]["url"] for e in entries), "Duplicate supplied entrance"
+        entries.append(supplied["entry"])
+    assert {row["url"] for row in hku_socsc["followups"]} == {
+        supplied["entry"]["url"] for supplied in hku_socsc["providedEntries"]
+    }
+    add_unit_followups(catalog, hku_socsc)
+
     return catalog
 
 

@@ -1,0 +1,522 @@
+{
+  "collegeUnitId": "hku-10",
+  "sources": [
+    {
+      "id": "hku-socsc-faculty-page-20261203",
+      "title": "港大社会科学学院校级介绍页",
+      "url": "https://www.hku.hk/en/academics/faculties/social-science",
+      "originalUrl": "https://www.hku.hk/en/academics/faculties/social-science",
+      "retrievedUrl": "https://www.hku.hk/en/academics/faculties/social-science",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "193ce522ebf04cf2b5237013aa247dcde730e3fb817bc0d63f86b9de85b2f221",
+      "scope": "官网单页正文及其提供的七个下属学系与学院官网入口。",
+      "claims": [
+        "港大社会科学学院校级介绍页提供全部五个学系与两所学院的官网链接。"
+      ],
+      "knownIssues": [
+        "完整师资名录、指导资格与当期申请要求需到各学系及学院页面另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://web.socsc.hku.hk/",
+        "https://web.socsc.hku.hk/mphil-phd/",
+        "https://geog.hku.hk/",
+        "https://ppa.hku.hk/",
+        "https://psychology.hku.hk/",
+        "https://web.socialwork.hku.hk/",
+        "https://sociology.hku.hk/",
+        "https://sgp.hku.hk/",
+        "https://hkums.hku.hk/"
+      ]
+    },
+    {
+      "id": "hku-geog-home-20261203",
+      "title": "港大地理系官网",
+      "url": "https://geog.hku.hk/",
+      "originalUrl": "https://geog.hku.hk/",
+      "retrievedUrl": "https://geog.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dd985543450af133433562fc5c3cfe9b8d6a524f1f6170b7d0b74de85f77aaca",
+      "providedBySourceId": "hku-socsc-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与研究学位入口。",
+      "claims": [
+        "地理系官网已读，提供全职学术人员入口及 MPhil 与 PhD 研究学位介绍。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://geog.hku.hk/full-time-academic-staff",
+        "https://geog.hku.hk/mphil-phd"
+      ]
+    },
+    {
+      "id": "hku-ppa-home-20261203",
+      "title": "港大政治与公共行政学系官网",
+      "url": "https://ppa.hku.hk/",
+      "originalUrl": "https://ppa.hku.hk/",
+      "retrievedUrl": "https://ppa.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "10c6e82944fe9c9345deaa579a62d635d4bff4507d45cc4232a5f2cc7745ea28",
+      "providedBySourceId": "hku-socsc-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与研究学位入口。",
+      "claims": [
+        "政治与公共行政学系官网已读，提供教职人员入口及 MPhil 与 PhD 研究学位介绍。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://ppa.hku.hk/people/?people_type=faculty-members",
+        "https://ppa.hku.hk/research-postgraduate/mphil-phd-studies/"
+      ]
+    },
+    {
+      "id": "hku-psych-home-20261203",
+      "title": "港大心理学系官网",
+      "url": "https://psychology.hku.hk/",
+      "originalUrl": "https://psychology.hku.hk/",
+      "retrievedUrl": "https://psychology.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ccf9fab5ff25aa796605d2a9938734ca17acb23379483f51dfd0d15d67a10d3a",
+      "providedBySourceId": "hku-socsc-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与研究学位入口。",
+      "claims": [
+        "心理学系官网已读，提供教职人员入口、研究学位招生页及 MPhil 与 PhD 介绍。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://psychology.hku.hk/faculty-members/",
+        "https://psychology.hku.hk/admission-research-postgraduate/",
+        "https://psychology.hku.hk/research-degrees-mphil-phd/"
+      ]
+    },
+    {
+      "id": "hku-swsa-home-20261203",
+      "title": "港大社会工作及社会行政学系官网",
+      "url": "https://web.socialwork.hku.hk/",
+      "originalUrl": "https://web.socialwork.hku.hk/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "65d09f34d5b312e43cdb99c34260fd857e3d521f1e0714954dd5c03d94aad45a",
+      "providedBySourceId": "hku-socsc-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与研究学位入口。",
+      "claims": [
+        "社会工作及社会行政学系官网已读，提供教职人员入口及 MPhil 与 PhD 研究学位介绍。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://web.socialwork.hku.hk/faculty-members/",
+        "https://web.socialwork.hku.hk/research-postgraduate/"
+      ]
+    },
+    {
+      "id": "hku-soci-home-20261203",
+      "title": "港大社会学系官网",
+      "url": "https://sociology.hku.hk/",
+      "originalUrl": "https://sociology.hku.hk/",
+      "retrievedUrl": "https://sociology.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "76c3234993603105f9807af453f1d0b7ec0983e5d3bd3ad647e17fcf1ae63a26",
+      "providedBySourceId": "hku-socsc-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与研究学位入口。",
+      "claims": [
+        "社会学系官网已读，提供人员名录入口及社会学 MPhil 与 PhD 介绍。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://sociology.hku.hk/people",
+        "https://sociology.hku.hk/mphil-phd-sociology"
+      ]
+    },
+    {
+      "id": "hku-sgp-home-20261203",
+      "title": "港大治理与政策学院官网",
+      "url": "https://sgp.hku.hk/",
+      "originalUrl": "https://sgp.hku.hk/",
+      "retrievedUrl": "https://sgp.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cbdcf6ba48b0c0df6cd5c7caed36f35727d8ab6c35a87beb10de6ccd502a1f28",
+      "providedBySourceId": "hku-socsc-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的学术人员与课程入口。",
+      "claims": [
+        "治理与政策学院官网已读，提供学术人员名录及治理与政策硕士（MGP）入口；首页未单列研究型硕博入口。"
+      ],
+      "knownIssues": [
+        "是否单设研究型硕博项目、导师指导资格与完整名录需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://sgp.hku.hk/people/?people_type=academic-staff",
+        "https://sgp.hku.hk/programme/master-of-governance-and-policy/"
+      ]
+    },
+    {
+      "id": "hku-sfm-home-20261203",
+      "title": "港大未来媒体学院官网",
+      "url": "https://hkums.hku.hk/",
+      "originalUrl": "https://hkums.hku.hk/",
+      "retrievedUrl": "https://hkums.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "92dc23852c13380f54a7639e801ac2e06fc96925a6ba52648ad2621c9e8d034b",
+      "providedBySourceId": "hku-socsc-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的人员与研究型研究生入口。",
+      "claims": [
+        "未来媒体学院官网已读，提供人员名录入口及研究型研究生介绍。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://hkums.hku.hk/staff-page/",
+        "https://hkums.hku.hk/research-postgraduate/"
+      ]
+    }
+  ],
+  "providedEntries": [
+    {
+      "unitId": "hku-10",
+      "childName": "Department of Geography",
+      "entry": {
+        "label": "学院页面列出的学系官网",
+        "url": "https://geog.hku.hk/",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-socsc-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大社会科学学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-10",
+      "childName": "Department of Politics and Public Administration",
+      "entry": {
+        "label": "学院页面列出的学系官网",
+        "url": "https://ppa.hku.hk/",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-socsc-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大社会科学学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-10",
+      "childName": "Department of Psychology",
+      "entry": {
+        "label": "学院页面列出的学系官网",
+        "url": "https://psychology.hku.hk/",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-socsc-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大社会科学学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-10",
+      "childName": "Department of Social Work and Social Administration",
+      "entry": {
+        "label": "学院页面列出的学系官网",
+        "url": "https://web.socialwork.hku.hk/",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-socsc-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大社会科学学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-10",
+      "childName": "Department of Sociology",
+      "entry": {
+        "label": "学院页面列出的学系官网",
+        "url": "https://sociology.hku.hk/",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-socsc-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大社会科学学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-10",
+      "childName": "School of Governance and Policy",
+      "entry": {
+        "label": "学院页面列出的学院官网",
+        "url": "https://sgp.hku.hk/",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-socsc-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大社会科学学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    },
+    {
+      "unitId": "hku-10",
+      "childName": "School of Future Media",
+      "entry": {
+        "label": "学院页面列出的学院官网",
+        "url": "https://hkums.hku.hk/",
+        "bodyStatus": "not_read",
+        "sourceIds": [
+          "hku-socsc-faculty-page-20261203"
+        ],
+        "availability": "unknown",
+        "supervisionEligibility": "unknown",
+        "note": "该网址来自已读的港大社会科学学院校级介绍页；目标官网正文核读另见后续记录。"
+      }
+    }
+  ],
+  "followups": [
+    {
+      "url": "https://geog.hku.hk/",
+      "retrievedUrl": "https://geog.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dd985543450af133433562fc5c3cfe9b8d6a524f1f6170b7d0b74de85f77aaca",
+      "sourceIds": [
+        "hku-geog-home-20261203"
+      ],
+      "summary": "地理系官网已读，提供全职学术人员入口及 MPhil 与 PhD 研究学位介绍。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "全职学术人员",
+          "url": "https://geog.hku.hk/full-time-academic-staff",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "地理学 MPhil 与 PhD",
+          "url": "https://geog.hku.hk/mphil-phd",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://ppa.hku.hk/",
+      "retrievedUrl": "https://ppa.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "10c6e82944fe9c9345deaa579a62d635d4bff4507d45cc4232a5f2cc7745ea28",
+      "sourceIds": [
+        "hku-ppa-home-20261203"
+      ],
+      "summary": "政治与公共行政学系官网已读，提供教职人员入口及 MPhil 与 PhD 研究学位介绍。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "教职人员",
+          "url": "https://ppa.hku.hk/people/?people_type=faculty-members",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "政治与公共行政 MPhil 与 PhD",
+          "url": "https://ppa.hku.hk/research-postgraduate/mphil-phd-studies/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://psychology.hku.hk/",
+      "retrievedUrl": "https://psychology.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ccf9fab5ff25aa796605d2a9938734ca17acb23379483f51dfd0d15d67a10d3a",
+      "sourceIds": [
+        "hku-psych-home-20261203"
+      ],
+      "summary": "心理学系官网已读，提供教职人员入口、研究学位招生页及 MPhil 与 PhD 介绍。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "教职人员",
+          "url": "https://psychology.hku.hk/faculty-members/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "研究学位招生",
+          "url": "https://psychology.hku.hk/admission-research-postgraduate/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "心理学 MPhil 与 PhD",
+          "url": "https://psychology.hku.hk/research-degrees-mphil-phd/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://web.socialwork.hku.hk/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "65d09f34d5b312e43cdb99c34260fd857e3d521f1e0714954dd5c03d94aad45a",
+      "sourceIds": [
+        "hku-swsa-home-20261203"
+      ],
+      "summary": "社会工作及社会行政学系官网已读，提供教职人员入口及 MPhil 与 PhD 研究学位介绍。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "教职人员",
+          "url": "https://web.socialwork.hku.hk/faculty-members/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "社会工作及社会行政 MPhil 与 PhD",
+          "url": "https://web.socialwork.hku.hk/research-postgraduate/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://sociology.hku.hk/",
+      "retrievedUrl": "https://sociology.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "76c3234993603105f9807af453f1d0b7ec0983e5d3bd3ad647e17fcf1ae63a26",
+      "sourceIds": [
+        "hku-soci-home-20261203"
+      ],
+      "summary": "社会学系官网已读，提供人员名录入口及社会学 MPhil 与 PhD 介绍。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "人员名录",
+          "url": "https://sociology.hku.hk/people",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "社会学 MPhil 与 PhD",
+          "url": "https://sociology.hku.hk/mphil-phd-sociology",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://sgp.hku.hk/",
+      "retrievedUrl": "https://sgp.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cbdcf6ba48b0c0df6cd5c7caed36f35727d8ab6c35a87beb10de6ccd502a1f28",
+      "sourceIds": [
+        "hku-sgp-home-20261203"
+      ],
+      "summary": "治理与政策学院官网已读，提供学术人员入口及治理与政策硕士（MGP）介绍；首页未单列研究型硕博入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "学术人员",
+          "url": "https://sgp.hku.hk/people/?people_type=academic-staff",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "治理与政策硕士（MGP）",
+          "url": "https://sgp.hku.hk/programme/master-of-governance-and-policy/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://hkums.hku.hk/",
+      "retrievedUrl": "https://hkums.hku.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "92dc23852c13380f54a7639e801ac2e06fc96925a6ba52648ad2621c9e8d034b",
+      "sourceIds": [
+        "hku-sfm-home-20261203"
+      ],
+      "summary": "未来媒体学院官网已读，提供人员名录入口及研究型研究生介绍。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "人员名录",
+          "url": "https://hkums.hku.hk/staff-page/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "未来媒体研究型研究生",
+          "url": "https://hkums.hku.hk/research-postgraduate/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    }
+  ]
+}
