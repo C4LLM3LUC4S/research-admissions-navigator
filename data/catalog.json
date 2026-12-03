@@ -170063,6 +170063,1187 @@
         ]
       },
       "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-nursing-chia-chin-lin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "LIN, Chia-Chin",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Director of School; Alice Ho Miu Ling Nethersole Charity Foundation Professor in Nursing",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/chia-chin-lin",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/chia-chin-lin",
+      "summary": "研究癌症疼痛管理、症状管理、临终关怀以及癌症与缓和医疗中的体力活动干预。",
+      "researchKeywords": [
+        "Cancer pain management",
+        "Symptom management",
+        "End of life care",
+        "Palliative care",
+        "Physical activity",
+        "癌症疼痛管理",
+        "症状管理",
+        "临终关怀",
+        "缓和医疗"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-nursing-chia-chin-lin-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-chia-chin-lin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-chia-chin-lin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-baltica-cabieses",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "CABIESES, Báltica",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/baltica-cabieses",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/baltica-cabieses",
+      "summary": "研究社会流行病学、健康公平、国际移民与难民健康、癌症与罕见病等慢性病诊疗轨迹及医疗保障参与式决策。",
+      "researchKeywords": [
+        "Social epidemiology",
+        "Health equity",
+        "Migrant and refugee health",
+        "Chronic disease trajectories",
+        "Health coverage",
+        "社会流行病学",
+        "健康公平",
+        "移民健康"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-nursing-baltica-cabieses-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-baltica-cabieses-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-baltica-cabieses-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-man-ping-wang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "WANG, Kelvin Man Ping",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Professor; Assistant Dean (Professional Development in Health Science), LKS Faculty of Medicine",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/man-ping-wang",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/man-ping-wang",
+      "summary": "研究行为干预、成瘾与戒烟控烟（含新型烟草制品）、公共卫生政策评估与健康传播。",
+      "researchKeywords": [
+        "Behavioral intervention",
+        "Addiction",
+        "Tobacco control",
+        "Smoking cessation",
+        "Policy evaluation",
+        "Health communication",
+        "行为干预",
+        "控烟与戒烟",
+        "健康传播"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-nursing-man-ping-wang-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-man-ping-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-man-ping-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-sau-fung-yu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "YU, Doris Sau Fung",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Professor; Bingei and L&T Charitable Foundation Professor in Dementia Research; Chair, Research",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/sau-fung-yu",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/sau-fung-yu",
+      "summary": "研究护理与老年照护、健康长寿、失智症与心力衰竭护理创新、社区资产导向照护及结合数字技术的家庭照护干预。",
+      "researchKeywords": [
+        "Aged care",
+        "Healthy longevity",
+        "Dementia care",
+        "Heart failure care",
+        "Family caregiving",
+        "Digital health",
+        "老年照护",
+        "失智症护理",
+        "心力衰竭护理"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-nursing-sau-fung-yu-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-sau-fung-yu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-sau-fung-yu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-pui-hing-chau",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "CHAU, Patsy Pui Hing",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Associate Professor; Chair, Knowledge Exchange and External Relations",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/pui-hing-chau",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/pui-hing-chau",
+      "summary": "研究统计学在老年学、公共卫生与流行病学中的应用、大型数据库统计分析、极端天气与长者健康及衰弱等老年综合征轨迹。",
+      "researchKeywords": [
+        "Biostatistics",
+        "Gerontology",
+        "Epidemiology",
+        "Extreme weather and older adults",
+        "Frailty",
+        "Healthy ageing",
+        "老年流行病学",
+        "卫生统计",
+        "衰弱"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hku-nursing-pui-hing-chau-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-pui-hing-chau-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-pui-hing-chau-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-shuk-ting-cheung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "CHEUNG, Denise Shuk Ting",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Associate Professor; Director, Doctor of Nursing Programme",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/shuk-ting-cheung",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/shuk-ting-cheung",
+      "summary": "研究补充与替代疗法、亲密伴侣暴力幸存者及癌症患者与照护者的症状管理、移动聊天运动干预及穴位按压随机对照试验。",
+      "researchKeywords": [
+        "Complementary and alternative therapy",
+        "Symptom management",
+        "Intimate partner violence survivors",
+        "Cancer survivorship",
+        "Caregiver stress",
+        "补充与替代疗法",
+        "症状管理",
+        "照护者干预"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-nursing-shuk-ting-cheung-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-shuk-ting-cheung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-shuk-ting-cheung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-pui-hang-choi",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "CHOI, Edmond Pui Hang",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Associate Professor; Chair, Teaching & Learning Committee (Undergraduate Education)",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/pui-hang-choi",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/pui-hang-choi",
+      "summary": "研究性健康促进干预，重点关注性少数群体、青少年与青年及乳腺癌/前列腺癌等癌症患者的性健康问题。",
+      "researchKeywords": [
+        "Sexual health",
+        "Sexual minorities",
+        "Adolescent and young adult health",
+        "Cancer survivorship",
+        "Health promotion",
+        "性健康",
+        "癌症康复",
+        "健康促进"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-nursing-pui-hang-choi-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-pui-hang-choi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-pui-hang-choi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-yee-tak-fong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "FONG, Daniel Yee Tak",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Associate Professor; Chair, Departmental Research Postgraduate Committee",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/yee-tak-fong",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/yee-tak-fong",
+      "summary": "研究生物统计学方法与临床试验统计，重点涵盖噪声相关健康问题、青少年特发性脊柱侧凸筛查及患者报告结局（PRO）工具验证。",
+      "researchKeywords": [
+        "Biostatistics",
+        "Clinical trials",
+        "Noise-induced health issues",
+        "Adolescent idiopathic scoliosis",
+        "Patient-reported outcomes",
+        "生物统计学",
+        "患者报告结局",
+        "青少年特发性脊柱侧凸"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hku-nursing-yee-tak-fong-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-yee-tak-fong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-yee-tak-fong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-man-ho",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "HO, Mandy Man",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Associate Professor; Director, Master of Nursing Programme; Chair of Teaching and Learning (Postgraduate Education)",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/man-ho",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/man-ho",
+      "summary": "研究营养与体力活动证据转化、肥胖、糖尿病前期与糖尿病等生活方式相关慢性病的社区及数字预防干预。",
+      "researchKeywords": [
+        "Nutrition and dietetics",
+        "Obesity",
+        "Prediabetes",
+        "Diabetes prevention",
+        "Lifestyle intervention",
+        "Digital health",
+        "营养学",
+        "肥胖与糖尿病预防",
+        "生活方式干预"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-nursing-man-ho-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-man-ho-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-man-ho-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-yan-yan-kwok",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "KWOK, Jojo Yan Yan",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/yan-yan-kwok",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/yan-yan-kwok",
+      "summary": "研究神经科护理、行为科学与康复医学，重点开发面向帕金森病等运动障碍的护士主导社区关怀与身心干预模式。",
+      "researchKeywords": [
+        "Neurology care",
+        "Behavioral science",
+        "Rehabilitation medicine",
+        "Parkinson's disease",
+        "Movement disorders",
+        "Mind-body intervention",
+        "神经科护理",
+        "帕金森病",
+        "康复医学"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-nursing-yan-yan-kwok-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-yan-yan-kwok-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-yan-yan-kwok-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-wai-chi-li",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "LI, Polly Wai Chi",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Associate Professor; Director, Bachelor of Science in Nursing Programme",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/wai-chi-li",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/wai-chi-li",
+      "summary": "研究心脏病护理、重症监护后综合征预防、慢性病自我管理、房颤卒中预防、衰弱管理及轻度认知障碍干预。",
+      "researchKeywords": [
+        "Cardiology nursing",
+        "Critical care",
+        "Post-intensive care syndrome",
+        "Chronic disease self-management",
+        "Atrial fibrillation",
+        "Mild cognitive impairment",
+        "心脏病护理",
+        "重症护理",
+        "慢性病管理"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-nursing-wai-chi-li-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-wai-chi-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-wai-chi-li-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-yuet-wan-lok",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "LOK, Kris Yuet Wan",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/yuet-wan-lok",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/yuet-wan-lok",
+      "summary": "研究母婴健康与营养流行病学、母乳喂养与婴儿喂养、母乳与肠道微生物组、母婴疫苗接种及医疗数字技术应用。",
+      "researchKeywords": [
+        "Maternal and child health",
+        "Nutritional epidemiology",
+        "Breastfeeding",
+        "Infant feeding",
+        "Human milk microbiome",
+        "Digital health",
+        "母婴健康",
+        "母乳喂养",
+        "营养流行病学"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-nursing-yuet-wan-lok-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-yuet-wan-lok-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-yuet-wan-lok-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-hammoda-abu-odah",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "ABU-ODAH, Hammoda",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/hammoda-abu-odah",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/hammoda-abu-odah",
+      "summary": "研究癌症支持与生存者照护、缓和与临终关怀、预设医疗照顾计划、前列腺癌性健康以及数字与人工智能辅助支持性护理干预。",
+      "researchKeywords": [
+        "Cancer survivorship",
+        "Palliative care",
+        "End-of-life care",
+        "Advance care planning",
+        "Psychosexual care",
+        "AI-enabled supportive care",
+        "癌症支持照护",
+        "缓和医疗",
+        "人工智能辅助护理"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-nursing-hammoda-abu-odah-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-hammoda-abu-odah-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-hammoda-abu-odah-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-sze-ling-chui",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "CHUI, Celine Sze Ling",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/sze-ling-chui",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/sze-ling-chui",
+      "summary": "研究真实世界证据与药物流行病学、疫苗不良事件监测、神经与精神健康流行病学、知识转化及人工智能心血管风险预测。",
+      "researchKeywords": [
+        "Real-world evidence",
+        "Pharmacoepidemiology",
+        "Vaccine safety surveillance",
+        "Neurological and mental health epidemiology",
+        "AI cardiovascular risk prediction",
+        "真实世界证据",
+        "药物流行病学",
+        "知识转化"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-nursing-sze-ling-chui-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-sze-ling-chui-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-sze-ling-chui-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-mu-hsing-ho",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "HO, Benjamin Mu-Hsing",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Assistant Professor; Associate Director, Bachelor of Science in Nursing Programme",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/mu-hsing-ho",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/mu-hsing-ho",
+      "summary": "研究失智症与谵妄照护、重症监护与重症后综合征、癌症相关认知障碍、神经心理评估及缓和与临终关怀。",
+      "researchKeywords": [
+        "Dementia and delirium care",
+        "Critical care",
+        "Post-intensive care syndrome",
+        "Cancer-related cognitive impairment",
+        "Palliative care",
+        "谵妄与失智照护",
+        "重症护理",
+        "癌症相关认知障碍"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-nursing-mu-hsing-ho-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-mu-hsing-ho-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-mu-hsing-ho-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-rui-she",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "SHE, Sherry Rui",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/rui-she",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/rui-she",
+      "summary": "研究多病共存与老龄化、慢性病自我管理与治疗依从性、青少年网络成瘾及脆弱人群心理行为健康与流行病学统计模型。",
+      "researchKeywords": [
+        "Multimorbidity and aging",
+        "Chronic disease self-management",
+        "Mental and behavioral health",
+        "Internet addiction",
+        "Health promotion",
+        "Structural equation modeling",
+        "多病共存与老龄化",
+        "心理行为健康",
+        "健康促进"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-nursing-rui-she-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-rui-she-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-rui-she-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-yi-nam-suen",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "SUEN, Yi Nam",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Assistant Professor; Associate Director, Master of Nursing Programme",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/yi-nam-suen",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/yi-nam-suen",
+      "summary": "研究社区身心健康促进、高风险及青少年人群精神疾病早期识别与预防性干预、女性及少数族裔心理健康服务模式。",
+      "researchKeywords": [
+        "Community mental health",
+        "Youth epidemiology",
+        "Early detection of mental illness",
+        "Preventive intervention",
+        "Digital mental health",
+        "社区精神健康",
+        "青少年心理健康",
+        "早期预防干预"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-nursing-yi-nam-suen-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-yi-nam-suen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-yi-nam-suen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-wanrui-wei",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "WEI, Wanrui",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/wanrui-wei",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/wanrui-wei",
+      "summary": "研究认知老化与失智症、认知储备与应激生物学、失智症二元照护应激调节及结合数字与音乐的个性化非药物干预。",
+      "researchKeywords": [
+        "Cognitive ageing",
+        "Dementia care",
+        "Cognitive reserve",
+        "Stress biology",
+        "Music-based intervention",
+        "Non-pharmacological intervention",
+        "认知老化",
+        "失智症非药物干预",
+        "应激生物学"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-nursing-wanrui-wei-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-wanrui-wei-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-wanrui-wei-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-weizi-wu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "WU, Weizi",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/weizi-wu",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/weizi-wu",
+      "summary": "研究精准症状科学（疼痛与疲劳的生物-心理-社会机制、多组学与可穿戴传感器）、早产儿疼痛神经发育、性少数群体艾滋病预防及个性化音乐与数字干预。",
+      "researchKeywords": [
+        "Precision symptom science",
+        "Pain and fatigue mechanisms",
+        "Multi-omics",
+        "Wearable sensors",
+        "HIV prevention",
+        "LGBTQ psychosocial health",
+        "精准症状科学",
+        "疼痛机制",
+        "可穿戴健康监测"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-nursing-weizi-wu-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-weizi-wu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-weizi-wu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-nursing-hye-ri-choi",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "CHOI, Hye Ri",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/hye-ri-choi",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/hye-ri-choi",
+      "summary": "研究临终关怀与缓和医疗、重症监护室维持生命治疗决策，以及民族志与主题综合等质性研究方法（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Palliative and end-of-life care",
+        "Intensive and critical care",
+        "Life-sustaining treatment",
+        "Qualitative methodology",
+        "Ethnography",
+        "临终关怀",
+        "重症监护",
+        "质性研究"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-nursing-hye-ri-choi-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-hye-ri-choi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-hye-ri-choi-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-nursing-ying-dai",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "DAI, Ying",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/ying-dai",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/ying-dai",
+      "summary": "研究母婴健康、儿科护理、儿童与青少年睡眠健康、慢性病症状长期管理及实施科学（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Maternal and child health",
+        "Pediatric care",
+        "Sleep health",
+        "Chronic symptom management",
+        "Implementation science",
+        "母婴健康",
+        "儿科护理",
+        "睡眠健康",
+        "实施科学"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-nursing-ying-dai-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-ying-dai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-ying-dai-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-nursing-chia-jou-lin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "LIN, Elisa Chia Jou",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/chia-jou-lin",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/chia-jou-lin",
+      "summary": "研究谵妄评估与非药物预防、睡眠与昼夜节律紊乱、轻度创伤性脑损伤恢复、认知衰弱与健康老龄化（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Delirium care",
+        "Sleep and circadian rhythms",
+        "Traumatic brain injury recovery",
+        "Cognitive frailty",
+        "Healthy ageing",
+        "Behavioral therapy for insomnia",
+        "谵妄预防",
+        "昼夜节律",
+        "认知衰弱"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-nursing-chia-jou-lin-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-chia-jou-lin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-chia-jou-lin-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-nursing-jian-wang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "WANG, Jian",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/jian-wang",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/jian-wang",
+      "summary": "研究儿童与家庭健康、幼儿早期营养、学龄前儿童饮食与亲子健康行为及预防儿童肥胖的复杂健康干预（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Child and family health",
+        "Paediatric nutrition",
+        "Parent-child health behaviours",
+        "Childhood obesity prevention",
+        "Complex health interventions",
+        "儿童与家庭健康",
+        "儿科营养",
+        "亲子健康行为"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-nursing-jian-wang-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-jian-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-jian-wang-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-nursing-tongyao-wang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "WANG, Tongyao",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/tongyao-wang",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/tongyao-wang",
+      "summary": "研究癌症患者及家庭照护者的健康教育与健康素养、症状管理、癌症生存者照护及缓和与临终关怀（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Patient education",
+        "Health literacy",
+        "Symptom management",
+        "Cancer survivorship care",
+        "Palliative and end-of-life care",
+        "患者教育",
+        "健康素养",
+        "癌症症状管理"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-nursing-tongyao-wang-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-tongyao-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-tongyao-wang-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-nursing-jie-zhong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "ZHONG, Jie",
+      "department": "护理学院（School of Nursing）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://nursing.hku.hk/people/research-faculty/jie-zhong",
+      "reviewedProfileUrl": "https://nursing.hku.hk/people/research-faculty/jie-zhong",
+      "summary": "研究全生命周期健康发展（妊娠期至老年期）、母婴健康、临终沟通与缓和医疗，以及面向家庭与基层医疗的移动数字健康干预（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Life course health development",
+        "Maternal and child health",
+        "End-of-life communication",
+        "Palliative care",
+        "Digital health",
+        "mHealth interventions",
+        "全生命周期健康",
+        "移动健康干预",
+        "临终沟通"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-nursing-jie-zhong-profile-20261203",
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-nursing-jie-zhong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-nursing-jie-zhong-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
     }
   ],
   "sources": [
@@ -317363,6 +318544,501 @@
       "knownIssues": [
         "完整师资、指导资格及当期余位需另核。"
       ]
+    },
+    {
+      "id": "hku-nursing-research-faculty-dir-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty",
+      "title": "港大护理学院 · Research Faculty 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "93c906fe33f58b715334c3c48bd53c01694d1982ea5798c6c8b4073c394c746c",
+      "scope": "学院官网 Research Faculty 页面全部 25 位研究教职人员（含 1 位学院院长/讲座教授、3 位教授、8 位副教授、7 位助理教授及 6 位研究助理教授）已逐一核读并入库；教学系列（Teaching Faculty）及兼任人员另待核。",
+      "claims": [
+        "官网 Research Faculty 页面共列 25 位研究教职人员，全部 25 个官方个人页正文已实读。"
+      ],
+      "knownIssues": [
+        "名录列名及研究助理教授身份均不自动证明研究型硕博指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://nursing.hku.hk/people/research-faculty/chia-chin-lin",
+        "https://nursing.hku.hk/people/research-faculty/baltica-cabieses",
+        "https://nursing.hku.hk/people/research-faculty/man-ping-wang",
+        "https://nursing.hku.hk/people/research-faculty/sau-fung-yu",
+        "https://nursing.hku.hk/people/research-faculty/pui-hing-chau",
+        "https://nursing.hku.hk/people/research-faculty/shuk-ting-cheung",
+        "https://nursing.hku.hk/people/research-faculty/pui-hang-choi",
+        "https://nursing.hku.hk/people/research-faculty/yee-tak-fong",
+        "https://nursing.hku.hk/people/research-faculty/man-ho",
+        "https://nursing.hku.hk/people/research-faculty/yan-yan-kwok",
+        "https://nursing.hku.hk/people/research-faculty/wai-chi-li",
+        "https://nursing.hku.hk/people/research-faculty/yuet-wan-lok",
+        "https://nursing.hku.hk/people/research-faculty/hammoda-abu-odah",
+        "https://nursing.hku.hk/people/research-faculty/sze-ling-chui",
+        "https://nursing.hku.hk/people/research-faculty/mu-hsing-ho",
+        "https://nursing.hku.hk/people/research-faculty/rui-she",
+        "https://nursing.hku.hk/people/research-faculty/yi-nam-suen",
+        "https://nursing.hku.hk/people/research-faculty/wanrui-wei",
+        "https://nursing.hku.hk/people/research-faculty/weizi-wu",
+        "https://nursing.hku.hk/people/research-faculty/hye-ri-choi",
+        "https://nursing.hku.hk/people/research-faculty/ying-dai",
+        "https://nursing.hku.hk/people/research-faculty/chia-jou-lin",
+        "https://nursing.hku.hk/people/research-faculty/jian-wang",
+        "https://nursing.hku.hk/people/research-faculty/tongyao-wang",
+        "https://nursing.hku.hk/people/research-faculty/jie-zhong"
+      ]
+    },
+    {
+      "id": "hku-nursing-chia-chin-lin-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/chia-chin-lin",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/chia-chin-lin",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/chia-chin-lin",
+      "title": "港大护理学院 · LIN, Chia-Chin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "009920a71ec1fe04f3c421bcca0b3e68c916cdf6495f67307a45e12ebb8e19d5",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Director of School; Alice Ho Miu Ling Nethersole Charity Foundation Professor in Nursing；研究癌症疼痛管理、症状管理、临终关怀以及癌症与缓和医疗中的体力活动干预。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-baltica-cabieses-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/baltica-cabieses",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/baltica-cabieses",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/baltica-cabieses",
+      "title": "港大护理学院 · CABIESES, Báltica 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "257a59916618725eb4f25d5fc330368c11bb6ff16504729ba3844484d96370e0",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Professor；研究社会流行病学、健康公平、国际移民与难民健康、癌症与罕见病等慢性病诊疗轨迹及医疗保障参与式决策。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-man-ping-wang-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/man-ping-wang",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/man-ping-wang",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/man-ping-wang",
+      "title": "港大护理学院 · WANG, Kelvin Man Ping 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b1e8dda8bbf52688ff83069e38fbac9e090279950467377f4a63a7165c46635d",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Professor; Assistant Dean (Professional Development in Health Science), LKS Faculty of Medicine；研究行为干预、成瘾与戒烟控烟（含新型烟草制品）、公共卫生政策评估与健康传播。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-sau-fung-yu-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/sau-fung-yu",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/sau-fung-yu",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/sau-fung-yu",
+      "title": "港大护理学院 · YU, Doris Sau Fung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d7bddc0237fca96edcd484baaf920c9bd27a421afc518734850db61d31ce8e73",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Professor; Bingei and L&T Charitable Foundation Professor in Dementia Research; Chair, Research；研究护理与老年照护、健康长寿、失智症与心力衰竭护理创新、社区资产导向照护及结合数字技术的家庭照护干预。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-pui-hing-chau-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/pui-hing-chau",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/pui-hing-chau",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/pui-hing-chau",
+      "title": "港大护理学院 · CHAU, Patsy Pui Hing 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d35617dbca2ece81f61433794974d0bb3d8f66938f7e4ee696138ddcebfc3345",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Associate Professor; Chair, Knowledge Exchange and External Relations；研究统计学在老年学、公共卫生与流行病学中的应用、大型数据库统计分析、极端天气与长者健康及衰弱等老年综合征轨迹。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-shuk-ting-cheung-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/shuk-ting-cheung",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/shuk-ting-cheung",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/shuk-ting-cheung",
+      "title": "港大护理学院 · CHEUNG, Denise Shuk Ting 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "104d6de815c66c2237b338e7ea9d994106e6e8f8506beb202377c07677f48633",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Associate Professor; Director, Doctor of Nursing Programme；研究补充与替代疗法、亲密伴侣暴力幸存者及癌症患者与照护者的症状管理、移动聊天运动干预及穴位按压随机对照试验。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-pui-hang-choi-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/pui-hang-choi",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/pui-hang-choi",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/pui-hang-choi",
+      "title": "港大护理学院 · CHOI, Edmond Pui Hang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "67baffe6fe2e0e05358fb1a15c27217f3120a54cd9d7ffacfa794653bff99b21",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Associate Professor; Chair, Teaching & Learning Committee (Undergraduate Education)；研究性健康促进干预，重点关注性少数群体、青少年与青年及乳腺癌/前列腺癌等癌症患者的性健康问题。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-yee-tak-fong-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/yee-tak-fong",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/yee-tak-fong",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/yee-tak-fong",
+      "title": "港大护理学院 · FONG, Daniel Yee Tak 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c9a2877581b705dd33c444bed8e7fac442fc22e86fdb3ad66704558235678c79",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Associate Professor; Chair, Departmental Research Postgraduate Committee；研究生物统计学方法与临床试验统计，重点涵盖噪声相关健康问题、青少年特发性脊柱侧凸筛查及患者报告结局（PRO）工具验证。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-man-ho-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/man-ho",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/man-ho",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/man-ho",
+      "title": "港大护理学院 · HO, Mandy Man 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "de8167764840d4a0a6113387abc64460f111e728c939a44b8f51a4e2dfa98b61",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Associate Professor; Director, Master of Nursing Programme; Chair of Teaching and Learning (Postgraduate Education)；研究营养与体力活动证据转化、肥胖、糖尿病前期与糖尿病等生活方式相关慢性病的社区及数字预防干预。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-yan-yan-kwok-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/yan-yan-kwok",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/yan-yan-kwok",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/yan-yan-kwok",
+      "title": "港大护理学院 · KWOK, Jojo Yan Yan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2a49ea169b89f4644c4da79237cbdb9be71adc6522a9ec6e995958e97432a427",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Associate Professor；研究神经科护理、行为科学与康复医学，重点开发面向帕金森病等运动障碍的护士主导社区关怀与身心干预模式。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-wai-chi-li-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/wai-chi-li",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/wai-chi-li",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/wai-chi-li",
+      "title": "港大护理学院 · LI, Polly Wai Chi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "86762c24779662239e95315b4f80a3052db0b9e132ca605f11f3b52febc9af4c",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Associate Professor; Director, Bachelor of Science in Nursing Programme；研究心脏病护理、重症监护后综合征预防、慢性病自我管理、房颤卒中预防、衰弱管理及轻度认知障碍干预。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-yuet-wan-lok-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/yuet-wan-lok",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/yuet-wan-lok",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/yuet-wan-lok",
+      "title": "港大护理学院 · LOK, Kris Yuet Wan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8f244368b942a4d9b5e8574a264874e6d4b1ae5390537aac231dda3aaca091b9",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Associate Professor；研究母婴健康与营养流行病学、母乳喂养与婴儿喂养、母乳与肠道微生物组、母婴疫苗接种及医疗数字技术应用。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-hammoda-abu-odah-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/hammoda-abu-odah",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/hammoda-abu-odah",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/hammoda-abu-odah",
+      "title": "港大护理学院 · ABU-ODAH, Hammoda 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "34443d4f6ff45788a7d90eccac6b6fcf080484f7963246bb3d252d68efb14277",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Assistant Professor；研究癌症支持与生存者照护、缓和与临终关怀、预设医疗照顾计划、前列腺癌性健康以及数字与人工智能辅助支持性护理干预。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-sze-ling-chui-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/sze-ling-chui",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/sze-ling-chui",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/sze-ling-chui",
+      "title": "港大护理学院 · CHUI, Celine Sze Ling 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2bae3d452de808fc8343a498adf8b69e3b549ec71cb585056b1a81adcd70b5bc",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Assistant Professor；研究真实世界证据与药物流行病学、疫苗不良事件监测、神经与精神健康流行病学、知识转化及人工智能心血管风险预测。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-mu-hsing-ho-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/mu-hsing-ho",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/mu-hsing-ho",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/mu-hsing-ho",
+      "title": "港大护理学院 · HO, Benjamin Mu-Hsing 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "410dfa11ecc31879da1cdc362b73cd28e3018afa0dc699587699da1a1cdb73ce",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Assistant Professor; Associate Director, Bachelor of Science in Nursing Programme；研究失智症与谵妄照护、重症监护与重症后综合征、癌症相关认知障碍、神经心理评估及缓和与临终关怀。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-rui-she-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/rui-she",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/rui-she",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/rui-she",
+      "title": "港大护理学院 · SHE, Sherry Rui 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e279c8b9b4224f60cd7ffe579c0bdf9172f87aa6702f5f0246ec64d4932fa10b",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Assistant Professor；研究多病共存与老龄化、慢性病自我管理与治疗依从性、青少年网络成瘾及脆弱人群心理行为健康与流行病学统计模型。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-yi-nam-suen-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/yi-nam-suen",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/yi-nam-suen",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/yi-nam-suen",
+      "title": "港大护理学院 · SUEN, Yi Nam 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "16eda16df78d2f90ce57be409371d3e70f88aa8bf991482df5b11c001c0c003c",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Assistant Professor; Associate Director, Master of Nursing Programme；研究社区身心健康促进、高风险及青少年人群精神疾病早期识别与预防性干预、女性及少数族裔心理健康服务模式。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-wanrui-wei-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/wanrui-wei",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/wanrui-wei",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/wanrui-wei",
+      "title": "港大护理学院 · WEI, Wanrui 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ee247b07f46610e6cf53341f751a33d3e9952e2c5939beeda0dffdfc429b4c47",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Assistant Professor；研究认知老化与失智症、认知储备与应激生物学、失智症二元照护应激调节及结合数字与音乐的个性化非药物干预。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-weizi-wu-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/weizi-wu",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/weizi-wu",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/weizi-wu",
+      "title": "港大护理学院 · WU, Weizi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8b293b72fa8f4971c5dd86602a5efa88c096d5438df8de2e81e2f9b41b96cd47",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Assistant Professor；研究精准症状科学（疼痛与疲劳的生物-心理-社会机制、多组学与可穿戴传感器）、早产儿疼痛神经发育、性少数群体艾滋病预防及个性化音乐与数字干预。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-hye-ri-choi-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/hye-ri-choi",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/hye-ri-choi",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/hye-ri-choi",
+      "title": "港大护理学院 · CHOI, Hye Ri 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "522a80d977f2003c29b94d18d6e37178beec31751e2318aadabe47dd2119646e",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Research Assistant Professor；研究临终关怀与缓和医疗、重症监护室维持生命治疗决策，以及民族志与主题综合等质性研究方法（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-ying-dai-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/ying-dai",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/ying-dai",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/ying-dai",
+      "title": "港大护理学院 · DAI, Ying 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6afebef6d8eb53c0c7e78b3755ac0f6f76e6ffdc70372af868350e3af09366c9",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Research Assistant Professor；研究母婴健康、儿科护理、儿童与青少年睡眠健康、慢性病症状长期管理及实施科学（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-chia-jou-lin-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/chia-jou-lin",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/chia-jou-lin",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/chia-jou-lin",
+      "title": "港大护理学院 · LIN, Elisa Chia Jou 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0c96734f70953ebf7a39e14e4a3feaf1cc487c8eb679e49e2a75ae6d958fe582",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Research Assistant Professor；研究谵妄评估与非药物预防、睡眠与昼夜节律紊乱、轻度创伤性脑损伤恢复、认知衰弱与健康老龄化（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-jian-wang-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/jian-wang",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/jian-wang",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/jian-wang",
+      "title": "港大护理学院 · WANG, Jian 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "023c0e52532ba227381ea4fa1ae456e62e0237b3a75b12402073a877022aa7ee",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Research Assistant Professor；研究儿童与家庭健康、幼儿早期营养、学龄前儿童饮食与亲子健康行为及预防儿童肥胖的复杂健康干预（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-tongyao-wang-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/tongyao-wang",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/tongyao-wang",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/tongyao-wang",
+      "title": "港大护理学院 · WANG, Tongyao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5a3c96e8a92ee890f400e0b82774757f76799e5af13b519a1fe1ad7f54b56e6b",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Research Assistant Professor；研究癌症患者及家庭照护者的健康教育与健康素养、症状管理、癌症生存者照护及缓和与临终关怀（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-nursing-jie-zhong-profile-20261203",
+      "url": "https://nursing.hku.hk/people/research-faculty/jie-zhong",
+      "originalUrl": "https://nursing.hku.hk/people/research-faculty/jie-zhong",
+      "retrievedUrl": "https://nursing.hku.hk/people/research-faculty/jie-zhong",
+      "title": "港大护理学院 · ZHONG, Jie 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1aa342c068453c5e9f2d6013e2cdf1c090c6f4002b21f1a14ad2fc55945f37ed",
+      "scope": "学院官方个人页列出的任职及研究领域/个人简介。",
+      "claims": [
+        "Research Assistant Professor；研究全生命周期健康发展（妊娠期至老年期）、母婴健康、临终沟通与缓和医疗，以及面向家庭与基层医疗的移动数字健康干预（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
     }
   ],
   "funding": [
@@ -351566,6 +353242,251 @@
           }
         ]
       }
+    },
+    {
+      "id": "hku-nursing-research-faculty",
+      "universityId": "hku",
+      "unit": "护理学院 · Research Faculty",
+      "url": "https://nursing.hku.hk/people/research-faculty",
+      "sourceIds": [
+        "hku-nursing-research-faculty-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学院官网 Research Faculty 页面 25 位研究教职人员（含 6 位研究助理教授）已完整列入并全部正文核读；教学系列（Teaching Faculty）及兼任人员另待核。",
+      "profileLinksObserved": 25,
+      "census": {
+        "observedTotal": 25,
+        "profilesRead": 25,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "LIN, Chia-Chin",
+            "directoryPosition": "Director of School; Alice Ho Miu Ling Nethersole Charity Foundation Professor in Nursing",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/chia-chin-lin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-chia-chin-lin-profile-20261203",
+            "facultyId": "hku-nursing-chia-chin-lin"
+          },
+          {
+            "name": "CABIESES, Báltica",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/baltica-cabieses",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-baltica-cabieses-profile-20261203",
+            "facultyId": "hku-nursing-baltica-cabieses"
+          },
+          {
+            "name": "WANG, Kelvin Man Ping",
+            "directoryPosition": "Professor; Assistant Dean (Professional Development in Health Science), LKS Faculty of Medicine",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/man-ping-wang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-man-ping-wang-profile-20261203",
+            "facultyId": "hku-nursing-man-ping-wang"
+          },
+          {
+            "name": "YU, Doris Sau Fung",
+            "directoryPosition": "Professor; Bingei and L&T Charitable Foundation Professor in Dementia Research; Chair, Research",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/sau-fung-yu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-sau-fung-yu-profile-20261203",
+            "facultyId": "hku-nursing-sau-fung-yu"
+          },
+          {
+            "name": "CHAU, Patsy Pui Hing",
+            "directoryPosition": "Associate Professor; Chair, Knowledge Exchange and External Relations",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/pui-hing-chau",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-pui-hing-chau-profile-20261203",
+            "facultyId": "hku-nursing-pui-hing-chau"
+          },
+          {
+            "name": "CHEUNG, Denise Shuk Ting",
+            "directoryPosition": "Associate Professor; Director, Doctor of Nursing Programme",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/shuk-ting-cheung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-shuk-ting-cheung-profile-20261203",
+            "facultyId": "hku-nursing-shuk-ting-cheung"
+          },
+          {
+            "name": "CHOI, Edmond Pui Hang",
+            "directoryPosition": "Associate Professor; Chair, Teaching & Learning Committee (Undergraduate Education)",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/pui-hang-choi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-pui-hang-choi-profile-20261203",
+            "facultyId": "hku-nursing-pui-hang-choi"
+          },
+          {
+            "name": "FONG, Daniel Yee Tak",
+            "directoryPosition": "Associate Professor; Chair, Departmental Research Postgraduate Committee",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/yee-tak-fong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-yee-tak-fong-profile-20261203",
+            "facultyId": "hku-nursing-yee-tak-fong"
+          },
+          {
+            "name": "HO, Mandy Man",
+            "directoryPosition": "Associate Professor; Director, Master of Nursing Programme; Chair of Teaching and Learning (Postgraduate Education)",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/man-ho",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-man-ho-profile-20261203",
+            "facultyId": "hku-nursing-man-ho"
+          },
+          {
+            "name": "KWOK, Jojo Yan Yan",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/yan-yan-kwok",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-yan-yan-kwok-profile-20261203",
+            "facultyId": "hku-nursing-yan-yan-kwok"
+          },
+          {
+            "name": "LI, Polly Wai Chi",
+            "directoryPosition": "Associate Professor; Director, Bachelor of Science in Nursing Programme",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/wai-chi-li",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-wai-chi-li-profile-20261203",
+            "facultyId": "hku-nursing-wai-chi-li"
+          },
+          {
+            "name": "LOK, Kris Yuet Wan",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/yuet-wan-lok",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-yuet-wan-lok-profile-20261203",
+            "facultyId": "hku-nursing-yuet-wan-lok"
+          },
+          {
+            "name": "ABU-ODAH, Hammoda",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/hammoda-abu-odah",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-hammoda-abu-odah-profile-20261203",
+            "facultyId": "hku-nursing-hammoda-abu-odah"
+          },
+          {
+            "name": "CHUI, Celine Sze Ling",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/sze-ling-chui",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-sze-ling-chui-profile-20261203",
+            "facultyId": "hku-nursing-sze-ling-chui"
+          },
+          {
+            "name": "HO, Benjamin Mu-Hsing",
+            "directoryPosition": "Assistant Professor; Associate Director, Bachelor of Science in Nursing Programme",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/mu-hsing-ho",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-mu-hsing-ho-profile-20261203",
+            "facultyId": "hku-nursing-mu-hsing-ho"
+          },
+          {
+            "name": "SHE, Sherry Rui",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/rui-she",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-rui-she-profile-20261203",
+            "facultyId": "hku-nursing-rui-she"
+          },
+          {
+            "name": "SUEN, Yi Nam",
+            "directoryPosition": "Assistant Professor; Associate Director, Master of Nursing Programme",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/yi-nam-suen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-yi-nam-suen-profile-20261203",
+            "facultyId": "hku-nursing-yi-nam-suen"
+          },
+          {
+            "name": "WEI, Wanrui",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/wanrui-wei",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-wanrui-wei-profile-20261203",
+            "facultyId": "hku-nursing-wanrui-wei"
+          },
+          {
+            "name": "WU, Weizi",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/weizi-wu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-weizi-wu-profile-20261203",
+            "facultyId": "hku-nursing-weizi-wu"
+          },
+          {
+            "name": "CHOI, Hye Ri",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/hye-ri-choi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-hye-ri-choi-profile-20261203",
+            "facultyId": "hku-nursing-hye-ri-choi"
+          },
+          {
+            "name": "DAI, Ying",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/ying-dai",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-ying-dai-profile-20261203",
+            "facultyId": "hku-nursing-ying-dai"
+          },
+          {
+            "name": "LIN, Elisa Chia Jou",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/chia-jou-lin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-chia-jou-lin-profile-20261203",
+            "facultyId": "hku-nursing-chia-jou-lin"
+          },
+          {
+            "name": "WANG, Jian",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/jian-wang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-jian-wang-profile-20261203",
+            "facultyId": "hku-nursing-jian-wang"
+          },
+          {
+            "name": "WANG, Tongyao",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/tongyao-wang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-tongyao-wang-profile-20261203",
+            "facultyId": "hku-nursing-tongyao-wang"
+          },
+          {
+            "name": "ZHONG, Jie",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://nursing.hku.hk/people/research-faculty/jie-zhong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-nursing-jie-zhong-profile-20261203",
+            "facultyId": "hku-nursing-jie-zhong"
+          }
+        ]
+      }
     }
   ],
   "directApplicationRoutes": {
@@ -356797,6 +358718,18 @@
               "sourceIds": [],
               "teacherProfilesTotal": null,
               "enumerationComplete": false,
+              "profileLeads": []
+            },
+            {
+              "label": "护理学院 · Research Faculty",
+              "url": "https://nursing.hku.hk/people/research-faculty",
+              "entryBodyStatus": "body_read",
+              "sourceIds": [
+                "hku-nursing-research-faculty-dir-20261203"
+              ],
+              "scopeNote": "25 位研究教职人员（含 6 位研究助理教授）已逐页核读入库；教学系列另待核；不推断指导资格与名额。",
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
               "profileLeads": []
             }
           ],
@@ -406405,5 +408338,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:843a362903019b7994e463628a93a943cd3e432bf8a1377a6a2f53cb84515934"
+  "snapshotId": "sha256:e9facd4c5e7cf0da6bab356725f9b883dd7921a1539059e7cb92196dfb3e1a4c"
 }
