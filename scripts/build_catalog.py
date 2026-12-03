@@ -4649,6 +4649,15 @@ def build_catalog():
         entries.append(supplied["entry"])
     add_unit_followups(catalog, hku_dc)
 
+    hku_ppa = load("hku-ppa-faculty-20261203.json")
+    catalog["sources"].extend(hku_ppa["sources"])
+    catalog["directories"].extend(hku_ppa["directories"])
+    catalog["faculty"].extend(hku_ppa["faculty"])
+    socsc_unit["staffEntries"].extend(
+        dict(entry, enumerationComplete=False, teacherProfilesTotal=None, profileLeads=[])
+        for entry in hku_ppa["staffEntries"]
+    )
+
     return catalog
 
 

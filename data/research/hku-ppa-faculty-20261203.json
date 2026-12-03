@@ -1,0 +1,1545 @@
+{
+  "collegeUnitId": "hku-10",
+  "sources": [
+    {
+      "id": "hku-ppa-faculty-dir-20261203",
+      "url": "https://ppa.hku.hk/people/?people_type=faculty-members",
+      "originalUrl": "https://ppa.hku.hk/people/?people_type=faculty-members",
+      "retrievedUrl": "https://ppa.hku.hk/people/?people_type=faculty-members",
+      "title": "港大政治与公共行政学系 · Faculty members 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "23e6f769b21dab8c31f4cb06029dbe26b74b25d61e8a199c3c33956547172d5a",
+      "scope": "学系官网 Faculty members 栏目全部 20 位常规教职人员（含 4 位讲师/高级讲师）；Associated faculty 与 Teaching/research staff 另列未混入。",
+      "claims": [
+        "官网 Faculty members 栏目共列 20 位教职人员并提供全部 20 个官方个人页入口。"
+      ],
+      "knownIssues": [
+        "名录列名及讲师/高级讲师身份均不自动证明研究型硕博指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://ppa.hku.hk/people/professor-robert-thomson/",
+        "https://ppa.hku.hk/people/dr-david-birks/",
+        "https://ppa.hku.hk/people/professor-kwan-nok-chan-%e9%99%b3%e5%90%9b%e8%ab%be/",
+        "https://ppa.hku.hk/people/professor-chen-haohan-%e9%99%b3%e6%98%8a%e7%80%9a/",
+        "https://ppa.hku.hk/people/professor-fangda-ding-%e4%b8%81%e6%96%b9%e9%81%94/",
+        "https://ppa.hku.hk/people/professor-enze-han-%e9%9f%93%e6%81%a9%e6%be%a4/",
+        "https://ppa.hku.hk/people/professor-jin-yutang-%e9%87%91%e9%88%ba%e6%a3%a0-2/",
+        "https://ppa.hku.hk/people/42913/",
+        "https://ppa.hku.hk/people/professor-dov-h-levin-%e6%9d%9c%e6%8b%89%e6%96%87/",
+        "https://ppa.hku.hk/people/professor-li-hui-%e6%9d%8e%e6%85%a7/",
+        "https://ppa.hku.hk/people/professor-li-lianjiang-%e6%9d%8e%e9%80%a3%e6%b1%9f/",
+        "https://ppa.hku.hk/people/professor-li-zhengyan-%e6%9d%8e%e5%b4%a2%e8%a8%80/",
+        "https://ppa.hku.hk/people/professor-joohyung-park-%e6%9c%b4%e6%9f%b1%e7%82%af/",
+        "https://ppa.hku.hk/people/professor-kai-quek-%e9%83%ad%e5%85%a8%e9%8e%a7/",
+        "https://ppa.hku.hk/people/professor-uwe-steinhoff-%e7%9f%b3%e6%a8%82%e5%87%a1/",
+        "https://ppa.hku.hk/people/professor-austin-strange-%e9%83%9d%e6%80%9d%e8%aa%a0/",
+        "https://ppa.hku.hk/people/dr-xiaoqi-wang-%e7%8e%8b%e6%9b%89%e7%90%a6/",
+        "https://ppa.hku.hk/people/professor-nicole-wu-%e8%83%a1%e5%98%89%e7%a9%8e/",
+        "https://ppa.hku.hk/people/professor-zhu-jiangnan-%e6%9c%b1%e6%b1%9f%e5%8d%97/",
+        "https://ppa.hku.hk/people/dr-daniel-marwecki/"
+      ]
+    },
+    {
+      "id": "hku-ppa-robert-thomson-profile-20261203",
+      "url": "https://ppa.hku.hk/people/professor-robert-thomson/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-robert-thomson/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-robert-thomson/",
+      "title": "港大 PPA · THOMSON, Robert 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8752d21661840eb8c6b16a416a3ee7f15ad0c127751851d86426ae1bb8403d1c",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Professor; Head of the PPA Department；研究西方民主制度、民主代表、国际治理与欧盟政治。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-david-birks-profile-20261203",
+      "url": "https://ppa.hku.hk/people/dr-david-birks/",
+      "originalUrl": "https://ppa.hku.hk/people/dr-david-birks/",
+      "retrievedUrl": "https://ppa.hku.hk/people/dr-david-birks/",
+      "title": "港大 PPA · BIRKS, David 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e8207298ab85e5eecc1446168c8b707e5da054cf0f509da12261eaea69b39de8",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Senior Lecturer; Chief Examiner, PPA UG courses；研究父爱主义、至善论与惩罚伦理（教学岗位，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-kwan-nok-chan-profile-20261203",
+      "url": "https://ppa.hku.hk/people/professor-kwan-nok-chan-%e9%99%b3%e5%90%9b%e8%ab%be/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-kwan-nok-chan-%e9%99%b3%e5%90%9b%e8%ab%be/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-kwan-nok-chan-%e9%99%b3%e5%90%9b%e8%ab%be/",
+      "title": "港大 PPA · CHAN, Kwan Nok（陳君諾） 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0de38e4e1c84278894c082f2b9e1c54f369552075af1c74680ef7a10d1620e4b",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Associate Professor; Director, Master of Public Administration (MPA)；研究比较政治、威权体制、比较公共政策与制度分析。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-haohan-chen-profile-20261203",
+      "url": "https://ppa.hku.hk/people/professor-chen-haohan-%e9%99%b3%e6%98%8a%e7%80%9a/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-chen-haohan-%e9%99%b3%e6%98%8a%e7%80%9a/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-chen-haohan-%e9%99%b3%e6%98%8a%e7%80%9a/",
+      "title": "港大 PPA · CHEN, Haohan（陳昊瀚） 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "be7e98ec0dd9866896c2d844d2ce6846279441bca5b9671c972046f40819789f",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Assistant Professor；研究计算社会科学、政治传播、不平等与再分配。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-fangda-ding-profile-20261203",
+      "url": "https://ppa.hku.hk/people/professor-fangda-ding-%e4%b8%81%e6%96%b9%e9%81%94/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-fangda-ding-%e4%b8%81%e6%96%b9%e9%81%94/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-fangda-ding-%e4%b8%81%e6%96%b9%e9%81%94/",
+      "title": "港大 PPA · DING, Fangda（丁方達） 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "343fd2c8a3e545cdf6e68af24e4fe45de02c11b48fa2d37453f77ca02e829d1b",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Assistant Professor；研究社会公平、多元化管理、公共人事管理、环境政策与非营利组织管理。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-enze-han-profile-20261203",
+      "url": "https://ppa.hku.hk/people/professor-enze-han-%e9%9f%93%e6%81%a9%e6%be%a4/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-enze-han-%e9%9f%93%e6%81%a9%e6%be%a4/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-enze-han-%e9%9f%93%e6%81%a9%e6%be%a4/",
+      "title": "港大 PPA · HAN, Enze（韓恩澤） 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a3053417acb20420bba95df0fa0fa79aa5045ec00c1c3de160049d31503503b3",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Associate Professor；研究国际关系、中国与东南亚关系、中国民族政治及东南亚政治。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-yutang-jin-profile-20261203",
+      "url": "https://ppa.hku.hk/people/professor-jin-yutang-%e9%87%91%e9%88%ba%e6%a3%a0-2/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-jin-yutang-%e9%87%91%e9%88%ba%e6%a3%a0-2/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-jin-yutang-%e9%87%91%e9%88%ba%e6%a3%a0-2/",
+      "title": "港大 PPA · JIN, Yutang（金鈺棠） 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6f76420c69445952669ba473bc8daa364837f0e25fd8453dcf74bc0ff46366c5",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Assistant Professor；研究儒家与中国政治思想、民主理论与比较政治理论。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-saera-lee-profile-20261203",
+      "url": "https://ppa.hku.hk/people/42913/",
+      "originalUrl": "https://ppa.hku.hk/people/42913/",
+      "retrievedUrl": "https://ppa.hku.hk/people/42913/",
+      "title": "港大 PPA · LEE, Saera 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6fab4f261729d18901240fc038eac7ae6f7ada8fb9a8b1fefd0d0c6681f6d200",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Lecturer；研究军事同盟、国际制度、国际冲突、核不扩散、威慑与定量方法（教学岗位，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-dov-levin-profile-20261203",
+      "url": "https://ppa.hku.hk/people/professor-dov-h-levin-%e6%9d%9c%e6%8b%89%e6%96%87/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-dov-h-levin-%e6%9d%9c%e6%8b%89%e6%96%87/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-dov-h-levin-%e6%9d%9c%e6%8b%89%e6%96%87/",
+      "title": "港大 PPA · LEVIN, Dov H.（杜拉文） 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cb084ebb92d558f67574f99dce75e6f26b4117ef69203fda2495cafeb83354d6",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Associate Professor; Deputy Chairman, Departmental Research Postgraduate Committee (DRPC)；研究党派选举干预、战略公共外交、中西方公众外交偏好差异与战略互动。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-hui-li-profile-20261203",
+      "url": "https://ppa.hku.hk/people/professor-li-hui-%e6%9d%8e%e6%85%a7/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-li-hui-%e6%9d%8e%e6%85%a7/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-li-hui-%e6%9d%8e%e6%85%a7/",
+      "title": "港大 PPA · LI, Hui（李慧） 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "59689eb0fe122f383df76f1b847ae3e43edec5e5b6e1fb88df4cfb75dcf82e77",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Associate Professor; Director, BSocSc(Govt & Laws) & LLB Programme；研究公共管理、组织理论、公民社会与治理及环境治理。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-lianjiang-li-profile-20261203",
+      "url": "https://ppa.hku.hk/people/professor-li-lianjiang-%e6%9d%8e%e9%80%a3%e6%b1%9f/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-li-lianjiang-%e6%9d%8e%e9%80%a3%e6%b1%9f/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-li-lianjiang-%e6%9d%8e%e9%80%a3%e6%b1%9f/",
+      "title": "港大 PPA · LI, Lianjiang（李連江） 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6484a34dba6d874d15e95050ec3f460c6d66ff750b7ccc43e6c56fee6dd8ccea",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Professor；研究中国政治、抗争政治、政治信任、政权支持与研究方法。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-zhengyan-li-profile-20261203",
+      "url": "https://ppa.hku.hk/people/professor-li-zhengyan-%e6%9d%8e%e5%b4%a2%e8%a8%80/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-li-zhengyan-%e6%9d%8e%e5%b4%a2%e8%a8%80/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-li-zhengyan-%e6%9d%8e%e5%b4%a2%e8%a8%80/",
+      "title": "港大 PPA · LI, Zhengyan（李崢言） 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c130a028be4bbc01f986a1542a8bbf810e7de92b829c3b9b049702d7ddcb2f7b",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Assistant Professor；研究环境政策、环境态度与舆论、规制、信息披露及公民—国家互动。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-joohyung-park-profile-20261203",
+      "url": "https://ppa.hku.hk/people/professor-joohyung-park-%e6%9c%b4%e6%9f%b1%e7%82%af/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-joohyung-park-%e6%9c%b4%e6%9f%b1%e7%82%af/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-joohyung-park-%e6%9c%b4%e6%9f%b1%e7%82%af/",
+      "title": "港大 PPA · PARK, Joohyung（朴柱炯） 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5685d6f946121f756efeb27c70f06e2854ebe7ec2f51c65013213cf87ee2cb4f",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Assistant Professor；研究官僚政治、公共管理、行政规则制定与代表性官僚制。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-kai-quek-profile-20261203",
+      "url": "https://ppa.hku.hk/people/professor-kai-quek-%e9%83%ad%e5%85%a8%e9%8e%a7/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-kai-quek-%e9%83%ad%e5%85%a8%e9%8e%a7/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-kai-quek-%e9%83%ad%e5%85%a8%e9%8e%a7/",
+      "title": "港大 PPA · QUEK, Kai（郭全鎧） 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "98e4b2c5fea08c481ace9d5a8e0a1d49fe8fc5129b39878f1dbc4cf4065f2c9f",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Professor; Chairman, Departmental Research Postgraduate Committee；研究战争成因与预防、东亚国际政治、全球战略互动、地方政策失灵与实验政治学。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-uwe-steinhoff-profile-20261203",
+      "url": "https://ppa.hku.hk/people/professor-uwe-steinhoff-%e7%9f%b3%e6%a8%82%e5%87%a1/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-uwe-steinhoff-%e7%9f%b3%e6%a8%82%e5%87%a1/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-uwe-steinhoff-%e7%9f%b3%e6%a8%82%e5%87%a1/",
+      "title": "港大 PPA · STEINHOFF, Uwe（石樂凡） 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ce17559f1ffb7bdc757362d911167d7ffb261054d4d6ca29257c35175f5b0fd5",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Professor；研究当代西方政治哲学与应用伦理学（自卫、战争与惩罚伦理、全球正义、政治义务与集体责任）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-austin-strange-profile-20261203",
+      "url": "https://ppa.hku.hk/people/professor-austin-strange-%e9%83%9d%e6%80%9d%e8%aa%a0/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-austin-strange-%e9%83%9d%e6%80%9d%e8%aa%a0/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-austin-strange-%e9%83%9d%e6%80%9d%e8%aa%a0/",
+      "title": "港大 PPA · STRANGE, Austin（郝思誠） 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "72642d9ba8a7d645eb0d5accc22567b2c5c3670a6299b4c49ba8dfc98d172027",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Associate Professor; Director, Master of International and Public Affairs (MIPA)；研究中国外交政策、国际政治经济学、国际发展、贸易与外交。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-xiaoqi-wang-profile-20261203",
+      "url": "https://ppa.hku.hk/people/dr-xiaoqi-wang-%e7%8e%8b%e6%9b%89%e7%90%a6/",
+      "originalUrl": "https://ppa.hku.hk/people/dr-xiaoqi-wang-%e7%8e%8b%e6%9b%89%e7%90%a6/",
+      "retrievedUrl": "https://ppa.hku.hk/people/dr-xiaoqi-wang-%e7%8e%8b%e6%9b%89%e7%90%a6/",
+      "title": "港大 PPA · WANG, Xiaoqi（王曉琦） 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "20fae0493364b161d20832c935f06c5b879855149e99f160ed1a776fc6a921db",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Senior Lecturer; Deputy Director, Master of Public Administration (MPA)；研究中国政治、公共治理与管理、制度分析、协同治理与国家—社会关系（教学岗位，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-nicole-wu-profile-20261203",
+      "url": "https://ppa.hku.hk/people/professor-nicole-wu-%e8%83%a1%e5%98%89%e7%a9%8e/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-nicole-wu-%e8%83%a1%e5%98%89%e7%a9%8e/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-nicole-wu-%e8%83%a1%e5%98%89%e7%a9%8e/",
+      "title": "港大 PPA · WU, Nicole（胡嘉穎） 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5b570696a6fbce5ef265a028f468270df2b6681104d704976507c9c4d5e68598",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Assistant Professor；研究国际政治经济学、自动化、全球化及中美政治经济关系。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-jiangnan-zhu-profile-20261203",
+      "url": "https://ppa.hku.hk/people/professor-zhu-jiangnan-%e6%9c%b1%e6%b1%9f%e5%8d%97/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-zhu-jiangnan-%e6%9c%b1%e6%b1%9f%e5%8d%97/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-zhu-jiangnan-%e6%9c%b1%e6%b1%9f%e5%8d%97/",
+      "title": "港大 PPA · ZHU, Jiangnan（朱江南） 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e0825a71bff80928bf47f1ab13a3570744a001cdaf280f340470f9b3008d930b",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Associate Professor; Director, Doctor of Public Administration (DPA)；研究中国政治、廉政与反腐治理及政治学研究方法。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-ppa-daniel-marwecki-profile-20261203",
+      "url": "https://ppa.hku.hk/people/dr-daniel-marwecki/",
+      "originalUrl": "https://ppa.hku.hk/people/dr-daniel-marwecki/",
+      "retrievedUrl": "https://ppa.hku.hk/people/dr-daniel-marwecki/",
+      "title": "港大 PPA · MARWECKI, Daniel 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a8e81c0bd2101d308b08770fd87f6fdd27ace41fe3be825006f5e06c55fdf631",
+      "scope": "学系官方个人页列出的任职及 Academic Interests。",
+      "claims": [
+        "Lecturer; Deputy Director, Master of International and Public Affairs (MIPA)；研究全球秩序危机、全球南方政治与中东国际关系（教学岗位，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hku-ppa-faculty",
+      "universityId": "hku",
+      "unit": "政治与公共行政学系 · Faculty members",
+      "url": "https://ppa.hku.hk/people/?people_type=faculty-members",
+      "sourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Faculty members 栏目 20 位教职人员（含 4 位讲师/高级讲师）已完整列入并全部正文核读；Associated faculty 与兼任/访问人员另待核。",
+      "profileLinksObserved": 20,
+      "census": {
+        "observedTotal": 20,
+        "profilesRead": 20,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "THOMSON, Robert",
+            "directoryPosition": "Professor; Head of the PPA Department",
+            "profileUrl": "https://ppa.hku.hk/people/professor-robert-thomson/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-robert-thomson-profile-20261203",
+            "facultyId": "hku-ppa-robert-thomson"
+          },
+          {
+            "name": "BIRKS, David",
+            "directoryPosition": "Senior Lecturer; Chief Examiner, PPA UG courses",
+            "profileUrl": "https://ppa.hku.hk/people/dr-david-birks/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-david-birks-profile-20261203",
+            "facultyId": "hku-ppa-david-birks"
+          },
+          {
+            "name": "CHAN, Kwan Nok（陳君諾）",
+            "directoryPosition": "Associate Professor; Director, Master of Public Administration (MPA)",
+            "profileUrl": "https://ppa.hku.hk/people/professor-kwan-nok-chan-%e9%99%b3%e5%90%9b%e8%ab%be/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-kwan-nok-chan-profile-20261203",
+            "facultyId": "hku-ppa-kwan-nok-chan"
+          },
+          {
+            "name": "CHEN, Haohan（陳昊瀚）",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://ppa.hku.hk/people/professor-chen-haohan-%e9%99%b3%e6%98%8a%e7%80%9a/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-haohan-chen-profile-20261203",
+            "facultyId": "hku-ppa-haohan-chen"
+          },
+          {
+            "name": "DING, Fangda（丁方達）",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://ppa.hku.hk/people/professor-fangda-ding-%e4%b8%81%e6%96%b9%e9%81%94/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-fangda-ding-profile-20261203",
+            "facultyId": "hku-ppa-fangda-ding"
+          },
+          {
+            "name": "HAN, Enze（韓恩澤）",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://ppa.hku.hk/people/professor-enze-han-%e9%9f%93%e6%81%a9%e6%be%a4/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-enze-han-profile-20261203",
+            "facultyId": "hku-ppa-enze-han"
+          },
+          {
+            "name": "JIN, Yutang（金鈺棠）",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://ppa.hku.hk/people/professor-jin-yutang-%e9%87%91%e9%88%ba%e6%a3%a0-2/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-yutang-jin-profile-20261203",
+            "facultyId": "hku-ppa-yutang-jin"
+          },
+          {
+            "name": "LEE, Saera",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://ppa.hku.hk/people/42913/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-saera-lee-profile-20261203",
+            "facultyId": "hku-ppa-saera-lee"
+          },
+          {
+            "name": "LEVIN, Dov H.（杜拉文）",
+            "directoryPosition": "Associate Professor; Deputy Chairman, Departmental Research Postgraduate Committee (DRPC)",
+            "profileUrl": "https://ppa.hku.hk/people/professor-dov-h-levin-%e6%9d%9c%e6%8b%89%e6%96%87/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-dov-levin-profile-20261203",
+            "facultyId": "hku-ppa-dov-levin"
+          },
+          {
+            "name": "LI, Hui（李慧）",
+            "directoryPosition": "Associate Professor; Director, BSocSc(Govt & Laws) & LLB Programme",
+            "profileUrl": "https://ppa.hku.hk/people/professor-li-hui-%e6%9d%8e%e6%85%a7/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-hui-li-profile-20261203",
+            "facultyId": "hku-ppa-hui-li"
+          },
+          {
+            "name": "LI, Lianjiang（李連江）",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://ppa.hku.hk/people/professor-li-lianjiang-%e6%9d%8e%e9%80%a3%e6%b1%9f/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-lianjiang-li-profile-20261203",
+            "facultyId": "hku-ppa-lianjiang-li"
+          },
+          {
+            "name": "LI, Zhengyan（李崢言）",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://ppa.hku.hk/people/professor-li-zhengyan-%e6%9d%8e%e5%b4%a2%e8%a8%80/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-zhengyan-li-profile-20261203",
+            "facultyId": "hku-ppa-zhengyan-li"
+          },
+          {
+            "name": "PARK, Joohyung（朴柱炯）",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://ppa.hku.hk/people/professor-joohyung-park-%e6%9c%b4%e6%9f%b1%e7%82%af/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-joohyung-park-profile-20261203",
+            "facultyId": "hku-ppa-joohyung-park"
+          },
+          {
+            "name": "QUEK, Kai（郭全鎧）",
+            "directoryPosition": "Professor; Chairman, Departmental Research Postgraduate Committee",
+            "profileUrl": "https://ppa.hku.hk/people/professor-kai-quek-%e9%83%ad%e5%85%a8%e9%8e%a7/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-kai-quek-profile-20261203",
+            "facultyId": "hku-ppa-kai-quek"
+          },
+          {
+            "name": "STEINHOFF, Uwe（石樂凡）",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://ppa.hku.hk/people/professor-uwe-steinhoff-%e7%9f%b3%e6%a8%82%e5%87%a1/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-uwe-steinhoff-profile-20261203",
+            "facultyId": "hku-ppa-uwe-steinhoff"
+          },
+          {
+            "name": "STRANGE, Austin（郝思誠）",
+            "directoryPosition": "Associate Professor; Director, Master of International and Public Affairs (MIPA)",
+            "profileUrl": "https://ppa.hku.hk/people/professor-austin-strange-%e9%83%9d%e6%80%9d%e8%aa%a0/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-austin-strange-profile-20261203",
+            "facultyId": "hku-ppa-austin-strange"
+          },
+          {
+            "name": "WANG, Xiaoqi（王曉琦）",
+            "directoryPosition": "Senior Lecturer; Deputy Director, Master of Public Administration (MPA)",
+            "profileUrl": "https://ppa.hku.hk/people/dr-xiaoqi-wang-%e7%8e%8b%e6%9b%89%e7%90%a6/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-xiaoqi-wang-profile-20261203",
+            "facultyId": "hku-ppa-xiaoqi-wang"
+          },
+          {
+            "name": "WU, Nicole（胡嘉穎）",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://ppa.hku.hk/people/professor-nicole-wu-%e8%83%a1%e5%98%89%e7%a9%8e/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-nicole-wu-profile-20261203",
+            "facultyId": "hku-ppa-nicole-wu"
+          },
+          {
+            "name": "ZHU, Jiangnan（朱江南）",
+            "directoryPosition": "Associate Professor; Director, Doctor of Public Administration (DPA)",
+            "profileUrl": "https://ppa.hku.hk/people/professor-zhu-jiangnan-%e6%9c%b1%e6%b1%9f%e5%8d%97/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-jiangnan-zhu-profile-20261203",
+            "facultyId": "hku-ppa-jiangnan-zhu"
+          },
+          {
+            "name": "MARWECKI, Daniel",
+            "directoryPosition": "Lecturer; Deputy Director, Master of International and Public Affairs (MIPA)",
+            "profileUrl": "https://ppa.hku.hk/people/dr-daniel-marwecki/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-ppa-daniel-marwecki-profile-20261203",
+            "facultyId": "hku-ppa-daniel-marwecki"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "政治与公共行政学系 · Faculty members",
+      "url": "https://ppa.hku.hk/people/?people_type=faculty-members",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "scopeNote": "20 位常规教职人员已全部核读官方个人页并入库；Associated faculty 另待核，不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hku-ppa-robert-thomson",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "THOMSON, Robert",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Professor; Head of the PPA Department",
+      "profileUrl": "https://ppa.hku.hk/people/professor-robert-thomson/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-robert-thomson/",
+      "summary": "研究西方民主制度、民主代表、国际治理与欧盟政治。",
+      "researchKeywords": [
+        "Western democracies",
+        "Democratic representation",
+        "International governance",
+        "European Union",
+        "西方民主",
+        "民主代表",
+        "国际治理",
+        "欧盟政治"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-ppa-robert-thomson-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-robert-thomson-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-robert-thomson-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ppa-david-birks",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "BIRKS, David",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Senior Lecturer; Chief Examiner, PPA UG courses",
+      "profileUrl": "https://ppa.hku.hk/people/dr-david-birks/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/dr-david-birks/",
+      "summary": "研究父爱主义、至善论与惩罚伦理（教学岗位，指导资格另核）。",
+      "researchKeywords": [
+        "Paternalism",
+        "Perfectionism",
+        "Punishment",
+        "Political philosophy",
+        "父爱主义",
+        "至善论",
+        "惩罚伦理",
+        "政治哲学"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-ppa-david-birks-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-david-birks-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-david-birks-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer / Senior Lecturer，保留原教学任职，不推断研究型硕博指导资格。"
+    },
+    {
+      "id": "hku-ppa-kwan-nok-chan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "CHAN, Kwan Nok（陳君諾）",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Associate Professor; Director, Master of Public Administration (MPA)",
+      "profileUrl": "https://ppa.hku.hk/people/professor-kwan-nok-chan-%e9%99%b3%e5%90%9b%e8%ab%be/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-kwan-nok-chan-%e9%99%b3%e5%90%9b%e8%ab%be/",
+      "summary": "研究比较政治、威权体制、比较公共政策与制度分析。",
+      "researchKeywords": [
+        "Comparative politics",
+        "Authoritarianism",
+        "Comparative public policy",
+        "Institutional analysis",
+        "比较政治",
+        "比较公共政策",
+        "制度分析"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-ppa-kwan-nok-chan-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-kwan-nok-chan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-kwan-nok-chan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ppa-haohan-chen",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "CHEN, Haohan（陳昊瀚）",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://ppa.hku.hk/people/professor-chen-haohan-%e9%99%b3%e6%98%8a%e7%80%9a/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-chen-haohan-%e9%99%b3%e6%98%8a%e7%80%9a/",
+      "summary": "研究计算社会科学、政治传播、不平等与再分配。",
+      "researchKeywords": [
+        "Computational social science",
+        "Political communication",
+        "Inequality",
+        "Redistribution",
+        "计算社会科学",
+        "政治传播",
+        "不平等",
+        "再分配"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "数据挖掘"
+      ],
+      "sourceIds": [
+        "hku-ppa-haohan-chen-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-haohan-chen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-haohan-chen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ppa-fangda-ding",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "DING, Fangda（丁方達）",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://ppa.hku.hk/people/professor-fangda-ding-%e4%b8%81%e6%96%b9%e9%81%94/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-fangda-ding-%e4%b8%81%e6%96%b9%e9%81%94/",
+      "summary": "研究社会公平、多元化管理、公共人事管理、环境政策与非营利组织管理。",
+      "researchKeywords": [
+        "Social equity",
+        "Diversity management",
+        "Public personnel management",
+        "Environmental policy",
+        "Nonprofit management",
+        "社会公平",
+        "公共人事管理",
+        "环境政策",
+        "非营利管理"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-ppa-fangda-ding-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-fangda-ding-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-fangda-ding-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ppa-enze-han",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "HAN, Enze（韓恩澤）",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://ppa.hku.hk/people/professor-enze-han-%e9%9f%93%e6%81%a9%e6%be%a4/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-enze-han-%e9%9f%93%e6%81%a9%e6%be%a4/",
+      "summary": "研究国际关系、中国与东南亚关系、中国民族政治及东南亚政治。",
+      "researchKeywords": [
+        "International relations",
+        "China-Southeast Asia relations",
+        "Ethnic politics",
+        "Southeast Asian politics",
+        "国际关系",
+        "东南亚政治",
+        "民族政治"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-ppa-enze-han-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-enze-han-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-enze-han-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ppa-yutang-jin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "JIN, Yutang（金鈺棠）",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://ppa.hku.hk/people/professor-jin-yutang-%e9%87%91%e9%88%ba%e6%a3%a0-2/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-jin-yutang-%e9%87%91%e9%88%ba%e6%a3%a0-2/",
+      "summary": "研究儒家与中国政治思想、民主理论与比较政治理论。",
+      "researchKeywords": [
+        "Confucian political thought",
+        "Chinese political thought",
+        "Democratic theory",
+        "Comparative political theory",
+        "儒家政治思想",
+        "中国政治思想",
+        "民主理论",
+        "比较政治理论"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-ppa-yutang-jin-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-yutang-jin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-yutang-jin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ppa-saera-lee",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LEE, Saera",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://ppa.hku.hk/people/42913/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/42913/",
+      "summary": "研究军事同盟、国际制度、国际冲突、核不扩散、威慑与定量方法（教学岗位，指导资格另核）。",
+      "researchKeywords": [
+        "Military alliance",
+        "International institutions",
+        "International conflicts",
+        "Nuclear non-proliferation",
+        "Deterrence",
+        "Quantitative methodology",
+        "国际制度",
+        "国际冲突",
+        "核不扩散",
+        "定量方法"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-ppa-saera-lee-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-saera-lee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-saera-lee-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer / Senior Lecturer，保留原教学任职，不推断研究型硕博指导资格。"
+    },
+    {
+      "id": "hku-ppa-dov-levin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LEVIN, Dov H.（杜拉文）",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Associate Professor; Deputy Chairman, Departmental Research Postgraduate Committee (DRPC)",
+      "profileUrl": "https://ppa.hku.hk/people/professor-dov-h-levin-%e6%9d%9c%e6%8b%89%e6%96%87/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-dov-h-levin-%e6%9d%9c%e6%8b%89%e6%96%87/",
+      "summary": "研究党派选举干预、战略公共外交、中西方公众外交偏好差异与战略互动。",
+      "researchKeywords": [
+        "Electoral interventions",
+        "Public diplomacy",
+        "Foreign policy preferences",
+        "Strategic interaction",
+        "选举干预",
+        "公共外交",
+        "外交政策",
+        "战略互动"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-ppa-dov-levin-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-dov-levin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-dov-levin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ppa-hui-li",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LI, Hui（李慧）",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Associate Professor; Director, BSocSc(Govt & Laws) & LLB Programme",
+      "profileUrl": "https://ppa.hku.hk/people/professor-li-hui-%e6%9d%8e%e6%85%a7/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-li-hui-%e6%9d%8e%e6%85%a7/",
+      "summary": "研究公共管理、组织理论、公民社会与治理及环境治理。",
+      "researchKeywords": [
+        "Public management",
+        "Organization theory",
+        "Civil society and governance",
+        "Environmental governance",
+        "公共管理",
+        "组织理论",
+        "环境治理"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-ppa-hui-li-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-hui-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-hui-li-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ppa-lianjiang-li",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LI, Lianjiang（李連江）",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://ppa.hku.hk/people/professor-li-lianjiang-%e6%9d%8e%e9%80%a3%e6%b1%9f/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-li-lianjiang-%e6%9d%8e%e9%80%a3%e6%b1%9f/",
+      "summary": "研究中国政治、抗争政治、政治信任、政权支持与研究方法。",
+      "researchKeywords": [
+        "Chinese politics",
+        "Contentious politics",
+        "Political trust",
+        "Regime support",
+        "Research methods",
+        "中国政治",
+        "政治信任",
+        "研究方法"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-ppa-lianjiang-li-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-lianjiang-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-lianjiang-li-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ppa-zhengyan-li",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LI, Zhengyan（李崢言）",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://ppa.hku.hk/people/professor-li-zhengyan-%e6%9d%8e%e5%b4%a2%e8%a8%80/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-li-zhengyan-%e6%9d%8e%e5%b4%a2%e8%a8%80/",
+      "summary": "研究环境政策、环境态度与舆论、规制、信息披露及公民—国家互动。",
+      "researchKeywords": [
+        "Environmental policy",
+        "Environmental attitudes",
+        "Regulation",
+        "Information disclosure",
+        "Citizen-state interactions",
+        "环境政策",
+        "政府规制",
+        "信息披露"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-ppa-zhengyan-li-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-zhengyan-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-zhengyan-li-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ppa-joohyung-park",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "PARK, Joohyung（朴柱炯）",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://ppa.hku.hk/people/professor-joohyung-park-%e6%9c%b4%e6%9f%b1%e7%82%af/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-joohyung-park-%e6%9c%b4%e6%9f%b1%e7%82%af/",
+      "summary": "研究官僚政治、公共管理、行政规则制定与代表性官僚制。",
+      "researchKeywords": [
+        "Bureaucratic politics",
+        "Public management",
+        "Rulemaking",
+        "Representative bureaucracy",
+        "官僚政治",
+        "公共管理",
+        "规则制定",
+        "代表性官僚制"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-ppa-joohyung-park-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-joohyung-park-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-joohyung-park-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ppa-kai-quek",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "QUEK, Kai（郭全鎧）",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Professor; Chairman, Departmental Research Postgraduate Committee",
+      "profileUrl": "https://ppa.hku.hk/people/professor-kai-quek-%e9%83%ad%e5%85%a8%e9%8e%a7/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-kai-quek-%e9%83%ad%e5%85%a8%e9%8e%a7/",
+      "summary": "研究战争成因与预防、东亚国际政治、全球战略互动、地方政策失灵与实验政治学。",
+      "researchKeywords": [
+        "Causes of war",
+        "East Asian international politics",
+        "Strategic interactions",
+        "Policy pathologies",
+        "Experimental political science",
+        "东亚国际政治",
+        "战略互动",
+        "实验政治学"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-ppa-kai-quek-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-kai-quek-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-kai-quek-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ppa-uwe-steinhoff",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "STEINHOFF, Uwe（石樂凡）",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://ppa.hku.hk/people/professor-uwe-steinhoff-%e7%9f%b3%e6%a8%82%e5%87%a1/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-uwe-steinhoff-%e7%9f%b3%e6%a8%82%e5%87%a1/",
+      "summary": "研究当代西方政治哲学与应用伦理学（自卫、战争与惩罚伦理、全球正义、政治义务与集体责任）。",
+      "researchKeywords": [
+        "Political philosophy",
+        "Applied ethics",
+        "Ethics of violence",
+        "Global justice",
+        "Political obligation",
+        "政治哲学",
+        "应用伦理学",
+        "全球正义"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-ppa-uwe-steinhoff-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-uwe-steinhoff-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-uwe-steinhoff-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ppa-austin-strange",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "STRANGE, Austin（郝思誠）",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Associate Professor; Director, Master of International and Public Affairs (MIPA)",
+      "profileUrl": "https://ppa.hku.hk/people/professor-austin-strange-%e9%83%9d%e6%80%9d%e8%aa%a0/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-austin-strange-%e9%83%9d%e6%80%9d%e8%aa%a0/",
+      "summary": "研究中国外交政策、国际政治经济学、国际发展、贸易与外交。",
+      "researchKeywords": [
+        "Chinese foreign policy",
+        "International political economy",
+        "International development",
+        "Trade",
+        "Diplomacy",
+        "中国外交政策",
+        "国际政治经济学",
+        "国际发展"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hku-ppa-austin-strange-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-austin-strange-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-austin-strange-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ppa-xiaoqi-wang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "WANG, Xiaoqi（王曉琦）",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Senior Lecturer; Deputy Director, Master of Public Administration (MPA)",
+      "profileUrl": "https://ppa.hku.hk/people/dr-xiaoqi-wang-%e7%8e%8b%e6%9b%89%e7%90%a6/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/dr-xiaoqi-wang-%e7%8e%8b%e6%9b%89%e7%90%a6/",
+      "summary": "研究中国政治、公共治理与管理、制度分析、协同治理与国家—社会关系（教学岗位，指导资格另核）。",
+      "researchKeywords": [
+        "Chinese politics",
+        "Public governance",
+        "Institutional analysis",
+        "Comparative public policy",
+        "State-society relations",
+        "中国政治",
+        "公共治理",
+        "制度分析"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-ppa-xiaoqi-wang-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-xiaoqi-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-xiaoqi-wang-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer / Senior Lecturer，保留原教学任职，不推断研究型硕博指导资格。"
+    },
+    {
+      "id": "hku-ppa-nicole-wu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "WU, Nicole（胡嘉穎）",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://ppa.hku.hk/people/professor-nicole-wu-%e8%83%a1%e5%98%89%e7%a9%8e/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-nicole-wu-%e8%83%a1%e5%98%89%e7%a9%8e/",
+      "summary": "研究国际政治经济学、自动化、全球化及中美政治经济关系。",
+      "researchKeywords": [
+        "International political economy",
+        "Automation",
+        "Globalization",
+        "US-China relations",
+        "国际政治经济学",
+        "自动化",
+        "全球化"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hku-ppa-nicole-wu-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-nicole-wu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-nicole-wu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ppa-jiangnan-zhu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "ZHU, Jiangnan（朱江南）",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Associate Professor; Director, Doctor of Public Administration (DPA)",
+      "profileUrl": "https://ppa.hku.hk/people/professor-zhu-jiangnan-%e6%9c%b1%e6%b1%9f%e5%8d%97/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-zhu-jiangnan-%e6%9c%b1%e6%b1%9f%e5%8d%97/",
+      "summary": "研究中国政治、廉政与反腐治理及政治学研究方法。",
+      "researchKeywords": [
+        "Chinese politics",
+        "Corruption and government integrity",
+        "Political methodology",
+        "中国政治",
+        "廉政治理",
+        "研究方法"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-ppa-jiangnan-zhu-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-jiangnan-zhu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-jiangnan-zhu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-ppa-daniel-marwecki",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "MARWECKI, Daniel",
+      "department": "政治与公共行政学系（PPA）",
+      "directoryRole": "Lecturer; Deputy Director, Master of International and Public Affairs (MIPA)",
+      "profileUrl": "https://ppa.hku.hk/people/dr-daniel-marwecki/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/dr-daniel-marwecki/",
+      "summary": "研究全球秩序危机、全球南方政治与中东国际关系（教学岗位，指导资格另核）。",
+      "researchKeywords": [
+        "Global order",
+        "Global south politics",
+        "Middle East international relations",
+        "全球秩序",
+        "全球南方",
+        "中东国际关系"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-ppa-daniel-marwecki-profile-20261203",
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-ppa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-ppa-daniel-marwecki-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-ppa-daniel-marwecki-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer / Senior Lecturer，保留原教学任职，不推断研究型硕博指导资格。"
+    }
+  ]
+}
