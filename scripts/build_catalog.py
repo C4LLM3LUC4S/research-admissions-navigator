@@ -68,6 +68,20 @@ def program(pid, uid, name, degrees, scope, status, contact, contact_ids, select
             "deadlines": deadlines, "sourceIds": source_ids, "evidenceNote": note}
 
 
+def add_unit_followups(catalog, batch):
+    catalog["sources"].extend(batch["sources"])
+    followups = catalog["academicEntryFollowups"]
+    previous_rows = {row["url"]: index for index, row in enumerate(followups)}
+    for followup in batch["followups"]:
+        old_index = previous_rows.get(followup["url"])
+        if old_index is None:
+            followups.append(followup)
+        else:
+            previous = followups[old_index]
+            assert previous["bodyStatus"] == "read_failed"
+            followups[old_index] = dict(followup, priorReadAttempt=previous)
+
+
 def add_cityu_college_entrances(catalog, overview, batch):
     unit = next(row for row in overview["units"] if row["id"] == batch["collegeUnitId"])
     homepage = batch["sources"][0]
@@ -4547,17 +4561,7 @@ def build_catalog():
     hkust = next(row for row in catalog["academicCoverage"] if row["universityId"] == "hkust")
     college = next(unit for unit in hkust["units"] if unit["id"] == business["collegeUnitId"])
     assert {child["url"] for child in college["children"]} == {row["url"] for row in business["followups"]}
-    catalog["sources"].extend(business["sources"])
-    followups = catalog["academicEntryFollowups"]
-    previous_rows = {row["url"]: index for index, row in enumerate(followups)}
-    for followup in business["followups"]:
-        old_index = previous_rows.get(followup["url"])
-        if old_index is None:
-            followups.append(followup)
-        else:
-            previous = followups[old_index]
-            assert previous["bodyStatus"] == "read_failed"
-            followups[old_index] = dict(followup, priorReadAttempt=previous)
+    add_unit_followups(catalog, business)
 
     arts = load("cuhk-arts-recovered-entrances-20261203.json")
     cuhk = next(row for row in catalog["academicCoverage"] if row["universityId"] == "cuhk")
@@ -4579,6 +4583,13 @@ def build_catalog():
     assert {row["url"] for row in divisions["followups"]} == pending_division_urls
     catalog["sources"].extend(divisions["sources"])
     catalog["academicEntryFollowups"].extend(divisions["followups"])
+
+    cuhk_recovered = load("cuhk-other-department-entrances-20261203.json")
+    assert {row["url"] for row in cuhk_recovered["followups"]} <= {
+        child["url"] for unit in cuhk["units"] if unit["id"] in cuhk_recovered["collegeUnitIds"]
+        for child in unit["children"] if child["entryBodyStatus"] == "access_failed"
+    }
+    add_unit_followups(catalog, cuhk_recovered)
 
     return catalog
 
@@ -4842,7 +4853,7 @@ def validate(catalog):
             assert prior["url"] == followup["url"] and prior["checkedAt"] < followup["checkedAt"]
             assert prior["bodyStatus"] == "read_failed" and not prior["sourceIds"]
             assert prior["failureKind"] in {"certificate_verification_failed", "http_403"}
-            assert "bodySha256" not in prior and "readReceiptSha256" not in prior
+            assert "bodySha256" not in prior and "readReceiptSha256" not in prior, "Failed handshake has no response body receipt"
         validate_read_receipt(followup)
         receipt_key = "readReceiptSha256" if "readReceiptSha256" in followup else "bodySha256"
         refs(followup["sourceIds"])

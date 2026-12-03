@@ -311305,6 +311305,218 @@
         "已读范围限于本页，入学轮次、指导资格和当期余位仍需查证。"
       ],
       "discoveredLinks": []
+    },
+    {
+      "id": "cuhk-other-edu-psy-canonical-20261203",
+      "title": "港中文教育心理学系官网",
+      "url": "https://www.fed.cuhk.edu.hk/eps/",
+      "originalUrl": "http://www.fed.cuhk.edu.hk/eps/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/eps/",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "10bab3cbcd615be5e5418bf8a08d1ba355057ca3da1990701e83f38d65829ed9",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "在指定地址读取到的页面及其提供的链接。",
+      "claims": [
+        "教育心理学系官网已读，可继续核对该单位提供的师资和课程入口。"
+      ],
+      "discoveredLinks": [
+        "https://www.fed.cuhk.edu.hk/eps/en/people/academic-staff/",
+        "https://www.fed.cuhk.edu.hk/eps/en/teaching/programmes/"
+      ],
+      "knownIssues": [
+        "页面范围不确认完整师资、指导资格、现行入学轮次或余位。"
+      ],
+      "requestedUrl": "https://www.fed.cuhk.edu.hk/eps/",
+      "providedBySourceId": "cuhk-other-edu-psy-original-20261203"
+    },
+    {
+      "id": "cuhk-other-edu-psy-original-20261203",
+      "title": "教育心理学系 · 旧入口读取记录",
+      "url": "https://www.fed.cuhk.edu.hk//eps/",
+      "originalUrl": "http://www.fed.cuhk.edu.hk/eps/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk//eps/",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "4f7a92a7c9c0d7b23785e23a23e00003570a02dfe0e4725bc4460b159c9acc9e",
+      "evidenceLevel": "official_entry_access_failed",
+      "scope": "在指定地址读取到的页面及其提供的链接。",
+      "claims": [
+        "旧入口响应 404；页首仍明确链接到现行学系官网。"
+      ],
+      "discoveredLinks": [
+        "https://www.fed.cuhk.edu.hk/eps/"
+      ],
+      "knownIssues": [
+        "页面范围不确认完整师资、指导资格、现行入学轮次或余位。"
+      ],
+      "responseKind": "http_404"
+    },
+    {
+      "id": "cuhk-other-mae-original-20261203",
+      "title": "港中文机械与自动化工程学系官网",
+      "url": "https://www4.mae.cuhk.edu.hk/",
+      "originalUrl": "http://www.mae.cuhk.edu.hk/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "25ed1eb7960f957ff3ca4d01e1c3cdfc82d2e8ca5367de0b21e8f639dd5ab568",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "在指定地址读取到的页面及其提供的链接。",
+      "claims": [
+        "机械与自动化工程学系官网已读，可继续核对该单位提供的师资和课程入口。"
+      ],
+      "discoveredLinks": [
+        "https://www4.mae.cuhk.edu.hk/people/academic-staff",
+        "https://www4.mae.cuhk.edu.hk/research-postgraduate-programme"
+      ],
+      "knownIssues": [
+        "页面范围不确认完整师资、指导资格、现行入学轮次或余位。"
+      ]
+    },
+    {
+      "id": "cuhk-other-mae-degree-20261203",
+      "title": "港中文 · 机械与自动化工程 MPhil 与 PhD",
+      "url": "https://www4.mae.cuhk.edu.hk/research-postgraduate-programme/",
+      "originalUrl": "https://www4.mae.cuhk.edu.hk/research-postgraduate-programme",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/research-postgraduate-programme/",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "e8bcdd3b799deefa7a5dfb80e9cd8dd9e3cd295ba8d98ed05d27c3aafd9dfff9",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "在指定地址读取到的页面及其提供的链接。",
+      "claims": [
+        "学系项目页分列 MPhil 和 PhD 两个学位及申请信息。"
+      ],
+      "discoveredLinks": [],
+      "knownIssues": [
+        "页面范围不确认完整师资、指导资格、现行入学轮次或余位。"
+      ]
+    },
+    {
+      "id": "cuhk-other-math-original-20261203",
+      "title": "港中文数学系官网",
+      "url": "https://www.math.cuhk.edu.hk/",
+      "originalUrl": "http://www.math.cuhk.edu.hk/",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "d7ee0252fd88ce281d5b6a5cf6744dd295dad8fd3b60f3f4ac528916300c39d8",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "在指定地址读取到的页面及其提供的链接。",
+      "claims": [
+        "数学系官网已读，可继续核对该单位提供的师资和课程入口。"
+      ],
+      "discoveredLinks": [
+        "https://www.math.cuhk.edu.hk/people/academic-staff",
+        "https://www.math.cuhk.edu.hk/postgraduates/research-programmes"
+      ],
+      "knownIssues": [
+        "页面范围不确认完整师资、指导资格、现行入学轮次或余位。"
+      ]
+    },
+    {
+      "id": "cuhk-other-math-degree-20261203",
+      "title": "港中文 · 数学研究学位",
+      "url": "https://www.math.cuhk.edu.hk/postgraduates/research-programmes",
+      "originalUrl": "https://www.math.cuhk.edu.hk/postgraduates/research-programmes",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/postgraduates/research-programmes",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "84ee6baf8c181a358df744e174f26b87302ba56abccddca90e6a1c815df699d2",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "在指定地址读取到的页面及其提供的链接。",
+      "claims": [
+        "学系总览分列数学 MPhil 和 PhD 路径。"
+      ],
+      "discoveredLinks": [],
+      "knownIssues": [
+        "页面范围不确认完整师资、指导资格、现行入学轮次或余位。"
+      ]
+    },
+    {
+      "id": "cuhk-other-com-original-20261203",
+      "title": "港中文新闻与传播学院官网",
+      "url": "https://www.com.cuhk.edu.hk/",
+      "originalUrl": "http://www.com.cuhk.edu.hk/",
+      "retrievedUrl": "https://www.com.cuhk.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "c0a0a12b025d83054fe3bdedb24b574c00d060e9367db66beb033cea949995b3",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "在指定地址读取到的页面及其提供的链接。",
+      "claims": [
+        "新闻与传播学院官网已读，并提供教学人员入口。首页所列研究学位独立站本次未能解析。"
+      ],
+      "discoveredLinks": [
+        "https://www.com.cuhk.edu.hk/people-page/teaching-staff/"
+      ],
+      "knownIssues": [
+        "页面范围不确认完整师资、指导资格、现行入学轮次或余位。"
+      ]
+    },
+    {
+      "id": "cuhk-other-psy-current-20261203",
+      "title": "港中文心理学系官网",
+      "url": "https://www.psy.cuhk.edu.hk/en.html",
+      "originalUrl": "http://www.psy.cuhk.edu.hk/",
+      "retrievedUrl": "https://www.psy.cuhk.edu.hk/en.html",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "58b8b64b4bace2c626c1c9c8d2ac8c8f5e03b338db5d743205c18eace33c1ad4",
+      "evidenceLevel": "official_scoped_body_read",
+      "scope": "在指定地址读取到的页面及其提供的链接。",
+      "claims": [
+        "心理学系官网已读，可继续核对该单位提供的师资和课程入口。"
+      ],
+      "discoveredLinks": [
+        "https://www.psy.cuhk.edu.hk/en/people/faculty.html",
+        "https://www.psy.cuhk.edu.hk/en/graduate/m-phil-ph-d-in-psychology.html",
+        "https://www.psy.cuhk.edu.hk/en/graduate/m-phil-ph-d-in-industrial-organizational-psychology.html",
+        "https://www.psy.cuhk.edu.hk/en/graduate/ph-d-in-clinical-psychology.html"
+      ],
+      "knownIssues": [
+        "页面范围不确认完整师资、指导资格、现行入学轮次或余位。"
+      ],
+      "requestedUrl": "https://www.psy.cuhk.edu.hk/en/index.html"
+    },
+    {
+      "id": "cuhk-other-psy-navigation-20261203",
+      "title": "心理学系 · 原入口 HTML 跳转",
+      "url": "https://www.psy.cuhk.edu.hk/",
+      "originalUrl": "http://www.psy.cuhk.edu.hk/",
+      "retrievedUrl": "https://www.psy.cuhk.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_navigation_stub_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9c452ab5b8bdaca7d37747093cd4b98d6e99eb80a0486173af8e533e4bd8cac9",
+      "scope": "旧入口中的 HTML 跳转指令。",
+      "claims": [
+        "心理学系旧入口声明跳转到英文主页。"
+      ],
+      "knownIssues": [
+        "以实际目标页面的正文为准。"
+      ],
+      "discoveredLinks": [
+        "https://www.psy.cuhk.edu.hk/en/index.html"
+      ],
+      "declaredTarget": "https://www.psy.cuhk.edu.hk/en/index.html"
     }
   ],
   "funding": [
@@ -395846,16 +396058,53 @@
     },
     {
       "url": "http://www.math.cuhk.edu.hk/",
-      "retrievedUrl": null,
-      "checkedAt": "2026-11-05",
-      "bodyStatus": "read_failed",
-      "failureKind": "http_403",
-      "httpStatus": 403,
-      "sourceIds": [],
-      "summary": "原数学系入口返回403，未读到单位正文；保留原地址与失败，不改协议、换入口或浏览器重试。不能据此判断没有学系、没有导师或不招生。",
+      "retrievedUrl": "https://www.math.cuhk.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "d7ee0252fd88ce281d5b6a5cf6744dd295dad8fd3b60f3f4ac528916300c39d8",
+      "sourceIds": [
+        "cuhk-other-math-original-20261203"
+      ],
+      "summary": "数学系官网已读，可继续核对该单位提供的师资和课程入口。",
       "organizationComplete": false,
       "facultyComplete": false,
-      "nextEntries": []
+      "nextEntries": [
+        {
+          "label": "教师名录",
+          "url": "https://www.math.cuhk.edu.hk/people/academic-staff",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "数学研究学位",
+          "url": "https://www.math.cuhk.edu.hk/postgraduates/research-programmes",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "cuhk-other-math-degree-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "学系总览分列数学 MPhil 和 PhD 路径。"
+        }
+      ],
+      "priorReadAttempt": {
+        "url": "http://www.math.cuhk.edu.hk/",
+        "retrievedUrl": null,
+        "checkedAt": "2026-11-05",
+        "bodyStatus": "read_failed",
+        "failureKind": "http_403",
+        "httpStatus": 403,
+        "sourceIds": [],
+        "summary": "原数学系入口返回403，未读到单位正文；保留原地址与失败，不改协议、换入口或浏览器重试。不能据此判断没有学系、没有导师或不招生。",
+        "organizationComplete": false,
+        "facultyComplete": false,
+        "nextEntries": []
+      }
     },
     {
       "url": "http://www.polyu.edu.hk/ama/",
@@ -397603,6 +397852,153 @@
           "readNote": "官方页分别说明环境科学、政策与管理 MPhil 与 PhD 的培养目标。"
         }
       ]
+    },
+    {
+      "url": "http://www.fed.cuhk.edu.hk/eps/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/eps/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "10bab3cbcd615be5e5418bf8a08d1ba355057ca3da1990701e83f38d65829ed9",
+      "sourceIds": [
+        "cuhk-other-edu-psy-canonical-20261203"
+      ],
+      "summary": "教育心理学系官网已读，可继续核对该单位提供的师资和课程入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "教师名录",
+          "url": "https://www.fed.cuhk.edu.hk/eps/en/people/academic-staff/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "教学及课程入口",
+          "url": "https://www.fed.cuhk.edu.hk/eps/en/teaching/programmes/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "http://www.mae.cuhk.edu.hk/",
+      "retrievedUrl": "https://www4.mae.cuhk.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "25ed1eb7960f957ff3ca4d01e1c3cdfc82d2e8ca5367de0b21e8f639dd5ab568",
+      "sourceIds": [
+        "cuhk-other-mae-original-20261203"
+      ],
+      "summary": "机械与自动化工程学系官网已读，可继续核对该单位提供的师资和课程入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "教师名录",
+          "url": "https://www4.mae.cuhk.edu.hk/people/academic-staff",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "机械与自动化工程 MPhil 与 PhD",
+          "url": "https://www4.mae.cuhk.edu.hk/research-postgraduate-programme",
+          "bodyStatus": "body_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown",
+          "sourceIds": [
+            "cuhk-other-mae-degree-20261203"
+          ],
+          "checkedAt": "2026-12-03",
+          "readNote": "学系项目页分列 MPhil 和 PhD 两个学位及申请信息。"
+        }
+      ]
+    },
+    {
+      "url": "http://www.com.cuhk.edu.hk/",
+      "retrievedUrl": "https://www.com.cuhk.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "c0a0a12b025d83054fe3bdedb24b574c00d060e9367db66beb033cea949995b3",
+      "sourceIds": [
+        "cuhk-other-com-original-20261203"
+      ],
+      "summary": "新闻与传播学院官网已读，并提供教学人员入口。首页所列研究学位独立站本次未能解析。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "教学人员",
+          "url": "https://www.com.cuhk.edu.hk/people-page/teaching-staff/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "http://www.psy.cuhk.edu.hk/",
+      "retrievedUrl": "https://www.psy.cuhk.edu.hk/en.html",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "58b8b64b4bace2c626c1c9c8d2ac8c8f5e03b338db5d743205c18eace33c1ad4",
+      "sourceIds": [
+        "cuhk-other-psy-current-20261203"
+      ],
+      "summary": "心理学系官网已读，可继续核对该单位提供的师资和课程入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "教师名录",
+          "url": "https://www.psy.cuhk.edu.hk/en/people/faculty.html",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "心理学 MPhil 与 PhD",
+          "url": "https://www.psy.cuhk.edu.hk/en/graduate/m-phil-ph-d-in-psychology.html",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "工业与组织心理学 MPhil 与 PhD",
+          "url": "https://www.psy.cuhk.edu.hk/en/graduate/m-phil-ph-d-in-industrial-organizational-psychology.html",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "临床心理学 PhD",
+          "url": "https://www.psy.cuhk.edu.hk/en/graduate/ph-d-in-clinical-psychology.html",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ],
+      "unitNavigationChain": [
+        {
+          "sourceId": "cuhk-other-psy-navigation-20261203",
+          "suppliedHref": "en/index.html",
+          "declaredTarget": "https://www.psy.cuhk.edu.hk/en/index.html"
+        }
+      ]
     }
   ],
   "academicUnitNotes": [
@@ -397848,5 +398244,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:3cb7d2b026ebd35f7293e2b8a38962c0fc4c6477912e7f3decb7325f533fc660"
+  "snapshotId": "sha256:eab417a91a2c163d70d33c75e78b0c5e772d4eb64b8ae0ac20ad153354201363"
 }
