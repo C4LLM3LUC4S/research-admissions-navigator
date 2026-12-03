@@ -4677,6 +4677,9 @@ def build_catalog():
     department.setdefault("providedEntries", []).append(materials["entry"])
     add_unit_followups(catalog, materials)
 
+    governance = load("cuhk-sgps-recovered-20261203.json")
+    add_unit_followups(catalog, governance)
+
     return catalog
 
 

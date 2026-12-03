@@ -315603,6 +315603,30 @@
       "knownIssues": [
         "当期申请、指导资格与完整师资需另行核对。"
       ]
+    },
+    {
+      "id": "cuhk-sgps-home-20261203",
+      "url": "https://sgps.cuhk.edu.hk/",
+      "originalUrl": "https://sgps.cuhk.edu.hk/",
+      "retrievedUrl": "https://sgps.cuhk.edu.hk/",
+      "title": "港中文政务与政策科学学院官网",
+      "claims": [
+        "学院官网提供学术人员及政府与公共行政 MPhil／PhD 入口。"
+      ],
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "dd5e3cef038d8b8883c485d8d65e7f364970f96026ab38e2372be2a70e419627",
+      "scope": "校方页面正文与实际提供的链接。",
+      "discoveredLinks": [
+        "https://sgps.cuhk.edu.hk/academic-staff/",
+        "https://sgps.cuhk.edu.hk/gparpg/"
+      ],
+      "knownIssues": [
+        "完整师资、指导资格及当期余位需另核。"
+      ]
     }
   ],
   "funding": [
@@ -404023,6 +404047,38 @@
           "supervisionEligibility": "unknown"
         }
       ]
+    },
+    {
+      "url": "https://sgps.cuhk.edu.hk/",
+      "retrievedUrl": "https://sgps.cuhk.edu.hk/",
+      "checkedAt": "2026-12-03",
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "single_page_response",
+      "readReceiptSha256": "dd5e3cef038d8b8883c485d8d65e7f364970f96026ab38e2372be2a70e419627",
+      "bodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-sgps-home-20261203"
+      ],
+      "summary": "学院官网提供学术人员及政府与公共行政 MPhil／PhD 入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "学术人员",
+          "url": "https://sgps.cuhk.edu.hk/academic-staff/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "政府与公共行政 MPhil／PhD",
+          "url": "https://sgps.cuhk.edu.hk/gparpg/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
     }
   ],
   "academicUnitNotes": [
@@ -404268,5 +404324,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:053c89002a5b8dc3de14f2c1aead8d8fb0fea2b6b6bd6b38c69c09844236aa55"
+  "snapshotId": "sha256:65dd87737dff0f51f584c3ab04b576bf04139cd5122f4584e7e8e3d4e971206a"
 }
