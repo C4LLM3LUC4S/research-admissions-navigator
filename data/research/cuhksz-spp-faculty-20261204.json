@@ -1,0 +1,911 @@
+{
+  "collegeUnitId": "cuhksz-7",
+  "sources": [
+    {
+      "id": "cuhksz-spp-dir-20261204",
+      "url": "https://spp.cuhk.edu.cn/en/teacher-search",
+      "originalUrl": "https://spp.cuhk.edu.cn/en/teacher-search",
+      "retrievedUrl": "https://spp.cuhk.edu.cn/en/teacher-search",
+      "title": "公共政策学院（School of Public Policy）· 官方教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "748cd6bd6d5084f1968c7e2cff48d638e2a093deb5c67c9df2abeb16b95b6e9d",
+      "scope": "官网教职名录列出的 12 个教职个人页链接，已逐页读取原始 HTTP 正文。",
+      "claims": [
+        "官网教职名录共列 12 个教职个人页链接。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/实务/助教/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://spp.cuhk.edu.cn/en/teacher/102",
+        "https://spp.cuhk.edu.cn/en/teacher/104",
+        "https://spp.cuhk.edu.cn/en/teacher/106",
+        "https://spp.cuhk.edu.cn/en/teacher/119",
+        "https://spp.cuhk.edu.cn/en/teacher/120",
+        "https://spp.cuhk.edu.cn/en/teacher/121",
+        "https://spp.cuhk.edu.cn/en/teacher/122",
+        "https://spp.cuhk.edu.cn/en/teacher/123",
+        "https://spp.cuhk.edu.cn/en/teacher/156",
+        "https://spp.cuhk.edu.cn/en/teacher/135",
+        "https://spp.cuhk.edu.cn/en/teacher/136",
+        "https://spp.cuhk.edu.cn/en/teacher/155"
+      ]
+    },
+    {
+      "id": "cuhksz-spp-102-profile-20261204",
+      "url": "https://spp.cuhk.edu.cn/en/teacher/102",
+      "originalUrl": "https://spp.cuhk.edu.cn/en/teacher/102",
+      "retrievedUrl": "https://spp.cuhk.edu.cn/en/teacher/102",
+      "title": "公共政策学院 · Yongnian ZHENG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2aae88624e630e97ee07fccca9d464beb779acd770c54e001c50ceff901ff935",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：X.Q. Deng Presidential Chair Professor Dean, School of Public Policy, The Chinese University of Hong Kong, Shenzhen Director, The Institute for International Affairs, Qianhai Education Background Professor Zheng graduate"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhksz-spp-104-profile-20261204",
+      "url": "https://spp.cuhk.edu.cn/en/teacher/104",
+      "originalUrl": "https://spp.cuhk.edu.cn/en/teacher/104",
+      "retrievedUrl": "https://spp.cuhk.edu.cn/en/teacher/104",
+      "title": "公共政策学院 · Ping HUANG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "499ef26819b07cc60e9003342be333e6e22b1928d095ae9852587471fcf94486",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：es on sustainability transitions, innovation studies, economic geography, and energy transitions. He has published more than 50 journal articles, including 30 SSCI/SCI-indexed papers (29 in JCR Q1 journals, one in Q2 jou"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhksz-spp-106-profile-20261204",
+      "url": "https://spp.cuhk.edu.cn/en/teacher/106",
+      "originalUrl": "https://spp.cuhk.edu.cn/en/teacher/106",
+      "retrievedUrl": "https://spp.cuhk.edu.cn/en/teacher/106",
+      "title": "公共政策学院 · Geng XIAO 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a30cbbd93586aea1d8357de88a3dc375a639b383ee96e070a33e5efc05b16da8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor of Practice Associate Dean；官网研究方向/简介：Macroeconomics, International Finance, Capital Market, Enterprise Reform and Productivity, Urban Development, and U.S.-China relations"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhksz-spp-119-profile-20261204",
+      "url": "https://spp.cuhk.edu.cn/en/teacher/119",
+      "originalUrl": "https://spp.cuhk.edu.cn/en/teacher/119",
+      "retrievedUrl": "https://spp.cuhk.edu.cn/en/teacher/119",
+      "title": "公共政策学院 · Rui SHAN 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9cd9a9702afd600b02f858335607b20b7b7da481c38ad4c1510c3954844ebd5a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Energy Policy, Renewable Energy, Climate Change, ESG"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhksz-spp-120-profile-20261204",
+      "url": "https://spp.cuhk.edu.cn/en/teacher/120",
+      "originalUrl": "https://spp.cuhk.edu.cn/en/teacher/120",
+      "retrievedUrl": "https://spp.cuhk.edu.cn/en/teacher/120",
+      "title": "公共政策学院 · Zhibin ZHANG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "53f70509627f003aab89da9da8e1e94500214c7124e9649c888f93449eaaef96",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Comparative government-nonprofit relations, Comparative public administration/policy, Chinese governance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhksz-spp-121-profile-20261204",
+      "url": "https://spp.cuhk.edu.cn/en/teacher/121",
+      "originalUrl": "https://spp.cuhk.edu.cn/en/teacher/121",
+      "retrievedUrl": "https://spp.cuhk.edu.cn/en/teacher/121",
+      "title": "公共政策学院 · Yan XU 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1ddbbcb36076aef9d7161d913ea04f5dea4398e1e1e2fbd5915285b655e7d51d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Education Background · Ph.D. University of Chicago · M.A. University of Chicago · M.A. Tsinghua University · B.A. Tsinghua University Research Fields political economy, industrial and innovation policy, global supply cha"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhksz-spp-122-profile-20261204",
+      "url": "https://spp.cuhk.edu.cn/en/teacher/122",
+      "originalUrl": "https://spp.cuhk.edu.cn/en/teacher/122",
+      "retrievedUrl": "https://spp.cuhk.edu.cn/en/teacher/122",
+      "title": "公共政策学院 · Eun Yeong CHOE 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2818804892287e3df76d2e78580c5b62633dc739bb24ee05b1bcfaa8ae7508a8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Urban green infrastructure, Nature-based solutions for urban resilience, Healthy urban planning strategies"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhksz-spp-123-profile-20261204",
+      "url": "https://spp.cuhk.edu.cn/en/teacher/123",
+      "originalUrl": "https://spp.cuhk.edu.cn/en/teacher/123",
+      "retrievedUrl": "https://spp.cuhk.edu.cn/en/teacher/123",
+      "title": "公共政策学院 · Jingyang HUANG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4564b308bd574a225f5c8509d05d0795092a48dd10453e0520beb592391088df",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Comparative Political Economy, Development, Globalization, Digital Governance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhksz-spp-156-profile-20261204",
+      "url": "https://spp.cuhk.edu.cn/en/teacher/156",
+      "originalUrl": "https://spp.cuhk.edu.cn/en/teacher/156",
+      "retrievedUrl": "https://spp.cuhk.edu.cn/en/teacher/156",
+      "title": "公共政策学院 · Tianyang LIU 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4297613336b4cb9323d7252fb0183eadf8805a9424c9b9787ec28967f6efe830",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Education Background · Ph.D. University of Melbourne · M.A. in Counter-terrorism Studies , Monash University · B.A. in Socio-legal Studies, University of Sydney Research Fields International studies, Chinese politics and"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhksz-spp-135-profile-20261204",
+      "url": "https://spp.cuhk.edu.cn/en/teacher/135",
+      "originalUrl": "https://spp.cuhk.edu.cn/en/teacher/135",
+      "retrievedUrl": "https://spp.cuhk.edu.cn/en/teacher/135",
+      "title": "公共政策学院 · Cuifen WENG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b958b62af9d18df5e34e377148012a40df396388b48b888f21a62082797e2e3c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：China’s politics and public policy, government-business relations, interaction between institutions and organizations"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhksz-spp-136-profile-20261204",
+      "url": "https://spp.cuhk.edu.cn/en/teacher/136",
+      "originalUrl": "https://spp.cuhk.edu.cn/en/teacher/136",
+      "retrievedUrl": "https://spp.cuhk.edu.cn/en/teacher/136",
+      "title": "公共政策学院 · Yves DUCHERE 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5bba804f9fd2e4d908d7a23076b36e394ec360a4323ee77d67f934fb22e00679",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Urban Studies, Vietnamese Studies, Geopolitics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhksz-spp-155-profile-20261204",
+      "url": "https://spp.cuhk.edu.cn/en/teacher/155",
+      "originalUrl": "https://spp.cuhk.edu.cn/en/teacher/155",
+      "retrievedUrl": "https://spp.cuhk.edu.cn/en/teacher/155",
+      "title": "公共政策学院 · Xunyu XIANG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "46e5ed323782a954fababad5be2301d92714a39a330efc61c7a9a12af354f509",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Organizational behavior, Nonprofit Management, Social governance, Social Network Analysis"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhksz-spp-directory",
+      "universityId": "cuhksz",
+      "unit": "公共政策学院（School of Public Policy）· 官方教职名录",
+      "url": "https://spp.cuhk.edu.cn/en/teacher-search",
+      "sourceIds": [
+        "cuhksz-spp-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 12 个教职个人页链接已逐页核读（新增 12 位，更新 0 位，未读 0）。",
+      "profileLinksObserved": 12,
+      "census": {
+        "observedTotal": 12,
+        "profilesRead": 12,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Yongnian ZHENG",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/102",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhksz-spp-102-profile-20261204",
+            "facultyId": "cuhksz-spp-102"
+          },
+          {
+            "name": "Ping HUANG",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/104",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhksz-spp-104-profile-20261204",
+            "facultyId": "cuhksz-spp-104"
+          },
+          {
+            "name": "Geng XIAO",
+            "directoryPosition": "Professor of Practice Associate Dean",
+            "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/106",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhksz-spp-106-profile-20261204",
+            "facultyId": "cuhksz-spp-106"
+          },
+          {
+            "name": "Rui SHAN",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/119",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhksz-spp-119-profile-20261204",
+            "facultyId": "cuhksz-spp-119"
+          },
+          {
+            "name": "Zhibin ZHANG",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/120",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhksz-spp-120-profile-20261204",
+            "facultyId": "cuhksz-spp-120"
+          },
+          {
+            "name": "Yan XU",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/121",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhksz-spp-121-profile-20261204",
+            "facultyId": "cuhksz-spp-121"
+          },
+          {
+            "name": "Eun Yeong CHOE",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/122",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhksz-spp-122-profile-20261204",
+            "facultyId": "cuhksz-spp-122"
+          },
+          {
+            "name": "Jingyang HUANG",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/123",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhksz-spp-123-profile-20261204",
+            "facultyId": "cuhksz-spp-123"
+          },
+          {
+            "name": "Tianyang LIU",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/156",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhksz-spp-156-profile-20261204",
+            "facultyId": "cuhksz-spp-156"
+          },
+          {
+            "name": "Cuifen WENG",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/135",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhksz-spp-135-profile-20261204",
+            "facultyId": "cuhksz-spp-135"
+          },
+          {
+            "name": "Yves DUCHERE",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/136",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhksz-spp-136-profile-20261204",
+            "facultyId": "cuhksz-spp-136"
+          },
+          {
+            "name": "Xunyu XIANG",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/155",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhksz-spp-155-profile-20261204",
+            "facultyId": "cuhksz-spp-155"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "公共政策学院（School of Public Policy）· 官方教职名录",
+      "url": "https://spp.cuhk.edu.cn/en/teacher-search",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhksz-spp-dir-20261204"
+      ],
+      "scopeNote": "全部 12 个名录链接逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhksz-spp-102",
+      "universityId": "cuhksz",
+      "academicUnitIds": [
+        "cuhksz-7"
+      ],
+      "name": "Yongnian ZHENG",
+      "department": "公共政策学院（School of Public Policy）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/102",
+      "reviewedProfileUrl": "https://spp.cuhk.edu.cn/en/teacher/102",
+      "summary": "官网研究方向/简介：X.Q. Deng Presidential Chair Professor Dean, School of Public Policy, The Chinese University of Hong Kong, Shenzhen Director, The Institute for International Affairs, Qianhai Education Background Professor Zheng graduated from Peking…",
+      "researchKeywords": [
+        "X.Q. Deng Presidential Chair Professor Dean",
+        "School of Public Policy",
+        "The Chinese University of Hong Kong",
+        "Shenzhen Director",
+        "The Institute for International Affairs"
+      ],
+      "topics": [
+        "经济与管理",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhksz-spp-102-profile-20261204",
+        "cuhksz-spp-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhksz-spp-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhksz-spp-102-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhksz-spp-102-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhksz-spp-104",
+      "universityId": "cuhksz",
+      "academicUnitIds": [
+        "cuhksz-7"
+      ],
+      "name": "Ping HUANG",
+      "department": "公共政策学院（School of Public Policy）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/104",
+      "reviewedProfileUrl": "https://spp.cuhk.edu.cn/en/teacher/104",
+      "summary": "官网研究方向/简介：es on sustainability transitions, innovation studies, economic geography, and energy transitions. He has published more than 50 journal articles, including 30 SSCI/SCI-indexed papers (29 in JCR Q1 journals, one in Q2 journal) and 14…",
+      "researchKeywords": [
+        "es on sustainability transitions",
+        "innovation studies",
+        "economic geography",
+        "including 30 SSCI",
+        "SCI-indexed papers (29 in JCR Q1 jou"
+      ],
+      "topics": [
+        "环境与可持续发展",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhksz-spp-104-profile-20261204",
+        "cuhksz-spp-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhksz-spp-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhksz-spp-104-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhksz-spp-104-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhksz-spp-106",
+      "universityId": "cuhksz",
+      "academicUnitIds": [
+        "cuhksz-7"
+      ],
+      "name": "Geng XIAO",
+      "department": "公共政策学院（School of Public Policy）",
+      "directoryRole": "Professor of Practice Associate Dean",
+      "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/106",
+      "reviewedProfileUrl": "https://spp.cuhk.edu.cn/en/teacher/106",
+      "summary": "官网研究方向/简介：Macroeconomics, International Finance, Capital Market, Enterprise Reform and Productivity, Urban Development, and U.S.-China relations",
+      "researchKeywords": [
+        "Macroeconomics",
+        "International Finance",
+        "Capital Market",
+        "Enterprise Reform",
+        "Productivity"
+      ],
+      "topics": [
+        "环境与可持续发展",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhksz-spp-106-profile-20261204",
+        "cuhksz-spp-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhksz-spp-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhksz-spp-106-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhksz-spp-106-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professor of Practice Associate Dean（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhksz-spp-119",
+      "universityId": "cuhksz",
+      "academicUnitIds": [
+        "cuhksz-7"
+      ],
+      "name": "Rui SHAN",
+      "department": "公共政策学院（School of Public Policy）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/119",
+      "reviewedProfileUrl": "https://spp.cuhk.edu.cn/en/teacher/119",
+      "summary": "官网研究方向/简介：Energy Policy, Renewable Energy, Climate Change, ESG",
+      "researchKeywords": [
+        "Energy Policy",
+        "Renewable Energy",
+        "Climate Change",
+        "ESG"
+      ],
+      "topics": [
+        "环境与可持续发展",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhksz-spp-119-profile-20261204",
+        "cuhksz-spp-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhksz-spp-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhksz-spp-119-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhksz-spp-119-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhksz-spp-120",
+      "universityId": "cuhksz",
+      "academicUnitIds": [
+        "cuhksz-7"
+      ],
+      "name": "Zhibin ZHANG",
+      "department": "公共政策学院（School of Public Policy）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/120",
+      "reviewedProfileUrl": "https://spp.cuhk.edu.cn/en/teacher/120",
+      "summary": "官网研究方向/简介：Comparative government-nonprofit relations, Comparative public administration/policy, Chinese governance",
+      "researchKeywords": [
+        "Comparative government-nonprofit relations",
+        "Comparative public administration",
+        "policy",
+        "Chinese governance"
+      ],
+      "topics": [
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "cuhksz-spp-120-profile-20261204",
+        "cuhksz-spp-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhksz-spp-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhksz-spp-120-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhksz-spp-120-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhksz-spp-121",
+      "universityId": "cuhksz",
+      "academicUnitIds": [
+        "cuhksz-7"
+      ],
+      "name": "Yan XU",
+      "department": "公共政策学院（School of Public Policy）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/121",
+      "reviewedProfileUrl": "https://spp.cuhk.edu.cn/en/teacher/121",
+      "summary": "官网研究方向/简介：Education Background · Ph.D. University of Chicago · M.A. University of Chicago · M.A. Tsinghua University · B.A. Tsinghua University Research Fields political economy, industrial and innovation policy, global supply chains Email Biography…",
+      "researchKeywords": [
+        "industrial",
+        "innovation polic"
+      ],
+      "topics": [
+        "经济与管理",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhksz-spp-121-profile-20261204",
+        "cuhksz-spp-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhksz-spp-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhksz-spp-121-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhksz-spp-121-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhksz-spp-122",
+      "universityId": "cuhksz",
+      "academicUnitIds": [
+        "cuhksz-7"
+      ],
+      "name": "Eun Yeong CHOE",
+      "department": "公共政策学院（School of Public Policy）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/122",
+      "reviewedProfileUrl": "https://spp.cuhk.edu.cn/en/teacher/122",
+      "summary": "官网研究方向/简介：Urban green infrastructure, Nature-based solutions for urban resilience, Healthy urban planning strategies",
+      "researchKeywords": [
+        "Urban green infrastructure",
+        "Nature-based solutions for urban resilience",
+        "Healthy urban planning strategies"
+      ],
+      "topics": [
+        "环境与可持续发展",
+        "土木与机械工程"
+      ],
+      "sourceIds": [
+        "cuhksz-spp-122-profile-20261204",
+        "cuhksz-spp-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhksz-spp-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhksz-spp-122-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhksz-spp-122-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhksz-spp-123",
+      "universityId": "cuhksz",
+      "academicUnitIds": [
+        "cuhksz-7"
+      ],
+      "name": "Jingyang HUANG",
+      "department": "公共政策学院（School of Public Policy）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/123",
+      "reviewedProfileUrl": "https://spp.cuhk.edu.cn/en/teacher/123",
+      "summary": "官网研究方向/简介：Comparative Political Economy, Development, Globalization, Digital Governance",
+      "researchKeywords": [
+        "Comparative Political Economy",
+        "Development",
+        "Globalization",
+        "Digital Governance"
+      ],
+      "topics": [
+        "经济与管理",
+        "人文与社会科学",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cuhksz-spp-123-profile-20261204",
+        "cuhksz-spp-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhksz-spp-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhksz-spp-123-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhksz-spp-123-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhksz-spp-156",
+      "universityId": "cuhksz",
+      "academicUnitIds": [
+        "cuhksz-7"
+      ],
+      "name": "Tianyang LIU",
+      "department": "公共政策学院（School of Public Policy）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/156",
+      "reviewedProfileUrl": "https://spp.cuhk.edu.cn/en/teacher/156",
+      "summary": "官网研究方向/简介：Education Background · Ph.D. University of Melbourne · M.A. in Counter-terrorism Studies , Monash University · B.A. in Socio-legal Studies, University of Sydney Research Fields International studies, Chinese politics and diplomacy, China’s…",
+      "researchKeywords": [
+        "Monash University · B.A. in Socio-legal Studies",
+        "University of Sydney Research Fields International studies"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhksz-spp-156-profile-20261204",
+        "cuhksz-spp-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhksz-spp-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhksz-spp-156-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhksz-spp-156-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhksz-spp-135",
+      "universityId": "cuhksz",
+      "academicUnitIds": [
+        "cuhksz-7"
+      ],
+      "name": "Cuifen WENG",
+      "department": "公共政策学院（School of Public Policy）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/135",
+      "reviewedProfileUrl": "https://spp.cuhk.edu.cn/en/teacher/135",
+      "summary": "官网研究方向/简介：China’s politics and public policy, government-business relations, interaction between institutions and organizations",
+      "researchKeywords": [
+        "China’s politics",
+        "public policy",
+        "government-business relations",
+        "interaction between institutions",
+        "organizations"
+      ],
+      "topics": [
+        "经济与管理",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhksz-spp-135-profile-20261204",
+        "cuhksz-spp-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhksz-spp-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhksz-spp-135-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhksz-spp-135-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhksz-spp-136",
+      "universityId": "cuhksz",
+      "academicUnitIds": [
+        "cuhksz-7"
+      ],
+      "name": "Yves DUCHERE",
+      "department": "公共政策学院（School of Public Policy）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/136",
+      "reviewedProfileUrl": "https://spp.cuhk.edu.cn/en/teacher/136",
+      "summary": "官网研究方向/简介：Urban Studies, Vietnamese Studies, Geopolitics",
+      "researchKeywords": [
+        "Urban Studies",
+        "Vietnamese Studies",
+        "Geopolitics"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "cuhksz-spp-136-profile-20261204",
+        "cuhksz-spp-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhksz-spp-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhksz-spp-136-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhksz-spp-136-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhksz-spp-155",
+      "universityId": "cuhksz",
+      "academicUnitIds": [
+        "cuhksz-7"
+      ],
+      "name": "Xunyu XIANG",
+      "department": "公共政策学院（School of Public Policy）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://spp.cuhk.edu.cn/en/teacher/155",
+      "reviewedProfileUrl": "https://spp.cuhk.edu.cn/en/teacher/155",
+      "summary": "官网研究方向/简介：Organizational behavior, Nonprofit Management, Social governance, Social Network Analysis",
+      "researchKeywords": [
+        "Organizational behavior",
+        "Nonprofit Management",
+        "Social governance",
+        "Social Network Analysis"
+      ],
+      "topics": [
+        "经济与管理",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhksz-spp-155-profile-20261204",
+        "cuhksz-spp-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhksz-spp-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhksz-spp-155-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhksz-spp-155-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    }
+  ],
+  "facultyUpdates": []
+}
