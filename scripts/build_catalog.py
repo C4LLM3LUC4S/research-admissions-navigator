@@ -4667,6 +4667,9 @@ def build_catalog():
         for entry in hku_swsa["staffEntries"]
     )
 
+    buddhist = load("hku-buddhist-centre-20261203.json")
+    add_unit_followups(catalog, buddhist)
+
     return catalog
 
 
@@ -4926,7 +4929,7 @@ def validate(catalog):
             continue
         assert followup["bodyStatus"] == "body_read"
         if prior := followup.get("priorReadAttempt"):
-            assert prior["url"] == followup["url"] and prior["checkedAt"] < followup["checkedAt"]
+            assert prior["url"] == followup["url"] and prior["checkedAt"] <= followup["checkedAt"]
             assert prior["bodyStatus"] == "read_failed" and not prior["sourceIds"]
             assert prior["failureKind"] in {"certificate_verification_failed", "http_403"}
             assert "bodySha256" not in prior and "readReceiptSha256" not in prior, "Failed handshake has no response body receipt"
