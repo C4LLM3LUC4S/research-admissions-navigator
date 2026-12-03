@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a66",
-  "stage": "alpha66_hku_swsa_faculty",
+  "version": "0.1.0a67",
+  "stage": "alpha67_hku_buddhist_centre",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -10,14 +10,14 @@
     "programme_or_route_cards": 192,
     "degree_routes": 326,
     "faculty": 2736,
-    "official_sources": 4558,
+    "official_sources": 4560,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
     "official_directory_entries": 160,
     "teacher_linked_sources": 963,
-    "total_sources": 5497,
+    "total_sources": 5499,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,10 +502,9 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "港大社会科学学院社会工作及社会行政学系（SWSA）教授系列名录（Faculty Members）全部 25 位教师官方个人页逐一核读并入库。",
-    "覆盖老龄化与长期照护、精神健康、行为健康、社会政策、计算社会科学及 AI 情感支持等方向，不推断指导资格与当期名额。"
+    "核读港大佛学研究中心官网和研究学位申请页，保留同日首次读取的 HTTP 403 记录。"
   ],
-  "catalogue_snapshot": "sha256:0ec6e7088bb70ebc836613d85f049da4c73964633209fb921102608b0ec39e8d",
+  "catalogue_snapshot": "sha256:1bd18b25e3b6653693b76b6a65b7fe57d433669155276411aff00efcd249f034",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
