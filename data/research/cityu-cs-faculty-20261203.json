@@ -1,0 +1,3663 @@
+{
+  "collegeUnitId": "cityu-3",
+  "sources": [
+    {
+      "id": "cityu-cs-academic-staff-dir-20261203",
+      "url": "https://www.cs.cityu.edu.hk/people/academic-staff",
+      "originalUrl": "https://www.cs.cityu.edu.hk/people/academic-staff",
+      "retrievedUrl": "https://www.cs.cityu.edu.hk/people/academic-staff",
+      "title": "港城大计算机科学学系（CS）· Academic Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5b7f00c0e896c654cf6328e3fbd0fd40aa52bf7a1f3067c09cac066f9d19458a",
+      "scope": "学系官网 Academic Staff 页面全部 52 位教职人员（41 位新增 + 11 位沿用既有档案 ID 更新）及其 CityU Scholars 官方个人页已逐一核读。",
+      "claims": [
+        "官网 Academic Staff 页面共列 52 位教职人员，官方名录研究方向及可访问之 Scholars 个人页正文已实读。"
+      ],
+      "knownIssues": [
+        "名录列名不自动证明研究型硕博指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://scholars.cityu.edu.hk/en/persons/cong-wang(f5740c19-f6fa-4e91-a91d-5ffa518c5ece).html",
+        "https://scholars.cityu.edu.hk/en/persons/nan-guan(9e79ca3d-2cca-4f62-87f5-994b68b21f80).html",
+        "https://scholars.cityu.edu.hk/en/persons/hau-san-wong(d4881758-8e9f-4218-b2b5-ad33ebb52a3c).html",
+        "https://scholars.cityu.edu.hk/en/persons/yuguang-fang(b2d78936-ab0a-4186-9f64-0f468013de23).html",
+        "https://scholars.cityu.edu.hk/en/persons/xiaotie-deng/",
+        "https://scholars.cityu.edu.hk/en/persons/xiaohua-jia(1c7937b1-03c9-4df8-994f-45e757464bb0).html",
+        "https://scholars.cityu.edu.hk/en/persons/weiying-ma(c2bf066e-d0e3-4aa1-a8ae-9c213f56c127).html",
+        "https://scholars.cityu.edu.hk/en/persons/jianping-wang(0ff9fbf8-eeb5-4061-bcaf-029e3f282463).html",
+        "https://scholars.cityu.edu.hk/en/persons/jun-wang(6d556e00-9da5-4b40-9602-8ee68ce4e526).html",
+        "https://scholars.cityu.edu.hk/en/persons/dapeng-wu(b99d0792-b295-4cc4-9d6a-08240958df5a).html",
+        "https://scholars.cityu.edu.hk/en/persons/qingfu-zhang(a25373cf-62a1-4697-ad08-43678bcbf3f2).html",
+        "https://scholars.cityu.edu.hk/en/persons/antoni-bert-chan(4f4a27a4-fd63-4ee5-b64e-4e34b764027a).html",
+        "https://scholars.cityu.edu.hk/en/persons/gerhard-petrus-hancke(9e59c8eb-ba32-4075-97f7-e44e82367742).html",
+        "https://scholars.cityu.edu.hk/en/persons/junhui-hou(1e5e437a-b84d-471d-af08-5f13a2d0b1c3).html",
+        "https://scholars.cityu.edu.hk/en/persons/minming-li(f351532b-5c15-483e-93b4-232fce338fa5).html",
+        "https://scholars.cityu.edu.hk/en/persons/shuaicheng-li(04c5b0fa-682a-4ccb-b14c-59bcb0d3d7b9).html",
+        "https://scholars.cityu.edu.hk/en/persons/zhenjiang-li(23446357-88eb-4f28-9260-6208a6f743ee).html",
+        "https://scholars.cityu.edu.hk/en/persons/weifa-liang(94ac1780-91ba-485b-ad44-233b839f34df).html",
+        "https://scholars.cityu.edu.hk/en/persons/lusheng-wang(e10b9b10-a252-46ac-b405-35d89bad8dfe).html",
+        "https://scholars.cityu.edu.hk/en/persons/shiqi-wang(78640ee3-78bd-4ec2-bb65-ccfc5cb44918).html",
+        "https://scholars.cityu.edu.hk/en/persons/shengdong-zhao(d5f55de0-2df3-46fa-9811-c7a907052857).html",
+        "https://scholars.cityu.edu.hk/en/persons/guangbai/",
+        "https://scholars.cityu.edu.hk/en/persons/wing-kwong-chan(cd51c182-ea46-446c-8f67-cfadfc1bab1f).html",
+        "https://scholars.cityu.edu.hk/en/persons/man-hon-cheung(0f913a96-a28d-47ea-848c-f444804c16f2).html",
+        "https://scholars.cityu.edu.hk/en/persons/wai-jacky-keung(f82e6183-a98e-4a9b-b480-ae64fd2af676).html",
+        "https://scholars.cityu.edu.hk/en/persons/kam-yiu-lam(a5f9b563-e51d-4fcb-9589-a84fab642151).html",
+        "https://scholars.cityu.edu.hk/en/persons/wing-ho-howard-leung(8946e4a8-b1a3-43bc-8537-2fdb05dd3001).html",
+        "https://scholars.cityu.edu.hk/en/persons/jing-liao(45757c38-f737-420d-8a7f-73b58d30c1fd).html",
+        "https://scholars.cityu.edu.hk/en/persons/chen-ma(8295a3d5-52ec-463b-86cf-1f477c0cb316).html",
+        "https://scholars.cityu.edu.hk/en/persons/kede-ma(4136de50-41a0-410b-8c2d-78d8b142db45).html",
+        "https://scholars.cityu.edu.hk/en/persons/linqi-song(a665d7a3-8847-404d-a56a-2b10b470327c).html",
+        "https://scholars.cityu.edu.hk/en/persons/ka-chun-wong(776a3bce-31af-48bf-8244-de9f356e05d7).html",
+        "https://scholars.cityu.edu.hk/en/persons/weitao-xu(cd193391-0d3a-4f86-92f8-c8ccb92748f2).html",
+        "https://scholars.cityu.edu.hk/en/persons/zhimeng-yin(31d80461-b9cc-4c12-8951-79b923d230ed).html",
+        "https://scholars.cityu.edu.hk/en/persons/kening-zhu(5a5d8783-8153-4acb-b3a7-7f1a103d0cfc).html",
+        "https://scholars.cityu.edu.hk/en/persons/minjing-dong(8fb833e6-4c5b-42b7-b455-7fed2f0b6758).html",
+        "https://scholars.cityu.edu.hk/en/persons/jianyuan-guo(b566ef2d-3be9-42aa-843f-eba5a0ae2cd9).html",
+        "https://scholars.cityu.edu.hk/en/persons/heqing-huang(25c09f4a-541e-4b89-8deb-2acea740c15a).html",
+        "https://scholars.cityu.edu.hk/en/persons/jun-huang(aeefc9db-38ce-4e73-8413-9cf82fb06f29).html",
+        "https://scholars.cityu.edu.hk/en/persons/chen-liu(af4d9f73-2670-493a-9301-e80542a15e97).html",
+        "https://scholars.cityu.edu.hk/en/persons/zhenliang-lu",
+        "https://scholars.cityu.edu.hk/en/persons/zhichao-lu(8aec2421-6308-4003-a40b-d197c3bac593).html",
+        "https://scholars.cityu.edu.hk/en/persons/yuhan-luo(9349cfbb-22d1-4097-bb5e-e3e20aaa13ba).html",
+        "https://scholars.cityu.edu.hk/en/persons/jiawei-ma(49780945-369e-48c4-8222-f7e0d010c47e).html",
+        "https://scholars.cityu.edu.hk/en/persons/ziye-ma(00a1dafa-1b4c-4def-957b-e1dcb661fc0d).html",
+        "https://scholars.cityu.edu.hk/en/persons/junqiao-qiu(90fde6de-deb6-4d94-b052-52168fb85a16).html",
+        "https://scholars.cityu.edu.hk/en/persons/shuang-qiu(4d0373cb-7d80-4186-bc09-568ed9c1abc6).html",
+        "https://scholars.cityu.edu.hk/en/persons/chenyuan-wu(b353067a-07c6-4df1-9ba9-fd7a1ab0e3ab).html",
+        "https://scholars.cityu.edu.hk/en/persons/zhisong-zhang",
+        "https://scholars.cityu.edu.hk/en/persons/qingchuan-zhao(b0a59676-d9e5-4302-bbb7-8f1afeeb558a).html",
+        "https://scholars.cityu.edu.hk/en/persons/qiazhou/",
+        "https://scholars.cityu.edu.hk/en/persons/jinhang-zuo(a8ac5dd7-1bcf-48a6-9d09-3500d8e2bf6f).html"
+      ]
+    },
+    {
+      "id": "cityu-cs-wang-cong-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/congwang/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/cong-wang(f5740c19-f6fa-4e91-a91d-5ffa518c5ece).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/congwang/",
+      "title": "港城大 CS · WANG, Cong 王聰 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "acc4e1331d5fb7e36f355b964d4e8ca417948bab33b5403aba7c11fe2903d21e",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Head & Chair Professor of Cyber Security；官网研究方向涵盖：Cloud Computing、Data and Computation Outsourcing Security、Access Control、Computer and Mobile Networks、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-guan-nan-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/nanguan/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/nan-guan(9e79ca3d-2cca-4f62-87f5-994b68b21f80).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/nanguan/",
+      "title": "港城大 CS · GUAN, Nan 關楠 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cda6b88fe2af0cb026d3fea2cad9c6f8781c6601d62a6074785e1d7e88f4c67f",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Associate Head (Research) & Professor；官网研究方向涵盖：Real-Time Systems、Embedded Systems、Cyber-Physical Systems、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-wong-hau-san-raymond-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/cshswong/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/hau-san-wong(d4881758-8e9f-4218-b2b5-ad33ebb52a3c).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/cshswong/",
+      "title": "港城大 CS · WONG, Hau San Raymond 黃厚生 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7095c5f7be82240e5cc22b54ae074e21e4704dfebc7fca8ba88217945fd4bc06",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Associate Head (Education) & Professor；官网研究方向涵盖：Multimedia Information Retrieval、Computer Graphics、Pattern Recognition、Bioinformatics、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-fang-yuguang-michael-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/yugufang/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/yuguang-fang(b2d78936-ab0a-4186-9f64-0f468013de23).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/yugufang/",
+      "title": "港城大 CS · FANG, Yuguang Michael 方玉光 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d7fc3c3abd62bc8345b3b32bb8fd5cc006b617d1c69f3cbafb5fe7fd0c291958",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Global STEM Scholar & Chair Professor of Internet of Things；官网研究方向涵盖：Wireless Networks、Mobile/Edge Computing、Security/Privacy/Cybersecurity、Wireless AI/Machine Learning/Federated Learning、Internet of Things, Cyber-physical Systems。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-deng-xiaotie-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/xiaotie-deng/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/xiaotie-deng/",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/xiaotie-deng/",
+      "title": "港城大 CS · DENG, Xiaotie 鄧小鐵 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "64875b1af4f59b5c3788137a05545b985c3b565c8db99e02615d392333717269",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Chair Professor of Multi-Agent Economics；官网研究方向涵盖：Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-jia-xiaohua-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/csjia/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/xiaohua-jia(1c7937b1-03c9-4df8-994f-45e757464bb0).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/csjia/",
+      "title": "港城大 CS · JIA, Xiaohua 賈小華 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "83d406244fd926c66b8d52b7c64e5208eb4a7523b3af8d706dec7ced462e10b6",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Chair Professor of Computer Science；官网研究方向涵盖：Data Privacy and Security, and Blockchain Technologies、Cloud Computing and Web Technologies、Distributed Systems, Networking, and Mobile Computing、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-ma-wei-ying-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/weiyma/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/weiying-ma(c2bf066e-d0e3-4aa1-a8ae-9c213f56c127).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/weiyma/",
+      "title": "港城大 CS · MA, Wei-Ying 馬維英 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "50fc08ad89929b36ea03528caccc361faff65478ed712abc6747dd7bffe690c4",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Chair Professor of Artificial Intelligence for Science；官网研究方向涵盖：Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-wang-jianping-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/jianwang/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/jianping-wang(0ff9fbf8-eeb5-4061-bcaf-029e3f282463).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/jianwang/",
+      "title": "港城大 CS · WANG, Jianping 汪建平 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "83512d2aa1c748935cfa48dd757e80b903cdf87fb672bc4ed59470b0b8816d73",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Chair Professor of Smart Mobility；官网研究方向涵盖：Autonomous Driving、Service-oriented Networking、Cloud Computing、Multicast、Optical Networking。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-wang-jun-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/jwang358/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/jun-wang(6d556e00-9da5-4b40-9602-8ee68ce4e526).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/jwang358/",
+      "title": "港城大 CS · WANG, Jun 王鈞 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0a0e313ad3c4d9a82ee11e71c3ea770e90d64e84d0938265d48eb10c11ddbf5f",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Chair Professor of Computational Intelligence；官网研究方向涵盖：Computational intelligence、Neural computation、Optimization methods、Data processing、Intelligent control。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-wu-dapeng-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/dapengwu/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/dapeng-wu(b99d0792-b295-4cc4-9d6a-08240958df5a).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/dapengwu/",
+      "title": "港城大 CS · WU, Dapeng 吳大鵬 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8b2f76db8891b9e682f9dbb1d464d5aa1dc1ff0e6a2fbd4cf135c4923691d914",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Yeung Kin Man Chair Professor in Network Science；官网研究方向涵盖：Artificial Intelligence、Data Science、Signal Processing、Communication、Network Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-zhang-qingfu-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/qzhan7/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/qingfu-zhang(a25373cf-62a1-4697-ad08-43678bcbf3f2).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/qzhan7/",
+      "title": "港城大 CS · ZHANG, Qingfu 張青富 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "82e126b2782d4d612f5bf5f8827a5e77173f47f94191042336de6616229dd9de",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Chair Professor of Computational Intelligence；官网研究方向涵盖：Evolutionary Computation、Multiobjective Optimization、Computational Intelligence、Modern Heuristics、Machine Learning。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-chan-antoni-bert-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/abchan/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/antoni-bert-chan(4f4a27a4-fd63-4ee5-b64e-4e34b764027a).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/abchan/",
+      "title": "港城大 CS · CHAN, Antoni Bert 陳萬師 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b54313c2782604c97192872f99ea1aa19661858d90ad453eafae72e302586616",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Computer Vision、Machine Learning、Explainable AI (XAI)、Eye Gaze Analysis、Surveillance。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-hancke-gerhard-petrus-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/pghancke/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/gerhard-petrus-hancke(9e59c8eb-ba32-4075-97f7-e44e82367742).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/pghancke/",
+      "title": "港城大 CS · HANCKE, Gerhard Petrus CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f301060f65c1f4cbd3af584d1716cf9e9064e6bee48fb31915301173f6968bf2",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Professor；官网研究方向涵盖：System Security、Resilient Cyber-Physical System/Sensing、Industrial Internet-of-Things、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-hou-junhui-david-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/junhuhou/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/junhui-hou(1e5e437a-b84d-471d-af08-5f13a2d0b1c3).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/junhuhou/",
+      "title": "港城大 CS · HOU, Junhui David 侯軍輝 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "93544c3d26c4c85e85a630f637223477c9f82d28581c73fe380b49a4d7d40ff0",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Multimedia Signal Processing、Geometric Modeling、Computer Vision、Applied Machine Learning、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-li-minming-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/mli000/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/minming-li(f351532b-5c15-483e-93b4-232fce338fa5).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/mli000/",
+      "title": "港城大 CS · LI, Minming 李閩溟 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6f925bd266350fb2fed81e2ec5b88e3cb559d4cf7c930b3b3e49cc33124803be",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Algorithms Design and Analysis、Combinatorial Optimization、Algorithmic Game Theory、Operations Research、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-li-shuaicheng-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/shuaicli/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/shuaicheng-li(04c5b0fa-682a-4ccb-b14c-59bcb0d3d7b9).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/shuaicli/",
+      "title": "港城大 CS · LI, Shuaicheng 李帥成 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c127b0cf62adfecc132d8561b2cbb50560667b6fef39e83100a48aedb836c071",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Bioinformatics、Machine Learning、Algorithms、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-li-zhenjiang-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/zhenjili/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/zhenjiang-li(23446357-88eb-4f28-9260-6208a6f743ee).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/zhenjili/",
+      "title": "港城大 CS · LI, Zhenjiang 李鎮江 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9fbe8516b61a6a93f748901fba5056097ca922b118bab1194d5b22abdb44ae9a",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Edge and Embedded AI Systems、Large Language Model (LLM) Systems、Artificial Internet of Things (AIoT) and Smart Sensing、Low-Power and battery-free IoT Systems、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-liang-weifa-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/weliang/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/weifa-liang(94ac1780-91ba-485b-ad44-233b839f34df).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/weliang/",
+      "title": "港城大 CS · LIANG, Weifa 梁維發 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ceaa3409da8b4fe95b2700ec554fbd8f1dd41e16374ec051fc11950a36ab8d10",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Wireless sensor networks and the Internet of Things (IoT)、Mobile Edge Computing (MEC) and cloud computing、Software Defined Networking (SDN) and Network Function Virtualization (NFV)、Approximation and online algorithms、Graph theory。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-wang-lusheng-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/cswangl/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/lusheng-wang(e10b9b10-a252-46ac-b405-35d89bad8dfe).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/cswangl/",
+      "title": "港城大 CS · WANG, Lusheng 王魯生 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6fe15c9bd4a2604af3d682888f11ab0b1bc0d655186e8167fe83fedd159f8780",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Algorithms &amp、Data Structures、Bioinformatics and Computational Biology、Information Retrieval、Internet Applications。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-wang-shiqi-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/shiqwang/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/shiqi-wang(78640ee3-78bd-4ec2-bb65-ccfc5cb44918).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/shiqwang/",
+      "title": "港城大 CS · WANG, Shiqi 王詩淇 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ea87a411a12ea1ccacd47d1850be09e3fee2d1d154687c9d0877f2a32c3f0fd1",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Image/video compression、Visual quality-of-experience、Multimedia communications、Image/video retrieval and analysis、Multimedia forensics。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-zhao-shengdong-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/shezhao/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/shengdong-zhao(d5f55de0-2df3-46fa-9811-c7a907052857).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/shezhao/",
+      "title": "港城大 CS · ZHAO, Shengdong 趙盛東 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dc6372dec5d4ce801517eddbe838d721c169873d912636f2241b196280d61cbd",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Professor Home: Creative Media；官网研究方向涵盖：Human Computer Interaction、Heads-up Computing (合姿計算)、Wearable intelligent assistant、Interaction techniques、Interactive systems。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-bai-guangdong-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/guangbai/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/guangbai/",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/guangbai/",
+      "title": "港城大 CS · BAI, Guangdong 白光冬 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "14c6f3363a9b73d3f2a94c8ea0402c2e69ba3d9c59d468f4273053bb679e138e",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向涵盖：Software Security、System Security、Trustworthy Systems、Privacy Compliance、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-chan-wing-kwong-ricky-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/wkchan/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/wing-kwong-chan(cd51c182-ea46-446c-8f67-cfadfc1bab1f).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/wkchan/",
+      "title": "港城大 CS · CHAN, Wing Kwong Ricky 陳榮光 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "046d0cab36dbe17d8054ea711d91b36f0c6796819c8f861f030e763bad6ac118",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向涵盖：Software Engineering、Program Analysis、Software Scalability and Concurrency、Big Data Software Infrastructure、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-cheung-man-hon-michael-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/mhcheung/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/man-hon-cheung(0f913a96-a28d-47ea-848c-f444804c16f2).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/mhcheung/",
+      "title": "港城大 CS · CHEUNG, Man Hon Michael 張文翰 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c58f08f114309febd780e534a3f0033f2f09e76a46ca9ed99f0a61a5bd044492",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向涵盖：Network economics、Wireless networking、Blockchain systems、Unmanned aerial vehicles (UAVs)、Behavioral economics。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-keung-wai-jacky-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/jwkeung/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/wai-jacky-keung(f82e6183-a98e-4a9b-b480-ae64fd2af676).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/jwkeung/",
+      "title": "港城大 CS · KEUNG, Wai Jacky 姜煒 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "76bb72df7b98d86219dfc3eb7ee5e5e4d30d783a419e2e4df469dea5425baa90",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向涵盖：Software Engineering、Metrics and Mesasurements、Empirical Experiments、Software Effort Estimation、Data Mining and Analytics。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-lam-kam-yiu-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/cskylam/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/kam-yiu-lam(a5f9b563-e51d-4fcb-9589-a84fab642151).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/cskylam/",
+      "title": "港城大 CS · LAM, Kam Yiu 林金耀 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "984718d8b4c20a37f3e990c0d83819e922418585eb3309b644228d3095666eba",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向涵盖：Mobile and Pervasive Computing、Real-time and Embedded Systems、Cyber-Physical Systems、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-leung-wing-ho-howard-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/howard/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/wing-ho-howard-leung(8946e4a8-b1a3-43bc-8537-2fdb05dd3001).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/howard/",
+      "title": "港城大 CS · LEUNG, Wing Ho Howard 梁永豪 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9c48dff5cbfd5fd9565a40a501a3ff50b25cc14240a32b635f9d8645e7f2c778",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向涵盖：Pattern Recognition、Multimedia and Image Processing、Intelligent Tools for Chinese Handwriting Education、3D Human Motion Analysis and Retrieval、Web-Based Learning Technologies。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-liao-jing-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/jingliao/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/jing-liao(45757c38-f737-420d-8a7f-73b58d30c1fd).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/jingliao/",
+      "title": "港城大 CS · LIAO, Jing 廖菁 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "52e0b3e84e7f23893172c493b1bedfd1a1ea3ca2b351a7d58b470bfcea878a4c",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向涵盖：Computer Graphics、Computer Vision、Image/Video Processing、Digital Art、Computational Photography。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-ma-chen-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/chenma/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/chen-ma(8295a3d5-52ec-463b-86cf-1f477c0cb316).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/chenma/",
+      "title": "港城大 CS · MA, Chen CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3d82a7fa8e5a46285ff035422f7d0723cd208c29841b90533f32d93136b13138",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向涵盖：Recommender Systems、Data Mining、Deep Learning、Natural Language Processing、Social Computing/Social Good。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-ma-kede-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/kedema/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/kede-ma(4136de50-41a0-410b-8c2d-78d8b142db45).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/kedema/",
+      "title": "港城大 CS · MA, Kede 馬柯德 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "564165ff8b0eba0c9c3ba23c6040ef922de761d39c61de8e227a3aa1cb96c21e",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向涵盖：Perceptual Image Processing、Computational Vision、Computational Photography、Multimedia Forensics、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-song-linqi-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/linqsong/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/linqi-song(a665d7a3-8847-404d-a56a-2b10b470327c).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/linqsong/",
+      "title": "港城大 CS · SONG, Linqi 宋林琦 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "78174b48df166fc32a23ab20fb313a6042fe2921cf70f66bd16ff3d882e2ec61",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向涵盖：Data Science、Machine Learning、Recommender Systems、Information Theory、Algorithms。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-wong-ka-chun-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/ka-chun-wong-2/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/ka-chun-wong(776a3bce-31af-48bf-8244-de9f356e05d7).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/ka-chun-wong-2/",
+      "title": "港城大 CS · WONG, Ka Chun 黃家駿 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3c530833db4d900d2b9e32afd121bca79fd16218a8a0ec20ce7eca6b935ea65d",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向涵盖：Data Science、Bioinformatics、Evolutionary Computation、Applied Machine Learning、Natural Computing。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-xu-weitao-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/weitaoxu/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/weitao-xu(cd193391-0d3a-4f86-92f8-c8ccb92748f2).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/weitaoxu/",
+      "title": "港城大 CS · XU, Weitao 徐偉濤 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2f15fdf826d2ab98551c9372ecdc9a2c826881bf5d2a61bc9ba0fc6934c2c601",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向涵盖：Internet of Things (IoT)、Mobile Computing、IoT Security、Wearable Devices、LPWAN。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-yin-zhimeng-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/zhimeyin/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/zhimeng-yin(31d80461-b9cc-4c12-8951-79b923d230ed).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/zhimeyin/",
+      "title": "港城大 CS · YIN, Zhimeng 尹知萌 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "74c576cb0dbf31562022266014a01c5b52ffd86b1b018a7d17ee768b035ff236",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Associate Professor；官网研究方向涵盖：Internet of things (IoT)、Mobile Computing、Wireless Networking、IoT Security、LPWAN。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-zhu-kening-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/keninzhu/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/kening-zhu(5a5d8783-8153-4acb-b3a7-7f1a103d0cfc).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/keninzhu/",
+      "title": "港城大 CS · ZHU, Kening 朱克宁 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "60350ef9ff4aba764288bbdd54f18d9e94b0b1db1e15d655d9801609d5c69692",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Associate Professor Home: Creative Media；官网研究方向涵盖：Multimodal Human Computer Interaction、Mobile Gesture Interaction、Rapid Prototyping、Tangible/Wearable User Interfaces、Virtual/Augmented/Mixed Reality。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-dong-minjing-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/minjdong/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/minjing-dong(8fb833e6-4c5b-42b7-b455-7fed2f0b6758).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/minjdong/",
+      "title": "港城大 CS · DONG, Minjing 董旻京 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6fe8e2e5a6dca0790b2b5668231eb673c2ec8c5526bb35594573b869b33543cf",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向涵盖：Computer Vision、Adversarial Robustness、Calibration、Human Motion Analytics、Neural Architecture Search。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-guo-jianyuan-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/jianyguo/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/jianyuan-guo(b566ef2d-3be9-42aa-843f-eba5a0ae2cd9).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/jianyguo/",
+      "title": "港城大 CS · GUO, Jianyuan 郭健元 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "389360bc4e4fa51e4e8c85f8c6b104dbbeb554a8390a0e5c500cc0fa58b2cc19",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向涵盖：Computer Vision、Natural Language Processing、Multimodal Understanding、Efficient Neural Network、Model Compression。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-huang-heqing-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/heqhuang/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/heqing-huang(25c09f4a-541e-4b89-8deb-2acea740c15a).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/heqhuang/",
+      "title": "港城大 CS · HUANG, Heqing 黄河清 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7976bec01093b58490f15a8e4595f557373ce655e47ec2d964b2d833edccb999",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向涵盖：Software Security and Reliability、Program Analysis、Programming Language、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-huang-jun-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/jhuan9/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/jun-huang(aeefc9db-38ce-4e73-8413-9cf82fb06f29).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/jhuan9/",
+      "title": "港城大 CS · HUANG, Jun 黃駿 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "95b6d24656cd79a0fc307dceba755ee48785161c1aa3fafce2f17801bb6b4037",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向涵盖：Cyber-Physical Systems、Internet of Things、Wireless Communications and Networking、Cyber Security、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-liu-chen-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/cliu644/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/chen-liu(af4d9f73-2670-493a-9301-e80542a15e97).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/cliu644/",
+      "title": "港城大 CS · LIU, Chen 劉晨 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dc856e9bb966ce30eb891cd31144697eec9c07cbf1108e0953b1b37998fa7f94",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向涵盖：Machine Learning、Optimization、Deep Neural Networks、Robustness、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-lu-zhenliang-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/zhenlilu/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/zhenliang-lu",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/zhenlilu/",
+      "title": "港城大 CS · LU, Zhenliang 盧振亮 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d0d3b6aa104d238835ca6744478ddd49709b334a5f1d49fbf6ec8e1e0f528450",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向涵盖：Blockchain、Consensus、Distributed Computing/Cryptography、Decentralized Finance、Order Fairness。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-lu-zhichao-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/zhichalu/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/zhichao-lu(8aec2421-6308-4003-a40b-d197c3bac593).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/zhichalu/",
+      "title": "港城大 CS · LU, Zhichao 陸智超 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0bb7e1f6f00ecea2701f060e0358830cb097c7c402166aebe556c8766841501e",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向涵盖：Evolutionary Computation、Multi-objective Optimization、Deep Learning、AutoML、Computational Intelligence。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-luo-yuhan-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/yuhanluo/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/yuhan-luo(9349cfbb-22d1-4097-bb5e-e3e20aaa13ba).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/yuhanluo/",
+      "title": "港城大 CS · LUO, Yuhan 羅雨菡 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8501583f75a53e9435518cee5a9469cc37eab915533fb6fcfb68792376d5c760",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向涵盖：Human-Computer Interaction、Health Informatics、Personal Informatics、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-ma-jiawei-phoenix-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/jiaweima/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/jiawei-ma(49780945-369e-48c4-8222-f7e0d010c47e).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/jiaweima/",
+      "title": "港城大 CS · MA, Jiawei Phoenix 馬佳葳 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "37cd330c81ff2aa99cc77b95c771cf094e2a575b52f614e70a3d883a901fcde5",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向涵盖：Representation Learning, Multi-Modal and Computer Vision, Continuous Learning、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-ma-ziye-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/ziyema/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/ziye-ma(00a1dafa-1b4c-4def-957b-e1dcb661fc0d).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/ziyema/",
+      "title": "港城大 CS · MA, Ziye 馬梓業 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6761fc954977850bb69518377f48e2998837a70e54c4afa52e1cfbbcec92f72e",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向涵盖：Machine Learning、AI Theory、Optimization、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-qiu-junqiao-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/junqiqiu/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/junqiao-qiu(90fde6de-deb6-4d94-b052-52168fb85a16).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/junqiqiu/",
+      "title": "港城大 CS · QIU, Junqiao 邱俊喬 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "86367a9e2d037d77bca78f3ac639472ab6fee68a123d795453267e2239f67fad",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向涵盖：Programming Systems and Runtime Support for Parallel Computing、Parallelization for Data-intensive Applications、Programming Models for Irregular Applications、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-qiu-shuang-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/shuanqiu/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/shuang-qiu(4d0373cb-7d80-4186-bc09-568ed9c1abc6).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/shuanqiu/",
+      "title": "港城大 CS · QIU, Shuang 邱爽 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7427ef7ebca953b7c661d9d507cc62b745be3623a385c9c7ce334b47a723bd8f",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向涵盖：Machine Learning、Reinforcement Learning、Large Language Model、Embodied AI、Optimization。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-wu-chenyuan-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/chenyuwu/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/chenyuan-wu(b353067a-07c6-4df1-9ba9-fd7a1ab0e3ab).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/chenyuwu/",
+      "title": "港城大 CS · WU, Chenyuan 吴晨源 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7245f3a968b505f60f4969332aa98e47e4b6b7144cd6b05a5654792cfc070bb9",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向涵盖：Blockchains、AI-driven Systems、Distributed Data Management、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-zhang-zhisong-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/zhisong-zhang/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/zhisong-zhang",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/zhisong-zhang/",
+      "title": "港城大 CS · ZHANG, Zhisong 張智松 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2e2d7d57697f0905ab1a075c6184aec93eaff40a36985fc1b242807b9d08e12b",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向涵盖：Natural Language Processing, Artificial Intelligence, Autonomous Agents、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-zhao-qingchuan-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/qizhao/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/qingchuan-zhao(b0a59676-d9e5-4302-bbb7-8f1afeeb558a).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/qizhao/",
+      "title": "港城大 CS · ZHAO, Qingchuan 趙晴川 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "febe029124923dcc73f2c34fbf73d9716e49ac178265e08ca4d836aed73d56f9",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向涵盖：Mobile Security、IoT and BLE Security、Program Analysis、Reverse Engineering、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-zhou-qian-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/qiazhou/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/qiazhou/",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/qiazhou/",
+      "title": "港城大 CS · ZHOU, Qian 周謙 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "82a73ae4989f144493ab7629de63451244bbb32aba083da04b119ad7f49831c1",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向涵盖：Internet of Things、Multimedia Systems、Autonomous Driving、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cityu-cs-zuo-jinhang-profile-20261203",
+      "url": "https://scholars.cityu.edu.hk/en/persons/jinhang-zuo/",
+      "originalUrl": "https://scholars.cityu.edu.hk/en/persons/jinhang-zuo(a8ac5dd7-1bcf-48a6-9d09-3500d8e2bf6f).html",
+      "retrievedUrl": "https://scholars.cityu.edu.hk/en/persons/jinhang-zuo/",
+      "title": "港城大 CS · ZUO, Jinhang 左金航 CityU Scholars 官方页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "79b4611ade1f6781e8de02db23ea5ffcd69c78861dd1cb1eb0828827fd956eb8",
+      "scope": "CityU Scholars 官方个人页及 CS 学系名录列出的任职与研究方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向涵盖：Machine Learning、Networking、Distributed Systems、Edge Computing、Computer Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cityu-cs-academic-staff",
+      "universityId": "cityu",
+      "unit": "计算机科学学系（CS）· Academic Staff",
+      "url": "https://www.cs.cityu.edu.hk/people/academic-staff",
+      "sourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Academic Staff 页面全部 52 位教职人员已完整列入并逐一核读（41 位新增 + 11 位沿用既有档案 ID 更新）；Research/Teaching/Adjunct/Honorary/Affiliate 分类另待核。",
+      "profileLinksObserved": 52,
+      "census": {
+        "observedTotal": 52,
+        "profilesRead": 52,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "WANG, Cong 王聰",
+            "directoryPosition": "Head & Chair Professor of Cyber Security",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/congwang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-wang-cong-profile-20261203",
+            "facultyId": "wide-cityu-cong-wang"
+          },
+          {
+            "name": "GUAN, Nan 關楠",
+            "directoryPosition": "Associate Head (Research) & Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/nanguan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-guan-nan-profile-20261203",
+            "facultyId": "wide-cityu-nan-guan"
+          },
+          {
+            "name": "WONG, Hau San Raymond 黃厚生",
+            "directoryPosition": "Associate Head (Education) & Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/cshswong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-wong-hau-san-raymond-profile-20261203",
+            "facultyId": "cityu-cs-wong-hau-san-raymond"
+          },
+          {
+            "name": "FANG, Yuguang Michael 方玉光",
+            "directoryPosition": "Global STEM Scholar & Chair Professor of Internet of Things",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/yugufang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-fang-yuguang-michael-profile-20261203",
+            "facultyId": "cityu-ds-affiliate-yuguang-fang"
+          },
+          {
+            "name": "DENG, Xiaotie 鄧小鐵",
+            "directoryPosition": "Chair Professor of Multi-Agent Economics",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/xiaotie-deng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-deng-xiaotie-profile-20261203",
+            "facultyId": "cityu-cs-deng-xiaotie"
+          },
+          {
+            "name": "JIA, Xiaohua 賈小華",
+            "directoryPosition": "Chair Professor of Computer Science",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/csjia/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-jia-xiaohua-profile-20261203",
+            "facultyId": "cityu-cs-jia-xiaohua"
+          },
+          {
+            "name": "MA, Wei-Ying 馬維英",
+            "directoryPosition": "Chair Professor of Artificial Intelligence for Science",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/weiyma/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-ma-wei-ying-profile-20261203",
+            "facultyId": "cityu-cs-ma-wei-ying"
+          },
+          {
+            "name": "WANG, Jianping 汪建平",
+            "directoryPosition": "Chair Professor of Smart Mobility",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/jianwang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-wang-jianping-profile-20261203",
+            "facultyId": "cityu-ds-640d5ab07ae85c"
+          },
+          {
+            "name": "WANG, Jun 王鈞",
+            "directoryPosition": "Chair Professor of Computational Intelligence",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/jwang358/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-wang-jun-profile-20261203",
+            "facultyId": "cityu-jun-wang"
+          },
+          {
+            "name": "WU, Dapeng 吳大鵬",
+            "directoryPosition": "Yeung Kin Man Chair Professor in Network Science",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/dapengwu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-wu-dapeng-profile-20261203",
+            "facultyId": "cityu-ds-affiliate-dapeng-wu"
+          },
+          {
+            "name": "ZHANG, Qingfu 張青富",
+            "directoryPosition": "Chair Professor of Computational Intelligence",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/qzhan7/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-zhang-qingfu-profile-20261203",
+            "facultyId": "cityu-cs-zhang-qingfu"
+          },
+          {
+            "name": "CHAN, Antoni Bert 陳萬師",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/abchan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-chan-antoni-bert-profile-20261203",
+            "facultyId": "wide-cityu-antoni-chan"
+          },
+          {
+            "name": "HANCKE, Gerhard Petrus",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/pghancke/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-hancke-gerhard-petrus-profile-20261203",
+            "facultyId": "cityu-cs-hancke-gerhard-petrus"
+          },
+          {
+            "name": "HOU, Junhui David 侯軍輝",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/junhuhou/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-hou-junhui-david-profile-20261203",
+            "facultyId": "wide-cityu-junhui-hou"
+          },
+          {
+            "name": "LI, Minming 李閩溟",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/mli000/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-li-minming-profile-20261203",
+            "facultyId": "cityu-cs-li-minming"
+          },
+          {
+            "name": "LI, Shuaicheng 李帥成",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/shuaicli/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-li-shuaicheng-profile-20261203",
+            "facultyId": "cityu-bme-shuaicheng-li"
+          },
+          {
+            "name": "LI, Zhenjiang 李鎮江",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/zhenjili/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-li-zhenjiang-profile-20261203",
+            "facultyId": "cityu-cs-li-zhenjiang"
+          },
+          {
+            "name": "LIANG, Weifa 梁維發",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/weliang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-liang-weifa-profile-20261203",
+            "facultyId": "cityu-cs-liang-weifa"
+          },
+          {
+            "name": "WANG, Lusheng 王魯生",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/cswangl/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-wang-lusheng-profile-20261203",
+            "facultyId": "cityu-cs-wang-lusheng"
+          },
+          {
+            "name": "WANG, Shiqi 王詩淇",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/shiqwang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-wang-shiqi-profile-20261203",
+            "facultyId": "cityu-cs-wang-shiqi"
+          },
+          {
+            "name": "ZHAO, Shengdong 趙盛東",
+            "directoryPosition": "Professor Home: Creative Media",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/shezhao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-zhao-shengdong-profile-20261203",
+            "facultyId": "cityu-cs-zhao-shengdong"
+          },
+          {
+            "name": "BAI, Guangdong 白光冬",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/guangbai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-bai-guangdong-profile-20261203",
+            "facultyId": "cityu-cs-bai-guangdong"
+          },
+          {
+            "name": "CHAN, Wing Kwong Ricky 陳榮光",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/wkchan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-chan-wing-kwong-ricky-profile-20261203",
+            "facultyId": "cityu-cs-chan-wing-kwong-ricky"
+          },
+          {
+            "name": "CHEUNG, Man Hon Michael 張文翰",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/mhcheung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-cheung-man-hon-michael-profile-20261203",
+            "facultyId": "cityu-cs-cheung-man-hon-michael"
+          },
+          {
+            "name": "KEUNG, Wai Jacky 姜煒",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/jwkeung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-keung-wai-jacky-profile-20261203",
+            "facultyId": "cityu-cs-keung-wai-jacky"
+          },
+          {
+            "name": "LAM, Kam Yiu 林金耀",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/cskylam/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-lam-kam-yiu-profile-20261203",
+            "facultyId": "cityu-cs-lam-kam-yiu"
+          },
+          {
+            "name": "LEUNG, Wing Ho Howard 梁永豪",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/howard/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-leung-wing-ho-howard-profile-20261203",
+            "facultyId": "cityu-cs-leung-wing-ho-howard"
+          },
+          {
+            "name": "LIAO, Jing 廖菁",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/jingliao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-liao-jing-profile-20261203",
+            "facultyId": "wide-cityu-jing-liao"
+          },
+          {
+            "name": "MA, Chen",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/chenma/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-ma-chen-profile-20261203",
+            "facultyId": "cityu-chen-ma"
+          },
+          {
+            "name": "MA, Kede 馬柯德",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/kedema/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-ma-kede-profile-20261203",
+            "facultyId": "cityu-cs-ma-kede"
+          },
+          {
+            "name": "SONG, Linqi 宋林琦",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/linqsong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-song-linqi-profile-20261203",
+            "facultyId": "cityu-cs-song-linqi"
+          },
+          {
+            "name": "WONG, Ka Chun 黃家駿",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/ka-chun-wong-2/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-wong-ka-chun-profile-20261203",
+            "facultyId": "cityu-cs-wong-ka-chun"
+          },
+          {
+            "name": "XU, Weitao 徐偉濤",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/weitaoxu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-xu-weitao-profile-20261203",
+            "facultyId": "cityu-cs-xu-weitao"
+          },
+          {
+            "name": "YIN, Zhimeng 尹知萌",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/zhimeyin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-yin-zhimeng-profile-20261203",
+            "facultyId": "cityu-cs-yin-zhimeng"
+          },
+          {
+            "name": "ZHU, Kening 朱克宁",
+            "directoryPosition": "Associate Professor Home: Creative Media",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/keninzhu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-zhu-kening-profile-20261203",
+            "facultyId": "cityu-cs-zhu-kening"
+          },
+          {
+            "name": "DONG, Minjing 董旻京",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/minjdong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-dong-minjing-profile-20261203",
+            "facultyId": "cityu-cs-dong-minjing"
+          },
+          {
+            "name": "GUO, Jianyuan 郭健元",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/jianyguo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-guo-jianyuan-profile-20261203",
+            "facultyId": "cityu-cs-guo-jianyuan"
+          },
+          {
+            "name": "HUANG, Heqing 黄河清",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/heqhuang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-huang-heqing-profile-20261203",
+            "facultyId": "cityu-cs-huang-heqing"
+          },
+          {
+            "name": "HUANG, Jun 黃駿",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/jhuan9/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-huang-jun-profile-20261203",
+            "facultyId": "cityu-cs-huang-jun"
+          },
+          {
+            "name": "LIU, Chen 劉晨",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/cliu644/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-liu-chen-profile-20261203",
+            "facultyId": "cityu-cs-liu-chen"
+          },
+          {
+            "name": "LU, Zhenliang 盧振亮",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/zhenlilu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-lu-zhenliang-profile-20261203",
+            "facultyId": "cityu-cs-lu-zhenliang"
+          },
+          {
+            "name": "LU, Zhichao 陸智超",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/zhichalu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-lu-zhichao-profile-20261203",
+            "facultyId": "cityu-cs-lu-zhichao"
+          },
+          {
+            "name": "LUO, Yuhan 羅雨菡",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/yuhanluo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-luo-yuhan-profile-20261203",
+            "facultyId": "cityu-cs-luo-yuhan"
+          },
+          {
+            "name": "MA, Jiawei Phoenix 馬佳葳",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/jiaweima/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-ma-jiawei-phoenix-profile-20261203",
+            "facultyId": "cityu-cs-ma-jiawei-phoenix"
+          },
+          {
+            "name": "MA, Ziye 馬梓業",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/ziyema/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-ma-ziye-profile-20261203",
+            "facultyId": "cityu-cs-ma-ziye"
+          },
+          {
+            "name": "QIU, Junqiao 邱俊喬",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/junqiqiu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-qiu-junqiao-profile-20261203",
+            "facultyId": "cityu-cs-qiu-junqiao"
+          },
+          {
+            "name": "QIU, Shuang 邱爽",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/shuanqiu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-qiu-shuang-profile-20261203",
+            "facultyId": "cityu-cs-qiu-shuang"
+          },
+          {
+            "name": "WU, Chenyuan 吴晨源",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/chenyuwu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-wu-chenyuan-profile-20261203",
+            "facultyId": "cityu-cs-wu-chenyuan"
+          },
+          {
+            "name": "ZHANG, Zhisong 張智松",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/zhisong-zhang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-zhang-zhisong-profile-20261203",
+            "facultyId": "cityu-cs-zhang-zhisong"
+          },
+          {
+            "name": "ZHAO, Qingchuan 趙晴川",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/qizhao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-zhao-qingchuan-profile-20261203",
+            "facultyId": "cityu-cs-zhao-qingchuan"
+          },
+          {
+            "name": "ZHOU, Qian 周謙",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/qiazhou/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-zhou-qian-profile-20261203",
+            "facultyId": "cityu-cs-zhou-qian"
+          },
+          {
+            "name": "ZUO, Jinhang 左金航",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://scholars.cityu.edu.hk/en/persons/jinhang-zuo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cityu-cs-zuo-jinhang-profile-20261203",
+            "facultyId": "cityu-cs-zuo-jinhang"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "计算机科学学系（CS）· Academic Staff",
+      "url": "https://www.cs.cityu.edu.hk/people/academic-staff",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "scopeNote": "全部 52 位教职人员已逐一核读（41 位新增 + 11 位沿用既有 ID）；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cityu-cs-wong-hau-san-raymond",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "WONG, Hau San Raymond 黃厚生",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Associate Head (Education) & Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/cshswong/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/cshswong/",
+      "summary": "官网研究方向涵盖：Multimedia Information Retrieval、Computer Graphics、Pattern Recognition、Bioinformatics、Computer Science。",
+      "researchKeywords": [
+        "Multimedia Information Retrieval",
+        "Computer Graphics",
+        "Pattern Recognition",
+        "Bioinformatics",
+        "Computer Science"
+      ],
+      "topics": [
+        "数据挖掘",
+        "计算机图形学",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cityu-cs-wong-hau-san-raymond-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-wong-hau-san-raymond-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-deng-xiaotie",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "DENG, Xiaotie 鄧小鐵",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Chair Professor of Multi-Agent Economics",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/xiaotie-deng/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/xiaotie-deng/",
+      "summary": "官网研究方向涵盖：Computer Science。",
+      "researchKeywords": [
+        "Computer Science"
+      ],
+      "topics": [
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cityu-cs-deng-xiaotie-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-deng-xiaotie-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-jia-xiaohua",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "JIA, Xiaohua 賈小華",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Chair Professor of Computer Science",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/csjia/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/csjia/",
+      "summary": "官网研究方向涵盖：Data Privacy and Security, and Blockchain Technologies、Cloud Computing and Web Technologies、Distributed Systems, Networking, and Mobile Computing、Computer Science。",
+      "researchKeywords": [
+        "Data Privacy and Security, and Blockchain Technologies",
+        "Cloud Computing and Web Technologies",
+        "Distributed Systems, Networking, and Mobile Computing",
+        "Computer Science"
+      ],
+      "topics": [
+        "网络安全",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cityu-cs-jia-xiaohua-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-jia-xiaohua-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-ma-wei-ying",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "MA, Wei-Ying 馬維英",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Chair Professor of Artificial Intelligence for Science",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/weiyma/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/weiyma/",
+      "summary": "官网研究方向涵盖：Computer Science。",
+      "researchKeywords": [
+        "Computer Science"
+      ],
+      "topics": [
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cityu-cs-ma-wei-ying-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-ma-wei-ying-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-zhang-qingfu",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "ZHANG, Qingfu 張青富",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Chair Professor of Computational Intelligence",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/qzhan7/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/qzhan7/",
+      "summary": "官网研究方向涵盖：Evolutionary Computation、Multiobjective Optimization、Computational Intelligence、Modern Heuristics、Machine Learning。",
+      "researchKeywords": [
+        "Evolutionary Computation",
+        "Multiobjective Optimization",
+        "Computational Intelligence",
+        "Modern Heuristics",
+        "Machine Learning",
+        "Computer Science"
+      ],
+      "topics": [
+        "机器学习",
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "cityu-cs-zhang-qingfu-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-zhang-qingfu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-hancke-gerhard-petrus",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "HANCKE, Gerhard Petrus",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/pghancke/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/pghancke/",
+      "summary": "官网研究方向涵盖：System Security、Resilient Cyber-Physical System/Sensing、Industrial Internet-of-Things、Computer Science。",
+      "researchKeywords": [
+        "System Security",
+        "Resilient Cyber-Physical System/Sensing",
+        "Industrial Internet-of-Things",
+        "Computer Science"
+      ],
+      "topics": [
+        "网络安全",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cityu-cs-hancke-gerhard-petrus-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-hancke-gerhard-petrus-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-li-minming",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "LI, Minming 李閩溟",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/mli000/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/mli000/",
+      "summary": "官网研究方向涵盖：Algorithms Design and Analysis、Combinatorial Optimization、Algorithmic Game Theory、Operations Research、Computer Science。",
+      "researchKeywords": [
+        "Algorithms Design and Analysis",
+        "Combinatorial Optimization",
+        "Algorithmic Game Theory",
+        "Operations Research",
+        "Computer Science"
+      ],
+      "topics": [
+        "理论与优化",
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "cityu-cs-li-minming-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-li-minming-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-li-zhenjiang",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "LI, Zhenjiang 李鎮江",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/zhenjili/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/zhenjili/",
+      "summary": "官网研究方向涵盖：Edge and Embedded AI Systems、Large Language Model (LLM) Systems、Artificial Internet of Things (AIoT) and Smart Sensing、Low-Power and battery-free IoT Systems、Computer Science。",
+      "researchKeywords": [
+        "Edge and Embedded AI Systems",
+        "Large Language Model (LLM) Systems",
+        "Artificial Internet of Things (AIoT) and Smart Sensing",
+        "Low-Power and battery-free IoT Systems",
+        "Computer Science"
+      ],
+      "topics": [
+        "人工智能",
+        "自然语言处理",
+        "网络与系统",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cityu-cs-li-zhenjiang-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-li-zhenjiang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-liang-weifa",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "LIANG, Weifa 梁維發",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/weliang/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/weliang/",
+      "summary": "官网研究方向涵盖：Wireless sensor networks and the Internet of Things (IoT)、Mobile Edge Computing (MEC) and cloud computing、Software Defined Networking (SDN) and Network Function Virtualization (NFV)、Approximation and online algorithms、Graph theory。",
+      "researchKeywords": [
+        "Wireless sensor networks and the Internet of Things (IoT)",
+        "Mobile Edge Computing (MEC) and cloud computing",
+        "Software Defined Networking (SDN) and Network Function Virtualization (NFV)",
+        "Approximation and online algorithms",
+        "Graph theory",
+        "Computer Science"
+      ],
+      "topics": [
+        "网络与系统",
+        "理论与优化",
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "cityu-cs-liang-weifa-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-liang-weifa-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-wang-lusheng",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "WANG, Lusheng 王魯生",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/cswangl/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/cswangl/",
+      "summary": "官网研究方向涵盖：Algorithms &amp、Data Structures、Bioinformatics and Computational Biology、Information Retrieval、Internet Applications。",
+      "researchKeywords": [
+        "Algorithms &amp",
+        "Data Structures",
+        "Bioinformatics and Computational Biology",
+        "Information Retrieval",
+        "Internet Applications",
+        "Artificial Intelligence",
+        "Computer Science"
+      ],
+      "topics": [
+        "人工智能",
+        "数据挖掘",
+        "理论与优化",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cityu-cs-wang-lusheng-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-wang-lusheng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-wang-shiqi",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "WANG, Shiqi 王詩淇",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/shiqwang/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/shiqwang/",
+      "summary": "官网研究方向涵盖：Image/video compression、Visual quality-of-experience、Multimedia communications、Image/video retrieval and analysis、Multimedia forensics。",
+      "researchKeywords": [
+        "Image/video compression",
+        "Visual quality-of-experience",
+        "Multimedia communications",
+        "Image/video retrieval and analysis",
+        "Multimedia forensics",
+        "Computer Science"
+      ],
+      "topics": [
+        "计算机视觉",
+        "网络安全",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cityu-cs-wang-shiqi-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-wang-shiqi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-zhao-shengdong",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "ZHAO, Shengdong 趙盛東",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Professor Home: Creative Media",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/shezhao/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/shezhao/",
+      "summary": "官网研究方向涵盖：Human Computer Interaction、Heads-up Computing (合姿計算)、Wearable intelligent assistant、Interaction techniques、Interactive systems。",
+      "researchKeywords": [
+        "Human Computer Interaction",
+        "Heads-up Computing (合姿計算)",
+        "Wearable intelligent assistant",
+        "Interaction techniques",
+        "Interactive systems",
+        "Cognitive modelling",
+        "Computer Science"
+      ],
+      "topics": [
+        "人工智能"
+      ],
+      "sourceIds": [
+        "cityu-cs-zhao-shengdong-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-zhao-shengdong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-bai-guangdong",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "BAI, Guangdong 白光冬",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/guangbai/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/guangbai/",
+      "summary": "官网研究方向涵盖：Software Security、System Security、Trustworthy Systems、Privacy Compliance、Computer Science。",
+      "researchKeywords": [
+        "Software Security",
+        "System Security",
+        "Trustworthy Systems",
+        "Privacy Compliance",
+        "Computer Science"
+      ],
+      "topics": [
+        "网络安全"
+      ],
+      "sourceIds": [
+        "cityu-cs-bai-guangdong-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-bai-guangdong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-chan-wing-kwong-ricky",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "CHAN, Wing Kwong Ricky 陳榮光",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/wkchan/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/wkchan/",
+      "summary": "官网研究方向涵盖：Software Engineering、Program Analysis、Software Scalability and Concurrency、Big Data Software Infrastructure、Computer Science。",
+      "researchKeywords": [
+        "Software Engineering",
+        "Program Analysis",
+        "Software Scalability and Concurrency",
+        "Big Data Software Infrastructure",
+        "Computer Science"
+      ],
+      "topics": [
+        "软件工程与编程语言"
+      ],
+      "sourceIds": [
+        "cityu-cs-chan-wing-kwong-ricky-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-chan-wing-kwong-ricky-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-cheung-man-hon-michael",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "CHEUNG, Man Hon Michael 張文翰",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/mhcheung/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/mhcheung/",
+      "summary": "官网研究方向涵盖：Network economics、Wireless networking、Blockchain systems、Unmanned aerial vehicles (UAVs)、Behavioral economics。",
+      "researchKeywords": [
+        "Network economics",
+        "Wireless networking",
+        "Blockchain systems",
+        "Unmanned aerial vehicles (UAVs)",
+        "Behavioral economics",
+        "Computer Science"
+      ],
+      "topics": [
+        "网络安全",
+        "网络与系统",
+        "机器人与控制"
+      ],
+      "sourceIds": [
+        "cityu-cs-cheung-man-hon-michael-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-cheung-man-hon-michael-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-keung-wai-jacky",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "KEUNG, Wai Jacky 姜煒",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/jwkeung/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/jwkeung/",
+      "summary": "官网研究方向涵盖：Software Engineering、Metrics and Mesasurements、Empirical Experiments、Software Effort Estimation、Data Mining and Analytics。",
+      "researchKeywords": [
+        "Software Engineering",
+        "Metrics and Mesasurements",
+        "Empirical Experiments",
+        "Software Effort Estimation",
+        "Data Mining and Analytics",
+        "Machine Learning",
+        "Artificial Intelligence",
+        "Information Retrieval",
+        "Cloud Computing",
+        "Resource Provisioning"
+      ],
+      "topics": [
+        "人工智能",
+        "机器学习",
+        "网络与系统",
+        "软件工程与编程语言"
+      ],
+      "sourceIds": [
+        "cityu-cs-keung-wai-jacky-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-keung-wai-jacky-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-lam-kam-yiu",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "LAM, Kam Yiu 林金耀",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/cskylam/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/cskylam/",
+      "summary": "官网研究方向涵盖：Mobile and Pervasive Computing、Real-time and Embedded Systems、Cyber-Physical Systems、Computer Science。",
+      "researchKeywords": [
+        "Mobile and Pervasive Computing",
+        "Real-time and Embedded Systems",
+        "Cyber-Physical Systems",
+        "Computer Science"
+      ],
+      "topics": [
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cityu-cs-lam-kam-yiu-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-lam-kam-yiu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-leung-wing-ho-howard",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "LEUNG, Wing Ho Howard 梁永豪",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/howard/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/howard/",
+      "summary": "官网研究方向涵盖：Pattern Recognition、Multimedia and Image Processing、Intelligent Tools for Chinese Handwriting Education、3D Human Motion Analysis and Retrieval、Web-Based Learning Technologies。",
+      "researchKeywords": [
+        "Pattern Recognition",
+        "Multimedia and Image Processing",
+        "Intelligent Tools for Chinese Handwriting Education",
+        "3D Human Motion Analysis and Retrieval",
+        "Web-Based Learning Technologies",
+        "Computer Science"
+      ],
+      "topics": [
+        "计算机视觉"
+      ],
+      "sourceIds": [
+        "cityu-cs-leung-wing-ho-howard-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-leung-wing-ho-howard-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-ma-kede",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "MA, Kede 馬柯德",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/kedema/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/kedema/",
+      "summary": "官网研究方向涵盖：Perceptual Image Processing、Computational Vision、Computational Photography、Multimedia Forensics、Computer Science。",
+      "researchKeywords": [
+        "Perceptual Image Processing",
+        "Computational Vision",
+        "Computational Photography",
+        "Multimedia Forensics",
+        "Computer Science"
+      ],
+      "topics": [
+        "计算机视觉",
+        "网络安全"
+      ],
+      "sourceIds": [
+        "cityu-cs-ma-kede-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-ma-kede-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-song-linqi",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "SONG, Linqi 宋林琦",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/linqsong/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/linqsong/",
+      "summary": "官网研究方向涵盖：Data Science、Machine Learning、Recommender Systems、Information Theory、Algorithms。",
+      "researchKeywords": [
+        "Data Science",
+        "Machine Learning",
+        "Recommender Systems",
+        "Information Theory",
+        "Algorithms",
+        "Computer Science"
+      ],
+      "topics": [
+        "机器学习",
+        "数据挖掘",
+        "理论与优化",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "cityu-cs-song-linqi-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-song-linqi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-wong-ka-chun",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "WONG, Ka Chun 黃家駿",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/ka-chun-wong-2/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/ka-chun-wong-2/",
+      "summary": "官网研究方向涵盖：Data Science、Bioinformatics、Evolutionary Computation、Applied Machine Learning、Natural Computing。",
+      "researchKeywords": [
+        "Data Science",
+        "Bioinformatics",
+        "Evolutionary Computation",
+        "Applied Machine Learning",
+        "Natural Computing",
+        "Computational Science",
+        "Interdisciplinary Research",
+        "High-Impact Computing",
+        "Computer Science"
+      ],
+      "topics": [
+        "机器学习",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cityu-cs-wong-ka-chun-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-wong-ka-chun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-xu-weitao",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "XU, Weitao 徐偉濤",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/weitaoxu/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/weitaoxu/",
+      "summary": "官网研究方向涵盖：Internet of Things (IoT)、Mobile Computing、IoT Security、Wearable Devices、LPWAN。",
+      "researchKeywords": [
+        "Internet of Things (IoT)",
+        "Mobile Computing",
+        "IoT Security",
+        "Wearable Devices",
+        "LPWAN",
+        "Computer Science"
+      ],
+      "topics": [
+        "网络安全",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cityu-cs-xu-weitao-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-xu-weitao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-yin-zhimeng",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "YIN, Zhimeng 尹知萌",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/zhimeyin/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/zhimeyin/",
+      "summary": "官网研究方向涵盖：Internet of things (IoT)、Mobile Computing、Wireless Networking、IoT Security、LPWAN。",
+      "researchKeywords": [
+        "Internet of things (IoT)",
+        "Mobile Computing",
+        "Wireless Networking",
+        "IoT Security",
+        "LPWAN",
+        "Edge Computing",
+        "Computer Science"
+      ],
+      "topics": [
+        "网络安全",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cityu-cs-yin-zhimeng-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-yin-zhimeng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-zhu-kening",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "ZHU, Kening 朱克宁",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Associate Professor Home: Creative Media",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/keninzhu/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/keninzhu/",
+      "summary": "官网研究方向涵盖：Multimodal Human Computer Interaction、Mobile Gesture Interaction、Rapid Prototyping、Tangible/Wearable User Interfaces、Virtual/Augmented/Mixed Reality。",
+      "researchKeywords": [
+        "Multimodal Human Computer Interaction",
+        "Mobile Gesture Interaction",
+        "Rapid Prototyping",
+        "Tangible/Wearable User Interfaces",
+        "Virtual/Augmented/Mixed Reality",
+        "Interaction Design for Children",
+        "Computer Science"
+      ],
+      "topics": [
+        "网络与系统",
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-cs-zhu-kening-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-zhu-kening-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-dong-minjing",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "DONG, Minjing 董旻京",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/minjdong/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/minjdong/",
+      "summary": "官网研究方向涵盖：Computer Vision、Adversarial Robustness、Calibration、Human Motion Analytics、Neural Architecture Search。",
+      "researchKeywords": [
+        "Computer Vision",
+        "Adversarial Robustness",
+        "Calibration",
+        "Human Motion Analytics",
+        "Neural Architecture Search",
+        "Efficient Neural Network",
+        "Computer Science"
+      ],
+      "topics": [
+        "机器学习",
+        "计算机视觉",
+        "网络安全",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cityu-cs-dong-minjing-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-dong-minjing-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-guo-jianyuan",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "GUO, Jianyuan 郭健元",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/jianyguo/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/jianyguo/",
+      "summary": "官网研究方向涵盖：Computer Vision、Natural Language Processing、Multimodal Understanding、Efficient Neural Network、Model Compression。",
+      "researchKeywords": [
+        "Computer Vision",
+        "Natural Language Processing",
+        "Multimodal Understanding",
+        "Efficient Neural Network",
+        "Model Compression",
+        "Computer Science"
+      ],
+      "topics": [
+        "机器学习",
+        "计算机视觉",
+        "自然语言处理",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cityu-cs-guo-jianyuan-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-guo-jianyuan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-huang-heqing",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "HUANG, Heqing 黄河清",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/heqhuang/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/heqhuang/",
+      "summary": "官网研究方向涵盖：Software Security and Reliability、Program Analysis、Programming Language、Computer Science。",
+      "researchKeywords": [
+        "Software Security and Reliability",
+        "Program Analysis",
+        "Programming Language",
+        "Computer Science"
+      ],
+      "topics": [
+        "网络安全",
+        "软件工程与编程语言"
+      ],
+      "sourceIds": [
+        "cityu-cs-huang-heqing-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-huang-heqing-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-huang-jun",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "HUANG, Jun 黃駿",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/jhuan9/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/jhuan9/",
+      "summary": "官网研究方向涵盖：Cyber-Physical Systems、Internet of Things、Wireless Communications and Networking、Cyber Security、Computer Science。",
+      "researchKeywords": [
+        "Cyber-Physical Systems",
+        "Internet of Things",
+        "Wireless Communications and Networking",
+        "Cyber Security",
+        "Computer Science"
+      ],
+      "topics": [
+        "网络安全",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cityu-cs-huang-jun-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-huang-jun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-liu-chen",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "LIU, Chen 劉晨",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/cliu644/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/cliu644/",
+      "summary": "官网研究方向涵盖：Machine Learning、Optimization、Deep Neural Networks、Robustness、Computer Science。",
+      "researchKeywords": [
+        "Machine Learning",
+        "Optimization",
+        "Deep Neural Networks",
+        "Robustness",
+        "Computer Science"
+      ],
+      "topics": [
+        "机器学习",
+        "网络与系统",
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "cityu-cs-liu-chen-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-liu-chen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-lu-zhenliang",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "LU, Zhenliang 盧振亮",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/zhenlilu/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/zhenlilu/",
+      "summary": "官网研究方向涵盖：Blockchain、Consensus、Distributed Computing/Cryptography、Decentralized Finance、Order Fairness。",
+      "researchKeywords": [
+        "Blockchain",
+        "Consensus",
+        "Distributed Computing/Cryptography",
+        "Decentralized Finance",
+        "Order Fairness",
+        "Computer Science"
+      ],
+      "topics": [
+        "网络安全",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cityu-cs-lu-zhenliang-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-lu-zhenliang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-lu-zhichao",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "LU, Zhichao 陸智超",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/zhichalu/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/zhichalu/",
+      "summary": "官网研究方向涵盖：Evolutionary Computation、Multi-objective Optimization、Deep Learning、AutoML、Computational Intelligence。",
+      "researchKeywords": [
+        "Evolutionary Computation",
+        "Multi-objective Optimization",
+        "Deep Learning",
+        "AutoML",
+        "Computational Intelligence",
+        "Computer Science"
+      ],
+      "topics": [
+        "机器学习",
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "cityu-cs-lu-zhichao-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-lu-zhichao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-luo-yuhan",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "LUO, Yuhan 羅雨菡",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/yuhanluo/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/yuhanluo/",
+      "summary": "官网研究方向涵盖：Human-Computer Interaction、Health Informatics、Personal Informatics、Computer Science。",
+      "researchKeywords": [
+        "Human-Computer Interaction",
+        "Health Informatics",
+        "Personal Informatics",
+        "Computer Science"
+      ],
+      "topics": [
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-cs-luo-yuhan-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-luo-yuhan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-ma-jiawei-phoenix",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "MA, Jiawei Phoenix 馬佳葳",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/jiaweima/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/jiaweima/",
+      "summary": "官网研究方向涵盖：Representation Learning, Multi-Modal and Computer Vision, Continuous Learning、Computer Science。",
+      "researchKeywords": [
+        "Representation Learning, Multi-Modal and Computer Vision, Continuous Learning",
+        "Computer Science"
+      ],
+      "topics": [
+        "机器学习",
+        "计算机视觉"
+      ],
+      "sourceIds": [
+        "cityu-cs-ma-jiawei-phoenix-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-ma-jiawei-phoenix-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-ma-ziye",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "MA, Ziye 馬梓業",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/ziyema/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/ziyema/",
+      "summary": "官网研究方向涵盖：Machine Learning、AI Theory、Optimization、Computer Science。",
+      "researchKeywords": [
+        "Machine Learning",
+        "AI Theory",
+        "Optimization",
+        "Computer Science"
+      ],
+      "topics": [
+        "人工智能",
+        "机器学习",
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "cityu-cs-ma-ziye-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-ma-ziye-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-qiu-junqiao",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "QIU, Junqiao 邱俊喬",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/junqiqiu/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/junqiqiu/",
+      "summary": "官网研究方向涵盖：Programming Systems and Runtime Support for Parallel Computing、Parallelization for Data-intensive Applications、Programming Models for Irregular Applications、Computer Science。",
+      "researchKeywords": [
+        "Programming Systems and Runtime Support for Parallel Computing",
+        "Parallelization for Data-intensive Applications",
+        "Programming Models for Irregular Applications",
+        "Computer Science"
+      ],
+      "topics": [
+        "人机交互"
+      ],
+      "sourceIds": [
+        "cityu-cs-qiu-junqiao-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-qiu-junqiao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-qiu-shuang",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "QIU, Shuang 邱爽",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/shuanqiu/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/shuanqiu/",
+      "summary": "官网研究方向涵盖：Machine Learning、Reinforcement Learning、Large Language Model、Embodied AI、Optimization。",
+      "researchKeywords": [
+        "Machine Learning",
+        "Reinforcement Learning",
+        "Large Language Model",
+        "Embodied AI",
+        "Optimization",
+        "Computer Science"
+      ],
+      "topics": [
+        "人工智能",
+        "机器学习",
+        "自然语言处理",
+        "理论与优化"
+      ],
+      "sourceIds": [
+        "cityu-cs-qiu-shuang-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-qiu-shuang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-wu-chenyuan",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "WU, Chenyuan 吴晨源",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/chenyuwu/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/chenyuwu/",
+      "summary": "官网研究方向涵盖：Blockchains、AI-driven Systems、Distributed Data Management、Computer Science。",
+      "researchKeywords": [
+        "Blockchains",
+        "AI-driven Systems",
+        "Distributed Data Management",
+        "Computer Science"
+      ],
+      "topics": [
+        "人工智能",
+        "网络安全",
+        "网络与系统",
+        "数据库与数据系统"
+      ],
+      "sourceIds": [
+        "cityu-cs-wu-chenyuan-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-wu-chenyuan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-zhang-zhisong",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "ZHANG, Zhisong 張智松",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/zhisong-zhang/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/zhisong-zhang/",
+      "summary": "官网研究方向涵盖：Natural Language Processing, Artificial Intelligence, Autonomous Agents、Computer Science。",
+      "researchKeywords": [
+        "Natural Language Processing, Artificial Intelligence, Autonomous Agents",
+        "Computer Science"
+      ],
+      "topics": [
+        "人工智能",
+        "自然语言处理"
+      ],
+      "sourceIds": [
+        "cityu-cs-zhang-zhisong-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-zhang-zhisong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-zhao-qingchuan",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "ZHAO, Qingchuan 趙晴川",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/qizhao/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/qizhao/",
+      "summary": "官网研究方向涵盖：Mobile Security、IoT and BLE Security、Program Analysis、Reverse Engineering、Computer Science。",
+      "researchKeywords": [
+        "Mobile Security",
+        "IoT and BLE Security",
+        "Program Analysis",
+        "Reverse Engineering",
+        "Computer Science"
+      ],
+      "topics": [
+        "网络安全",
+        "网络与系统",
+        "软件工程与编程语言"
+      ],
+      "sourceIds": [
+        "cityu-cs-zhao-qingchuan-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-zhao-qingchuan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-zhou-qian",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "ZHOU, Qian 周謙",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/qiazhou/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/qiazhou/",
+      "summary": "官网研究方向涵盖：Internet of Things、Multimedia Systems、Autonomous Driving、Computer Science。",
+      "researchKeywords": [
+        "Internet of Things",
+        "Multimedia Systems",
+        "Autonomous Driving",
+        "Computer Science"
+      ],
+      "topics": [
+        "人工智能",
+        "网络与系统",
+        "机器人与控制"
+      ],
+      "sourceIds": [
+        "cityu-cs-zhou-qian-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-zhou-qian-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cityu-cs-zuo-jinhang",
+      "universityId": "cityu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "name": "ZUO, Jinhang 左金航",
+      "department": "计算机科学学系（Department of Computer Science）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://scholars.cityu.edu.hk/en/persons/jinhang-zuo/",
+      "reviewedProfileUrl": "https://scholars.cityu.edu.hk/en/persons/jinhang-zuo/",
+      "summary": "官网研究方向涵盖：Machine Learning、Networking、Distributed Systems、Edge Computing、Computer Science。",
+      "researchKeywords": [
+        "Machine Learning",
+        "Networking",
+        "Distributed Systems",
+        "Edge Computing",
+        "Computer Science"
+      ],
+      "topics": [
+        "机器学习",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cityu-cs-zuo-jinhang-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cityu-cs-zuo-jinhang-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "wide-cityu-cong-wang",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "sourceIds": [
+        "cityu-cs-wang-cong-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "researchKeywords": [
+        "Cloud Computing",
+        "Data and Computation Outsourcing Security",
+        "Access Control",
+        "Computer and Mobile Networks",
+        "Computer Science"
+      ],
+      "topics": [
+        "网络安全",
+        "网络与系统",
+        "机器人与控制"
+      ]
+    },
+    {
+      "id": "wide-cityu-nan-guan",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "sourceIds": [
+        "cityu-cs-guan-nan-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "researchKeywords": [
+        "Real-Time Systems",
+        "Embedded Systems",
+        "Cyber-Physical Systems",
+        "Computer Science"
+      ],
+      "topics": [
+        "网络与系统"
+      ]
+    },
+    {
+      "id": "cityu-ds-affiliate-yuguang-fang",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "sourceIds": [
+        "cityu-cs-fang-yuguang-michael-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "researchKeywords": [
+        "Wireless Networks",
+        "Mobile/Edge Computing",
+        "Security/Privacy/Cybersecurity",
+        "Wireless AI/Machine Learning/Federated Learning",
+        "Internet of Things, Cyber-physical Systems",
+        "5G/6G and Beyond",
+        "Connected and Autonomous Driving",
+        "Smart and Connected Health, Smart Grid",
+        "Computer Science"
+      ],
+      "topics": [
+        "人工智能",
+        "机器学习",
+        "网络安全",
+        "网络与系统"
+      ]
+    },
+    {
+      "id": "cityu-ds-640d5ab07ae85c",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "sourceIds": [
+        "cityu-cs-wang-jianping-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "researchKeywords": [
+        "Autonomous Driving",
+        "Service-oriented Networking",
+        "Cloud Computing",
+        "Multicast",
+        "Optical Networking",
+        "Computer Science"
+      ],
+      "topics": [
+        "人工智能",
+        "网络与系统",
+        "机器人与控制"
+      ]
+    },
+    {
+      "id": "cityu-jun-wang",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "sourceIds": [
+        "cityu-cs-wang-jun-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "researchKeywords": [
+        "Computational intelligence",
+        "Neural computation",
+        "Optimization methods",
+        "Data processing",
+        "Intelligent control",
+        "Computer Science"
+      ],
+      "topics": [
+        "机器人与控制",
+        "理论与优化"
+      ]
+    },
+    {
+      "id": "cityu-ds-affiliate-dapeng-wu",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "sourceIds": [
+        "cityu-cs-wu-dapeng-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "researchKeywords": [
+        "Artificial Intelligence",
+        "Data Science",
+        "Signal Processing",
+        "Communication",
+        "Network Science",
+        "Biomedical Engineering",
+        "Computer Science"
+      ],
+      "topics": [
+        "人工智能",
+        "网络与系统",
+        "电子与集成电路",
+        "生命科学与生物工程"
+      ]
+    },
+    {
+      "id": "wide-cityu-antoni-chan",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "sourceIds": [
+        "cityu-cs-chan-antoni-bert-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "researchKeywords": [
+        "Computer Vision",
+        "Machine Learning",
+        "Explainable AI (XAI)",
+        "Eye Gaze Analysis",
+        "Surveillance",
+        "Pattern Recognition",
+        "Computer Audition",
+        "Music Information Retrieval",
+        "Computer Science"
+      ],
+      "topics": [
+        "人工智能",
+        "机器学习",
+        "计算机视觉",
+        "数据挖掘"
+      ]
+    },
+    {
+      "id": "wide-cityu-junhui-hou",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "sourceIds": [
+        "cityu-cs-hou-junhui-david-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "researchKeywords": [
+        "Multimedia Signal Processing",
+        "Geometric Modeling",
+        "Computer Vision",
+        "Applied Machine Learning",
+        "Computer Science"
+      ],
+      "topics": [
+        "机器学习",
+        "计算机视觉",
+        "电子与集成电路"
+      ]
+    },
+    {
+      "id": "cityu-bme-shuaicheng-li",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "sourceIds": [
+        "cityu-cs-li-shuaicheng-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "researchKeywords": [
+        "Bioinformatics",
+        "Machine Learning",
+        "Algorithms",
+        "Computer Science"
+      ],
+      "topics": [
+        "机器学习",
+        "理论与优化",
+        "生命科学与生物工程"
+      ]
+    },
+    {
+      "id": "wide-cityu-jing-liao",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "sourceIds": [
+        "cityu-cs-liao-jing-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "researchKeywords": [
+        "Computer Graphics",
+        "Computer Vision",
+        "Image/Video Processing",
+        "Digital Art",
+        "Computational Photography",
+        "Computer Science"
+      ],
+      "topics": [
+        "计算机视觉",
+        "计算机图形学"
+      ]
+    },
+    {
+      "id": "cityu-chen-ma",
+      "academicUnitIds": [
+        "cityu-3"
+      ],
+      "sourceIds": [
+        "cityu-cs-ma-chen-profile-20261203",
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cityu-cs-academic-staff-dir-20261203"
+      ],
+      "researchKeywords": [
+        "Recommender Systems",
+        "Data Mining",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Social Computing/Social Good",
+        "Computer Science"
+      ],
+      "topics": [
+        "机器学习",
+        "自然语言处理",
+        "数据挖掘"
+      ]
+    }
+  ]
+}
