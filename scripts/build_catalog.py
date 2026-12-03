@@ -4658,6 +4658,15 @@ def build_catalog():
         for entry in hku_ppa["staffEntries"]
     )
 
+    hku_swsa = load("hku-swsa-faculty-20261203.json")
+    catalog["sources"].extend(hku_swsa["sources"])
+    catalog["directories"].extend(hku_swsa["directories"])
+    catalog["faculty"].extend(hku_swsa["faculty"])
+    socsc_unit["staffEntries"].extend(
+        dict(entry, enumerationComplete=False, teacherProfilesTotal=None, profileLeads=[])
+        for entry in hku_swsa["staffEntries"]
+    )
+
     return catalog
 
 
