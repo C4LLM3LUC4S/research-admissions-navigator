@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a82",
-  "stage": "理工与生物医学导师名录补齐（港中文生物医学学院 72 人全名录）",
+  "version": "0.1.0a83",
+  "stage": "生物医学与公共卫生导师名录补齐（港大公共卫生学院 36 + 港中文微生物学系 9）",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -9,15 +9,15 @@
     "universities": 7,
     "programme_or_route_cards": 192,
     "degree_routes": 326,
-    "faculty": 3431,
-    "official_sources": 5322,
+    "faculty": 3475,
+    "official_sources": 5369,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
-    "official_directory_entries": 181,
+    "official_directory_entries": 183,
     "teacher_linked_sources": 963,
-    "total_sources": 6261,
+    "total_sources": 6308,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,9 +502,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "港中文生物医学学院（School of Biomedical Sciences）全部 72 位教职人员（70新增+2跨院更新）逐页核读入库"
+    "港大公共卫生学院（School of Public Health）全部 36 位教职人员逐页核读入库",
+    "港中文微生物学系（Department of Microbiology）9 位教授及研究助理教授逐页核读入库"
   ],
-  "catalogue_snapshot": "sha256:515ce1a3ce2404206108c54f2cdc671034496d70662b036e413acf4fb50ac5ac",
+  "catalogue_snapshot": "sha256:cae4d7642a2baf4c4250ab2f0b4ef77cb3056bb2e1e487664e69bd3dfa3f2ab3",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,

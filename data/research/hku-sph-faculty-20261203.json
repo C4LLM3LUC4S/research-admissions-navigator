@@ -1,0 +1,2511 @@
+{
+  "collegeUnitId": "hku-8",
+  "sources": [
+    {
+      "id": "hku-sph-acstaff-dir-20261203",
+      "url": "https://sph.hku.hk/en/Faculty-And-Staff/Academic-Staff",
+      "originalUrl": "https://sph.hku.hk/en/Faculty-And-Staff/Academic-Staff",
+      "retrievedUrl": "https://sph.hku.hk/en/Faculty-And-Staff/Academic-Staff",
+      "title": "港大公共卫生学院（School of Public Health）· Academic Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b1344e29cc05c79fd63cbb4df50176f028b60a0d867b2cc1c63f10cac6b63874",
+      "scope": "学院官网 Academic Staff 页面全部 36 位教职人员个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "官网 Academic Staff 页面共列 36 位教职人员，全部官方个人页原始 HTTP 正文已实读核验。"
+      ],
+      "knownIssues": [
+        "名录列名及临床教授/研究助理教授/教学岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://sph.hku.hk/en/Biography/Ali-Sheikh-Taslim",
+        "https://sph.hku.hk/en/Biography/Bishai-David-Makram",
+        "https://sph.hku.hk/en/Biography/Chan-Chi-Wai-Michael",
+        "https://sph.hku.hk/en/Biography/Chan-Siu-Chee-Sophia",
+        "https://sph.hku.hk/en/Biography/Chen-Shaun-Shanquan",
+        "https://sph.hku.hk/en/Biography/Chung-Pui-Hong",
+        "https://sph.hku.hk/en/Biography/Cowling-Benjamin-John",
+        "https://sph.hku.hk/en/Biography/Danijela-Gasevic",
+        "https://sph.hku.hk/en/Biography/Deharo-Eric",
+        "https://sph.hku.hk/en/Biography/Dhanasekaran-Vijaykrishna",
+        "https://sph.hku.hk/en/Biography/Espinoza-Manuel-Antonio",
+        "https://sph.hku.hk/en/Biography/Grepin-Karen",
+        "https://sph.hku.hk/en/Biography/Guan-Yi",
+        "https://sph.hku.hk/en/Biography/Hui-Pui-Yan-Kenrie",
+        "https://sph.hku.hk/en/Biography/Ip-Kai-Ming-Dennis",
+        "https://sph.hku.hk/en/Biography/Kim-Youngwon",
+        "https://sph.hku.hk/en/Biography/Kong-Lingkai",
+        "https://sph.hku.hk/en/Biography/Lam-Tsan-Yuk-Tommy",
+        "https://sph.hku.hk/en/Biography/Lam-Wing-Tak-Wendy",
+        "https://sph.hku.hk/en/Biography/Montero-David",
+        "https://sph.hku.hk/en/Biography/Ni-Michael",
+        "https://sph.hku.hk/en/Biography/Pedisic-Zeljko",
+        "https://sph.hku.hk/en/Biography/Poon-Lit-Man-Leo",
+        "https://sph.hku.hk/en/Biography/Siu-Ming-Fai-Parco",
+        "https://sph.hku.hk/en/Biography/Tian-Linwei",
+        "https://sph.hku.hk/en/Biography/Tsang-Kam-Lun-Tim",
+        "https://sph.hku.hk/en/Biography/Wong-Sook-San",
+        "https://sph.hku.hk/en/Biography/Wu-Peng",
+        "https://sph.hku.hk/en/Biography/Wu-Tsz-Kei-Joseph",
+        "https://sph.hku.hk/en/Biography/Yen-Hui-Ling",
+        "https://sph.hku.hk/en/Biography/Yuen-Kwan-Yuk-Jacqueline",
+        "https://sph.hku.hk/en/Biography/Zanin-Mark",
+        "https://sph.hku.hk/en/Biography/Zhang-Tong",
+        "https://sph.hku.hk/en/Biography/Zhao-Jie-Jane",
+        "https://sph.hku.hk/en/Biography/Zhou-Jiandong",
+        "https://sph.hku.hk/en/Biography/Zhu-Huachen-Maria"
+      ]
+    },
+    {
+      "id": "hku-sph-ali-sheikh-taslim-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Ali-Sheikh-Taslim",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Ali-Sheikh-Taslim",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Ali-Sheikh-Taslim",
+      "title": "港大公共卫生学院 · Sheikh Taslim Ali 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dc2aeff9ae3723448e7329aa3b3ffca43948ed5b23e7ade03e0544e7b927eca6",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Sheikh Taslim Ali joined the School of Public Health in 2015. He is an Assistant Professor in the Division of Epidemiology and Biostatistics at the School of Public Health of The University of Hong Kong, and a "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-bishai-david-makram-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Bishai-David-Makram",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Bishai-David-Makram",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Bishai-David-Makram",
+      "title": "港大公共卫生学院 · David Makram Bishai 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ff4194afaf5631a1b2c9d20cba516248b8116c6e3aa970f5e240f6b143333d3a",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor David Bishai is a Clinical Professor in Public Health at the School of Public Health, The University of Hong Kong. He served as Director of the School from 2023 to 2026. Prior to joining HKU, Professor Bishai h"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-chan-chi-wai-michael-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Chan-Chi-Wai-Michael",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Chan-Chi-Wai-Michael",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Chan-Chi-Wai-Michael",
+      "title": "港大公共卫生学院 · Chi Wai Michael Chan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "05faf665cae637eab6d6299240f3a4241c2c6d1447e655c2b4aaa06aa3b65fe4",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Michael Chan received his PhD degree in Medical Science from the Chinese University of Hong Kong, followed by the post-doctoral fellowships in influenza virus and infectious diseases at the University of Hong K"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-chan-siu-chee-sophia-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Chan-Siu-Chee-Sophia",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Chan-Siu-Chee-Sophia",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Chan-Siu-Chee-Sophia",
+      "title": "港大公共卫生学院 · Siu Chee Sophia Chan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "637dd672546473fcfcba58db16e3ed07d692c28668697a4cf49ee90a64af124e",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Sophia Chan is currently a Professor and Director of the Primary Health Care Academy at The University of Hong Kong (HKU), and serves as the Head of the World Health Organization Collaborating Centre for Health"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-chen-shaun-shanquan-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Chen-Shaun-Shanquan",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Chen-Shaun-Shanquan",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Chen-Shaun-Shanquan",
+      "title": "港大公共卫生学院 · Shaun Shanquan Chen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7b52f715adf322e37d7c61379ced7ce22bb979a94dad95cebcc538814ca3070f",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Chen Shanquan Shaun is an Assistant Professor in the Division of Community Medicine and Public Health Practice, School of Public Health at the University of Hong Kong, and an Extraordinary Associate Professor a"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-chung-pui-hong-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Chung-Pui-Hong",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Chung-Pui-Hong",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Chung-Pui-Hong",
+      "title": "港大公共卫生学院 · Pui Hong Chung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "894af7811b51bd91fddd46e14eb8ca71fb7c9debc6930505ab5d746c3bae4f43",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Chung was a King Edward VII scholar graduated from The University of Hong Kong. During his student years, he was an active member of the St John’s College; he also served firstly as Sports Captain, then later a"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-cowling-benjamin-john-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Cowling-Benjamin-John",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Cowling-Benjamin-John",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Cowling-Benjamin-John",
+      "title": "港大公共卫生学院 · Benjamin John Cowling 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1e6b8e357b2e6d652b08ac2bd9faefde44e41584b7b12ec200b6657e53106582",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Benjamin Cowling joined the School of Public Health (SPH) at HKU in 2004. Prior to moving to Hong Kong, he graduated with a PhD in medical statistics at the University of Warwick (UK) in 2003, and spent a year "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-danijela-gasevic-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Danijela-Gasevic",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Danijela-Gasevic",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Danijela-Gasevic",
+      "title": "港大公共卫生学院 · Danijela Gasevic 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4d792888bc7086e6f7250523d12af305cf909c943a293c2df737eb580317af8e",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Danijela Gasevic, MD, PhD, is a Professor of Practice jointly appointed by the School of Public Health (host department) and the Bau Institute of Medical & Health Sciences Education at the LKS Faculty of Medici"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-deharo-eric-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Deharo-Eric",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Deharo-Eric",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Deharo-Eric",
+      "title": "港大公共卫生学院 · Eric Deharo 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ce7b17d3dce074c255de323b446130ef5fe448b4d81e09ee10315b9c1f1c144c",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Eric Deharo holds a Doctorate in Pharmacy and a PhD in Parasitology. He recently has served as a Research Director and representative of the French National Research Institute for Sustainable Development (IRD) "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-dhanasekaran-vijaykrishna-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Dhanasekaran-Vijaykrishna",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Dhanasekaran-Vijaykrishna",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Dhanasekaran-Vijaykrishna",
+      "title": "港大公共卫生学院 · Vijaykrishna Dhanasekaran 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1be82c5104775478d8aa86c4266f80b122cd887828783b283cb119ccbb83dfc1",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Vijaykrishna Dhanasekaran is a faculty member at the School of Public Health (SPH) at HKU, where he leads the Pathogen Evolution Lab. Prior to joining SPH in 2020, he held faculty positions at Duke-NUS Medical "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-espinoza-manuel-antonio-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Espinoza-Manuel-Antonio",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Espinoza-Manuel-Antonio",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Espinoza-Manuel-Antonio",
+      "title": "港大公共卫生学院 · Manuel Antonio Espinoza 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7624413b4ef7b4ad0ef0f5110f2d1d24214ed6c4de0a67caf9283fd171d04e83",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Manuel Espinoza is Associate Professor of the Division of Health Economics, Policy and Management in the School of Public Health. He holds a medical doctor degree and a MSc in Epidemiology, both from Pontificia"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-grepin-karen-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Grepin-Karen",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Grepin-Karen",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Grepin-Karen",
+      "title": "港大公共卫生学院 · Karen Grepin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6051534fdc1cc2da78c902fc439e513f71fac675e226e2e507cc0fdc069dcf66",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Karen A. Grépin was appointed as an Associate Professor at the School of Public Health at the University of Hong Kong in 2020. Previously, she was the Canada Research Chair in Global Health Policy and Evaluatio"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-guan-yi-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Guan-Yi",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Guan-Yi",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Guan-Yi",
+      "title": "港大公共卫生学院 · Yi Guan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ea4c929a9d6ee1296b52b3fd05fcd71cb81cf9f3405030517dd00240f8329de1",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Yi Guan is the Director of the State Key Laboratory of Emerging Infectious Diseases, The University of Hong Kong. His research focuses on the ecology, evolution and pathogenesis of influenza and other emerging "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-hui-pui-yan-kenrie-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Hui-Pui-Yan-Kenrie",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Hui-Pui-Yan-Kenrie",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Hui-Pui-Yan-Kenrie",
+      "title": "港大公共卫生学院 · Pui Yan Kenrie Hui 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "423630df1a7740ca34783284858472d131a4864915b5263b2274fb63b800b363",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Kenrie Hui received her Ph.D. from the Department of Microbiology in The University of Hong Kong, and her postdoctoral training at Centre of Influenza Research, School of Public Health, The University of Hong K"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-ip-kai-ming-dennis-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Ip-Kai-Ming-Dennis",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Ip-Kai-Ming-Dennis",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Ip-Kai-Ming-Dennis",
+      "title": "港大公共卫生学院 · Kai Ming Dennis Ip 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f44ceba6051e55067a15bbeb6eaf4be3c3f506863ac3d9764aaa9965b3076821",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Dennis Ip is Clinical Professor of Practice and Head of the Division of Community Medicine and Public Health Practice in the School of Public Health, LKS Faculty of Medicine at the University of Hong Kong. Prof"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-kim-youngwon-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Kim-Youngwon",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Kim-Youngwon",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Kim-Youngwon",
+      "title": "港大公共卫生学院 · Youngwon Kim 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "494437ad6f79230b5d333e8ed99e3bf83cf1d2c9b98059b8e6644ba2a777bdbc",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Youngwon Kim is Associate Professor (tenured) in the School of Public Health, Li Ka Shing Faculty of Medicine, at the University of Hong Kong (HKU). Professor Kim received his post-doctoral training in the MRC "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-kong-lingkai-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Kong-Lingkai",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Kong-Lingkai",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Kong-Lingkai",
+      "title": "港大公共卫生学院 · Lingkai Kong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b48d7f8868646cedbca8b84c410a3ff72284512c824a8cfa251de0fa6fffb213",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Kong Lingkai is an Assistant Professor jointly appointed by the School of Computing and Data Science (host department) and the School of Public Health at the LKS Faculty of Medicine, The University of Hong Kong"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-lam-tsan-yuk-tommy-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Lam-Tsan-Yuk-Tommy",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Lam-Tsan-Yuk-Tommy",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Lam-Tsan-Yuk-Tommy",
+      "title": "港大公共卫生学院 · Tsan Yuk Tommy Lam 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f676d896227857e429939bb01a12ae6fb84b5340c5a9019981294023298a359d",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Tommy Lam received his BSc (Bioinformatics) and PhD (Molecular Virology) in The University of Hong Kong, and had postdoctoral training in Pennsylvania State University and University of Oxford. His main researc"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-lam-wing-tak-wendy-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Lam-Wing-Tak-Wendy",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Lam-Wing-Tak-Wendy",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Lam-Wing-Tak-Wendy",
+      "title": "港大公共卫生学院 · Wing Tak Wendy Lam 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "798745362b50ba3411157e0365af1dcd303c300e3bdad6cae7eb6aac7ab1e6f5",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Wendy WT Lam is an Associate Professor and Head of the Division of Behavioural Sciences at the School of Public Health, The University of Hong Kong, and also serves as the MPH (Master of Public Health) Programm"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-montero-david-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Montero-David",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Montero-David",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Montero-David",
+      "title": "港大公共卫生学院 · Montero David 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "723fabf8ab5b217d2b042b0993dfe03913dfe686849c3b55d4e25a42de1378af",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor David Montero joined the School of Public Health at the University of Hong Kong in 2020 and holds a joint appointment with the Department of Medicine in the School of Clinical Medicine, which serves as his host"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-ni-michael-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Ni-Michael",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Ni-Michael",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Ni-Michael",
+      "title": "港大公共卫生学院 · Michael Ni 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ee189000ddd2f4b597a3b6985c2a411b1088659df53e1b22c910b4e84fc19503",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Michael Ni is currently Clinical Associate Professor in the Division of Community Medicine and Public Health Practice at the School of Public Health. He trained in internal medicine at Queen Mary Hospital, purs"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-pedisic-zeljko-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Pedisic-Zeljko",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Pedisic-Zeljko",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Pedisic-Zeljko",
+      "title": "港大公共卫生学院 · Željko Pedišić 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1c9eb0375dd6f0225d59e1654cc34df67dc8fe54bb3cada175d33566556f4440",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Željko Pedišić has joined the School of Public Health of the University of Hong Kong after 19 years of service at the University of Graz (Postdoctoral Research Fellow), University of Sydney (Postdoctoral Resear"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-poon-lit-man-leo-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Poon-Lit-Man-Leo",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Poon-Lit-Man-Leo",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Poon-Lit-Man-Leo",
+      "title": "港大公共卫生学院 · Lit Man Leo Poon 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "40a950366038e572cbc752b057a76f776827f4b59a1de0f1cc2e9430a89a7f7c",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Poon, a virologist and public health scientist, received his doctoral training at the Sir William Dunn School of Pathology at the University of Oxford. After graduating, he returned to Hong Kong to work as a po"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-siu-ming-fai-parco-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Siu-Ming-Fai-Parco",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Siu-Ming-Fai-Parco",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Siu-Ming-Fai-Parco",
+      "title": "港大公共卫生学院 · Ming Fai Parco Siu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3217cb8db8f5c8feeeb9efe6b7b275e36540b6db100856d22ccd68380535bf84",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Parco Siu joined the School of Public Health at the University of Hong Kong in 2017. He obtained his PhD training in exercise physiology at West Virginia University School of Medicine followed by postdoctoral t"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-tian-linwei-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Tian-Linwei",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Tian-Linwei",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Tian-Linwei",
+      "title": "港大公共卫生学院 · Linwei Tian 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e1a84390c1101d267c1d89e75d14991df700eeb154976efb740f2b8558993d67",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Tian Linwei is an environmental epidemiologist working on three main research topics: The lung cancer epidemic in Xuan Wei, China, and its relation to indoor coal smoke Professor Tian studies the lung cancer ep"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-tsang-kam-lun-tim-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Tsang-Kam-Lun-Tim",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Tsang-Kam-Lun-Tim",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Tsang-Kam-Lun-Tim",
+      "title": "港大公共卫生学院 · Kam Lun Tim Tsang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "552412fb052439ebc806705d9cfb37ac72f6ef4ad2bf4ae685bdb4cd040721d7",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Tim Tsang obtained his BSc (Mathematics) and MPhil (Mathematics) from The Hong Kong University of Science and Technology, and PhD (Public Health) from The University of Hong Kong. After graduation, he spent thr"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-wong-sook-san-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Wong-Sook-San",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Wong-Sook-San",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Wong-Sook-San",
+      "title": "港大公共卫生学院 · Sook San Wong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d1f17fd5efd6eaadcbab6d60f16bd17949f54b86782ada224ba1a74996857c55",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Wong obtained her PhD in molecular virology, working on dengue virus, from the Department of Microbiology and Immunology at the University of Melbourne, Australia. She subsequently completed her postdoctoral tr"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-wu-peng-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Wu-Peng",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Wu-Peng",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Wu-Peng",
+      "title": "港大公共卫生学院 · Peng Wu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "354653c6111f39a348f75cea49d391c014327e13b63198dce559dcfbd1e11505",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Peng Wu was originally trained in clinical medicine in China and later graduated with a PhD from the School of Public Health of the University of Hong Kong. She is responsible for an introductory module in infe"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-wu-tsz-kei-joseph-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Wu-Tsz-Kei-Joseph",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Wu-Tsz-Kei-Joseph",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Wu-Tsz-Kei-Joseph",
+      "title": "港大公共卫生学院 · Tsz Kei Joseph Wu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d24f308755d370f96efb3511ccbf336ca068d859b4171e02a35fab13cb9a26ac",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Joseph Wu is a professor in the School of Public Health. He specialises in mathematical and statistical modelling of diseases. His research aim is to develop practical analytics and strategies for disease contr"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-yen-hui-ling-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Yen-Hui-Ling",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Yen-Hui-Ling",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Yen-Hui-Ling",
+      "title": "港大公共卫生学院 · Hui Ling Yen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ff07cece9ddbecfe3325889faea11455d5b8991885e1b70da24bc6e45f9a80c4",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Hui-Ling Yen received her Ph.D. in Epidemiological Science from The University of Michigan, Ann Arbor followed by her postdoctoral training at St. Jude Children’s Research Hospital, Memphis, TN. Her research in"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-yuen-kwan-yuk-jacqueline-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Yuen-Kwan-Yuk-Jacqueline",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Yuen-Kwan-Yuk-Jacqueline",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Yuen-Kwan-Yuk-Jacqueline",
+      "title": "港大公共卫生学院 · Kwan Yuk Jacqueline Yuen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1c2eb4e4026f4b408d1aabda3e8ae0cee21df4798623180b3d8f76192e1768f8",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Jacqueline Yuen joined the University of Hong Kong as Clinical Assistant Professor at the School of Clinical Medicine in 2019. She is jointly appointed by the HKU Department of Medicine and School of Public Hea"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-zanin-mark-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Zanin-Mark",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Zanin-Mark",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Zanin-Mark",
+      "title": "港大公共卫生学院 · Mark Zanin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "53550922c370d897ddf067f9661d470b97295f1fc3b0367a6fd65d10aed82632",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Zanin received his PhD in Microbiology from Monash University in Melbourne, Australia and underwent postdoctoral training in influenza virology at St. Jude Children’s Research Hospital in Memphis, TN, USA with "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-zhang-tong-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Zhang-Tong",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Zhang-Tong",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Zhang-Tong",
+      "title": "港大公共卫生学院 · Tong Zhang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8ed112d24d02e19d74d85f431d8aa00969ca43c084c3f1a227416d067e78273f",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Zhang Tong is a Chair Professor of Environmental Engineering in Environmental Microbiome Engineering and Biotechnology Laboratory, Department of Civil Engineering, at The University of Hong Kong (HKU). He got h"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-zhao-jie-jane-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Zhao-Jie-Jane",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Zhao-Jie-Jane",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Zhao-Jie-Jane",
+      "title": "港大公共卫生学院 · Jie Jane Zhao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "888e736212a0047be60bc4655f201ec27a78b99879465f492cb06c88ce171061",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Jie Zhao joined the School of Public Health at HKU in 2015. She obtained Bachelor of Medicine at Capital Medical University with Distinction in 2009, Master of Medicine at Department of Nutrition and Food Hygie"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-zhou-jiandong-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Zhou-Jiandong",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Zhou-Jiandong",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Zhou-Jiandong",
+      "title": "港大公共卫生学院 · Jiandong Zhou 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c1966df125c9f4f495a5fa07ef6b5f0721e999efb7c0baca4c3ecca4846b4187",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Zhou was jointly appointed by the Department of Family Medicine and Primary Care (host department), the Department of Pharmacology and Pharmacy, and the School of Public Health at the HKU LKS Faculty of Medicin"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sph-zhu-huachen-maria-profile-20261203",
+      "url": "https://sph.hku.hk/en/Biography/Zhu-Huachen-Maria",
+      "originalUrl": "https://sph.hku.hk/en/Biography/Zhu-Huachen-Maria",
+      "retrievedUrl": "https://sph.hku.hk/en/Biography/Zhu-Huachen-Maria",
+      "title": "港大公共卫生学院 · Huachen Maria Zhu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "49c3e691a655745a2a5d45ea26f41cd5650de575e0f16ade5e71545edb47b2e9",
+      "scope": "学院官方个人页列出的任职、学部与简介/研究方向。",
+      "claims": [
+        "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology；官网研究/简介：Professor Huachen Zhu is a tenured Associate Professor at The University of Hong Kong (HKU) and an Adjunct Professor at the Shantou University (STU). She serves as Associate Director of the Joint Institute of Virology (S"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hku-sph-academic-staff",
+      "universityId": "hku",
+      "unit": "公共卫生学院（School of Public Health）· Academic Staff",
+      "url": "https://sph.hku.hk/en/Faculty-And-Staff/Academic-Staff",
+      "sourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学院官网 Academic Staff 页面全部 36 位教职人员已逐页实读核验（新增 35 位，更新既有跨院档案 1 位）。",
+      "profileLinksObserved": 36,
+      "census": {
+        "observedTotal": 36,
+        "profilesRead": 36,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Sheikh Taslim Ali",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Ali-Sheikh-Taslim",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-ali-sheikh-taslim-profile-20261203",
+            "facultyId": "hku-sph-ali-sheikh-taslim"
+          },
+          {
+            "name": "David Makram Bishai",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Bishai-David-Makram",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-bishai-david-makram-profile-20261203",
+            "facultyId": "hku-sph-bishai-david-makram"
+          },
+          {
+            "name": "Chi Wai Michael Chan",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Chan-Chi-Wai-Michael",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-chan-chi-wai-michael-profile-20261203",
+            "facultyId": "hku-sph-chan-chi-wai-michael"
+          },
+          {
+            "name": "Siu Chee Sophia Chan",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Chan-Siu-Chee-Sophia",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-chan-siu-chee-sophia-profile-20261203",
+            "facultyId": "hku-sph-chan-siu-chee-sophia"
+          },
+          {
+            "name": "Shaun Shanquan Chen",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Chen-Shaun-Shanquan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-chen-shaun-shanquan-profile-20261203",
+            "facultyId": "hku-sph-chen-shaun-shanquan"
+          },
+          {
+            "name": "Pui Hong Chung",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Chung-Pui-Hong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-chung-pui-hong-profile-20261203",
+            "facultyId": "hku-sph-chung-pui-hong"
+          },
+          {
+            "name": "Benjamin John Cowling",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Cowling-Benjamin-John",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-cowling-benjamin-john-profile-20261203",
+            "facultyId": "hku-sph-cowling-benjamin-john"
+          },
+          {
+            "name": "Danijela Gasevic",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Danijela-Gasevic",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-danijela-gasevic-profile-20261203",
+            "facultyId": "hku-sph-danijela-gasevic"
+          },
+          {
+            "name": "Eric Deharo",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Deharo-Eric",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-deharo-eric-profile-20261203",
+            "facultyId": "hku-sph-deharo-eric"
+          },
+          {
+            "name": "Vijaykrishna Dhanasekaran",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Dhanasekaran-Vijaykrishna",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-dhanasekaran-vijaykrishna-profile-20261203",
+            "facultyId": "hku-sph-dhanasekaran-vijaykrishna"
+          },
+          {
+            "name": "Manuel Antonio Espinoza",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Espinoza-Manuel-Antonio",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-espinoza-manuel-antonio-profile-20261203",
+            "facultyId": "hku-sph-espinoza-manuel-antonio"
+          },
+          {
+            "name": "Karen Grepin",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Grepin-Karen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-grepin-karen-profile-20261203",
+            "facultyId": "hku-sph-grepin-karen"
+          },
+          {
+            "name": "Yi Guan",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Guan-Yi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-guan-yi-profile-20261203",
+            "facultyId": "hku-sph-guan-yi"
+          },
+          {
+            "name": "Pui Yan Kenrie Hui",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Hui-Pui-Yan-Kenrie",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-hui-pui-yan-kenrie-profile-20261203",
+            "facultyId": "hku-sph-hui-pui-yan-kenrie"
+          },
+          {
+            "name": "Kai Ming Dennis Ip",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Ip-Kai-Ming-Dennis",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-ip-kai-ming-dennis-profile-20261203",
+            "facultyId": "hku-sph-ip-kai-ming-dennis"
+          },
+          {
+            "name": "Youngwon Kim",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Kim-Youngwon",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-kim-youngwon-profile-20261203",
+            "facultyId": "hku-sph-kim-youngwon"
+          },
+          {
+            "name": "Lingkai Kong",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Kong-Lingkai",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-kong-lingkai-profile-20261203",
+            "facultyId": "hku-cds-census-037"
+          },
+          {
+            "name": "Tsan Yuk Tommy Lam",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Lam-Tsan-Yuk-Tommy",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-lam-tsan-yuk-tommy-profile-20261203",
+            "facultyId": "hku-sph-lam-tsan-yuk-tommy"
+          },
+          {
+            "name": "Wing Tak Wendy Lam",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Lam-Wing-Tak-Wendy",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-lam-wing-tak-wendy-profile-20261203",
+            "facultyId": "hku-sph-lam-wing-tak-wendy"
+          },
+          {
+            "name": "Montero David",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Montero-David",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-montero-david-profile-20261203",
+            "facultyId": "hku-sph-montero-david"
+          },
+          {
+            "name": "Michael Ni",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Ni-Michael",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-ni-michael-profile-20261203",
+            "facultyId": "hku-sph-ni-michael"
+          },
+          {
+            "name": "Željko Pedišić",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Pedisic-Zeljko",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-pedisic-zeljko-profile-20261203",
+            "facultyId": "hku-sph-pedisic-zeljko"
+          },
+          {
+            "name": "Lit Man Leo Poon",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Poon-Lit-Man-Leo",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-poon-lit-man-leo-profile-20261203",
+            "facultyId": "hku-sph-poon-lit-man-leo"
+          },
+          {
+            "name": "Ming Fai Parco Siu",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Siu-Ming-Fai-Parco",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-siu-ming-fai-parco-profile-20261203",
+            "facultyId": "hku-sph-siu-ming-fai-parco"
+          },
+          {
+            "name": "Linwei Tian",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Tian-Linwei",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-tian-linwei-profile-20261203",
+            "facultyId": "hku-sph-tian-linwei"
+          },
+          {
+            "name": "Kam Lun Tim Tsang",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Tsang-Kam-Lun-Tim",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-tsang-kam-lun-tim-profile-20261203",
+            "facultyId": "hku-sph-tsang-kam-lun-tim"
+          },
+          {
+            "name": "Sook San Wong",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Wong-Sook-San",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-wong-sook-san-profile-20261203",
+            "facultyId": "hku-sph-wong-sook-san"
+          },
+          {
+            "name": "Peng Wu",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Wu-Peng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-wu-peng-profile-20261203",
+            "facultyId": "hku-sph-wu-peng"
+          },
+          {
+            "name": "Tsz Kei Joseph Wu",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Wu-Tsz-Kei-Joseph",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-wu-tsz-kei-joseph-profile-20261203",
+            "facultyId": "hku-sph-wu-tsz-kei-joseph"
+          },
+          {
+            "name": "Hui Ling Yen",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Yen-Hui-Ling",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-yen-hui-ling-profile-20261203",
+            "facultyId": "hku-sph-yen-hui-ling"
+          },
+          {
+            "name": "Kwan Yuk Jacqueline Yuen",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Yuen-Kwan-Yuk-Jacqueline",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-yuen-kwan-yuk-jacqueline-profile-20261203",
+            "facultyId": "hku-sph-yuen-kwan-yuk-jacqueline"
+          },
+          {
+            "name": "Mark Zanin",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Zanin-Mark",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-zanin-mark-profile-20261203",
+            "facultyId": "hku-sph-zanin-mark"
+          },
+          {
+            "name": "Tong Zhang",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Zhang-Tong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-zhang-tong-profile-20261203",
+            "facultyId": "hku-sph-zhang-tong"
+          },
+          {
+            "name": "Jie Jane Zhao",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Zhao-Jie-Jane",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-zhao-jie-jane-profile-20261203",
+            "facultyId": "hku-sph-zhao-jie-jane"
+          },
+          {
+            "name": "Jiandong Zhou",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Zhou-Jiandong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-zhou-jiandong-profile-20261203",
+            "facultyId": "hku-sph-zhou-jiandong"
+          },
+          {
+            "name": "Huachen Maria Zhu",
+            "directoryPosition": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+            "profileUrl": "https://sph.hku.hk/en/Biography/Zhu-Huachen-Maria",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sph-zhu-huachen-maria-profile-20261203",
+            "facultyId": "hku-sph-zhu-huachen-maria"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "公共卫生学院（School of Public Health）· Academic Staff",
+      "url": "https://sph.hku.hk/en/Faculty-And-Staff/Academic-Staff",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "scopeNote": "全部 36 位教职人员逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hku-sph-ali-sheikh-taslim",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Sheikh Taslim Ali",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Ali-Sheikh-Taslim",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Ali-Sheikh-Taslim",
+      "summary": "官网研究/简介：Professor Sheikh Taslim Ali joined the School of Public Health in 2015. He is an Assistant Professor in the Division of Epidemiology and Biostatistics at the School of Public Health of The University of Hong Kong, and a Visiting Researcher ",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hku-sph-ali-sheikh-taslim-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-ali-sheikh-taslim-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-ali-sheikh-taslim-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-bishai-david-makram",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "David Makram Bishai",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Bishai-David-Makram",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Bishai-David-Makram",
+      "summary": "官网研究/简介：Professor David Bishai is a Clinical Professor in Public Health at the School of Public Health, The University of Hong Kong. He served as Director of the School from 2023 to 2026. Prior to joining HKU, Professor Bishai had served as Profess",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sph-bishai-david-makram-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-bishai-david-makram-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-bishai-david-makram-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-chan-chi-wai-michael",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Chi Wai Michael Chan",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Chan-Chi-Wai-Michael",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Chan-Chi-Wai-Michael",
+      "summary": "官网研究/简介：Professor Michael Chan received his PhD degree in Medical Science from the Chinese University of Hong Kong, followed by the post-doctoral fellowships in influenza virus and infectious diseases at the University of Hong Kong in 2004. Profess",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sph-chan-chi-wai-michael-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-chan-chi-wai-michael-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-chan-chi-wai-michael-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-chan-siu-chee-sophia",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Siu Chee Sophia Chan",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Chan-Siu-Chee-Sophia",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Chan-Siu-Chee-Sophia",
+      "summary": "官网研究/简介：Professor Sophia Chan is currently a Professor and Director of the Primary Health Care Academy at The University of Hong Kong (HKU), and serves as the Head of the World Health Organization Collaborating Centre for Health and Nursing Workfor",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sph-chan-siu-chee-sophia-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-chan-siu-chee-sophia-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-chan-siu-chee-sophia-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-chen-shaun-shanquan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Shaun Shanquan Chen",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Chen-Shaun-Shanquan",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Chen-Shaun-Shanquan",
+      "summary": "官网研究/简介：Professor Chen Shanquan Shaun is an Assistant Professor in the Division of Community Medicine and Public Health Practice, School of Public Health at the University of Hong Kong, and an Extraordinary Associate Professor at Stellenbosch Unive",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sph-chen-shaun-shanquan-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-chen-shaun-shanquan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-chen-shaun-shanquan-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-chung-pui-hong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Pui Hong Chung",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Chung-Pui-Hong",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Chung-Pui-Hong",
+      "summary": "官网研究/简介：Professor Chung was a King Edward VII scholar graduated from The University of Hong Kong. During his student years, he was an active member of the St John’s College; he also served firstly as Sports Captain, then later as Chairperson of the",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sph-chung-pui-hong-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-chung-pui-hong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-chung-pui-hong-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-cowling-benjamin-john",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Benjamin John Cowling",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Cowling-Benjamin-John",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Cowling-Benjamin-John",
+      "summary": "官网研究/简介：Professor Benjamin Cowling joined the School of Public Health (SPH) at HKU in 2004. Prior to moving to Hong Kong, he graduated with a PhD in medical statistics at the University of Warwick (UK) in 2003, and spent a year as a postdoc at Impe",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hku-sph-cowling-benjamin-john-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-cowling-benjamin-john-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-cowling-benjamin-john-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-danijela-gasevic",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Danijela Gasevic",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Danijela-Gasevic",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Danijela-Gasevic",
+      "summary": "官网研究/简介：Professor Danijela Gasevic, MD, PhD, is a Professor of Practice jointly appointed by the School of Public Health (host department) and the Bau Institute of Medical & Health Sciences Education at the LKS Faculty of Medicine, The University o",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sph-danijela-gasevic-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-danijela-gasevic-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-danijela-gasevic-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-deharo-eric",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Eric Deharo",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Deharo-Eric",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Deharo-Eric",
+      "summary": "官网研究/简介：Professor Eric Deharo holds a Doctorate in Pharmacy and a PhD in Parasitology. He recently has served as a Research Director and representative of the French National Research Institute for Sustainable Development (IRD) in Laos. His work ha",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sph-deharo-eric-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-deharo-eric-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-deharo-eric-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-dhanasekaran-vijaykrishna",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Vijaykrishna Dhanasekaran",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Dhanasekaran-Vijaykrishna",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Dhanasekaran-Vijaykrishna",
+      "summary": "官网研究/简介：Professor Vijaykrishna Dhanasekaran is a faculty member at the School of Public Health (SPH) at HKU, where he leads the Pathogen Evolution Lab. Prior to joining SPH in 2020, he held faculty positions at Duke-NUS Medical School in Singapore ",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sph-dhanasekaran-vijaykrishna-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-dhanasekaran-vijaykrishna-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-dhanasekaran-vijaykrishna-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-espinoza-manuel-antonio",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Manuel Antonio Espinoza",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Espinoza-Manuel-Antonio",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Espinoza-Manuel-Antonio",
+      "summary": "官网研究/简介：Professor Manuel Espinoza is Associate Professor of the Division of Health Economics, Policy and Management in the School of Public Health. He holds a medical doctor degree and a MSc in Epidemiology, both from Pontificia Universidad Catolic",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hku-sph-espinoza-manuel-antonio-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-espinoza-manuel-antonio-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-espinoza-manuel-antonio-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-grepin-karen",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Karen Grepin",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Grepin-Karen",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Grepin-Karen",
+      "summary": "官网研究/简介：Professor Karen A. Grépin was appointed as an Associate Professor at the School of Public Health at the University of Hong Kong in 2020. Previously, she was the Canada Research Chair in Global Health Policy and Evaluation at Wilfrid Laurier",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sph-grepin-karen-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-grepin-karen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-grepin-karen-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-guan-yi",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Yi Guan",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Guan-Yi",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Guan-Yi",
+      "summary": "官网研究/简介：Professor Yi Guan is the Director of the State Key Laboratory of Emerging Infectious Diseases, The University of Hong Kong. His research focuses on the ecology, evolution and pathogenesis of influenza and other emerging respiratory viruses.",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sph-guan-yi-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-guan-yi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-guan-yi-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-hui-pui-yan-kenrie",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Pui Yan Kenrie Hui",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Hui-Pui-Yan-Kenrie",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Hui-Pui-Yan-Kenrie",
+      "summary": "官网研究/简介：Professor Kenrie Hui received her Ph.D. from the Department of Microbiology in The University of Hong Kong, and her postdoctoral training at Centre of Influenza Research, School of Public Health, The University of Hong Kong. Since her Ph.D.",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sph-hui-pui-yan-kenrie-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-hui-pui-yan-kenrie-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-hui-pui-yan-kenrie-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-ip-kai-ming-dennis",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Kai Ming Dennis Ip",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Ip-Kai-Ming-Dennis",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Ip-Kai-Ming-Dennis",
+      "summary": "官网研究/简介：Professor Dennis Ip is Clinical Professor of Practice and Head of the Division of Community Medicine and Public Health Practice in the School of Public Health, LKS Faculty of Medicine at the University of Hong Kong. Professor Ip studied med",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hku-sph-ip-kai-ming-dennis-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-ip-kai-ming-dennis-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-ip-kai-ming-dennis-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-kim-youngwon",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Youngwon Kim",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Kim-Youngwon",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Kim-Youngwon",
+      "summary": "官网研究/简介：Professor Youngwon Kim is Associate Professor (tenured) in the School of Public Health, Li Ka Shing Faculty of Medicine, at the University of Hong Kong (HKU). Professor Kim received his post-doctoral training in the MRC Epidemiology Unit (n",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hku-sph-kim-youngwon-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-kim-youngwon-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-kim-youngwon-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-lam-tsan-yuk-tommy",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Tsan Yuk Tommy Lam",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Lam-Tsan-Yuk-Tommy",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Lam-Tsan-Yuk-Tommy",
+      "summary": "官网研究/简介：Professor Tommy Lam received his BSc (Bioinformatics) and PhD (Molecular Virology) in The University of Hong Kong, and had postdoctoral training in Pennsylvania State University and University of Oxford. His main research interest is the ev",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sph-lam-tsan-yuk-tommy-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-lam-tsan-yuk-tommy-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-lam-tsan-yuk-tommy-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-lam-wing-tak-wendy",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Wing Tak Wendy Lam",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Lam-Wing-Tak-Wendy",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Lam-Wing-Tak-Wendy",
+      "summary": "官网研究/简介：Professor Wendy WT Lam is an Associate Professor and Head of the Division of Behavioural Sciences at the School of Public Health, The University of Hong Kong, and also serves as the MPH (Master of Public Health) Programme Director. She is t",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sph-lam-wing-tak-wendy-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-lam-wing-tak-wendy-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-lam-wing-tak-wendy-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-montero-david",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Montero David",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Montero-David",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Montero-David",
+      "summary": "官网研究/简介：Professor David Montero joined the School of Public Health at the University of Hong Kong in 2020 and holds a joint appointment with the Department of Medicine in the School of Clinical Medicine, which serves as his host department. His res",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sph-montero-david-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-montero-david-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-montero-david-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-ni-michael",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Michael Ni",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Ni-Michael",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Ni-Michael",
+      "summary": "官网研究/简介：Professor Michael Ni is currently Clinical Associate Professor in the Division of Community Medicine and Public Health Practice at the School of Public Health. He trained in internal medicine at Queen Mary Hospital, pursued postgraduate stu",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sph-ni-michael-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-ni-michael-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-ni-michael-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-pedisic-zeljko",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Željko Pedišić",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Pedisic-Zeljko",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Pedisic-Zeljko",
+      "summary": "官网研究/简介：Professor Željko Pedišić has joined the School of Public Health of the University of Hong Kong after 19 years of service at the University of Graz (Postdoctoral Research Fellow), University of Sydney (Postdoctoral Research Fellow), Universi",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sph-pedisic-zeljko-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-pedisic-zeljko-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-pedisic-zeljko-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-poon-lit-man-leo",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Lit Man Leo Poon",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Poon-Lit-Man-Leo",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Poon-Lit-Man-Leo",
+      "summary": "官网研究/简介：Professor Poon, a virologist and public health scientist, received his doctoral training at the Sir William Dunn School of Pathology at the University of Oxford. After graduating, he returned to Hong Kong to work as a postdoctoral fellow at",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sph-poon-lit-man-leo-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-poon-lit-man-leo-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-poon-lit-man-leo-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-siu-ming-fai-parco",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Ming Fai Parco Siu",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Siu-Ming-Fai-Parco",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Siu-Ming-Fai-Parco",
+      "summary": "官网研究/简介：Professor Parco Siu joined the School of Public Health at the University of Hong Kong in 2017. He obtained his PhD training in exercise physiology at West Virginia University School of Medicine followed by postdoctoral training at Harvard M",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sph-siu-ming-fai-parco-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-siu-ming-fai-parco-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-siu-ming-fai-parco-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-tian-linwei",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Linwei Tian",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Tian-Linwei",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Tian-Linwei",
+      "summary": "官网研究/简介：Professor Tian Linwei is an environmental epidemiologist working on three main research topics: The lung cancer epidemic in Xuan Wei, China, and its relation to indoor coal smoke Professor Tian studies the lung cancer epidemic in rural Xuan",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-sph-tian-linwei-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-tian-linwei-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-tian-linwei-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-tsang-kam-lun-tim",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Kam Lun Tim Tsang",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Tsang-Kam-Lun-Tim",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Tsang-Kam-Lun-Tim",
+      "summary": "官网研究/简介：Professor Tim Tsang obtained his BSc (Mathematics) and MPhil (Mathematics) from The Hong Kong University of Science and Technology, and PhD (Public Health) from The University of Hong Kong. After graduation, he spent three years as a postdo",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hku-sph-tsang-kam-lun-tim-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-tsang-kam-lun-tim-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-tsang-kam-lun-tim-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-wong-sook-san",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Sook San Wong",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Wong-Sook-San",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Wong-Sook-San",
+      "summary": "官网研究/简介：Professor Wong obtained her PhD in molecular virology, working on dengue virus, from the Department of Microbiology and Immunology at the University of Melbourne, Australia. She subsequently completed her postdoctoral training at the St. Ju",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sph-wong-sook-san-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-wong-sook-san-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-wong-sook-san-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-wu-peng",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Peng Wu",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Wu-Peng",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Wu-Peng",
+      "summary": "官网研究/简介：Professor Peng Wu was originally trained in clinical medicine in China and later graduated with a PhD from the School of Public Health of the University of Hong Kong. She is responsible for an introductory module in infectious diseases in t",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sph-wu-peng-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-wu-peng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-wu-peng-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-wu-tsz-kei-joseph",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Tsz Kei Joseph Wu",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Wu-Tsz-Kei-Joseph",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Wu-Tsz-Kei-Joseph",
+      "summary": "官网研究/简介：Professor Joseph Wu is a professor in the School of Public Health. He specialises in mathematical and statistical modelling of diseases. His research aim is to develop practical analytics and strategies for disease control and prevention. H",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hku-sph-wu-tsz-kei-joseph-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-wu-tsz-kei-joseph-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-wu-tsz-kei-joseph-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-yen-hui-ling",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Hui Ling Yen",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Yen-Hui-Ling",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Yen-Hui-Ling",
+      "summary": "官网研究/简介：Professor Hui-Ling Yen received her Ph.D. in Epidemiological Science from The University of Michigan, Ann Arbor followed by her postdoctoral training at St. Jude Children’s Research Hospital, Memphis, TN. Her research interests focus on und",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sph-yen-hui-ling-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-yen-hui-ling-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-yen-hui-ling-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-yuen-kwan-yuk-jacqueline",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Kwan Yuk Jacqueline Yuen",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Yuen-Kwan-Yuk-Jacqueline",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Yuen-Kwan-Yuk-Jacqueline",
+      "summary": "官网研究/简介：Professor Jacqueline Yuen joined the University of Hong Kong as Clinical Assistant Professor at the School of Clinical Medicine in 2019. She is jointly appointed by the HKU Department of Medicine and School of Public Health. Professor Yuen ",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sph-yuen-kwan-yuk-jacqueline-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-yuen-kwan-yuk-jacqueline-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-yuen-kwan-yuk-jacqueline-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-zanin-mark",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Mark Zanin",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Zanin-Mark",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Zanin-Mark",
+      "summary": "官网研究/简介：Professor Zanin received his PhD in Microbiology from Monash University in Melbourne, Australia and underwent postdoctoral training in influenza virology at St. Jude Children’s Research Hospital in Memphis, TN, USA with Dr Robert Webster an",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sph-zanin-mark-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-zanin-mark-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-zanin-mark-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-zhang-tong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Tong Zhang",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Zhang-Tong",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Zhang-Tong",
+      "summary": "官网研究/简介：Professor Zhang Tong is a Chair Professor of Environmental Engineering in Environmental Microbiome Engineering and Biotechnology Laboratory, Department of Civil Engineering, at The University of Hong Kong (HKU). He got his Bachelor and Mast",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-sph-zhang-tong-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-zhang-tong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-zhang-tong-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-zhao-jie-jane",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Jie Jane Zhao",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Zhao-Jie-Jane",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Zhao-Jie-Jane",
+      "summary": "官网研究/简介：Professor Jie Zhao joined the School of Public Health at HKU in 2015. She obtained Bachelor of Medicine at Capital Medical University with Distinction in 2009, Master of Medicine at Department of Nutrition and Food Hygiene, School of Public",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sph-zhao-jie-jane-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-zhao-jie-jane-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-zhao-jie-jane-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-zhou-jiandong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Jiandong Zhou",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Zhou-Jiandong",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Zhou-Jiandong",
+      "summary": "官网研究/简介：Professor Zhou was jointly appointed by the Department of Family Medicine and Primary Care (host department), the Department of Pharmacology and Pharmacy, and the School of Public Health at the HKU LKS Faculty of Medicine in 2024. He earned",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-sph-zhou-jiandong-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-zhou-jiandong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-zhou-jiandong-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-sph-zhu-huachen-maria",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Huachen Maria Zhu",
+      "department": "公共卫生学院（School of Public Health）",
+      "directoryRole": "Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology",
+      "profileUrl": "https://sph.hku.hk/en/Biography/Zhu-Huachen-Maria",
+      "reviewedProfileUrl": "https://sph.hku.hk/en/Biography/Zhu-Huachen-Maria",
+      "summary": "官网研究/简介：Professor Huachen Zhu is a tenured Associate Professor at The University of Hong Kong (HKU) and an Adjunct Professor at the Shantou University (STU). She serves as Associate Director of the Joint Institute of Virology (STU/HKU) and the Stat",
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sph-zhu-huachen-maria-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-zhu-huachen-maria-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sph-zhu-huachen-maria-profile-20261203"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching & Learning Undergraduate Bachelor of Arts and Sciences in Global Health and Development Minor in Kinesiology（具体硕博指导资格须以港大医学院及研究生院确认为准）。"
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "hku-cds-census-037",
+      "sourceIds": [
+        "hku-sph-kong-lingkai-profile-20261203",
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sph-acstaff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sph-kong-lingkai-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "researchKeywords": [
+        "Featured"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能"
+      ]
+    }
+  ]
+}
