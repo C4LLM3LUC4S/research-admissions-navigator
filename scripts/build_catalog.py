@@ -4639,6 +4639,16 @@ def build_catalog():
     }
     add_unit_followups(catalog, hku_aem)
 
+    hku_dc = load("hku-dentistry-cds-entrances-20261203.json")
+    for supplied in hku_dc["providedEntries"]:
+        assert supplied["unitId"] in hku_dc["collegeUnitIds"]
+        unit = next(u for u in hku_overview["units"] if u["id"] == supplied["unitId"])
+        child = next(c for c in unit["children"] if c["name"] == supplied["childName"])
+        entries = child.setdefault("providedEntries", [])
+        assert not any(e["url"] == supplied["entry"]["url"] for e in entries), "Duplicate supplied entrance"
+        entries.append(supplied["entry"])
+    add_unit_followups(catalog, hku_dc)
+
     return catalog
 
 

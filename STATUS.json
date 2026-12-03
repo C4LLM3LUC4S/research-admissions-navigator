@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a63",
-  "stage": "alpha63_hku_arts_edu_med_entrances",
+  "version": "0.1.0a64",
+  "stage": "alpha64_hku_dentistry_cds_entrances",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -10,14 +10,14 @@
     "programme_or_route_cards": 192,
     "degree_routes": 326,
     "faculty": 2691,
-    "official_sources": 4505,
+    "official_sources": 4511,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
     "official_directory_entries": 158,
     "teacher_linked_sources": 963,
-    "total_sources": 5444,
+    "total_sources": 5450,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,10 +502,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "接通港大文学院四个下属学院官网（佛学研究中心官方地址已接入，匿名读取 403 留待另核）。",
-    "接通港大教育学院全部四个学术单位（LALE、HCLD、MST、SCAPE）与港大李嘉诚医学院全部七个下属学院及学系官网（生物医学工程学院复用既有核读记录）。"
+    "接通港大牙医学院全部五个学部官方入口（口腔颌面外科、牙周病学及种植牙科为独立学部页；其余三个学部指向学院学部总览共用页对应锚点）。",
+    "港大理学院关联的计算与数据科学学院（CDS）继续沿用既有主站核读记录；至此七校 235 条下属/关联单位中 224 条具备可读官方正文。"
   ],
-  "catalogue_snapshot": "sha256:657dfa957c7a31923ec2c96f27418e1c1e891bf90cf0648a50f27e000b71e661",
+  "catalogue_snapshot": "sha256:0dd0eeff558184e076a06864c34d037c7e34721c5cf8b9df1c1fc7fdeccab891",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,

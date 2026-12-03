@@ -312386,6 +312386,143 @@
         "https://sph.hku.hk/en/Faculty-And-Staff/Academic-Staff",
         "https://sph.hku.hk/en/Teaching-and-Learning/Research-Postgraduate"
       ]
+    },
+    {
+      "id": "hku-dentistry-faculty-page-20261203",
+      "title": "港大牙医学院校级介绍页",
+      "url": "https://www.hku.hk/en/academics/faculties/dentistry",
+      "originalUrl": "https://www.hku.hk/en/academics/faculties/dentistry",
+      "retrievedUrl": "https://www.hku.hk/en/academics/faculties/dentistry",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ed22c69a8a23ab4b1de31014573f0b3332466938a4f276a35b738da3f8fc6057",
+      "scope": "官网单页正文及其提供的五个牙医学学部官方页面链接。",
+      "claims": [
+        "港大牙医学院校级介绍页提供全部五个学部的官方链接（其中两个有独立学部页，三个指向学院学部总览页对应锚点）。"
+      ],
+      "knownIssues": [
+        "完整师资名录、指导资格与当期申请要求需到学院师资与研究型研究生页面另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://facdent.hku.hk/about/organization-divisions.php#aos",
+        "https://facdent.hku.hk/division/omfs/",
+        "https://facdent.hku.hk/about/organization-divisions.php#paedo-ortho",
+        "https://facdent.hku.hk/division/perio/",
+        "https://facdent.hku.hk/about/organization-divisions.php#rds"
+      ]
+    },
+    {
+      "id": "hku-dent-omfs-home-20261203",
+      "title": "港大牙医学院口腔颌面外科学部官网",
+      "url": "https://facdent.hku.hk/division/omfs/",
+      "originalUrl": "https://facdent.hku.hk/division/omfs/",
+      "retrievedUrl": "https://facdent.hku.hk/division/omfs/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "09af0ac6f4faece3c9efee0767439cd3366240f637dce9cc9daefc457c54fa7d",
+      "providedBySourceId": "hku-dentistry-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与研究型研究生入口。",
+      "claims": [
+        "口腔颌面外科学部官网已读，提供牙医学院教授级及学术人员名录与研究型研究生入口。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://facdent.hku.hk/people/professoriate-staff/",
+        "https://facdent.hku.hk/learning/research-postgraduate.php"
+      ]
+    },
+    {
+      "id": "hku-dent-perio-home-20261203",
+      "title": "港大牙医学院牙周病学及种植牙科学部官网",
+      "url": "https://facdent.hku.hk/division/perio/",
+      "originalUrl": "https://facdent.hku.hk/division/perio/",
+      "retrievedUrl": "https://facdent.hku.hk/division/perio/",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8cfa9ed0c2e52d8383679ce8eba894df400ae8fc20942b66c105a9ca21375c2d",
+      "providedBySourceId": "hku-dentistry-faculty-page-20261203",
+      "scope": "官网单页正文及其提供的师资与研究型研究生入口。",
+      "claims": [
+        "牙周病学及种植牙科学部官网已读，提供牙医学院教授级及学术人员名录与研究型研究生入口。"
+      ],
+      "knownIssues": [
+        "导师指导资格、完整名录与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://facdent.hku.hk/people/professoriate-staff/",
+        "https://facdent.hku.hk/learning/research-postgraduate.php"
+      ]
+    },
+    {
+      "id": "hku-dent-aos-shared-20261203",
+      "title": "港大牙医学院学部总览页（应用口腔科学及社区牙科护理锚点）",
+      "url": "https://facdent.hku.hk/about/organization-divisions.php#aos",
+      "originalUrl": "https://facdent.hku.hk/about/organization-divisions.php#aos",
+      "retrievedUrl": "https://facdent.hku.hk/about/organization-divisions.php",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0f5741fb2c2add0caf3c0a242bbe1e00a5a4efa0cad66dd0854a755952d77b09",
+      "scope": "牙医学院学部总览共用页面正文及其提供的师资与研究型研究生入口。",
+      "claims": [
+        "应用口腔科学及社区牙科护理学部在牙医学院学部总览页中对应 #aos 锚点，页面提供学院师资与研究型研究生入口。"
+      ],
+      "knownIssues": [
+        "该学部与儿童齿科及矫齿、修复齿科共用同一学院学部总览页；完整师资与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://facdent.hku.hk/people/professoriate-staff/",
+        "https://facdent.hku.hk/learning/research-postgraduate.php"
+      ]
+    },
+    {
+      "id": "hku-dent-paedo-shared-20261203",
+      "title": "港大牙医学院学部总览页（儿童齿科及矫齿学锚点）",
+      "url": "https://facdent.hku.hk/about/organization-divisions.php#paedo-ortho",
+      "originalUrl": "https://facdent.hku.hk/about/organization-divisions.php#paedo-ortho",
+      "retrievedUrl": "https://facdent.hku.hk/about/organization-divisions.php",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0f5741fb2c2add0caf3c0a242bbe1e00a5a4efa0cad66dd0854a755952d77b09",
+      "scope": "牙医学院学部总览共用页面正文及其提供的师资与研究型研究生入口。",
+      "claims": [
+        "儿童齿科及矫齿学学部在牙医学院学部总览页中对应 #paedo-ortho 锚点，页面提供学院师资与研究型研究生入口。"
+      ],
+      "knownIssues": [
+        "该学部与应用口腔科学、修复齿科共用同一学院学部总览页；完整师资与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://facdent.hku.hk/people/professoriate-staff/",
+        "https://facdent.hku.hk/learning/research-postgraduate.php"
+      ]
+    },
+    {
+      "id": "hku-dent-rds-shared-20261203",
+      "title": "港大牙医学院学部总览页（修复齿科学锚点）",
+      "url": "https://facdent.hku.hk/about/organization-divisions.php#rds",
+      "originalUrl": "https://facdent.hku.hk/about/organization-divisions.php#rds",
+      "retrievedUrl": "https://facdent.hku.hk/about/organization-divisions.php",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_scoped_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0f5741fb2c2add0caf3c0a242bbe1e00a5a4efa0cad66dd0854a755952d77b09",
+      "scope": "牙医学院学部总览共用页面正文及其提供的师资与研究型研究生入口。",
+      "claims": [
+        "修复齿科学学部在牙医学院学部总览页中对应 #rds 锚点，页面提供学院师资与研究型研究生入口。"
+      ],
+      "knownIssues": [
+        "该学部与应用口腔科学、儿童齿科及矫齿共用同一学院学部总览页；完整师资与当期申请要求需另行核查。"
+      ],
+      "discoveredLinks": [
+        "https://facdent.hku.hk/people/professoriate-staff/",
+        "https://facdent.hku.hk/learning/research-postgraduate.php"
+      ]
     }
   ],
   "funding": [
@@ -346575,7 +346712,20 @@
               ],
               "parentEvidenceStatus": "body_read",
               "supervisionEligibility": "unknown",
-              "availability": "unknown"
+              "availability": "unknown",
+              "providedEntries": [
+                {
+                  "label": "学院页面列出的学部官方入口",
+                  "url": "https://facdent.hku.hk/about/organization-divisions.php#aos",
+                  "bodyStatus": "not_read",
+                  "sourceIds": [
+                    "hku-dentistry-faculty-page-20261203"
+                  ],
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown",
+                  "note": "该网址来自已读的港大牙医学院校级介绍页；目标页面正文核读另见后续记录。"
+                }
+              ]
             },
             {
               "name": "Oral & Maxillofacial Surgery",
@@ -346598,7 +346748,20 @@
               ],
               "parentEvidenceStatus": "body_read",
               "supervisionEligibility": "unknown",
-              "availability": "unknown"
+              "availability": "unknown",
+              "providedEntries": [
+                {
+                  "label": "学院页面列出的学部官方入口",
+                  "url": "https://facdent.hku.hk/division/omfs/",
+                  "bodyStatus": "not_read",
+                  "sourceIds": [
+                    "hku-dentistry-faculty-page-20261203"
+                  ],
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown",
+                  "note": "该网址来自已读的港大牙医学院校级介绍页；目标页面正文核读另见后续记录。"
+                }
+              ]
             },
             {
               "name": "Paediatric Dentistry & Orthodontics",
@@ -346621,7 +346784,20 @@
               ],
               "parentEvidenceStatus": "body_read",
               "supervisionEligibility": "unknown",
-              "availability": "unknown"
+              "availability": "unknown",
+              "providedEntries": [
+                {
+                  "label": "学院页面列出的学部官方入口",
+                  "url": "https://facdent.hku.hk/about/organization-divisions.php#paedo-ortho",
+                  "bodyStatus": "not_read",
+                  "sourceIds": [
+                    "hku-dentistry-faculty-page-20261203"
+                  ],
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown",
+                  "note": "该网址来自已读的港大牙医学院校级介绍页；目标页面正文核读另见后续记录。"
+                }
+              ]
             },
             {
               "name": "Periodontology & Implant Dentistry",
@@ -346644,7 +346820,20 @@
               ],
               "parentEvidenceStatus": "body_read",
               "supervisionEligibility": "unknown",
-              "availability": "unknown"
+              "availability": "unknown",
+              "providedEntries": [
+                {
+                  "label": "学院页面列出的学部官方入口",
+                  "url": "https://facdent.hku.hk/division/perio/",
+                  "bodyStatus": "not_read",
+                  "sourceIds": [
+                    "hku-dentistry-faculty-page-20261203"
+                  ],
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown",
+                  "note": "该网址来自已读的港大牙医学院校级介绍页；目标页面正文核读另见后续记录。"
+                }
+              ]
             },
             {
               "name": "Restorative Dental Sciences",
@@ -346667,7 +346856,20 @@
               ],
               "parentEvidenceStatus": "body_read",
               "supervisionEligibility": "unknown",
-              "availability": "unknown"
+              "availability": "unknown",
+              "providedEntries": [
+                {
+                  "label": "学院页面列出的学部官方入口",
+                  "url": "https://facdent.hku.hk/about/organization-divisions.php#rds",
+                  "bodyStatus": "not_read",
+                  "sourceIds": [
+                    "hku-dentistry-faculty-page-20261203"
+                  ],
+                  "availability": "unknown",
+                  "supervisionEligibility": "unknown",
+                  "note": "该网址来自已读的港大牙医学院校级介绍页；目标页面正文核读另见后续记录。"
+                }
+              ]
             }
           ],
           "staffEntries": [],
@@ -400034,6 +400236,156 @@
       "organizationComplete": false,
       "facultyComplete": false,
       "nextEntries": []
+    },
+    {
+      "url": "https://facdent.hku.hk/division/omfs/",
+      "retrievedUrl": "https://facdent.hku.hk/division/omfs/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "09af0ac6f4faece3c9efee0767439cd3366240f637dce9cc9daefc457c54fa7d",
+      "sourceIds": [
+        "hku-dent-omfs-home-20261203"
+      ],
+      "summary": "口腔颌面外科学部官网已读，提供学院教授级及学术人员名录与研究型研究生入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "牙医学院教授级及学术人员",
+          "url": "https://facdent.hku.hk/people/professoriate-staff/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "牙医学院研究型研究生",
+          "url": "https://facdent.hku.hk/learning/research-postgraduate.php",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://facdent.hku.hk/division/perio/",
+      "retrievedUrl": "https://facdent.hku.hk/division/perio/",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8cfa9ed0c2e52d8383679ce8eba894df400ae8fc20942b66c105a9ca21375c2d",
+      "sourceIds": [
+        "hku-dent-perio-home-20261203"
+      ],
+      "summary": "牙周病学及种植牙科学部官网已读，提供学院教授级及学术人员名录与研究型研究生入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "牙医学院教授级及学术人员",
+          "url": "https://facdent.hku.hk/people/professoriate-staff/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "牙医学院研究型研究生",
+          "url": "https://facdent.hku.hk/learning/research-postgraduate.php",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://facdent.hku.hk/about/organization-divisions.php#aos",
+      "retrievedUrl": "https://facdent.hku.hk/about/organization-divisions.php",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0f5741fb2c2add0caf3c0a242bbe1e00a5a4efa0cad66dd0854a755952d77b09",
+      "sourceIds": [
+        "hku-dent-aos-shared-20261203"
+      ],
+      "summary": "应用口腔科学及社区牙科护理学部指向牙医学院学部总览共用页（#aos），已读并提供学院师资与研究型研究生入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "牙医学院教授级及学术人员",
+          "url": "https://facdent.hku.hk/people/professoriate-staff/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "牙医学院研究型研究生",
+          "url": "https://facdent.hku.hk/learning/research-postgraduate.php",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://facdent.hku.hk/about/organization-divisions.php#paedo-ortho",
+      "retrievedUrl": "https://facdent.hku.hk/about/organization-divisions.php",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0f5741fb2c2add0caf3c0a242bbe1e00a5a4efa0cad66dd0854a755952d77b09",
+      "sourceIds": [
+        "hku-dent-paedo-shared-20261203"
+      ],
+      "summary": "儿童齿科及矫齿学学部指向牙医学院学部总览共用页（#paedo-ortho），已读并提供学院师资与研究型研究生入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "牙医学院教授级及学术人员",
+          "url": "https://facdent.hku.hk/people/professoriate-staff/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "牙医学院研究型研究生",
+          "url": "https://facdent.hku.hk/learning/research-postgraduate.php",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
+    },
+    {
+      "url": "https://facdent.hku.hk/about/organization-divisions.php#rds",
+      "retrievedUrl": "https://facdent.hku.hk/about/organization-divisions.php",
+      "checkedAt": "2026-12-03",
+      "bodyStatus": "body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0f5741fb2c2add0caf3c0a242bbe1e00a5a4efa0cad66dd0854a755952d77b09",
+      "sourceIds": [
+        "hku-dent-rds-shared-20261203"
+      ],
+      "summary": "修复齿科学学部指向牙医学院学部总览共用页（#rds），已读并提供学院师资与研究型研究生入口。",
+      "organizationComplete": false,
+      "facultyComplete": false,
+      "nextEntries": [
+        {
+          "label": "牙医学院教授级及学术人员",
+          "url": "https://facdent.hku.hk/people/professoriate-staff/",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        },
+        {
+          "label": "牙医学院研究型研究生",
+          "url": "https://facdent.hku.hk/learning/research-postgraduate.php",
+          "bodyStatus": "not_read",
+          "availability": "unknown",
+          "supervisionEligibility": "unknown"
+        }
+      ]
     }
   ],
   "academicUnitNotes": [
@@ -400279,5 +400631,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:657dfa957c7a31923ec2c96f27418e1c1e891bf90cf0648a50f27e000b71e661"
+  "snapshotId": "sha256:0dd0eeff558184e076a06864c34d037c7e34721c5cf8b9df1c1fc7fdeccab891"
 }
