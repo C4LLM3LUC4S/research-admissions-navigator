@@ -83,7 +83,7 @@ def add_cityu_college_entrances(catalog, overview, batch):
         source = source_by_id[followup["sourceIds"][0]]
         child.setdefault("inventorySourceIds", [homepage["id"]])
         child.setdefault("inventoryListing", dict(
-            name=child["name"], url=source.get("requestedUrl", followup["retrievedUrl"]),
+            name=followup.get("listedName", child["name"]), url=source.get("requestedUrl", followup["retrievedUrl"]),
             sourceIds=child["inventorySourceIds"],
         ))
         child["supervisionEligibility"] = child["availability"] = "unknown"
@@ -724,6 +724,8 @@ def build_catalog():
                      "cityu-business-class-entrances-20261203.json"):
         for college_entrances in load(filename):
             add_cityu_college_entrances(catalog, cityu_overview, college_entrances)
+    jcc_entrances = load("cityu-jcc-research-entrances-20261203.json")
+    add_cityu_college_entrances(catalog, cityu_overview, jcc_entrances)
     cityu_cbm["staffEntries"].extend(
         dict(entry, enumerationComplete=False, teacherProfilesTotal=None, profileLeads=[])
         for entry in cityu_bme["staffEntries"]
@@ -4371,6 +4373,30 @@ def build_catalog():
                 "sourceIds": [computing_admission_id],
             })
 
+    jcc_routes = (
+        ("cityu-ph-phd", "传染病及公共卫生学系博士", "required",
+         "学系要求申请前联系相应学科的意向导师讨论拟研究课题，并在申请表填写拟任导师姓名。",
+         "学系列博士培养要求为 14 学分及 SG8001，包括资格报告、资格考试与年度进度评估。",
+         "先联系相关学科的导师，准备课题说明，并按学系要求填写拟任导师姓名。"),
+        ("cityu-vcs-phd", "临床兽医学博士", "unknown",
+         "已核读的学系博士项目页主要列培养安排。申请前是否必须联系导师待核。",
+         "学系列博士培养要求为 14 学分及 SG8001。书面资格考试安排在全日制入学后 10–24 个月或兼读制 20–48 个月，最多可考两次。",
+         "查看学系培养要求，并向学系与研究生院核对申请材料和当期安排。"),
+    )
+    jcc_sources = {source["id"]: source for source in jcc_entrances["sources"]}
+    for pid, name, status, contact, training, action in jcc_routes:
+        source = jcc_sources[pid + "-20261203"]
+        source_ids = [source["id"]]
+        route = program(
+            pid, "cityu", name, ["PhD"], name + "。学系列全日制与兼读制。",
+            status, contact, source_ids, training, source_ids, [], source_ids,
+            "学系官网已确认博士项目，入学轮次与当期名额待核。", cycle=None,
+        )
+        route.update(entryUrl=source["url"], cycleVerified=False, requirements=[dict(
+            label="学系博士培养安排", text=training, action=action, sourceIds=source_ids,
+        )])
+        catalog["programs"].append(route)
+
     for project in catalog["programs"]:
         if project["universityId"] != "cityu" or project.get("cycleVerified") is False:
             continue
@@ -4419,7 +4445,7 @@ def validate_read_receipt(record):
         assert record.get("readMethod") in {"web_reader", "web_tool_actual_body"}
         if record["readMethod"] == "web_reader":
             assert record.get("receiptKind") == "web_reader_returned_text"
-            assert record.get("receiptScope") == "batched_tool_response"
+            assert record.get("receiptScope") in {"batched_tool_response", "single_page_response"}
         assert re.fullmatch("[a-f0-9]{64}", record["readReceiptSha256"])
     else:
         assert re.fullmatch("[a-f0-9]{64}", record["bodySha256"])
@@ -4678,7 +4704,15 @@ def validate(catalog):
             if provider_id := source.get("providedBySourceId"):
                 requested_url = source.get("requestedUrl", source["retrievedUrl"])
                 assert provider_id in sources and requested_url in sources[provider_id]["discoveredLinks"], "Unit URL must be supplied by its parent"
-                assert requested_url.rstrip("/") == source["retrievedUrl"].rstrip("/"), "A changed path needs a separate navigation chain"
+                if requested_url.rstrip("/") != source["retrievedUrl"].rstrip("/"):
+                    origin = urlsplit(requested_url)
+                    destination = urlsplit(source["retrievedUrl"])
+                    assert (
+                        source.get("navigationKind") == "reader_reported_redirect"
+                        and source.get("receiptScope") == "single_page_response"
+                        and origin.scheme == destination.scheme == "https"
+                        and origin.netloc == destination.netloc
+                    ), "A changed path needs an observed same-origin redirect"
         chain = followup.get("unitNavigationChain", [])
         if chain:
             assert sources[chain[0]["sourceId"]]["originalUrl"] == followup["url"]

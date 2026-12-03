@@ -1,23 +1,23 @@
 {
-  "version": "0.1.0a52",
-  "stage": "alpha52_cityu_business_class_entrances",
+  "version": "0.1.0a53",
+  "stage": "alpha53_cityu_jcc_research_entrances",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
   "scope": "七校研究型硕博申请导航；逐校列学院与学系，整理部分教师研究方向及项目要求，持续扩充专业。不是完整导师库。",
   "counts": {
     "universities": 7,
-    "programme_or_route_cards": 188,
-    "degree_routes": 321,
+    "programme_or_route_cards": 190,
+    "degree_routes": 323,
     "faculty": 2691,
-    "official_sources": 4412,
-    "programmes_with_partial_requirements": 186,
-    "requirement_items": 782,
+    "official_sources": 4417,
+    "programmes_with_partial_requirements": 188,
+    "requirement_items": 784,
     "programmes_with_partial_finances": 184,
     "finance_items": 380,
     "official_directory_entries": 158,
     "teacher_linked_sources": 963,
-    "total_sources": 5351,
+    "total_sources": 5356,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -501,10 +501,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "接入港城大商学院和人文社会科学院的十二个直属学系官网。",
-    "院系目录保留旧入口核查记录，并标出可继续查看的师资与研究学位入口。"
+    "接入港城大赛马会动物医学及生命科学院、传染病及公共卫生学系和临床兽医学系的官方入口。",
+    "新增两张博士项目卡，分别显示申请前联系导师的要求和博士培养安排。"
   ],
-  "catalogue_snapshot": "sha256:d1363e7b3cd329f3bfa23e8500de3953be642b75f3cfaad4d078a4de12c1f835",
+  "catalogue_snapshot": "sha256:ce750246df95ef69ae7dc8d23bc42a8ef879bcc6e89226d7d6c5fed087f22e78",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
