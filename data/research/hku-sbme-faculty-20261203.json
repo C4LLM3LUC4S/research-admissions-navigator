@@ -1,0 +1,2429 @@
+{
+  "collegeUnitId": "hku-6",
+  "sources": [
+    {
+      "id": "hku-sbme-people-dir-20261203",
+      "url": "https://sbme.hku.hk/people",
+      "originalUrl": "https://sbme.hku.hk/people",
+      "retrievedUrl": "https://sbme.hku.hk/people",
+      "title": "港大生物医学工程学院（SBME）· People 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7f625be26056b9be8ebffebca56e4852699b1c21080cf0c6ede58891cf6a8c31",
+      "scope": "学院官网 People 页面全部 40 位教职与联聘人员个人页已逐页核读（跨机械/化学/电机/计算/生物医学学院既有档案全部沿用同一 ID 关联更新，无研究表述之助理讲师保留未读）。",
+      "claims": [
+        "官网 People 页面共列 40 位人员，全部官方个人页原始 HTTP 正文已实读核验。"
+      ],
+      "knownIssues": [
+        "名录列名、联聘及讲师身份均不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://sbme.hku.hk/people/jialiu",
+        "https://sbme.hku.hk/people/kevin",
+        "https://sbme.hku.hk/people/michael",
+        "https://sbme.hku.hk/people/joshuaho",
+        "https://sbme.hku.hk/people/shumandersonhocheung",
+        "https://sbme.hku.hk/people/alanwong",
+        "https://sbme.hku.hk/people/martincheung",
+        "https://sbme.hku.hk/people/rio",
+        "https://sbme.hku.hk/people/jiandonghuang",
+        "https://sbme.hku.hk/people/ritotiago",
+        "https://sbme.hku.hk/people/davidshih",
+        "https://sbme.hku.hk/people/wangmin",
+        "https://sbme.hku.hk/people/juliantanner",
+        "https://sbme.hku.hk/people/josephchan",
+        "https://sbme.hku.hk/people/zhouyihao",
+        "https://sbme.hku.hk/people/chencheng",
+        "https://sbme.hku.hk/people/michaelhsin",
+        "https://sbme.hku.hk/people/alice",
+        "https://sbme.hku.hk/people/stephanie",
+        "https://sbme.hku.hk/people/zhangchengfei",
+        "https://sbme.hku.hk/people/philip",
+        "https://sbme.hku.hk/people/jamestsoi",
+        "https://sbme.hku.hk/people/chuzhiqin",
+        "https://sbme.hku.hk/people/xulizhi",
+        "https://sbme.hku.hk/people/edmundyinmunlam",
+        "https://sbme.hku.hk/people/zhangshiming",
+        "https://sbme.hku.hk/people/wangfeifei",
+        "https://sbme.hku.hk/people/leeweining",
+        "https://sbme.hku.hk/people/linyuan",
+        "https://sbme.hku.hk/people/liujun",
+        "https://sbme.hku.hk/people/wuedxuekui",
+        "https://sbme.hku.hk/people/tengjadeleelee",
+        "https://sbme.hku.hk/people/cheungpuiyinjason",
+        "https://sbme.hku.hk/people/linsien",
+        "https://sbme.hku.hk/people/wuzhenqin",
+        "https://sbme.hku.hk/people/russell",
+        "https://sbme.hku.hk/people/ericaann",
+        "https://sbme.hku.hk/people/sloan",
+        "https://sbme.hku.hk/people/chualbert",
+        "https://sbme.hku.hk/people/chanwilson"
+      ]
+    },
+    {
+      "id": "hku-sbme-jialiu-profile-20261203",
+      "url": "https://sbme.hku.hk/people/jialiu",
+      "originalUrl": "https://sbme.hku.hk/people/jialiu",
+      "retrievedUrl": "https://sbme.hku.hk/people/jialiu",
+      "title": "港大生物医学工程学院（SBME）· Jia LIU 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "abfedaef0b103f64f61d96aa9fec59d9af639c676f5b34a67354e8a38c2d8f50",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Professor Jia LIU Programme Director；官网研究概述：Professor Liu received his Ph.D. in Chemistry from Harvard University in 2014 and completed his postdoctoral training at Stanford University in 2018. He joined …"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-kevin-profile-20261203",
+      "url": "https://sbme.hku.hk/people/kevin",
+      "originalUrl": "https://sbme.hku.hk/people/kevin",
+      "retrievedUrl": "https://sbme.hku.hk/people/kevin",
+      "title": "港大生物医学工程学院（SBME）· Kevin K.M. Tsia 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d33335f1bec55bf98f1d370b65643757354c55a52702d28a9f482ef32b04a1d8",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Professor Kevin K；官网研究概述：research interest covers a broad range of subject matters including ultra-fast optical imaging for imaging flow cytometry and cell-based assay high-speed in-viv…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-michael-profile-20261203",
+      "url": "https://sbme.hku.hk/people/michael",
+      "originalUrl": "https://sbme.hku.hk/people/michael",
+      "retrievedUrl": "https://sbme.hku.hk/people/michael",
+      "title": "港大生物医学工程学院（SBME）· Michael Häusser 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9548a4cbbbc5b15ca8c7824d861a2987be1310a27304aa3b3c99e48861da4cb5",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Interim Director Professor Michael Häusser；官网研究概述：Professor Häusser has joined the School of Biomedical Sciences as Director of School of Biomedical Sciences and Interim Director of the School of Biomedical Eng…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-joshuaho-profile-20261203",
+      "url": "https://sbme.hku.hk/people/joshuaho",
+      "originalUrl": "https://sbme.hku.hk/people/joshuaho",
+      "retrievedUrl": "https://sbme.hku.hk/people/joshuaho",
+      "title": "港大生物医学工程学院（SBME）· Joshua Ho 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "99d74c7e8411dd67890117de5e72622ea5c2e6b02c43192f658e00dca25529b9",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Professor HO, Joshua Wing Kei；官网研究概述：Professor Joshua Ho is the Assistant Dean (Innovation & Technology Transfer), Co-Director of Centre for Health AI Research and Translation (CHART), Co-Director …"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-shumandersonhocheung-profile-20261203",
+      "url": "https://sbme.hku.hk/people/shumandersonhocheung",
+      "originalUrl": "https://sbme.hku.hk/people/shumandersonhocheung",
+      "retrievedUrl": "https://sbme.hku.hk/people/shumandersonhocheung",
+      "title": "港大生物医学工程学院（SBME）· SHUM, Anderson Ho Cheung, MH 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e2473db260ac063d700efded9ef4a2827a2e8e3a16ce077d52bfbd2927401719",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Chair Professor in the Department of Mechanical Engineering and the School；官网研究概述：include aqueous two-phase systems, emulsions, biomicrofluidics, biomedical engineering, and soft matter. His work has advanced droplet-based and soft-matter sys…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-alanwong-profile-20261203",
+      "url": "https://sbme.hku.hk/people/alanwong",
+      "originalUrl": "https://sbme.hku.hk/people/alanwong",
+      "retrievedUrl": "https://sbme.hku.hk/people/alanwong",
+      "title": "港大生物医学工程学院（SBME）· Alan Wong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8f63b13a4018b260c93be3675eb7611505a9fae69567d897dd4e6ff1e3b5775d",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Professor WONG, Alan Siu Lun；官网研究概述：We aim to develop and apply enabling technologies in CRISPR-based genome engineering, protein engineering, high-throughput screening, synthetic biology, etc to …"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-martincheung-profile-20261203",
+      "url": "https://sbme.hku.hk/people/martincheung",
+      "originalUrl": "https://sbme.hku.hk/people/martincheung",
+      "retrievedUrl": "https://sbme.hku.hk/people/martincheung",
+      "title": "港大生物医学工程学院（SBME）· Martin Cheung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b4190675eae4de5cd25912e6b298de95deee4f1bbcbdbaa478ace25cef22997e",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Faculty；官网研究概述：research interest in delineating the molecular mechanism of specific motor neuron degeneration caused by the loss of ubiquitously expressed survival motor neuro…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-rio-profile-20261203",
+      "url": "https://sbme.hku.hk/people/rio",
+      "originalUrl": "https://sbme.hku.hk/people/rio",
+      "retrievedUrl": "https://sbme.hku.hk/people/rio",
+      "title": "港大生物医学工程学院（SBME）· Rio 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a093c307ffa9aa7753eae199421debdca08357e61956254821c1c5add53f5548",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Professor SUGIMURA, Rio Ryohichi；官网研究概述：Our vision is to work on the intersection of bioengineering and stem cell biology to invent new tools for understanding and treating immune disorders and cancer…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-jiandonghuang-profile-20261203",
+      "url": "https://sbme.hku.hk/people/jiandonghuang",
+      "originalUrl": "https://sbme.hku.hk/people/jiandonghuang",
+      "retrievedUrl": "https://sbme.hku.hk/people/jiandonghuang",
+      "title": "港大生物医学工程学院（SBME）· Jiandong Huang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "377c5e2ffd92d37fa3b3406e5f439f8df18d3184cc0fb76bcc7a68510e70e1f5",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Faculty；官网研究概述：research focuses on synthetic biology and intracellular transportation."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-ritotiago-profile-20261203",
+      "url": "https://sbme.hku.hk/people/ritotiago",
+      "originalUrl": "https://sbme.hku.hk/people/ritotiago",
+      "retrievedUrl": "https://sbme.hku.hk/people/ritotiago",
+      "title": "港大生物医学工程学院（SBME）· Ritotiago 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b3f7254dbb1603d986a36cc9411602de340be291f84502577b4be6c2a1d0fc39",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Assistant Professor jointly appointed betwe；官网研究概述：Dr. Tiago Rito is an incoming Assistant Professor jointly appointed between the School of Biomedical Sciences and the School of Biomedical Engineering at The Un…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-davidshih-profile-20261203",
+      "url": "https://sbme.hku.hk/people/davidshih",
+      "originalUrl": "https://sbme.hku.hk/people/davidshih",
+      "retrievedUrl": "https://sbme.hku.hk/people/davidshih",
+      "title": "港大生物医学工程学院（SBME）· David Shih 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8134630d31866f87cebad6df0f04dfacfebadd573ecf2ba2cd8d53414ddfcfee",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Professor SHIH, David Jen Hao；官网研究概述：Dr. Shih completed his BSc, MSc, and PhD at the University of Toronto, and he undertook postdoctoral training in the Department of Data Science at Dana-Farber C…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-wangmin-profile-20261203",
+      "url": "https://sbme.hku.hk/people/wangmin",
+      "originalUrl": "https://sbme.hku.hk/people/wangmin",
+      "retrievedUrl": "https://sbme.hku.hk/people/wangmin",
+      "title": "港大生物医学工程学院（SBME）· Wang Min 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "81a13b9a547fd8ad2e2900a532b1972122c4447fdbde3cd845826155a9e42cbe",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Professor Wang, Min Programme Director；官网研究概述：Professor Min Wang is a full professor at The University of Hong Kong (HKU). He earned BSc (1985) and PhD (1991) degrees, both in Materials Science and Engineer…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-juliantanner-profile-20261203",
+      "url": "https://sbme.hku.hk/people/juliantanner",
+      "originalUrl": "https://sbme.hku.hk/people/juliantanner",
+      "retrievedUrl": "https://sbme.hku.hk/people/juliantanner",
+      "title": "港大生物医学工程学院（SBME）· Julian Tanner 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f4e0fa0734069d6a6b3f948a35c4efec18fb98f140459eb3259952eb7a5e27de",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Professor Julian A；官网研究概述：Nucleic Acid Engineering Chemical Biology Student Learning ​ Research Description Julian's research field is chemical biology, with a particular focus on direct…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-josephchan-profile-20261203",
+      "url": "https://sbme.hku.hk/people/josephchan",
+      "originalUrl": "https://sbme.hku.hk/people/josephchan",
+      "retrievedUrl": "https://sbme.hku.hk/people/josephchan",
+      "title": "港大生物医学工程学院（SBME）· Joseph Chan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b079e1bccc450f479c434f39a04e51270461b6323f4966169fd543303347b625",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Professor Joseph Chan has a biomedical engineerin；官网研究概述：research interest lies in the design and testing of ophthalmic biomaterials, surgical tools and diagnostic tools, and the development of eye-on-a-chip microflui…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-zhouyihao-profile-20261203",
+      "url": "https://sbme.hku.hk/people/zhouyihao",
+      "originalUrl": "https://sbme.hku.hk/people/zhouyihao",
+      "retrievedUrl": "https://sbme.hku.hk/people/zhouyihao",
+      "title": "港大生物医学工程学院（SBME）· Zhou Yihao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "350faa4cea683d9766513318774e2dd9ad21c733399f257ae50d67d7a472743a",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Assistant Professor in the Department of Mechanical Enginee；官网研究概述：lie at the intersection of soft materials, bioelectronics, and artificial intelligence, with a focus on developing materials-driven and AI-assisted bioelectroni…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-chencheng-profile-20261203",
+      "url": "https://sbme.hku.hk/people/chencheng",
+      "originalUrl": "https://sbme.hku.hk/people/chencheng",
+      "retrievedUrl": "https://sbme.hku.hk/people/chencheng",
+      "title": "港大生物医学工程学院（SBME）· Chen, Cheng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "be711d17ff9250ca03310551fbd1d02c70b9e0f8c1974158617098fd3cf72fbe",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Assistant Professor at the Department of Electrical and Com；官网研究概述：lie in the intersection of artificial intelligence and healthcare, with an emphasis on the application in medical image analysis. The research topics I have exp…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-michaelhsin-profile-20261203",
+      "url": "https://sbme.hku.hk/people/michaelhsin",
+      "originalUrl": "https://sbme.hku.hk/people/michaelhsin",
+      "retrievedUrl": "https://sbme.hku.hk/people/michaelhsin",
+      "title": "港大生物医学工程学院（SBME）· Hsin Michael 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dd73450c315ff4b342b3d284fa440d35b6cf98c2ec8a8a1e395b6687db2ee175",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Professor Michael Hsin is a graduate from Cambrid；官网研究概述：include lung cancer, lung transplantation and metabolomics. He has over 100"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-alice-profile-20261203",
+      "url": "https://sbme.hku.hk/people/alice",
+      "originalUrl": "https://sbme.hku.hk/people/alice",
+      "retrievedUrl": "https://sbme.hku.hk/people/alice",
+      "title": "港大生物医学工程学院（SBME）· Alice Wong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1edeac16c67bbc0717f7b62767e89f2c265398a9864c979e1c025e964acdb313",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Professor WONG, Alice Sze Tsai；官网研究概述：research focuses on signal transduction in cancer."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-stephanie-profile-20261203",
+      "url": "https://sbme.hku.hk/people/stephanie",
+      "originalUrl": "https://sbme.hku.hk/people/stephanie",
+      "retrievedUrl": "https://sbme.hku.hk/people/stephanie",
+      "title": "港大生物医学工程学院（SBME）· Stephanie Ma 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4e67ed4cf442245f021ef5fd69355037aa0612d205f35360e92e0bdea2742361",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Professor MA, Stephanie Kwai Yee；官网研究概述：research interest focuses on identifying novel stemness vulnerabilites in cancer, using Asian prevlaent tumor types like hepatocellular carcinoma and esophagel …"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-zhangchengfei-profile-20261203",
+      "url": "https://sbme.hku.hk/people/zhangchengfei",
+      "originalUrl": "https://sbme.hku.hk/people/zhangchengfei",
+      "retrievedUrl": "https://sbme.hku.hk/people/zhangchengfei",
+      "title": "港大生物医学工程学院（SBME）· Zheng Chengfei 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0cb049e4baf472f70f730d76fc8130753164cd46d3224e39b174385ae33e9ca9",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Professor Chengfei Zhang is a clinical professor；官网研究概述：Professor Chengfei Zhang is a clinical professor in Endodontics, Faculty of Dentistry, The University of Hong Kong (HKU). He serves as an editorial board member…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-philip-profile-20261203",
+      "url": "https://sbme.hku.hk/people/philip",
+      "originalUrl": "https://sbme.hku.hk/people/philip",
+      "retrievedUrl": "https://sbme.hku.hk/people/philip",
+      "title": "港大生物医学工程学院（SBME）· Philip Li 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "38736e2279e73794c0bd49db1e9fc81f2125e48c8c4243068a05e4c7d9ebd951",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Faculty；官网研究概述：Prof.Philip Yong-Xin Li received his BS degree from Peking University in 2008 and his PhD degree from the Hong Kong University of Science and Technology in 2014…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-jamestsoi-profile-20261203",
+      "url": "https://sbme.hku.hk/people/jamestsoi",
+      "originalUrl": "https://sbme.hku.hk/people/jamestsoi",
+      "retrievedUrl": "https://sbme.hku.hk/people/jamestsoi",
+      "title": "港大生物医学工程学院（SBME）· Tsoi James 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0b90b2fa09a23f733dce6d0748afd02574039f09fc9408a0b620d41a8ce60fa1",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Associate Professor in Dental Materials Science and Assista；官网研究概述：including: Dental materials science (mechanical behaviours, surface/bonding and ceramics), smart manufacturing (CAD/CAM and 3D printing), digital dentistry (AI …"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-chuzhiqin-profile-20261203",
+      "url": "https://sbme.hku.hk/people/chuzhiqin",
+      "originalUrl": "https://sbme.hku.hk/people/chuzhiqin",
+      "retrievedUrl": "https://sbme.hku.hk/people/chuzhiqin",
+      "title": "港大生物医学工程学院（SBME）· Chu Zhiqin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5910dfaa1b0e7b315716975159dc27da6b8bc101d2699b3aaefbcce693240bd6",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Professor Chu, Zhiqin Programme Director BACK Bac；官网研究概述：Research Group (HKU Diamond Laboratory) JOIN US: UNDERGRADUTE ADMISSIONS JOIN US: UNDERGRADUTE ADMISSIONS JOIN US: UNDERGRADUTE ADMISSIONS ​ Address: ​ 3/F, Pau…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-xulizhi-profile-20261203",
+      "url": "https://sbme.hku.hk/people/xulizhi",
+      "originalUrl": "https://sbme.hku.hk/people/xulizhi",
+      "retrievedUrl": "https://sbme.hku.hk/people/xulizhi",
+      "title": "港大生物医学工程学院（SBME）· Xu Lizhi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b9fb534d64b9f3de8c355a903546655340944be8d1ab40e147ee3a4ca9673e4c",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Faculty；官网研究概述：Prof. Lizhi Xu received his B.S. degree in Applied Physics from Beihang University, and his Ph.D. in Materials Science and Engineering from University of Illino…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-edmundyinmunlam-profile-20261203",
+      "url": "https://sbme.hku.hk/people/edmundyinmunlam",
+      "originalUrl": "https://sbme.hku.hk/people/edmundyinmunlam",
+      "retrievedUrl": "https://sbme.hku.hk/people/edmundyinmunlam",
+      "title": "港大生物医学工程学院（SBME）· Edmund Yin Mun LAM 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9bfdd0dcf8c872e9d3e2ad0de8fcfd3420e1f07eb46236c03e5a7aa6926a0cb3",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Professor Lam, Edmund Yin Mun Programme Director；官网研究概述：research focuses on computational optics and imaging, which span from the design of algorithms and systems to applications especially in semiconductor manufactu…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-zhangshiming-profile-20261203",
+      "url": "https://sbme.hku.hk/people/zhangshiming",
+      "originalUrl": "https://sbme.hku.hk/people/zhangshiming",
+      "retrievedUrl": "https://sbme.hku.hk/people/zhangshiming",
+      "title": "港大生物医学工程学院（SBME）· Zhang Shiming 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a2a1b51b676a403866f7543ee1ed2f1bea7d992f05583c4d7ab1b33587b701cc",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Faculty；官网研究概述：The goal of our research is to advance the healthcare revolution from a \"hospital-centric\" model to \"human-centric\" model by developing AI-embedded wearable bio…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-wangfeifei-profile-20261203",
+      "url": "https://sbme.hku.hk/people/wangfeifei",
+      "originalUrl": "https://sbme.hku.hk/people/wangfeifei",
+      "retrievedUrl": "https://sbme.hku.hk/people/wangfeifei",
+      "title": "港大生物医学工程学院（SBME）· Wang Feifei 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "813c7b9ab716bb41137d9f0a92619f3cb35a799577aa4658e2eb7d25b575d441",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Assistant Professor at the Department of Electrical and Com；官网研究概述：Feifei Wang is currently an Assistant Professor at the Department of Electrical and Computer Engineering and an Adjunct Assistant Professor at the Department of…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-leeweining-profile-20261203",
+      "url": "https://sbme.hku.hk/people/leeweining",
+      "originalUrl": "https://sbme.hku.hk/people/leeweining",
+      "retrievedUrl": "https://sbme.hku.hk/people/leeweining",
+      "title": "港大生物医学工程学院（SBME）· Lee Wei Ning 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bb918bba6b429abec74ca51a706c271defa7c7ea39b21c81aac3b43c6d704883",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Faculty；官网研究概述：focus on developing functional ultrafast ultrasound imaging methods with neural networks to investigate microstructure, mechanics, and hemodynamics of cardiovas…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-linyuan-profile-20261203",
+      "url": "https://sbme.hku.hk/people/linyuan",
+      "originalUrl": "https://sbme.hku.hk/people/linyuan",
+      "retrievedUrl": "https://sbme.hku.hk/people/linyuan",
+      "title": "港大生物医学工程学院（SBME）· Lin Yuan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c60ecf75d40a2b23bf3644a68dbbdaacfdefe46750687bb9afae280762bb81f9",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Professor Lin, Yuan；官网研究概述：include cellular and molecular biomechanics, tissue development and morphogenesis, and mechanics of biological and active materials. His works have been publish…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-liujun-profile-20261203",
+      "url": "https://sbme.hku.hk/people/liujun",
+      "originalUrl": "https://sbme.hku.hk/people/liujun",
+      "retrievedUrl": "https://sbme.hku.hk/people/liujun",
+      "title": "港大生物医学工程学院（SBME）· Liu Jun 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a29ab9c43ab690161ce1e361e091142d120957f6b3a7a66929c2533b1b91762f",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Associate Professor in the Department of Data and Systems E；官网研究概述：Research Group ​ Address: ​ 3/F, Pauline Chan Building, School of Biomedical Engineering, The University of Hong Kong, 10 Sassoon Road, Hong Kong."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-wuedxuekui-profile-20261203",
+      "url": "https://sbme.hku.hk/people/wuedxuekui",
+      "originalUrl": "https://sbme.hku.hk/people/wuedxuekui",
+      "retrievedUrl": "https://sbme.hku.hk/people/wuedxuekui",
+      "title": "港大生物医学工程学院（SBME）· Wu Ed Xuekui 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1566adc45e53d643387317f277e0afac30d38afd3091b0752f5835e91c8eaecf",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Chair Professor of Biomedical Engineering and holds Lam Woo Professorship i；官网研究概述：Prof. Ed X. Wu is Chair Professor of Biomedical Engineering and holds Lam Woo Professorship in Biomedical Engineering. He joined the University of Hong Kong Dep…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-tengjadeleelee-profile-20261203",
+      "url": "https://sbme.hku.hk/people/tengjadeleelee",
+      "originalUrl": "https://sbme.hku.hk/people/tengjadeleelee",
+      "retrievedUrl": "https://sbme.hku.hk/people/tengjadeleelee",
+      "title": "港大生物医学工程学院（SBME）· Teng Jade Lee Lee 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9e5d6e428fe1e849258b155c20ab7871373edcec843de0708ea9042099e06021",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Associate Professor in the Faculty of Dentistry at the Univ；官网研究概述：Professor Jade Lee Lee Teng is an Associate Professor in the Faculty of Dentistry at the University of Hong Kong (HKU). She obtained her Master of Medical Scien…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-cheungpuiyinjason-profile-20261203",
+      "url": "https://sbme.hku.hk/people/cheungpuiyinjason",
+      "originalUrl": "https://sbme.hku.hk/people/cheungpuiyinjason",
+      "retrievedUrl": "https://sbme.hku.hk/people/cheungpuiyinjason",
+      "title": "港大生物医学工程学院（SBME）· Cheung Pui Yin Jason 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4768526f4915f134e27eda6fad4948a0fef01e1404c6edb858b1eb97d7599b39",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Clinical Professor of the Department of Orthopaedics and Traumatolog；官网研究概述：are paediatric growth and spinal deformity, lumbar degenerative disorders, lateral access surgery and novel imaging and clinical phenotyping. MBBS, MMedSc, MS, …"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-linsien-profile-20261203",
+      "url": "https://sbme.hku.hk/people/linsien",
+      "originalUrl": "https://sbme.hku.hk/people/linsien",
+      "retrievedUrl": "https://sbme.hku.hk/people/linsien",
+      "title": "港大生物医学工程学院（SBME）· Lin Sien 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f0cc4b4d440dd1638f0961e77238a713bddcd09a8104ecf4117c3865d70140f6",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Assistant Professor in the Department of Orthopaedics and T；官网研究概述：Dr. Sien Lin is an Assistant Professor in the Department of Orthopaedics and Traumatology, School of Clinical Medicine, LKS Faculty of Medicine of HKU. Dr. Lin …"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-wuzhenqin-profile-20261203",
+      "url": "https://sbme.hku.hk/people/wuzhenqin",
+      "originalUrl": "https://sbme.hku.hk/people/wuzhenqin",
+      "retrievedUrl": "https://sbme.hku.hk/people/wuzhenqin",
+      "title": "港大生物医学工程学院（SBME）· Wu Zhenqin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f0bf56a7e5361384bfbbb0448500e59cca332e0a6cdcb46c24799b118c006627",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Assistant Professor at the Department of Computer Science a；官网研究概述：research focuses on developing novel artificial intelligence and deep learning tools to analyze and interpret complex modalities in spatial biology, including s…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-russell-profile-20261203",
+      "url": "https://sbme.hku.hk/people/russell",
+      "originalUrl": "https://sbme.hku.hk/people/russell",
+      "retrievedUrl": "https://sbme.hku.hk/people/russell",
+      "title": "港大生物医学工程学院（SBME）· Russell Chan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b65a02c0d6b51ee033d3ea4fd5c812dc8ab4b9e9ea735b7ca127e90f6e0bcfa3",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Professor RUSSELL CHAN BACK；官网研究概述：​ Professor Russell is the Chairman, CEO, and the lead inventor of E-SENSE core technology, and sets the vision, mission, and strategic direction of the company…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-ericaann-profile-20261203",
+      "url": "https://sbme.hku.hk/people/ericaann",
+      "originalUrl": "https://sbme.hku.hk/people/ericaann",
+      "retrievedUrl": "https://sbme.hku.hk/people/ericaann",
+      "title": "港大生物医学工程学院（SBME）· Erica Ann 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4ba2e06b6ff093788d263ee2fa0e8be423919b7942d72a99e29d41a8514f7e6b",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Professor Erica Ann Boles is a co-founder and the；官网研究概述：Research Group focused on lab-on-a-chip technologies and high-density cell microarrays using superhydrophilic–superhydrophobic micropatterned surfaces."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-sloan-profile-20261203",
+      "url": "https://sbme.hku.hk/people/sloan",
+      "originalUrl": "https://sbme.hku.hk/people/sloan",
+      "retrievedUrl": "https://sbme.hku.hk/people/sloan",
+      "title": "港大生物医学工程学院（SBME）· Sloan Kulper 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "129a52912128c4048fbd5c058c104cab92e0c46287a1f758ba9d7e5e6a4f5b55",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Faculty；官网研究概述：Sloan Kulper is a co-founder and the CEO of Lifespans Limited, a medical device startup company that spun out of the Department of Orthopaedics & Traumatology a…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbme-chanwilson-profile-20261203",
+      "url": "https://sbme.hku.hk/people/chanwilson",
+      "originalUrl": "https://sbme.hku.hk/people/chanwilson",
+      "retrievedUrl": "https://sbme.hku.hk/people/chanwilson",
+      "title": "港大生物医学工程学院（SBME）· Chan Wilson 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cdf281f3a88c2a477fd6247316f431f2b8cb1f287b3eb696809ac8e97e05ae02",
+      "scope": "学院官方个人页列出的任职及 Background / Research Description。",
+      "claims": [
+        "Faculty；官网研究概述：Dr. Wilson Chan, PhD, FHEA, is a lecturer at the School of Biomedical Engineering with a"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hku-sbme-people",
+      "universityId": "hku",
+      "unit": "生物医学工程学院（SBME）· People",
+      "url": "https://sbme.hku.hk/people",
+      "sourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学院官网 People 页面 40 位人员已完整登记：其中 39 位具研究概述人员已逐页核读（21 位新增 + 18 位跨院系既有 ID 关联更新），其余 1 位无研究表述岗位保留未读状态。",
+      "profileLinksObserved": 40,
+      "census": {
+        "observedTotal": 40,
+        "profilesRead": 39,
+        "profilesFailed": 1,
+        "pendingReasonCounts": {
+          "not_read": 1
+        },
+        "entries": [
+          {
+            "name": "Jia LIU",
+            "directoryPosition": "Professor Jia LIU Programme Director",
+            "profileUrl": "https://sbme.hku.hk/people/jialiu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-jialiu-profile-20261203",
+            "facultyId": "hku-sbme-jialiu"
+          },
+          {
+            "name": "Kevin K.M. Tsia",
+            "directoryPosition": "Professor Kevin K",
+            "profileUrl": "https://sbme.hku.hk/people/kevin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-kevin-profile-20261203",
+            "facultyId": "hku-sbme-kevin"
+          },
+          {
+            "name": "Michael Häusser",
+            "directoryPosition": "Interim Director Professor Michael Häusser",
+            "profileUrl": "https://sbme.hku.hk/people/michael",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-michael-profile-20261203",
+            "facultyId": "hku-sbms-michael-hausser"
+          },
+          {
+            "name": "Joshua Ho",
+            "directoryPosition": "Professor HO, Joshua Wing Kei",
+            "profileUrl": "https://sbme.hku.hk/people/joshuaho",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-joshuaho-profile-20261203",
+            "facultyId": "hku-sbms-joshua-ho"
+          },
+          {
+            "name": "SHUM, Anderson Ho Cheung, MH",
+            "directoryPosition": "Chair Professor in the Department of Mechanical Engineering and the School",
+            "profileUrl": "https://sbme.hku.hk/people/shumandersonhocheung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-shumandersonhocheung-profile-20261203",
+            "facultyId": "hku-mechanical-18"
+          },
+          {
+            "name": "Alan Wong",
+            "directoryPosition": "Professor WONG, Alan Siu Lun",
+            "profileUrl": "https://sbme.hku.hk/people/alanwong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-alanwong-profile-20261203",
+            "facultyId": "hku-sbms-alan-siu-lun-wong"
+          },
+          {
+            "name": "Martin Cheung",
+            "directoryPosition": "Faculty",
+            "profileUrl": "https://sbme.hku.hk/people/martincheung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-martincheung-profile-20261203",
+            "facultyId": "hku-sbms-martin-chi-hang-cheung"
+          },
+          {
+            "name": "Rio",
+            "directoryPosition": "Professor SUGIMURA, Rio Ryohichi",
+            "profileUrl": "https://sbme.hku.hk/people/rio",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-rio-profile-20261203",
+            "facultyId": "hku-sbms-rio-sugimura"
+          },
+          {
+            "name": "Jiandong Huang",
+            "directoryPosition": "Faculty",
+            "profileUrl": "https://sbme.hku.hk/people/jiandonghuang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-jiandonghuang-profile-20261203",
+            "facultyId": "hku-sbms-jiandong-huang"
+          },
+          {
+            "name": "Ritotiago",
+            "directoryPosition": "Assistant Professor jointly appointed betwe",
+            "profileUrl": "https://sbme.hku.hk/people/ritotiago",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-ritotiago-profile-20261203",
+            "facultyId": "hku-sbme-ritotiago"
+          },
+          {
+            "name": "David Shih",
+            "directoryPosition": "Professor SHIH, David Jen Hao",
+            "profileUrl": "https://sbme.hku.hk/people/davidshih",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-davidshih-profile-20261203",
+            "facultyId": "hku-sbms-david-shih"
+          },
+          {
+            "name": "Wang Min",
+            "directoryPosition": "Professor Wang, Min Programme Director",
+            "profileUrl": "https://sbme.hku.hk/people/wangmin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-wangmin-profile-20261203",
+            "facultyId": "hku-mechanical-21"
+          },
+          {
+            "name": "Julian Tanner",
+            "directoryPosition": "Professor Julian A",
+            "profileUrl": "https://sbme.hku.hk/people/juliantanner",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-juliantanner-profile-20261203",
+            "facultyId": "hku-sbms-julian-alexander-tanner"
+          },
+          {
+            "name": "Joseph Chan",
+            "directoryPosition": "Professor Joseph Chan has a biomedical engineerin",
+            "profileUrl": "https://sbme.hku.hk/people/josephchan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-josephchan-profile-20261203",
+            "facultyId": "hku-sbme-josephchan"
+          },
+          {
+            "name": "Zhou Yihao",
+            "directoryPosition": "Assistant Professor in the Department of Mechanical Enginee",
+            "profileUrl": "https://sbme.hku.hk/people/zhouyihao",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-zhouyihao-profile-20261203",
+            "facultyId": "hku-mechanical-27"
+          },
+          {
+            "name": "Chen, Cheng",
+            "directoryPosition": "Assistant Professor at the Department of Electrical and Com",
+            "profileUrl": "https://sbme.hku.hk/people/chencheng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-chencheng-profile-20261203",
+            "facultyId": "hku-sbme-chencheng"
+          },
+          {
+            "name": "Hsin Michael",
+            "directoryPosition": "Professor Michael Hsin is a graduate from Cambrid",
+            "profileUrl": "https://sbme.hku.hk/people/michaelhsin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-michaelhsin-profile-20261203",
+            "facultyId": "hku-sbme-michaelhsin"
+          },
+          {
+            "name": "Alice Wong",
+            "directoryPosition": "Professor WONG, Alice Sze Tsai",
+            "profileUrl": "https://sbme.hku.hk/people/alice",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-alice-profile-20261203",
+            "facultyId": "hku-sbme-alice"
+          },
+          {
+            "name": "Stephanie Ma",
+            "directoryPosition": "Professor MA, Stephanie Kwai Yee",
+            "profileUrl": "https://sbme.hku.hk/people/stephanie",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-stephanie-profile-20261203",
+            "facultyId": "hku-sbms-stephanie-kwai-yee-ma"
+          },
+          {
+            "name": "Zheng Chengfei",
+            "directoryPosition": "Professor Chengfei Zhang is a clinical professor",
+            "profileUrl": "https://sbme.hku.hk/people/zhangchengfei",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-zhangchengfei-profile-20261203",
+            "facultyId": "hku-sbme-zhangchengfei"
+          },
+          {
+            "name": "Philip Li",
+            "directoryPosition": "Faculty",
+            "profileUrl": "https://sbme.hku.hk/people/philip",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-philip-profile-20261203",
+            "facultyId": "hku-chemistry-roster-20"
+          },
+          {
+            "name": "Tsoi James",
+            "directoryPosition": "Associate Professor in Dental Materials Science and Assista",
+            "profileUrl": "https://sbme.hku.hk/people/jamestsoi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-jamestsoi-profile-20261203",
+            "facultyId": "hku-sbme-jamestsoi"
+          },
+          {
+            "name": "Chu Zhiqin",
+            "directoryPosition": "Professor Chu, Zhiqin Programme Director BACK Bac",
+            "profileUrl": "https://sbme.hku.hk/people/chuzhiqin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-chuzhiqin-profile-20261203",
+            "facultyId": "hku-mse-zqchu"
+          },
+          {
+            "name": "Xu Lizhi",
+            "directoryPosition": "Faculty",
+            "profileUrl": "https://sbme.hku.hk/people/xulizhi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-xulizhi-profile-20261203",
+            "facultyId": "hku-mechanical-23"
+          },
+          {
+            "name": "Edmund Yin Mun LAM",
+            "directoryPosition": "Professor Lam, Edmund Yin Mun Programme Director",
+            "profileUrl": "https://sbme.hku.hk/people/edmundyinmunlam",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-edmundyinmunlam-profile-20261203",
+            "facultyId": "hku-sbme-edmundyinmunlam"
+          },
+          {
+            "name": "Zhang Shiming",
+            "directoryPosition": "Faculty",
+            "profileUrl": "https://sbme.hku.hk/people/zhangshiming",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-zhangshiming-profile-20261203",
+            "facultyId": "hku-sbme-zhangshiming"
+          },
+          {
+            "name": "Wang Feifei",
+            "directoryPosition": "Assistant Professor at the Department of Electrical and Com",
+            "profileUrl": "https://sbme.hku.hk/people/wangfeifei",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-wangfeifei-profile-20261203",
+            "facultyId": "hku-sbme-wangfeifei"
+          },
+          {
+            "name": "Lee Wei Ning",
+            "directoryPosition": "Faculty",
+            "profileUrl": "https://sbme.hku.hk/people/leeweining",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-leeweining-profile-20261203",
+            "facultyId": "hku-sbme-leeweining"
+          },
+          {
+            "name": "Lin Yuan",
+            "directoryPosition": "Professor Lin, Yuan",
+            "profileUrl": "https://sbme.hku.hk/people/linyuan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-linyuan-profile-20261203",
+            "facultyId": "hku-mechanical-13"
+          },
+          {
+            "name": "Liu Jun",
+            "directoryPosition": "Associate Professor in the Department of Data and Systems E",
+            "profileUrl": "https://sbme.hku.hk/people/liujun",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-liujun-profile-20261203",
+            "facultyId": "hku-dase-j-liu"
+          },
+          {
+            "name": "Wu Ed Xuekui",
+            "directoryPosition": "Chair Professor of Biomedical Engineering and holds Lam Woo Professorship i",
+            "profileUrl": "https://sbme.hku.hk/people/wuedxuekui",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-wuedxuekui-profile-20261203",
+            "facultyId": "hku-sbme-wuedxuekui"
+          },
+          {
+            "name": "Teng Jade Lee Lee",
+            "directoryPosition": "Associate Professor in the Faculty of Dentistry at the Univ",
+            "profileUrl": "https://sbme.hku.hk/people/tengjadeleelee",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-tengjadeleelee-profile-20261203",
+            "facultyId": "hku-sbme-tengjadeleelee"
+          },
+          {
+            "name": "Cheung Pui Yin Jason",
+            "directoryPosition": "Clinical Professor of the Department of Orthopaedics and Traumatolog",
+            "profileUrl": "https://sbme.hku.hk/people/cheungpuiyinjason",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-cheungpuiyinjason-profile-20261203",
+            "facultyId": "hku-sbme-cheungpuiyinjason"
+          },
+          {
+            "name": "Lin Sien",
+            "directoryPosition": "Assistant Professor in the Department of Orthopaedics and T",
+            "profileUrl": "https://sbme.hku.hk/people/linsien",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-linsien-profile-20261203",
+            "facultyId": "hku-sbme-linsien"
+          },
+          {
+            "name": "Wu Zhenqin",
+            "directoryPosition": "Assistant Professor at the Department of Computer Science a",
+            "profileUrl": "https://sbme.hku.hk/people/wuzhenqin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-wuzhenqin-profile-20261203",
+            "facultyId": "hku-cds-census-072"
+          },
+          {
+            "name": "Russell Chan",
+            "directoryPosition": "Professor RUSSELL CHAN BACK",
+            "profileUrl": "https://sbme.hku.hk/people/russell",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-russell-profile-20261203",
+            "facultyId": "hku-sbme-russell"
+          },
+          {
+            "name": "Erica Ann",
+            "directoryPosition": "Professor Erica Ann Boles is a co-founder and the",
+            "profileUrl": "https://sbme.hku.hk/people/ericaann",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-ericaann-profile-20261203",
+            "facultyId": "hku-sbme-ericaann"
+          },
+          {
+            "name": "Sloan Kulper",
+            "directoryPosition": "Faculty",
+            "profileUrl": "https://sbme.hku.hk/people/sloan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-sloan-profile-20261203",
+            "facultyId": "hku-sbme-sloan"
+          },
+          {
+            "name": "Chu, Ka Hing Albert",
+            "directoryPosition": "Faculty",
+            "profileUrl": "https://sbme.hku.hk/people/chualbert",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "Chan Wilson",
+            "directoryPosition": "Faculty",
+            "profileUrl": "https://sbme.hku.hk/people/chanwilson",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbme-chanwilson-profile-20261203",
+            "facultyId": "hku-sbme-chanwilson"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "生物医学工程学院（SBME）· People",
+      "url": "https://sbme.hku.hk/people",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "scopeNote": "40 位人员中 39 位具研究概述者已逐页核读（21 位新增 + 18 位跨院系既有 ID 关联更新）；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hku-sbme-jialiu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Jia LIU",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Professor Jia LIU Programme Director",
+      "profileUrl": "https://sbme.hku.hk/people/jialiu",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/jialiu",
+      "summary": "官网研究概述：Professor Liu received his Ph.D. in Chemistry from Harvard University in 2014 and completed his postdoctoral training at Stanford University in 2018. He joined …",
+      "researchKeywords": [
+        "Professor Liu received his Ph.D. in Chemistry from Harvard University"
+      ],
+      "topics": [
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "hku-sbme-jialiu-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-jialiu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-jialiu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-kevin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Kevin K.M. Tsia",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Professor Kevin K",
+      "profileUrl": "https://sbme.hku.hk/people/kevin",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/kevin",
+      "summary": "官网研究概述：research interest covers a broad range of subject matters including ultra-fast optical imaging for imaging flow cytometry and cell-based assay high-speed in-viv…",
+      "researchKeywords": [
+        "research interest covers a broad range of subject matters including ul"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能",
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "hku-sbme-kevin-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-kevin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-kevin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-ritotiago",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Ritotiago",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Assistant Professor jointly appointed betwe",
+      "profileUrl": "https://sbme.hku.hk/people/ritotiago",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/ritotiago",
+      "summary": "官网研究概述：Dr. Tiago Rito is an incoming Assistant Professor jointly appointed between the School of Biomedical Sciences and the School of Biomedical Engineering at The Un…",
+      "researchKeywords": [
+        "Dr. Tiago Rito is an incoming Assistant Professor jointly appointed be"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbme-ritotiago-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-ritotiago-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-ritotiago-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-josephchan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Joseph Chan",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Professor Joseph Chan has a biomedical engineerin",
+      "profileUrl": "https://sbme.hku.hk/people/josephchan",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/josephchan",
+      "summary": "官网研究概述：research interest lies in the design and testing of ophthalmic biomaterials, surgical tools and diagnostic tools, and the development of eye-on-a-chip microflui…",
+      "researchKeywords": [
+        "research interest lies in the design and testing of ophthalmic biomate"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "hku-sbme-josephchan-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-josephchan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-josephchan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-chencheng",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Chen, Cheng",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Assistant Professor at the Department of Electrical and Com",
+      "profileUrl": "https://sbme.hku.hk/people/chencheng",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/chencheng",
+      "summary": "官网研究概述：lie in the intersection of artificial intelligence and healthcare, with an emphasis on the application in medical image analysis. The research topics I have exp…",
+      "researchKeywords": [
+        "lie in the intersection of artificial intelligence and healthcare, wit"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-sbme-chencheng-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-chencheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-chencheng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-michaelhsin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Hsin Michael",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Professor Michael Hsin is a graduate from Cambrid",
+      "profileUrl": "https://sbme.hku.hk/people/michaelhsin",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/michaelhsin",
+      "summary": "官网研究概述：include lung cancer, lung transplantation and metabolomics. He has over 100",
+      "researchKeywords": [
+        "include lung cancer, lung transplantation and metabolomics. He has over 100"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sbme-michaelhsin-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-michaelhsin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-michaelhsin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-alice",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Alice Wong",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Professor WONG, Alice Sze Tsai",
+      "profileUrl": "https://sbme.hku.hk/people/alice",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/alice",
+      "summary": "官网研究概述：research focuses on signal transduction in cancer.",
+      "researchKeywords": [
+        "research focuses on signal transduction in cancer"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sbme-alice-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-alice-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-alice-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-zhangchengfei",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Zheng Chengfei",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Professor Chengfei Zhang is a clinical professor",
+      "profileUrl": "https://sbme.hku.hk/people/zhangchengfei",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/zhangchengfei",
+      "summary": "官网研究概述：Professor Chengfei Zhang is a clinical professor in Endodontics, Faculty of Dentistry, The University of Hong Kong (HKU). He serves as an editorial board member…",
+      "researchKeywords": [
+        "Professor Chengfei Zhang is a clinical professor in Endodontics",
+        "Faculty of Dentistry"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbme-zhangchengfei-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-zhangchengfei-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-zhangchengfei-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-jamestsoi",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Tsoi James",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Associate Professor in Dental Materials Science and Assista",
+      "profileUrl": "https://sbme.hku.hk/people/jamestsoi",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/jamestsoi",
+      "summary": "官网研究概述：including: Dental materials science (mechanical behaviours, surface/bonding and ceramics), smart manufacturing (CAD/CAM and 3D printing), digital dentistry (AI …",
+      "researchKeywords": [
+        "including: Dental materials science (mechanical behaviours, surface/bo"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "hku-sbme-jamestsoi-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-jamestsoi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-jamestsoi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-edmundyinmunlam",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Edmund Yin Mun LAM",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Professor Lam, Edmund Yin Mun Programme Director",
+      "profileUrl": "https://sbme.hku.hk/people/edmundyinmunlam",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/edmundyinmunlam",
+      "summary": "官网研究概述：research focuses on computational optics and imaging, which span from the design of algorithms and systems to applications especially in semiconductor manufactu…",
+      "researchKeywords": [
+        "research focuses on computational optics and imaging, which span from"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "hku-sbme-edmundyinmunlam-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-edmundyinmunlam-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-edmundyinmunlam-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-zhangshiming",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Zhang Shiming",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Faculty",
+      "profileUrl": "https://sbme.hku.hk/people/zhangshiming",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/zhangshiming",
+      "summary": "官网研究概述：The goal of our research is to advance the healthcare revolution from a \"hospital-centric\" model to \"human-centric\" model by developing AI-embedded wearable bio…",
+      "researchKeywords": [
+        "The goal of our research is to advance the healthcare revolution from"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能",
+        "电子与集成电路",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "hku-sbme-zhangshiming-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-zhangshiming-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-zhangshiming-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-wangfeifei",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Wang Feifei",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Assistant Professor at the Department of Electrical and Com",
+      "profileUrl": "https://sbme.hku.hk/people/wangfeifei",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/wangfeifei",
+      "summary": "官网研究概述：Feifei Wang is currently an Assistant Professor at the Department of Electrical and Computer Engineering and an Adjunct Assistant Professor at the Department of…",
+      "researchKeywords": [
+        "Feifei Wang is currently an Assistant Professor at the Department of E"
+      ],
+      "topics": [
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "hku-sbme-wangfeifei-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-wangfeifei-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-wangfeifei-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-leeweining",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Lee Wei Ning",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Faculty",
+      "profileUrl": "https://sbme.hku.hk/people/leeweining",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/leeweining",
+      "summary": "官网研究概述：focus on developing functional ultrafast ultrasound imaging methods with neural networks to investigate microstructure, mechanics, and hemodynamics of cardiovas…",
+      "researchKeywords": [
+        "focus on developing functional ultrafast ultrasound imaging methods wi"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "hku-sbme-leeweining-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-leeweining-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-leeweining-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-wuedxuekui",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Wu Ed Xuekui",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Chair Professor of Biomedical Engineering and holds Lam Woo Professorship i",
+      "profileUrl": "https://sbme.hku.hk/people/wuedxuekui",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/wuedxuekui",
+      "summary": "官网研究概述：Prof. Ed X. Wu is Chair Professor of Biomedical Engineering and holds Lam Woo Professorship in Biomedical Engineering. He joined the University of Hong Kong Dep…",
+      "researchKeywords": [
+        "Prof. Wu was an Associate Professor of Radio"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbme-wuedxuekui-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-wuedxuekui-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-wuedxuekui-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-tengjadeleelee",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Teng Jade Lee Lee",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Associate Professor in the Faculty of Dentistry at the Univ",
+      "profileUrl": "https://sbme.hku.hk/people/tengjadeleelee",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/tengjadeleelee",
+      "summary": "官网研究概述：Professor Jade Lee Lee Teng is an Associate Professor in the Faculty of Dentistry at the University of Hong Kong (HKU). She obtained her Master of Medical Scien…",
+      "researchKeywords": [
+        "Professor Jade Lee Lee Teng is an Associate Professor in the Faculty o"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbme-tengjadeleelee-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-tengjadeleelee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-tengjadeleelee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-cheungpuiyinjason",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Cheung Pui Yin Jason",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Clinical Professor of the Department of Orthopaedics and Traumatolog",
+      "profileUrl": "https://sbme.hku.hk/people/cheungpuiyinjason",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/cheungpuiyinjason",
+      "summary": "官网研究概述：are paediatric growth and spinal deformity, lumbar degenerative disorders, lateral access surgery and novel imaging and clinical phenotyping. MBBS, MMedSc, MS, …",
+      "researchKeywords": [
+        "MMedSc",
+        "PDipMDPath",
+        "MEd",
+        "FHKAM(orth)",
+        "FRCSEd(orth)"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbme-cheungpuiyinjason-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-cheungpuiyinjason-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-cheungpuiyinjason-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-linsien",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Lin Sien",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Assistant Professor in the Department of Orthopaedics and T",
+      "profileUrl": "https://sbme.hku.hk/people/linsien",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/linsien",
+      "summary": "官网研究概述：Dr. Sien Lin is an Assistant Professor in the Department of Orthopaedics and Traumatology, School of Clinical Medicine, LKS Faculty of Medicine of HKU. Dr. Lin …",
+      "researchKeywords": [
+        "School of Clinical Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbme-linsien-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-linsien-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-linsien-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-russell",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Russell Chan",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Professor RUSSELL CHAN BACK",
+      "profileUrl": "https://sbme.hku.hk/people/russell",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/russell",
+      "summary": "官网研究概述：​ Professor Russell is the Chairman, CEO, and the lead inventor of E-SENSE core technology, and sets the vision, mission, and strategic direction of the company…",
+      "researchKeywords": [
+        "​ Professor Russell is the Chairman"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sbme-russell-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-russell-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-russell-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-ericaann",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Erica Ann",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Professor Erica Ann Boles is a co-founder and the",
+      "profileUrl": "https://sbme.hku.hk/people/ericaann",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/ericaann",
+      "summary": "官网研究概述：Research Group focused on lab-on-a-chip technologies and high-density cell microarrays using superhydrophilic–superhydrophobic micropatterned surfaces.",
+      "researchKeywords": [
+        "Research Group focused on lab-on-a-chip technologies and high-density"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sbme-ericaann-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-ericaann-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-ericaann-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-sloan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Sloan Kulper",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Faculty",
+      "profileUrl": "https://sbme.hku.hk/people/sloan",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/sloan",
+      "summary": "官网研究概述：Sloan Kulper is a co-founder and the CEO of Lifespans Limited, a medical device startup company that spun out of the Department of Orthopaedics & Traumatology a…",
+      "researchKeywords": [
+        "Sloan Kulper is a co-founder and the CEO of Lifespans Limited, a medic"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbme-sloan-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-sloan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-sloan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbme-chanwilson",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "name": "Chan Wilson",
+      "department": "生物医学工程学院（School of Biomedical Engineering）",
+      "directoryRole": "Faculty",
+      "profileUrl": "https://sbme.hku.hk/people/chanwilson",
+      "reviewedProfileUrl": "https://sbme.hku.hk/people/chanwilson",
+      "summary": "官网研究概述：Dr. Wilson Chan, PhD, FHEA, is a lecturer at the School of Biomedical Engineering with a",
+      "researchKeywords": [
+        "Dr. Wilson Chan",
+        "PhD",
+        "FHEA, is a lecturer at the School of Biomedical Engineering with a"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbme-chanwilson-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-chanwilson-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbme-chanwilson-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "hku-sbms-michael-hausser",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "sourceIds": [
+        "hku-sbme-michael-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-michael-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Professor Häusser has joined the School of Biomedical Sciences as Dire"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "hku-sbms-joshua-ho",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "sourceIds": [
+        "hku-sbme-joshuaho-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-joshuaho-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Co-Director of Centre for Health AI Research and Translation (CHART)"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能"
+      ]
+    },
+    {
+      "id": "hku-mechanical-18",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "sourceIds": [
+        "hku-sbme-shumandersonhocheung-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-shumandersonhocheung-profile-20261203"
+      ],
+      "researchKeywords": [
+        "include aqueous two-phase systems, emulsions, biomicrofluidics, biomed"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "材料与能源"
+      ]
+    },
+    {
+      "id": "hku-sbms-alan-siu-lun-wong",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "sourceIds": [
+        "hku-sbme-alanwong-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-alanwong-profile-20261203"
+      ],
+      "researchKeywords": [
+        "We aim to develop and apply enabling technologies in CRISPR-based geno"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "人工智能"
+      ]
+    },
+    {
+      "id": "hku-sbms-martin-chi-hang-cheung",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "sourceIds": [
+        "hku-sbme-martincheung-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-martincheung-profile-20261203"
+      ],
+      "researchKeywords": [
+        "research interest in delineating the molecular mechanism of specific m"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ]
+    },
+    {
+      "id": "hku-sbms-rio-sugimura",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "sourceIds": [
+        "hku-sbme-rio-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-rio-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Our vision is to work on the intersection of bioengineering and stem c"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ]
+    },
+    {
+      "id": "hku-sbms-jiandong-huang",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "sourceIds": [
+        "hku-sbme-jiandonghuang-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-jiandonghuang-profile-20261203"
+      ],
+      "researchKeywords": [
+        "research focuses on synthetic biology and intracellular transportation"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ]
+    },
+    {
+      "id": "hku-sbms-david-shih",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "sourceIds": [
+        "hku-sbme-davidshih-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-davidshih-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Dr. Shih completed his BSc"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "人工智能"
+      ]
+    },
+    {
+      "id": "hku-mechanical-21",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "sourceIds": [
+        "hku-sbme-wangmin-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-wangmin-profile-20261203"
+      ],
+      "researchKeywords": [
+        "China, and University of London",
+        "UK, respectively. He was honored in 1985 for \"Di"
+      ],
+      "topics": [
+        "人工智能",
+        "材料与能源"
+      ]
+    },
+    {
+      "id": "hku-sbms-julian-alexander-tanner",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "sourceIds": [
+        "hku-sbme-juliantanner-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-juliantanner-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Nucleic Acid Engineering Chemical Biology Student Learning ​ Research"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "物理与化学"
+      ]
+    },
+    {
+      "id": "hku-mechanical-27",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "sourceIds": [
+        "hku-sbme-zhouyihao-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-zhouyihao-profile-20261203"
+      ],
+      "researchKeywords": [
+        "lie at the intersection of soft materials, bioelectronics, and artific"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能",
+        "电子与集成电路",
+        "材料与能源"
+      ]
+    },
+    {
+      "id": "hku-sbms-stephanie-kwai-yee-ma",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "sourceIds": [
+        "hku-sbme-stephanie-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-stephanie-profile-20261203"
+      ],
+      "researchKeywords": [
+        "research interest focuses on identifying novel stemness vulnerabilites"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "人工智能"
+      ]
+    },
+    {
+      "id": "hku-chemistry-roster-20",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "sourceIds": [
+        "hku-sbme-philip-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-philip-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Prof.Philip Yong-Xin Li received his BS degree from Peking University"
+      ],
+      "topics": [
+        "物理与化学"
+      ]
+    },
+    {
+      "id": "hku-mse-zqchu",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "sourceIds": [
+        "hku-sbme-chuzhiqin-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-chuzhiqin-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Pauline Chan Building",
+        "School of Biomedical Engineering",
+        "The University of Hong Kong, 10 Sassoon Road",
+        "Hong Kong"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "hku-mechanical-23",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "sourceIds": [
+        "hku-sbme-xulizhi-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-xulizhi-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Prof. Lizhi Xu received his B.S. degree in Applied Physics from Beihan"
+      ],
+      "topics": [
+        "材料与能源"
+      ]
+    },
+    {
+      "id": "hku-mechanical-13",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "sourceIds": [
+        "hku-sbme-linyuan-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-linyuan-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Science Advances"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "材料与能源"
+      ]
+    },
+    {
+      "id": "hku-dase-j-liu",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "sourceIds": [
+        "hku-sbme-liujun-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-liujun-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Research Group ​ Address: ​ 3/F",
+        "Pauline Chan Building",
+        "School of Biomedical Engineering",
+        "The University of Hong Kong, 10 Sassoon Road",
+        "Hong Kong"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "hku-cds-census-072",
+      "academicUnitIds": [
+        "hku-6"
+      ],
+      "sourceIds": [
+        "hku-sbme-wuzhenqin-profile-20261203",
+        "hku-sbme-people-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbme-people-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbme-wuzhenqin-profile-20261203"
+      ],
+      "researchKeywords": [
+        "research focuses on developing novel artificial intelligence and deep"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "人工智能"
+      ]
+    }
+  ]
+}

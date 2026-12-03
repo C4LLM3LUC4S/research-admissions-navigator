@@ -1,0 +1,4461 @@
+{
+  "collegeUnitId": "hku-8",
+  "sources": [
+    {
+      "id": "hku-sbms-faculty-dir-20261203",
+      "url": "https://www.sbms.hku.hk/faculty",
+      "originalUrl": "https://www.sbms.hku.hk/faculty",
+      "retrievedUrl": "https://www.sbms.hku.hk/faculty",
+      "title": "港大李嘉诚医学院生物医学学院（SBMS）· Faculty 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d5c6f324544c49bdc8b0e2df77c11b841294fa01f66f9625031ab6b9a8e167d6",
+      "scope": "学院官网 Faculty 页面共 68 位教职人员：全部 68 个官方个人页原始 HTTP 正文已逐页核读（具明确研究表述者入库或沿用既有跨院系 ID 更新，无研究表述之教学/行政人员在名录中保留未读状态）。",
+      "claims": [
+        "官网 Faculty 页面共列 68 位人员，全部官方个人页原始 HTTP 正文已实读核验。"
+      ],
+      "knownIssues": [
+        "名录列名、研究助理教授及讲师等岗位均不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.sbms.hku.hk/staff/danny-chan",
+        "https://www.sbms.hku.hk/staff/ying-shing-chan",
+        "https://www.sbms.hku.hk/staff/kathryn-cheah",
+        "https://www.sbms.hku.hk/staff/martin-chi-hang-cheung",
+        "https://www.sbms.hku.hk/staff/yik-sham-clive-chung",
+        "https://www.sbms.hku.hk/staff/guoping-fan",
+        "https://www.sbms.hku.hk/staff/mu-he",
+        "https://www.sbms.hku.hk/staff/michael-hausser",
+        "https://www.sbms.hku.hk/staff/ruben-hervas-millan",
+        "https://www.sbms.hku.hk/staff/joshua-ho",
+        "https://www.sbms.hku.hk/staff/jiandong-huang",
+        "https://www.sbms.hku.hk/staff/yuanhua-huang",
+        "https://www.sbms.hku.hk/staff/michael-huen",
+        "https://www.sbms.hku.hk/staff/ralf-jauch",
+        "https://www.sbms.hku.hk/staff/dong-yan-jin",
+        "https://www.sbms.hku.hk/staff/jung-kim",
+        "https://www.sbms.hku.hk/staff/sung-chul-kwon",
+        "https://www.sbms.hku.hk/staff/cora-lai",
+        "https://www.sbms.hku.hk/staff/david-li",
+        "https://www.sbms.hku.hk/staff/philip-li",
+        "https://www.sbms.hku.hk/staff/shikang-liang",
+        "https://www.sbms.hku.hk/staff/heidi-ling",
+        "https://www.sbms.hku.hk/staff/pengtao-liu",
+        "https://www.sbms.hku.hk/staff/shaofeng-liu",
+        "https://www.sbms.hku.hk/staff/yang-liu",
+        "https://www.sbms.hku.hk/staff/liyang-ma",
+        "https://www.sbms.hku.hk/staff/stephanie-kwai-yee-ma",
+        "https://www.sbms.hku.hk/staff/tao-ni",
+        "https://www.sbms.hku.hk/staff/gladys-poon",
+        "https://www.sbms.hku.hk/staff/tiago-rito",
+        "https://www.sbms.hku.hk/staff/hao-shen",
+        "https://www.sbms.hku.hk/staff/david-shih",
+        "https://www.sbms.hku.hk/staff/rio-sugimura",
+        "https://www.sbms.hku.hk/staff/simon-shiu",
+        "https://www.sbms.hku.hk/staff/julian-alexander-tanner",
+        "https://www.sbms.hku.hk/staff/jeff-ti",
+        "https://www.sbms.hku.hk/staff/shoutang-wang",
+        "https://www.sbms.hku.hk/staff/alan-siu-lun-wong",
+        "https://www.sbms.hku.hk/staff/xiao-jing-wang",
+        "https://www.sbms.hku.hk/staff/jason-wong",
+        "https://www.sbms.hku.hk/staff/yan-xue",
+        "https://www.sbms.hku.hk/staff/zi-wei-ye",
+        "https://www.sbms.hku.hk/staff/cheng-han-yu",
+        "https://www.sbms.hku.hk/staff/qingqing-zhang",
+        "https://www.sbms.hku.hk/staff/keda-zhou",
+        "https://www.sbms.hku.hk/staff/zhongjun-zhou",
+        "https://www.sbms.hku.hk/staff/palak-ahuja",
+        "https://www.sbms.hku.hk/staff/tomasz-stanislaw-cecot",
+        "https://www.sbms.hku.hk/staff/enoch-chan",
+        "https://www.sbms.hku.hk/staff/jessica-chu",
+        "https://www.sbms.hku.hk/staff/guilherme-fonseca",
+        "https://www.sbms.hku.hk/staff/joanna-ho",
+        "https://www.sbms.hku.hk/staff/ray-hsu",
+        "https://www.sbms.hku.hk/staff/mei-li-khong",
+        "https://www.sbms.hku.hk/staff/masayo-kotaka",
+        "https://www.sbms.hku.hk/staff/rachel-kwan",
+        "https://www.sbms.hku.hk/staff/jada-lee",
+        "https://www.sbms.hku.hk/staff/mandy-liu",
+        "https://www.sbms.hku.hk/staff/denny-ma",
+        "https://www.sbms.hku.hk/staff/jhoram-nufable",
+        "https://www.sbms.hku.hk/staff/lauren-sahd",
+        "https://www.sbms.hku.hk/staff/kok-keong-tan",
+        "https://www.sbms.hku.hk/staff/eden-ti",
+        "https://www.sbms.hku.hk/staff/jian-yang",
+        "https://www.sbms.hku.hk/staff/danqing-yin",
+        "https://www.sbms.hku.hk/staff/bonny-yuen",
+        "https://www.sbms.hku.hk/staff/raymond-chang",
+        "https://www.sbms.hku.hk/staff/daisy-shum"
+      ]
+    },
+    {
+      "id": "hku-sbms-danny-chan-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/danny-chan",
+      "originalUrl": "https://www.sbms.hku.hk/staff/danny-chan",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/danny-chan",
+      "title": "港大生物医学学院（SBMS）· Danny Chan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f91775594d1eaba8a6fd7792f7ba2c47dd4e5e4f726033abfeb3680a1bc2077a",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor in Stem Cell Biology and Regenerative M；官网研究概述：Understanding rare and common genetic diseases of the skeleton Molecular and cellular consequences of genetic mutations and risk factors Impact in development a…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-ying-shing-chan-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/ying-shing-chan",
+      "originalUrl": "https://www.sbms.hku.hk/staff/ying-shing-chan",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/ying-shing-chan",
+      "title": "港大生物医学学院（SBMS）· YS Chan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "16869792dd842d82180b39b1096eb514bdd53feb573b76288c76b459c919476b",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professorship in Medical Science (2014) Senior Ad；官网研究概述：Neural plasticity: Circuitry development & rewiring after injury"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-kathryn-cheah-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/kathryn-cheah",
+      "originalUrl": "https://www.sbms.hku.hk/staff/kathryn-cheah",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/kathryn-cheah",
+      "title": "港大生物医学学院（SBMS）· Kathryn Cheah 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "53a2d73b6bac7c92cc4f2296ae90759ef7ef77fd21b428dd4c073b448be98e05",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor in Molecular Genetics 2026 Elected Fore；官网研究概述：Understanding genes, their regulation and function with emphasis on development. The genetic and molecular basis of inherited and degenerative skeletal disorder…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-martin-chi-hang-cheung-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/martin-chi-hang-cheung",
+      "originalUrl": "https://www.sbms.hku.hk/staff/martin-chi-hang-cheung",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/martin-chi-hang-cheung",
+      "title": "港大生物医学学院（SBMS）· Martin Cheung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "648e20b204f3c4d0a7cc2b973ff376e8d4898d62feed6cab7e2e469ce53fc989",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor Associate Director (；官网研究概述：Genetic control of neural crest formation, delamination and migration Molecular mechanisms of melanoma metastasis and drug resistance Modelling neurological dis…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-yik-sham-clive-chung-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/yik-sham-clive-chung",
+      "originalUrl": "https://www.sbms.hku.hk/staff/yik-sham-clive-chung",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/yik-sham-clive-chung",
+      "title": "港大生物医学学院（SBMS）· Clive Chung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "94ffe1ed205a56139025b041c32b274b55748ae9114f33e7e536d7cf658fb4e9",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：Chemical biology Chemoproteomics and mass spectrometry (MS) Anticancer covalent ligands Molecular imaging of cellular signaling molecules"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-guoping-fan-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/guoping-fan",
+      "originalUrl": "https://www.sbms.hku.hk/staff/guoping-fan",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/guoping-fan",
+      "title": "港大生物医学学院（SBMS）· Guoping Fan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c4db32f097f8bfc838cd703fb8b1bad86ed4780fa7da80d3cd3a6b700c95a0d6",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor；官网研究概述：Epigenetic studies of DNA methylation in development and disease Animal models of human diseases Stem cell technology focusing on neural cell differentiation an…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-mu-he-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/mu-he",
+      "originalUrl": "https://www.sbms.hku.hk/staff/mu-he",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/mu-he",
+      "title": "港大生物医学学院（SBMS）· Mu He 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ce9fa465eaca8dfcb6318d627a7969bb7a113bfa74261630b34ae5d71c1643f8",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：Development and regeneration of the respiratory system Airway mucus and cilia interaction Airway organoid platforms for human disease modeling"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-michael-hausser-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/michael-hausser",
+      "originalUrl": "https://www.sbms.hku.hk/staff/michael-hausser",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/michael-hausser",
+      "title": "港大生物医学学院（SBMS）· Michael Häusser 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f120534c19cd108db1e7c9e92c3a47d9a6b0b2af49313acce2f2d7d4107261ff",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor in Neuroscience Director, JC STEM Lab o；官网研究概述：Neuroscience and Neural Computation (Director, School of Biomedical Sciences; Director, JC STEM Lab of Neural Computation)"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-ruben-hervas-millan-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/ruben-hervas-millan",
+      "originalUrl": "https://www.sbms.hku.hk/staff/ruben-hervas-millan",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/ruben-hervas-millan",
+      "title": "港大生物医学学院（SBMS）· Rubén Hervas Millan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b87bb4e99a7d01f19b0ed2cce2a69725cf4f9d3884940d8f6deb240a75b49d8d",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：Biophysics and protein structure Protein aggregation in physiological processes Structure and activity of functional amyloids"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-joshua-ho-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/joshua-ho",
+      "originalUrl": "https://www.sbms.hku.hk/staff/joshua-ho",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/joshua-ho",
+      "title": "港大生物医学学院（SBMS）· Joshua Ho 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5dee5c2008cddc60a7d33bb5dddffdc98c70e224ac5f3752bdd639084d6b52b7",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor Assistant Dean (Innovation & Technology；官网研究概述：Bioinformatics Digital health innovation and technology Artificial intelligence (AI) and big data in medicine Single cell analytics Gut microbiome metagenomics …"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-jiandong-huang-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/jiandong-huang",
+      "originalUrl": "https://www.sbms.hku.hk/staff/jiandong-huang",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/jiandong-huang",
+      "title": "港大生物医学学院（SBMS）· Jiandong Huang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e37151c47eed11a9ecb1129c6e3c6548dea85c89efbda7483f76a2316324ea52",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Chair Professor of Synthetic Biology L & T Charitable Foundation Professor；官网研究概述：Utilize synthetic biology approaches to investigate biological pattern and structure formation, develop vaccines against infectious diseases, and create novel t…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-yuanhua-huang-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/yuanhua-huang",
+      "originalUrl": "https://www.sbms.hku.hk/staff/yuanhua-huang",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/yuanhua-huang",
+      "title": "港大生物医学学院（SBMS）· Yuanhua Huang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "efaffa2c812fe335f3b7b77318ebc576a678bdbbc85c741af72367c2285e9589",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor；官网研究概述：Bioinformatics Machine learning Single-cell genomics Spatial transcriptomics Biomedical artificial intelligence"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-michael-huen-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/michael-huen",
+      "originalUrl": "https://www.sbms.hku.hk/staff/michael-huen",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/michael-huen",
+      "title": "港大生物医学学院（SBMS）· Michael Huen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "da7bef3a1ee27fbba8da9defb6bcc6372cbe8ba0a58e22dd437b7e3432fb57aa",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor in Neuroscience；官网研究概述：DNA Damage Detection and Repair Control Research Description DNA repair is fundamental to life. Failing to launch DNA repair in the right place at the right tim…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-ralf-jauch-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/ralf-jauch",
+      "originalUrl": "https://www.sbms.hku.hk/staff/ralf-jauch",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/ralf-jauch",
+      "title": "港大生物医学学院（SBMS）· Ralf Jauch 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "17fb7ef190e6a5fdae4b1951890a7a1ce86158ea2c30895561030e1b1d9c5bef",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor Associate Director (Knowledge Exchange；官网研究概述：Pluripotent and multipotent stem cells Neurological disorders Ageing and rejuvenation Protein design Pioneer transcription factors Wildlife conservation Intervi…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-dong-yan-jin-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/dong-yan-jin",
+      "originalUrl": "https://www.sbms.hku.hk/staff/dong-yan-jin",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/dong-yan-jin",
+      "title": "港大生物医学学院（SBMS）· Dong-Yan Jin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c507156130226d64ce90e19531866696d5231f5056a27c807e10012b483e9a13",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor in Precision Medicine Senior Associate；官网研究概述：Molecular virology and oncology Research Description Research in our laboratory is focused primarily on the molecular basis of viral diseases and cancer. We use…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-jung-kim-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/jung-kim",
+      "originalUrl": "https://www.sbms.hku.hk/staff/jung-kim",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/jung-kim",
+      "title": "港大生物医学学院（SBMS）· Jung Kim 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2f0afc9faf5ff6e0c28a8bb1e69a1b2138b42d8cbb041178a853d2610402a585",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：Systemic tumor-host interactions Paraneoplastic syndromes Tumor-dependent stem cell dysregulation Stress-induced blood-brain barrier damage"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-sung-chul-kwon-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/sung-chul-kwon",
+      "originalUrl": "https://www.sbms.hku.hk/staff/sung-chul-kwon",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/sung-chul-kwon",
+      "title": "港大生物医学学院（SBMS）· Sung Chul Kwon 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2a3386857edfbe18cebd27551e7db8d29f1582101025d87e5155516e19c0ffde",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor, School of Biomedical Sciences；官网研究概述：RNA biology Small RNA Genome engineering Enzyme engineering"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-cora-lai-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/cora-lai",
+      "originalUrl": "https://www.sbms.hku.hk/staff/cora-lai",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/cora-lai",
+      "title": "港大生物医学学院（SBMS）· Cora Lai 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b63758cdbb68314903d3991b32ce8db37551920efbe399ef1af9dd2a588792c1",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor Associate Director (Teaching and Learni；官网研究概述：Synaptic plasticity in learning and memory Role of interneurons in synaptic plasticity Role of sleep in memory consolidation Fear conditioning and fear extincti…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-david-li-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/david-li",
+      "originalUrl": "https://www.sbms.hku.hk/staff/david-li",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/david-li",
+      "title": "港大生物医学学院（SBMS）· David Li 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2acb0d10ed2e78f7072f0ec0fc801282531fad40bd85427c2b88b635958272dd",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor；官网研究概述：Chemical proteomics and epigenetics Regulation and function of histone modifications Chemical biology approaches to identify epigenetic ‘readers’, ‘erasers’ and…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-philip-li-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/philip-li",
+      "originalUrl": "https://www.sbms.hku.hk/staff/philip-li",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/philip-li",
+      "title": "港大生物医学学院（SBMS）· Philip Li 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3436579b04a8ef777ee032014bd1e288c750e0144b41777feedb74567c0a2f47",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor Division Chief of Rheumatology and Clin；官网研究概述：Anaphylaxis Drug Allergy Immunodeficiency Systemic Lupus Erythematosus"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-shikang-liang-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/shikang-liang",
+      "originalUrl": "https://www.sbms.hku.hk/staff/shikang-liang",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/shikang-liang",
+      "title": "港大生物医学学院（SBMS）· Shikang Liang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b73a5041b44f1dacb9ec3e1b8938d72ac0bacb4181448800d3a65df4910e46fb",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：DNA Damage Response and Repair Protein-Protein & Protein-Nucleic Acid Interactions Assembly and Regulation of Multicomponent Macromolecular Complexes Integrativ…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-heidi-ling-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/heidi-ling",
+      "originalUrl": "https://www.sbms.hku.hk/staff/heidi-ling",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/heidi-ling",
+      "title": "港大生物医学学院（SBMS）· Heidi Ling 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0dd843a0198f80fc2cd5f113529696f8db28b7079aad7c969dca4253584d1655",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor；官网研究概述：Metabolic reprogramming of CD8+T cells in chronic inflammatory diseases Immune dysregulation in inflammation-driven cancers The impact of maladaptation to syste…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-pengtao-liu-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/pengtao-liu",
+      "originalUrl": "https://www.sbms.hku.hk/staff/pengtao-liu",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/pengtao-liu",
+      "title": "港大生物医学学院（SBMS）· Pengtao Liu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3c53629f6759a2dc02fd0b832cf9ab389fdad246c145842ec2ccfc55ab12953f",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor in Stem Cell Biology and Regenerative M；官网研究概述：Fundamental stem cell biology Epigenetic regulation of stem cell development Molecular factors for direct cell reprogramming and cell-fate conversion Stem cell-…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-shaofeng-liu-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/shaofeng-liu",
+      "originalUrl": "https://www.sbms.hku.hk/staff/shaofeng-liu",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/shaofeng-liu",
+      "title": "港大生物医学学院（SBMS）· Shaofeng Liu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "909a904d7e311d14a7d351bce50ea115f35600d85c98bb2ff5cbf0cec494da6f",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：My laboratory is dedicated to decoding the intimate dialogue between the nervous and immune systems—two of the body's most complex networks. While it's long bee…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-yang-liu-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/yang-liu",
+      "originalUrl": "https://www.sbms.hku.hk/staff/yang-liu",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/yang-liu",
+      "title": "港大生物医学学院（SBMS）· Yang Liu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fe1c6cd9327f47ae8053dbad014cccdfaa1e4fcd67c6175402d46267aa6cb32e",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：How epigenetic markers on chromatin are regulated by histone chaperones and chromatin remodelers"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-liyang-ma-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/liyang-ma",
+      "originalUrl": "https://www.sbms.hku.hk/staff/liyang-ma",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/liyang-ma",
+      "title": "港大生物医学学院（SBMS）· Liyang Ma 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1a6ff40e496031080b75ee8943c3d70ab4559a91608ab5bb6b50ae0e5618c612",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：Haematopoiesis and Immune cell functions, Stem cell, Epigenetics, Maternal–fetal tolerance"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-stephanie-kwai-yee-ma-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/stephanie-kwai-yee-ma",
+      "originalUrl": "https://www.sbms.hku.hk/staff/stephanie-kwai-yee-ma",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/stephanie-kwai-yee-ma",
+      "title": "港大生物医学学院（SBMS）· Stephanie Ma 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dbe67dd1402f87ac7193689b4b099e6ed17231c72ad5e2814393e887d5184907",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor in Molecular Genetics Associate Vice-Pr；官网研究概述：Biology and pre-clinical research on cancer cell plasticity, with a focus on stemness and its link to drug resistance and immune evasion, using HCC as a model s…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-tao-ni-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/tao-ni",
+      "originalUrl": "https://www.sbms.hku.hk/staff/tao-ni",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/tao-ni",
+      "title": "港大生物医学学院（SBMS）· Tao Ni 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "654c1e14050769849c5aabe133be27ec8aab6ee82e9fce57b5a6119832718984",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：Host – pathogen interaction Positive-stranded RNA virus replication organelle formation Retrovirus – Host interaction Pore-forming proteins Cryo-electron tomogr…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-gladys-poon-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/gladys-poon",
+      "originalUrl": "https://www.sbms.hku.hk/staff/gladys-poon",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/gladys-poon",
+      "title": "港大生物医学学院（SBMS）· Gladys Poon 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0335c5739eb58c85a9c73ec3fea23aa99b33c5b6f81641cc0030e1fa177c8ded",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：Cancer evolution Population genetics Systems biology Statistical learning Research Description As part of the unique group of scientists with a combination of e…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-tiago-rito-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/tiago-rito",
+      "originalUrl": "https://www.sbms.hku.hk/staff/tiago-rito",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/tiago-rito",
+      "title": "港大生物医学学院（SBMS）· Tiago Rito 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b948a59dfb6b94bfae31d94eacc5b2b025ff122e933d5e2f79d16c9f1258d798",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：Understanding how cells self-organize into tissues with controlled morphology, capable of further developing into stable organotypic units, is one of today's bi…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-hao-shen-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/hao-shen",
+      "originalUrl": "https://www.sbms.hku.hk/staff/hao-shen",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/hao-shen",
+      "title": "港大生物医学学院（SBMS）· Hao Shen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6b69ae99dbb4b6287c306a68326b678a753c38d46c0f3abcdbcd2c173e664dfe",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：AI-driven de novo design of controllable, functional protein filament-based nanomaterials Protein nanowires for long-range biological electron transfer Protein-…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-david-shih-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/david-shih",
+      "originalUrl": "https://www.sbms.hku.hk/staff/david-shih",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/david-shih",
+      "title": "港大生物医学学院（SBMS）· David Shih 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f330d42f324a8de69be148c20947f3b8f419826f7da40b40ca03793e51bcbd36",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：Cancer genomics and somatic evolution Bayesian statistical modeling of complex biological data Deep learning for computational biology and medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-rio-sugimura-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/rio-sugimura",
+      "originalUrl": "https://www.sbms.hku.hk/staff/rio-sugimura",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/rio-sugimura",
+      "title": "港大生物医学学院（SBMS）· Rio Sugimura 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e892cb59243f840eb86560f225ddc89b6e27d076dcd18407e6e5346befa5f1eb",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：Immunology & Hematology Cancer Immunotherapy Organoid Stem Cell"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-simon-shiu-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/simon-shiu",
+      "originalUrl": "https://www.sbms.hku.hk/staff/simon-shiu",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/simon-shiu",
+      "title": "港大生物医学学院（SBMS）· Simon Shiu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b2160a07dbc4869ffd95af403bd5f432b45a5a192f7fb68b28b59dd24636c8cb",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：DNA Nanotechnology DNA Bioelectronics and Photonics Aptamer Diagnostics and Biosensing Research Description Dr. Shiu develops DNA as a programmable structural a…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-julian-alexander-tanner-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/julian-alexander-tanner",
+      "originalUrl": "https://www.sbms.hku.hk/staff/julian-alexander-tanner",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/julian-alexander-tanner",
+      "title": "港大生物医学学院（SBMS）· Julian Tanner 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a8a6239b52cdd4665e23d48b8d55ac3251cdb0cdb993d94ec154c2d93780953e",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor in Medical Science Director of the Comm；官网研究概述：Nucleic Acid Engineering Chemical Biology Student Learning Profile Professor Julian A. Tanner is Director of the Common Core and Associate Dean (Health Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-jeff-ti-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/jeff-ti",
+      "originalUrl": "https://www.sbms.hku.hk/staff/jeff-ti",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/jeff-ti",
+      "title": "港大生物医学学院（SBMS）· Jeff Ti 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9c40d12861288c3823b96e3acc73eabd41adbf0d0dfe99ecbad7be579082942c",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor；官网研究概述：The regulation of microtubule cytoskeleton"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-shoutang-wang-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/shoutang-wang",
+      "originalUrl": "https://www.sbms.hku.hk/staff/shoutang-wang",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/shoutang-wang",
+      "title": "港大生物医学学院（SBMS）· Shoutang Wang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4a4f03ec1e42d9b335fbe6f762622e9072defd4b3ad85bf29b1cc9fb7700fa62",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：Microglia and neurodegenerative diseases Immunotherapy and translational medicine Cell signaling"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-alan-siu-lun-wong-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/alan-siu-lun-wong",
+      "originalUrl": "https://www.sbms.hku.hk/staff/alan-siu-lun-wong",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/alan-siu-lun-wong",
+      "title": "港大生物医学学院（SBMS）· Alan Wong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "31728c5ddfca216a70b37c1e0e3dc0b22f916a06b112e16a73c60a94eb169386",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor；官网研究概述：Genome engineering CRISPR technology Protein engineering Synthetic biology Functional genomics Combinatorial genetics Combination therapy Cancer therapeutics de…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-xiao-jing-wang-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/xiao-jing-wang",
+      "originalUrl": "https://www.sbms.hku.hk/staff/xiao-jing-wang",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/xiao-jing-wang",
+      "title": "港大生物医学学院（SBMS）· Xiao-Jing Wang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f28e1bf62470edbecc37a3734ecca8e2118b08b339951a183dbae645fcd1ca97",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Chair Professor；官网研究概述：Prof. Wang’s lab uses theory and mathematical modeling in the highly cross-disciplinary field of Computational Neuroscience. In close collaborations with experi…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-jason-wong-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/jason-wong",
+      "originalUrl": "https://www.sbms.hku.hk/staff/jason-wong",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/jason-wong",
+      "title": "港大生物医学学院（SBMS）· Jason Wong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b0838670082f9bb5ff22fd77117aed2dd3602291013d6eadfbd476eb6041650f",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor at the Prince of Wales Clinical School；官网研究概述：Cancer genomics Mutational processes Gene regulation Bioinformatics and computational biology Mass spectrometry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-yan-xue-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/yan-xue",
+      "originalUrl": "https://www.sbms.hku.hk/staff/yan-xue",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/yan-xue",
+      "title": "港大生物医学学院（SBMS）· Yan Xue 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "349333423dd02d6d7b1f1269e22cd30f26dff825436e2f518957cfc9e50defe5",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：Single cell omics Lineage tracing Spatial transcriptomic Cancer biology Stem cell research Research Description Delineating the information stored within genome…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-zi-wei-ye-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/zi-wei-ye",
+      "originalUrl": "https://www.sbms.hku.hk/staff/zi-wei-ye",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/zi-wei-ye",
+      "title": "港大生物医学学院（SBMS）· Zi-Wei Ye 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "80af213ddd3f5c5b993b28124118821144402503ebde9118589efcb51c41e456",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：Molecular virology Virus-host interaction Innate antiviral response Novel vaccine and adjuvant development Research Description Infectious diseases are responsi…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-cheng-han-yu-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/cheng-han-yu",
+      "originalUrl": "https://www.sbms.hku.hk/staff/cheng-han-yu",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/cheng-han-yu",
+      "title": "港大生物医学学院（SBMS）· Cheng-Han Yu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5fa5c7a5d19d67782bc7bc4602198756296136867cda093b0154f6320628499d",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor；官网研究概述：Integrin-mediated adhesion and mechanobiology Lipid signalling in the podosome and invadopodium Advanced fluorescence microscopy and image analysis"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-qingqing-zhang-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/qingqing-zhang",
+      "originalUrl": "https://www.sbms.hku.hk/staff/qingqing-zhang",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/qingqing-zhang",
+      "title": "港大生物医学学院（SBMS）· Qingqing Zhang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7f0561bcfaeb24178e5b95cb5751be060ca960b4ee005d0a9f7854e45c638a1a",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：Stem cells therapy Biology of ageing; Ageing-related diseases Reproduction Drug delivery"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-keda-zhou-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/keda-zhou",
+      "originalUrl": "https://www.sbms.hku.hk/staff/keda-zhou",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/keda-zhou",
+      "title": "港大生物医学学院（SBMS）· Keda Zhou 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a7525f015f3fca7df89068c1ab2212ef2928f428331fc1fb666d2cbb337ec3ef",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；官网研究概述：Chromatin higher order structures Factors modulating chromatin structures during transcription Structure and dynamics of large molecular machines in DNA related…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-zhongjun-zhou-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/zhongjun-zhou",
+      "originalUrl": "https://www.sbms.hku.hk/staff/zhongjun-zhou",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/zhongjun-zhou",
+      "title": "港大生物医学学院（SBMS）· Zhongjun Zhou 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b9ed54cf6f6e693085fcc9cd12f5c34ed6d4e6200e714b8a23143de08d6b2c32",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor in Molecular Medicine；官网研究概述：Biology of ageing; chromatin architectural alterations in ageing; Senolytic, anti-ageing antibody drugs and vaccine Stem cell self-renewal and differentiation i…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-palak-ahuja-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/palak-ahuja",
+      "originalUrl": "https://www.sbms.hku.hk/staff/palak-ahuja",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/palak-ahuja",
+      "title": "港大生物医学学院（SBMS）· Palak Ahuja 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7dc86a3f8e43cd143e885e558963e73774c83cb8869e6bf2cedffc487d9b8f46",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Lecturer；官网研究概述：Metabolism; immunometabolism; mitochondrial biology; cancer biology; cellular stress; molecular and cell biology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-tomasz-stanislaw-cecot-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/tomasz-stanislaw-cecot",
+      "originalUrl": "https://www.sbms.hku.hk/staff/tomasz-stanislaw-cecot",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/tomasz-stanislaw-cecot",
+      "title": "港大生物医学学院（SBMS）· Tomasz Cecot 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0a3cf1f75925480f549c0b731a37a4d269ca1151711e6f3f4913a32c705c770f",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Lecturer；官网研究概述：Teaching and learning human anatomy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-jessica-chu-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/jessica-chu",
+      "originalUrl": "https://www.sbms.hku.hk/staff/jessica-chu",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/jessica-chu",
+      "title": "港大生物医学学院（SBMS）· Jessica Chu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7d197e5677563e4b866f8426efe4305ac525122c940851aba3d0aa969b8fed87",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Lecturer；官网研究概述：The neuroendocrine control in body fluid homeostasis & energy homeostasis The involvement of microRNAs in renal development and pathology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-guilherme-fonseca-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/guilherme-fonseca",
+      "originalUrl": "https://www.sbms.hku.hk/staff/guilherme-fonseca",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/guilherme-fonseca",
+      "title": "港大生物医学学院（SBMS）· Guilherme Fonseca 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5fb0d41b9049b1f2d4baddd25a276b7eae3fa2d4041ce1760c23b6911f607f1d",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Lecturer；官网研究概述：Teaching and learning in human anatomy Human anatomy and evolution Musculoskeletal health, disease and rehabilitation"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-joanna-ho-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/joanna-ho",
+      "originalUrl": "https://www.sbms.hku.hk/staff/joanna-ho",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/joanna-ho",
+      "title": "港大生物医学学院（SBMS）· Joanna Ho 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "86021102f97efc2472eaf6691c045c0391846a712b348ebf40cf015945df6646",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Lecturer；官网研究概述：Early basic biomedical research interests was in aspects of T-cell and Natural Killer (NK) cell responses in viral infections, as well as in tumor angiogenesis.…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-ray-hsu-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/ray-hsu",
+      "originalUrl": "https://www.sbms.hku.hk/staff/ray-hsu",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/ray-hsu",
+      "title": "港大生物医学学院（SBMS）· Ray Hsu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f541425f6640f4f3a91830ad2a44ca7eb7b370a3976596aa8d101d1b384bc6cb",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Lecturer；官网研究概述：Population mental health Statistics and machine learning in medicine Health technology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-masayo-kotaka-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/masayo-kotaka",
+      "originalUrl": "https://www.sbms.hku.hk/staff/masayo-kotaka",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/masayo-kotaka",
+      "title": "港大生物医学学院（SBMS）· Masayo Kotaka 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "71ce27d16795971dc869d8e72d6c8d26e2cf37cb9e1fa2c713eff7ff4cd43880",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Lecturer；官网研究概述：Curriculum development in Biotechnology Entrepreneurship Development of state-of-the-art biosensing technologies for the detection and diagnosis of diseases in …"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-rachel-kwan-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/rachel-kwan",
+      "originalUrl": "https://www.sbms.hku.hk/staff/rachel-kwan",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/rachel-kwan",
+      "title": "港大生物医学学院（SBMS）· Rachel Kwan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3e9e335101251b546e365cdbcaffb1c7bf17a850e278dfd47a4223b02f330488",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Lecturer；官网研究概述：Teaching and learning in bioinformatics and biomedical sciences Active learning strategies and assessment literacy in STEM"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-jada-lee-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/jada-lee",
+      "originalUrl": "https://www.sbms.hku.hk/staff/jada-lee",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/jada-lee",
+      "title": "港大生物医学学院（SBMS）· Jada Lee 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "38c31080111aa9061d191413c6cbc86b3eb40e415a0bf66d08e40e46bc3c148c",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Lecturer；官网研究概述：Teaching and learning human anatomy Neurological basis of major depressive disorders"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-mandy-liu-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/mandy-liu",
+      "originalUrl": "https://www.sbms.hku.hk/staff/mandy-liu",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/mandy-liu",
+      "title": "港大生物医学学院（SBMS）· Mandy Liu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e55d50dc927804ea45cf9f718faaebc3f67fd25086f20e829534f51c2003ae56",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Lecturer；官网研究概述：Teaching and learning in human anatomy Pathogenesis of Alzheimer’s Disease"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-denny-ma-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/denny-ma",
+      "originalUrl": "https://www.sbms.hku.hk/staff/denny-ma",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/denny-ma",
+      "title": "港大生物医学学院（SBMS）· Denny Ma 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2463a3945dff82d584748180b3c1002009eaefde3808db21003a4da9d1ab89b4",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Senior Lecturer；官网研究概述：Optimising the effectiveness of biomedical science"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-lauren-sahd-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/lauren-sahd",
+      "originalUrl": "https://www.sbms.hku.hk/staff/lauren-sahd",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/lauren-sahd",
+      "title": "港大生物医学学院（SBMS）· Lauren Sahd 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "51fd2262a551c2e4dd634683cb4bb1448f27193bda22b2b15197668ca891d944",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Lecturer；官网研究概述：Teaching and learning Human Anatomy Research Description Mostly focused on Comparative Anatomy and translational studies involving zebrafish using a variety of …"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-kok-keong-tan-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/kok-keong-tan",
+      "originalUrl": "https://www.sbms.hku.hk/staff/kok-keong-tan",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/kok-keong-tan",
+      "title": "港大生物医学学院（SBMS）· Kok Keong Tan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f75a41cb69ca16d50d6b92090d53b62e688b0a46220e5f9fac143a7b7b4110c6",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Lecturer；官网研究概述：Teaching and learning in medical physiology, student support"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-eden-ti-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/eden-ti",
+      "originalUrl": "https://www.sbms.hku.hk/staff/eden-ti",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/eden-ti",
+      "title": "港大生物医学学院（SBMS）· Eden Ti 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dbffd8d7185999e5d8b9183922d132e4fbf583b1ddcb9e5526e52f5f80d71258",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Lecturer；官网研究概述：Non-invasive brain stimulation Brain computer interface application Digital health technologies"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-jian-yang-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/jian-yang",
+      "originalUrl": "https://www.sbms.hku.hk/staff/jian-yang",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/jian-yang",
+      "title": "港大生物医学学院（SBMS）· Jian Yang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0e868568ce53da34db9a7cc1180d0baa924f1d6a6c0abe82e565fe0335d4dec0",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Lecturer Lead in Anatomy Education Deputy Direct；官网研究概述：Teaching and learning in human anatomy and histology Pedagogy and curriculum development in medical"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-danqing-yin-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/danqing-yin",
+      "originalUrl": "https://www.sbms.hku.hk/staff/danqing-yin",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/danqing-yin",
+      "title": "港大生物医学学院（SBMS）· Danqing Yin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "731950204fa5840ff317591f3497c99d8c95c91f3e9e606e81b4c6c78ceaacef",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Faculty；官网研究概述：Large language models and agentic AI for biomedical sciences Biomedical innovation and entrepreneurship"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-bonny-yuen-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/bonny-yuen",
+      "originalUrl": "https://www.sbms.hku.hk/staff/bonny-yuen",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/bonny-yuen",
+      "title": "港大生物医学学院（SBMS）· Bonny Yuen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5b56627328770c10333cde8a5c73455c8685017b644968831e1139b365b5d9ae",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Lecturer；官网研究概述：Teaching and learning in biomedical sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-raymond-chang-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/raymond-chang",
+      "originalUrl": "https://www.sbms.hku.hk/staff/raymond-chang",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/raymond-chang",
+      "title": "港大生物医学学院（SBMS）· Raymond Chang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a479a4b6576d4f8712d72d92954a5e41b5c3d17a4e353d3f0b80151b18483f3b",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor in Dementia；官网研究概述：Neurodegeneration Pathogenesis of Alzheimer’s disease Molecular mechanisms of risk factors for Alzheimer’s disease Parkinson’s disease dementia Lewy Body Dement…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-sbms-daisy-shum-profile-20261203",
+      "url": "https://www.sbms.hku.hk/staff/daisy-shum",
+      "originalUrl": "https://www.sbms.hku.hk/staff/daisy-shum",
+      "retrievedUrl": "https://www.sbms.hku.hk/staff/daisy-shum",
+      "title": "港大生物医学学院（SBMS）· Daisy Shum 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e03947ef266444f32c5a02d6b686c6f8da2ab3da199c62c1d06ebeb813149660",
+      "scope": "学院官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor Daisy K；官网研究概述：Differentiation of human iPCs into sensorimotor neurons for (i) disease modeling and (ii) commitment of glial progenitors to the Schwann cell fate Neural develo…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hku-sbms-faculty",
+      "universityId": "hku",
+      "unit": "生物医学学院（SBMS）· Faculty",
+      "url": "https://www.sbms.hku.hk/faculty",
+      "sourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学院官网 Faculty 页面 68 位人员已完整登记：其中 65 位具研究概述人员已逐页实读（61 位新增 + 4 位沿用跨院系既有 ID 更新），其余 3 位未载研究概述之教学/非研究岗位保留未读状态。",
+      "profileLinksObserved": 68,
+      "census": {
+        "observedTotal": 68,
+        "profilesRead": 65,
+        "profilesFailed": 3,
+        "pendingReasonCounts": {
+          "not_read": 3
+        },
+        "entries": [
+          {
+            "name": "Danny Chan",
+            "directoryPosition": "Professor in Stem Cell Biology and Regenerative M",
+            "profileUrl": "https://www.sbms.hku.hk/staff/danny-chan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-danny-chan-profile-20261203",
+            "facultyId": "hku-sbms-danny-chan"
+          },
+          {
+            "name": "YS Chan",
+            "directoryPosition": "Professorship in Medical Science (2014) Senior Ad",
+            "profileUrl": "https://www.sbms.hku.hk/staff/ying-shing-chan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-ying-shing-chan-profile-20261203",
+            "facultyId": "hku-sbms-ying-shing-chan"
+          },
+          {
+            "name": "Kathryn Cheah",
+            "directoryPosition": "Professor in Molecular Genetics 2026 Elected Fore",
+            "profileUrl": "https://www.sbms.hku.hk/staff/kathryn-cheah",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-kathryn-cheah-profile-20261203",
+            "facultyId": "hku-sbms-kathryn-cheah"
+          },
+          {
+            "name": "Martin Cheung",
+            "directoryPosition": "Associate Professor Associate Director (",
+            "profileUrl": "https://www.sbms.hku.hk/staff/martin-chi-hang-cheung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-martin-chi-hang-cheung-profile-20261203",
+            "facultyId": "hku-sbms-martin-chi-hang-cheung"
+          },
+          {
+            "name": "Clive Chung",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/yik-sham-clive-chung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-yik-sham-clive-chung-profile-20261203",
+            "facultyId": "hku-sbms-yik-sham-clive-chung"
+          },
+          {
+            "name": "Guoping Fan",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/guoping-fan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-guoping-fan-profile-20261203",
+            "facultyId": "hku-sbms-guoping-fan"
+          },
+          {
+            "name": "Mu He",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/mu-he",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-mu-he-profile-20261203",
+            "facultyId": "hku-sbms-mu-he"
+          },
+          {
+            "name": "Michael Häusser",
+            "directoryPosition": "Professor in Neuroscience Director, JC STEM Lab o",
+            "profileUrl": "https://www.sbms.hku.hk/staff/michael-hausser",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-michael-hausser-profile-20261203",
+            "facultyId": "hku-sbms-michael-hausser"
+          },
+          {
+            "name": "Rubén Hervas Millan",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/ruben-hervas-millan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-ruben-hervas-millan-profile-20261203",
+            "facultyId": "hku-sbms-ruben-hervas-millan"
+          },
+          {
+            "name": "Joshua Ho",
+            "directoryPosition": "Associate Professor Assistant Dean (Innovation & Technology",
+            "profileUrl": "https://www.sbms.hku.hk/staff/joshua-ho",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-joshua-ho-profile-20261203",
+            "facultyId": "hku-sbms-joshua-ho"
+          },
+          {
+            "name": "Jiandong Huang",
+            "directoryPosition": "Chair Professor of Synthetic Biology L & T Charitable Foundation Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/jiandong-huang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-jiandong-huang-profile-20261203",
+            "facultyId": "hku-sbms-jiandong-huang"
+          },
+          {
+            "name": "Yuanhua Huang",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/yuanhua-huang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-yuanhua-huang-profile-20261203",
+            "facultyId": "hku-sbms-yuanhua-huang"
+          },
+          {
+            "name": "Michael Huen",
+            "directoryPosition": "Professor in Neuroscience",
+            "profileUrl": "https://www.sbms.hku.hk/staff/michael-huen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-michael-huen-profile-20261203",
+            "facultyId": "hku-sbms-michael-huen"
+          },
+          {
+            "name": "Ralf Jauch",
+            "directoryPosition": "Professor Associate Director (Knowledge Exchange",
+            "profileUrl": "https://www.sbms.hku.hk/staff/ralf-jauch",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-ralf-jauch-profile-20261203",
+            "facultyId": "hku-sbms-ralf-jauch"
+          },
+          {
+            "name": "Dong-Yan Jin",
+            "directoryPosition": "Professor in Precision Medicine Senior Associate",
+            "profileUrl": "https://www.sbms.hku.hk/staff/dong-yan-jin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-dong-yan-jin-profile-20261203",
+            "facultyId": "hku-sbms-dong-yan-jin"
+          },
+          {
+            "name": "Jung Kim",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/jung-kim",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-jung-kim-profile-20261203",
+            "facultyId": "hku-sbms-jung-kim"
+          },
+          {
+            "name": "Sung Chul Kwon",
+            "directoryPosition": "Assistant Professor, School of Biomedical Sciences",
+            "profileUrl": "https://www.sbms.hku.hk/staff/sung-chul-kwon",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-sung-chul-kwon-profile-20261203",
+            "facultyId": "hku-sbms-sung-chul-kwon"
+          },
+          {
+            "name": "Cora Lai",
+            "directoryPosition": "Associate Professor Associate Director (Teaching and Learni",
+            "profileUrl": "https://www.sbms.hku.hk/staff/cora-lai",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-cora-lai-profile-20261203",
+            "facultyId": "hku-sbms-cora-lai"
+          },
+          {
+            "name": "David Li",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/david-li",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-david-li-profile-20261203",
+            "facultyId": "hku-chemistry-roster-12"
+          },
+          {
+            "name": "Philip Li",
+            "directoryPosition": "Associate Professor Division Chief of Rheumatology and Clin",
+            "profileUrl": "https://www.sbms.hku.hk/staff/philip-li",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-philip-li-profile-20261203",
+            "facultyId": "hku-chemistry-roster-20"
+          },
+          {
+            "name": "Shikang Liang",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/shikang-liang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-shikang-liang-profile-20261203",
+            "facultyId": "hku-sbms-shikang-liang"
+          },
+          {
+            "name": "Heidi Ling",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/heidi-ling",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-heidi-ling-profile-20261203",
+            "facultyId": "hku-sbms-heidi-ling"
+          },
+          {
+            "name": "Pengtao Liu",
+            "directoryPosition": "Professor in Stem Cell Biology and Regenerative M",
+            "profileUrl": "https://www.sbms.hku.hk/staff/pengtao-liu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-pengtao-liu-profile-20261203",
+            "facultyId": "hku-sbms-pengtao-liu"
+          },
+          {
+            "name": "Shaofeng Liu",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/shaofeng-liu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-shaofeng-liu-profile-20261203",
+            "facultyId": "hku-sbms-shaofeng-liu"
+          },
+          {
+            "name": "Yang Liu",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/yang-liu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-yang-liu-profile-20261203",
+            "facultyId": "hku-physics-47"
+          },
+          {
+            "name": "Liyang Ma",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/liyang-ma",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-liyang-ma-profile-20261203",
+            "facultyId": "hku-sbms-liyang-ma"
+          },
+          {
+            "name": "Stephanie Ma",
+            "directoryPosition": "Professor in Molecular Genetics Associate Vice-Pr",
+            "profileUrl": "https://www.sbms.hku.hk/staff/stephanie-kwai-yee-ma",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-stephanie-kwai-yee-ma-profile-20261203",
+            "facultyId": "hku-sbms-stephanie-kwai-yee-ma"
+          },
+          {
+            "name": "Tao Ni",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/tao-ni",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-tao-ni-profile-20261203",
+            "facultyId": "hku-sbms-tao-ni"
+          },
+          {
+            "name": "Gladys Poon",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/gladys-poon",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-gladys-poon-profile-20261203",
+            "facultyId": "hku-sbms-gladys-poon"
+          },
+          {
+            "name": "Tiago Rito",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/tiago-rito",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-tiago-rito-profile-20261203",
+            "facultyId": "hku-sbms-tiago-rito"
+          },
+          {
+            "name": "Hao Shen",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/hao-shen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-hao-shen-profile-20261203",
+            "facultyId": "hku-sbms-hao-shen"
+          },
+          {
+            "name": "David Shih",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/david-shih",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-david-shih-profile-20261203",
+            "facultyId": "hku-sbms-david-shih"
+          },
+          {
+            "name": "Rio Sugimura",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/rio-sugimura",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-rio-sugimura-profile-20261203",
+            "facultyId": "hku-sbms-rio-sugimura"
+          },
+          {
+            "name": "Simon Shiu",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/simon-shiu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-simon-shiu-profile-20261203",
+            "facultyId": "hku-sbms-simon-shiu"
+          },
+          {
+            "name": "Julian Tanner",
+            "directoryPosition": "Professor in Medical Science Director of the Comm",
+            "profileUrl": "https://www.sbms.hku.hk/staff/julian-alexander-tanner",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-julian-alexander-tanner-profile-20261203",
+            "facultyId": "hku-sbms-julian-alexander-tanner"
+          },
+          {
+            "name": "Jeff Ti",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/jeff-ti",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-jeff-ti-profile-20261203",
+            "facultyId": "hku-sbms-jeff-ti"
+          },
+          {
+            "name": "Shoutang Wang",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/shoutang-wang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-shoutang-wang-profile-20261203",
+            "facultyId": "hku-sbms-shoutang-wang"
+          },
+          {
+            "name": "Alan Wong",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/alan-siu-lun-wong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-alan-siu-lun-wong-profile-20261203",
+            "facultyId": "hku-sbms-alan-siu-lun-wong"
+          },
+          {
+            "name": "Xiao-Jing Wang",
+            "directoryPosition": "Chair Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/xiao-jing-wang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-xiao-jing-wang-profile-20261203",
+            "facultyId": "hku-cds-census-004"
+          },
+          {
+            "name": "Jason Wong",
+            "directoryPosition": "Associate Professor at the Prince of Wales Clinical School",
+            "profileUrl": "https://www.sbms.hku.hk/staff/jason-wong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-jason-wong-profile-20261203",
+            "facultyId": "hku-sbms-jason-wong"
+          },
+          {
+            "name": "Yan Xue",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/yan-xue",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-yan-xue-profile-20261203",
+            "facultyId": "hku-sbms-yan-xue"
+          },
+          {
+            "name": "Zi-Wei Ye",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/zi-wei-ye",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-zi-wei-ye-profile-20261203",
+            "facultyId": "hku-sbms-zi-wei-ye"
+          },
+          {
+            "name": "Cheng-Han Yu",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/cheng-han-yu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-cheng-han-yu-profile-20261203",
+            "facultyId": "hku-sbms-cheng-han-yu"
+          },
+          {
+            "name": "Qingqing Zhang",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/qingqing-zhang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-qingqing-zhang-profile-20261203",
+            "facultyId": "hku-sbms-qingqing-zhang"
+          },
+          {
+            "name": "Keda Zhou",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.sbms.hku.hk/staff/keda-zhou",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-keda-zhou-profile-20261203",
+            "facultyId": "hku-sbms-keda-zhou"
+          },
+          {
+            "name": "Zhongjun Zhou",
+            "directoryPosition": "Professor in Molecular Medicine",
+            "profileUrl": "https://www.sbms.hku.hk/staff/zhongjun-zhou",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-zhongjun-zhou-profile-20261203",
+            "facultyId": "hku-sbms-zhongjun-zhou"
+          },
+          {
+            "name": "Palak Ahuja",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://www.sbms.hku.hk/staff/palak-ahuja",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-palak-ahuja-profile-20261203",
+            "facultyId": "hku-sbms-palak-ahuja"
+          },
+          {
+            "name": "Tomasz Cecot",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sbms.hku.hk/staff/tomasz-stanislaw-cecot",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-tomasz-stanislaw-cecot-profile-20261203",
+            "facultyId": "hku-sbms-tomasz-stanislaw-cecot"
+          },
+          {
+            "name": "Enoch Chan",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sbms.hku.hk/staff/enoch-chan",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "Jessica Chu",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sbms.hku.hk/staff/jessica-chu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-jessica-chu-profile-20261203",
+            "facultyId": "hku-sbms-jessica-chu"
+          },
+          {
+            "name": "Guilherme Fonseca",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://www.sbms.hku.hk/staff/guilherme-fonseca",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-guilherme-fonseca-profile-20261203",
+            "facultyId": "hku-sbms-guilherme-fonseca"
+          },
+          {
+            "name": "Joanna Ho",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sbms.hku.hk/staff/joanna-ho",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-joanna-ho-profile-20261203",
+            "facultyId": "hku-sbms-joanna-ho"
+          },
+          {
+            "name": "Ray Hsu",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sbms.hku.hk/staff/ray-hsu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-ray-hsu-profile-20261203",
+            "facultyId": "hku-sbms-ray-hsu"
+          },
+          {
+            "name": "Mei Li Khong",
+            "directoryPosition": "Lecturer / Digital Education Consultant",
+            "profileUrl": "https://www.sbms.hku.hk/staff/mei-li-khong",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "Masayo Kotaka",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sbms.hku.hk/staff/masayo-kotaka",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-masayo-kotaka-profile-20261203",
+            "facultyId": "hku-sbms-masayo-kotaka"
+          },
+          {
+            "name": "Rachel Kwan",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://www.sbms.hku.hk/staff/rachel-kwan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-rachel-kwan-profile-20261203",
+            "facultyId": "hku-sbms-rachel-kwan"
+          },
+          {
+            "name": "Jada Lee",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sbms.hku.hk/staff/jada-lee",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-jada-lee-profile-20261203",
+            "facultyId": "hku-sbms-jada-lee"
+          },
+          {
+            "name": "Mandy Liu",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sbms.hku.hk/staff/mandy-liu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-mandy-liu-profile-20261203",
+            "facultyId": "hku-sbms-mandy-liu"
+          },
+          {
+            "name": "Denny Ma",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.sbms.hku.hk/staff/denny-ma",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-denny-ma-profile-20261203",
+            "facultyId": "hku-sbms-denny-ma"
+          },
+          {
+            "name": "Jhoram Nufable",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sbms.hku.hk/staff/jhoram-nufable",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "Lauren Sahd",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sbms.hku.hk/staff/lauren-sahd",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-lauren-sahd-profile-20261203",
+            "facultyId": "hku-sbms-lauren-sahd"
+          },
+          {
+            "name": "Kok Keong Tan",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sbms.hku.hk/staff/kok-keong-tan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-kok-keong-tan-profile-20261203",
+            "facultyId": "hku-sbms-kok-keong-tan"
+          },
+          {
+            "name": "Eden Ti",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://www.sbms.hku.hk/staff/eden-ti",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-eden-ti-profile-20261203",
+            "facultyId": "hku-sbms-eden-ti"
+          },
+          {
+            "name": "Jian Yang",
+            "directoryPosition": "Lecturer Lead in Anatomy Education Deputy Direct",
+            "profileUrl": "https://www.sbms.hku.hk/staff/jian-yang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-jian-yang-profile-20261203",
+            "facultyId": "hku-sbms-jian-yang"
+          },
+          {
+            "name": "Danqing Yin",
+            "directoryPosition": "Faculty",
+            "profileUrl": "https://www.sbms.hku.hk/staff/danqing-yin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-danqing-yin-profile-20261203",
+            "facultyId": "hku-sbms-danqing-yin"
+          },
+          {
+            "name": "Bonny Yuen",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.sbms.hku.hk/staff/bonny-yuen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-bonny-yuen-profile-20261203",
+            "facultyId": "hku-sbms-bonny-yuen"
+          },
+          {
+            "name": "Raymond Chang",
+            "directoryPosition": "Professor in Dementia",
+            "profileUrl": "https://www.sbms.hku.hk/staff/raymond-chang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-raymond-chang-profile-20261203",
+            "facultyId": "hku-sbms-raymond-chang"
+          },
+          {
+            "name": "Daisy Shum",
+            "directoryPosition": "Professor Daisy K",
+            "profileUrl": "https://www.sbms.hku.hk/staff/daisy-shum",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-sbms-daisy-shum-profile-20261203",
+            "facultyId": "hku-sbms-daisy-shum"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "生物医学学院（SBMS）· Faculty",
+      "url": "https://www.sbms.hku.hk/faculty",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "scopeNote": "68 位人员中 65 位具研究概述者已逐页核读（61 位新增 + 4 位沿用既有 ID）；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hku-sbms-danny-chan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Danny Chan",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Professor in Stem Cell Biology and Regenerative M",
+      "profileUrl": "https://www.sbms.hku.hk/staff/danny-chan",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/danny-chan",
+      "summary": "官网研究概述：Understanding rare and common genetic diseases of the skeleton Molecular and cellular consequences of genetic mutations and risk factors Impact in development a…",
+      "researchKeywords": [
+        "Understanding rare and common genetic diseases of the skeleton Molecul"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-danny-chan-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-danny-chan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-danny-chan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-ying-shing-chan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "YS Chan",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Professorship in Medical Science (2014) Senior Ad",
+      "profileUrl": "https://www.sbms.hku.hk/staff/ying-shing-chan",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/ying-shing-chan",
+      "summary": "官网研究概述：Neural plasticity: Circuitry development & rewiring after injury",
+      "researchKeywords": [
+        "Neural plasticity: Circuitry development & rewiring after injury"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-ying-shing-chan-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-ying-shing-chan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-ying-shing-chan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-kathryn-cheah",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Kathryn Cheah",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Professor in Molecular Genetics 2026 Elected Fore",
+      "profileUrl": "https://www.sbms.hku.hk/staff/kathryn-cheah",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/kathryn-cheah",
+      "summary": "官网研究概述：Understanding genes, their regulation and function with emphasis on development. The genetic and molecular basis of inherited and degenerative skeletal disorder…",
+      "researchKeywords": [
+        "Understanding genes, their regulation and function with emphasis on de"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sbms-kathryn-cheah-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-kathryn-cheah-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-kathryn-cheah-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-martin-chi-hang-cheung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Martin Cheung",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Associate Professor Associate Director (",
+      "profileUrl": "https://www.sbms.hku.hk/staff/martin-chi-hang-cheung",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/martin-chi-hang-cheung",
+      "summary": "官网研究概述：Genetic control of neural crest formation, delamination and migration Molecular mechanisms of melanoma metastasis and drug resistance Modelling neurological dis…",
+      "researchKeywords": [
+        "Genetic control of neural crest formation, delamination and migration"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-martin-chi-hang-cheung-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-martin-chi-hang-cheung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-martin-chi-hang-cheung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-yik-sham-clive-chung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Clive Chung",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/yik-sham-clive-chung",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/yik-sham-clive-chung",
+      "summary": "官网研究概述：Chemical biology Chemoproteomics and mass spectrometry (MS) Anticancer covalent ligands Molecular imaging of cellular signaling molecules",
+      "researchKeywords": [
+        "Chemical biology Chemoproteomics and mass spectrometry (MS) Anticancer"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "hku-sbms-yik-sham-clive-chung-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-yik-sham-clive-chung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-yik-sham-clive-chung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-guoping-fan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Guoping Fan",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/guoping-fan",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/guoping-fan",
+      "summary": "官网研究概述：Epigenetic studies of DNA methylation in development and disease Animal models of human diseases Stem cell technology focusing on neural cell differentiation an…",
+      "researchKeywords": [
+        "Development of mRNA delivery technology for treating rare diseases"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-guoping-fan-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-guoping-fan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-guoping-fan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-mu-he",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Mu He",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/mu-he",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/mu-he",
+      "summary": "官网研究概述：Development and regeneration of the respiratory system Airway mucus and cilia interaction Airway organoid platforms for human disease modeling",
+      "researchKeywords": [
+        "Development and regeneration of the respiratory system Airway mucus an"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-sbms-mu-he-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-mu-he-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-mu-he-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-michael-hausser",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Michael Häusser",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Professor in Neuroscience Director, JC STEM Lab o",
+      "profileUrl": "https://www.sbms.hku.hk/staff/michael-hausser",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/michael-hausser",
+      "summary": "官网研究概述：Neuroscience and Neural Computation (Director, School of Biomedical Sciences; Director, JC STEM Lab of Neural Computation)",
+      "researchKeywords": [
+        "Neuroscience and Neural Computation (Director",
+        "School of Biomedical Sciences",
+        "Director",
+        "JC STEM Lab of Neural Computation)"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-michael-hausser-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-michael-hausser-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-michael-hausser-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-ruben-hervas-millan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Rubén Hervas Millan",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/ruben-hervas-millan",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/ruben-hervas-millan",
+      "summary": "官网研究概述：Biophysics and protein structure Protein aggregation in physiological processes Structure and activity of functional amyloids",
+      "researchKeywords": [
+        "Biophysics and protein structure Protein aggregation in physiological"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "hku-sbms-ruben-hervas-millan-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-ruben-hervas-millan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-ruben-hervas-millan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-joshua-ho",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Joshua Ho",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Associate Professor Assistant Dean (Innovation & Technology",
+      "profileUrl": "https://www.sbms.hku.hk/staff/joshua-ho",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/joshua-ho",
+      "summary": "官网研究概述：Bioinformatics Digital health innovation and technology Artificial intelligence (AI) and big data in medicine Single cell analytics Gut microbiome metagenomics …",
+      "researchKeywords": [
+        "Bioinformatics Digital health innovation and technology Artificial int"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-sbms-joshua-ho-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-joshua-ho-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-joshua-ho-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-jiandong-huang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Jiandong Huang",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Chair Professor of Synthetic Biology L & T Charitable Foundation Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/jiandong-huang",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/jiandong-huang",
+      "summary": "官网研究概述：Utilize synthetic biology approaches to investigate biological pattern and structure formation, develop vaccines against infectious diseases, and create novel t…",
+      "researchKeywords": [
+        "Utilize synthetic biology approaches to investigate biological pattern"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-jiandong-huang-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-jiandong-huang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-jiandong-huang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-yuanhua-huang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Yuanhua Huang",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/yuanhua-huang",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/yuanhua-huang",
+      "summary": "官网研究概述：Bioinformatics Machine learning Single-cell genomics Spatial transcriptomics Biomedical artificial intelligence",
+      "researchKeywords": [
+        "Bioinformatics Machine learning Single-cell genomics Spatial transcrip"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-sbms-yuanhua-huang-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-yuanhua-huang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-yuanhua-huang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-michael-huen",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Michael Huen",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Professor in Neuroscience",
+      "profileUrl": "https://www.sbms.hku.hk/staff/michael-huen",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/michael-huen",
+      "summary": "官网研究概述：DNA Damage Detection and Repair Control Research Description DNA repair is fundamental to life. Failing to launch DNA repair in the right place at the right tim…",
+      "researchKeywords": [
+        "DNA Damage Detection and Repair Control Research Description DNA repai"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-michael-huen-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-michael-huen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-michael-huen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-ralf-jauch",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Ralf Jauch",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Professor Associate Director (Knowledge Exchange",
+      "profileUrl": "https://www.sbms.hku.hk/staff/ralf-jauch",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/ralf-jauch",
+      "summary": "官网研究概述：Pluripotent and multipotent stem cells Neurological disorders Ageing and rejuvenation Protein design Pioneer transcription factors Wildlife conservation Intervi…",
+      "researchKeywords": [
+        "Pluripotent and multipotent stem cells Neurological disorders Ageing a"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sbms-ralf-jauch-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-ralf-jauch-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-ralf-jauch-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-dong-yan-jin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Dong-Yan Jin",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Professor in Precision Medicine Senior Associate",
+      "profileUrl": "https://www.sbms.hku.hk/staff/dong-yan-jin",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/dong-yan-jin",
+      "summary": "官网研究概述：Molecular virology and oncology Research Description Research in our laboratory is focused primarily on the molecular basis of viral diseases and cancer. We use…",
+      "researchKeywords": [
+        "Molecular virology and oncology Research Description Research in our l"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-sbms-dong-yan-jin-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-dong-yan-jin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-dong-yan-jin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-jung-kim",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Jung Kim",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/jung-kim",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/jung-kim",
+      "summary": "官网研究概述：Systemic tumor-host interactions Paraneoplastic syndromes Tumor-dependent stem cell dysregulation Stress-induced blood-brain barrier damage",
+      "researchKeywords": [
+        "Systemic tumor-host interactions Paraneoplastic syndromes Tumor-depend"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-jung-kim-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-jung-kim-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-jung-kim-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-sung-chul-kwon",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Sung Chul Kwon",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor, School of Biomedical Sciences",
+      "profileUrl": "https://www.sbms.hku.hk/staff/sung-chul-kwon",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/sung-chul-kwon",
+      "summary": "官网研究概述：RNA biology Small RNA Genome engineering Enzyme engineering",
+      "researchKeywords": [
+        "RNA biology Small RNA Genome engineering Enzyme engineering"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-sung-chul-kwon-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-sung-chul-kwon-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-sung-chul-kwon-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-cora-lai",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Cora Lai",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Associate Professor Associate Director (Teaching and Learni",
+      "profileUrl": "https://www.sbms.hku.hk/staff/cora-lai",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/cora-lai",
+      "summary": "官网研究概述：Synaptic plasticity in learning and memory Role of interneurons in synaptic plasticity Role of sleep in memory consolidation Fear conditioning and fear extincti…",
+      "researchKeywords": [
+        "Synaptic plasticity in learning and memory Role of interneurons in syn"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-cora-lai-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-cora-lai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-cora-lai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-shikang-liang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Shikang Liang",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/shikang-liang",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/shikang-liang",
+      "summary": "官网研究概述：DNA Damage Response and Repair Protein-Protein & Protein-Nucleic Acid Interactions Assembly and Regulation of Multicomponent Macromolecular Complexes Integrativ…",
+      "researchKeywords": [
+        "DNA Damage Response and Repair Protein-Protein & Protein-Nucleic Acid"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "hku-sbms-shikang-liang-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-shikang-liang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-shikang-liang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-heidi-ling",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Heidi Ling",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/heidi-ling",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/heidi-ling",
+      "summary": "官网研究概述：Metabolic reprogramming of CD8+T cells in chronic inflammatory diseases Immune dysregulation in inflammation-driven cancers The impact of maladaptation to syste…",
+      "researchKeywords": [
+        "Metabolic reprogramming of CD8+T cells in chronic inflammatory disease"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-heidi-ling-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-heidi-ling-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-heidi-ling-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-pengtao-liu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Pengtao Liu",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Professor in Stem Cell Biology and Regenerative M",
+      "profileUrl": "https://www.sbms.hku.hk/staff/pengtao-liu",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/pengtao-liu",
+      "summary": "官网研究概述：Fundamental stem cell biology Epigenetic regulation of stem cell development Molecular factors for direct cell reprogramming and cell-fate conversion Stem cell-…",
+      "researchKeywords": [
+        "Fundamental stem cell biology Epigenetic regulation of stem cell devel"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-pengtao-liu-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-pengtao-liu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-pengtao-liu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-shaofeng-liu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Shaofeng Liu",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/shaofeng-liu",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/shaofeng-liu",
+      "summary": "官网研究概述：My laboratory is dedicated to decoding the intimate dialogue between the nervous and immune systems—two of the body's most complex networks. While it's long bee…",
+      "researchKeywords": [
+        "My laboratory is dedicated to decoding the intimate dialogue between t"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-shaofeng-liu-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-shaofeng-liu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-shaofeng-liu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-liyang-ma",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Liyang Ma",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/liyang-ma",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/liyang-ma",
+      "summary": "官网研究概述：Haematopoiesis and Immune cell functions, Stem cell, Epigenetics, Maternal–fetal tolerance",
+      "researchKeywords": [
+        "Haematopoiesis and Immune cell functions",
+        "Stem cell",
+        "Epigenetics",
+        "Maternal–fetal tolerance"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sbms-liyang-ma-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-liyang-ma-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-liyang-ma-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-stephanie-kwai-yee-ma",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Stephanie Ma",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Professor in Molecular Genetics Associate Vice-Pr",
+      "profileUrl": "https://www.sbms.hku.hk/staff/stephanie-kwai-yee-ma",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/stephanie-kwai-yee-ma",
+      "summary": "官网研究概述：Biology and pre-clinical research on cancer cell plasticity, with a focus on stemness and its link to drug resistance and immune evasion, using HCC as a model s…",
+      "researchKeywords": [
+        "Biology and pre-clinical research on cancer cell plasticity, with a fo"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-stephanie-kwai-yee-ma-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-stephanie-kwai-yee-ma-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-stephanie-kwai-yee-ma-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-tao-ni",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Tao Ni",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/tao-ni",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/tao-ni",
+      "summary": "官网研究概述：Host – pathogen interaction Positive-stranded RNA virus replication organelle formation Retrovirus – Host interaction Pore-forming proteins Cryo-electron tomogr…",
+      "researchKeywords": [
+        "Host – pathogen interaction Positive-stranded RNA virus replication or"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-sbms-tao-ni-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-tao-ni-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-tao-ni-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-gladys-poon",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Gladys Poon",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/gladys-poon",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/gladys-poon",
+      "summary": "官网研究概述：Cancer evolution Population genetics Systems biology Statistical learning Research Description As part of the unique group of scientists with a combination of e…",
+      "researchKeywords": [
+        "Cancer evolution Population genetics Systems biology Statistical learn"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sbms-gladys-poon-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-gladys-poon-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-gladys-poon-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-tiago-rito",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Tiago Rito",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/tiago-rito",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/tiago-rito",
+      "summary": "官网研究概述：Understanding how cells self-organize into tissues with controlled morphology, capable of further developing into stable organotypic units, is one of today's bi…",
+      "researchKeywords": [
+        "Understanding how cells self-organize into tissues with controlled mor"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sbms-tiago-rito-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-tiago-rito-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-tiago-rito-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-hao-shen",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Hao Shen",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/hao-shen",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/hao-shen",
+      "summary": "官网研究概述：AI-driven de novo design of controllable, functional protein filament-based nanomaterials Protein nanowires for long-range biological electron transfer Protein-…",
+      "researchKeywords": [
+        "AI-driven de novo design of controllable, functional protein filament"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "电子与集成电路",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "hku-sbms-hao-shen-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-hao-shen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-hao-shen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-david-shih",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "David Shih",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/david-shih",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/david-shih",
+      "summary": "官网研究概述：Cancer genomics and somatic evolution Bayesian statistical modeling of complex biological data Deep learning for computational biology and medicine",
+      "researchKeywords": [
+        "Cancer genomics and somatic evolution Bayesian statistical modeling of"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-sbms-david-shih-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-david-shih-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-david-shih-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-rio-sugimura",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Rio Sugimura",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/rio-sugimura",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/rio-sugimura",
+      "summary": "官网研究概述：Immunology & Hematology Cancer Immunotherapy Organoid Stem Cell",
+      "researchKeywords": [
+        "Immunology & Hematology Cancer Immunotherapy Organoid Stem Cell"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-rio-sugimura-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-rio-sugimura-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-rio-sugimura-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-simon-shiu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Simon Shiu",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/simon-shiu",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/simon-shiu",
+      "summary": "官网研究概述：DNA Nanotechnology DNA Bioelectronics and Photonics Aptamer Diagnostics and Biosensing Research Description Dr. Shiu develops DNA as a programmable structural a…",
+      "researchKeywords": [
+        "DNA Nanotechnology DNA Bioelectronics and Photonics Aptamer Diagnostic"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "电子与集成电路",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "hku-sbms-simon-shiu-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-simon-shiu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-simon-shiu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-julian-alexander-tanner",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Julian Tanner",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Professor in Medical Science Director of the Comm",
+      "profileUrl": "https://www.sbms.hku.hk/staff/julian-alexander-tanner",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/julian-alexander-tanner",
+      "summary": "官网研究概述：Nucleic Acid Engineering Chemical Biology Student Learning Profile Professor Julian A. Tanner is Director of the Common Core and Associate Dean (Health Sciences",
+      "researchKeywords": [
+        "Nucleic Acid Engineering Chemical Biology Student Learning Profile Pro"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "hku-sbms-julian-alexander-tanner-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-julian-alexander-tanner-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-julian-alexander-tanner-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-jeff-ti",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Jeff Ti",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/jeff-ti",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/jeff-ti",
+      "summary": "官网研究概述：The regulation of microtubule cytoskeleton",
+      "researchKeywords": [
+        "The regulation of microtubule cytoskeleton"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sbms-jeff-ti-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-jeff-ti-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-jeff-ti-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-shoutang-wang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Shoutang Wang",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/shoutang-wang",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/shoutang-wang",
+      "summary": "官网研究概述：Microglia and neurodegenerative diseases Immunotherapy and translational medicine Cell signaling",
+      "researchKeywords": [
+        "Microglia and neurodegenerative diseases Immunotherapy and translation"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-shoutang-wang-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-shoutang-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-shoutang-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-alan-siu-lun-wong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Alan Wong",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/alan-siu-lun-wong",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/alan-siu-lun-wong",
+      "summary": "官网研究概述：Genome engineering CRISPR technology Protein engineering Synthetic biology Functional genomics Combinatorial genetics Combination therapy Cancer therapeutics de…",
+      "researchKeywords": [
+        "Genome engineering CRISPR technology Protein engineering Synthetic bio"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-alan-siu-lun-wong-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-alan-siu-lun-wong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-alan-siu-lun-wong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-jason-wong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Jason Wong",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Associate Professor at the Prince of Wales Clinical School",
+      "profileUrl": "https://www.sbms.hku.hk/staff/jason-wong",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/jason-wong",
+      "summary": "官网研究概述：Cancer genomics Mutational processes Gene regulation Bioinformatics and computational biology Mass spectrometry",
+      "researchKeywords": [
+        "Cancer genomics Mutational processes Gene regulation Bioinformatics an"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "人工智能",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "hku-sbms-jason-wong-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-jason-wong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-jason-wong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-yan-xue",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Yan Xue",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/yan-xue",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/yan-xue",
+      "summary": "官网研究概述：Single cell omics Lineage tracing Spatial transcriptomic Cancer biology Stem cell research Research Description Delineating the information stored within genome…",
+      "researchKeywords": [
+        "Single cell omics Lineage tracing Spatial transcriptomic Cancer biolog"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sbms-yan-xue-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-yan-xue-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-yan-xue-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-zi-wei-ye",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Zi-Wei Ye",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/zi-wei-ye",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/zi-wei-ye",
+      "summary": "官网研究概述：Molecular virology Virus-host interaction Innate antiviral response Novel vaccine and adjuvant development Research Description Infectious diseases are responsi…",
+      "researchKeywords": [
+        "Molecular virology Virus-host interaction Innate antiviral response No"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-zi-wei-ye-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-zi-wei-ye-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-zi-wei-ye-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-cheng-han-yu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Cheng-Han Yu",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/cheng-han-yu",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/cheng-han-yu",
+      "summary": "官网研究概述：Integrin-mediated adhesion and mechanobiology Lipid signalling in the podosome and invadopodium Advanced fluorescence microscopy and image analysis",
+      "researchKeywords": [
+        "Integrin-mediated adhesion and mechanobiology Lipid signalling in the"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sbms-cheng-han-yu-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-cheng-han-yu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-cheng-han-yu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-qingqing-zhang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Qingqing Zhang",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/qingqing-zhang",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/qingqing-zhang",
+      "summary": "官网研究概述：Stem cells therapy Biology of ageing; Ageing-related diseases Reproduction Drug delivery",
+      "researchKeywords": [
+        "Stem cells therapy Biology of ageing",
+        "Ageing-related diseases Reproduction Drug delivery"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-qingqing-zhang-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-qingqing-zhang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-qingqing-zhang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-keda-zhou",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Keda Zhou",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.sbms.hku.hk/staff/keda-zhou",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/keda-zhou",
+      "summary": "官网研究概述：Chromatin higher order structures Factors modulating chromatin structures during transcription Structure and dynamics of large molecular machines in DNA related…",
+      "researchKeywords": [
+        "Chromatin higher order structures Factors modulating chromatin structu"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sbms-keda-zhou-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-keda-zhou-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-keda-zhou-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-zhongjun-zhou",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Zhongjun Zhou",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Professor in Molecular Medicine",
+      "profileUrl": "https://www.sbms.hku.hk/staff/zhongjun-zhou",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/zhongjun-zhou",
+      "summary": "官网研究概述：Biology of ageing; chromatin architectural alterations in ageing; Senolytic, anti-ageing antibody drugs and vaccine Stem cell self-renewal and differentiation i…",
+      "researchKeywords": [
+        "Biology of ageing",
+        "chromatin architectural alterations in ageing"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-zhongjun-zhou-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-zhongjun-zhou-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-zhongjun-zhou-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-palak-ahuja",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Palak Ahuja",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://www.sbms.hku.hk/staff/palak-ahuja",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/palak-ahuja",
+      "summary": "官网研究概述：Metabolism; immunometabolism; mitochondrial biology; cancer biology; cellular stress; molecular and cell biology",
+      "researchKeywords": [
+        "Metabolism",
+        "immunometabolism",
+        "mitochondrial biology",
+        "cancer biology",
+        "cellular stress",
+        "molecular and cell biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sbms-palak-ahuja-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-palak-ahuja-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-palak-ahuja-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Assistant Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-sbms-tomasz-stanislaw-cecot",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Tomasz Cecot",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.sbms.hku.hk/staff/tomasz-stanislaw-cecot",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/tomasz-stanislaw-cecot",
+      "summary": "官网研究概述：Teaching and learning human anatomy",
+      "researchKeywords": [
+        "Teaching and learning human anatomy"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sbms-tomasz-stanislaw-cecot-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-tomasz-stanislaw-cecot-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-tomasz-stanislaw-cecot-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-sbms-jessica-chu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Jessica Chu",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.sbms.hku.hk/staff/jessica-chu",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/jessica-chu",
+      "summary": "官网研究概述：The neuroendocrine control in body fluid homeostasis & energy homeostasis The involvement of microRNAs in renal development and pathology",
+      "researchKeywords": [
+        "The neuroendocrine control in body fluid homeostasis & energy homeosta"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-jessica-chu-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-jessica-chu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-jessica-chu-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-sbms-guilherme-fonseca",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Guilherme Fonseca",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://www.sbms.hku.hk/staff/guilherme-fonseca",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/guilherme-fonseca",
+      "summary": "官网研究概述：Teaching and learning in human anatomy Human anatomy and evolution Musculoskeletal health, disease and rehabilitation",
+      "researchKeywords": [
+        "Teaching and learning in human anatomy Human anatomy and evolution Mus"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "机器人与控制"
+      ],
+      "sourceIds": [
+        "hku-sbms-guilherme-fonseca-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-guilherme-fonseca-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-guilherme-fonseca-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Assistant Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-sbms-joanna-ho",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Joanna Ho",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.sbms.hku.hk/staff/joanna-ho",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/joanna-ho",
+      "summary": "官网研究概述：Early basic biomedical research interests was in aspects of T-cell and Natural Killer (NK) cell responses in viral infections, as well as in tumor angiogenesis.…",
+      "researchKeywords": [
+        "Early basic biomedical research interests was in aspects of T-cell and"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-joanna-ho-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-joanna-ho-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-joanna-ho-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-sbms-ray-hsu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Ray Hsu",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.sbms.hku.hk/staff/ray-hsu",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/ray-hsu",
+      "summary": "官网研究概述：Population mental health Statistics and machine learning in medicine Health technology",
+      "researchKeywords": [
+        "Population mental health Statistics and machine learning in medicine H"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-sbms-ray-hsu-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-ray-hsu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-ray-hsu-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-sbms-masayo-kotaka",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Masayo Kotaka",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.sbms.hku.hk/staff/masayo-kotaka",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/masayo-kotaka",
+      "summary": "官网研究概述：Curriculum development in Biotechnology Entrepreneurship Development of state-of-the-art biosensing technologies for the detection and diagnosis of diseases in …",
+      "researchKeywords": [
+        "Curriculum development in Biotechnology Entrepreneurship Development o"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-masayo-kotaka-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-masayo-kotaka-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-masayo-kotaka-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-sbms-rachel-kwan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Rachel Kwan",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://www.sbms.hku.hk/staff/rachel-kwan",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/rachel-kwan",
+      "summary": "官网研究概述：Teaching and learning in bioinformatics and biomedical sciences Active learning strategies and assessment literacy in STEM",
+      "researchKeywords": [
+        "Teaching and learning in bioinformatics and biomedical sciences Active"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-sbms-rachel-kwan-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-rachel-kwan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-rachel-kwan-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Assistant Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-sbms-jada-lee",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Jada Lee",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.sbms.hku.hk/staff/jada-lee",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/jada-lee",
+      "summary": "官网研究概述：Teaching and learning human anatomy Neurological basis of major depressive disorders",
+      "researchKeywords": [
+        "Teaching and learning human anatomy Neurological basis of major depres"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-sbms-jada-lee-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-jada-lee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-jada-lee-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-sbms-mandy-liu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Mandy Liu",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.sbms.hku.hk/staff/mandy-liu",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/mandy-liu",
+      "summary": "官网研究概述：Teaching and learning in human anatomy Pathogenesis of Alzheimer’s Disease",
+      "researchKeywords": [
+        "Teaching and learning in human anatomy Pathogenesis of Alzheimer’s Disease"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-mandy-liu-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-mandy-liu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-mandy-liu-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-sbms-denny-ma",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Denny Ma",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.sbms.hku.hk/staff/denny-ma",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/denny-ma",
+      "summary": "官网研究概述：Optimising the effectiveness of biomedical science",
+      "researchKeywords": [
+        "Optimising the effectiveness of biomedical science"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-denny-ma-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-denny-ma-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-denny-ma-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Senior Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-sbms-lauren-sahd",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Lauren Sahd",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.sbms.hku.hk/staff/lauren-sahd",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/lauren-sahd",
+      "summary": "官网研究概述：Teaching and learning Human Anatomy Research Description Mostly focused on Comparative Anatomy and translational studies involving zebrafish using a variety of …",
+      "researchKeywords": [
+        "Teaching and learning Human Anatomy Research Description Mostly focuse"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "物理与化学"
+      ],
+      "sourceIds": [
+        "hku-sbms-lauren-sahd-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-lauren-sahd-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-lauren-sahd-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-sbms-kok-keong-tan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Kok Keong Tan",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.sbms.hku.hk/staff/kok-keong-tan",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/kok-keong-tan",
+      "summary": "官网研究概述：Teaching and learning in medical physiology, student support",
+      "researchKeywords": [
+        "Teaching and learning in medical physiology, student support"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-kok-keong-tan-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-kok-keong-tan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-kok-keong-tan-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-sbms-eden-ti",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Eden Ti",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://www.sbms.hku.hk/staff/eden-ti",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/eden-ti",
+      "summary": "官网研究概述：Non-invasive brain stimulation Brain computer interface application Digital health technologies",
+      "researchKeywords": [
+        "Non-invasive brain stimulation Brain computer interface application Di"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-eden-ti-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-eden-ti-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-eden-ti-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Assistant Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-sbms-jian-yang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Jian Yang",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Lecturer Lead in Anatomy Education Deputy Direct",
+      "profileUrl": "https://www.sbms.hku.hk/staff/jian-yang",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/jian-yang",
+      "summary": "官网研究概述：Teaching and learning in human anatomy and histology Pedagogy and curriculum development in medical",
+      "researchKeywords": [
+        "Teaching and learning in human anatomy and histology Pedagogy and curr"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-jian-yang-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-jian-yang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-jian-yang-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer Lead in Anatomy Education Deputy Direct，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-sbms-danqing-yin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Danqing Yin",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Faculty",
+      "profileUrl": "https://www.sbms.hku.hk/staff/danqing-yin",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/danqing-yin",
+      "summary": "官网研究概述：Large language models and agentic AI for biomedical sciences Biomedical innovation and entrepreneurship",
+      "researchKeywords": [
+        "Large language models and agentic AI for biomedical sciences Biomedica"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-sbms-danqing-yin-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-danqing-yin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-danqing-yin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-bonny-yuen",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Bonny Yuen",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.sbms.hku.hk/staff/bonny-yuen",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/bonny-yuen",
+      "summary": "官网研究概述：Teaching and learning in biomedical sciences",
+      "researchKeywords": [
+        "Teaching and learning in biomedical sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-bonny-yuen-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-bonny-yuen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-bonny-yuen-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-sbms-raymond-chang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Raymond Chang",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Professor in Dementia",
+      "profileUrl": "https://www.sbms.hku.hk/staff/raymond-chang",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/raymond-chang",
+      "summary": "官网研究概述：Neurodegeneration Pathogenesis of Alzheimer’s disease Molecular mechanisms of risk factors for Alzheimer’s disease Parkinson’s disease dementia Lewy Body Dement…",
+      "researchKeywords": [
+        "Neurodegeneration Pathogenesis of Alzheimer’s disease Molecular mechan"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-sbms-raymond-chang-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-raymond-chang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-raymond-chang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-sbms-daisy-shum",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Daisy Shum",
+      "department": "生物医学学院（School of Biomedical Sciences）",
+      "directoryRole": "Professor Daisy K",
+      "profileUrl": "https://www.sbms.hku.hk/staff/daisy-shum",
+      "reviewedProfileUrl": "https://www.sbms.hku.hk/staff/daisy-shum",
+      "summary": "官网研究概述：Differentiation of human iPCs into sensorimotor neurons for (i) disease modeling and (ii) commitment of glial progenitors to the Schwann cell fate Neural develo…",
+      "researchKeywords": [
+        "Differentiation of human iPCs into sensorimotor neurons for (i) diseas"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "hku-sbms-daisy-shum-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-daisy-shum-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-sbms-daisy-shum-profile-20261203"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "hku-chemistry-roster-12",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "sourceIds": [
+        "hku-sbms-david-li-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-david-li-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Chemical proteomics and epigenetics Regulation and function of histone"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康",
+        "物理与化学"
+      ]
+    },
+    {
+      "id": "hku-chemistry-roster-20",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "sourceIds": [
+        "hku-sbms-philip-li-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-philip-li-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Anaphylaxis Drug Allergy Immunodeficiency Systemic Lupus Erythematosus"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "hku-physics-47",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "sourceIds": [
+        "hku-sbms-yang-liu-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-yang-liu-profile-20261203"
+      ],
+      "researchKeywords": [
+        "How epigenetic markers on chromatin are regulated by histone chaperone"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ]
+    },
+    {
+      "id": "hku-cds-census-004",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "sourceIds": [
+        "hku-sbms-xiao-jing-wang-profile-20261203",
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-sbms-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-sbms-xiao-jing-wang-profile-20261203"
+      ],
+      "researchKeywords": [
+        "Prof. Wang’s lab uses theory and mathematical modeling in the highly c"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a76",
-  "stage": "alpha76_hkust_ece_cityu_cs_faculty",
+  "version": "0.1.0a77",
+  "stage": "alpha77_hku_sbms_sbme_faculty",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -9,15 +9,15 @@
     "universities": 7,
     "programme_or_route_cards": 192,
     "degree_routes": 326,
-    "faculty": 3013,
-    "official_sources": 4879,
+    "faculty": 3095,
+    "official_sources": 4985,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
-    "official_directory_entries": 169,
+    "official_directory_entries": 171,
     "teacher_linked_sources": 963,
-    "total_sources": 5818,
+    "total_sources": 5924,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,10 +502,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "港科大电子及计算机工程学系（ECE）Primary Faculty 全部 48 位（36新增+12更新）及港城大计算机科学学系（CS）Academic Staff 全部 52 位（41新增+11更新）官方个人页已逐页核读并入库，七校导师总数突破 3,000。",
-    "全部 100 个官方个人页留存原始 HTTP SHA-256 回执，跨院系既有 ID 全部沿用不重复建卡；不推断指导资格与当期名额。"
+    "港大生物医学学院（SBMS，68人名录）与港大生物医学工程学院（SBME，40人名录）官方个人页已逐页核读并入库，跨院系联聘人员全部沿用同一既有档案 ID 关联更新不重复建卡。",
+    "无研究表述之教学/行政岗位在名录中保留未读，非常规教授岗位均通过 identityNote 标注原任职；不推断指导资格与当期名额。"
   ],
-  "catalogue_snapshot": "sha256:70077050614a9b60c4681befa43889f8492f7bdc115c77070c37fedeffe2aed5",
+  "catalogue_snapshot": "sha256:65301098657edeae3ebeb5d4c4d4c332f9fdff03855b4eb712b12af4e7d82e8e",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
