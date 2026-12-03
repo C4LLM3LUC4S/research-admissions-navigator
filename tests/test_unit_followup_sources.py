@@ -7,6 +7,8 @@ class UnitFollowupSourceChecks(unittest.TestCase):
         c=b.build_catalog();c['academicEntryFollowups'][0]['sourceIds']=c['academicEntryFollowups'][1]['sourceIds']
         with self.assertRaisesRegex(AssertionError,'own original and actual URL'):b.validate(c)
     def test_failed_handshake_cannot_gain_a_body_hash(self):
-        c=b.build_catalog();r=next(r for r in c['academicEntryFollowups']if r['bodyStatus']=='read_failed');r['bodySha256']='0'*64
+        c=b.build_catalog()
+        followup=next(row for row in c['academicEntryFollowups'] if row['url']=='https://isom.hkust.edu.hk/')
+        followup['priorReadAttempt']['bodySha256']='0'*64
         with self.assertRaisesRegex(AssertionError,'no response body receipt'):b.validate(c)
 if __name__=='__main__':unittest.main()

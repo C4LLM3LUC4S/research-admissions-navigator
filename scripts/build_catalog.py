@@ -4853,7 +4853,7 @@ def validate(catalog):
             assert prior["url"] == followup["url"] and prior["checkedAt"] < followup["checkedAt"]
             assert prior["bodyStatus"] == "read_failed" and not prior["sourceIds"]
             assert prior["failureKind"] in {"certificate_verification_failed", "http_403"}
-            assert "bodySha256" not in prior and "readReceiptSha256" not in prior
+            assert "bodySha256" not in prior and "readReceiptSha256" not in prior, "Failed handshake has no response body receipt"
         validate_read_receipt(followup)
         receipt_key = "readReceiptSha256" if "readReceiptSha256" in followup else "bodySha256"
         refs(followup["sourceIds"])
