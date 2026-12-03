@@ -4726,15 +4726,19 @@ def build_catalog():
             child = next(item for item in school["children"] if item["name"] == proof["name"])
             child["organizationEvidence"] = {key: proof[key] for key in ("sourceId", "label", "note")}
 
+    by_id_now = {person["id"]: person for person in catalog["faculty"]}
     for fname in ("polyu-ise-faculty-20261203.json", "polyu-ls-faculty-20261203.json",
                   "cuhk-math-faculty-20261203.json", "cuhk-sta-faculty-20261203.json",
-                  "polyu-lsgs-faculty-20261203.json"):
+                  "polyu-lsgs-faculty-20261203.json",
+                  "hkust-ece-faculty-20261203.json", "cityu-cs-faculty-20261203.json"):
         batch = load(fname)
         catalog["sources"].extend(batch["sources"])
         catalog["directories"].extend(batch["directories"])
         catalog["faculty"].extend(batch["faculty"])
+        for person in batch["faculty"]:
+            by_id_now[person["id"]] = person
         for update in batch.get("facultyUpdates", []):
-            old = by_id[update["id"]]
+            old = by_id_now[update["id"]]
             for field in ("sourceIds", "directorySourceIds", "keywordSourceIds", "researchKeywords", "topics", "academicUnitIds"):
                 old[field] = list(dict.fromkeys(old.get(field, []) + update.get(field, [])))
             if update.get("directoryRole"):
