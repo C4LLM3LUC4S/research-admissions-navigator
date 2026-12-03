@@ -4599,6 +4599,20 @@ def build_catalog():
     }
     add_unit_followups(catalog, gz_units)
 
+    hku_units = load("hku-ece-business-entrances-20261203.json")
+    hku_overview = next(row for row in catalog["academicCoverage"] if row["universityId"] == "hku")
+    assert {row["url"] for row in hku_units["followups"]} <= {
+        child["url"] for unit in hku_overview["units"] if unit["id"] in hku_units["collegeUnitIds"]
+        for child in unit["children"] if child["entryBodyStatus"] in {"not_read", "access_failed"}
+    }
+    area_review = next(row for row in hku_units["followups"] if row.get("bodyScope") == "shared_academic_areas")
+    area_names = [entry["academicAreaName"] for entry in area_review["nextEntries"] if "academicAreaName" in entry]
+    business_unit = next(unit for unit in hku_overview["units"] if unit["id"] == "hku-3")
+    listed_areas = [child["name"] for child in business_unit["children"]
+                    if child["kind"] == "academic_area" and child["url"] == area_review["url"]]
+    assert sorted(area_names) == sorted(listed_areas), "One direct faculty link is required for each listed area"
+    add_unit_followups(catalog, hku_units)
+
     return catalog
 
 
@@ -4897,6 +4911,9 @@ def validate(catalog):
         for entry in followup["nextEntries"]:
             assert entry["bodyStatus"] in {"not_read", "body_read"} and entry["availability"] == entry["supervisionEligibility"] == "unknown"
             assert any(entry["url"] in sources[sid]["discoveredLinks"] for sid in followup["sourceIds"]), "Next entry must be provided by the actual unit body"
+            if area := entry.get("academicAreaName"):
+                assert followup["bodyScope"] == "shared_academic_areas"
+                assert {"name": area, "url": entry["url"]} in sources[followup["sourceIds"][0]]["academicAreaFacultyLinks"], "Faculty links must match their own academic areas"
             if entry["bodyStatus"] == "body_read":
                 refs(entry["sourceIds"])
                 for sid in entry["sourceIds"]:
