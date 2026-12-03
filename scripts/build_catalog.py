@@ -4677,6 +4677,15 @@ def build_catalog():
     department.setdefault("providedEntries", []).append(materials["entry"])
     add_unit_followups(catalog, materials)
 
+    hku_psych = load("hku-psych-faculty-20261203.json")
+    catalog["sources"].extend(hku_psych["sources"])
+    catalog["directories"].extend(hku_psych["directories"])
+    catalog["faculty"].extend(hku_psych["faculty"])
+    socsc_unit["staffEntries"].extend(
+        dict(entry, enumerationComplete=False, teacherProfilesTotal=None, profileLeads=[])
+        for entry in hku_psych["staffEntries"]
+    )
+
     return catalog
 
 

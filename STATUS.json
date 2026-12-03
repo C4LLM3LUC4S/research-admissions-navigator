@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a68",
-  "stage": "alpha68_hkust_materials_entrance",
+  "version": "0.1.0a69",
+  "stage": "alpha69_hku_psych_faculty",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -9,15 +9,15 @@
     "universities": 7,
     "programme_or_route_cards": 192,
     "degree_routes": 326,
-    "faculty": 2736,
-    "official_sources": 4563,
+    "faculty": 2762,
+    "official_sources": 4590,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
-    "official_directory_entries": 160,
+    "official_directory_entries": 161,
     "teacher_linked_sources": 963,
-    "total_sources": 5502,
+    "total_sources": 5529,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,9 +502,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "核读港科大材料系官网和教育介绍，在院系目录中提供材料系官网、教师名录和教育入口。"
+    "港大社会科学学院心理学系（Department of Psychology）Faculty Members 名录 37 位教职人员完整登记，其中 26 位教授系列/荣休/研究助理教授官方个人页已逐一核读并入库。",
+    "其余 11 位讲师系列在名录中保留未读状态待后续核查；荣休与研究助理教授身份明确标注，不推断指导资格与当期名额。"
   ],
-  "catalogue_snapshot": "sha256:053c89002a5b8dc3de14f2c1aead8d8fb0fea2b6b6bd6b38c69c09844236aa55",
+  "catalogue_snapshot": "sha256:10e2de786eec29fc7253b64a08fb847f1a38067cbb3cd15db96a44d1fd1f1756",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
