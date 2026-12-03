@@ -168852,6 +168852,1217 @@
           "hku-swsa-chenhong-peng-profile-20261203"
         ]
       }
+    },
+    {
+      "id": "hku-psych-zhansheng-chen",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "CHEN, Zhansheng",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Head and Professor",
+      "profileUrl": "https://psychology.hku.hk/people/chen-zhansheng/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/chen-zhansheng/",
+      "summary": "研究社会排斥、物化、攻击与亲社会行为及积极心理学（谦逊与慈悲）。",
+      "researchKeywords": [
+        "Ostracism",
+        "Social exclusion",
+        "Prosocial behavior",
+        "Positive psychology",
+        "社会排斥",
+        "亲社会行为",
+        "积极心理学"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-psych-zhansheng-chen-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-zhansheng-chen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-zhansheng-chen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-terry-au",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "AU, Terry Kit-fong",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Emeritus Professor",
+      "profileUrl": "https://psychology.hku.hk/people/au-terry-kit-fong/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/au-terry-kit-fong/",
+      "summary": "研究语言与概念发展、健康与科学认知（荣休教授，指导资格另核）。",
+      "researchKeywords": [
+        "Language development",
+        "Conceptual development",
+        "Health cognition",
+        "语言发展",
+        "概念发展"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "教育学"
+      ],
+      "sourceIds": [
+        "hku-psych-terry-au-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-terry-au-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-terry-au-profile-20261203"
+        ]
+      },
+      "identityNote": "名录标注 Emeritus Professor，保留荣休身份，不推断当前研究型硕博指导资格。"
+    },
+    {
+      "id": "hku-psych-tatia-lee",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LEE, Tatia Mei-chun",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Chair Professor of Psychological Science and Clinical Psychology; May Endowed Professor in Neuropsychology",
+      "profileUrl": "https://psychology.hku.hk/people/lee-tatia-mei-chun/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/lee-tatia-mei-chun/",
+      "summary": "研究神经心理学、人类神经科学、全生命周期认知与情绪神经可塑性、心理韧性与抑郁干预。",
+      "researchKeywords": [
+        "Neuropsychology",
+        "Human neuroscience",
+        "Neuroplasticity",
+        "Psychological resilience",
+        "Depression intervention",
+        "神经心理学",
+        "人类神经科学",
+        "心理韧性",
+        "抑郁干预"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-psych-tatia-lee-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-tatia-lee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-tatia-lee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-benjamin-becker",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "BECKER, Benjamin",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://psychology.hku.hk/people/bbecker/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/bbecker/",
+      "summary": "结合认知神经科学与人工智能推进心理健康、社会认知与情绪神经机制研究（MIND & AI Lab）。",
+      "researchKeywords": [
+        "Cognitive neuroscience",
+        "Affective neuroscience",
+        "Mental health",
+        "AI for mental health",
+        "Social cognition",
+        "认知神经科学",
+        "情绪神经科学",
+        "心理健康"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-psych-benjamin-becker-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-benjamin-becker-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-benjamin-becker-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-cecilia-cheng",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "CHENG, Cecilia",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Eugene Chuang Professor in Social and Developmental Psychology; Professor",
+      "profileUrl": "https://psychology.hku.hk/people/cheng-cecilia/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/cheng-cecilia/",
+      "summary": "研究社会与人格心理学、健康心理学、跨文化心理学及网络心理学与心理韧性（CARE Lab）。",
+      "researchKeywords": [
+        "Social psychology",
+        "Health psychology",
+        "Cross-cultural psychology",
+        "Cyberpsychology",
+        "Resilience",
+        "社会心理学",
+        "健康心理学",
+        "网络心理学"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-psych-cecilia-cheng-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-cecilia-cheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-cecilia-cheng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-fan-cao",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "CAO, Fan",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://psychology.hku.hk/people/fan-cao/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/fan-cao/",
+      "summary": "研究阅读发展与障碍、第二语言习得、自闭症儿童共同注意及神经可塑性机制。",
+      "researchKeywords": [
+        "Reading development",
+        "Second language learning",
+        "Autism spectrum disorder",
+        "Neural plasticity",
+        "阅读发展",
+        "二语习得",
+        "神经可塑性"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "教育学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-psych-fan-cao-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-fan-cao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-fan-cao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-dorita-chang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "CHANG, Dorita H. F.",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://psychology.hku.hk/people/chang-hue-fung-dorita/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/chang-hue-fung-dorita/",
+      "summary": "研究视觉感知（双眼视觉、深度与空间视觉）、知觉学习与可塑性、神经影像（fMRI/MEG）与经颅磁刺激（TMS）。",
+      "researchKeywords": [
+        "Visual perception",
+        "Perceptual learning",
+        "Psychophysics",
+        "Neuroimaging",
+        "TMS",
+        "视觉感知",
+        "知觉学习",
+        "神经影像"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-psych-dorita-chang-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-dorita-chang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-dorita-chang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-sing-hang-cheung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "CHEUNG, Sing-hang",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://psychology.hku.hk/people/cheung-sing-hang/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/cheung-sing-hang/",
+      "summary": "研究视觉神经科学、视觉障碍、皮层可塑性、视觉拥挤效应及阅读与字符识别。",
+      "researchKeywords": [
+        "Visual neuroscience",
+        "Visual impairments",
+        "Cortical plasticity",
+        "Visual crowding",
+        "Reading",
+        "视觉神经科学",
+        "皮层可塑性",
+        "视觉拥挤"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-psych-sing-hang-cheung-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-sing-hang-cheung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-sing-hang-cheung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-xiaoqing-hu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "HU, Xiaoqing",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://psychology.hku.hk/people/hu-xiaoqing/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/hu-xiaoqing/",
+      "summary": "研究睡眠与记忆情绪调控、记忆更新与遗忘机制及社会学习。",
+      "researchKeywords": [
+        "Sleep",
+        "Memory",
+        "Emotion regulation",
+        "Social learning",
+        "睡眠与记忆",
+        "情绪调控",
+        "社会学习"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-psych-xiaoqing-hu-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-xiaoqing-hu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-xiaoqing-hu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-chih-mao-huang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "HUANG, Chih-mao",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://psychology.hku.hk/people/chih-mao-huang/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/chih-mao-huang/",
+      "summary": "研究衰老科学（Geroscience）、老年认知功能与心理健康、网络神经科学与认知老化。",
+      "researchKeywords": [
+        "Geroscience",
+        "Cognitive aging",
+        "Network neuroscience",
+        "Older adult mental health",
+        "认知老化",
+        "网络神经科学",
+        "老年心理健康"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-psych-chih-mao-huang-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-chih-mao-huang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-chih-mao-huang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-frances-jin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "JIN, Frances Jingwen",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://psychology.hku.hk/people/jin-frances-jingwen/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/jin-frances-jingwen/",
+      "summary": "结合情绪科学、神经科学与临床心理学研究情绪体验的神经心理机制及焦虑抑郁。",
+      "researchKeywords": [
+        "Affective science",
+        "Affective neuroscience",
+        "Clinical psychology",
+        "Anxiety and depression",
+        "情绪科学",
+        "临床心理学",
+        "焦虑抑郁"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-psych-frances-jin-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-frances-jin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-frances-jin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-karson-kung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "KUNG, Karson",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://psychology.hku.hk/people/karson-kung/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/karson-kung/",
+      "summary": "研究行为神经内分泌学、发展心理学与性别差异实证研究。",
+      "researchKeywords": [
+        "Behavioral neuroendocrinology",
+        "Developmental psychology",
+        "Sex research",
+        "行为神经内分泌学",
+        "发展心理学"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-psych-karson-kung-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-karson-kung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-karson-kung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-shirley-li",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LI, Shirley X.",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Associate Professor; Clinical Psychologist",
+      "profileUrl": "https://psychology.hku.hk/people/li-shirley-x/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/li-shirley-x/",
+      "summary": "研究睡眠障碍、睡眠与精神病理学/认知关系、情感障碍及儿童青少年心理健康。",
+      "researchKeywords": [
+        "Sleep disorders",
+        "Sleep and psychopathology",
+        "Affective disorders",
+        "Child and adolescent mental health",
+        "睡眠障碍",
+        "精神病理学",
+        "青少年心理健康"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-psych-shirley-li-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-shirley-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-shirley-li-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-jeffrey-saunders",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "SAUNDERS, Jeffrey Allen",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://psychology.hku.hk/people/saunders-jeffrey-allen/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/saunders-jeffrey-allen/",
+      "summary": "研究视觉感知、知觉与动作控制及计算建模。",
+      "researchKeywords": [
+        "Visual perception",
+        "Perception and action",
+        "Computational modeling",
+        "视觉感知",
+        "知觉与动作",
+        "计算建模"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-psych-jeffrey-saunders-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-jeffrey-saunders-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-jeffrey-saunders-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-robin-shao",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "SHAO, Robin Zhengxi",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://psychology.hku.hk/people/dr-robin-zhengxi-shao/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/robin-zhengxi-shao/",
+      "summary": "研究情绪与认知神经科学、心境障碍临床神经科学、压力与心理韧性生物机制及脑可塑性。",
+      "researchKeywords": [
+        "Affective neuroscience",
+        "Clinical neuroscience",
+        "Mood disorders",
+        "Stress and resilience",
+        "Brain plasticity",
+        "临床神经科学",
+        "压力与韧性",
+        "脑可塑性"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-psych-robin-shao-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-robin-shao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-robin-shao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-kathy-shum",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "SHUM, Kathy Kar-man",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://psychology.hku.hk/people/shum-kathy-kar-man/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/shum-kathy-kar-man/",
+      "summary": "研究自闭症（ASD）与多动症（ADHD）、社会情绪发展、早期儿童干预与双语读写习得。",
+      "researchKeywords": [
+        "ASD",
+        "ADHD",
+        "Socioemotional development",
+        "Early childhood intervention",
+        "Biliteracy development",
+        "自闭症",
+        "多动症",
+        "早期干预"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "教育学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-psych-kathy-shum-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-kathy-shum-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-kathy-shum-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-terry-wong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "WONG, Terry Tin-yau",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://psychology.hku.hk/people/wong-terry-tin-yau/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/wong-terry-tin-yau/",
+      "summary": "研究数学认知、学习障碍儿童、认知发展、推理能力与科学学习。",
+      "researchKeywords": [
+        "Mathematical cognition",
+        "Learning disabilities",
+        "Cognitive development",
+        "Reasoning skills",
+        "Science learning",
+        "数学认知",
+        "学习障碍",
+        "认知发展"
+      ],
+      "topics": [
+        "教育学",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-psych-terry-wong-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-terry-wong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-terry-wong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-hongjian-cao",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "CAO, Hongjian",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://psychology.hku.hk/people/hongjian-cao/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/hongjian-cao/",
+      "summary": "研究家庭心理学与发展心理学、早期逆境的社会情绪影响与亲子教养。",
+      "researchKeywords": [
+        "Family psychology",
+        "Developmental psychology",
+        "Early adversity",
+        "Parenting",
+        "家庭心理学",
+        "发展心理学",
+        "早期逆境"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-psych-hongjian-cao-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-hongjian-cao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-hongjian-cao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-clara-kim",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "KIM, Saetbyul (Clara)",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://psychology.hku.hk/people/prof-saetbyul-clara-kim/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/prof-saetbyul-clara-kim/",
+      "summary": "研究社会与道德发展、可持续积极青年发展、心理福祉与社会情绪学习（SEL）。",
+      "researchKeywords": [
+        "Social and moral development",
+        "Positive youth development",
+        "Social emotional learning",
+        "Civic learning",
+        "道德发展",
+        "积极青年发展",
+        "社会情绪学习"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "教育学"
+      ],
+      "sourceIds": [
+        "hku-psych-clara-kim-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-clara-kim-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-clara-kim-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-charlene-lam",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LAM, Charlene Lok-man",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://psychology.hku.hk/people/charlene-lok-man-lam/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/charlene-lok-man-lam/",
+      "summary": "研究恐惧与焦虑、记忆再巩固、神经心理学、临床心理学与神经影像（LCPAN Lab）。",
+      "researchKeywords": [
+        "Fear and anxiety",
+        "Memory reconsolidation",
+        "Neuropsychology",
+        "Clinical psychology",
+        "Neuroimaging",
+        "恐惧与焦虑",
+        "记忆再巩固",
+        "神经影像"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-psych-charlene-lam-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-charlene-lam-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-charlene-lam-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-melody-xu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "XU, Melody Jia-Qi",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://psychology.hku.hk/people/melody-jia-qi-xu/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/melody-jia-qi-xu/",
+      "summary": "研究儿童与成人正念干预、语言相关困难及积极心理学。",
+      "researchKeywords": [
+        "Mindfulness",
+        "Language difficulties",
+        "Positive psychology",
+        "正念",
+        "语言困难",
+        "积极心理学"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "教育学"
+      ],
+      "sourceIds": [
+        "hku-psych-melody-xu-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-melody-xu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-melody-xu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-yuan-wei-yao",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "YAO, Yuan-Wei",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://psychology.hku.hk/people/yuanwei_yao/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/yuanwei_yao/",
+      "summary": "研究决策与神经经济学、行为成瘾（网络游戏与社交媒体）、数字健康及强化学习计算建模。",
+      "researchKeywords": [
+        "Decision-making",
+        "Neuroeconomics",
+        "Behavioral addictions",
+        "Digital health",
+        "Reinforcement learning",
+        "神经经济学",
+        "行为成瘾",
+        "强化学习"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人工智能",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-psych-yuan-wei-yao-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-yuan-wei-yao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-yuan-wei-yao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-vanessa-yim",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "YIM, Vanessa See Heng",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://psychology.hku.hk/people/yim-see-heng-vanessa/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/yim-see-heng-vanessa/",
+      "summary": "研究进食障碍、心理创伤与 PTSD、数字心理健康、青年心理健康及社区低强度干预。",
+      "researchKeywords": [
+        "Eating disorders",
+        "Psychological trauma",
+        "PTSD",
+        "Digital mental health",
+        "Community psychology",
+        "进食障碍",
+        "心理创伤",
+        "数字心理健康"
+      ],
+      "topics": [
+        "生物医学与健康",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-psych-vanessa-yim-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-vanessa-yim-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-vanessa-yim-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-jian-qiao-zhu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "ZHU, Jian-Qiao",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://psychology.hku.hk/people/jian-qiao-zhu/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/jian-qiao-zhu/",
+      "summary": "研究 AI for Cognitive Science、贝叶斯认知模型、深度学习与大语言模型、概率机器学习与判断决策。",
+      "researchKeywords": [
+        "AI for Cognitive Science",
+        "Bayesian models of cognition",
+        "Large language models",
+        "Probabilistic machine learning",
+        "Judgment and decision making",
+        "认知计算",
+        "大语言模型",
+        "贝叶斯认知"
+      ],
+      "topics": [
+        "人工智能",
+        "机器学习",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-psych-jian-qiao-zhu-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-jian-qiao-zhu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-jian-qiao-zhu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-andrew-luo",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LUO, Andrew",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://psychology.hku.hk/people/andrew-luo/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/andrew-luo/",
+      "summary": "研究计算认知神经科学、NeuroAI、视觉感知、生成模型与机器推理。",
+      "researchKeywords": [
+        "Computational cognitive neuroscience",
+        "NeuroAI",
+        "Visual perception",
+        "Generative models",
+        "Machine reasoning",
+        "计算认知神经科学",
+        "生成模型",
+        "机器推理"
+      ],
+      "topics": [
+        "人工智能",
+        "计算机视觉",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-psych-andrew-luo-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-andrew-luo-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-andrew-luo-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-psych-amanda-cheung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "CHEUNG, Amanda Kingsze",
+      "department": "心理学系（Department of Psychology）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://psychology.hku.hk/people/cheung-amanda/",
+      "reviewedProfileUrl": "https://psychology.hku.hk/people/cheung-amanda/",
+      "summary": "研究全生命周期个体差异、儿童发展多变量行为遗传学及临床心理脆弱性（研究助理教授，指导资格另核）。",
+      "researchKeywords": [
+        "Individual differences",
+        "Child development",
+        "Behavioral genetics",
+        "Clinical vulnerability",
+        "个体差异",
+        "行为遗传学",
+        "儿童发展"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-psych-amanda-cheung-profile-20261203",
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-psych-amanda-cheung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-psych-amanda-cheung-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原研究任职，不推断研究型硕博独立指导资格。"
     }
   ],
   "sources": [
@@ -315603,6 +316814,531 @@
       "knownIssues": [
         "当期申请、指导资格与完整师资需另行核对。"
       ]
+    },
+    {
+      "id": "hku-psych-faculty-dir-20261203",
+      "url": "https://psychology.hku.hk/faculty-members/",
+      "originalUrl": "https://psychology.hku.hk/faculty-members/",
+      "retrievedUrl": "https://psychology.hku.hk/faculty-members/",
+      "title": "港大心理学系 · Faculty Members 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "484c7691c111bb1e8aeb9e06d9aec391dbbc292f81525cb9b04fe9a77b84214a",
+      "scope": "学系官网 Faculty Members 页面共 37 位教职人员：26 位教授系列/荣休/研究助理教授已逐一核读并入库，其余 11 位讲师/高级讲师/首席讲师留待后续核读。",
+      "claims": [
+        "官网 Faculty Members 页面共列 37 位教职人员；26 位研究/教授系列个人页已实读，11 位讲师系列暂标未读。"
+      ],
+      "knownIssues": [
+        "名录列名、荣休及研究助理教授身份均不自动证明研究型硕博指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://psychology.hku.hk/people/chen-zhansheng/",
+        "https://psychology.hku.hk/people/au-terry-kit-fong/",
+        "https://psychology.hku.hk/people/lee-tatia-mei-chun/",
+        "https://psychology.hku.hk/people/bbecker/",
+        "https://psychology.hku.hk/people/cheng-cecilia/",
+        "https://psychology.hku.hk/people/fan-cao/",
+        "https://psychology.hku.hk/people/chang-hue-fung-dorita/",
+        "https://psychology.hku.hk/people/cheung-sing-hang/",
+        "https://psychology.hku.hk/people/hu-xiaoqing/",
+        "https://psychology.hku.hk/people/chih-mao-huang/",
+        "https://psychology.hku.hk/people/jin-frances-jingwen/",
+        "https://psychology.hku.hk/people/karson-kung/",
+        "https://psychology.hku.hk/people/li-shirley-x/",
+        "https://psychology.hku.hk/people/saunders-jeffrey-allen/",
+        "https://psychology.hku.hk/people/dr-robin-zhengxi-shao/",
+        "https://psychology.hku.hk/people/shum-kathy-kar-man/",
+        "https://psychology.hku.hk/people/wong-terry-tin-yau/",
+        "https://psychology.hku.hk/people/hongjian-cao/",
+        "https://psychology.hku.hk/people/prof-saetbyul-clara-kim/",
+        "https://psychology.hku.hk/people/charlene-lok-man-lam/",
+        "https://psychology.hku.hk/people/melody-jia-qi-xu/",
+        "https://psychology.hku.hk/people/yuanwei_yao/",
+        "https://psychology.hku.hk/people/yim-see-heng-vanessa/",
+        "https://psychology.hku.hk/people/jian-qiao-zhu/",
+        "https://psychology.hku.hk/people/andrew-luo/",
+        "https://psychology.hku.hk/people/cheung-amanda/",
+        "https://psychology.hku.hk/people/huang-diane-hai-yen/",
+        "https://psychology.hku.hk/people/wong-kathy/",
+        "https://psychology.hku.hk/people/janice-ka-yan-chan/",
+        "https://psychology.hku.hk/people/chu-matthew-ho-tat/",
+        "https://psychology.hku.hk/people/galen-ying-liu/",
+        "https://psychology.hku.hk/people/jacqueline-wai-yan-tang/",
+        "https://psychology.hku.hk/people/yeung-kitty-kit-yu/",
+        "https://psychology.hku.hk/people/alvin-kar-fye-lee/",
+        "https://psychology.hku.hk/people/ng-henry-k-s/",
+        "https://psychology.hku.hk/people/di-qi/",
+        "https://psychology.hku.hk/people/wang-yun-han/"
+      ]
+    },
+    {
+      "id": "hku-psych-zhansheng-chen-profile-20261203",
+      "url": "https://psychology.hku.hk/people/chen-zhansheng/",
+      "originalUrl": "https://psychology.hku.hk/people/chen-zhansheng/",
+      "retrievedUrl": "https://psychology.hku.hk/people/chen-zhansheng/",
+      "title": "港大心理学系 · CHEN, Zhansheng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2039e9ea81898ad40b95f8005392afc32c921bcf2d0f8717176e1d72f25b9e6c",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Head and Professor；研究社会排斥、物化、攻击与亲社会行为及积极心理学（谦逊与慈悲）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-terry-au-profile-20261203",
+      "url": "https://psychology.hku.hk/people/au-terry-kit-fong/",
+      "originalUrl": "https://psychology.hku.hk/people/au-terry-kit-fong/",
+      "retrievedUrl": "https://psychology.hku.hk/people/au-terry-kit-fong/",
+      "title": "港大心理学系 · AU, Terry Kit-fong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c05411255f6646a2e344be48b5bf39d160303336735e010b34527f26b1ed5861",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Emeritus Professor；研究语言与概念发展、健康与科学认知（荣休教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-tatia-lee-profile-20261203",
+      "url": "https://psychology.hku.hk/people/lee-tatia-mei-chun/",
+      "originalUrl": "https://psychology.hku.hk/people/lee-tatia-mei-chun/",
+      "retrievedUrl": "https://psychology.hku.hk/people/lee-tatia-mei-chun/",
+      "title": "港大心理学系 · LEE, Tatia Mei-chun 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5c1b2842d2511dae4f09bf1637ea6f176b601779ccdef899350431df5282781c",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Chair Professor of Psychological Science and Clinical Psychology; May Endowed Professor in Neuropsychology；研究神经心理学、人类神经科学、全生命周期认知与情绪神经可塑性、心理韧性与抑郁干预。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-benjamin-becker-profile-20261203",
+      "url": "https://psychology.hku.hk/people/bbecker/",
+      "originalUrl": "https://psychology.hku.hk/people/bbecker/",
+      "retrievedUrl": "https://psychology.hku.hk/people/bbecker/",
+      "title": "港大心理学系 · BECKER, Benjamin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8dc2f2b4cf9bd99a8b7bf5c4d522dea88d191179293f6de837e9fbb48cd244a4",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Professor；结合认知神经科学与人工智能推进心理健康、社会认知与情绪神经机制研究（MIND & AI Lab）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-cecilia-cheng-profile-20261203",
+      "url": "https://psychology.hku.hk/people/cheng-cecilia/",
+      "originalUrl": "https://psychology.hku.hk/people/cheng-cecilia/",
+      "retrievedUrl": "https://psychology.hku.hk/people/cheng-cecilia/",
+      "title": "港大心理学系 · CHENG, Cecilia 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "079134e9ca15ddb3f16be54239c70843b9d13a4629f637847e0dc19e6f4a458d",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Eugene Chuang Professor in Social and Developmental Psychology; Professor；研究社会与人格心理学、健康心理学、跨文化心理学及网络心理学与心理韧性（CARE Lab）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-fan-cao-profile-20261203",
+      "url": "https://psychology.hku.hk/people/fan-cao/",
+      "originalUrl": "https://psychology.hku.hk/people/fan-cao/",
+      "retrievedUrl": "https://psychology.hku.hk/people/fan-cao/",
+      "title": "港大心理学系 · CAO, Fan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f02721de94efa73554b97d757ce47c28d6b5234a9f306e0327f798229c9dc29d",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor；研究阅读发展与障碍、第二语言习得、自闭症儿童共同注意及神经可塑性机制。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-dorita-chang-profile-20261203",
+      "url": "https://psychology.hku.hk/people/chang-hue-fung-dorita/",
+      "originalUrl": "https://psychology.hku.hk/people/chang-hue-fung-dorita/",
+      "retrievedUrl": "https://psychology.hku.hk/people/chang-hue-fung-dorita/",
+      "title": "港大心理学系 · CHANG, Dorita H. F. 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6231ef40d389785025ffcaca603f0920802fa8b3764550e25647d310762d3679",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor；研究视觉感知（双眼视觉、深度与空间视觉）、知觉学习与可塑性、神经影像（fMRI/MEG）与经颅磁刺激（TMS）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-sing-hang-cheung-profile-20261203",
+      "url": "https://psychology.hku.hk/people/cheung-sing-hang/",
+      "originalUrl": "https://psychology.hku.hk/people/cheung-sing-hang/",
+      "retrievedUrl": "https://psychology.hku.hk/people/cheung-sing-hang/",
+      "title": "港大心理学系 · CHEUNG, Sing-hang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ab9b37f8d62405edf681e89a7df717866d45f1b20fb98eaa8b09f251dee2e43f",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor；研究视觉神经科学、视觉障碍、皮层可塑性、视觉拥挤效应及阅读与字符识别。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-xiaoqing-hu-profile-20261203",
+      "url": "https://psychology.hku.hk/people/hu-xiaoqing/",
+      "originalUrl": "https://psychology.hku.hk/people/hu-xiaoqing/",
+      "retrievedUrl": "https://psychology.hku.hk/people/hu-xiaoqing/",
+      "title": "港大心理学系 · HU, Xiaoqing 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8bbc3988805b5294203767721132f4d91b2557fc1872d73ad604e01a875b07a2",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor；研究睡眠与记忆情绪调控、记忆更新与遗忘机制及社会学习。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-chih-mao-huang-profile-20261203",
+      "url": "https://psychology.hku.hk/people/chih-mao-huang/",
+      "originalUrl": "https://psychology.hku.hk/people/chih-mao-huang/",
+      "retrievedUrl": "https://psychology.hku.hk/people/chih-mao-huang/",
+      "title": "港大心理学系 · HUANG, Chih-mao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a46f93e8d6c841776bc5fecb65cab311452d9f47ecf3c37b704a4f0af2e718f4",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor；研究衰老科学（Geroscience）、老年认知功能与心理健康、网络神经科学与认知老化。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-frances-jin-profile-20261203",
+      "url": "https://psychology.hku.hk/people/jin-frances-jingwen/",
+      "originalUrl": "https://psychology.hku.hk/people/jin-frances-jingwen/",
+      "retrievedUrl": "https://psychology.hku.hk/people/jin-frances-jingwen/",
+      "title": "港大心理学系 · JIN, Frances Jingwen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "907229360bcf1d4345505deea22d35d52bbbe2944112cedc17bc0de7161600dd",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor；结合情绪科学、神经科学与临床心理学研究情绪体验的神经心理机制及焦虑抑郁。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-karson-kung-profile-20261203",
+      "url": "https://psychology.hku.hk/people/karson-kung/",
+      "originalUrl": "https://psychology.hku.hk/people/karson-kung/",
+      "retrievedUrl": "https://psychology.hku.hk/people/karson-kung/",
+      "title": "港大心理学系 · KUNG, Karson 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "529f2d9e8ebb2a24253281958c4f07c310cbc7f20c3cf45a9a0a52382312fcc5",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor；研究行为神经内分泌学、发展心理学与性别差异实证研究。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-shirley-li-profile-20261203",
+      "url": "https://psychology.hku.hk/people/li-shirley-x/",
+      "originalUrl": "https://psychology.hku.hk/people/li-shirley-x/",
+      "retrievedUrl": "https://psychology.hku.hk/people/li-shirley-x/",
+      "title": "港大心理学系 · LI, Shirley X. 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "aaa7de13a48847727b0ce72fe1e701136da40c7a1ba04cc84dd2a21a2ea8b468",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor; Clinical Psychologist；研究睡眠障碍、睡眠与精神病理学/认知关系、情感障碍及儿童青少年心理健康。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-jeffrey-saunders-profile-20261203",
+      "url": "https://psychology.hku.hk/people/saunders-jeffrey-allen/",
+      "originalUrl": "https://psychology.hku.hk/people/saunders-jeffrey-allen/",
+      "retrievedUrl": "https://psychology.hku.hk/people/saunders-jeffrey-allen/",
+      "title": "港大心理学系 · SAUNDERS, Jeffrey Allen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4680589c6d08e6f7d5b514180d011495b463164ade715a02d8609aa4f80b80f8",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor；研究视觉感知、知觉与动作控制及计算建模。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-robin-shao-profile-20261203",
+      "url": "https://psychology.hku.hk/people/robin-zhengxi-shao/",
+      "originalUrl": "https://psychology.hku.hk/people/dr-robin-zhengxi-shao/",
+      "retrievedUrl": "https://psychology.hku.hk/people/robin-zhengxi-shao/",
+      "title": "港大心理学系 · SHAO, Robin Zhengxi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8b38e95ef6e6a24046763ee4c884a4b179fe13993abcea8cf4e6417d661e7417",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor；研究情绪与认知神经科学、心境障碍临床神经科学、压力与心理韧性生物机制及脑可塑性。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-kathy-shum-profile-20261203",
+      "url": "https://psychology.hku.hk/people/shum-kathy-kar-man/",
+      "originalUrl": "https://psychology.hku.hk/people/shum-kathy-kar-man/",
+      "retrievedUrl": "https://psychology.hku.hk/people/shum-kathy-kar-man/",
+      "title": "港大心理学系 · SHUM, Kathy Kar-man 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8ec24672552d2abc8e0d709cada9978deb84e7567c37dbc7b5e7d93830d0b06a",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor；研究自闭症（ASD）与多动症（ADHD）、社会情绪发展、早期儿童干预与双语读写习得。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-terry-wong-profile-20261203",
+      "url": "https://psychology.hku.hk/people/wong-terry-tin-yau/",
+      "originalUrl": "https://psychology.hku.hk/people/wong-terry-tin-yau/",
+      "retrievedUrl": "https://psychology.hku.hk/people/wong-terry-tin-yau/",
+      "title": "港大心理学系 · WONG, Terry Tin-yau 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4d18c3d0f050fde6932c34c06f3ba68aa86471514c0fa5a873660848e70cc019",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Associate Professor；研究数学认知、学习障碍儿童、认知发展、推理能力与科学学习。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-hongjian-cao-profile-20261203",
+      "url": "https://psychology.hku.hk/people/hongjian-cao/",
+      "originalUrl": "https://psychology.hku.hk/people/hongjian-cao/",
+      "retrievedUrl": "https://psychology.hku.hk/people/hongjian-cao/",
+      "title": "港大心理学系 · CAO, Hongjian 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "30aaff31a7d753a680cbd39c43327e77171a62647fd9380338b361f38a051221",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；研究家庭心理学与发展心理学、早期逆境的社会情绪影响与亲子教养。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-clara-kim-profile-20261203",
+      "url": "https://psychology.hku.hk/people/prof-saetbyul-clara-kim/",
+      "originalUrl": "https://psychology.hku.hk/people/prof-saetbyul-clara-kim/",
+      "retrievedUrl": "https://psychology.hku.hk/people/prof-saetbyul-clara-kim/",
+      "title": "港大心理学系 · KIM, Saetbyul (Clara) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "696986acb72e7bf5484108e7c131be79558b3e52bef2043c8e393a8f9cd555c8",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；研究社会与道德发展、可持续积极青年发展、心理福祉与社会情绪学习（SEL）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-charlene-lam-profile-20261203",
+      "url": "https://psychology.hku.hk/people/charlene-lok-man-lam/",
+      "originalUrl": "https://psychology.hku.hk/people/charlene-lok-man-lam/",
+      "retrievedUrl": "https://psychology.hku.hk/people/charlene-lok-man-lam/",
+      "title": "港大心理学系 · LAM, Charlene Lok-man 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7ce846a9361afc49051347c1501e95443f95d617709cc0770396f1c6bb392a32",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；研究恐惧与焦虑、记忆再巩固、神经心理学、临床心理学与神经影像（LCPAN Lab）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-melody-xu-profile-20261203",
+      "url": "https://psychology.hku.hk/people/melody-jia-qi-xu/",
+      "originalUrl": "https://psychology.hku.hk/people/melody-jia-qi-xu/",
+      "retrievedUrl": "https://psychology.hku.hk/people/melody-jia-qi-xu/",
+      "title": "港大心理学系 · XU, Melody Jia-Qi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dfafd4ac63a1d3c9b8a5aa66558dbdda634c3cc1d6d2d87d8e8ab56a11ac0e8d",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；研究儿童与成人正念干预、语言相关困难及积极心理学。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-yuan-wei-yao-profile-20261203",
+      "url": "https://psychology.hku.hk/people/yuanwei_yao/",
+      "originalUrl": "https://psychology.hku.hk/people/yuanwei_yao/",
+      "retrievedUrl": "https://psychology.hku.hk/people/yuanwei_yao/",
+      "title": "港大心理学系 · YAO, Yuan-Wei 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0be179c3567f42bb96cf7dec281f2df07004cbc368685767cce7b2923c793df9",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；研究决策与神经经济学、行为成瘾（网络游戏与社交媒体）、数字健康及强化学习计算建模。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-vanessa-yim-profile-20261203",
+      "url": "https://psychology.hku.hk/people/yim-see-heng-vanessa/",
+      "originalUrl": "https://psychology.hku.hk/people/yim-see-heng-vanessa/",
+      "retrievedUrl": "https://psychology.hku.hk/people/yim-see-heng-vanessa/",
+      "title": "港大心理学系 · YIM, Vanessa See Heng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c01829f1e00bc6bc0c76a9395a9249e44257b9baaf4ba2292297cd39b7c603d7",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；研究进食障碍、心理创伤与 PTSD、数字心理健康、青年心理健康及社区低强度干预。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-jian-qiao-zhu-profile-20261203",
+      "url": "https://psychology.hku.hk/people/jian-qiao-zhu/",
+      "originalUrl": "https://psychology.hku.hk/people/jian-qiao-zhu/",
+      "retrievedUrl": "https://psychology.hku.hk/people/jian-qiao-zhu/",
+      "title": "港大心理学系 · ZHU, Jian-Qiao 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "824450dc21a53b4f0e04c0cacfdee52d5053ef17e53f484781b4687fa3d27482",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；研究 AI for Cognitive Science、贝叶斯认知模型、深度学习与大语言模型、概率机器学习与判断决策。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-andrew-luo-profile-20261203",
+      "url": "https://psychology.hku.hk/people/andrew-luo/",
+      "originalUrl": "https://psychology.hku.hk/people/andrew-luo/",
+      "retrievedUrl": "https://psychology.hku.hk/people/andrew-luo/",
+      "title": "港大心理学系 · LUO, Andrew 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7a56c410f82dc4ac3909e8ec727572b972980cdc7d5504ba73037cbf25022a19",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Assistant Professor；研究计算认知神经科学、NeuroAI、视觉感知、生成模型与机器推理。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-psych-amanda-cheung-profile-20261203",
+      "url": "https://psychology.hku.hk/people/cheung-amanda/",
+      "originalUrl": "https://psychology.hku.hk/people/cheung-amanda/",
+      "retrievedUrl": "https://psychology.hku.hk/people/cheung-amanda/",
+      "title": "港大心理学系 · CHEUNG, Amanda Kingsze 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "95844a7dc0dddf945c9fba4b59374faace6590a68768d1eff753798511eae276",
+      "scope": "学系官方个人页列出的任职及 Research Interests / Biography。",
+      "claims": [
+        "Research Assistant Professor；研究全生命周期个体差异、儿童发展多变量行为遗传学及临床心理脆弱性（研究助理教授，指导资格另核）。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
     }
   ],
   "funding": [
@@ -349473,6 +351209,339 @@
           }
         ]
       }
+    },
+    {
+      "id": "hku-psych-faculty",
+      "universityId": "hku",
+      "unit": "心理学系 · Faculty Members",
+      "url": "https://psychology.hku.hk/faculty-members/",
+      "sourceIds": [
+        "hku-psych-faculty-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Faculty Members 页面 37 位教职人员已完整列入：26 位教授系列/荣休/研究助理教授已逐页核读并入库，其余 11 位讲师系列暂留未读待核。",
+      "profileLinksObserved": 37,
+      "census": {
+        "observedTotal": 37,
+        "profilesRead": 26,
+        "profilesFailed": 11,
+        "pendingReasonCounts": {
+          "not_read": 11
+        },
+        "entries": [
+          {
+            "name": "CHEN, Zhansheng",
+            "directoryPosition": "Head and Professor",
+            "profileUrl": "https://psychology.hku.hk/people/chen-zhansheng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-zhansheng-chen-profile-20261203",
+            "facultyId": "hku-psych-zhansheng-chen"
+          },
+          {
+            "name": "AU, Terry Kit-fong",
+            "directoryPosition": "Emeritus Professor",
+            "profileUrl": "https://psychology.hku.hk/people/au-terry-kit-fong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-terry-au-profile-20261203",
+            "facultyId": "hku-psych-terry-au"
+          },
+          {
+            "name": "LEE, Tatia Mei-chun",
+            "directoryPosition": "Chair Professor of Psychological Science and Clinical Psychology; May Endowed Professor in Neuropsychology",
+            "profileUrl": "https://psychology.hku.hk/people/lee-tatia-mei-chun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-tatia-lee-profile-20261203",
+            "facultyId": "hku-psych-tatia-lee"
+          },
+          {
+            "name": "BECKER, Benjamin",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://psychology.hku.hk/people/bbecker/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-benjamin-becker-profile-20261203",
+            "facultyId": "hku-psych-benjamin-becker"
+          },
+          {
+            "name": "CHENG, Cecilia",
+            "directoryPosition": "Eugene Chuang Professor in Social and Developmental Psychology; Professor",
+            "profileUrl": "https://psychology.hku.hk/people/cheng-cecilia/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-cecilia-cheng-profile-20261203",
+            "facultyId": "hku-psych-cecilia-cheng"
+          },
+          {
+            "name": "CAO, Fan",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://psychology.hku.hk/people/fan-cao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-fan-cao-profile-20261203",
+            "facultyId": "hku-psych-fan-cao"
+          },
+          {
+            "name": "CHANG, Dorita H. F.",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://psychology.hku.hk/people/chang-hue-fung-dorita/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-dorita-chang-profile-20261203",
+            "facultyId": "hku-psych-dorita-chang"
+          },
+          {
+            "name": "CHEUNG, Sing-hang",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://psychology.hku.hk/people/cheung-sing-hang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-sing-hang-cheung-profile-20261203",
+            "facultyId": "hku-psych-sing-hang-cheung"
+          },
+          {
+            "name": "HU, Xiaoqing",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://psychology.hku.hk/people/hu-xiaoqing/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-xiaoqing-hu-profile-20261203",
+            "facultyId": "hku-psych-xiaoqing-hu"
+          },
+          {
+            "name": "HUANG, Chih-mao",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://psychology.hku.hk/people/chih-mao-huang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-chih-mao-huang-profile-20261203",
+            "facultyId": "hku-psych-chih-mao-huang"
+          },
+          {
+            "name": "JIN, Frances Jingwen",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://psychology.hku.hk/people/jin-frances-jingwen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-frances-jin-profile-20261203",
+            "facultyId": "hku-psych-frances-jin"
+          },
+          {
+            "name": "KUNG, Karson",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://psychology.hku.hk/people/karson-kung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-karson-kung-profile-20261203",
+            "facultyId": "hku-psych-karson-kung"
+          },
+          {
+            "name": "LI, Shirley X.",
+            "directoryPosition": "Associate Professor; Clinical Psychologist",
+            "profileUrl": "https://psychology.hku.hk/people/li-shirley-x/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-shirley-li-profile-20261203",
+            "facultyId": "hku-psych-shirley-li"
+          },
+          {
+            "name": "SAUNDERS, Jeffrey Allen",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://psychology.hku.hk/people/saunders-jeffrey-allen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-jeffrey-saunders-profile-20261203",
+            "facultyId": "hku-psych-jeffrey-saunders"
+          },
+          {
+            "name": "SHAO, Robin Zhengxi",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://psychology.hku.hk/people/dr-robin-zhengxi-shao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-robin-shao-profile-20261203",
+            "facultyId": "hku-psych-robin-shao"
+          },
+          {
+            "name": "SHUM, Kathy Kar-man",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://psychology.hku.hk/people/shum-kathy-kar-man/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-kathy-shum-profile-20261203",
+            "facultyId": "hku-psych-kathy-shum"
+          },
+          {
+            "name": "WONG, Terry Tin-yau",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://psychology.hku.hk/people/wong-terry-tin-yau/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-terry-wong-profile-20261203",
+            "facultyId": "hku-psych-terry-wong"
+          },
+          {
+            "name": "CAO, Hongjian",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://psychology.hku.hk/people/hongjian-cao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-hongjian-cao-profile-20261203",
+            "facultyId": "hku-psych-hongjian-cao"
+          },
+          {
+            "name": "KIM, Saetbyul (Clara)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://psychology.hku.hk/people/prof-saetbyul-clara-kim/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-clara-kim-profile-20261203",
+            "facultyId": "hku-psych-clara-kim"
+          },
+          {
+            "name": "LAM, Charlene Lok-man",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://psychology.hku.hk/people/charlene-lok-man-lam/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-charlene-lam-profile-20261203",
+            "facultyId": "hku-psych-charlene-lam"
+          },
+          {
+            "name": "XU, Melody Jia-Qi",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://psychology.hku.hk/people/melody-jia-qi-xu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-melody-xu-profile-20261203",
+            "facultyId": "hku-psych-melody-xu"
+          },
+          {
+            "name": "YAO, Yuan-Wei",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://psychology.hku.hk/people/yuanwei_yao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-yuan-wei-yao-profile-20261203",
+            "facultyId": "hku-psych-yuan-wei-yao"
+          },
+          {
+            "name": "YIM, Vanessa See Heng",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://psychology.hku.hk/people/yim-see-heng-vanessa/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-vanessa-yim-profile-20261203",
+            "facultyId": "hku-psych-vanessa-yim"
+          },
+          {
+            "name": "ZHU, Jian-Qiao",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://psychology.hku.hk/people/jian-qiao-zhu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-jian-qiao-zhu-profile-20261203",
+            "facultyId": "hku-psych-jian-qiao-zhu"
+          },
+          {
+            "name": "LUO, Andrew",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://psychology.hku.hk/people/andrew-luo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-andrew-luo-profile-20261203",
+            "facultyId": "hku-psych-andrew-luo"
+          },
+          {
+            "name": "CHEUNG, Amanda Kingsze",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://psychology.hku.hk/people/cheung-amanda/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-psych-amanda-cheung-profile-20261203",
+            "facultyId": "hku-psych-amanda-cheung"
+          },
+          {
+            "name": "Dr. Diane Hai-yen HUANG",
+            "directoryPosition": "Lecturer / Senior Lecturer / Principal Lecturer",
+            "profileUrl": "https://psychology.hku.hk/people/huang-diane-hai-yen/",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Dr. Kathy WONG",
+            "directoryPosition": "Lecturer / Senior Lecturer / Principal Lecturer",
+            "profileUrl": "https://psychology.hku.hk/people/wong-kathy/",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Dr. Janice Ka Yan CHAN",
+            "directoryPosition": "Lecturer / Senior Lecturer / Principal Lecturer",
+            "profileUrl": "https://psychology.hku.hk/people/janice-ka-yan-chan/",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Dr. Matthew Ho-tat CHU",
+            "directoryPosition": "Lecturer / Senior Lecturer / Principal Lecturer",
+            "profileUrl": "https://psychology.hku.hk/people/chu-matthew-ho-tat/",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Dr. Galen Ying LIU",
+            "directoryPosition": "Lecturer / Senior Lecturer / Principal Lecturer",
+            "profileUrl": "https://psychology.hku.hk/people/galen-ying-liu/",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Dr. Jacqueline Wai-yan TANG",
+            "directoryPosition": "Lecturer / Senior Lecturer / Principal Lecturer",
+            "profileUrl": "https://psychology.hku.hk/people/jacqueline-wai-yan-tang/",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Dr. Kitty Kit-yu YEUNG",
+            "directoryPosition": "Lecturer / Senior Lecturer / Principal Lecturer",
+            "profileUrl": "https://psychology.hku.hk/people/yeung-kitty-kit-yu/",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Dr. Alvin Kar Fye LEE",
+            "directoryPosition": "Lecturer / Senior Lecturer / Principal Lecturer",
+            "profileUrl": "https://psychology.hku.hk/people/alvin-kar-fye-lee/",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Dr. Henry K. S. NG",
+            "directoryPosition": "Lecturer / Senior Lecturer / Principal Lecturer",
+            "profileUrl": "https://psychology.hku.hk/people/ng-henry-k-s/",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Dr. Di QI",
+            "directoryPosition": "Lecturer / Senior Lecturer / Principal Lecturer",
+            "profileUrl": "https://psychology.hku.hk/people/di-qi/",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          },
+          {
+            "name": "Dr. Yun-Han WANG",
+            "directoryPosition": "Lecturer / Senior Lecturer / Principal Lecturer",
+            "profileUrl": "https://psychology.hku.hk/people/wang-yun-han/",
+            "profileRead": false,
+            "reviewStatus": "not_read"
+          }
+        ]
+      }
     }
   ],
   "directApplicationRoutes": {
@@ -356717,6 +358786,18 @@
                 "hku-swsa-faculty-dir-20261203"
               ],
               "scopeNote": "25 位教授系列教职人员已全部核读官方个人页并入库；不推断指导资格与当期名额。",
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
+            },
+            {
+              "label": "心理学系 · Faculty Members",
+              "url": "https://psychology.hku.hk/faculty-members/",
+              "entryBodyStatus": "body_read",
+              "sourceIds": [
+                "hku-psych-faculty-dir-20261203"
+              ],
+              "scopeNote": "37 位教职人员中 26 位教授/研究系列已逐页核读入库，11 位讲师系列暂标未读；不推断指导资格与名额。",
               "enumerationComplete": false,
               "teacherProfilesTotal": null,
               "profileLeads": []
@@ -404268,5 +406349,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:053c89002a5b8dc3de14f2c1aead8d8fb0fea2b6b6bd6b38c69c09844236aa55"
+  "snapshotId": "sha256:10e2de786eec29fc7253b64a08fb847f1a38067cbb3cd15db96a44d1fd1f1756"
 }
