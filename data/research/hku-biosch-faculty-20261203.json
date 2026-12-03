@@ -1,0 +1,2412 @@
+{
+  "collegeUnitId": "hku-9",
+  "sources": [
+    {
+      "id": "hku-biosch-staff-dir-20261203",
+      "url": "https://www.biosch.hku.hk/about-us/our-staff/",
+      "originalUrl": "https://www.biosch.hku.hk/about-us/our-staff/",
+      "retrievedUrl": "https://www.biosch.hku.hk/about-us/our-staff/",
+      "title": "港大理学院生物科学学院（School of Biological Sciences）· Our Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e8d7092c0b01dc6534d3a91e144130148506fd4d83a3e3ee62b6118e4ef36513",
+      "scope": "学院官网 Our Staff 页面全部 49 位教职人员（47 位新增 + 2 位沿用既有跨院系 ID 更新）及其官方列出的任职与研究方向标签已完整实读入库。",
+      "claims": [
+        "官网 Our Staff 页面共列 49 位教职人员，官方页面所列任职与研究方向标签已完整实读。"
+      ],
+      "knownIssues": [
+        "名录列名、讲师及研究系列岗位均不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.scifac.hku.hk/people/prof-qiang-zhou",
+        "https://chenglab.hku.hk/",
+        "https://www.biosch.hku.hk/staff/mlc/mlc.html",
+        "https://www.biosch.hku.hk/clivelo/",
+        "https://www.biosch.hku.hk/honorary-staff/"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hku-biosch-staff",
+      "universityId": "hku",
+      "unit": "生物科学学院（School of Biological Sciences）· Our Staff",
+      "url": "https://www.biosch.hku.hk/about-us/our-staff/",
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学院官网 Our Staff 页面全部 49 位教职人员（47 位新增 + 2 位沿用跨院系既有 ID 更新；含 5 条独立链接卡片与 44 条名录内研究标签卡片）已完整实读入库。",
+      "profileLinksObserved": 5,
+      "census": {
+        "observedTotal": 5,
+        "profilesRead": 5,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Qiang Zhou",
+            "directoryPosition": "Chair Professor",
+            "profileUrl": "https://www.scifac.hku.hk/people/prof-qiang-zhou",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-biosch-staff-dir-20261203",
+            "facultyId": "hku-biosch-qiang-zhou"
+          },
+          {
+            "name": "Shifeng Cheng",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://chenglab.hku.hk/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-biosch-staff-dir-20261203",
+            "facultyId": "hku-biosch-shifeng-cheng"
+          },
+          {
+            "name": "M.L. Chye",
+            "directoryPosition": "EMERITUS PROFESSOR",
+            "profileUrl": "https://www.biosch.hku.hk/staff/mlc/mlc.html",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-biosch-staff-dir-20261203",
+            "facultyId": "hku-biosch-m-l-chye"
+          },
+          {
+            "name": "Clive S.C. Lo",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.biosch.hku.hk/clivelo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-biosch-staff-dir-20261203",
+            "facultyId": "hku-biosch-clive-s-c-lo"
+          },
+          {
+            "name": "Honorary Appointees",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.biosch.hku.hk/honorary-staff/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-biosch-staff-dir-20261203",
+            "facultyId": "hku-biosch-honorary-appointees"
+          }
+        ],
+        "unlinkedEntries": [
+          {
+            "name": "Timothy C. Bonebrake",
+            "directoryPosition": "Professor, Director",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-timothy-c-bonebrake"
+          },
+          {
+            "name": "Jetty C.Y. Lee",
+            "directoryPosition": "Associate Professor, Associate Director (Teaching)",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-jetty-c-y-lee"
+          },
+          {
+            "name": "Bayden Russell",
+            "directoryPosition": "Associate Professor, Associate Director (Ecology & Biodiversity)",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-bayden-russell"
+          },
+          {
+            "name": "Aixin Yan",
+            "directoryPosition": "Professor, Associate Director (Molecular & Cell Biology)",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-aixin-yan"
+          },
+          {
+            "name": "Billy K.C. Chow",
+            "directoryPosition": "Chair Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-billy-k-c-chow"
+          },
+          {
+            "name": "Juha K.K. Merilä",
+            "directoryPosition": "Chair Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-juha-k-k-meril"
+          },
+          {
+            "name": "Alice S.T. Wong",
+            "directoryPosition": "Chair Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-sbme-alice"
+          },
+          {
+            "name": "Ting Xie",
+            "directoryPosition": "CHAIR Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-ting-xie"
+          },
+          {
+            "name": "David M. Baker",
+            "directoryPosition": "Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-david-m-baker"
+          },
+          {
+            "name": "Wallace B.L. Lim",
+            "directoryPosition": "Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-wallace-b-l-lim"
+          },
+          {
+            "name": "ThiyagaRajan Vengatesen",
+            "directoryPosition": "Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-thiyagarajan-vengatesen"
+          },
+          {
+            "name": "David Dudgeon",
+            "directoryPosition": "Emeritus Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-david-dudgeon"
+          },
+          {
+            "name": "Gray A. Williams",
+            "directoryPosition": "Emeritus Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-gray-a-williams"
+          },
+          {
+            "name": "Anderson O.L. Wong",
+            "directoryPosition": "EMERITUS PROFESSOR",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-anderson-o-l-wong"
+          },
+          {
+            "name": "Xiang David Li",
+            "directoryPosition": "Professor (by courtesy)",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-chemistry-roster-12"
+          },
+          {
+            "name": "Louise Amy Ashton",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-louise-amy-ashton"
+          },
+          {
+            "name": "C.B. Chan",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-c-b-chan"
+          },
+          {
+            "name": "Janet K.Y. Chan",
+            "directoryPosition": "Associate Professor of Teaching",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-janet-k-y-chan"
+          },
+          {
+            "name": "Si-Chong Chen",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-si-chong-chen"
+          },
+          {
+            "name": "Juan D. Gaitan-Espitia",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-juan-d-gaitan-espitia"
+          },
+          {
+            "name": "Benoit Guénard",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-benoit-gu-nard"
+          },
+          {
+            "name": "Matthieu Leray",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-matthieu-leray"
+          },
+          {
+            "name": "Celia Schunter",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-celia-schunter"
+          },
+          {
+            "name": "Simon Y.W. Sin",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-simon-y-w-sin"
+          },
+          {
+            "name": "Jin Wu",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-jin-wu"
+          },
+          {
+            "name": "Karen W.Y. Yuen",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-karen-w-y-yuen"
+          },
+          {
+            "name": "Jiangwen Zhang",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-jiangwen-zhang"
+          },
+          {
+            "name": "Chaogu Zheng",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-chaogu-zheng"
+          },
+          {
+            "name": "Gary Y.W. Chan",
+            "directoryPosition": "Assistant Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-gary-y-w-chan"
+          },
+          {
+            "name": "Heath Johnson",
+            "directoryPosition": "Assistant Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-heath-johnson"
+          },
+          {
+            "name": "Andy K.M. Lam",
+            "directoryPosition": "Assistant Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-andy-k-m-lam"
+          },
+          {
+            "name": "Guopeng Liang",
+            "directoryPosition": "Assistant Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-guopeng-liang"
+          },
+          {
+            "name": "Nan Liu",
+            "directoryPosition": "Assistant Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-nan-liu"
+          },
+          {
+            "name": "Peng Wang",
+            "directoryPosition": "Assistant Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-peng-wang"
+          },
+          {
+            "name": "Astrid L.A. Andersson",
+            "directoryPosition": "Research Assistant Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-astrid-l-a-andersson"
+          },
+          {
+            "name": "Michael J. W. Boyle",
+            "directoryPosition": "RESEARCH ASSISTANT PROFESSOR",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-michael-j-w-boyle"
+          },
+          {
+            "name": "Hani S. El-Nezami",
+            "directoryPosition": "Principal Lecturer",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-hani-s-el-nezami"
+          },
+          {
+            "name": "Billy C.H. Hau",
+            "directoryPosition": "Principal Lecturer",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-billy-c-h-hau"
+          },
+          {
+            "name": "Ibis K.C. Cheng",
+            "directoryPosition": "Lecturer",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-ibis-k-c-cheng"
+          },
+          {
+            "name": "Sam K.S. Leung",
+            "directoryPosition": "Lecturer",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-sam-k-s-leung"
+          },
+          {
+            "name": "L. Zhang",
+            "directoryPosition": "Lecturer",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-l-zhang"
+          },
+          {
+            "name": "Helen H.T. Cheung",
+            "directoryPosition": "Assistant Lecturer",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-helen-h-t-cheung"
+          },
+          {
+            "name": "Jonathan D. Cybulski",
+            "directoryPosition": "ASSISTANT LECTURER",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-jonathan-d-cybulski"
+          },
+          {
+            "name": "Ada C. Y. Lee",
+            "directoryPosition": "ASSISTANT LECTURER",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-ada-c-y-lee"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "生物科学学院（School of Biological Sciences）· Our Staff",
+      "url": "https://www.biosch.hku.hk/about-us/our-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "scopeNote": "全部 49 位教职人员及官网研究标签已完整实读入库（47 位新增 + 2 位更新）；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hku-biosch-timothy-c-bonebrake",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Timothy C. Bonebrake",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Professor, Director",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Conservation、Ecology、Forensics、Global Change。",
+      "researchKeywords": [
+        "Conservation",
+        "Ecology",
+        "Forensics",
+        "Global Change"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-jetty-c-y-lee",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Jetty C.Y. Lee",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor, Associate Director (Teaching)",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry、Cell Biology、Endocrinology、Metabolism、Physiology。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Cell Biology",
+        "Endocrinology",
+        "Metabolism",
+        "Physiology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-bayden-russell",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Bayden Russell",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor, Associate Director (Ecology & Biodiversity)",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Conservation、Ecology。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Conservation",
+        "Ecology"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-aixin-yan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Aixin Yan",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Professor, Associate Director (Molecular & Cell Biology)",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry、Cell Biology、Microbiology、Molecular Biology。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Cell Biology",
+        "Microbiology",
+        "Molecular Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-billy-k-c-chow",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Billy K.C. Chow",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Chair Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Cell Biology、Endocrinology、Genetics、Metabolism。",
+      "researchKeywords": [
+        "Cell Biology",
+        "Endocrinology",
+        "Genetics",
+        "Metabolism"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-juha-k-k-meril",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Juha K.K. Merilä",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Chair Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Evolution。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Evolution"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-ting-xie",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Ting Xie",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "CHAIR Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Aging、Developmental Biology、Genomics、Stem Cell Biology。",
+      "researchKeywords": [
+        "Aging",
+        "Developmental Biology",
+        "Genomics",
+        "Stem Cell Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-qiang-zhou",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Qiang Zhou",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Chair Professor",
+      "profileUrl": "https://www.scifac.hku.hk/people/prof-qiang-zhou",
+      "summary": "官网名录标注研究方向标签：Cell Biology、Epigenetics、Gene expression、Molecular Biology。",
+      "researchKeywords": [
+        "Cell Biology",
+        "Epigenetics",
+        "Gene expression",
+        "Molecular Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "reviewedProfileUrl": "https://www.scifac.hku.hk/people/prof-qiang-zhou"
+    },
+    {
+      "id": "hku-biosch-david-m-baker",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "David M. Baker",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Conservation、Ecology、Forensics。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Conservation",
+        "Ecology",
+        "Forensics"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-shifeng-cheng",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Shifeng Cheng",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://chenglab.hku.hk/",
+      "summary": "官网名录标注研究方向标签：Genetics、Genomics、Plant Biology。",
+      "researchKeywords": [
+        "Genetics",
+        "Genomics",
+        "Plant Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "reviewedProfileUrl": "https://chenglab.hku.hk/"
+    },
+    {
+      "id": "hku-biosch-wallace-b-l-lim",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Wallace B.L. Lim",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry、Cell Biology、Molecular Biology、Plant Biology。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Cell Biology",
+        "Molecular Biology",
+        "Plant Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-thiyagarajan-vengatesen",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "ThiyagaRajan Vengatesen",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Conservation、Ecology、Global Change、Molecular Biology。",
+      "researchKeywords": [
+        "Conservation",
+        "Ecology",
+        "Global Change",
+        "Molecular Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-m-l-chye",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "M.L. Chye",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "EMERITUS PROFESSOR",
+      "profileUrl": "https://www.biosch.hku.hk/staff/mlc/mlc.html",
+      "summary": "官网名录标注研究方向标签：Biochemistry、Molecular Biology、Physiology、Plant Biology。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Molecular Biology",
+        "Physiology",
+        "Plant Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "reviewedProfileUrl": "https://www.biosch.hku.hk/staff/mlc/mlc.html",
+      "identityNote": "名录岗位为 EMERITUS PROFESSOR，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-david-dudgeon",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "David Dudgeon",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Emeritus Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Conservation、Ecology、Forensics、Global Change。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Conservation",
+        "Ecology",
+        "Forensics",
+        "Global Change"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 Emeritus Professor，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-gray-a-williams",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Gray A. Williams",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Emeritus Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Conservation、Ecology。",
+      "researchKeywords": [
+        "Conservation",
+        "Ecology"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 Emeritus Professor，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-anderson-o-l-wong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Anderson O.L. Wong",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "EMERITUS PROFESSOR",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Cell Biology、Endocrinology、Metabolism、Molecular Biology。",
+      "researchKeywords": [
+        "Cell Biology",
+        "Endocrinology",
+        "Metabolism",
+        "Molecular Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 EMERITUS PROFESSOR，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-louise-amy-ashton",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Louise Amy Ashton",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Conservation、Global Change。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Conservation",
+        "Global Change"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-c-b-chan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "C.B. Chan",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Cell Biology、Endocrinology、Metabolism、Physiology。",
+      "researchKeywords": [
+        "Cell Biology",
+        "Endocrinology",
+        "Metabolism",
+        "Physiology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-janet-k-y-chan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Janet K.Y. Chan",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor of Teaching",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Conservation、Global Change。",
+      "researchKeywords": [
+        "Conservation",
+        "Global Change"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-si-chong-chen",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Si-Chong Chen",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Botany、Ecology、Evolution。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Botany",
+        "Ecology",
+        "Evolution"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-juan-d-gaitan-espitia",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Juan D. Gaitan-Espitia",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Ecology、Evolution、Genetics、Global Change。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Ecology",
+        "Evolution",
+        "Genetics",
+        "Global Change"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-benoit-gu-nard",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Benoit Guénard",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Conservation、Ecology、Global Change。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Conservation",
+        "Ecology",
+        "Global Change"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-matthieu-leray",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Matthieu Leray",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry、Coral Reef Ecology、Molecular Biology、Physiology。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Coral Reef Ecology",
+        "Molecular Biology",
+        "Physiology"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-clive-s-c-lo",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Clive S.C. Lo",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.biosch.hku.hk/clivelo/",
+      "summary": "官网名录标注研究方向标签：Biochemistry、Molecular Biology、Physiology、Plant Biology。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Molecular Biology",
+        "Physiology",
+        "Plant Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "reviewedProfileUrl": "https://www.biosch.hku.hk/clivelo/"
+    },
+    {
+      "id": "hku-biosch-celia-schunter",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Celia Schunter",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Ecology、Evolution、Global Change、Molecular Biology、Systems Biology。",
+      "researchKeywords": [
+        "Ecology",
+        "Evolution",
+        "Global Change",
+        "Molecular Biology",
+        "Systems Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-simon-y-w-sin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Simon Y.W. Sin",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Conservation、Ecology、Evolution、Genetics、Molecular Biology。",
+      "researchKeywords": [
+        "Conservation",
+        "Ecology",
+        "Evolution",
+        "Genetics",
+        "Molecular Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-jin-wu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Jin Wu",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Ecology、Global Change、Plant Biology。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Ecology",
+        "Global Change",
+        "Plant Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-karen-w-y-yuen",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Karen W.Y. Yuen",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry、Cell Biology、Genetics、Molecular Biology、Systems Biology。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Cell Biology",
+        "Genetics",
+        "Molecular Biology",
+        "Systems Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-jiangwen-zhang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Jiangwen Zhang",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Molecular Biology、Systems Biology。",
+      "researchKeywords": [
+        "Molecular Biology",
+        "Systems Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-chaogu-zheng",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Chaogu Zheng",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Cell Biology、Genetics、Molecular Biology、Systems Biology。",
+      "researchKeywords": [
+        "Cell Biology",
+        "Genetics",
+        "Molecular Biology",
+        "Systems Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-gary-y-w-chan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Gary Y.W. Chan",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry、Cell Biology、Genetics、Molecular Biology。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Cell Biology",
+        "Genetics",
+        "Molecular Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-heath-johnson",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Heath Johnson",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Cell Biology、Developmental Biology、Genetics、Synthetic Biology。",
+      "researchKeywords": [
+        "Cell Biology",
+        "Developmental Biology",
+        "Genetics",
+        "Synthetic Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-andy-k-m-lam",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Andy K.M. Lam",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Cryo E-Microscopy、Electrophysiology。",
+      "researchKeywords": [
+        "Cryo E-Microscopy",
+        "Electrophysiology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-guopeng-liang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Guopeng Liang",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Biogeochemistry、Ecology、Global Change。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Biogeochemistry",
+        "Ecology",
+        "Global Change"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-nan-liu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Nan Liu",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Cryo E-Microscopy、Protein Structure and Function、Structural Biology。",
+      "researchKeywords": [
+        "Cryo E-Microscopy",
+        "Protein Structure and Function",
+        "Structural Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-peng-wang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Peng Wang",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry、Botany、Molecular Biology、Physiology、Plant Biology。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Botany",
+        "Molecular Biology",
+        "Physiology",
+        "Plant Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-astrid-l-a-andersson",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Astrid L.A. Andersson",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Conservation、Ecology、Forensics。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Conservation",
+        "Ecology",
+        "Forensics"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-michael-j-w-boyle",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Michael J. W. Boyle",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "RESEARCH ASSISTANT PROFESSOR",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Forest Ecology、Functional Ecology、Global Change、Land Use Change。",
+      "researchKeywords": [
+        "Forest Ecology",
+        "Functional Ecology",
+        "Global Change",
+        "Land Use Change"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 RESEARCH ASSISTANT PROFESSOR，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-hani-s-el-nezami",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Hani S. El-Nezami",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Principal Lecturer",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Endocrinology、Microbiology、Physiology。",
+      "researchKeywords": [
+        "Endocrinology",
+        "Microbiology",
+        "Physiology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 Principal Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-billy-c-h-hau",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Billy C.H. Hau",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Principal Lecturer",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Conservation、Ecology。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Conservation",
+        "Ecology"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 Principal Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-ibis-k-c-cheng",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Ibis K.C. Cheng",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Lecturer",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry、Cancer、Metabolism。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Cancer",
+        "Metabolism"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-sam-k-s-leung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Sam K.S. Leung",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Lecturer",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry、Metabolism。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Metabolism"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-l-zhang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "L. Zhang",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Lecturer",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry。",
+      "researchKeywords": [
+        "Biochemistry"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-helen-h-t-cheung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Helen H.T. Cheung",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Human physiology、Nutrition。",
+      "researchKeywords": [
+        "Human physiology",
+        "Nutrition"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 Assistant Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-jonathan-d-cybulski",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Jonathan D. Cybulski",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "ASSISTANT LECTURER",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biogeochemistry、Coral Reef Ecology、Global Change、Stable Isotope Ecology。",
+      "researchKeywords": [
+        "Biogeochemistry",
+        "Coral Reef Ecology",
+        "Global Change",
+        "Stable Isotope Ecology"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 ASSISTANT LECTURER，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-ada-c-y-lee",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Ada C. Y. Lee",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "ASSISTANT LECTURER",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Ecology。",
+      "researchKeywords": [
+        "Ecology"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 ASSISTANT LECTURER，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-honorary-appointees",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Honorary Appointees",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.biosch.hku.hk/honorary-staff/",
+      "summary": "官网名录标注研究方向标签：Show All Research Faculty、Aging、Biochemistry、Biodiversity、Biogeochemistry、Botany、Cancer、Cell Biology。",
+      "researchKeywords": [
+        "Show All Research Faculty",
+        "Aging",
+        "Biochemistry",
+        "Biodiversity",
+        "Biogeochemistry",
+        "Botany",
+        "Cancer",
+        "Cell Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "reviewedProfileUrl": "https://www.biosch.hku.hk/honorary-staff/"
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "hku-sbme-alice",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "researchKeywords": [
+        "Biochemistry",
+        "Cell Biology",
+        "Endocrinology",
+        "Molecular Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ]
+    },
+    {
+      "id": "hku-chemistry-roster-12",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "researchKeywords": [
+        "Biochemistry",
+        "Cell Biology",
+        "Genetics",
+        "Microbiology",
+        "Molecular Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ]
+    }
+  ]
+}

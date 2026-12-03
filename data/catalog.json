@@ -30236,17 +30236,23 @@
       "role": "Professor (research portal position header); Professor by courtesy in CSE",
       "topics": [
         "机器学习",
-        "计算机视觉"
+        "计算机视觉",
+        "人工智能",
+        "生命科学与生物工程",
+        "生物医学与健康"
       ],
       "researchKeywords": [
         "computer vision",
         "medical imaging",
-        "deep learning"
+        "deep learning",
+        "Compute vision"
       ],
       "summary": "研究计算机视觉、医学影像及深度学习。",
       "profileUrl": "https://research.cuhk.edu.hk/en/persons/hongsheng-li/",
       "sourceIds": [
-        "wide-cuhk-hongsheng-li-profile"
+        "wide-cuhk-hongsheng-li-profile",
+        "cuhk-ee-prof-hongsheng-li-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
       ],
       "availability": {
         "state": "unknown",
@@ -30257,10 +30263,15 @@
         ]
       },
       "directorySourceIds": [
-        "wide-dir-cuhk-cse"
+        "wide-dir-cuhk-cse",
+        "cuhk-ee-academic-staff-dir-20261203"
       ],
       "keywordSourceIds": [
-        "wide-cuhk-hongsheng-li-profile"
+        "wide-cuhk-hongsheng-li-profile",
+        "cuhk-ee-prof-hongsheng-li-profile-20261203"
+      ],
+      "academicUnitIds": [
+        "cuhk-4"
       ]
     },
     {
@@ -112988,7 +112999,12 @@
         "蛋白质相互作用",
         "表观遗传",
         "化学蛋白质组学",
-        "Chemical proteomics and epigenetics Regulation and function of histone"
+        "Chemical proteomics and epigenetics Regulation and function of histone",
+        "Biochemistry",
+        "Cell Biology",
+        "Genetics",
+        "Microbiology",
+        "Molecular Biology"
       ],
       "topics": [
         "物理与化学",
@@ -112998,15 +113014,18 @@
       "sourceIds": [
         "hku-science-chemistry-staff-20261105",
         "hku-sbms-david-li-profile-20261203",
-        "hku-sbms-faculty-dir-20261203"
+        "hku-sbms-faculty-dir-20261203",
+        "hku-biosch-staff-dir-20261203"
       ],
       "keywordSourceIds": [
         "hku-science-chemistry-staff-20261105",
-        "hku-sbms-david-li-profile-20261203"
+        "hku-sbms-david-li-profile-20261203",
+        "hku-biosch-staff-dir-20261203"
       ],
       "directorySourceIds": [
         "hku-science-chemistry-staff-20261105",
-        "hku-sbms-faculty-dir-20261203"
+        "hku-sbms-faculty-dir-20261203",
+        "hku-biosch-staff-dir-20261203"
       ],
       "academicUnitIds": [
         "hku-9",
@@ -184674,7 +184693,8 @@
       "id": "hku-sbme-alice",
       "universityId": "hku",
       "academicUnitIds": [
-        "hku-6"
+        "hku-6",
+        "hku-9"
       ],
       "name": "Alice Wong",
       "department": "生物医学工程学院（School of Biomedical Engineering）",
@@ -184683,20 +184703,27 @@
       "reviewedProfileUrl": "https://sbme.hku.hk/people/alice",
       "summary": "官网研究概述：research focuses on signal transduction in cancer.",
       "researchKeywords": [
-        "research focuses on signal transduction in cancer"
+        "research focuses on signal transduction in cancer",
+        "Biochemistry",
+        "Cell Biology",
+        "Endocrinology",
+        "Molecular Biology"
       ],
       "topics": [
         "生命科学与生物工程"
       ],
       "sourceIds": [
         "hku-sbme-alice-profile-20261203",
-        "hku-sbme-people-dir-20261203"
+        "hku-sbme-people-dir-20261203",
+        "hku-biosch-staff-dir-20261203"
       ],
       "directorySourceIds": [
-        "hku-sbme-people-dir-20261203"
+        "hku-sbme-people-dir-20261203",
+        "hku-biosch-staff-dir-20261203"
       ],
       "keywordSourceIds": [
-        "hku-sbme-alice-profile-20261203"
+        "hku-sbme-alice-profile-20261203",
+        "hku-biosch-staff-dir-20261203"
       ],
       "extraLinks": [],
       "applicationNotes": [],
@@ -185273,6 +185300,3505 @@
           "hku-sbme-chanwilson-profile-20261203"
         ]
       }
+    },
+    {
+      "id": "cuhk-ee-prof-chiu-sing-oliver-choy",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "CHIU Sing Oliver Choy",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Emeritus Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-chiu-sing-oliver-choy.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-chiu-sing-oliver-choy.asp",
+      "summary": "官网研究方向涵盖：Network-on-Chip、Body Area Network、Structured ASIC、Asynchronous Communication Links、OFDM-UWB Digital Transceiver。",
+      "researchKeywords": [
+        "Network-on-Chip",
+        "Body Area Network",
+        "Structured ASIC",
+        "Asynchronous Communication Links",
+        "OFDM-UWB Digital Transceiver",
+        "Real-time Object Detection"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-chiu-sing-oliver-choy-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-chiu-sing-oliver-choy-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-chiu-sing-oliver-choy-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Emeritus Professor，保留原任职，不推断研究型硕博常规指导资格。"
+    },
+    {
+      "id": "cuhk-ee-prof-kwok-keung-michael-cheng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "KWOK Keung Michael Cheng",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Emeritus Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-kwok-keung-michael-cheng.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-kwok-keung-michael-cheng.asp",
+      "summary": "官网研究方向涵盖：RFIC/MMIC design、Microwave power amplifier design、University of London、United Kingdom. He was awarded the Siemens Prize、IEE Prize。",
+      "researchKeywords": [
+        "RFIC/MMIC design",
+        "Microwave power amplifier design",
+        "University of London",
+        "United Kingdom. He was awarded the Siemens Prize",
+        "IEE Prize",
+        "1987 and 1988",
+        "respectively",
+        "Dean's Exemplary"
+      ],
+      "topics": [
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-kwok-keung-michael-cheng-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-kwok-keung-michael-cheng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-kwok-keung-michael-cheng-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Emeritus Professor，保留原任职，不推断研究型硕博常规指导资格。"
+    },
+    {
+      "id": "cuhk-ee-prof-ngan-king-ngi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "NGAN King Ngi",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Emeritus Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-ngan-king-ngi.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-ngan-king-ngi.asp",
+      "summary": "官网研究方向涵盖：Video coding、Visual signal processing、Subjective evaluation of visual signals。",
+      "researchKeywords": [
+        "Video coding",
+        "Visual signal processing",
+        "Subjective evaluation of visual signals"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "计算机视觉"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-ngan-king-ngi-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-ngan-king-ngi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-ngan-king-ngi-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Emeritus Professor，保留原任职，不推断研究型硕博常规指导资格。"
+    },
+    {
+      "id": "cuhk-ee-prof-qing-hu-max-meng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "QING Hu Max Meng",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Emeritus Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-qing-hu-max-meng.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-qing-hu-max-meng.asp",
+      "summary": "官网研究方向涵盖：Surgical robotics and medical devices、medical image based automatic diagnosis、information-enabled devices and systems、intelligent robotic system、sensors and information fusion。",
+      "researchKeywords": [
+        "Surgical robotics and medical devices",
+        "medical image based automatic diagnosis",
+        "information-enabled devices and systems",
+        "intelligent robotic system",
+        "sensors and information fusion",
+        "and related medical and industrial applications"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "计算机视觉",
+        "机器人与控制",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-qing-hu-max-meng-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-qing-hu-max-meng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-qing-hu-max-meng-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Emeritus Professor，保留原任职，不推断研究型硕博常规指导资格。"
+    },
+    {
+      "id": "cuhk-ee-prof-wong-ching-ping",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "WONG Ching Ping",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Emeritus Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-wong-ching-ping.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-wong-ching-ping.asp",
+      "summary": "官网研究方向涵盖：electronic、photonic and MEMS packaging and interconnect、interfacial adhesions。",
+      "researchKeywords": [
+        "electronic",
+        "photonic and MEMS packaging and interconnect",
+        "interfacial adhesions"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "生命科学与生物工程",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-wong-ching-ping-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-wong-ching-ping-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-wong-ching-ping-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Emeritus Professor，保留原任职，不推断研究型硕博常规指导资格。"
+    },
+    {
+      "id": "cuhk-ee-prof-chen-lian-kuan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "CHEN Lian Kuan",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-chen-lian-kuan.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-chen-lian-kuan.asp",
+      "summary": "官网研究方向涵盖：Interests: Photonics http://www.ie.cuhk.edu.hk/people/lkchen.shtml。",
+      "researchKeywords": [
+        "Interests: Photonics http://www.ie.cuhk.edu.hk/people/lkchen.shtml"
+      ],
+      "topics": [
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-chen-lian-kuan-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-chen-lian-kuan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-chen-lian-kuan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-ching-tat-chester-shu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "CHING Tat Chester Shu",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ching-tat-chester-shu.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ching-tat-chester-shu.asp",
+      "summary": "官网研究方向涵盖：Optical signal processing、nonlinear fiber/integrated optics、digital coherent communications、and optical fiber sensors。",
+      "researchKeywords": [
+        "Optical signal processing",
+        "nonlinear fiber/integrated optics",
+        "digital coherent communications",
+        "and optical fiber sensors"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "机器人与控制",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-ching-tat-chester-shu-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-ching-tat-chester-shu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-ching-tat-chester-shu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-gao-shichang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "GAO Shichang",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-gao-shichang.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-gao-shichang.asp",
+      "summary": "官网研究方向涵盖：Intelligent antennas、phased arrays and MIMO、Antennas for mobile terminals (mobile phones、etc) and satellites、RF。",
+      "researchKeywords": [
+        "Intelligent antennas",
+        "phased arrays and MIMO",
+        "Antennas for mobile terminals (mobile phones",
+        "etc) and satellites",
+        "RF",
+        "microwave and millimeter-wave circuits",
+        "Satellite communications",
+        "Integrated Sensing and Communications (ISAC)"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "人工智能",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-gao-shichang-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-gao-shichang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-gao-shichang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-hon-ki-tsang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "HON Ki Tsang",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hon-ki-tsang.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hon-ki-tsang.asp",
+      "summary": "官网研究方向涵盖：Silicon Photonics、Optical interconnects、Integrated Quantum Photonics、Mid-infrared integrated photonics、nonlinear waveguide devices。",
+      "researchKeywords": [
+        "Silicon Photonics",
+        "Optical interconnects",
+        "Integrated Quantum Photonics",
+        "Mid-infrared integrated photonics",
+        "nonlinear waveguide devices"
+      ],
+      "topics": [
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-hon-ki-tsang-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-hon-ki-tsang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-hon-ki-tsang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-hu-guohua",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "HU Guohua",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Associate Professor B",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hu-guohua.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hu-guohua.asp",
+      "summary": "官网研究方向涵盖：Low-dimensional nanomaterials and electronics。",
+      "researchKeywords": [
+        "Low-dimensional nanomaterials and electronics"
+      ],
+      "topics": [
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-hu-guohua-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-hu-guohua-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-hu-guohua-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-huang-chaoran",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "HUANG Chaoran",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Assistant Professor &",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-huang-chaoran.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-huang-chaoran.asp",
+      "summary": "官网研究方向涵盖：Silicon photonics、nanophotonics、photonic integrated circuits、nonlinear optics、and related applications in neuromorphic computing。",
+      "researchKeywords": [
+        "Silicon photonics",
+        "nanophotonics",
+        "photonic integrated circuits",
+        "nonlinear optics",
+        "and related applications in neuromorphic computing",
+        "computing security",
+        "real-time information processing",
+        "and data interconnects"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-huang-chaoran-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-huang-chaoran-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-huang-chaoran-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-jianbin-xu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "JIANBIN Xu",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-jianbin-xu.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-jianbin-xu.asp",
+      "summary": "官网研究方向涵盖：Near-field and nanoscopic sensing and imaging、nanoelectronics/nanophotonics、thin film technology、physics and technology of organic semiconductor devices、oxide based electronics。",
+      "researchKeywords": [
+        "Near-field and nanoscopic sensing and imaging",
+        "nanoelectronics/nanophotonics",
+        "thin film technology",
+        "physics and technology of organic semiconductor devices",
+        "oxide based electronics",
+        "hybrid perovskite optoelectronics",
+        "2D material electronics/ optoelectronics",
+        "advanced thermal management"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "人工智能",
+        "计算机视觉",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-jianbin-xu-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-jianbin-xu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-jianbin-xu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-ka-nang-alex-leung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "KA Nang Alex Leung",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Associate Professor Ph",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ka-nang-alex-leung.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ka-nang-alex-leung.asp",
+      "summary": "官网研究方向涵盖：Power-management integrated circuits、Analogue integrated circuits。",
+      "researchKeywords": [
+        "Power-management integrated circuits",
+        "Analogue integrated circuits"
+      ],
+      "topics": [
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-ka-nang-alex-leung-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-ka-nang-alex-leung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-ka-nang-alex-leung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-ke-li-wu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "KE Li Wu",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ke-li-wu.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ke-li-wu.asp",
+      "summary": "官网研究方向涵盖：EM modeling of signal integrity problem、RF and microwave passive circuits and systems、Theory and practices of microwave filters、antennas for wireless terminals、LTCC-based multichip modules (MCMs)。",
+      "researchKeywords": [
+        "EM modeling of signal integrity problem",
+        "RF and microwave passive circuits and systems",
+        "Theory and practices of microwave filters",
+        "antennas for wireless terminals",
+        "LTCC-based multichip modules (MCMs)",
+        "and RF identification (RFID) technologies"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-ke-li-wu-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-ke-li-wu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-ke-li-wu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-kong-pang-pun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "KONG Pang Pun",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-pang-pun.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-pang-pun.asp",
+      "summary": "官网研究方向涵盖：Mixed-signal integrated circuit design for data conversion、telecommunications、and biomedical applications。",
+      "researchKeywords": [
+        "Mixed-signal integrated circuit design for data conversion",
+        "telecommunications",
+        "and biomedical applications"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "网络与系统",
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-kong-pang-pun-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-kong-pang-pun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-kong-pang-pun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-kong-qiuqiang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "KONG Qiuqiang",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Assistant Professor B",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-qiuqiang.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-qiuqiang.asp",
+      "summary": "官网研究方向涵盖：Audio / Music signal processing and generation、computer audition、spatial audio、multi-modality signal processing。",
+      "researchKeywords": [
+        "Audio / Music signal processing and generation",
+        "computer audition",
+        "spatial audio",
+        "multi-modality signal processing"
+      ],
+      "topics": [
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-kong-qiuqiang-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-kong-qiuqiang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-kong-qiuqiang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-lai-jiewen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "LAI Jiewen",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Assistant Professor B",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-lai-jiewen.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-lai-jiewen.asp",
+      "summary": "官网研究方向涵盖：Soft robotics、bioinspired robots、mechatronics、haptics、robot perception。",
+      "researchKeywords": [
+        "Soft robotics",
+        "bioinspired robots",
+        "mechatronics",
+        "haptics",
+        "robot perception",
+        "sensorimotor control",
+        "robophysical intelligence"
+      ],
+      "topics": [
+        "机器人与控制"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-lai-jiewen-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-lai-jiewen-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-lai-jiewen-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-li-jizhou",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "LI Jizhou",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Assistant Professor B",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-li-jizhou.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-li-jizhou.asp",
+      "summary": "官网研究方向涵盖：Computational Microscopy、Materials Characterization。",
+      "researchKeywords": [
+        "Computational Microscopy",
+        "Materials Characterization"
+      ],
+      "topics": [
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-li-jizhou-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-li-jizhou-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-li-jizhou-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-long-yi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "LONG Yi",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-long-yi.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-long-yi.asp",
+      "summary": "官网研究方向涵盖：Functional materials、Smart windows、Flexible devices、Soft electronics、United Kingdom。",
+      "researchKeywords": [
+        "Functional materials",
+        "Smart windows",
+        "Flexible devices",
+        "Soft electronics",
+        "United Kingdom",
+        "Cambridge Trust",
+        "flexible devices",
+        "soft electronics and nanodevice fabrications. Before joining CUHK"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-long-yi-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-long-yi-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-long-yi-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-pak-chung-ching",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "PAK Chung Ching",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Research Professor Director, Shun Hing Institute",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-pak-chung-ching.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-pak-chung-ching.asp",
+      "summary": "官网研究方向涵盖：Adaptive Digital Signal Processing、Time Delay Estimation and Target Localization、Blind Signal Estimation and Separation、Automatic Speech Recognition、Speaker Identification/Verification and Speech Synthesis。",
+      "researchKeywords": [
+        "Adaptive Digital Signal Processing",
+        "Time Delay Estimation and Target Localization",
+        "Blind Signal Estimation and Separation",
+        "Automatic Speech Recognition",
+        "Speaker Identification/Verification and Speech Synthesis",
+        "and Advanced Signal Processing techniques for Wireless Communications"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-pak-chung-ching-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-pak-chung-ching-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-pak-chung-ching-profile-20261203"
+        ]
+      },
+      "identityNote": "名录岗位为 Research Professor Director, Shun Hing Institute，保留原任职，不推断研究型硕博常规指导资格。"
+    },
+    {
+      "id": "cuhk-ee-prof-poh-chiang-loh",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "POH Chiang Loh",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-poh-chiang-loh.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-poh-chiang-loh.asp",
+      "summary": "官网研究方向涵盖：Grid-connected converter control、renewable energy、microgrids、power quality、and his Ph.D from Monash University。",
+      "researchKeywords": [
+        "Grid-connected converter control",
+        "renewable energy",
+        "microgrids",
+        "power quality",
+        "and his Ph.D from Monash University",
+        "Australia",
+        "in 2002",
+        "all in electrical engineering. After his studies"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "机器人与控制",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-poh-chiang-loh-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-poh-chiang-loh-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-poh-chiang-loh-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-ren-hongliang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "REN Hongliang",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ren-hongliang.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ren-hongliang.asp",
+      "summary": "官网研究方向涵盖：Intelligent surgical robotics、continuum compliant cooperative and cognitive robotics (c4r)、untethered flexible robotics and sensing、biorobotics & intelligent systems、medical mechatronics。",
+      "researchKeywords": [
+        "Intelligent surgical robotics",
+        "continuum compliant cooperative and cognitive robotics (c4r)",
+        "untethered flexible robotics and sensing",
+        "biorobotics & intelligent systems",
+        "medical mechatronics",
+        "continuum",
+        "and soft flexible robots and sensors",
+        "multisensory perception"
+      ],
+      "topics": [
+        "人工智能",
+        "机器人与控制",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-ren-hongliang-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-ren-hongliang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-ren-hongliang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-stolterfoht-martin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "STOLTERFOHT Martin",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Associate Professor B",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-stolterfoht-martin.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-stolterfoht-martin.asp",
+      "summary": "官网研究方向涵盖：Perovskite and organic solar cells、perovskite-based tandem solar cells、optoelectronic devices、charge transport and recombination、ionic transport。",
+      "researchKeywords": [
+        "Perovskite and organic solar cells",
+        "perovskite-based tandem solar cells",
+        "optoelectronic devices",
+        "charge transport and recombination",
+        "ionic transport",
+        "device simulations",
+        "optoelectronic and spectroscopic thin film characterization"
+      ],
+      "topics": [
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-stolterfoht-martin-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-stolterfoht-martin-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-stolterfoht-martin-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-suwardi-ady",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "SUWARDI Ady",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Assistant Professor B Eng (NTU), Ph",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-suwardi-ady.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-suwardi-ady.asp",
+      "summary": "官网研究方向涵盖：Thermoelectric materials、renewable energy and energy harvesting、electronic materials、thermal management、cooling and heat dissipation。",
+      "researchKeywords": [
+        "Thermoelectric materials",
+        "renewable energy and energy harvesting",
+        "electronic materials",
+        "thermal management",
+        "cooling and heat dissipation",
+        "renewable energy",
+        "waste upcycling",
+        "U.K. in 2018"
+      ],
+      "topics": [
+        "网络与系统",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-suwardi-ady-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-suwardi-ady-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-suwardi-ady-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-tan-lee",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "TAN Lee",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-tan-lee.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-tan-lee.asp",
+      "summary": "官网研究方向涵盖：Speech signal processing、spoken language technologies、pattern recognition、multimedia information retrieval、hearing and speaking assistive and rehabilitation technologies。",
+      "researchKeywords": [
+        "Speech signal processing",
+        "spoken language technologies",
+        "pattern recognition",
+        "multimedia information retrieval",
+        "hearing and speaking assistive and rehabilitation technologies",
+        "music information processing"
+      ],
+      "topics": [
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-tan-lee-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-tan-lee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-tan-lee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-thierry-blu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "THIERRY Blu",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-thierry-blu.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-thierry-blu.asp",
+      "summary": "官网研究方向涵盖：Image processing、multiresolution and approximation theory、sparse representations、in relation to biomedical imaging applications (MRI、fMRI。",
+      "researchKeywords": [
+        "Image processing",
+        "multiresolution and approximation theory",
+        "sparse representations",
+        "in relation to biomedical imaging applications (MRI",
+        "fMRI",
+        "Computed Tomography",
+        "Fluorescence Microscopy",
+        "OCT"
+      ],
+      "topics": [
+        "计算机视觉",
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-thierry-blu-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-thierry-blu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-thierry-blu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-wing-kin-ken-ma",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "WING Kin Ken Ma",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-wing-kin-ken-ma.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-wing-kin-ken-ma.asp",
+      "summary": "官网研究方向涵盖：Signal processing and communications、with a recent emphasis on optimization、MIMO communication、and signal processing in hyperspectral remote sensing。",
+      "researchKeywords": [
+        "Signal processing and communications",
+        "with a recent emphasis on optimization",
+        "MIMO communication",
+        "and signal processing in hyperspectral remote sensing"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "计算机视觉",
+        "网络与系统",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-wing-kin-ken-ma-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-wing-kin-ken-ma-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-wing-kin-ken-ma-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-xiankai-sun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "XIANKAI Sun",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiankai-sun.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiankai-sun.asp",
+      "summary": "官网研究方向涵盖：Nanophotonics、Optomechanics、Optoelectronics、Photonic integrated circuits and devices、Nanofabrication。",
+      "researchKeywords": [
+        "Nanophotonics",
+        "Optomechanics",
+        "Optoelectronics",
+        "Photonic integrated circuits and devices",
+        "Nanofabrication"
+      ],
+      "topics": [
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-xiankai-sun-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-xiankai-sun-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-xiankai-sun-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-xiaogang-wang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "XIAOGANG Wang",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp",
+      "summary": "官网研究方向涵盖：Crowd behaviour analysis、Object detection and tracking、Person re-identification、Face recognition、Image and video searching。",
+      "researchKeywords": [
+        "Crowd behaviour analysis",
+        "Object detection and tracking",
+        "Person re-identification",
+        "Face recognition",
+        "Image and video searching",
+        "Medical imaging"
+      ],
+      "topics": [
+        "计算机视觉",
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-xiaogang-wang-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-xiaogang-wang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-xiaogang-wang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-xue-ying",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "XUE Ying",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Assistant Professor B",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xue-ying.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xue-ying.asp",
+      "summary": "官网研究方向涵盖：Integrated photonics、Lasers and photodetectors、Silicon photonics、Nanophotonics、Optical and photonic communications。",
+      "researchKeywords": [
+        "Integrated photonics",
+        "Lasers and photodetectors",
+        "Silicon photonics",
+        "Nanophotonics",
+        "Optical and photonic communications",
+        "Semiconductor optoelectronic devices"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "网络与系统"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-xue-ying-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-xue-ying-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-xue-ying-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-yixuan-yuan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "YIXUAN Yuan",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Associate Professor B",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan.asp",
+      "summary": "官网研究方向涵盖：Medical image analysis、Deep learning in healthcare、Abnormality detection。",
+      "researchKeywords": [
+        "Medical image analysis",
+        "Deep learning in healthcare",
+        "Abnormality detection"
+      ],
+      "topics": [
+        "人工智能",
+        "计算机视觉",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-yixuan-yuan-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-yixuan-yuan-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-yixuan-yuan-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-yu-jimmy-chai-mei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "YU Jimmy Chai Mei",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yu-jimmy-chai-mei.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yu-jimmy-chai-mei.asp",
+      "summary": "官网研究方向涵盖：Solid-State Electronics。",
+      "researchKeywords": [
+        "Solid-State Electronics"
+      ],
+      "topics": [
+        "电子与集成电路"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-yu-jimmy-chai-mei-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-yu-jimmy-chai-mei-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-yu-jimmy-chai-mei-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-zhou-renjie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "ZHOU Renjie",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Associate Professor (by courtesy)",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-zhou-renjie.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-zhou-renjie.asp",
+      "summary": "官网研究方向涵盖：Advancing light microscopy technologies、particularly in the field of quantitative phase imaging、and demonstrating the impact across interdisciplinary domains。",
+      "researchKeywords": [
+        "Advancing light microscopy technologies",
+        "particularly in the field of quantitative phase imaging",
+        "and demonstrating the impact across interdisciplinary domains"
+      ],
+      "topics": [
+        "计算机视觉",
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-zhou-renjie-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-zhou-renjie-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-zhou-renjie-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-ee-prof-zhu-anding",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-4"
+      ],
+      "name": "ZHU Anding",
+      "department": "电子工程学系（Department of Electronic Engineering）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-zhu-anding.asp",
+      "reviewedProfileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-zhu-anding.asp",
+      "summary": "官网研究方向涵盖：High-frequency nonlinear system modelling and device characterisation、energy-efficient RF circuits and systems、RF power amplifier and MMIC design、intelligent RF system architectures、digital signal processing and nonlinear system identification。",
+      "researchKeywords": [
+        "High-frequency nonlinear system modelling and device characterisation",
+        "energy-efficient RF circuits and systems",
+        "RF power amplifier and MMIC design",
+        "intelligent RF system architectures",
+        "digital signal processing and nonlinear system identification",
+        "and design automation for RF and microwave electronics"
+      ],
+      "topics": [
+        "电子与集成电路",
+        "材料与能源"
+      ],
+      "sourceIds": [
+        "cuhk-ee-prof-zhu-anding-profile-20261203",
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "cuhk-ee-prof-zhu-anding-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-ee-prof-zhu-anding-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-biosch-timothy-c-bonebrake",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Timothy C. Bonebrake",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Professor, Director",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Conservation、Ecology、Forensics、Global Change。",
+      "researchKeywords": [
+        "Conservation",
+        "Ecology",
+        "Forensics",
+        "Global Change"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-jetty-c-y-lee",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Jetty C.Y. Lee",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor, Associate Director (Teaching)",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry、Cell Biology、Endocrinology、Metabolism、Physiology。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Cell Biology",
+        "Endocrinology",
+        "Metabolism",
+        "Physiology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-bayden-russell",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Bayden Russell",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor, Associate Director (Ecology & Biodiversity)",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Conservation、Ecology。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Conservation",
+        "Ecology"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-aixin-yan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Aixin Yan",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Professor, Associate Director (Molecular & Cell Biology)",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry、Cell Biology、Microbiology、Molecular Biology。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Cell Biology",
+        "Microbiology",
+        "Molecular Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-billy-k-c-chow",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Billy K.C. Chow",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Chair Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Cell Biology、Endocrinology、Genetics、Metabolism。",
+      "researchKeywords": [
+        "Cell Biology",
+        "Endocrinology",
+        "Genetics",
+        "Metabolism"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-juha-k-k-meril",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Juha K.K. Merilä",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Chair Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Evolution。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Evolution"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-ting-xie",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Ting Xie",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "CHAIR Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Aging、Developmental Biology、Genomics、Stem Cell Biology。",
+      "researchKeywords": [
+        "Aging",
+        "Developmental Biology",
+        "Genomics",
+        "Stem Cell Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-qiang-zhou",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Qiang Zhou",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Chair Professor",
+      "profileUrl": "https://www.scifac.hku.hk/people/prof-qiang-zhou",
+      "summary": "官网名录标注研究方向标签：Cell Biology、Epigenetics、Gene expression、Molecular Biology。",
+      "researchKeywords": [
+        "Cell Biology",
+        "Epigenetics",
+        "Gene expression",
+        "Molecular Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "reviewedProfileUrl": "https://www.scifac.hku.hk/people/prof-qiang-zhou"
+    },
+    {
+      "id": "hku-biosch-david-m-baker",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "David M. Baker",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Conservation、Ecology、Forensics。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Conservation",
+        "Ecology",
+        "Forensics"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-shifeng-cheng",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Shifeng Cheng",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://chenglab.hku.hk/",
+      "summary": "官网名录标注研究方向标签：Genetics、Genomics、Plant Biology。",
+      "researchKeywords": [
+        "Genetics",
+        "Genomics",
+        "Plant Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "reviewedProfileUrl": "https://chenglab.hku.hk/"
+    },
+    {
+      "id": "hku-biosch-wallace-b-l-lim",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Wallace B.L. Lim",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry、Cell Biology、Molecular Biology、Plant Biology。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Cell Biology",
+        "Molecular Biology",
+        "Plant Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-thiyagarajan-vengatesen",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "ThiyagaRajan Vengatesen",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Conservation、Ecology、Global Change、Molecular Biology。",
+      "researchKeywords": [
+        "Conservation",
+        "Ecology",
+        "Global Change",
+        "Molecular Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-m-l-chye",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "M.L. Chye",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "EMERITUS PROFESSOR",
+      "profileUrl": "https://www.biosch.hku.hk/staff/mlc/mlc.html",
+      "summary": "官网名录标注研究方向标签：Biochemistry、Molecular Biology、Physiology、Plant Biology。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Molecular Biology",
+        "Physiology",
+        "Plant Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "reviewedProfileUrl": "https://www.biosch.hku.hk/staff/mlc/mlc.html",
+      "identityNote": "名录岗位为 EMERITUS PROFESSOR，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-david-dudgeon",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "David Dudgeon",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Emeritus Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Conservation、Ecology、Forensics、Global Change。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Conservation",
+        "Ecology",
+        "Forensics",
+        "Global Change"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 Emeritus Professor，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-gray-a-williams",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Gray A. Williams",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Emeritus Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Conservation、Ecology。",
+      "researchKeywords": [
+        "Conservation",
+        "Ecology"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 Emeritus Professor，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-anderson-o-l-wong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Anderson O.L. Wong",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "EMERITUS PROFESSOR",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Cell Biology、Endocrinology、Metabolism、Molecular Biology。",
+      "researchKeywords": [
+        "Cell Biology",
+        "Endocrinology",
+        "Metabolism",
+        "Molecular Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 EMERITUS PROFESSOR，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-louise-amy-ashton",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Louise Amy Ashton",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Conservation、Global Change。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Conservation",
+        "Global Change"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-c-b-chan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "C.B. Chan",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Cell Biology、Endocrinology、Metabolism、Physiology。",
+      "researchKeywords": [
+        "Cell Biology",
+        "Endocrinology",
+        "Metabolism",
+        "Physiology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-janet-k-y-chan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Janet K.Y. Chan",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor of Teaching",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Conservation、Global Change。",
+      "researchKeywords": [
+        "Conservation",
+        "Global Change"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-si-chong-chen",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Si-Chong Chen",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Botany、Ecology、Evolution。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Botany",
+        "Ecology",
+        "Evolution"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-juan-d-gaitan-espitia",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Juan D. Gaitan-Espitia",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Ecology、Evolution、Genetics、Global Change。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Ecology",
+        "Evolution",
+        "Genetics",
+        "Global Change"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-benoit-gu-nard",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Benoit Guénard",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Conservation、Ecology、Global Change。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Conservation",
+        "Ecology",
+        "Global Change"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-matthieu-leray",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Matthieu Leray",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry、Coral Reef Ecology、Molecular Biology、Physiology。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Coral Reef Ecology",
+        "Molecular Biology",
+        "Physiology"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-clive-s-c-lo",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Clive S.C. Lo",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.biosch.hku.hk/clivelo/",
+      "summary": "官网名录标注研究方向标签：Biochemistry、Molecular Biology、Physiology、Plant Biology。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Molecular Biology",
+        "Physiology",
+        "Plant Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "reviewedProfileUrl": "https://www.biosch.hku.hk/clivelo/"
+    },
+    {
+      "id": "hku-biosch-celia-schunter",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Celia Schunter",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Ecology、Evolution、Global Change、Molecular Biology、Systems Biology。",
+      "researchKeywords": [
+        "Ecology",
+        "Evolution",
+        "Global Change",
+        "Molecular Biology",
+        "Systems Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-simon-y-w-sin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Simon Y.W. Sin",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Conservation、Ecology、Evolution、Genetics、Molecular Biology。",
+      "researchKeywords": [
+        "Conservation",
+        "Ecology",
+        "Evolution",
+        "Genetics",
+        "Molecular Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-jin-wu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Jin Wu",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Ecology、Global Change、Plant Biology。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Ecology",
+        "Global Change",
+        "Plant Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-karen-w-y-yuen",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Karen W.Y. Yuen",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry、Cell Biology、Genetics、Molecular Biology、Systems Biology。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Cell Biology",
+        "Genetics",
+        "Molecular Biology",
+        "Systems Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-jiangwen-zhang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Jiangwen Zhang",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Molecular Biology、Systems Biology。",
+      "researchKeywords": [
+        "Molecular Biology",
+        "Systems Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-chaogu-zheng",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Chaogu Zheng",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Cell Biology、Genetics、Molecular Biology、Systems Biology。",
+      "researchKeywords": [
+        "Cell Biology",
+        "Genetics",
+        "Molecular Biology",
+        "Systems Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-gary-y-w-chan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Gary Y.W. Chan",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry、Cell Biology、Genetics、Molecular Biology。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Cell Biology",
+        "Genetics",
+        "Molecular Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-heath-johnson",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Heath Johnson",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Cell Biology、Developmental Biology、Genetics、Synthetic Biology。",
+      "researchKeywords": [
+        "Cell Biology",
+        "Developmental Biology",
+        "Genetics",
+        "Synthetic Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-andy-k-m-lam",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Andy K.M. Lam",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Cryo E-Microscopy、Electrophysiology。",
+      "researchKeywords": [
+        "Cryo E-Microscopy",
+        "Electrophysiology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-guopeng-liang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Guopeng Liang",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Biogeochemistry、Ecology、Global Change。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Biogeochemistry",
+        "Ecology",
+        "Global Change"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-nan-liu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Nan Liu",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Cryo E-Microscopy、Protein Structure and Function、Structural Biology。",
+      "researchKeywords": [
+        "Cryo E-Microscopy",
+        "Protein Structure and Function",
+        "Structural Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-peng-wang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Peng Wang",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry、Botany、Molecular Biology、Physiology、Plant Biology。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Botany",
+        "Molecular Biology",
+        "Physiology",
+        "Plant Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203"
+    },
+    {
+      "id": "hku-biosch-astrid-l-a-andersson",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Astrid L.A. Andersson",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Conservation、Ecology、Forensics。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Conservation",
+        "Ecology",
+        "Forensics"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 Research Assistant Professor，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-michael-j-w-boyle",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Michael J. W. Boyle",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "RESEARCH ASSISTANT PROFESSOR",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Forest Ecology、Functional Ecology、Global Change、Land Use Change。",
+      "researchKeywords": [
+        "Forest Ecology",
+        "Functional Ecology",
+        "Global Change",
+        "Land Use Change"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 RESEARCH ASSISTANT PROFESSOR，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-hani-s-el-nezami",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Hani S. El-Nezami",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Principal Lecturer",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Endocrinology、Microbiology、Physiology。",
+      "researchKeywords": [
+        "Endocrinology",
+        "Microbiology",
+        "Physiology"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 Principal Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-billy-c-h-hau",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Billy C.H. Hau",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Principal Lecturer",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biodiversity、Conservation、Ecology。",
+      "researchKeywords": [
+        "Biodiversity",
+        "Conservation",
+        "Ecology"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 Principal Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-ibis-k-c-cheng",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Ibis K.C. Cheng",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Lecturer",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry、Cancer、Metabolism。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Cancer",
+        "Metabolism"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-sam-k-s-leung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Sam K.S. Leung",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Lecturer",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry、Metabolism。",
+      "researchKeywords": [
+        "Biochemistry",
+        "Metabolism"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-l-zhang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "L. Zhang",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Lecturer",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biochemistry。",
+      "researchKeywords": [
+        "Biochemistry"
+      ],
+      "topics": [
+        "生命科学与生物工程"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-helen-h-t-cheung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Helen H.T. Cheung",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Human physiology、Nutrition。",
+      "researchKeywords": [
+        "Human physiology",
+        "Nutrition"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 Assistant Lecturer，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-jonathan-d-cybulski",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Jonathan D. Cybulski",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "ASSISTANT LECTURER",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Biogeochemistry、Coral Reef Ecology、Global Change、Stable Isotope Ecology。",
+      "researchKeywords": [
+        "Biogeochemistry",
+        "Coral Reef Ecology",
+        "Global Change",
+        "Stable Isotope Ecology"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 ASSISTANT LECTURER，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-ada-c-y-lee",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Ada C. Y. Lee",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "ASSISTANT LECTURER",
+      "profileUrl": null,
+      "summary": "官网名录标注研究方向标签：Ecology。",
+      "researchKeywords": [
+        "Ecology"
+      ],
+      "topics": [
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "recordKind": "directory_research",
+      "directoryEvidenceSourceId": "hku-biosch-staff-dir-20261203",
+      "identityNote": "名录岗位为 ASSISTANT LECTURER，保留原任职，不推断研究型硕博独立指导资格。"
+    },
+    {
+      "id": "hku-biosch-honorary-appointees",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-9"
+      ],
+      "name": "Honorary Appointees",
+      "department": "生物科学学院（School of Biological Sciences）",
+      "directoryRole": "Academic Staff",
+      "profileUrl": "https://www.biosch.hku.hk/honorary-staff/",
+      "summary": "官网名录标注研究方向标签：Show All Research Faculty、Aging、Biochemistry、Biodiversity、Biogeochemistry、Botany、Cancer、Cell Biology。",
+      "researchKeywords": [
+        "Show All Research Faculty",
+        "Aging",
+        "Biochemistry",
+        "Biodiversity",
+        "Biogeochemistry",
+        "Botany",
+        "Cancer",
+        "Cell Biology"
+      ],
+      "topics": [
+        "生命科学与生物工程",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-biosch-staff-dir-20261203"
+        ]
+      },
+      "reviewedProfileUrl": "https://www.biosch.hku.hk/honorary-staff/"
     }
   ],
   "sources": [
@@ -340125,6 +343651,721 @@
       "knownIssues": [
         "个人页未确认研究型硕博指导资格或当期招生名额。"
       ]
+    },
+    {
+      "id": "cuhk-ee-academic-staff-dir-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff.asp",
+      "title": "港中文电子工程学系（EE）· Academic Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9fee072cb7f2e3316899073a40c1ca5ba04560492385d4bd9268d3f0605af5b3",
+      "scope": "学系官网 Academic Staff 页面共 40 位教授链接：35 个官方个人页正文已逐页核读并入库（沿用既有 Hongsheng Li ID），5 个返回访问受限提示（Sorry, no access）的链接在名录中保留未读状态。",
+      "claims": [
+        "官网 Academic Staff 页面共列 40 位教授链接；35 个官方个人页正文已实读，5 个访问受限暂标未读。"
+      ],
+      "knownIssues": [
+        "名录列名及荣休教授身份均不自动证明研究型硕博指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.ee.cuhk.edu.hk/people/academic-staff/professors/prof-xue-ying",
+        "https://www.ee.cuhk.edu.hk/people/academic-staff/professors/prof-yu-jimmy-chai-mei",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-chiu-sing-oliver-choy.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-kwok-keung-michael-cheng.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-ngan-king-ngi.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-qing-hu-max-meng.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-wong-ching-ping.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-cai-yuting.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-chen-lian-kuan.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ching-tat-chester-shu.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-gao-huxin.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-gao-shichang.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hon-ki-tsang.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hongsheng-li.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hu-guohua.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-huang-chaoran.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-jianbin-xu.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ka-nang-alex-leung.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ke-li-wu.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-pang-pun.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-qiuqiang.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-lai-jiewen.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-li-jizhou.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-long-yi.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-pak-chung-ching.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-poh-chiang-loh.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ren-hongliang.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-stolterfoht-martin.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-suwardi-ady.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-tan-lee.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-thierry-blu.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-wang-yixiu.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-wing-kin-ken-ma.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiankai-sun.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xue-ying.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yu-jimmy-chai-mei.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-zhou-renjie.asp",
+        "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-zhu-anding.asp"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-chiu-sing-oliver-choy-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-chiu-sing-oliver-choy.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-chiu-sing-oliver-choy.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-chiu-sing-oliver-choy.asp",
+      "title": "港中文电子工程学系（EE）· CHIU Sing Oliver Choy 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5b1f6eca26cbc714bef7eb8a6c6c0252f2a2f13e95968c30304efed30342b8ec",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Emeritus Professor；官网研究方向涵盖：Network-on-Chip、Body Area Network、Structured ASIC、Asynchronous Communication Links、OFDM-UWB Digital Transceiver。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-kwok-keung-michael-cheng-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-kwok-keung-michael-cheng.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-kwok-keung-michael-cheng.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-kwok-keung-michael-cheng.asp",
+      "title": "港中文电子工程学系（EE）· KWOK Keung Michael Cheng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d8245659ac2324bb348d5ebc5f8d8925ea9dc777fc606c9e0e809d8b2c9d7415",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Emeritus Professor；官网研究方向涵盖：RFIC/MMIC design、Microwave power amplifier design、University of London、United Kingdom. He was awarded the Siemens Prize、IEE Prize。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-ngan-king-ngi-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-ngan-king-ngi.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-ngan-king-ngi.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-ngan-king-ngi.asp",
+      "title": "港中文电子工程学系（EE）· NGAN King Ngi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "19a323ed3c554b62157bcca6234e24698a88aae1661c129b31c893506a583fdf",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Emeritus Professor；官网研究方向涵盖：Video coding、Visual signal processing、Subjective evaluation of visual signals。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-qing-hu-max-meng-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-qing-hu-max-meng.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-qing-hu-max-meng.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-qing-hu-max-meng.asp",
+      "title": "港中文电子工程学系（EE）· QING Hu Max Meng 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0bb12a357cddb0293e7b95ba87c5f2764c2a17b8b7e93753e57381f557fecf45",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Emeritus Professor；官网研究方向涵盖：Surgical robotics and medical devices、medical image based automatic diagnosis、information-enabled devices and systems、intelligent robotic system、sensors and information fusion。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-wong-ching-ping-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-wong-ching-ping.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-wong-ching-ping.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-wong-ching-ping.asp",
+      "title": "港中文电子工程学系（EE）· WONG Ching Ping 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bd5f85017f81f8fb3299062e0f17a2d12fa816986897feddbc4f1d98dcb64b88",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Emeritus Professor；官网研究方向涵盖：electronic、photonic and MEMS packaging and interconnect、interfacial adhesions。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-chen-lian-kuan-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-chen-lian-kuan.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-chen-lian-kuan.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-chen-lian-kuan.asp",
+      "title": "港中文电子工程学系（EE）· CHEN Lian Kuan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "388d68786e833120f654c06b34a1db2ad7296db1f20bd7da069b88e20d06ce26",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Interests: Photonics http://www.ie.cuhk.edu.hk/people/lkchen.shtml。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-ching-tat-chester-shu-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ching-tat-chester-shu.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ching-tat-chester-shu.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ching-tat-chester-shu.asp",
+      "title": "港中文电子工程学系（EE）· CHING Tat Chester Shu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "16a1942ed81e17d5fca1a257ac75ab682c645820297f995675c3ca5eb062635d",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Optical signal processing、nonlinear fiber/integrated optics、digital coherent communications、and optical fiber sensors。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-gao-shichang-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-gao-shichang.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-gao-shichang.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-gao-shichang.asp",
+      "title": "港中文电子工程学系（EE）· GAO Shichang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "489a232316040d2e711366f581a697256b9d3db2baaf8c19797862c6760e008c",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Intelligent antennas、phased arrays and MIMO、Antennas for mobile terminals (mobile phones、etc) and satellites、RF。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-hon-ki-tsang-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hon-ki-tsang.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hon-ki-tsang.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hon-ki-tsang.asp",
+      "title": "港中文电子工程学系（EE）· HON Ki Tsang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b16833db6e298dac4d9b0ee0f0b39413e7469ec67a818a49caea9fb332d46645",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Silicon Photonics、Optical interconnects、Integrated Quantum Photonics、Mid-infrared integrated photonics、nonlinear waveguide devices。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-hongsheng-li-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hongsheng-li.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hongsheng-li.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hongsheng-li.asp",
+      "title": "港中文电子工程学系（EE）· HONGSHENG Li 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9b584dcfebf60923e68c1173169f94292685498d1cceefbc3ae92321bb3d86d2",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Compute vision、medical imaging、deep learning。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-hu-guohua-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hu-guohua.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hu-guohua.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hu-guohua.asp",
+      "title": "港中文电子工程学系（EE）· HU Guohua 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "98f82b2e701341c840574b9cc5166a0848fd908fcc821d7ea1f388717dbf4130",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Associate Professor B；官网研究方向涵盖：Low-dimensional nanomaterials and electronics。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-huang-chaoran-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-huang-chaoran.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-huang-chaoran.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-huang-chaoran.asp",
+      "title": "港中文电子工程学系（EE）· HUANG Chaoran 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "07dc86ab1547a878be453088a327190448eafc3655636796b7c190268741e6db",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Assistant Professor &；官网研究方向涵盖：Silicon photonics、nanophotonics、photonic integrated circuits、nonlinear optics、and related applications in neuromorphic computing。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-jianbin-xu-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-jianbin-xu.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-jianbin-xu.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-jianbin-xu.asp",
+      "title": "港中文电子工程学系（EE）· JIANBIN Xu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "16c43c7b173f71a5f564471e911196a6b7815ec5c615723df41388c8e5d32875",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Near-field and nanoscopic sensing and imaging、nanoelectronics/nanophotonics、thin film technology、physics and technology of organic semiconductor devices、oxide based electronics。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-ka-nang-alex-leung-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ka-nang-alex-leung.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ka-nang-alex-leung.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ka-nang-alex-leung.asp",
+      "title": "港中文电子工程学系（EE）· KA Nang Alex Leung 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a971eb8b97d292e1a8987d8455d629ea3e6d158784c8a10c7e79719ef59339b7",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Associate Professor Ph；官网研究方向涵盖：Power-management integrated circuits、Analogue integrated circuits。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-ke-li-wu-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ke-li-wu.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ke-li-wu.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ke-li-wu.asp",
+      "title": "港中文电子工程学系（EE）· KE Li Wu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6ef61ad4f86e8a359c441b717cbd3c0c823f638b08f77f68b1e58e9b70e0576b",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Professor；官网研究方向涵盖：EM modeling of signal integrity problem、RF and microwave passive circuits and systems、Theory and practices of microwave filters、antennas for wireless terminals、LTCC-based multichip modules (MCMs)。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-kong-pang-pun-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-pang-pun.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-pang-pun.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-pang-pun.asp",
+      "title": "港中文电子工程学系（EE）· KONG Pang Pun 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a61a76c0172d65ba5cd279855b146f0017407a3410a8935b9dea06a4208fc95a",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Mixed-signal integrated circuit design for data conversion、telecommunications、and biomedical applications。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-kong-qiuqiang-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-qiuqiang.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-qiuqiang.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-qiuqiang.asp",
+      "title": "港中文电子工程学系（EE）· KONG Qiuqiang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d02c2dc71b90378a8d5ba5205feac266473552a6defc812c11ef85c60bd84137",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Assistant Professor B；官网研究方向涵盖：Audio / Music signal processing and generation、computer audition、spatial audio、multi-modality signal processing。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-lai-jiewen-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-lai-jiewen.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-lai-jiewen.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-lai-jiewen.asp",
+      "title": "港中文电子工程学系（EE）· LAI Jiewen 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "550e493d02ca2c7cbd60d813883c7b04289cd350a8ee4dbd7ca5765f1480e47b",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Assistant Professor B；官网研究方向涵盖：Soft robotics、bioinspired robots、mechatronics、haptics、robot perception。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-li-jizhou-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-li-jizhou.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-li-jizhou.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-li-jizhou.asp",
+      "title": "港中文电子工程学系（EE）· LI Jizhou 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3c81c867d7a57e309f3d846aa0cb08f909380dd8329f6dcf42ca8d79e6b4e1b0",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Assistant Professor B；官网研究方向涵盖：Computational Microscopy、Materials Characterization。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-long-yi-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-long-yi.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-long-yi.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-long-yi.asp",
+      "title": "港中文电子工程学系（EE）· LONG Yi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "efff78db924263f490e12d093f0223861bbeb7126bb14d8247813562f2f3060b",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Functional materials、Smart windows、Flexible devices、Soft electronics、United Kingdom。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-pak-chung-ching-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-pak-chung-ching.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-pak-chung-ching.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-pak-chung-ching.asp",
+      "title": "港中文电子工程学系（EE）· PAK Chung Ching 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4160dae9e5c7ac719ce098aba7e1ab4bd373124398eee4196d32e56d5b26c1cb",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Research Professor Director, Shun Hing Institute；官网研究方向涵盖：Adaptive Digital Signal Processing、Time Delay Estimation and Target Localization、Blind Signal Estimation and Separation、Automatic Speech Recognition、Speaker Identification/Verification and Speech Synthesis。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-poh-chiang-loh-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-poh-chiang-loh.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-poh-chiang-loh.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-poh-chiang-loh.asp",
+      "title": "港中文电子工程学系（EE）· POH Chiang Loh 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "83ad44ff1d015eb2dea788713ce6451b2090f71db83d19ea3313148cee682cde",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Grid-connected converter control、renewable energy、microgrids、power quality、and his Ph.D from Monash University。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-ren-hongliang-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ren-hongliang.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ren-hongliang.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ren-hongliang.asp",
+      "title": "港中文电子工程学系（EE）· REN Hongliang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "21217e221be6273101d29099f5b09db8578fdb67b9a8f4a88e11e65b4e28cb6f",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Intelligent surgical robotics、continuum compliant cooperative and cognitive robotics (c4r)、untethered flexible robotics and sensing、biorobotics & intelligent systems、medical mechatronics。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-stolterfoht-martin-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-stolterfoht-martin.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-stolterfoht-martin.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-stolterfoht-martin.asp",
+      "title": "港中文电子工程学系（EE）· STOLTERFOHT Martin 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fbab5115847e25e6bc1279b7d4c8f6175edfdf3b419c2708e9423c8ac40a5fa3",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Associate Professor B；官网研究方向涵盖：Perovskite and organic solar cells、perovskite-based tandem solar cells、optoelectronic devices、charge transport and recombination、ionic transport。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-suwardi-ady-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-suwardi-ady.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-suwardi-ady.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-suwardi-ady.asp",
+      "title": "港中文电子工程学系（EE）· SUWARDI Ady 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c42b27aaf626bfa207f57db15f63ebd6f93a4c8da1821c93c2ae7560bfab38e2",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Assistant Professor B Eng (NTU), Ph；官网研究方向涵盖：Thermoelectric materials、renewable energy and energy harvesting、electronic materials、thermal management、cooling and heat dissipation。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-tan-lee-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-tan-lee.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-tan-lee.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-tan-lee.asp",
+      "title": "港中文电子工程学系（EE）· TAN Lee 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "84604b0d7b394ed141137a4cabea665aca1db7ffb815f277e7dd0eb04750cc89",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Speech signal processing、spoken language technologies、pattern recognition、multimedia information retrieval、hearing and speaking assistive and rehabilitation technologies。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-thierry-blu-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-thierry-blu.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-thierry-blu.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-thierry-blu.asp",
+      "title": "港中文电子工程学系（EE）· THIERRY Blu 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2bdffaa43a8b69a7dd4fa81fd5ccc7c6f4b339b4b637e64a1d601e28472f2cdc",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Image processing、multiresolution and approximation theory、sparse representations、in relation to biomedical imaging applications (MRI、fMRI。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-wing-kin-ken-ma-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-wing-kin-ken-ma.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-wing-kin-ken-ma.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-wing-kin-ken-ma.asp",
+      "title": "港中文电子工程学系（EE）· WING Kin Ken Ma 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "960ce8833f20b0819fa97d326d79dde02ded0de82651523b91c7690bd60a7acc",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Signal processing and communications、with a recent emphasis on optimization、MIMO communication、and signal processing in hyperspectral remote sensing。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-xiankai-sun-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiankai-sun.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiankai-sun.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiankai-sun.asp",
+      "title": "港中文电子工程学系（EE）· XIANKAI Sun 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a48abf3797226762f2b5401428a7b670d301f893713c49633a0a6a61c2867170",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Nanophotonics、Optomechanics、Optoelectronics、Photonic integrated circuits and devices、Nanofabrication。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-xiaogang-wang-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp",
+      "title": "港中文电子工程学系（EE）· XIAOGANG Wang 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1d2e26529fcfa7fb28c4e0ee49621559a40fee90489a9ddbbadc7deb63ead869",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Crowd behaviour analysis、Object detection and tracking、Person re-identification、Face recognition、Image and video searching。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-xue-ying-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xue-ying.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xue-ying.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xue-ying.asp",
+      "title": "港中文电子工程学系（EE）· XUE Ying 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fb93d7b1d417ac3ba0dce8b9cf79fb5d8823c26c5093ab7cf0a7bfc8eaaca7b2",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Assistant Professor B；官网研究方向涵盖：Integrated photonics、Lasers and photodetectors、Silicon photonics、Nanophotonics、Optical and photonic communications。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-yixuan-yuan-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan.asp",
+      "title": "港中文电子工程学系（EE）· YIXUAN Yuan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "936270ffb6a067b380ccde618102d373cedc5ac714343b7a92b4ef1c294f611f",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Associate Professor B；官网研究方向涵盖：Medical image analysis、Deep learning in healthcare、Abnormality detection。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-yu-jimmy-chai-mei-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yu-jimmy-chai-mei.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yu-jimmy-chai-mei.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yu-jimmy-chai-mei.asp",
+      "title": "港中文电子工程学系（EE）· YU Jimmy Chai Mei 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b0d4d15fb7d710d3ee38e0e58277d7d7fe71de1c5ee2cb0d61d66125277e3163",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Professor；官网研究方向涵盖：Solid-State Electronics。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-zhou-renjie-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-zhou-renjie.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-zhou-renjie.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-zhou-renjie.asp",
+      "title": "港中文电子工程学系（EE）· ZHOU Renjie 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c854a7e22777689fca6e2cc2db5b9552ba76746db7de58c589948aa9e0c503ec",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Associate Professor (by courtesy)；官网研究方向涵盖：Advancing light microscopy technologies、particularly in the field of quantitative phase imaging、and demonstrating the impact across interdisciplinary domains。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-ee-prof-zhu-anding-profile-20261203",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-zhu-anding.asp",
+      "originalUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-zhu-anding.asp",
+      "retrievedUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-zhu-anding.asp",
+      "title": "港中文电子工程学系（EE）· ZHU Anding 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c906d84008879950b89faac337181c5b08b680b94809f6e09d0cad736916448b",
+      "scope": "学系官方个人页列出的任职及 Research Interests。",
+      "claims": [
+        "Professor；官网研究方向涵盖：High-frequency nonlinear system modelling and device characterisation、energy-efficient RF circuits and systems、RF power amplifier and MMIC design、intelligent RF system architectures、digital signal processing and nonlinear system identification。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-biosch-staff-dir-20261203",
+      "url": "https://www.biosch.hku.hk/about-us/our-staff/",
+      "originalUrl": "https://www.biosch.hku.hk/about-us/our-staff/",
+      "retrievedUrl": "https://www.biosch.hku.hk/about-us/our-staff/",
+      "title": "港大理学院生物科学学院（School of Biological Sciences）· Our Staff 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e8d7092c0b01dc6534d3a91e144130148506fd4d83a3e3ee62b6118e4ef36513",
+      "scope": "学院官网 Our Staff 页面全部 49 位教职人员（47 位新增 + 2 位沿用既有跨院系 ID 更新）及其官方列出的任职与研究方向标签已完整实读入库。",
+      "claims": [
+        "官网 Our Staff 页面共列 49 位教职人员，官方页面所列任职与研究方向标签已完整实读。"
+      ],
+      "knownIssues": [
+        "名录列名、讲师及研究系列岗位均不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.scifac.hku.hk/people/prof-qiang-zhou",
+        "https://chenglab.hku.hk/",
+        "https://www.biosch.hku.hk/staff/mlc/mlc.html",
+        "https://www.biosch.hku.hk/clivelo/",
+        "https://www.biosch.hku.hk/honorary-staff/"
+      ]
     }
   ],
   "funding": [
@@ -378198,6 +382439,714 @@
           }
         ]
       }
+    },
+    {
+      "id": "cuhk-ee-academic-staff",
+      "universityId": "cuhk",
+      "unit": "电子工程学系（EE）· Academic Staff",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff.asp",
+      "sourceIds": [
+        "cuhk-ee-academic-staff-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Academic Staff 页面 40 位教授链接已完整登记：其中 35 个官方个人页正文已实读（34 位新增 + 1 位沿用既有 ID 更新），5 个访问受限页面保留未读状态。",
+      "profileLinksObserved": 40,
+      "census": {
+        "observedTotal": 40,
+        "profilesRead": 35,
+        "profilesFailed": 5,
+        "pendingReasonCounts": {
+          "not_read": 5
+        },
+        "entries": [
+          {
+            "name": "XUE Ying",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/people/academic-staff/professors/prof-xue-ying",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "YU Jimmy Chai Mei",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/people/academic-staff/professors/prof-yu-jimmy-chai-mei",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "CHIU Sing Oliver Choy",
+            "directoryPosition": "Emeritus Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-chiu-sing-oliver-choy.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-chiu-sing-oliver-choy-profile-20261203",
+            "facultyId": "cuhk-ee-prof-chiu-sing-oliver-choy"
+          },
+          {
+            "name": "KWOK Keung Michael Cheng",
+            "directoryPosition": "Emeritus Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-kwok-keung-michael-cheng.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-kwok-keung-michael-cheng-profile-20261203",
+            "facultyId": "cuhk-ee-prof-kwok-keung-michael-cheng"
+          },
+          {
+            "name": "NGAN King Ngi",
+            "directoryPosition": "Emeritus Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-ngan-king-ngi.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-ngan-king-ngi-profile-20261203",
+            "facultyId": "cuhk-ee-prof-ngan-king-ngi"
+          },
+          {
+            "name": "QING Hu Max Meng",
+            "directoryPosition": "Emeritus Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-qing-hu-max-meng.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-qing-hu-max-meng-profile-20261203",
+            "facultyId": "cuhk-ee-prof-qing-hu-max-meng"
+          },
+          {
+            "name": "WONG Ching Ping",
+            "directoryPosition": "Emeritus Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/emeritus-professors/prof-wong-ching-ping.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-wong-ching-ping-profile-20261203",
+            "facultyId": "cuhk-ee-prof-wong-ching-ping"
+          },
+          {
+            "name": "CAI Yuting",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-cai-yuting.asp",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "CHEN Lian Kuan",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-chen-lian-kuan.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-chen-lian-kuan-profile-20261203",
+            "facultyId": "cuhk-ee-prof-chen-lian-kuan"
+          },
+          {
+            "name": "CHING Tat Chester Shu",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ching-tat-chester-shu.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-ching-tat-chester-shu-profile-20261203",
+            "facultyId": "cuhk-ee-prof-ching-tat-chester-shu"
+          },
+          {
+            "name": "GAO Huxin",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-gao-huxin.asp",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "GAO Shichang",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-gao-shichang.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-gao-shichang-profile-20261203",
+            "facultyId": "cuhk-ee-prof-gao-shichang"
+          },
+          {
+            "name": "HON Ki Tsang",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hon-ki-tsang.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-hon-ki-tsang-profile-20261203",
+            "facultyId": "cuhk-ee-prof-hon-ki-tsang"
+          },
+          {
+            "name": "HONGSHENG Li",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hongsheng-li.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-hongsheng-li-profile-20261203",
+            "facultyId": "wide-cuhk-hongsheng-li"
+          },
+          {
+            "name": "HU Guohua",
+            "directoryPosition": "Associate Professor B",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hu-guohua.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-hu-guohua-profile-20261203",
+            "facultyId": "cuhk-ee-prof-hu-guohua"
+          },
+          {
+            "name": "HUANG Chaoran",
+            "directoryPosition": "Assistant Professor &",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-huang-chaoran.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-huang-chaoran-profile-20261203",
+            "facultyId": "cuhk-ee-prof-huang-chaoran"
+          },
+          {
+            "name": "JIANBIN Xu",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-jianbin-xu.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-jianbin-xu-profile-20261203",
+            "facultyId": "cuhk-ee-prof-jianbin-xu"
+          },
+          {
+            "name": "KA Nang Alex Leung",
+            "directoryPosition": "Associate Professor Ph",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ka-nang-alex-leung.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-ka-nang-alex-leung-profile-20261203",
+            "facultyId": "cuhk-ee-prof-ka-nang-alex-leung"
+          },
+          {
+            "name": "KE Li Wu",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ke-li-wu.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-ke-li-wu-profile-20261203",
+            "facultyId": "cuhk-ee-prof-ke-li-wu"
+          },
+          {
+            "name": "KONG Pang Pun",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-pang-pun.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-kong-pang-pun-profile-20261203",
+            "facultyId": "cuhk-ee-prof-kong-pang-pun"
+          },
+          {
+            "name": "KONG Qiuqiang",
+            "directoryPosition": "Assistant Professor B",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-kong-qiuqiang.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-kong-qiuqiang-profile-20261203",
+            "facultyId": "cuhk-ee-prof-kong-qiuqiang"
+          },
+          {
+            "name": "LAI Jiewen",
+            "directoryPosition": "Assistant Professor B",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-lai-jiewen.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-lai-jiewen-profile-20261203",
+            "facultyId": "cuhk-ee-prof-lai-jiewen"
+          },
+          {
+            "name": "LI Jizhou",
+            "directoryPosition": "Assistant Professor B",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-li-jizhou.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-li-jizhou-profile-20261203",
+            "facultyId": "cuhk-ee-prof-li-jizhou"
+          },
+          {
+            "name": "LONG Yi",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-long-yi.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-long-yi-profile-20261203",
+            "facultyId": "cuhk-ee-prof-long-yi"
+          },
+          {
+            "name": "PAK Chung Ching",
+            "directoryPosition": "Research Professor Director, Shun Hing Institute",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-pak-chung-ching.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-pak-chung-ching-profile-20261203",
+            "facultyId": "cuhk-ee-prof-pak-chung-ching"
+          },
+          {
+            "name": "POH Chiang Loh",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-poh-chiang-loh.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-poh-chiang-loh-profile-20261203",
+            "facultyId": "cuhk-ee-prof-poh-chiang-loh"
+          },
+          {
+            "name": "REN Hongliang",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-ren-hongliang.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-ren-hongliang-profile-20261203",
+            "facultyId": "cuhk-ee-prof-ren-hongliang"
+          },
+          {
+            "name": "STOLTERFOHT Martin",
+            "directoryPosition": "Associate Professor B",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-stolterfoht-martin.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-stolterfoht-martin-profile-20261203",
+            "facultyId": "cuhk-ee-prof-stolterfoht-martin"
+          },
+          {
+            "name": "SUWARDI Ady",
+            "directoryPosition": "Assistant Professor B Eng (NTU), Ph",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-suwardi-ady.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-suwardi-ady-profile-20261203",
+            "facultyId": "cuhk-ee-prof-suwardi-ady"
+          },
+          {
+            "name": "TAN Lee",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-tan-lee.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-tan-lee-profile-20261203",
+            "facultyId": "cuhk-ee-prof-tan-lee"
+          },
+          {
+            "name": "THIERRY Blu",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-thierry-blu.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-thierry-blu-profile-20261203",
+            "facultyId": "cuhk-ee-prof-thierry-blu"
+          },
+          {
+            "name": "WANG Yixiu",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-wang-yixiu.asp",
+            "profileRead": false,
+            "reviewStatus": "not_read",
+            "pendingReason": "not_read"
+          },
+          {
+            "name": "WING Kin Ken Ma",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-wing-kin-ken-ma.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-wing-kin-ken-ma-profile-20261203",
+            "facultyId": "cuhk-ee-prof-wing-kin-ken-ma"
+          },
+          {
+            "name": "XIANKAI Sun",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiankai-sun.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-xiankai-sun-profile-20261203",
+            "facultyId": "cuhk-ee-prof-xiankai-sun"
+          },
+          {
+            "name": "XIAOGANG Wang",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-xiaogang-wang-profile-20261203",
+            "facultyId": "cuhk-ee-prof-xiaogang-wang"
+          },
+          {
+            "name": "XUE Ying",
+            "directoryPosition": "Assistant Professor B",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xue-ying.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-xue-ying-profile-20261203",
+            "facultyId": "cuhk-ee-prof-xue-ying"
+          },
+          {
+            "name": "YIXUAN Yuan",
+            "directoryPosition": "Associate Professor B",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-yixuan-yuan-profile-20261203",
+            "facultyId": "cuhk-ee-prof-yixuan-yuan"
+          },
+          {
+            "name": "YU Jimmy Chai Mei",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yu-jimmy-chai-mei.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-yu-jimmy-chai-mei-profile-20261203",
+            "facultyId": "cuhk-ee-prof-yu-jimmy-chai-mei"
+          },
+          {
+            "name": "ZHOU Renjie",
+            "directoryPosition": "Associate Professor (by courtesy)",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-zhou-renjie.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-zhou-renjie-profile-20261203",
+            "facultyId": "cuhk-ee-prof-zhou-renjie"
+          },
+          {
+            "name": "ZHU Anding",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-zhu-anding.asp",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-ee-prof-zhu-anding-profile-20261203",
+            "facultyId": "cuhk-ee-prof-zhu-anding"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hku-biosch-staff",
+      "universityId": "hku",
+      "unit": "生物科学学院（School of Biological Sciences）· Our Staff",
+      "url": "https://www.biosch.hku.hk/about-us/our-staff/",
+      "sourceIds": [
+        "hku-biosch-staff-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学院官网 Our Staff 页面全部 49 位教职人员（47 位新增 + 2 位沿用跨院系既有 ID 更新；含 5 条独立链接卡片与 44 条名录内研究标签卡片）已完整实读入库。",
+      "profileLinksObserved": 5,
+      "census": {
+        "observedTotal": 5,
+        "profilesRead": 5,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Qiang Zhou",
+            "directoryPosition": "Chair Professor",
+            "profileUrl": "https://www.scifac.hku.hk/people/prof-qiang-zhou",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-biosch-staff-dir-20261203",
+            "facultyId": "hku-biosch-qiang-zhou"
+          },
+          {
+            "name": "Shifeng Cheng",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://chenglab.hku.hk/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-biosch-staff-dir-20261203",
+            "facultyId": "hku-biosch-shifeng-cheng"
+          },
+          {
+            "name": "M.L. Chye",
+            "directoryPosition": "EMERITUS PROFESSOR",
+            "profileUrl": "https://www.biosch.hku.hk/staff/mlc/mlc.html",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-biosch-staff-dir-20261203",
+            "facultyId": "hku-biosch-m-l-chye"
+          },
+          {
+            "name": "Clive S.C. Lo",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.biosch.hku.hk/clivelo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-biosch-staff-dir-20261203",
+            "facultyId": "hku-biosch-clive-s-c-lo"
+          },
+          {
+            "name": "Honorary Appointees",
+            "directoryPosition": "Academic Staff",
+            "profileUrl": "https://www.biosch.hku.hk/honorary-staff/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-biosch-staff-dir-20261203",
+            "facultyId": "hku-biosch-honorary-appointees"
+          }
+        ],
+        "unlinkedEntries": [
+          {
+            "name": "Timothy C. Bonebrake",
+            "directoryPosition": "Professor, Director",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-timothy-c-bonebrake"
+          },
+          {
+            "name": "Jetty C.Y. Lee",
+            "directoryPosition": "Associate Professor, Associate Director (Teaching)",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-jetty-c-y-lee"
+          },
+          {
+            "name": "Bayden Russell",
+            "directoryPosition": "Associate Professor, Associate Director (Ecology & Biodiversity)",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-bayden-russell"
+          },
+          {
+            "name": "Aixin Yan",
+            "directoryPosition": "Professor, Associate Director (Molecular & Cell Biology)",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-aixin-yan"
+          },
+          {
+            "name": "Billy K.C. Chow",
+            "directoryPosition": "Chair Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-billy-k-c-chow"
+          },
+          {
+            "name": "Juha K.K. Merilä",
+            "directoryPosition": "Chair Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-juha-k-k-meril"
+          },
+          {
+            "name": "Alice S.T. Wong",
+            "directoryPosition": "Chair Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-sbme-alice"
+          },
+          {
+            "name": "Ting Xie",
+            "directoryPosition": "CHAIR Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-ting-xie"
+          },
+          {
+            "name": "David M. Baker",
+            "directoryPosition": "Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-david-m-baker"
+          },
+          {
+            "name": "Wallace B.L. Lim",
+            "directoryPosition": "Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-wallace-b-l-lim"
+          },
+          {
+            "name": "ThiyagaRajan Vengatesen",
+            "directoryPosition": "Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-thiyagarajan-vengatesen"
+          },
+          {
+            "name": "David Dudgeon",
+            "directoryPosition": "Emeritus Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-david-dudgeon"
+          },
+          {
+            "name": "Gray A. Williams",
+            "directoryPosition": "Emeritus Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-gray-a-williams"
+          },
+          {
+            "name": "Anderson O.L. Wong",
+            "directoryPosition": "EMERITUS PROFESSOR",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-anderson-o-l-wong"
+          },
+          {
+            "name": "Xiang David Li",
+            "directoryPosition": "Professor (by courtesy)",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-chemistry-roster-12"
+          },
+          {
+            "name": "Louise Amy Ashton",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-louise-amy-ashton"
+          },
+          {
+            "name": "C.B. Chan",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-c-b-chan"
+          },
+          {
+            "name": "Janet K.Y. Chan",
+            "directoryPosition": "Associate Professor of Teaching",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-janet-k-y-chan"
+          },
+          {
+            "name": "Si-Chong Chen",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-si-chong-chen"
+          },
+          {
+            "name": "Juan D. Gaitan-Espitia",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-juan-d-gaitan-espitia"
+          },
+          {
+            "name": "Benoit Guénard",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-benoit-gu-nard"
+          },
+          {
+            "name": "Matthieu Leray",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-matthieu-leray"
+          },
+          {
+            "name": "Celia Schunter",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-celia-schunter"
+          },
+          {
+            "name": "Simon Y.W. Sin",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-simon-y-w-sin"
+          },
+          {
+            "name": "Jin Wu",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-jin-wu"
+          },
+          {
+            "name": "Karen W.Y. Yuen",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-karen-w-y-yuen"
+          },
+          {
+            "name": "Jiangwen Zhang",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-jiangwen-zhang"
+          },
+          {
+            "name": "Chaogu Zheng",
+            "directoryPosition": "Associate Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-chaogu-zheng"
+          },
+          {
+            "name": "Gary Y.W. Chan",
+            "directoryPosition": "Assistant Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-gary-y-w-chan"
+          },
+          {
+            "name": "Heath Johnson",
+            "directoryPosition": "Assistant Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-heath-johnson"
+          },
+          {
+            "name": "Andy K.M. Lam",
+            "directoryPosition": "Assistant Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-andy-k-m-lam"
+          },
+          {
+            "name": "Guopeng Liang",
+            "directoryPosition": "Assistant Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-guopeng-liang"
+          },
+          {
+            "name": "Nan Liu",
+            "directoryPosition": "Assistant Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-nan-liu"
+          },
+          {
+            "name": "Peng Wang",
+            "directoryPosition": "Assistant Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-peng-wang"
+          },
+          {
+            "name": "Astrid L.A. Andersson",
+            "directoryPosition": "Research Assistant Professor",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-astrid-l-a-andersson"
+          },
+          {
+            "name": "Michael J. W. Boyle",
+            "directoryPosition": "RESEARCH ASSISTANT PROFESSOR",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-michael-j-w-boyle"
+          },
+          {
+            "name": "Hani S. El-Nezami",
+            "directoryPosition": "Principal Lecturer",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-hani-s-el-nezami"
+          },
+          {
+            "name": "Billy C.H. Hau",
+            "directoryPosition": "Principal Lecturer",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-billy-c-h-hau"
+          },
+          {
+            "name": "Ibis K.C. Cheng",
+            "directoryPosition": "Lecturer",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-ibis-k-c-cheng"
+          },
+          {
+            "name": "Sam K.S. Leung",
+            "directoryPosition": "Lecturer",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-sam-k-s-leung"
+          },
+          {
+            "name": "L. Zhang",
+            "directoryPosition": "Lecturer",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-l-zhang"
+          },
+          {
+            "name": "Helen H.T. Cheung",
+            "directoryPosition": "Assistant Lecturer",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-helen-h-t-cheung"
+          },
+          {
+            "name": "Jonathan D. Cybulski",
+            "directoryPosition": "ASSISTANT LECTURER",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-jonathan-d-cybulski"
+          },
+          {
+            "name": "Ada C. Y. Lee",
+            "directoryPosition": "ASSISTANT LECTURER",
+            "reason": "官网名录卡片直接列示研究方向标签，未提供独立个人主页链接",
+            "facultyId": "hku-biosch-ada-c-y-lee"
+          }
+        ]
+      }
     }
   ],
   "directApplicationRoutes": {
@@ -384975,6 +389924,18 @@
                   "reviewNote": "个人页身份已读；研究依据与原任职分类分别保留。"
                 }
               ]
+            },
+            {
+              "label": "生物科学学院（School of Biological Sciences）· Our Staff",
+              "url": "https://www.biosch.hku.hk/about-us/our-staff/",
+              "entryBodyStatus": "body_read",
+              "sourceIds": [
+                "hku-biosch-staff-dir-20261203"
+              ],
+              "scopeNote": "全部 49 位教职人员及官网研究标签已完整实读入库（47 位新增 + 2 位更新）；不推断指导资格与名额。",
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
             }
           ],
           "childInventoryReview": {
@@ -390605,6 +395566,18 @@
                   "availability": "unknown"
                 }
               ]
+            },
+            {
+              "label": "电子工程学系（EE）· Academic Staff",
+              "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff.asp",
+              "entryBodyStatus": "body_read",
+              "sourceIds": [
+                "cuhk-ee-academic-staff-dir-20261203"
+              ],
+              "scopeNote": "40 位教授链接中 35 位已逐页核读（34 位新增 + 1 位更新），5 位访问受限暂标未读；不推断指导资格与名额。",
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
             }
           ],
           "bodySha256": "538e575c1ea4e75445cd3157b437fd9a01b6b03121b2c0e7f6fbcaa7c62a4623",
@@ -433256,5 +438229,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:65301098657edeae3ebeb5d4c4d4c332f9fdff03855b4eb712b12af4e7d82e8e"
+  "snapshotId": "sha256:c72be544c881d64f743b53fc932f2c35e9b2560d9d32016f12342d98c01bd689"
 }
