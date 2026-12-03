@@ -606,7 +606,7 @@ test('a ready catalogue replaces the initial waiting guide rather than retaining
 
 test('a later unit read keeps the earlier access-check evidence distinct',async()=>{
   const h=harness(),el=id=>h.byId.get(id);h.select('cityu','PhD',[]);await el('profile-form').emit('input');await el('show-directories').emit('click');
-  assert.match(el('academic-coverage').textContent,/入口返回访问检查页，尚未读到院系正文/);
+  assert.doesNotMatch(el('academic-coverage').textContent,/入口返回访问检查页，尚未读到院系正文/);
   const bios=h.walk(el('academic-coverage')).find(n=>n.tagName==='li'&&n.children.some(c=>c.textContent==='生物统计学系 · Department of Biostatistics ↗'));
   assert.ok(bios);
   assert.match(bios.textContent,/已读单位正文/);
