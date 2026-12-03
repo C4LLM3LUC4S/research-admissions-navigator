@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a95",
-  "stage": "突破 6,250+ 导师与 227 份名录：港中文文学院历史系（38）与中文系（65）英文版教学人员全名录补齐",
+  "version": "0.1.0a96",
+  "stage": "突破 6,500+ 导师与 230 份名录（港大 10/10 学院 100% 覆盖！）：港大牙医学院（105）、中文学院（105）与港中文教育学院课程与教学学系（45）补齐",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-04",
   "working_name": "研向",
@@ -9,15 +9,15 @@
     "universities": 7,
     "programme_or_route_cards": 192,
     "degree_routes": 326,
-    "faculty": 6256,
-    "official_sources": 8309,
+    "faculty": 6509,
+    "official_sources": 8567,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
-    "official_directory_entries": 227,
+    "official_directory_entries": 230,
     "teacher_linked_sources": 963,
-    "total_sources": 9248,
+    "total_sources": 9506,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,10 +502,11 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "港中文文学院历史系（38/38）逐页核读入库",
-    "港中文文学院中国语言及文学系（65/65）逐页核读入库"
+    "港大牙医学院（105/105）逐页核读入库，港大全校 10/10 学院 100% 覆盖",
+    "港大文学院中文学院（104新增+1更新）逐页核读入库",
+    "港中文教育学院课程与教学学系（45/45）教学人员逐页核读入库"
   ],
-  "catalogue_snapshot": "sha256:44d66f7e7aaf93660cbfe6d35c8a19bcca104fd0586660b2b9ac1762c720808c",
+  "catalogue_snapshot": "sha256:d2ffefb7136b00c4332061ac27e2c19e146c83b01e4c59b587f9a246665f54b6",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,

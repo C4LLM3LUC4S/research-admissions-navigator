@@ -1,0 +1,3183 @@
+{
+  "collegeUnitId": "cuhk-3",
+  "sources": [
+    {
+      "id": "cuhk-edu-cri-dir-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/",
+      "title": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）· 官方教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "08f8bc8fd4d4ef60112c4d490c9fe497eb3264f07ba0db37a7ef9f08160b8232",
+      "scope": "官网教职名录全部 45 位教职个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "官网教职名录共含 45 位教职人员。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-to-tom/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-wun-wa/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-yip-cheung/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/dr-cheung-yin-chu-edith/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chia-hui-man/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/dr-kou-zhihui-christy/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/dr-lau-kwok-chi-victor/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/dr-li-yuk-yung-charlotte/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/dr-mok-ida/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/dr-ng-mau-yuen-eric/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/dr-ng-pun-hon/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/dr-shiu-wing-hoi-cathy/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/dr-sze-man-man-paul/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/eric-cheung/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/feed/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/mr-tang-jiangpeng/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/ms-leung-ai-kei-annie/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-bai-barry/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-chai-ching-sing/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-cheung-sin-pui/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-chiu-kin-fung-thomas/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-dai-yun/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-guo-kai/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-jiang-kai/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-jong-siu-yung-morris/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lam-chi-chung/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lau-kit-ling-dinky/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-law-huk-yuen/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lee-kit-bing-icy/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-leung-kit-ying-suzannie/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-leung-yuk-lun-allen/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-man-yee-fun-evelyn/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-ng-oi-lam/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-peng-yue/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-ronnel-b-king/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-scott-aubrey/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-shang-jun-jie/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-tsang-wai-chung/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wan-wai-yan-sally/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wang-deliang/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wong-hin-wah/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wong-yu-ka-gary/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-yin-hong-biao/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/prof-zhou-sihan/",
+        "https://www.fed.cuhk.edu.hk/cri/faculty/shiny-lau/"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-dr-chan-to-tom-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-to-tom/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-to-tom/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-to-tom/",
+      "title": "教育学院 · 课程与教学学系 · CHAN To, Tom 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f515c4a8737468d3daa88be8ed71ac03f1ea2f4ebf8cdc9519b0f11c62566dd5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Dr. Chan is a Senior Lecturer of Curriculum and Instruction at The Chinese University of Hong Kong (CUHK). With more than 20 years of"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-dr-chan-wun-wa-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-wun-wa/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-wun-wa/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-wun-wa/",
+      "title": "教育学院 · 课程与教学学系 · CHAN Wun Wa, Jackie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d7b862ce200f81e0d6377609bfd54583903bdfddff1e33b3da06459d327fcc6d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Currently serving at the Department of Curriculum and Instruction, The Chinese University of Hong Kong, focusing on integrating Information and Communications Technology (ICT) and Generative Artificial Intelligence (GenA"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-dr-chan-yip-cheung-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-yip-cheung/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-yip-cheung/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-yip-cheung/",
+      "title": "教育学院 · 课程与教学学系 · CHAN Yip Cheung 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a87cd6d9386dd64ccc6659ea831ecc005a8bff9fc86728c2744c1b676c411e47",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Before joining CUHK, Dr Chan served as a mathematics teacher in secondary schools"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-dr-cheung-yin-chu-edith-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-cheung-yin-chu-edith/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-cheung-yin-chu-edith/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-cheung-yin-chu-edith/",
+      "title": "教育学院 · 课程与教学学系 · CHEUNG Yin Chu, Edith 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d32e5a77fad6b2c4bef9d298cc57b185866a6fef60ecd7bf2c137ddfbcdc3e0f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Formerly taught and coordinated Chinese language, literature, and culture in secondary schools and tertiary institutions for over 20 years."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-dr-chia-hui-man-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chia-hui-man/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chia-hui-man/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chia-hui-man/",
+      "title": "教育学院 · 课程与教学学系 · CHIA Hui Min 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "63a02d85737fbf441924d41bc6fe3be6e702a28e22dda173cf3b164faf1d025b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Dr. Hui Min CHIA is a Lecturer in the Department of Curriculum and Instruction, Faculty of Education, The Chinese University of Hong Kong. She earned her PhD in Mathematics Education at The Education University of Hong K"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-dr-kou-zhihui-christy-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-kou-zhihui-christy/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-kou-zhihui-christy/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-kou-zhihui-christy/",
+      "title": "教育学院 · 课程与教学学系 · KOU Zhihui, Christy 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f15c5c07c4b14ab49895e9eca4d2eb4b589551502b3656ad4d89d8dc74da680d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Dr. KOU is a specialist in Chinese language education, with particular expertise in Chinese language teacher education"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-dr-lau-kwok-chi-victor-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-lau-kwok-chi-victor/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-lau-kwok-chi-victor/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-lau-kwok-chi-victor/",
+      "title": "教育学院 · 课程与教学学系 · LAU Kwok Chi, Victor 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7b3fa60b6be626f36e2d4fab5a9f8bae5a7fa48f9a6c2fd54eb902dc81970dcb",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Curriculum and Instruction；官网研究方向/简介：Faculty, Department of Curriculum and Instruction, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-dr-li-yuk-yung-charlotte-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-li-yuk-yung-charlotte/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-li-yuk-yung-charlotte/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-li-yuk-yung-charlotte/",
+      "title": "教育学院 · 课程与教学学系 · LI Yuk Yung, Charlotte 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "50751f5f124dd8a5d15449014b1a736f5e0ed373af78345d7e11fcc27e4f5611",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Curriculum and Instruction；官网研究方向/简介：Faculty, Department of Curriculum and Instruction, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-dr-mok-ida-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-mok-ida/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-mok-ida/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-mok-ida/",
+      "title": "教育学院 · 课程与教学学系 · MOK Ah Chee, Ida 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c2d570978da6c376293842756e2fff67ab988c52adf664b0ccc8d08acf8fa072",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Mathematics education, STEM education, Lesson Study, Pedagogical Content Knowledge (PCK), Classroom research, Qualitative research, Chinese pedagogy of mathematics, International comparative studies in mathematics educat"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-dr-ng-mau-yuen-eric-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-ng-mau-yuen-eric/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-ng-mau-yuen-eric/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-ng-mau-yuen-eric/",
+      "title": "教育学院 · 课程与教学学系 · NG Mau Yuen, Eric 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1ab869fbbf7a272bc0710b8f7bafbe22bc08b3dae19b374c5d224bd729cffc20",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Formerly language instructor at the Hong Kong Polytechnic University, assistant education development officer at the Hong Kong Institute of Educational Research. Course taught: Subject Curriculum and"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-dr-ng-pun-hon-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-ng-pun-hon/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-ng-pun-hon/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-ng-pun-hon/",
+      "title": "教育学院 · 课程与教学学系 · NG Pun Hon 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0a80d03646bc16e82abad4e4feadec35261cf7177bd56702ea92e3a7df4675ec",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Curriculum and Instruction；官网研究方向/简介：Faculty, Department of Curriculum and Instruction, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-dr-shiu-wing-hoi-cathy-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-shiu-wing-hoi-cathy/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-shiu-wing-hoi-cathy/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-shiu-wing-hoi-cathy/",
+      "title": "教育学院 · 课程与教学学系 · SHIU Wing Hoi, Cathy 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ffaf38bfcdcff4e9a97a616922464b6a99751aaef7ce2b4868a78d81f99e66f3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Dr. Shiu Wing Hoi Cathy is a Lecturer of Curriculum and Instruction at The Chinese University of Hong Kong (CUHK). She formerly served as English language teacher and level coordinator in primary and secondary schools, p"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-dr-sze-man-man-paul-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-sze-man-man-paul/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-sze-man-man-paul/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-sze-man-man-paul/",
+      "title": "教育学院 · 课程与教学学系 · SZE Man Man, Paul 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2535398f23e8bd7eb6c83da7d5d10d717b2f0b04df42ec753b7361b87d10fc34",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Curriculum and Instruction；官网研究方向/简介：Faculty, Department of Curriculum and Instruction, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-eric-cheung-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/eric-cheung/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/eric-cheung/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/eric-cheung/",
+      "title": "教育学院 · 课程与教学学系 · CHEUNG Ho Yin, Eric 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "96f11a511278f4db5c8692e91c975799cab0f91a8c41eee1d2f10241b2518f34",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Curriculum and Instruction；官网研究方向/简介：Faculty, Department of Curriculum and Instruction, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-feed-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/feed/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/feed/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/feed/",
+      "title": "教育学院 · 课程与教学学系 · Faculties 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b8ac46c8aaa33785f28bfbfd1072f636925bf192540f1e1c346d410595a7540f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Curriculum and Instruction；官网研究方向/简介：Faculty, Department of Curriculum and Instruction, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-mr-tang-jiangpeng-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/mr-tang-jiangpeng/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/mr-tang-jiangpeng/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/mr-tang-jiangpeng/",
+      "title": "教育学院 · 课程与教学学系 · TANG Jiangpeng 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "16b1f7def3320a7e4d8fb3c6813414e7928214f623fb452e36441e2459e150e6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Curriculum and Instruction；官网研究方向/简介：Faculty, Department of Curriculum and Instruction, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-ms-leung-ai-kei-annie-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/ms-leung-ai-kei-annie/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/ms-leung-ai-kei-annie/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/ms-leung-ai-kei-annie/",
+      "title": "教育学院 · 课程与教学学系 · LEUNG Ai Kei, Annie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "366aaabe422423caab411816c13ce3413f8639cf6c3438a7609f102eaa40578b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Annie has over 20 years of experience in education, including"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-bai-barry-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-bai-barry/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-bai-barry/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-bai-barry/",
+      "title": "教育学院 · 课程与教学学系 · BAI Barry 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1198bd0bd05d2e704aadd198266d260fa500762f535de4c4b054b7b23e7e6328",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Formerly served as part-time instructor at The Centre for English Language Communication of The National University of Singapore, full-time lecturer at The Language and Communication Centre of Nanyang Technological Unive"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-chai-ching-sing-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-chai-ching-sing/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-chai-ching-sing/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-chai-ching-sing/",
+      "title": "教育学院 · 课程与教学学系 · CHAI Ching Sing 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0105288bc20a8e6a664cbfef23050598d8f89a1ae130a61cd47dbf970013eef0",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Dr Ching Sing Chai completed his first degree from the National Taiwan University in Chinese Literature. He was sponsored by the Public Service Commission (Singapore) as an oversea scholar and he returned to serve in The"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-cheung-sin-pui-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-cheung-sin-pui/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-cheung-sin-pui/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-cheung-sin-pui/",
+      "title": "教育学院 · 课程与教学学系 · CHEUNG Sin Pui, Derek 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d32e773a1edaec009734edcaea0ebe6f1ee00a8c29d1cb67b171764c47dc4096",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：Adjunct Professor, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-chiu-kin-fung-thomas-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-chiu-kin-fung-thomas/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-chiu-kin-fung-thomas/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-chiu-kin-fung-thomas/",
+      "title": "教育学院 · 课程与教学学系 · CHIU Kin Fung, Thomas 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "521c16fffda5aaf83bbe4e4375baae33b338d6b31c5744a1c78c712a4ae3967c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Thomas Chiu is a Professor of AI Education in the Department of Curriculum and Instruction at The Chinese University of Hong Kong (CUHK). He also serves as Director of Centre for Learning Enhancement and Research, Associ"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-dai-yun-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-dai-yun/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-dai-yun/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-dai-yun/",
+      "title": "教育学院 · 课程与教学学系 · DAI Yun 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "06d6e22d167ee8b51f703ea4024e59e4ea79f23197415298e081b6a5fd144641",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Dr. Yun Dai received her B.A. from Peking University and her Ph.D. from the University of California, Santa Barbara. Before joining The Chinese University of Hong Kong, she was a Postdoctoral Fellow in engineering educat"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-guo-kai-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-guo-kai/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-guo-kai/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-guo-kai/",
+      "title": "教育学院 · 课程与教学学系 · GUO Kai 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "84322ee6e9c9398c22b2ba538d76874b5c68efa2f67ca60a4535733162e69b31",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Prof. GUO Kai’s research interests include technology-enhanced language learning, computer-supported collaborative learning, artificial intelligence in education, and digital gamification. He investigates how new technol"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-jiang-kai-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-jiang-kai/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-jiang-kai/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-jiang-kai/",
+      "title": "教育学院 · 课程与教学学系 · JIANG Kai 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2457b73dd76715a027758d2e1f22dc4bf497ff7c52ee8b9c57941fe08dd2d856",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：Adjunct Professor, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-jong-siu-yung-morris-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-jong-siu-yung-morris/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-jong-siu-yung-morris/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-jong-siu-yung-morris/",
+      "title": "教育学院 · 课程与教学学系 · JONG Siu Yung, Morris 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "eec8bc2eb5bd919b40e8b3da610681ede2ccdc867006cf0786706c5e4ef811fd",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Chairperson & Professor；官网研究方向/简介：Professor Jong’s research interests span learning sciences and technologies, as well as pedagogies for technology-enhanced learning. The courses he teaches include Subject Curriculum"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-lam-chi-chung-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lam-chi-chung/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lam-chi-chung/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lam-chi-chung/",
+      "title": "教育学院 · 课程与教学学系 · LAM Chi Chung 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "85c69aedd4c8ff83ebe8806c9f53c4e5b8b9eb85f05e7b60b5fb9505fd4fe73e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：Adjunct Professor, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-lau-kit-ling-dinky-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lau-kit-ling-dinky/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lau-kit-ling-dinky/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lau-kit-ling-dinky/",
+      "title": "教育学院 · 课程与教学学系 · LAU Kit Ling, Dinky 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f94dca3da142e1a2469b11457615b61fd63df5ae50b937cd9bc91abbaac4cd43",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Professor Dinky Lau is an experienced scholar and educator in Chinese language education in Hong Kong. Currently, she holds a position as a Professor in the Department of Curriculum and Instruction at the Chinese Univers"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-law-huk-yuen-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-law-huk-yuen/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-law-huk-yuen/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-law-huk-yuen/",
+      "title": "教育学院 · 课程与教学学系 · LAW Huk Yuen 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b4f6af4729b7fee86484554e16663a9bee379ec4280e43af8847d283932fc000",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Assistant Professor；官网研究方向/简介：Adjunct Assistant Professor, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-lee-kit-bing-icy-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lee-kit-bing-icy/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lee-kit-bing-icy/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lee-kit-bing-icy/",
+      "title": "教育学院 · 课程与教学学系 · LEE Kit Bing, Icy 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5ab881e362ad77029d61cbb3380e85ea599ddb77e275b124e54ada7fa4d0be33",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Emeritus Professor；官网研究方向/简介：Emeritus Professor, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-leung-kit-ying-suzannie-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-leung-kit-ying-suzannie/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-leung-kit-ying-suzannie/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-leung-kit-ying-suzannie/",
+      "title": "教育学院 · 课程与教学学系 · LEUNG Kit Ying, Suzannie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b88fde4af9542679471f8a90890f829985e4a4601ab7fb77a8ef3c0e545ae722",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Associate Professor, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-leung-yuk-lun-allen-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-leung-yuk-lun-allen/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-leung-yuk-lun-allen/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-leung-yuk-lun-allen/",
+      "title": "教育学院 · 课程与教学学系 · LEUNG Yuk Lun, Allen 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9607f3fcfe55815eb84fda102c3c73ff53be299b785897e2a10cc124c2c94ba1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：Adjunct Professor, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-man-yee-fun-evelyn-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-man-yee-fun-evelyn/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-man-yee-fun-evelyn/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-man-yee-fun-evelyn/",
+      "title": "教育学院 · 课程与教学学系 · MAN Yee Fun, Evelyn 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9bc0e2e8c6e906513c4753c85a6bbfbd0ab0a777bf2f452cdc99dacc68f13c64",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Associate Professor；官网研究方向/简介：Adjunct Associate Professor, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-ng-oi-lam-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-ng-oi-lam/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-ng-oi-lam/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-ng-oi-lam/",
+      "title": "教育学院 · 课程与教学学系 · NG Oi Lam 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ff3f1861e574897a8208da3fcd343fdfcfbc8b9adb413aa74e0f483ea4009294",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Dr. Oi-Lam Ng earned her PhD in Mathematics Education at Simon Fraser University. She began her career as a high-school Mathematics teacher in Vancouver, Canada, where she completed a BA in Mathematics (First Class gradu"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-peng-yue-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-peng-yue/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-peng-yue/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-peng-yue/",
+      "title": "教育学院 · 课程与教学学系 · PENG Yue 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1a707391b7ba75d24e164cf3db084e42e860579a515f42ea859eb278f708de15",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Dr. Yue (Luna) Peng is an Assistant Professor of Chinese Language Education at the Department of Curriculum and Instruction at the Chinese University of Hong Kong (CUHK). She holds a Ph.D. in Education from Queen’s Unive"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-ronnel-b-king-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-ronnel-b-king/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-ronnel-b-king/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-ronnel-b-king/",
+      "title": "教育学院 · 课程与教学学系 · Ronnel B. KING 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e4b2d16d250c0792bd49bb0ec4aed67cc5089ebb117bc632ac2b413c9710fb92",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Associate Professor, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-scott-aubrey-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-scott-aubrey/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-scott-aubrey/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-scott-aubrey/",
+      "title": "教育学院 · 课程与教学学系 · Scott AUBREY 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "476b98754b4a439bfaf63fd092443d0c0d37680b79e31fec47d61a81d4d20227",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Scott received his Ph.D. in Applied Linguistics from the University of Auckland in 2016. He is currently the Programme Coordinator of the Bachelor of Arts (English Studies) and Bachelor of Education (English Language Edu"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-shang-jun-jie-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-shang-jun-jie/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-shang-jun-jie/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-shang-jun-jie/",
+      "title": "教育学院 · 课程与教学学系 · SHANG Junjie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "071d5099440e50aff3b96e0add8f0710c656ec131d1a9d1f01f1b2b657f98b16",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Associate Professor；官网研究方向/简介：Adjunct Associate Professor, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-tsang-wai-chung-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-tsang-wai-chung/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-tsang-wai-chung/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-tsang-wai-chung/",
+      "title": "教育学院 · 课程与教学学系 · TSANG Wai Chung, Arthur 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ab44b1fae69c54499a73c778607b4dcb97723939a215f1cf064780f10086c06a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Foreign language exposure beyond the classroom Foreign language listening (especially listening motivation; types of listening) Students’ emotions, experiences, motivation (especially in relation to expectancy-value theo"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-wan-wai-yan-sally-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wan-wai-yan-sally/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wan-wai-yan-sally/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wan-wai-yan-sally/",
+      "title": "教育学院 · 课程与教学学系 · WAN Wai Yan, Sally 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "763f9582494d26f080d9e79ae293a7a6cc36bc3ff410cfb41f45736b962f9fa7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Prof. Wan served as a teacher, English panel head, department head and curriculum officer in a primary school and a through-train school in Hong Kong. She actively initiates and participates in a range of international c"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-wang-deliang-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wang-deliang/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wang-deliang/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wang-deliang/",
+      "title": "教育学院 · 课程与教学学系 · WANG Deliang 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d1178f3d1167adec31bac5f658682afb024b2c7e036ea470ba8de8cf0a7bef03",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：AI in STEM and language education, educational data mining, learning analytics, explainable AI, discourse analysis, teacher professional development, educational equity, text-to-video/music/image/VR Academic Service Edit"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-wong-hin-wah-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wong-hin-wah/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wong-hin-wah/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wong-hin-wah/",
+      "title": "教育学院 · 课程与教学学系 · WONG Hin Wah 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "85d687fabda909eeef4802630bd6a89c003ffc84e52aea76c9e933015edbeda3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：Adjunct Professor, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-wong-yu-ka-gary-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wong-yu-ka-gary/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wong-yu-ka-gary/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wong-yu-ka-gary/",
+      "title": "教育学院 · 课程与教学学系 · WONG Yu Ka, Gary 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "09e7be672a232cee70933879fcf8d800ed8eb7533aafc284490f55ef39209b48",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Associate Professor；官网研究方向/简介：Adjunct Associate Professor, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-yin-hong-biao-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-yin-hong-biao/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-yin-hong-biao/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-yin-hong-biao/",
+      "title": "教育学院 · 课程与教学学系 · YIN Hongbiao 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "98a1b5fbe7abe3dbb40d60af5011d9316c9ea0736bc01457debe0ec54548b2e9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Formerly served as Research Associate in Centre for University and School Partnership, and Postdoctoral Fellow, Instructor I, Assistant and Associate Professor in Department of Curriculum and Instruction, CUHK."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-prof-zhou-sihan-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-zhou-sihan/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-zhou-sihan/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-zhou-sihan/",
+      "title": "教育学院 · 课程与教学学系 · ZHOU Sihan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6f4b0fa79fcd55714c5aa48b7637e082c719418874d986dc59e811f6fcb6e095",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Sihan Zhou is an Assistant Professor of Curriculum and Instruction at the Chinese University of Hong Kong (CUHK). She formerly served as Tutor of Applied Linguistics at the University of Oxford, Lecturer at the CUHK Engl"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-edu-cri-shiny-lau-profile-20261204",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/shiny-lau/",
+      "originalUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/shiny-lau/",
+      "retrievedUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/shiny-lau/",
+      "title": "教育学院 · 课程与教学学系 · LAU Ching, Shiny 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2880fc2dba3887d0335165856abfd61e25c45d99bc0ab90910fa193375191feb",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Curriculum and Instruction；官网研究方向/简介：Faculty, Department of Curriculum and Instruction, Department of Curriculum and Instruction"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-edu-cri-directory",
+      "universityId": "cuhk",
+      "unit": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）· 官方教职名录",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/",
+      "sourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网教职名录全部 45 位教职个人页已逐页核读（新增 45 位，更新 0 位，未读 0）。",
+      "profileLinksObserved": 45,
+      "census": {
+        "observedTotal": 45,
+        "profilesRead": 45,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "CHAN To, Tom",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-to-tom/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-dr-chan-to-tom-profile-20261204",
+            "facultyId": "cuhk-edu-cri-dr-chan-to-tom"
+          },
+          {
+            "name": "CHAN Wun Wa, Jackie",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-wun-wa/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-dr-chan-wun-wa-profile-20261204",
+            "facultyId": "cuhk-edu-cri-dr-chan-wun-wa"
+          },
+          {
+            "name": "CHAN Yip Cheung",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-yip-cheung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-dr-chan-yip-cheung-profile-20261204",
+            "facultyId": "cuhk-edu-cri-dr-chan-yip-cheung"
+          },
+          {
+            "name": "CHEUNG Yin Chu, Edith",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-cheung-yin-chu-edith/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-dr-cheung-yin-chu-edith-profile-20261204",
+            "facultyId": "cuhk-edu-cri-dr-cheung-yin-chu-edith"
+          },
+          {
+            "name": "CHIA Hui Min",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chia-hui-man/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-dr-chia-hui-man-profile-20261204",
+            "facultyId": "cuhk-edu-cri-dr-chia-hui-man"
+          },
+          {
+            "name": "KOU Zhihui, Christy",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-kou-zhihui-christy/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-dr-kou-zhihui-christy-profile-20261204",
+            "facultyId": "cuhk-edu-cri-dr-kou-zhihui-christy"
+          },
+          {
+            "name": "LAU Kwok Chi, Victor",
+            "directoryPosition": "Faculty, Department of Curriculum and Instruction",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-lau-kwok-chi-victor/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-dr-lau-kwok-chi-victor-profile-20261204",
+            "facultyId": "cuhk-edu-cri-dr-lau-kwok-chi-victor"
+          },
+          {
+            "name": "LI Yuk Yung, Charlotte",
+            "directoryPosition": "Faculty, Department of Curriculum and Instruction",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-li-yuk-yung-charlotte/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-dr-li-yuk-yung-charlotte-profile-20261204",
+            "facultyId": "cuhk-edu-cri-dr-li-yuk-yung-charlotte"
+          },
+          {
+            "name": "MOK Ah Chee, Ida",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-mok-ida/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-dr-mok-ida-profile-20261204",
+            "facultyId": "cuhk-edu-cri-dr-mok-ida"
+          },
+          {
+            "name": "NG Mau Yuen, Eric",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-ng-mau-yuen-eric/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-dr-ng-mau-yuen-eric-profile-20261204",
+            "facultyId": "cuhk-edu-cri-dr-ng-mau-yuen-eric"
+          },
+          {
+            "name": "NG Pun Hon",
+            "directoryPosition": "Faculty, Department of Curriculum and Instruction",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-ng-pun-hon/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-dr-ng-pun-hon-profile-20261204",
+            "facultyId": "cuhk-edu-cri-dr-ng-pun-hon"
+          },
+          {
+            "name": "SHIU Wing Hoi, Cathy",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-shiu-wing-hoi-cathy/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-dr-shiu-wing-hoi-cathy-profile-20261204",
+            "facultyId": "cuhk-edu-cri-dr-shiu-wing-hoi-cathy"
+          },
+          {
+            "name": "SZE Man Man, Paul",
+            "directoryPosition": "Faculty, Department of Curriculum and Instruction",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-sze-man-man-paul/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-dr-sze-man-man-paul-profile-20261204",
+            "facultyId": "cuhk-edu-cri-dr-sze-man-man-paul"
+          },
+          {
+            "name": "CHEUNG Ho Yin, Eric",
+            "directoryPosition": "Faculty, Department of Curriculum and Instruction",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/eric-cheung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-eric-cheung-profile-20261204",
+            "facultyId": "cuhk-edu-cri-eric-cheung"
+          },
+          {
+            "name": "Faculties",
+            "directoryPosition": "Faculty, Department of Curriculum and Instruction",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/feed/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-feed-profile-20261204",
+            "facultyId": "cuhk-edu-cri-feed"
+          },
+          {
+            "name": "TANG Jiangpeng",
+            "directoryPosition": "Faculty, Department of Curriculum and Instruction",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/mr-tang-jiangpeng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-mr-tang-jiangpeng-profile-20261204",
+            "facultyId": "cuhk-edu-cri-mr-tang-jiangpeng"
+          },
+          {
+            "name": "LEUNG Ai Kei, Annie",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/ms-leung-ai-kei-annie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-ms-leung-ai-kei-annie-profile-20261204",
+            "facultyId": "cuhk-edu-cri-ms-leung-ai-kei-annie"
+          },
+          {
+            "name": "BAI Barry",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-bai-barry/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-bai-barry-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-bai-barry"
+          },
+          {
+            "name": "CHAI Ching Sing",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-chai-ching-sing/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-chai-ching-sing-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-chai-ching-sing"
+          },
+          {
+            "name": "CHEUNG Sin Pui, Derek",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-cheung-sin-pui/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-cheung-sin-pui-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-cheung-sin-pui"
+          },
+          {
+            "name": "CHIU Kin Fung, Thomas",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-chiu-kin-fung-thomas/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-chiu-kin-fung-thomas-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-chiu-kin-fung-thomas"
+          },
+          {
+            "name": "DAI Yun",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-dai-yun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-dai-yun-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-dai-yun"
+          },
+          {
+            "name": "GUO Kai",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-guo-kai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-guo-kai-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-guo-kai"
+          },
+          {
+            "name": "JIANG Kai",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-jiang-kai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-jiang-kai-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-jiang-kai"
+          },
+          {
+            "name": "JONG Siu Yung, Morris",
+            "directoryPosition": "Chairperson & Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-jong-siu-yung-morris/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-jong-siu-yung-morris-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-jong-siu-yung-morris"
+          },
+          {
+            "name": "LAM Chi Chung",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lam-chi-chung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-lam-chi-chung-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-lam-chi-chung"
+          },
+          {
+            "name": "LAU Kit Ling, Dinky",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lau-kit-ling-dinky/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-lau-kit-ling-dinky-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-lau-kit-ling-dinky"
+          },
+          {
+            "name": "LAW Huk Yuen",
+            "directoryPosition": "Adjunct Assistant Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-law-huk-yuen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-law-huk-yuen-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-law-huk-yuen"
+          },
+          {
+            "name": "LEE Kit Bing, Icy",
+            "directoryPosition": "Emeritus Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lee-kit-bing-icy/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-lee-kit-bing-icy-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-lee-kit-bing-icy"
+          },
+          {
+            "name": "LEUNG Kit Ying, Suzannie",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-leung-kit-ying-suzannie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-leung-kit-ying-suzannie-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-leung-kit-ying-suzannie"
+          },
+          {
+            "name": "LEUNG Yuk Lun, Allen",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-leung-yuk-lun-allen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-leung-yuk-lun-allen-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-leung-yuk-lun-allen"
+          },
+          {
+            "name": "MAN Yee Fun, Evelyn",
+            "directoryPosition": "Adjunct Associate Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-man-yee-fun-evelyn/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-man-yee-fun-evelyn-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-man-yee-fun-evelyn"
+          },
+          {
+            "name": "NG Oi Lam",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-ng-oi-lam/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-ng-oi-lam-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-ng-oi-lam"
+          },
+          {
+            "name": "PENG Yue",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-peng-yue/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-peng-yue-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-peng-yue"
+          },
+          {
+            "name": "Ronnel B. KING",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-ronnel-b-king/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-ronnel-b-king-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-ronnel-b-king"
+          },
+          {
+            "name": "Scott AUBREY",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-scott-aubrey/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-scott-aubrey-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-scott-aubrey"
+          },
+          {
+            "name": "SHANG Junjie",
+            "directoryPosition": "Adjunct Associate Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-shang-jun-jie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-shang-jun-jie-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-shang-jun-jie"
+          },
+          {
+            "name": "TSANG Wai Chung, Arthur",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-tsang-wai-chung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-tsang-wai-chung-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-tsang-wai-chung"
+          },
+          {
+            "name": "WAN Wai Yan, Sally",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wan-wai-yan-sally/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-wan-wai-yan-sally-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-wan-wai-yan-sally"
+          },
+          {
+            "name": "WANG Deliang",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wang-deliang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-wang-deliang-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-wang-deliang"
+          },
+          {
+            "name": "WONG Hin Wah",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wong-hin-wah/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-wong-hin-wah-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-wong-hin-wah"
+          },
+          {
+            "name": "WONG Yu Ka, Gary",
+            "directoryPosition": "Adjunct Associate Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wong-yu-ka-gary/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-wong-yu-ka-gary-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-wong-yu-ka-gary"
+          },
+          {
+            "name": "YIN Hongbiao",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-yin-hong-biao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-yin-hong-biao-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-yin-hong-biao"
+          },
+          {
+            "name": "ZHOU Sihan",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-zhou-sihan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-prof-zhou-sihan-profile-20261204",
+            "facultyId": "cuhk-edu-cri-prof-zhou-sihan"
+          },
+          {
+            "name": "LAU Ching, Shiny",
+            "directoryPosition": "Faculty, Department of Curriculum and Instruction",
+            "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/shiny-lau/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-edu-cri-shiny-lau-profile-20261204",
+            "facultyId": "cuhk-edu-cri-shiny-lau"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）· 官方教职名录",
+      "url": "https://www.fed.cuhk.edu.hk/cri/faculty/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "scopeNote": "全部 45 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-edu-cri-dr-chan-to-tom",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "CHAN To, Tom",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-to-tom/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-to-tom/",
+      "summary": "官网研究方向/简介：Dr. Chan is a Senior Lecturer of Curriculum and Instruction at The Chinese University of Hong Kong (CUHK). With more than 20 years of",
+      "researchKeywords": [
+        "Dr. Chan is a Senior Lecturer of Curriculum"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-dr-chan-to-tom-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-dr-chan-to-tom-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-dr-chan-to-tom-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-dr-chan-wun-wa",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "CHAN Wun Wa, Jackie",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-wun-wa/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-wun-wa/",
+      "summary": "官网研究方向/简介：Currently serving at the Department of Curriculum and Instruction, The Chinese University of Hong Kong, focusing on integrating Information and Communications Technology (ICT) and Generative Artificial Intelligence (GenAI) into",
+      "researchKeywords": [
+        "Currently serving at the Department of Curriculum",
+        "Instruction",
+        "The Chinese University of Hong Kong",
+        "focusing on integrating Information",
+        "Communications Technology (ICT)"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-dr-chan-wun-wa-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-dr-chan-wun-wa-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-dr-chan-wun-wa-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-dr-chan-yip-cheung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "CHAN Yip Cheung",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-yip-cheung/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chan-yip-cheung/",
+      "summary": "官网研究方向/简介：Before joining CUHK, Dr Chan served as a mathematics teacher in secondary schools",
+      "researchKeywords": [
+        "Before joining CUHK",
+        "Dr Chan served as a mathematics teacher in secondary schools"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-dr-chan-yip-cheung-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-dr-chan-yip-cheung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-dr-chan-yip-cheung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-dr-cheung-yin-chu-edith",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "CHEUNG Yin Chu, Edith",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-cheung-yin-chu-edith/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-cheung-yin-chu-edith/",
+      "summary": "官网研究方向/简介：Formerly taught and coordinated Chinese language, literature, and culture in secondary schools and tertiary institutions for over 20 years.",
+      "researchKeywords": [
+        "Formerly taught",
+        "coordinated Chinese language",
+        "literature",
+        "culture in secondary schools",
+        "tertiary institutions for over 20 years"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-dr-cheung-yin-chu-edith-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-dr-cheung-yin-chu-edith-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-dr-cheung-yin-chu-edith-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-dr-chia-hui-man",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "CHIA Hui Min",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chia-hui-man/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-chia-hui-man/",
+      "summary": "官网研究方向/简介：Dr. Hui Min CHIA is a Lecturer in the Department of Curriculum and Instruction, Faculty of Education, The Chinese University of Hong Kong. She earned her PhD in Mathematics Education at The Education University of Hong Kong. She began her…",
+      "researchKeywords": [
+        "Instruction",
+        "Faculty of Education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-dr-chia-hui-man-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-dr-chia-hui-man-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-dr-chia-hui-man-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-dr-kou-zhihui-christy",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "KOU Zhihui, Christy",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-kou-zhihui-christy/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-kou-zhihui-christy/",
+      "summary": "官网研究方向/简介：Dr. KOU is a specialist in Chinese language education, with particular expertise in Chinese language teacher education",
+      "researchKeywords": [
+        "Dr. KOU is a specialist in Chinese language education"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-dr-kou-zhihui-christy-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-dr-kou-zhihui-christy-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-dr-kou-zhihui-christy-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-dr-lau-kwok-chi-victor",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "LAU Kwok Chi, Victor",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Faculty, Department of Curriculum and Instruction",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-lau-kwok-chi-victor/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-lau-kwok-chi-victor/",
+      "summary": "官网研究方向/简介：Faculty, Department of Curriculum and Instruction, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-dr-lau-kwok-chi-victor-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-dr-lau-kwok-chi-victor-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-dr-lau-kwok-chi-victor-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Curriculum and Instruction（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-dr-li-yuk-yung-charlotte",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "LI Yuk Yung, Charlotte",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Faculty, Department of Curriculum and Instruction",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-li-yuk-yung-charlotte/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-li-yuk-yung-charlotte/",
+      "summary": "官网研究方向/简介：Faculty, Department of Curriculum and Instruction, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-dr-li-yuk-yung-charlotte-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-dr-li-yuk-yung-charlotte-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-dr-li-yuk-yung-charlotte-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Curriculum and Instruction（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-dr-mok-ida",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "MOK Ah Chee, Ida",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-mok-ida/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-mok-ida/",
+      "summary": "官网研究方向/简介：Mathematics education, STEM education, Lesson Study, Pedagogical Content Knowledge (PCK), Classroom research, Qualitative research, Chinese pedagogy of mathematics, International comparative studies in mathematics education.",
+      "researchKeywords": [
+        "Mathematics education",
+        "STEM education",
+        "Lesson Study",
+        "Pedagogical Content Knowledge (PCK)",
+        "Classroom research"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-dr-mok-ida-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-dr-mok-ida-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-dr-mok-ida-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-dr-ng-mau-yuen-eric",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "NG Mau Yuen, Eric",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-ng-mau-yuen-eric/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-ng-mau-yuen-eric/",
+      "summary": "官网研究方向/简介：Formerly language instructor at the Hong Kong Polytechnic University, assistant education development officer at the Hong Kong Institute of Educational Research. Course taught: Subject Curriculum and",
+      "researchKeywords": [
+        "Department of Curriculum and Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-dr-ng-mau-yuen-eric-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-dr-ng-mau-yuen-eric-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-dr-ng-mau-yuen-eric-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-dr-ng-pun-hon",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "NG Pun Hon",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Faculty, Department of Curriculum and Instruction",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-ng-pun-hon/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-ng-pun-hon/",
+      "summary": "官网研究方向/简介：Faculty, Department of Curriculum and Instruction, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-dr-ng-pun-hon-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-dr-ng-pun-hon-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-dr-ng-pun-hon-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Curriculum and Instruction（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-dr-shiu-wing-hoi-cathy",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "SHIU Wing Hoi, Cathy",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-shiu-wing-hoi-cathy/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-shiu-wing-hoi-cathy/",
+      "summary": "官网研究方向/简介：Dr. Shiu Wing Hoi Cathy is a Lecturer of Curriculum and Instruction at The Chinese University of Hong Kong (CUHK). She formerly served as English language teacher and level coordinator in primary and secondary schools, part-time instructor…",
+      "researchKeywords": [
+        "Dr. Shiu Wing Hoi Cathy is a Lecturer of Curriculum",
+        "level coordinator in primary"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-dr-shiu-wing-hoi-cathy-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-dr-shiu-wing-hoi-cathy-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-dr-shiu-wing-hoi-cathy-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-dr-sze-man-man-paul",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "SZE Man Man, Paul",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Faculty, Department of Curriculum and Instruction",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-sze-man-man-paul/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/dr-sze-man-man-paul/",
+      "summary": "官网研究方向/简介：Faculty, Department of Curriculum and Instruction, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-dr-sze-man-man-paul-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-dr-sze-man-man-paul-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-dr-sze-man-man-paul-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Curriculum and Instruction（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-eric-cheung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "CHEUNG Ho Yin, Eric",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Faculty, Department of Curriculum and Instruction",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/eric-cheung/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/eric-cheung/",
+      "summary": "官网研究方向/简介：Faculty, Department of Curriculum and Instruction, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-eric-cheung-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-eric-cheung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-eric-cheung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Curriculum and Instruction（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-feed",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Faculties",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Faculty, Department of Curriculum and Instruction",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/feed/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/feed/",
+      "summary": "官网研究方向/简介：Faculty, Department of Curriculum and Instruction, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-feed-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-feed-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-feed-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Curriculum and Instruction（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-mr-tang-jiangpeng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "TANG Jiangpeng",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Faculty, Department of Curriculum and Instruction",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/mr-tang-jiangpeng/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/mr-tang-jiangpeng/",
+      "summary": "官网研究方向/简介：Faculty, Department of Curriculum and Instruction, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-mr-tang-jiangpeng-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-mr-tang-jiangpeng-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-mr-tang-jiangpeng-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Curriculum and Instruction（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-ms-leung-ai-kei-annie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "LEUNG Ai Kei, Annie",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/ms-leung-ai-kei-annie/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/ms-leung-ai-kei-annie/",
+      "summary": "官网研究方向/简介：Annie has over 20 years of experience in education, including",
+      "researchKeywords": [
+        "Annie has over 20 years of experience in education",
+        "including"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-ms-leung-ai-kei-annie-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-ms-leung-ai-kei-annie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-ms-leung-ai-kei-annie-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-prof-bai-barry",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "BAI Barry",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-bai-barry/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-bai-barry/",
+      "summary": "官网研究方向/简介：Formerly served as part-time instructor at The Centre for English Language Communication of The National University of Singapore, full-time lecturer at The Language and Communication Centre of Nanyang Technological University, Singapore,…",
+      "researchKeywords": [
+        "full-time lecturer at The Language",
+        "Communication Centre of Nanyang"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-bai-barry-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-bai-barry-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-bai-barry-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-edu-cri-prof-chai-ching-sing",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "CHAI Ching Sing",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-chai-ching-sing/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-chai-ching-sing/",
+      "summary": "官网研究方向/简介：Dr Ching Sing Chai completed his first degree from the National Taiwan University in Chinese Literature. He was sponsored by the Public Service Commission (Singapore) as an oversea scholar and he returned to serve in The Presbyterian High…",
+      "researchKeywords": [
+        "he retu"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-chai-ching-sing-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-chai-ching-sing-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-chai-ching-sing-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-edu-cri-prof-cheung-sin-pui",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "CHEUNG Sin Pui, Derek",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-cheung-sin-pui/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-cheung-sin-pui/",
+      "summary": "官网研究方向/简介：Adjunct Professor, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Adjunct Professor",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-cheung-sin-pui-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-cheung-sin-pui-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-cheung-sin-pui-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-prof-chiu-kin-fung-thomas",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "CHIU Kin Fung, Thomas",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-chiu-kin-fung-thomas/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-chiu-kin-fung-thomas/",
+      "summary": "官网研究方向/简介：Thomas Chiu is a Professor of AI Education in the Department of Curriculum and Instruction at The Chinese University of Hong Kong (CUHK). He also serves as Director of Centre for Learning Enhancement and Research, Associate Director of two…",
+      "researchKeywords": [
+        "Department of Curriculum and Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-chiu-kin-fung-thomas-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-chiu-kin-fung-thomas-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-chiu-kin-fung-thomas-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-edu-cri-prof-dai-yun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "DAI Yun",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-dai-yun/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-dai-yun/",
+      "summary": "官网研究方向/简介：Dr. Yun Dai received her B.A. from Peking University and her Ph.D. from the University of California, Santa Barbara. Before joining The Chinese University of Hong Kong, she was a Postdoctoral Fellow in engineering education at the Viterbi…",
+      "researchKeywords": [
+        "Dr. Yun Dai received her B.A. from Peking University",
+        "her Ph.D. from the University of California",
+        "she was a Postdoctoral Fellow i"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-dai-yun-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-dai-yun-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-dai-yun-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-edu-cri-prof-guo-kai",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "GUO Kai",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-guo-kai/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-guo-kai/",
+      "summary": "官网研究方向/简介：Prof. GUO Kai’s research interests include technology-enhanced language learning, computer-supported collaborative learning, artificial intelligence in education, and digital gamification. He investigates how new technologies are…",
+      "researchKeywords": [
+        "computer-supported collaborative learning",
+        "artificial intelligence in education",
+        "digital gamification. He investig"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-guo-kai-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-guo-kai-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-guo-kai-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-edu-cri-prof-jiang-kai",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "JIANG Kai",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-jiang-kai/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-jiang-kai/",
+      "summary": "官网研究方向/简介：Adjunct Professor, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Adjunct Professor",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-jiang-kai-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-jiang-kai-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-jiang-kai-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-prof-jong-siu-yung-morris",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "JONG Siu Yung, Morris",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Chairperson & Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-jong-siu-yung-morris/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-jong-siu-yung-morris/",
+      "summary": "官网研究方向/简介：Professor Jong’s research interests span learning sciences and technologies, as well as pedagogies for technology-enhanced learning. The courses he teaches include Subject Curriculum",
+      "researchKeywords": [
+        "Professor Jong’s research interests span learning sciences",
+        "technologies"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-jong-siu-yung-morris-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-jong-siu-yung-morris-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-jong-siu-yung-morris-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-edu-cri-prof-lam-chi-chung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "LAM Chi Chung",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lam-chi-chung/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lam-chi-chung/",
+      "summary": "官网研究方向/简介：Adjunct Professor, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Adjunct Professor",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-lam-chi-chung-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-lam-chi-chung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-lam-chi-chung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-prof-lau-kit-ling-dinky",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "LAU Kit Ling, Dinky",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lau-kit-ling-dinky/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lau-kit-ling-dinky/",
+      "summary": "官网研究方向/简介：Professor Dinky Lau is an experienced scholar and educator in Chinese language education in Hong Kong. Currently, she holds a position as a Professor in the Department of Curriculum and Instruction at the Chinese University of Hong Kong.…",
+      "researchKeywords": [
+        "Professor Dinky Lau is an experienced scholar",
+        "Instruction at"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-lau-kit-ling-dinky-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-lau-kit-ling-dinky-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-lau-kit-ling-dinky-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-edu-cri-prof-law-huk-yuen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "LAW Huk Yuen",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Adjunct Assistant Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-law-huk-yuen/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-law-huk-yuen/",
+      "summary": "官网研究方向/简介：Adjunct Assistant Professor, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Adjunct Assistant Professor",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-law-huk-yuen-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-law-huk-yuen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-law-huk-yuen-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Assistant Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-prof-lee-kit-bing-icy",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "LEE Kit Bing, Icy",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Emeritus Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lee-kit-bing-icy/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-lee-kit-bing-icy/",
+      "summary": "官网研究方向/简介：Emeritus Professor, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Emeritus Professor",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-lee-kit-bing-icy-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-lee-kit-bing-icy-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-lee-kit-bing-icy-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Emeritus Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-prof-leung-kit-ying-suzannie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "LEUNG Kit Ying, Suzannie",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-leung-kit-ying-suzannie/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-leung-kit-ying-suzannie/",
+      "summary": "官网研究方向/简介：Associate Professor, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Associate Professor",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-leung-kit-ying-suzannie-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-leung-kit-ying-suzannie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-leung-kit-ying-suzannie-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-edu-cri-prof-leung-yuk-lun-allen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "LEUNG Yuk Lun, Allen",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-leung-yuk-lun-allen/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-leung-yuk-lun-allen/",
+      "summary": "官网研究方向/简介：Adjunct Professor, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Adjunct Professor",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-leung-yuk-lun-allen-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-leung-yuk-lun-allen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-leung-yuk-lun-allen-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-prof-man-yee-fun-evelyn",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "MAN Yee Fun, Evelyn",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Adjunct Associate Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-man-yee-fun-evelyn/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-man-yee-fun-evelyn/",
+      "summary": "官网研究方向/简介：Adjunct Associate Professor, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Adjunct Associate Professor",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-man-yee-fun-evelyn-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-man-yee-fun-evelyn-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-man-yee-fun-evelyn-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Associate Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-prof-ng-oi-lam",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "NG Oi Lam",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-ng-oi-lam/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-ng-oi-lam/",
+      "summary": "官网研究方向/简介：Dr. Oi-Lam Ng earned her PhD in Mathematics Education at Simon Fraser University. She began her career as a high-school Mathematics teacher in Vancouver, Canada, where she completed a BA in Mathematics (First Class graduate), and an MEd in…",
+      "researchKeywords": [
+        "Canada",
+        "where she completed a BA in Mathematic"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-ng-oi-lam-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-ng-oi-lam-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-ng-oi-lam-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-edu-cri-prof-peng-yue",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "PENG Yue",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-peng-yue/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-peng-yue/",
+      "summary": "官网研究方向/简介：Dr. Yue (Luna) Peng is an Assistant Professor of Chinese Language Education at the Department of Curriculum and Instruction at the Chinese University of Hong Kong (CUHK). She holds a Ph.D. in Education from Queen’s University in Canada.…",
+      "researchKeywords": [
+        "Department of Curriculum and Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-peng-yue-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-peng-yue-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-peng-yue-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-edu-cri-prof-ronnel-b-king",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Ronnel B. KING",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-ronnel-b-king/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-ronnel-b-king/",
+      "summary": "官网研究方向/简介：Associate Professor, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Associate Professor",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-ronnel-b-king-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-ronnel-b-king-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-ronnel-b-king-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-edu-cri-prof-scott-aubrey",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "Scott AUBREY",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-scott-aubrey/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-scott-aubrey/",
+      "summary": "官网研究方向/简介：Scott received his Ph.D. in Applied Linguistics from the University of Auckland in 2016. He is currently the Programme Coordinator of the Bachelor of Arts (English Studies) and Bachelor of Education (English Language Education) Double…",
+      "researchKeywords": [
+        "Bachelor of Education ("
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-scott-aubrey-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-scott-aubrey-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-scott-aubrey-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-edu-cri-prof-shang-jun-jie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "SHANG Junjie",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Adjunct Associate Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-shang-jun-jie/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-shang-jun-jie/",
+      "summary": "官网研究方向/简介：Adjunct Associate Professor, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Adjunct Associate Professor",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-shang-jun-jie-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-shang-jun-jie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-shang-jun-jie-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Associate Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-prof-tsang-wai-chung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "TSANG Wai Chung, Arthur",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-tsang-wai-chung/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-tsang-wai-chung/",
+      "summary": "官网研究方向/简介：Foreign language exposure beyond the classroom Foreign language listening (especially listening motivation; types of listening) Students’ emotions, experiences, motivation (especially in relation to expectancy-value theory), perceptions,…",
+      "researchKeywords": [
+        "types of listening) Students’ emotions",
+        "experiences",
+        "motivation (especially in relation to e"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-tsang-wai-chung-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-tsang-wai-chung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-tsang-wai-chung-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-edu-cri-prof-wan-wai-yan-sally",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "WAN Wai Yan, Sally",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wan-wai-yan-sally/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wan-wai-yan-sally/",
+      "summary": "官网研究方向/简介：Prof. Wan served as a teacher, English panel head, department head and curriculum officer in a primary school and a through-train school in Hong Kong. She actively initiates and participates in a range of international collaboration…",
+      "researchKeywords": [
+        "Prof. Wan served as a teacher",
+        "English panel head",
+        "department head",
+        "curriculum officer in a primary school",
+        "a through-train school in Hong Kong. She actively initiates"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-wan-wai-yan-sally-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-wan-wai-yan-sally-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-wan-wai-yan-sally-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-edu-cri-prof-wang-deliang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "WANG Deliang",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wang-deliang/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wang-deliang/",
+      "summary": "官网研究方向/简介：AI in STEM and language education, educational data mining, learning analytics, explainable AI, discourse analysis, teacher professional development, educational equity, text-to-video/music/image/VR Academic Service Editorial Board Member:…",
+      "researchKeywords": [
+        "AI in STEM",
+        "language education",
+        "educational data mining",
+        "learning analytics",
+        "explainable AI"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-wang-deliang-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-wang-deliang-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-wang-deliang-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-edu-cri-prof-wong-hin-wah",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "WONG Hin Wah",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wong-hin-wah/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wong-hin-wah/",
+      "summary": "官网研究方向/简介：Adjunct Professor, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Adjunct Professor",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-wong-hin-wah-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-wong-hin-wah-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-wong-hin-wah-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-prof-wong-yu-ka-gary",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "WONG Yu Ka, Gary",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Adjunct Associate Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wong-yu-ka-gary/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-wong-yu-ka-gary/",
+      "summary": "官网研究方向/简介：Adjunct Associate Professor, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Adjunct Associate Professor",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-wong-yu-ka-gary-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-wong-yu-ka-gary-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-wong-yu-ka-gary-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Associate Professor（具体硕博指导资格须以学院及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-edu-cri-prof-yin-hong-biao",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "YIN Hongbiao",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-yin-hong-biao/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-yin-hong-biao/",
+      "summary": "官网研究方向/简介：Formerly served as Research Associate in Centre for University and School Partnership, and Postdoctoral Fellow, Instructor I, Assistant and Associate Professor in Department of Curriculum and Instruction, CUHK.",
+      "researchKeywords": [
+        "School Partnership",
+        "Postdoctoral Fellow",
+        "Instructor I",
+        "Assistant",
+        "Associate Professor in Department of Curriculum"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-yin-hong-biao-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-yin-hong-biao-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-yin-hong-biao-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-edu-cri-prof-zhou-sihan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "ZHOU Sihan",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-zhou-sihan/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/prof-zhou-sihan/",
+      "summary": "官网研究方向/简介：Sihan Zhou is an Assistant Professor of Curriculum and Instruction at the Chinese University of Hong Kong (CUHK). She formerly served as Tutor of Applied Linguistics at the University of Oxford, Lecturer at the CUHK English Language",
+      "researchKeywords": [
+        "Sihan Zhou is an Assistant Professor of Curriculum",
+        "Lectu"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-prof-zhou-sihan-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-prof-zhou-sihan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-prof-zhou-sihan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-edu-cri-shiny-lau",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-3"
+      ],
+      "name": "LAU Ching, Shiny",
+      "department": "教育学院 · 课程与教学学系（Department of Curriculum and Instruction）",
+      "directoryRole": "Faculty, Department of Curriculum and Instruction",
+      "profileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/shiny-lau/",
+      "reviewedProfileUrl": "https://www.fed.cuhk.edu.hk/cri/faculty/shiny-lau/",
+      "summary": "官网研究方向/简介：Faculty, Department of Curriculum and Instruction, Department of Curriculum and Instruction",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Curriculum",
+        "Instruction"
+      ],
+      "topics": [
+        "教育学"
+      ],
+      "sourceIds": [
+        "cuhk-edu-cri-shiny-lau-profile-20261204",
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-edu-cri-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-edu-cri-shiny-lau-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-edu-cri-shiny-lau-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Curriculum and Instruction（具体硕博指导资格须以学院及研究生院确认为准）。"
+    }
+  ],
+  "facultyUpdates": []
+}
