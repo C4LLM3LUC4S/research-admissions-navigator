@@ -4591,6 +4591,14 @@ def build_catalog():
     }
     add_unit_followups(catalog, cuhk_recovered)
 
+    gz_units = load("hkustgz-unit-entrances-20261203.json")
+    gz_overview = next(row for row in catalog["academicCoverage"] if row["universityId"] == "hkustgz")
+    assert {row["url"] for row in gz_units["followups"]} <= {
+        child["url"] for unit in gz_overview["units"] if unit["id"] in gz_units["collegeUnitIds"]
+        for child in unit["children"] if child["entryBodyStatus"] in {"not_read", "access_failed"}
+    }
+    add_unit_followups(catalog, gz_units)
+
     return catalog
 
 
