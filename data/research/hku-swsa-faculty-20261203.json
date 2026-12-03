@@ -1,0 +1,1905 @@
+{
+  "collegeUnitId": "hku-10",
+  "sources": [
+    {
+      "id": "hku-swsa-faculty-dir-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/",
+      "title": "港大社会工作及社会行政学系 · Faculty Members 名录",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a46a378f54b900e9552d734218923f185e5c504e098ac148a345844fea88cfc6",
+      "scope": "学系官网 Faculty Members 页面全部 25 位教授系列教职人员（6 位教授、5 位副教授、14 位助理教授）。",
+      "claims": [
+        "官网 Faculty Members 页面共列 25 位教授系列教职人员并提供全部 25 个官方个人页入口。"
+      ],
+      "knownIssues": [
+        "名录列名不自动证明研究型硕博指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://web.socialwork.hku.hk/faculty-members/prof-lou-w-q-vivian/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-ho-t-h-rainbow-2/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-lum-y-s-terry-2/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-ng-siu-man/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-tse-s-k-samson/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-yip-s-f-paul/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-cheryl-h-k-chui/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-emery-clifton/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-huang-y-t/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-law-y-w-frances/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-wong-w-c-paul/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-cao-y-sally/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-chai-lei/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-cheung-h-n-amy/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-cheung-siu-leung-ethan/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-eddie-s-k-chong/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-ding-xuejie/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-gao-jian/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-juyeon-lee/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-lee-yong-gun/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-li-k-w-carrie/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-li-yanjuan/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-lu-peiyi/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-lu-shiyu/",
+        "https://web.socialwork.hku.hk/faculty-members/prof-peng-chenhong/"
+      ]
+    },
+    {
+      "id": "hku-swsa-vivian-lou-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-lou-w-q-vivian/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lou-w-q-vivian/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lou-w-q-vivian/",
+      "title": "港大 SWSA · LOU, W. Q. Vivian 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "005d6d4e632d10fcd2709d9db0ba1855f7c927b8eb6c32ebde15444f789d97b6",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Si Yuan Professor in Health and Social Work; Professor & Head of Department；研究家庭老年学、老年社会工作及失智症与失能长者的家庭照护。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-rainbow-ho-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-ho-t-h-rainbow-2/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-ho-t-h-rainbow-2/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-ho-t-h-rainbow-2/",
+      "title": "港大 SWSA · HO, T. H. Rainbow 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "23372e2904d6be11189b48bb2d6a83475c75cfb2fc23635bdedb263f3714887b",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Professor; Director, Centre on Behavioral Health；研究行为健康、表达性艺术治疗及身心健康干预。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-terry-lum-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-lum-y-s-terry-2/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lum-y-s-terry-2/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lum-y-s-terry-2/",
+      "title": "港大 SWSA · LUM, Y. S. Terry 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "db7a7e4358501c1e2ea0a5456204f63a9a7410248b251ccbb5415cd59d875c7d",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Henry G. Leong Professor in Social Work and Social Administration; Professor；研究老龄化、长期照护体系、老年心理健康与社区嵌入式养老服务。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-siu-man-ng-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-ng-siu-man/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-ng-siu-man/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-ng-siu-man/",
+      "title": "港大 SWSA · NG, Siu Man 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0da6519747b02756838b00e7462cf17f3af8e77c1aaebc98bef1228e49b4f4a0",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Professor；研究精神健康社会工作、文化与心理障碍、中医郁证心理构念及家庭情绪表达。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-samson-tse-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-tse-s-k-samson/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-tse-s-k-samson/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-tse-s-k-samson/",
+      "title": "港大 SWSA · TSE, S. K. Samson 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ff5a94b4d93a724f6c1c1b6daf26872329ed17c0fa427835c5021a78917f70b2",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Professor of Mental Health; Deputy Department Head; Associate Dean (Undergraduate Education)；研究精神健康、心理康复与社会工作教育。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-paul-yip-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-yip-s-f-paul/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-yip-s-f-paul/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-yip-s-f-paul/",
+      "title": "港大 SWSA · YIP, S. F. Paul 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "09007ffeab3fedd042198a81f990876c9c1fedd111040d71629ad8eecfc0e484",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Chair Professor of Population Health; Director, HKJC Centre for Suicide Research and Prevention；研究人口健康、自杀预防与干预及在线情绪支持平台。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-cheryl-chui-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-cheryl-h-k-chui/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cheryl-h-k-chui/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cheryl-h-k-chui/",
+      "title": "港大 SWSA · CHUI, Cheryl H. K. 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fa680f827834dbcac64546bd95186d48a99da5fffeb7017788603fcc5dbc30db",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Associate Professor; Assistant Dean (Student Enrichment)；研究社会创新、社会企业及非营利组织的组织与政策机制。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-clifton-emery-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-emery-clifton/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-emery-clifton/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-emery-clifton/",
+      "title": "港大 SWSA · EMERY, Clifton 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e2b4dd148c5638fc55d9357c0a593473b9e4a552ec93d9a2297267305973bdf9",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Associate Professor；结合社会工作与统计方法研究权力不对等情境下的冲突与家庭暴力虐待问题。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-yu-te-huang-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-huang-y-t/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-huang-y-t/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-huang-y-t/",
+      "title": "港大 SWSA · HUANG, Yu-Te 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "522ee16537b1e535943c7589a877e46d1234d37d0b78c342dffcd612df079bcf",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Associate Professor；研究青少年心理健康、性与性别少数群体青年及移民心理福祉。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-frances-law-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-law-y-w-frances/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-law-y-w-frances/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-law-y-w-frances/",
+      "title": "港大 SWSA · LAW, Y. W. Frances 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b557aeffc797becd780c32481d1a083c45d5b472e9fe8804ce71a4d2485d76a7",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Associate Professor；研究弱势群体社区干预方案，涵盖自杀自伤、药物滥用、贫困居住与网络欺凌。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-paul-wong-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-wong-w-c-paul/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-wong-w-c-paul/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-wong-w-c-paul/",
+      "title": "港大 SWSA · WONG, W. C. Paul 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0ed2261cf81f389ca33fd31b6b3e887ab68d1a13bdf364c98480be1d2de5691e",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Associate Professor; Registered Clinical Psychologist；研究自杀预防、临床心理学及精神健康促进与实践。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-sally-cao-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-cao-y-sally/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cao-y-sally/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cao-y-sally/",
+      "title": "港大 SWSA · CAO, Yuan (Sally) 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ecf5af6817f266898df0ff727a2146a5367845c986d5e83f99ccb8b6ba63177d",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Assistant Professor；研究全生命周期心理健康（不确定性不耐受、情绪调节）及社会认知与孤独感。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-lei-chai-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-chai-lei/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-chai-lei/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-chai-lei/",
+      "title": "港大 SWSA · CHAI, Lei 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "89f73ded6d667118c119c29827be9858fc7804e3edf02c7763d6a1c97238173d",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Assistant Professor；研究生命历程中的健康与心理健康不平等，以及经济困境与食物不安全对心理健康的影响。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-amy-cheung-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-cheung-h-n-amy/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cheung-h-n-amy/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cheung-h-n-amy/",
+      "title": "港大 SWSA · CHEUNG, H. N. Amy 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7022b4a3f73b93e2d4522e49ae806491ce4a97a0b4b85391e684fe38f2246a97",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Assistant Professor；研究人工智能情感支持下的替代性支持与人际关系适应。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-ethan-cheung-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-cheung-siu-leung-ethan/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cheung-siu-leung-ethan/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cheung-siu-leung-ethan/",
+      "title": "港大 SWSA · CHEUNG, Siu Leung Ethan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "99654d9b3ea3729ea61007bc3c3715d1bed573d71ee2e133ff636aaf36faa555",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Assistant Professor；研究居家与社区环境如何影响社区长者（特别是边缘群体长者）的福祉与生活质量。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-eddie-chong-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-eddie-s-k-chong/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-eddie-s-k-chong/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-eddie-s-k-chong/",
+      "title": "港大 SWSA · CHONG, Eddie S. K. 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5f4b1a8fdf2cf28c01b9b3986dc93c6e9056401dd9b2178538903a669789de5f",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Assistant Professor；结合社区心理学与佛教心理学研究慈悲科学、少数群体生活经历、助人过程与辅导教育。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-xuejie-ding-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-ding-xuejie/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-ding-xuejie/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-ding-xuejie/",
+      "title": "港大 SWSA · DING, Xuejie 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "813715b5e8c65b0b3cdc0e5a7f3436b5fbc316ea7a06551dcfdbfaad2e1265f9",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Assistant Professor；研究人口健康、生物人口学健康模式、社会人口学及工作与家庭动态。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-jian-gao-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-gao-jian/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-gao-jian/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-gao-jian/",
+      "title": "港大 SWSA · GAO, Jian 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3a608b0a0d5da13834e409fc42ce6550e603eeb6ba7d978c7fad48666ea12f01",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Assistant Professor；研究计算社会科学、科学学与创新科学、大规模数据复杂社会经济系统及 AI for Science。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-juyeon-lee-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-juyeon-lee/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-juyeon-lee/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-juyeon-lee/",
+      "title": "港大 SWSA · LEE, Juyeon 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "880aa1e3edae2c9c046351c20f1db79e0d229be6272113fa5762e21fbef07cb2",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Assistant Professor；研究儿童发展中的社会不平等及包容公平的儿童成长条件。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-yong-gun-lee-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-lee-yong-gun/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lee-yong-gun/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lee-yong-gun/",
+      "title": "港大 SWSA · LEE, Yong Gun 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "879bba8c4984002a15634332fc5a0af68999527b0e5c973beaeb6572cc894092",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Assistant Professor；研究边缘化群体的健康公平，以及心理社会与数字因素对性少数群体健康的影响。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-carrie-li-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-li-k-w-carrie/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-li-k-w-carrie/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-li-k-w-carrie/",
+      "title": "港大 SWSA · LI, K. W. Carrie 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fe547d9436d6ec653fcf7295572dee4af5d7b825efacd3da069abb224f2c3221",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Assistant Professor；结合定量、定性与实验方法研究跨文化语境下的亲密伴侣暴力与整体福祉。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-yanjuan-li-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-li-yanjuan/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-li-yanjuan/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-li-yanjuan/",
+      "title": "港大 SWSA · LI, Yanjuan 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c9e6534f9663a8436d7ea082db9526ba90e906448c5f3e2200de20af69158887",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Assistant Professor；研究正念干预（MBI）的跨诊断效果与心理作用机制。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-peiyi-lu-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-lu-peiyi/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lu-peiyi/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lu-peiyi/",
+      "title": "港大 SWSA · LU, Peiyi 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dbf85e955ce3f40d929ef771b7416566c697b43b4e612de8eb34e1c3556b2749",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Assistant Professor; Director, MSocSc (Gerontology)；研究老年社会工作、健康差异、老龄化社会福利政策与定量研究方法。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-tracy-lu-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-lu-shiyu/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lu-shiyu/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lu-shiyu/",
+      "title": "港大 SWSA · LU, S. Y. Tracy 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e307db3d134b8667edeb37cbca6736b65eb78d717d32be8677d5e4544f9ebb68",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Assistant Professor；研究健康老龄化、晚年健康的社会决定因素、长期照护体系与社区养老方案。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-swsa-chenhong-peng-profile-20261203",
+      "url": "https://web.socialwork.hku.hk/faculty-members/prof-peng-chenhong/",
+      "originalUrl": "https://web.socialwork.hku.hk/faculty-members/prof-peng-chenhong/",
+      "retrievedUrl": "https://web.socialwork.hku.hk/faculty-members/prof-peng-chenhong/",
+      "title": "港大 SWSA · PENG, Chenhong 官方个人页",
+      "checkedAt": "2026-12-03",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "36ebcd563cfd73360c89ed4551489292a2783652d6c72d7bc52481fc32849668",
+      "scope": "学系官方个人页列出的任职及研究简介。",
+      "claims": [
+        "Assistant Professor；研究面向贫困及弱势群体的社会救助与住房政策、政策执行及公众政策偏好。"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hku-swsa-faculty",
+      "universityId": "hku",
+      "unit": "社会工作及社会行政学系 · Faculty Members",
+      "url": "https://web.socialwork.hku.hk/faculty-members/",
+      "sourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "学系官网 Faculty Members 页面 25 位教授系列教职人员已完整列入并全部正文核读；兼任及访问人员另待核。",
+      "profileLinksObserved": 25,
+      "census": {
+        "observedTotal": 25,
+        "profilesRead": 25,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "LOU, W. Q. Vivian",
+            "directoryPosition": "Si Yuan Professor in Health and Social Work; Professor & Head of Department",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lou-w-q-vivian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-vivian-lou-profile-20261203",
+            "facultyId": "hku-swsa-vivian-lou"
+          },
+          {
+            "name": "HO, T. H. Rainbow",
+            "directoryPosition": "Professor; Director, Centre on Behavioral Health",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-ho-t-h-rainbow-2/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-rainbow-ho-profile-20261203",
+            "facultyId": "hku-swsa-rainbow-ho"
+          },
+          {
+            "name": "LUM, Y. S. Terry",
+            "directoryPosition": "Henry G. Leong Professor in Social Work and Social Administration; Professor",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lum-y-s-terry-2/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-terry-lum-profile-20261203",
+            "facultyId": "hku-swsa-terry-lum"
+          },
+          {
+            "name": "NG, Siu Man",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-ng-siu-man/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-siu-man-ng-profile-20261203",
+            "facultyId": "hku-swsa-siu-man-ng"
+          },
+          {
+            "name": "TSE, S. K. Samson",
+            "directoryPosition": "Professor of Mental Health; Deputy Department Head; Associate Dean (Undergraduate Education)",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-tse-s-k-samson/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-samson-tse-profile-20261203",
+            "facultyId": "hku-swsa-samson-tse"
+          },
+          {
+            "name": "YIP, S. F. Paul",
+            "directoryPosition": "Chair Professor of Population Health; Director, HKJC Centre for Suicide Research and Prevention",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-yip-s-f-paul/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-paul-yip-profile-20261203",
+            "facultyId": "hku-swsa-paul-yip"
+          },
+          {
+            "name": "CHUI, Cheryl H. K.",
+            "directoryPosition": "Associate Professor; Assistant Dean (Student Enrichment)",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cheryl-h-k-chui/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-cheryl-chui-profile-20261203",
+            "facultyId": "hku-swsa-cheryl-chui"
+          },
+          {
+            "name": "EMERY, Clifton",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-emery-clifton/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-clifton-emery-profile-20261203",
+            "facultyId": "hku-swsa-clifton-emery"
+          },
+          {
+            "name": "HUANG, Yu-Te",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-huang-y-t/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-yu-te-huang-profile-20261203",
+            "facultyId": "hku-swsa-yu-te-huang"
+          },
+          {
+            "name": "LAW, Y. W. Frances",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-law-y-w-frances/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-frances-law-profile-20261203",
+            "facultyId": "hku-swsa-frances-law"
+          },
+          {
+            "name": "WONG, W. C. Paul",
+            "directoryPosition": "Associate Professor; Registered Clinical Psychologist",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-wong-w-c-paul/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-paul-wong-profile-20261203",
+            "facultyId": "hku-swsa-paul-wong"
+          },
+          {
+            "name": "CAO, Yuan (Sally)",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cao-y-sally/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-sally-cao-profile-20261203",
+            "facultyId": "hku-swsa-sally-cao"
+          },
+          {
+            "name": "CHAI, Lei",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-chai-lei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-lei-chai-profile-20261203",
+            "facultyId": "hku-swsa-lei-chai"
+          },
+          {
+            "name": "CHEUNG, H. N. Amy",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cheung-h-n-amy/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-amy-cheung-profile-20261203",
+            "facultyId": "hku-swsa-amy-cheung"
+          },
+          {
+            "name": "CHEUNG, Siu Leung Ethan",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cheung-siu-leung-ethan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-ethan-cheung-profile-20261203",
+            "facultyId": "hku-swsa-ethan-cheung"
+          },
+          {
+            "name": "CHONG, Eddie S. K.",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-eddie-s-k-chong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-eddie-chong-profile-20261203",
+            "facultyId": "hku-swsa-eddie-chong"
+          },
+          {
+            "name": "DING, Xuejie",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-ding-xuejie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-xuejie-ding-profile-20261203",
+            "facultyId": "hku-swsa-xuejie-ding"
+          },
+          {
+            "name": "GAO, Jian",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-gao-jian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-jian-gao-profile-20261203",
+            "facultyId": "hku-swsa-jian-gao"
+          },
+          {
+            "name": "LEE, Juyeon",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-juyeon-lee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-juyeon-lee-profile-20261203",
+            "facultyId": "hku-swsa-juyeon-lee"
+          },
+          {
+            "name": "LEE, Yong Gun",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lee-yong-gun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-yong-gun-lee-profile-20261203",
+            "facultyId": "hku-swsa-yong-gun-lee"
+          },
+          {
+            "name": "LI, K. W. Carrie",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-li-k-w-carrie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-carrie-li-profile-20261203",
+            "facultyId": "hku-swsa-carrie-li"
+          },
+          {
+            "name": "LI, Yanjuan",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-li-yanjuan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-yanjuan-li-profile-20261203",
+            "facultyId": "hku-swsa-yanjuan-li"
+          },
+          {
+            "name": "LU, Peiyi",
+            "directoryPosition": "Assistant Professor; Director, MSocSc (Gerontology)",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lu-peiyi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-peiyi-lu-profile-20261203",
+            "facultyId": "hku-swsa-peiyi-lu"
+          },
+          {
+            "name": "LU, S. Y. Tracy",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lu-shiyu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-tracy-lu-profile-20261203",
+            "facultyId": "hku-swsa-tracy-lu"
+          },
+          {
+            "name": "PENG, Chenhong",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-peng-chenhong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-swsa-chenhong-peng-profile-20261203",
+            "facultyId": "hku-swsa-chenhong-peng"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "社会工作及社会行政学系 · Faculty Members",
+      "url": "https://web.socialwork.hku.hk/faculty-members/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "scopeNote": "25 位教授系列教职人员已全部核读官方个人页并入库；不推断指导资格与当期名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hku-swsa-vivian-lou",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LOU, W. Q. Vivian",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Si Yuan Professor in Health and Social Work; Professor & Head of Department",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lou-w-q-vivian/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lou-w-q-vivian/",
+      "summary": "研究家庭老年学、老年社会工作及失智症与失能长者的家庭照护。",
+      "researchKeywords": [
+        "Family gerontology",
+        "Gerontological social work",
+        "Dementia caregiving",
+        "Older adults",
+        "家庭老年学",
+        "老年社会工作",
+        "失智症照护"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-swsa-vivian-lou-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-vivian-lou-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-vivian-lou-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-rainbow-ho",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "HO, T. H. Rainbow",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Professor; Director, Centre on Behavioral Health",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-ho-t-h-rainbow-2/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-ho-t-h-rainbow-2/",
+      "summary": "研究行为健康、表达性艺术治疗及身心健康干预。",
+      "researchKeywords": [
+        "Behavioral health",
+        "Expressive arts therapy",
+        "Mind-body intervention",
+        "行为健康",
+        "表达性艺术治疗",
+        "身心健康"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-swsa-rainbow-ho-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-rainbow-ho-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-rainbow-ho-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-terry-lum",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LUM, Y. S. Terry",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Henry G. Leong Professor in Social Work and Social Administration; Professor",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lum-y-s-terry-2/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lum-y-s-terry-2/",
+      "summary": "研究老龄化、长期照护体系、老年心理健康与社区嵌入式养老服务。",
+      "researchKeywords": [
+        "Aging",
+        "Long-term care",
+        "Geriatric mental health",
+        "Retirement economics",
+        "老龄化",
+        "长期照护",
+        "老年心理健康"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-swsa-terry-lum-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-terry-lum-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-terry-lum-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-siu-man-ng",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "NG, Siu Man",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-ng-siu-man/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-ng-siu-man/",
+      "summary": "研究精神健康社会工作、文化与心理障碍、中医郁证心理构念及家庭情绪表达。",
+      "researchKeywords": [
+        "Mental health social work",
+        "Mental disorders and culture",
+        "Chinese medicine stagnation syndrome",
+        "Family expressed emotion",
+        "精神健康社会工作",
+        "跨文化心理健康"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-swsa-siu-man-ng-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-siu-man-ng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-siu-man-ng-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-samson-tse",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "TSE, S. K. Samson",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Professor of Mental Health; Deputy Department Head; Associate Dean (Undergraduate Education)",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-tse-s-k-samson/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-tse-s-k-samson/",
+      "summary": "研究精神健康、心理康复与社会工作教育。",
+      "researchKeywords": [
+        "Mental health",
+        "Mental health recovery",
+        "Social work",
+        "精神健康",
+        "心理康复"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-swsa-samson-tse-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-samson-tse-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-samson-tse-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-paul-yip",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "YIP, S. F. Paul",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Chair Professor of Population Health; Director, HKJC Centre for Suicide Research and Prevention",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-yip-s-f-paul/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-yip-s-f-paul/",
+      "summary": "研究人口健康、自杀预防与干预及在线情绪支持平台。",
+      "researchKeywords": [
+        "Population health",
+        "Suicide prevention",
+        "Online emotional support",
+        "Public health",
+        "人口健康",
+        "自杀预防",
+        "在线情绪支持"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-swsa-paul-yip-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-paul-yip-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-paul-yip-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-cheryl-chui",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "CHUI, Cheryl H. K.",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Associate Professor; Assistant Dean (Student Enrichment)",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cheryl-h-k-chui/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cheryl-h-k-chui/",
+      "summary": "研究社会创新、社会企业及非营利组织的组织与政策机制。",
+      "researchKeywords": [
+        "Social innovation",
+        "Social entrepreneurship",
+        "Nonprofit organizations",
+        "Social policy",
+        "社会创新",
+        "社会企业",
+        "非营利组织"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "经济与管理"
+      ],
+      "sourceIds": [
+        "hku-swsa-cheryl-chui-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-cheryl-chui-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-cheryl-chui-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-clifton-emery",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "EMERY, Clifton",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-emery-clifton/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-emery-clifton/",
+      "summary": "结合社会工作与统计方法研究权力不对等情境下的冲突与家庭暴力虐待问题。",
+      "researchKeywords": [
+        "Conflict resolution",
+        "Family violence and abuse",
+        "Quantitative social work",
+        "Statistics",
+        "冲突与暴力",
+        "定量社会工作"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "数学与统计"
+      ],
+      "sourceIds": [
+        "hku-swsa-clifton-emery-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-clifton-emery-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-clifton-emery-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-yu-te-huang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "HUANG, Yu-Te",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-huang-y-t/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-huang-y-t/",
+      "summary": "研究青少年心理健康、性与性别少数群体青年及移民心理福祉。",
+      "researchKeywords": [
+        "Adolescent mental health",
+        "Sexual and gender minority youth",
+        "Immigrant well-being",
+        "青少年心理健康",
+        "性少数青年"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-swsa-yu-te-huang-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-yu-te-huang-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-yu-te-huang-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-frances-law",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LAW, Y. W. Frances",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-law-y-w-frances/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-law-y-w-frances/",
+      "summary": "研究弱势群体社区干预方案，涵盖自杀自伤、药物滥用、贫困居住与网络欺凌。",
+      "researchKeywords": [
+        "Community-based interventions",
+        "Suicide and self-harm",
+        "Substance abuse",
+        "Poverty and housing",
+        "Cyberbullying",
+        "社区干预",
+        "弱势群体",
+        "网络欺凌"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-swsa-frances-law-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-frances-law-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-frances-law-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-paul-wong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "WONG, W. C. Paul",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Associate Professor; Registered Clinical Psychologist",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-wong-w-c-paul/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-wong-w-c-paul/",
+      "summary": "研究自杀预防、临床心理学及精神健康促进与实践。",
+      "researchKeywords": [
+        "Suicide prevention",
+        "Clinical psychology",
+        "Mental health promotion",
+        "自杀预防",
+        "临床心理学",
+        "精神健康促进"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-swsa-paul-wong-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-paul-wong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-paul-wong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-sally-cao",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "CAO, Yuan (Sally)",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cao-y-sally/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cao-y-sally/",
+      "summary": "研究全生命周期心理健康（不确定性不耐受、情绪调节）及社会认知与孤独感。",
+      "researchKeywords": [
+        "Emotion regulation",
+        "Intolerance of uncertainty",
+        "Social cognition",
+        "Loneliness",
+        "Lifespan mental health",
+        "情绪调节",
+        "社会认知",
+        "孤独感"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-swsa-sally-cao-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-sally-cao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-sally-cao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-lei-chai",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "CHAI, Lei",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-chai-lei/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-chai-lei/",
+      "summary": "研究生命历程中的健康与心理健康不平等，以及经济困境与食物不安全对心理健康的影响。",
+      "researchKeywords": [
+        "Health disparities",
+        "Mental health disparities",
+        "Life course",
+        "Economic hardship",
+        "Food insecurity",
+        "健康不平等",
+        "生命历程",
+        "心理健康"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-swsa-lei-chai-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-lei-chai-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-lei-chai-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-amy-cheung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "CHEUNG, H. N. Amy",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cheung-h-n-amy/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cheung-h-n-amy/",
+      "summary": "研究人工智能情感支持下的替代性支持与人际关系适应。",
+      "researchKeywords": [
+        "AI emotional support",
+        "Surrogate support",
+        "Relational adaptation",
+        "Human-AI relationships",
+        "人工智能情感支持",
+        "人机关系"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "人机交互",
+        "人工智能"
+      ],
+      "sourceIds": [
+        "hku-swsa-amy-cheung-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-amy-cheung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-amy-cheung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-ethan-cheung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "CHEUNG, Siu Leung Ethan",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cheung-siu-leung-ethan/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-cheung-siu-leung-ethan/",
+      "summary": "研究居家与社区环境如何影响社区长者（特别是边缘群体长者）的福祉与生活质量。",
+      "researchKeywords": [
+        "Home and neighborhood environments",
+        "Community-dwelling older adults",
+        "Aging well-being",
+        "Gerontology",
+        "社区养老",
+        "适老环境",
+        "长者福祉"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "环境与可持续发展"
+      ],
+      "sourceIds": [
+        "hku-swsa-ethan-cheung-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-ethan-cheung-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-ethan-cheung-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-eddie-chong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "CHONG, Eddie S. K.",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-eddie-s-k-chong/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-eddie-s-k-chong/",
+      "summary": "结合社区心理学与佛教心理学研究慈悲科学、少数群体生活经历、助人过程与辅导教育。",
+      "researchKeywords": [
+        "Counselling psychology",
+        "Community psychology",
+        "Compassion science",
+        "Minoritized communities",
+        "Counselling education",
+        "辅导心理学",
+        "社区心理学",
+        "慈悲科学"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-swsa-eddie-chong-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-eddie-chong-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-eddie-chong-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-xuejie-ding",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "DING, Xuejie",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-ding-xuejie/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-ding-xuejie/",
+      "summary": "研究人口健康、生物人口学健康模式、社会人口学及工作与家庭动态。",
+      "researchKeywords": [
+        "Population health",
+        "Biodemography",
+        "Social demography",
+        "Work and family",
+        "人口健康",
+        "生物人口学",
+        "社会人口学"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-swsa-xuejie-ding-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-xuejie-ding-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-xuejie-ding-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-jian-gao",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "GAO, Jian",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-gao-jian/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-gao-jian/",
+      "summary": "研究计算社会科学、科学学与创新科学、大规模数据复杂社会经济系统及 AI for Science。",
+      "researchKeywords": [
+        "Computational social science",
+        "Science of science",
+        "Innovation",
+        "Complex social systems",
+        "AI for science",
+        "计算社会科学",
+        "科学学",
+        "复杂系统"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "人工智能",
+        "数据挖掘"
+      ],
+      "sourceIds": [
+        "hku-swsa-jian-gao-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-jian-gao-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-jian-gao-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-juyeon-lee",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LEE, Juyeon",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-juyeon-lee/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-juyeon-lee/",
+      "summary": "研究儿童发展中的社会不平等及包容公平的儿童成长条件。",
+      "researchKeywords": [
+        "Child development",
+        "Social inequality",
+        "Child welfare",
+        "Inclusive development",
+        "儿童发展",
+        "社会不平等",
+        "儿童福利"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-swsa-juyeon-lee-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-juyeon-lee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-juyeon-lee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-yong-gun-lee",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LEE, Yong Gun",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lee-yong-gun/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lee-yong-gun/",
+      "summary": "研究边缘化群体的健康公平，以及心理社会与数字因素对性少数群体健康的影响。",
+      "researchKeywords": [
+        "Health equity",
+        "Marginalized communities",
+        "Sexual minority health",
+        "Digital health",
+        "健康公平",
+        "边缘群体健康",
+        "数字健康"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-swsa-yong-gun-lee-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-yong-gun-lee-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-yong-gun-lee-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-carrie-li",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LI, K. W. Carrie",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-li-k-w-carrie/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-li-k-w-carrie/",
+      "summary": "结合定量、定性与实验方法研究跨文化语境下的亲密伴侣暴力与整体福祉。",
+      "researchKeywords": [
+        "Intimate partner violence",
+        "Holistic well-being",
+        "Cross-cultural social work",
+        "Mixed methods",
+        "亲密伴侣暴力",
+        "跨文化社会工作"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-swsa-carrie-li-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-carrie-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-carrie-li-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-yanjuan-li",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LI, Yanjuan",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-li-yanjuan/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-li-yanjuan/",
+      "summary": "研究正念干预（MBI）的跨诊断效果与心理作用机制。",
+      "researchKeywords": [
+        "Mindfulness-based interventions",
+        "Applied psychology",
+        "Psychological counselling",
+        "Transdiagnostic mechanisms",
+        "正念干预",
+        "应用心理学",
+        "心理咨询"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-swsa-yanjuan-li-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-yanjuan-li-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-yanjuan-li-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-peiyi-lu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LU, Peiyi",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Assistant Professor; Director, MSocSc (Gerontology)",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lu-peiyi/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lu-peiyi/",
+      "summary": "研究老年社会工作、健康差异、老龄化社会福利政策与定量研究方法。",
+      "researchKeywords": [
+        "Gerontological social work",
+        "Health disparity",
+        "Aging welfare policy",
+        "Quantitative methodology",
+        "老年社会工作",
+        "健康差异",
+        "老龄福利政策"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-swsa-peiyi-lu-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-peiyi-lu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-peiyi-lu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-tracy-lu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LU, S. Y. Tracy",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lu-shiyu/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-lu-shiyu/",
+      "summary": "研究健康老龄化、晚年健康的社会决定因素、长期照护体系与社区养老方案。",
+      "researchKeywords": [
+        "Healthy aging",
+        "Social determinants of health",
+        "Long-term care system",
+        "Community-based solutions",
+        "健康老龄化",
+        "长期照护",
+        "社区养老"
+      ],
+      "topics": [
+        "人文与社会科学",
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-swsa-tracy-lu-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-tracy-lu-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-tracy-lu-profile-20261203"
+        ]
+      }
+    },
+    {
+      "id": "hku-swsa-chenhong-peng",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "PENG, Chenhong",
+      "department": "社会工作及社会行政学系（SWSA）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-peng-chenhong/",
+      "reviewedProfileUrl": "https://web.socialwork.hku.hk/faculty-members/prof-peng-chenhong/",
+      "summary": "研究面向贫困及弱势群体的社会救助与住房政策、政策执行及公众政策偏好。",
+      "researchKeywords": [
+        "Social policy",
+        "Social assistance",
+        "Housing policy",
+        "Poverty",
+        "Policy preferences",
+        "社会政策",
+        "社会救助",
+        "住房政策"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-swsa-chenhong-peng-profile-20261203",
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "directorySourceIds": [
+        "hku-swsa-faculty-dir-20261203"
+      ],
+      "keywordSourceIds": [
+        "hku-swsa-chenhong-peng-profile-20261203"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-swsa-chenhong-peng-profile-20261203"
+        ]
+      }
+    }
+  ]
+}

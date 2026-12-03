@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a65",
-  "stage": "alpha65_hku_ppa_faculty",
+  "version": "0.1.0a66",
+  "stage": "alpha66_hku_swsa_faculty",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-03",
   "working_name": "研向",
@@ -9,15 +9,15 @@
     "universities": 7,
     "programme_or_route_cards": 192,
     "degree_routes": 326,
-    "faculty": 2711,
-    "official_sources": 4532,
+    "faculty": 2736,
+    "official_sources": 4558,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
-    "official_directory_entries": 159,
+    "official_directory_entries": 160,
     "teacher_linked_sources": 963,
-    "total_sources": 5471,
+    "total_sources": 5497,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -502,10 +502,10 @@
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "港大社会科学学院政治与公共行政学系（PPA）常规教职人员名录（Faculty members）全部 20 位教师官方个人页逐一核读并入库。",
-    "保留 16 位教授系列与 4 位讲师/高级讲师的原始任职区分，不推断指导资格与当期招生名额。"
+    "港大社会科学学院社会工作及社会行政学系（SWSA）教授系列名录（Faculty Members）全部 25 位教师官方个人页逐一核读并入库。",
+    "覆盖老龄化与长期照护、精神健康、行为健康、社会政策、计算社会科学及 AI 情感支持等方向，不推断指导资格与当期名额。"
   ],
-  "catalogue_snapshot": "sha256:e2bde2e6464e0ff0b0b5737e4256b2a52a965a6f47156dd5cf71f84965f4fa0b",
+  "catalogue_snapshot": "sha256:0ec6e7088bb70ebc836613d85f049da4c73964633209fb921102608b0ec39e8d",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
