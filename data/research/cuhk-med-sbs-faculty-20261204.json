@@ -1,0 +1,3733 @@
+{
+  "collegeUnitId": "cuhk-6",
+  "sources": [
+    {
+      "id": "cuhk-med-sbs-dir-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/academic-staff/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/academic-staff/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/academic-staff/",
+      "title": "港中文医学院 · 生物医学学院（School of Biomedical Sciences）· 官方教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9a79ccad8038b3cd1132a225a86ac89900950f8ecff62b42008ddd776ab2bfb2",
+      "scope": "医学院 · 生物医学学院（School of Biomedical Sciences）· 官方教职名录全部 72 位教职个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "医学院 · 生物医学学院（School of Biomedical Sciences）· 官方教职名录共含 72 位教职人员，已全部逐页核读。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-cheung-wing-shing-david/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-huang-yongjie-jessie/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-hwang-shui-shan-isabel/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-jesky-robert-george/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-kee-francis/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-lau-sin-nga-ann/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-lau-wing-sze-josephine/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-lee-carol/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-long-xiaohang/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-macedo-rosa-julia/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-malik-anju/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-mullapudi-nandita/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-poon-hong-kit-sam/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-see-yew-hong-christopher/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-shinde-shivani-salil/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-tang-mei-kuen-florence/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wai-sen-mun-maria/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wong-pui-man-molly/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wong-wai-kai/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wu-ka-chun-eymon/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-yeung-hang-mee-po/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-zhou-yuhuan/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-bai-qianqian/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-blocki-anna-maria/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cao-qin-cara/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-hon-fai-vivas/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-leung-franky/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-man-lok-andrew/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-pui-barbara/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-sun-on/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-tak-cheung-anthony/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-wai-yee/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-wood-yee/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chen-yangchao/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheng-sze-lok-alfred/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheung-chi-kwan-vincent/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheung-hoi-hung-albert/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheung-pak-hang-peter/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-feng-bo/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-fok-kin-lam-ellis/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-gao-bo/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-gu-shen-linda/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-hui-xiaoyan-hannah/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-ip-pak-kan-jacque/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-jiang-xiaohua/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-jiang-yangzi/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-ke-ya/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-ko-wing-hu/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-liu-yingjun/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-lu-gang/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-mok-ka-pun-chris/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-poon-ngar-yun-ellen/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-rudd-john-anthony/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-schnupp-wilbert-jan-hendrick/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-sham-mai-har/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-shum-sau-wun-alisa/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-so-hon-cheong/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-stephen-dalton/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tian-xiaoyu/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-to-tsz-leung-t-l/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tong-man-carol/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tsui-kwok-wing-stephen/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tuan-sung-chi-rocky/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wan-chao/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wang-dan-michelle/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wang-wuming/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wang-xinna/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wong-ho-wai-hovy/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-xia-yin/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-yao-xiao-qiang/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-zhao-hui/",
+        "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-zhou-jingying/"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-cheung-wing-shing-david-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-cheung-wing-shing-david/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-cheung-wing-shing-david/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-cheung-wing-shing-david/",
+      "title": "港中文医学院 · 生物医学学院 · CHEUNG Wing Shing David 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9c587aa6c278a14010f9921c6da3b00ca12fdc1ee8a28f56e93d68321d9a647d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-huang-yongjie-jessie-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-huang-yongjie-jessie/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-huang-yongjie-jessie/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-huang-yongjie-jessie/",
+      "title": "港中文医学院 · 生物医学学院 · HUANG Yongjie Jessie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0c8a94bd4a0c2b8e61b2bc53c18d8db8129de1ea5d4c6298d5de654039f10669",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-hwang-shui-shan-isabel-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-hwang-shui-shan-isabel/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-hwang-shui-shan-isabel/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-hwang-shui-shan-isabel/",
+      "title": "港中文医学院 · 生物医学学院 · HWANG Shui Shan Isabel 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8d26feb588e46ab80c9cbf3f89dd0e5dfad9308a7cca36df2f2d6db7535a2764",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-jesky-robert-george-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-jesky-robert-george/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-jesky-robert-george/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-jesky-robert-george/",
+      "title": "港中文医学院 · 生物医学学院 · JESKY Robert George 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2444f2948bb9ccb9d9658a7673c8d238edcfef75860262d12436dfbabf741b8e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-kee-francis-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-kee-francis/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-kee-francis/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-kee-francis/",
+      "title": "港中文医学院 · 生物医学学院 · KEE Francis 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "30e0e3ab43620424a42abb587565b2e6c63a2934522a0fdb53bbb6895c45c003",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-lau-sin-nga-ann-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-lau-sin-nga-ann/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-lau-sin-nga-ann/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-lau-sin-nga-ann/",
+      "title": "港中文医学院 · 生物医学学院 · LAU Sin Nga Ann 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1844f0f384138f51e0c502396d755fdad8a68f7035a988296cc2af9dbf5690f1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-lau-wing-sze-josephine-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-lau-wing-sze-josephine/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-lau-wing-sze-josephine/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-lau-wing-sze-josephine/",
+      "title": "港中文医学院 · 生物医学学院 · LAU Wing Sze Josephine 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8ea7a8224763f475a527a6726a0ebe77109c391353c3717398ae8d690c8743b3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-lee-carol-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-lee-carol/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-lee-carol/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-lee-carol/",
+      "title": "港中文医学院 · 生物医学学院 · LEE Carol 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bdfa688b060e5ceb45d7b19ac4f210e9bf12ab8784c19cb366c6ba63336e682a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-long-xiaohang-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-long-xiaohang/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-long-xiaohang/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-long-xiaohang/",
+      "title": "港中文医学院 · 生物医学学院 · LONG Xiaohang 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4d71202056cf14817fdab7d96b94ab09c41855d5e93f610baec9e2d61d0a89b3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-macedo-rosa-julia-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-macedo-rosa-julia/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-macedo-rosa-julia/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-macedo-rosa-julia/",
+      "title": "港中文医学院 · 生物医学学院 · ROSA Julia Macedo 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "547385a793ca14839e3199e1369c119d0342fb02b277c112fd3565bac3220269",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-malik-anju-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-malik-anju/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-malik-anju/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-malik-anju/",
+      "title": "港中文医学院 · 生物医学学院 · MALIK Anju 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "11e981053f7330d657da60ab89af913076d615ab08dee44035e8e29664c2ee76",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-mullapudi-nandita-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-mullapudi-nandita/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-mullapudi-nandita/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-mullapudi-nandita/",
+      "title": "港中文医学院 · 生物医学学院 · MULLAPUDI Nandita 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "426f3cce205d7807d3a7b3994e737106c5231cfa20dd02024637c36f02a8fdad",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-poon-hong-kit-sam-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-poon-hong-kit-sam/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-poon-hong-kit-sam/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-poon-hong-kit-sam/",
+      "title": "港中文医学院 · 生物医学学院 · POON Hong Kit Sam 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d699a90610c56fdba7c7f33b18740eb7bd5b4199680984520093a1c3da62670b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-see-yew-hong-christopher-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-see-yew-hong-christopher/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-see-yew-hong-christopher/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-see-yew-hong-christopher/",
+      "title": "港中文医学院 · 生物医学学院 · SEE Yew Hong Christopher 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "74856cb9bcef569c34262c8de6961942b9e04a5a0e3bb4df654a2d65ed5d13b0",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-shinde-shivani-salil-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-shinde-shivani-salil/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-shinde-shivani-salil/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-shinde-shivani-salil/",
+      "title": "港中文医学院 · 生物医学学院 · SHINDE Shivani Salil 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "35b74df8205647f00b57d9532ba5a19e7615a35d993f1737f1da086415b8b43a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-tang-mei-kuen-florence-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-tang-mei-kuen-florence/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-tang-mei-kuen-florence/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-tang-mei-kuen-florence/",
+      "title": "港中文医学院 · 生物医学学院 · TANG Mei Kuen Florence 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ded4098e3b1c6408280cc8550faed9b05bd95a6ffffadaa2b5dc9cd4a66bc7fa",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-wai-sen-mun-maria-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wai-sen-mun-maria/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wai-sen-mun-maria/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wai-sen-mun-maria/",
+      "title": "港中文医学院 · 生物医学学院 · WAI Sen Mun Maria 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "daae97810ff5c5bac17d7562a67fd070a4eba7de7e802e075c8ddc9dc19d477f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-wong-pui-man-molly-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wong-pui-man-molly/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wong-pui-man-molly/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wong-pui-man-molly/",
+      "title": "港中文医学院 · 生物医学学院 · WONG Pui Man Molly 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "703ca97c30313892dadb6b300a0368ca6dff12c6667c11be3f13aef7debc80fc",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-wong-wai-kai-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wong-wai-kai/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wong-wai-kai/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wong-wai-kai/",
+      "title": "港中文医学院 · 生物医学学院 · WONG Wai Kai 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2936015ee23d6e7295c0b48c1c4658d548ce3a68fb80ab498d076b414fb9dcf7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-wu-ka-chun-eymon-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wu-ka-chun-eymon/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wu-ka-chun-eymon/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wu-ka-chun-eymon/",
+      "title": "港中文医学院 · 生物医学学院 · WU Ka Chun Eymon 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "35bd930d7d60ad3a4525441a565dff23b2ef5a31639b5e83b21e1ea682806952",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-yeung-hang-mee-po-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-yeung-hang-mee-po/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-yeung-hang-mee-po/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-yeung-hang-mee-po/",
+      "title": "港中文医学院 · 生物医学学院 · YEUNG Hang Mee Po 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6d63d2a97c62a5a8370e20d1cb126efa52d62833c3504872fb0891eeb02c1f72",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-dr-zhou-yuhuan-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-zhou-yuhuan/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-zhou-yuhuan/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-zhou-yuhuan/",
+      "title": "港中文医学院 · 生物医学学院 · ZHOU Yuhuan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7a06457ddc854dda5ddef6b7851ac96f2b52e9be31c7a666644a2f2ff3e7eee6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-bai-qianqian-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-bai-qianqian/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-bai-qianqian/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-bai-qianqian/",
+      "title": "港中文医学院 · 生物医学学院 · BAI Qianqian 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b0d57c375a7920f9458ad9fe506038999e84b3c0eec2ca16dd5f5ac95652159b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-blocki-anna-maria-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-blocki-anna-maria/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-blocki-anna-maria/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-blocki-anna-maria/",
+      "title": "港中文医学院 · 生物医学学院 · BLOCKI Anna Maria 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2c479f5e3469f9253014a70516e75fdf6c2bd03fa96960048f8ae93f184309c6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-cao-qin-cara-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cao-qin-cara/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cao-qin-cara/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cao-qin-cara/",
+      "title": "港中文医学院 · 生物医学学院 · CAO Qin Cara 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4b4a5e30bb7035e5de8131ca8a11184851bc0c6bff3050e27d41bfb920d11c37",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-chan-hon-fai-vivas-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-hon-fai-vivas/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-hon-fai-vivas/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-hon-fai-vivas/",
+      "title": "港中文医学院 · 生物医学学院 · CHAN Hon Fai Vivas 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a139600352a2cee2ab1ff3046f2cc77b4b6db73d10fe700ce3daedc50fc0633b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-chan-leung-franky-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-leung-franky/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-leung-franky/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-leung-franky/",
+      "title": "港中文医学院 · 生物医学学院 · CHAN Leung Franky 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "850e7736392d09a1f9158919bce787350db5c431b8a0ed57369bea2bec178d42",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-chan-man-lok-andrew-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-man-lok-andrew/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-man-lok-andrew/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-man-lok-andrew/",
+      "title": "港中文医学院 · 生物医学学院 · CHAN Man Lok Andrew 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2007333f4db85007c0b70fce3df0df05736d1ade58b21bf9909ada019aff8049",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-chan-pui-barbara-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-pui-barbara/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-pui-barbara/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-pui-barbara/",
+      "title": "港中文医学院 · 生物医学学院 · CHAN Pui Barbara 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0ace1695c3aa062a19f3fb0f393a6d90256d4f9854ed389712727add983a6f60",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-chan-sun-on-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-sun-on/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-sun-on/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-sun-on/",
+      "title": "港中文医学院 · 生物医学学院 · CHAN Sun On 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "76cd086f7ccfee3cad23bffa1a6a9235e3d4adec98787c7ad9f14532a3bdacd8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-chan-tak-cheung-anthony-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-tak-cheung-anthony/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-tak-cheung-anthony/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-tak-cheung-anthony/",
+      "title": "港中文医学院 · 生物医学学院 · CHAN Tak Cheung Anthony 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b3ee9949d138db6ca43f72c4250f13cb91bd08fcca0eaafc56008c38ce44d02b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-chan-wai-yee-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-wai-yee/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-wai-yee/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-wai-yee/",
+      "title": "港中文医学院 · 生物医学学院 · CHAN Wai Yee 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "db5754567464e85ae55f03120d6e0558e08e8a4e822d391e4fd15e0b644f73d3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-chan-wood-yee-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-wood-yee/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-wood-yee/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-wood-yee/",
+      "title": "港中文医学院 · 生物医学学院 · CHAN Wood Yee 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "af89785df466dd41dd0100ebb101b12c8560407ca416448761e8dd764ce9bd31",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-chen-yangchao-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chen-yangchao/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chen-yangchao/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chen-yangchao/",
+      "title": "港中文医学院 · 生物医学学院 · CHEN Yangchao 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d2e1310194aea30567610da53fa182e3b13a999f6ab1b96dc7fc7c54dad2d40b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-cheng-sze-lok-alfred-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheng-sze-lok-alfred/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheng-sze-lok-alfred/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheng-sze-lok-alfred/",
+      "title": "港中文医学院 · 生物医学学院 · CHENG Sze Lok Alfred (Chief) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0863ec1bec9000012d00dce5a7465ded18712c2f54ffed35ff2131b527191ecc",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-cheung-chi-kwan-vincent-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheung-chi-kwan-vincent/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheung-chi-kwan-vincent/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheung-chi-kwan-vincent/",
+      "title": "港中文医学院 · 生物医学学院 · CHEUNG Chi Kwan, Vincent 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ab094bfa9e7e50b8aa28d0642c69c7d6b674f86472d1a093b5de6dd3e1ba41a0",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-cheung-hoi-hung-albert-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheung-hoi-hung-albert/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheung-hoi-hung-albert/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheung-hoi-hung-albert/",
+      "title": "港中文医学院 · 生物医学学院 · CHEUNG Hoi Hung Albert 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "caa6e315f5cdb9e0c65196098bb8683b7e7377f90d204586ad683cbc71276c0f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-cheung-pak-hang-peter-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheung-pak-hang-peter/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheung-pak-hang-peter/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheung-pak-hang-peter/",
+      "title": "港中文医学院 · 生物医学学院 · CHEUNG Pak Hang Peter 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8e20c5f839ccd3ad4c57fcc9f6c9d9e8e67ca74d565392503985b5a4a9b20ea6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-feng-bo-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-feng-bo/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-feng-bo/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-feng-bo/",
+      "title": "港中文医学院 · 生物医学学院 · FENG Bo 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "090c1b521b4e3bee99d5580929d47a0a88ae11f6f5e09b9a6c07d828a5a8fba4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-fok-kin-lam-ellis-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-fok-kin-lam-ellis/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-fok-kin-lam-ellis/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-fok-kin-lam-ellis/",
+      "title": "港中文医学院 · 生物医学学院 · FOK Kin Lam Ellis 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6bbddcab7dde202249f35e97c6a46c7f61c056b30645bb6694807741acacf83e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-gao-bo-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-gao-bo/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-gao-bo/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-gao-bo/",
+      "title": "港中文医学院 · 生物医学学院 · GAO Bo 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0d94df49708da5786ae7610f26cdb0134c0bcaab3e2f623b7c4206e554830f51",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-gu-shen-linda-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-gu-shen-linda/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-gu-shen-linda/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-gu-shen-linda/",
+      "title": "港中文医学院 · 生物医学学院 · GU Shen Linda 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "122f8097f8f36b030f1842553e78b08f574523716327f41789559bd23197a36e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-hui-xiaoyan-hannah-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-hui-xiaoyan-hannah/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-hui-xiaoyan-hannah/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-hui-xiaoyan-hannah/",
+      "title": "港中文医学院 · 生物医学学院 · HUI Xiaoyan Hannah 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fcee2115a8715ffc5d01128b6b6853c905cdcde56f3cb8c8590c0284d03dccf4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-ip-pak-kan-jacque-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-ip-pak-kan-jacque/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-ip-pak-kan-jacque/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-ip-pak-kan-jacque/",
+      "title": "港中文医学院 · 生物医学学院 · IP Pak Kan Jacque 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c3fdabf1dfd14c253a068fb65d013c236006e103f7593acd90179784042796e9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-jiang-xiaohua-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-jiang-xiaohua/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-jiang-xiaohua/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-jiang-xiaohua/",
+      "title": "港中文医学院 · 生物医学学院 · JIANG Xiaohua 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ac2074c7139e1175874f38e6f212dc8244fb854ad1f1d5ab988827f9eb7b1003",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-jiang-yangzi-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-jiang-yangzi/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-jiang-yangzi/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-jiang-yangzi/",
+      "title": "港中文医学院 · 生物医学学院 · JIANG Yangzi 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ced2f52b77e1f254915391c5f138cb26afb1a147f7ca243f409298849d0fd3ff",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-ke-ya-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-ke-ya/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-ke-ya/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-ke-ya/",
+      "title": "港中文医学院 · 生物医学学院 · KE Ya 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "85289bd0299edd7d4d57da1475ba130a74d0bdce7ff0ba40fc8721e8cf90b8e0",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-ko-wing-hu-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-ko-wing-hu/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-ko-wing-hu/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-ko-wing-hu/",
+      "title": "港中文医学院 · 生物医学学院 · KO Wing Hung 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ecaafd6449332802e80ba2cd00fa4c8de92ed3710ccb6b42916d79dbe0ec2d7c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-liu-yingjun-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-liu-yingjun/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-liu-yingjun/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-liu-yingjun/",
+      "title": "港中文医学院 · 生物医学学院 · LIU Yingjun 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0f4a9c9785d10d74ff6974b2b98c57fb44997b95e6d38471cc080596081c3936",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-lu-gang-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-lu-gang/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-lu-gang/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-lu-gang/",
+      "title": "港中文医学院 · 生物医学学院 · LU Gang 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dbb1ef823c7090b9484be27437bd6c59191a47dde65747e783e6b54c15bd5cc9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-mok-ka-pun-chris-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-mok-ka-pun-chris/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-mok-ka-pun-chris/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-mok-ka-pun-chris/",
+      "title": "港中文医学院 · 生物医学学院 · MOK Ka Pun Chris 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1ed6ead100722a889094ec4ca421bb847c85a7dc65c69fac299174a7e8a63e95",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-poon-ngar-yun-ellen-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-poon-ngar-yun-ellen/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-poon-ngar-yun-ellen/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-poon-ngar-yun-ellen/",
+      "title": "港中文医学院 · 生物医学学院 · POON Ngar Yun Ellen 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3973081217d71eee1f7ef5c76ab017b83c8a650bec04d52403bfa1b6de7dc563",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-rudd-john-anthony-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-rudd-john-anthony/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-rudd-john-anthony/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-rudd-john-anthony/",
+      "title": "港中文医学院 · 生物医学学院 · RUDD John Anthony 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "61a7b7c204f4d99107d99c246ee94d447e3f9af84312ff4f4142a4fc5b2d8e32",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-schnupp-wilbert-jan-hendrick-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-schnupp-wilbert-jan-hendrick/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-schnupp-wilbert-jan-hendrick/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-schnupp-wilbert-jan-hendrick/",
+      "title": "港中文医学院 · 生物医学学院 · Jan SCHNUPP 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6eeb4b25abaa9de267e80877e09db7357041d96dfb37291047e90b52f4a186e9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-sham-mai-har-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-sham-mai-har/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-sham-mai-har/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-sham-mai-har/",
+      "title": "港中文医学院 · 生物医学学院 · Sham Mai Har 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "321fc48c570c92c3b7f8a26ccd336f823338e9eb5b1dbf09f38c4fac0d028ac6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-shum-sau-wun-alisa-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-shum-sau-wun-alisa/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-shum-sau-wun-alisa/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-shum-sau-wun-alisa/",
+      "title": "港中文医学院 · 生物医学学院 · SHUM Sau Wun Alisa 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "813f92b832ef2c6c899581f5c019b41379528bfe0c56572587cbb0ea254624cd",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-so-hon-cheong-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-so-hon-cheong/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-so-hon-cheong/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-so-hon-cheong/",
+      "title": "港中文医学院 · 生物医学学院 · SO Hon Cheong 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b3c4cc6e458f9e4a8e658eb884c5104289c227967f784dd2ea66a72dfa5a2710",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-stephen-dalton-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-stephen-dalton/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-stephen-dalton/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-stephen-dalton/",
+      "title": "港中文医学院 · 生物医学学院 · Stephen DALTON 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dcbcfa92c6d15c7864df40e80b1718a6f9cf84a15065fcbf2c2a90adb729e550",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-tian-xiaoyu-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tian-xiaoyu/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tian-xiaoyu/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tian-xiaoyu/",
+      "title": "港中文医学院 · 生物医学学院 · TIAN Xiaoyu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "446bdf6478289f5322121a639ac1d261d64ae633bd8febefaeec381c9f5922d6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-to-tsz-leung-t-l-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-to-tsz-leung-t-l/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-to-tsz-leung-t-l/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-to-tsz-leung-t-l/",
+      "title": "港中文医学院 · 生物医学学院 · TO Tsz Leung T.L 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3442f2c1804901dbf34bb82f2b1a11b7fbe751b2ce260e264c08e6c454636821",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-tong-man-carol-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tong-man-carol/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tong-man-carol/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tong-man-carol/",
+      "title": "港中文医学院 · 生物医学学院 · TONG Man Carol 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1b1a50c43309c1693a786eba06737361731c2621c47f41cee45e78b7d550b059",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-tsui-kwok-wing-stephen-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tsui-kwok-wing-stephen/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tsui-kwok-wing-stephen/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tsui-kwok-wing-stephen/",
+      "title": "港中文医学院 · 生物医学学院 · TSUI Kwok Wing Stephen 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6b590d92198afce10f11e52fefc8d606f45752d5141444b8e92dd65a568df95c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-tuan-sung-chi-rocky-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tuan-sung-chi-rocky/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tuan-sung-chi-rocky/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tuan-sung-chi-rocky/",
+      "title": "港中文医学院 · 生物医学学院 · TUAN Sung Chi Rocky 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e6d493abf92cdafc4ca9337460b7c3e31c53aa0d5894fad07fbad41f03ca897a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-wan-chao-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wan-chao/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wan-chao/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wan-chao/",
+      "title": "港中文医学院 · 生物医学学院 · WAN Chao 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "145ef9bbdd2eecfb4a712dcac1a886be225348d06bee39870f62e006ab5d43dd",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-wang-dan-michelle-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wang-dan-michelle/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wang-dan-michelle/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wang-dan-michelle/",
+      "title": "港中文医学院 · 生物医学学院 · WANG Dan Michelle 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fd0d5e563913b6d4d156df62b5c73b0c4b93fc5ebbcf026e51a7b6afb3241f85",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-wang-wuming-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wang-wuming/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wang-wuming/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wang-wuming/",
+      "title": "港中文医学院 · 生物医学学院 · WANG Wuming 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2ad400920d19587906f2b4374416b6bfb3a181ad8f2dbc03bf0a5bc8667f9963",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-wang-xinna-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wang-xinna/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wang-xinna/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wang-xinna/",
+      "title": "港中文医学院 · 生物医学学院 · WANG Xinna 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "803d58c42f4c267e7929ac5c714654bc3ff97e38e0dc943f9eb597d25352f881",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-wong-ho-wai-hovy-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wong-ho-wai-hovy/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wong-ho-wai-hovy/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wong-ho-wai-hovy/",
+      "title": "港中文医学院 · 生物医学学院 · WONG Ho Wai Hovy 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0c3d7de92252a35cfeed9d9ebdfe432d11eec989ab3d1e80ac330c8f731fac7c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-xia-yin-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-xia-yin/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-xia-yin/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-xia-yin/",
+      "title": "港中文医学院 · 生物医学学院 · XIA Yin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "085943fcff31ea63fc5b46c66963f62a85be425173bcae6875b21d83ec2fb3eb",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-yao-xiao-qiang-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-yao-xiao-qiang/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-yao-xiao-qiang/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-yao-xiao-qiang/",
+      "title": "港中文医学院 · 生物医学学院 · YAO Xiao Qiang 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "13544b5cf156162b7c105e05598e41708cfb1e37f623d972c7ac788121df6366",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-zhao-hui-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-zhao-hui/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-zhao-hui/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-zhao-hui/",
+      "title": "港中文医学院 · 生物医学学院 · ZHAO Hui 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d4b4613d173f5560aea9986e0838ebd5e3c08ebbae85e8bcf22b1932ab3f3838",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-sbs-prof-zhou-jingying-profile-20261204",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-zhou-jingying/",
+      "originalUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-zhou-jingying/",
+      "retrievedUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-zhou-jingying/",
+      "title": "港中文医学院 · 生物医学学院 · ZHOU Jingying 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a7c585456ab686f19bc5e01d490fd8af7b7d66f09e1901c8553d88305c5af585",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Staff --> -->；官网研究方向/简介：Honorary Staff --> -->, School of Biomedical Sciences"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-med-sbs-directory",
+      "universityId": "cuhk",
+      "unit": "医学院 · 生物医学学院（School of Biomedical Sciences）· 官方教职名录",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/academic-staff/",
+      "sourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 72 位教职个人页已逐页核读（新增 0 位，更新 72 位）。",
+      "profileLinksObserved": 72,
+      "census": {
+        "observedTotal": 72,
+        "profilesRead": 72,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "CHEUNG Wing Shing David",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-cheung-wing-shing-david/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-cheung-wing-shing-david-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-cheung-wing-shing-david"
+          },
+          {
+            "name": "HUANG Yongjie Jessie",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-huang-yongjie-jessie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-huang-yongjie-jessie-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-huang-yongjie-jessie"
+          },
+          {
+            "name": "HWANG Shui Shan Isabel",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-hwang-shui-shan-isabel/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-hwang-shui-shan-isabel-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-hwang-shui-shan-isabel"
+          },
+          {
+            "name": "JESKY Robert George",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-jesky-robert-george/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-jesky-robert-george-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-jesky-robert-george"
+          },
+          {
+            "name": "KEE Francis",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-kee-francis/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-kee-francis-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-kee-francis"
+          },
+          {
+            "name": "LAU Sin Nga Ann",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-lau-sin-nga-ann/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-lau-sin-nga-ann-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-lau-sin-nga-ann"
+          },
+          {
+            "name": "LAU Wing Sze Josephine",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-lau-wing-sze-josephine/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-lau-wing-sze-josephine-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-lau-wing-sze-josephine"
+          },
+          {
+            "name": "LEE Carol",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-lee-carol/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-lee-carol-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-lee-carol"
+          },
+          {
+            "name": "LONG Xiaohang",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-long-xiaohang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-long-xiaohang-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-long-xiaohang"
+          },
+          {
+            "name": "ROSA Julia Macedo",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-macedo-rosa-julia/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-macedo-rosa-julia-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-macedo-rosa-julia"
+          },
+          {
+            "name": "MALIK Anju",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-malik-anju/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-malik-anju-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-malik-anju"
+          },
+          {
+            "name": "MULLAPUDI Nandita",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-mullapudi-nandita/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-mullapudi-nandita-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-mullapudi-nandita"
+          },
+          {
+            "name": "POON Hong Kit Sam",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-poon-hong-kit-sam/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-poon-hong-kit-sam-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-poon-hong-kit-sam"
+          },
+          {
+            "name": "SEE Yew Hong Christopher",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-see-yew-hong-christopher/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-see-yew-hong-christopher-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-see-yew-hong-christopher"
+          },
+          {
+            "name": "SHINDE Shivani Salil",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-shinde-shivani-salil/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-shinde-shivani-salil-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-shinde-shivani-salil"
+          },
+          {
+            "name": "TANG Mei Kuen Florence",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-tang-mei-kuen-florence/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-tang-mei-kuen-florence-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-tang-mei-kuen-florence"
+          },
+          {
+            "name": "WAI Sen Mun Maria",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wai-sen-mun-maria/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-wai-sen-mun-maria-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-wai-sen-mun-maria"
+          },
+          {
+            "name": "WONG Pui Man Molly",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wong-pui-man-molly/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-wong-pui-man-molly-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-wong-pui-man-molly"
+          },
+          {
+            "name": "WONG Wai Kai",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wong-wai-kai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-wong-wai-kai-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-wong-wai-kai"
+          },
+          {
+            "name": "WU Ka Chun Eymon",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-wu-ka-chun-eymon/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-wu-ka-chun-eymon-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-wu-ka-chun-eymon"
+          },
+          {
+            "name": "YEUNG Hang Mee Po",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-yeung-hang-mee-po/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-yeung-hang-mee-po-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-yeung-hang-mee-po"
+          },
+          {
+            "name": "ZHOU Yuhuan",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/dr-zhou-yuhuan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-dr-zhou-yuhuan-profile-20261204",
+            "facultyId": "cuhk-sbs-dr-zhou-yuhuan"
+          },
+          {
+            "name": "BAI Qianqian",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-bai-qianqian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-bai-qianqian-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-bai-qianqian"
+          },
+          {
+            "name": "BLOCKI Anna Maria",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-blocki-anna-maria/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-blocki-anna-maria-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-blocki-anna-maria"
+          },
+          {
+            "name": "CAO Qin Cara",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cao-qin-cara/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-cao-qin-cara-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-cao-qin-cara"
+          },
+          {
+            "name": "CHAN Hon Fai Vivas",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-hon-fai-vivas/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-chan-hon-fai-vivas-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-chan-hon-fai-vivas"
+          },
+          {
+            "name": "CHAN Leung Franky",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-leung-franky/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-chan-leung-franky-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-chan-leung-franky"
+          },
+          {
+            "name": "CHAN Man Lok Andrew",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-man-lok-andrew/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-chan-man-lok-andrew-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-chan-man-lok-andrew"
+          },
+          {
+            "name": "CHAN Pui Barbara",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-pui-barbara/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-chan-pui-barbara-profile-20261204",
+            "facultyId": "cuhk-bme-01"
+          },
+          {
+            "name": "CHAN Sun On",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-sun-on/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-chan-sun-on-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-chan-sun-on"
+          },
+          {
+            "name": "CHAN Tak Cheung Anthony",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-tak-cheung-anthony/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-chan-tak-cheung-anthony-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-chan-tak-cheung-anthony"
+          },
+          {
+            "name": "CHAN Wai Yee",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-wai-yee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-chan-wai-yee-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-chan-wai-yee"
+          },
+          {
+            "name": "CHAN Wood Yee",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chan-wood-yee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-chan-wood-yee-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-chan-wood-yee"
+          },
+          {
+            "name": "CHEN Yangchao",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-chen-yangchao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-chen-yangchao-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-chen-yangchao"
+          },
+          {
+            "name": "CHENG Sze Lok Alfred (Chief)",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheng-sze-lok-alfred/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-cheng-sze-lok-alfred-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-cheng-sze-lok-alfred"
+          },
+          {
+            "name": "CHEUNG Chi Kwan, Vincent",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheung-chi-kwan-vincent/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-cheung-chi-kwan-vincent-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-cheung-chi-kwan-vincent"
+          },
+          {
+            "name": "CHEUNG Hoi Hung Albert",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheung-hoi-hung-albert/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-cheung-hoi-hung-albert-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-cheung-hoi-hung-albert"
+          },
+          {
+            "name": "CHEUNG Pak Hang Peter",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-cheung-pak-hang-peter/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-cheung-pak-hang-peter-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-cheung-pak-hang-peter"
+          },
+          {
+            "name": "FENG Bo",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-feng-bo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-feng-bo-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-feng-bo"
+          },
+          {
+            "name": "FOK Kin Lam Ellis",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-fok-kin-lam-ellis/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-fok-kin-lam-ellis-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-fok-kin-lam-ellis"
+          },
+          {
+            "name": "GAO Bo",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-gao-bo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-gao-bo-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-gao-bo"
+          },
+          {
+            "name": "GU Shen Linda",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-gu-shen-linda/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-gu-shen-linda-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-gu-shen-linda"
+          },
+          {
+            "name": "HUI Xiaoyan Hannah",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-hui-xiaoyan-hannah/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-hui-xiaoyan-hannah-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-hui-xiaoyan-hannah"
+          },
+          {
+            "name": "IP Pak Kan Jacque",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-ip-pak-kan-jacque/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-ip-pak-kan-jacque-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-ip-pak-kan-jacque"
+          },
+          {
+            "name": "JIANG Xiaohua",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-jiang-xiaohua/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-jiang-xiaohua-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-jiang-xiaohua"
+          },
+          {
+            "name": "JIANG Yangzi",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-jiang-yangzi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-jiang-yangzi-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-jiang-yangzi"
+          },
+          {
+            "name": "KE Ya",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-ke-ya/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-ke-ya-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-ke-ya"
+          },
+          {
+            "name": "KO Wing Hung",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-ko-wing-hu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-ko-wing-hu-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-ko-wing-hu"
+          },
+          {
+            "name": "LIU Yingjun",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-liu-yingjun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-liu-yingjun-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-liu-yingjun"
+          },
+          {
+            "name": "LU Gang",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-lu-gang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-lu-gang-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-lu-gang"
+          },
+          {
+            "name": "MOK Ka Pun Chris",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-mok-ka-pun-chris/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-mok-ka-pun-chris-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-mok-ka-pun-chris"
+          },
+          {
+            "name": "POON Ngar Yun Ellen",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-poon-ngar-yun-ellen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-poon-ngar-yun-ellen-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-poon-ngar-yun-ellen"
+          },
+          {
+            "name": "RUDD John Anthony",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-rudd-john-anthony/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-rudd-john-anthony-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-rudd-john-anthony"
+          },
+          {
+            "name": "Jan SCHNUPP",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-schnupp-wilbert-jan-hendrick/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-schnupp-wilbert-jan-hendrick-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-schnupp-wilbert-jan-hendrick"
+          },
+          {
+            "name": "Sham Mai Har",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-sham-mai-har/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-sham-mai-har-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-sham-mai-har"
+          },
+          {
+            "name": "SHUM Sau Wun Alisa",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-shum-sau-wun-alisa/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-shum-sau-wun-alisa-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-shum-sau-wun-alisa"
+          },
+          {
+            "name": "SO Hon Cheong",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-so-hon-cheong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-so-hon-cheong-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-so-hon-cheong"
+          },
+          {
+            "name": "Stephen DALTON",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-stephen-dalton/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-stephen-dalton-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-stephen-dalton"
+          },
+          {
+            "name": "TIAN Xiaoyu",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tian-xiaoyu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-tian-xiaoyu-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-tian-xiaoyu"
+          },
+          {
+            "name": "TO Tsz Leung T.L",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-to-tsz-leung-t-l/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-to-tsz-leung-t-l-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-to-tsz-leung-t-l"
+          },
+          {
+            "name": "TONG Man Carol",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tong-man-carol/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-tong-man-carol-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-tong-man-carol"
+          },
+          {
+            "name": "TSUI Kwok Wing Stephen",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tsui-kwok-wing-stephen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-tsui-kwok-wing-stephen-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-tsui-kwok-wing-stephen"
+          },
+          {
+            "name": "TUAN Sung Chi Rocky",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-tuan-sung-chi-rocky/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-tuan-sung-chi-rocky-profile-20261204",
+            "facultyId": "cuhk-bme-48"
+          },
+          {
+            "name": "WAN Chao",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wan-chao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-wan-chao-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-wan-chao"
+          },
+          {
+            "name": "WANG Dan Michelle",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wang-dan-michelle/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-wang-dan-michelle-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-wang-dan-michelle"
+          },
+          {
+            "name": "WANG Wuming",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wang-wuming/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-wang-wuming-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-wang-wuming"
+          },
+          {
+            "name": "WANG Xinna",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wang-xinna/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-wang-xinna-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-wang-xinna"
+          },
+          {
+            "name": "WONG Ho Wai Hovy",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-wong-ho-wai-hovy/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-wong-ho-wai-hovy-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-wong-ho-wai-hovy"
+          },
+          {
+            "name": "XIA Yin",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-xia-yin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-xia-yin-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-xia-yin"
+          },
+          {
+            "name": "YAO Xiao Qiang",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-yao-xiao-qiang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-yao-xiao-qiang-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-yao-xiao-qiang"
+          },
+          {
+            "name": "ZHAO Hui",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-zhao-hui/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-zhao-hui-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-zhao-hui"
+          },
+          {
+            "name": "ZHOU Jingying",
+            "directoryPosition": "Honorary Staff --> -->",
+            "profileUrl": "https://www3.sbs.cuhk.edu.hk/en/our_people/prof-zhou-jingying/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-sbs-prof-zhou-jingying-profile-20261204",
+            "facultyId": "cuhk-sbs-prof-zhou-jingying"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "医学院 · 生物医学学院（School of Biomedical Sciences）· 官方教职名录",
+      "url": "https://www3.sbs.cuhk.edu.hk/en/academic-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "scopeNote": "全部 72 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [],
+  "facultyUpdates": [
+    {
+      "id": "cuhk-sbs-dr-cheung-wing-shing-david",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-cheung-wing-shing-david-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-cheung-wing-shing-david-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-huang-yongjie-jessie",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-huang-yongjie-jessie-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-huang-yongjie-jessie-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-hwang-shui-shan-isabel",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-hwang-shui-shan-isabel-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-hwang-shui-shan-isabel-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-jesky-robert-george",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-jesky-robert-george-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-jesky-robert-george-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-kee-francis",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-kee-francis-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-kee-francis-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-lau-sin-nga-ann",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-lau-sin-nga-ann-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-lau-sin-nga-ann-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-lau-wing-sze-josephine",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-lau-wing-sze-josephine-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-lau-wing-sze-josephine-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-lee-carol",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-lee-carol-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-lee-carol-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-long-xiaohang",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-long-xiaohang-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-long-xiaohang-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-macedo-rosa-julia",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-macedo-rosa-julia-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-macedo-rosa-julia-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-malik-anju",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-malik-anju-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-malik-anju-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-mullapudi-nandita",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-mullapudi-nandita-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-mullapudi-nandita-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-poon-hong-kit-sam",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-poon-hong-kit-sam-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-poon-hong-kit-sam-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-see-yew-hong-christopher",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-see-yew-hong-christopher-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-see-yew-hong-christopher-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-shinde-shivani-salil",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-shinde-shivani-salil-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-shinde-shivani-salil-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-tang-mei-kuen-florence",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-tang-mei-kuen-florence-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-tang-mei-kuen-florence-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-wai-sen-mun-maria",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-wai-sen-mun-maria-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-wai-sen-mun-maria-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-wong-pui-man-molly",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-wong-pui-man-molly-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-wong-pui-man-molly-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-wong-wai-kai",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-wong-wai-kai-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-wong-wai-kai-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-wu-ka-chun-eymon",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-wu-ka-chun-eymon-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-wu-ka-chun-eymon-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-yeung-hang-mee-po",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-yeung-hang-mee-po-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-yeung-hang-mee-po-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-dr-zhou-yuhuan",
+      "sourceIds": [
+        "cuhk-med-sbs-dr-zhou-yuhuan-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-dr-zhou-yuhuan-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-bai-qianqian",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-bai-qianqian-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-bai-qianqian-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-blocki-anna-maria",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-blocki-anna-maria-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-blocki-anna-maria-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-cao-qin-cara",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-cao-qin-cara-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-cao-qin-cara-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-chan-hon-fai-vivas",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-chan-hon-fai-vivas-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-chan-hon-fai-vivas-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-chan-leung-franky",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-chan-leung-franky-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-chan-leung-franky-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-chan-man-lok-andrew",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-chan-man-lok-andrew-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-chan-man-lok-andrew-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-bme-01",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-chan-pui-barbara-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-chan-pui-barbara-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-chan-sun-on",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-chan-sun-on-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-chan-sun-on-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-chan-tak-cheung-anthony",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-chan-tak-cheung-anthony-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-chan-tak-cheung-anthony-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-chan-wai-yee",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-chan-wai-yee-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-chan-wai-yee-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-chan-wood-yee",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-chan-wood-yee-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-chan-wood-yee-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-chen-yangchao",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-chen-yangchao-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-chen-yangchao-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-cheng-sze-lok-alfred",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-cheng-sze-lok-alfred-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-cheng-sze-lok-alfred-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-cheung-chi-kwan-vincent",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-cheung-chi-kwan-vincent-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-cheung-chi-kwan-vincent-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-cheung-hoi-hung-albert",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-cheung-hoi-hung-albert-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-cheung-hoi-hung-albert-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-cheung-pak-hang-peter",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-cheung-pak-hang-peter-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-cheung-pak-hang-peter-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-feng-bo",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-feng-bo-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-feng-bo-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-fok-kin-lam-ellis",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-fok-kin-lam-ellis-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-fok-kin-lam-ellis-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-gao-bo",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-gao-bo-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-gao-bo-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-gu-shen-linda",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-gu-shen-linda-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-gu-shen-linda-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-hui-xiaoyan-hannah",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-hui-xiaoyan-hannah-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-hui-xiaoyan-hannah-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-ip-pak-kan-jacque",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-ip-pak-kan-jacque-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-ip-pak-kan-jacque-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-jiang-xiaohua",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-jiang-xiaohua-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-jiang-xiaohua-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-jiang-yangzi",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-jiang-yangzi-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-jiang-yangzi-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-ke-ya",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-ke-ya-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-ke-ya-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-ko-wing-hu",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-ko-wing-hu-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-ko-wing-hu-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-liu-yingjun",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-liu-yingjun-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-liu-yingjun-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-lu-gang",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-lu-gang-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-lu-gang-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-mok-ka-pun-chris",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-mok-ka-pun-chris-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-mok-ka-pun-chris-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-poon-ngar-yun-ellen",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-poon-ngar-yun-ellen-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-poon-ngar-yun-ellen-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-rudd-john-anthony",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-rudd-john-anthony-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-rudd-john-anthony-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-schnupp-wilbert-jan-hendrick",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-schnupp-wilbert-jan-hendrick-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-schnupp-wilbert-jan-hendrick-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-sham-mai-har",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-sham-mai-har-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-sham-mai-har-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-shum-sau-wun-alisa",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-shum-sau-wun-alisa-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-shum-sau-wun-alisa-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-so-hon-cheong",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-so-hon-cheong-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-so-hon-cheong-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-stephen-dalton",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-stephen-dalton-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-stephen-dalton-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-tian-xiaoyu",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-tian-xiaoyu-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-tian-xiaoyu-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-to-tsz-leung-t-l",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-to-tsz-leung-t-l-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-to-tsz-leung-t-l-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-tong-man-carol",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-tong-man-carol-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-tong-man-carol-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-tsui-kwok-wing-stephen",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-tsui-kwok-wing-stephen-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-tsui-kwok-wing-stephen-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-bme-48",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-tuan-sung-chi-rocky-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-tuan-sung-chi-rocky-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-wan-chao",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-wan-chao-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-wan-chao-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-wang-dan-michelle",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-wang-dan-michelle-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-wang-dan-michelle-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-wang-wuming",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-wang-wuming-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-wang-wuming-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-wang-xinna",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-wang-xinna-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-wang-xinna-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-wong-ho-wai-hovy",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-wong-ho-wai-hovy-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-wong-ho-wai-hovy-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-xia-yin",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-xia-yin-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-xia-yin-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-yao-xiao-qiang",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-yao-xiao-qiang-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-yao-xiao-qiang-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-zhao-hui",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-zhao-hui-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-zhao-hui-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    },
+    {
+      "id": "cuhk-sbs-prof-zhou-jingying",
+      "sourceIds": [
+        "cuhk-med-sbs-prof-zhou-jingying-profile-20261204",
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-sbs-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-sbs-prof-zhou-jingying-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "researchKeywords": [
+        "Honorary Staff --> -->",
+        "School of Biomedical Sciences"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ]
+    }
+  ]
+}
