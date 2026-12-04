@@ -193,24 +193,6 @@
       ]
     },
     {
-      "id": "hku-arts-hist-david-m-profile-20261204",
-      "url": "https://www.history.hku.hk/people/david-m",
-      "originalUrl": "https://www.history.hku.hk/people/david-m",
-      "retrievedUrl": "https://www.history.hku.hk/people/david-m",
-      "title": "港大文学院 · 历史系 · Home 官方个人页",
-      "checkedAt": "2026-12-04",
-      "evidenceLevel": "official_profile_body_read",
-      "readMethod": "anonymous_HTTP",
-      "bodySha256": "ca60535acb0690ea878ac7b0171ac11418974e4d37b2896e9c79c8d61fd35a43",
-      "scope": "官方个人页列出的职级及研究方向/简介。",
-      "claims": [
-        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
-      ],
-      "knownIssues": [
-        "个人页未确认研究型硕博指导资格或当期招生名额。"
-      ]
-    },
-    {
       "id": "hku-arts-hist-devika-shankar-profile-20261204",
       "url": "https://www.history.hku.hk/people/devika-shankar",
       "originalUrl": "https://www.history.hku.hk/people/devika-shankar",
@@ -418,24 +400,6 @@
       "evidenceLevel": "official_profile_body_read",
       "readMethod": "anonymous_HTTP",
       "bodySha256": "b37f81a77880ecaa16507f442a68ba59e26e4d2d562f89b2b10a737f9b7637cc",
-      "scope": "官方个人页列出的职级及研究方向/简介。",
-      "claims": [
-        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
-      ],
-      "knownIssues": [
-        "个人页未确认研究型硕博指导资格或当期招生名额。"
-      ]
-    },
-    {
-      "id": "hku-arts-hist-kylie-c-profile-20261204",
-      "url": "https://www.history.hku.hk/people/kylie-c",
-      "originalUrl": "https://www.history.hku.hk/people/kylie-c",
-      "retrievedUrl": "https://www.history.hku.hk/people/kylie-c",
-      "title": "港大文学院 · 历史系 · Home 官方个人页",
-      "checkedAt": "2026-12-04",
-      "evidenceLevel": "official_profile_body_read",
-      "readMethod": "anonymous_HTTP",
-      "bodySha256": "5fd4bd2f8b6205deb4445979ee2bc8b9e08adf77cb2ad54f0ad8990dd9df587f",
       "scope": "官方个人页列出的职级及研究方向/简介。",
       "claims": [
         "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
@@ -888,10 +852,10 @@
       ],
       "coverageComplete": false,
       "coverageNotes": "官网名录全部 45 位教职个人页已逐页核读（新增 44 位，更新 1 位）。",
-      "profileLinksObserved": 45,
+      "profileLinksObserved": 43,
       "census": {
-        "observedTotal": 45,
-        "profilesRead": 45,
+        "observedTotal": 43,
+        "profilesRead": 43,
         "profilesFailed": 0,
         "pendingReasonCounts": {},
         "entries": [
@@ -957,15 +921,6 @@
             "reviewStatus": "body_read",
             "linkedSourceId": "hku-arts-hist-crystal-kwok-profile-20261204",
             "facultyId": "hku-arts-hist-crystal-kwok"
-          },
-          {
-            "name": "Home",
-            "directoryPosition": "Faculty, Department of History",
-            "profileUrl": "https://www.history.hku.hk/people/david-m",
-            "profileRead": true,
-            "reviewStatus": "body_read",
-            "linkedSourceId": "hku-arts-hist-david-m-profile-20261204",
-            "facultyId": "hku-arts-hist-david-m"
           },
           {
             "name": "Devika SHANKAR",
@@ -1074,15 +1029,6 @@
             "reviewStatus": "body_read",
             "linkedSourceId": "hku-arts-hist-john-carroll-profile-20261204",
             "facultyId": "hku-arts-hist-john-carroll"
-          },
-          {
-            "name": "Home",
-            "directoryPosition": "Faculty, Department of History",
-            "profileUrl": "https://www.history.hku.hk/people/kylie-c",
-            "profileRead": true,
-            "reviewStatus": "body_read",
-            "linkedSourceId": "hku-arts-hist-kylie-c-profile-20261204",
-            "facultyId": "hku-arts-hist-kylie-c"
           },
           {
             "name": "LE Ha Thu Oanh Alicia",
@@ -1604,47 +1550,6 @@
       "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
     },
     {
-      "id": "hku-arts-hist-david-m",
-      "universityId": "hku",
-      "academicUnitIds": [
-        "hku-2"
-      ],
-      "name": "Home",
-      "department": "文学院 · 历史系（Department of History）",
-      "directoryRole": "Faculty, Department of History",
-      "profileUrl": "https://www.history.hku.hk/people/david-m",
-      "reviewedProfileUrl": "https://www.history.hku.hk/people/david-m",
-      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
-      "researchKeywords": [
-        "Faculty",
-        "Department of History"
-      ],
-      "topics": [
-        "人文与社会科学"
-      ],
-      "sourceIds": [
-        "hku-arts-hist-david-m-profile-20261204",
-        "hku-arts-hist-dir-20261204"
-      ],
-      "directorySourceIds": [
-        "hku-arts-hist-dir-20261204"
-      ],
-      "keywordSourceIds": [
-        "hku-arts-hist-david-m-profile-20261204"
-      ],
-      "extraLinks": [],
-      "applicationNotes": [],
-      "availability": {
-        "state": "unknown",
-        "cycle": null,
-        "text": "当前指导资格及当期名额待核。",
-        "sourceIds": [
-          "hku-arts-hist-david-m-profile-20261204"
-        ]
-      },
-      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
-    },
-    {
       "id": "hku-arts-hist-devika-shankar",
       "universityId": "hku",
       "academicUnitIds": [
@@ -2132,47 +2037,6 @@
         "text": "当前指导资格及当期名额待核。",
         "sourceIds": [
           "hku-arts-hist-john-carroll-profile-20261204"
-        ]
-      },
-      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
-    },
-    {
-      "id": "hku-arts-hist-kylie-c",
-      "universityId": "hku",
-      "academicUnitIds": [
-        "hku-2"
-      ],
-      "name": "Home",
-      "department": "文学院 · 历史系（Department of History）",
-      "directoryRole": "Faculty, Department of History",
-      "profileUrl": "https://www.history.hku.hk/people/kylie-c",
-      "reviewedProfileUrl": "https://www.history.hku.hk/people/kylie-c",
-      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
-      "researchKeywords": [
-        "Faculty",
-        "Department of History"
-      ],
-      "topics": [
-        "人文与社会科学"
-      ],
-      "sourceIds": [
-        "hku-arts-hist-kylie-c-profile-20261204",
-        "hku-arts-hist-dir-20261204"
-      ],
-      "directorySourceIds": [
-        "hku-arts-hist-dir-20261204"
-      ],
-      "keywordSourceIds": [
-        "hku-arts-hist-kylie-c-profile-20261204"
-      ],
-      "extraLinks": [],
-      "applicationNotes": [],
-      "availability": {
-        "state": "unknown",
-        "cycle": null,
-        "text": "当前指导资格及当期名额待核。",
-        "sourceIds": [
-          "hku-arts-hist-kylie-c-profile-20261204"
         ]
       },
       "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"

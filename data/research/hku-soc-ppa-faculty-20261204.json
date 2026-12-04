@@ -1,0 +1,3132 @@
+{
+  "collegeUnitId": "hku-10",
+  "sources": [
+    {
+      "id": "hku-soc-ppa-dir-20261204",
+      "url": "https://ppa.hku.hk/people/?people_type=faculty-members",
+      "originalUrl": "https://ppa.hku.hk/people/?people_type=faculty-members",
+      "retrievedUrl": "https://ppa.hku.hk/people/?people_type=faculty-members",
+      "title": "港大社会科学学院 · 政治及公共行政学系（PPA）· 官方教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a961287276dd79c0350b32df2c5b8d9635a9597206565ddb38b6f0ebbe635aaa",
+      "scope": "社会科学学院 · 政治及公共行政学系（PPA）· 官方教职名录全部 49 位教职个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "社会科学学院 · 政治及公共行政学系（PPA）· 官方教职名录共含 49 位教职人员，已全部逐页核读。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://ppa.hku.hk/people/42913/",
+        "https://ppa.hku.hk/people/43407/",
+        "https://ppa.hku.hk/people/45715/",
+        "https://ppa.hku.hk/people/dr-amy-pao-%e5%8c%85%e4%b8%96%e4%b8%80/",
+        "https://ppa.hku.hk/people/dr-cartland-zhou/",
+        "https://ppa.hku.hk/people/dr-daniel-marwecki/",
+        "https://ppa.hku.hk/people/dr-david-birks/",
+        "https://ppa.hku.hk/people/dr-hung-pham/",
+        "https://ppa.hku.hk/people/dr-jessica-hun-%e6%b4%aa%e7%90%86%e6%81%a9-2/",
+        "https://ppa.hku.hk/people/dr-jessica-hun/",
+        "https://ppa.hku.hk/people/dr-larry-lai-%e8%b3%b4%e5%8d%93%e5%bd%ac/",
+        "https://ppa.hku.hk/people/dr-martin-sebena/",
+        "https://ppa.hku.hk/people/dr-wilfred-chow-%e8%b6%99%e7%82%ba%e6%b0%91/",
+        "https://ppa.hku.hk/people/dr-xiaoqi-wang-%e7%8e%8b%e6%9b%89%e7%90%a6/",
+        "https://ppa.hku.hk/people/mr-george-chen%e9%99%b3%e6%be%8d/",
+        "https://ppa.hku.hk/people/ms-jennifer-m-ang-%e6%b4%aa%e7%be%8e%e7%8e%b2/",
+        "https://ppa.hku.hk/people/professor-alan-n-lai-%e9%bb%8e%e5%b9%b4/",
+        "https://ppa.hku.hk/people/professor-andrew-wong-ho-yuen-%e9%bb%83%e7%81%9d%e7%8e%84/",
+        "https://ppa.hku.hk/people/professor-austin-strange-%e9%83%9d%e6%80%9d%e8%aa%a0/",
+        "https://ppa.hku.hk/people/professor-chen-haohan-%e9%99%b3%e6%98%8a%e7%80%9a/",
+        "https://ppa.hku.hk/people/professor-clement-c-m-leung-%e6%a2%81%e5%8d%93%e6%96%87/",
+        "https://ppa.hku.hk/people/professor-dov-h-levin-%e6%9d%9c%e6%8b%89%e6%96%87/",
+        "https://ppa.hku.hk/people/professor-eliza-w-y-lee-%e6%9d%8e%e8%a9%a0%e6%80%a1/",
+        "https://ppa.hku.hk/people/professor-enze-han-%e9%9f%93%e6%81%a9%e6%be%a4/",
+        "https://ppa.hku.hk/people/professor-eric-j-heikkila/",
+        "https://ppa.hku.hk/people/professor-fangda-ding-%e4%b8%81%e6%96%b9%e9%81%94/",
+        "https://ppa.hku.hk/people/professor-ian-thynne/",
+        "https://ppa.hku.hk/people/professor-itai-sened/",
+        "https://ppa.hku.hk/people/professor-jin-yutang-%e9%87%91%e9%88%ba%e6%a3%a0-2/",
+        "https://ppa.hku.hk/people/professor-john-p-burns-%e5%8d%9c%e7%b4%84%e7%bf%b0/",
+        "https://ppa.hku.hk/people/professor-john-tsang-chun-wah-%e6%9b%be%e4%bf%8a%e8%8f%af/",
+        "https://ppa.hku.hk/people/professor-joohyung-park-%e6%9c%b4%e6%9f%b1%e7%82%af/",
+        "https://ppa.hku.hk/people/professor-kai-quek-%e9%83%ad%e5%85%a8%e9%8e%a7/",
+        "https://ppa.hku.hk/people/professor-kwan-nok-chan-%e9%99%b3%e5%90%9b%e8%ab%be/",
+        "https://ppa.hku.hk/people/professor-li-cheng-%e6%9d%8e%e6%88%90/",
+        "https://ppa.hku.hk/people/professor-li-hui-%e6%9d%8e%e6%85%a7/",
+        "https://ppa.hku.hk/people/professor-li-lianjiang-%e6%9d%8e%e9%80%a3%e6%b1%9f/",
+        "https://ppa.hku.hk/people/professor-li-zhengyan-%e6%9d%8e%e5%b4%a2%e8%a8%80/",
+        "https://ppa.hku.hk/people/professor-nicole-wu-%e8%83%a1%e5%98%89%e7%a9%8e/",
+        "https://ppa.hku.hk/people/professor-patrick-nip-tak-kuen-%e8%81%b6%e5%be%b7%e6%ac%8a-gbs-jp/",
+        "https://ppa.hku.hk/people/professor-peter-t-y-cheung-%e5%bc%b5%e8%b4%8a%e8%b3%a2-2/",
+        "https://ppa.hku.hk/people/professor-robert-thomson/",
+        "https://ppa.hku.hk/people/professor-rosemary-oleary/",
+        "https://ppa.hku.hk/people/professor-sonny-lo/",
+        "https://ppa.hku.hk/people/professor-uwe-steinhoff-%e7%9f%b3%e6%a8%82%e5%87%a1/",
+        "https://ppa.hku.hk/people/professor-wai-fung-lam-%e6%9e%97%e7%b6%ad%e5%b3%af/",
+        "https://ppa.hku.hk/people/professor-william-bianco/",
+        "https://ppa.hku.hk/people/professor-wong-kam-sing/",
+        "https://ppa.hku.hk/people/professor-zhu-jiangnan-%e6%9c%b1%e6%b1%9f%e5%8d%97/"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-42913-profile-20261204",
+      "url": "https://ppa.hku.hk/people/42913/",
+      "originalUrl": "https://ppa.hku.hk/people/42913/",
+      "retrievedUrl": "https://ppa.hku.hk/people/42913/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Saera Lee 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "590e192ea6994d32a4ee1527aa0189b10ad801a73a4e050c2606758a42cdd1f0",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-43407-profile-20261204",
+      "url": "https://ppa.hku.hk/people/43407/",
+      "originalUrl": "https://ppa.hku.hk/people/43407/",
+      "retrievedUrl": "https://ppa.hku.hk/people/43407/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Daniel Barker Flores 華達禮 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dfb4c4522c892e8ad50bff15b2ffdfd4a56399785b25bb5433f5d770ae84eb8c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-45715-profile-20261204",
+      "url": "https://ppa.hku.hk/people/45715/",
+      "originalUrl": "https://ppa.hku.hk/people/45715/",
+      "retrievedUrl": "https://ppa.hku.hk/people/45715/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Vincent Ekow ARKOWFUL 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "73ec653de819793ec0f81661cce60decef11affb91bb6bcb7b164461ba2fef52",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-dr-amy-pao-e5-8c-85-e4-b8-96-e4-b8-80-profile-20261204",
+      "url": "https://ppa.hku.hk/people/dr-amy-pao-%e5%8c%85%e4%b8%96%e4%b8%80/",
+      "originalUrl": "https://ppa.hku.hk/people/dr-amy-pao-%e5%8c%85%e4%b8%96%e4%b8%80/",
+      "retrievedUrl": "https://ppa.hku.hk/people/dr-amy-pao-%e5%8c%85%e4%b8%96%e4%b8%80/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Amy PAO 包世一 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cbcd7d11f60aab1b48eeb2e0f051c7a9e0e4f50d04b132966acecb1d5fcbd7bc",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-dr-cartland-zhou-profile-20261204",
+      "url": "https://ppa.hku.hk/people/dr-cartland-zhou/",
+      "originalUrl": "https://ppa.hku.hk/people/dr-cartland-zhou/",
+      "retrievedUrl": "https://ppa.hku.hk/people/dr-cartland-zhou/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Cartland Zhou 周紫珏 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5a92b70e69dbcfd352c43ab2701509a784a5d7785217b4ea67ca937f0d855b33",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-dr-daniel-marwecki-profile-20261204",
+      "url": "https://ppa.hku.hk/people/dr-daniel-marwecki/",
+      "originalUrl": "https://ppa.hku.hk/people/dr-daniel-marwecki/",
+      "retrievedUrl": "https://ppa.hku.hk/people/dr-daniel-marwecki/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Daniel MARWECKI 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "592114c54b05bef16bdcef44ef2b01a13314cf9e3ecadeb9a06a1ae0ba6ff600",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-dr-david-birks-profile-20261204",
+      "url": "https://ppa.hku.hk/people/dr-david-birks/",
+      "originalUrl": "https://ppa.hku.hk/people/dr-david-birks/",
+      "retrievedUrl": "https://ppa.hku.hk/people/dr-david-birks/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · David BIRKS 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "75b141297be9a656fd142cca86d697c3315954f65a5c4ea72e921e875c18fb1c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-dr-hung-pham-profile-20261204",
+      "url": "https://ppa.hku.hk/people/dr-hung-pham/",
+      "originalUrl": "https://ppa.hku.hk/people/dr-hung-pham/",
+      "retrievedUrl": "https://ppa.hku.hk/people/dr-hung-pham/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Hung Pham 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "850284f032538ff9b37ec86ca0085250f696f13b694b4402b152e41972469393",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-dr-jessica-hun-e6-b4-aa-e7-90-86-e6-81-a9-2-profile-20261204",
+      "url": "https://ppa.hku.hk/people/dr-jessica-hun-%e6%b4%aa%e7%90%86%e6%81%a9-2/",
+      "originalUrl": "https://ppa.hku.hk/people/dr-jessica-hun-%e6%b4%aa%e7%90%86%e6%81%a9-2/",
+      "retrievedUrl": "https://ppa.hku.hk/people/dr-jessica-hun-%e6%b4%aa%e7%90%86%e6%81%a9-2/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Jessica HUN 洪理恩 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a09e844389f1b36976696aa252129a6d1fea3bb3746464075a4eadd0b104e42c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-dr-jessica-hun-profile-20261204",
+      "url": "https://ppa.hku.hk/people/dr-jessica-hun/",
+      "originalUrl": "https://ppa.hku.hk/people/dr-jessica-hun/",
+      "retrievedUrl": "https://ppa.hku.hk/people/dr-jessica-hun/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Hun, Li En Jessica 洪理恩 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cdce58a03c48bc51669b273f7ffadd59a779a65a348cde08bc6f75e2e58ebcc7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-dr-larry-lai-e8-b3-b4-e5-8d-93-e5-bd-ac-profile-20261204",
+      "url": "https://ppa.hku.hk/people/dr-larry-lai-%e8%b3%b4%e5%8d%93%e5%bd%ac/",
+      "originalUrl": "https://ppa.hku.hk/people/dr-larry-lai-%e8%b3%b4%e5%8d%93%e5%bd%ac/",
+      "retrievedUrl": "https://ppa.hku.hk/people/dr-larry-lai-%e8%b3%b4%e5%8d%93%e5%bd%ac/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Larry LAI 賴卓彬 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a911d2ca00f6ab552fe19d8bdac9748d3bec86a2e916e80fff392d5c67cd13a7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-dr-martin-sebena-profile-20261204",
+      "url": "https://ppa.hku.hk/people/dr-martin-sebena/",
+      "originalUrl": "https://ppa.hku.hk/people/dr-martin-sebena/",
+      "retrievedUrl": "https://ppa.hku.hk/people/dr-martin-sebena/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Martin SEBENA 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8b5ab4ec6e8880ee632c4b5ea57162f0b2ec661dfd1b1540c7399fdc0dd067f7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-dr-wilfred-chow-e8-b6-99-e7-82-ba-e6-b0-91-profile-20261204",
+      "url": "https://ppa.hku.hk/people/dr-wilfred-chow-%e8%b6%99%e7%82%ba%e6%b0%91/",
+      "originalUrl": "https://ppa.hku.hk/people/dr-wilfred-chow-%e8%b6%99%e7%82%ba%e6%b0%91/",
+      "retrievedUrl": "https://ppa.hku.hk/people/dr-wilfred-chow-%e8%b6%99%e7%82%ba%e6%b0%91/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Wilfred CHOW 趙為民 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2a16c147075c9386061b04420d7ed0d7afd3c19eddf77151b2da03e3627d6754",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-dr-xiaoqi-wang-e7-8e-8b-e6-9b-89-e7-90-a6-profile-20261204",
+      "url": "https://ppa.hku.hk/people/dr-xiaoqi-wang-%e7%8e%8b%e6%9b%89%e7%90%a6/",
+      "originalUrl": "https://ppa.hku.hk/people/dr-xiaoqi-wang-%e7%8e%8b%e6%9b%89%e7%90%a6/",
+      "retrievedUrl": "https://ppa.hku.hk/people/dr-xiaoqi-wang-%e7%8e%8b%e6%9b%89%e7%90%a6/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Xiaoqi WANG 王曉琦 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f00b5013d3cc93a729a1e2ae8d3e743979c24214a7de1ab4b69d720e80d16303",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-mr-george-chen-e9-99-b3-e6-be-8d-profile-20261204",
+      "url": "https://ppa.hku.hk/people/mr-george-chen%e9%99%b3%e6%be%8d/",
+      "originalUrl": "https://ppa.hku.hk/people/mr-george-chen%e9%99%b3%e6%be%8d/",
+      "retrievedUrl": "https://ppa.hku.hk/people/mr-george-chen%e9%99%b3%e6%be%8d/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · George CHEN 陳澍 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2b243abe5735fd8a3ef43b358c99d0d518c3f2d0dad879e15b4c19efdd0f217d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-ms-jennifer-m-ang-e6-b4-aa-e7-be-8e-e7-8e-b2-profile-20261204",
+      "url": "https://ppa.hku.hk/people/ms-jennifer-m-ang-%e6%b4%aa%e7%be%8e%e7%8e%b2/",
+      "originalUrl": "https://ppa.hku.hk/people/ms-jennifer-m-ang-%e6%b4%aa%e7%be%8e%e7%8e%b2/",
+      "retrievedUrl": "https://ppa.hku.hk/people/ms-jennifer-m-ang-%e6%b4%aa%e7%be%8e%e7%8e%b2/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Jennifer M. ANG 洪美玲 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bd2b4a7356079c9bf3479bc8676775029b33d3f79340f53ee23dcc8e2bc35e93",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-alan-n-lai-e9-bb-8e-e5-b9-b4-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-alan-n-lai-%e9%bb%8e%e5%b9%b4/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-alan-n-lai-%e9%bb%8e%e5%b9%b4/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-alan-n-lai-%e9%bb%8e%e5%b9%b4/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Alan N. LAI 黎年 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e94aa2265c1788b04406f82b923b28d271ac82c461ac714dae309010b46be06a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-andrew-wong-ho-yuen-e9-bb-83-e7-81-9d--profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-andrew-wong-ho-yuen-%e9%bb%83%e7%81%9d%e7%8e%84/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-andrew-wong-ho-yuen-%e9%bb%83%e7%81%9d%e7%8e%84/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-andrew-wong-ho-yuen-%e9%bb%83%e7%81%9d%e7%8e%84/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Andrew WONG Ho-yuen 黃灝玄 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "eb4f23616431be69737c55db4ca908f4419e7696cb8f1425c65e48c2d1856a49",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-austin-strange-e9-83-9d-e6-80-9d-e8-aa-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-austin-strange-%e9%83%9d%e6%80%9d%e8%aa%a0/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-austin-strange-%e9%83%9d%e6%80%9d%e8%aa%a0/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-austin-strange-%e9%83%9d%e6%80%9d%e8%aa%a0/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Austin STRANGE 郝思誠 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6938bdf8bd9e12f931937ba454f58ab69bf8accaa29e1d42908ec94e4c23bd2c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-chen-haohan-e9-99-b3-e6-98-8a-e7-80-9a-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-chen-haohan-%e9%99%b3%e6%98%8a%e7%80%9a/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-chen-haohan-%e9%99%b3%e6%98%8a%e7%80%9a/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-chen-haohan-%e9%99%b3%e6%98%8a%e7%80%9a/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · CHEN Haohan 陳昊瀚 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0cdaaabe86005a77df78444a1a82a4b74b54271c2dbd7d34e75e12c6d0a94247",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-clement-c-m-leung-e6-a2-81-e5-8d-93-e6-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-clement-c-m-leung-%e6%a2%81%e5%8d%93%e6%96%87/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-clement-c-m-leung-%e6%a2%81%e5%8d%93%e6%96%87/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-clement-c-m-leung-%e6%a2%81%e5%8d%93%e6%96%87/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Clement C. M. LEUNG 梁卓文 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2b377f2dbb6f60902ba87edc15224a947f8a6bab9f1b4c573765f03907d7ed38",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-dov-h-levin-e6-9d-9c-e6-8b-89-e6-96-87-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-dov-h-levin-%e6%9d%9c%e6%8b%89%e6%96%87/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-dov-h-levin-%e6%9d%9c%e6%8b%89%e6%96%87/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-dov-h-levin-%e6%9d%9c%e6%8b%89%e6%96%87/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Dov H. LEVIN 杜拉文 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bc80d3f084aef31d0bc1bfbea99b66447ca275fa7cb7819ef948435f49173f44",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-eliza-w-y-lee-e6-9d-8e-e8-a9-a0-e6-80--profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-eliza-w-y-lee-%e6%9d%8e%e8%a9%a0%e6%80%a1/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-eliza-w-y-lee-%e6%9d%8e%e8%a9%a0%e6%80%a1/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-eliza-w-y-lee-%e6%9d%8e%e8%a9%a0%e6%80%a1/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Eliza W. Y. LEE 李詠怡 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4e0c6fb02fcc911f43b8db7260ce438018231db61f96b4cc0ddf0648f7633225",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-enze-han-e9-9f-93-e6-81-a9-e6-be-a4-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-enze-han-%e9%9f%93%e6%81%a9%e6%be%a4/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-enze-han-%e9%9f%93%e6%81%a9%e6%be%a4/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-enze-han-%e9%9f%93%e6%81%a9%e6%be%a4/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Enze HAN 韓恩澤 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2e481511cc61c8190f9f71f31c7aaf879107284a60e34a4c05330c239457c480",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-eric-j-heikkila-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-eric-j-heikkila/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-eric-j-heikkila/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-eric-j-heikkila/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Eric J. HEIKKILA 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ccf2b8e5c5de4a332475cdfc345813fd6ebe14421f9f54aaa5f1d181175a255c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-fangda-ding-e4-b8-81-e6-96-b9-e9-81-94-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-fangda-ding-%e4%b8%81%e6%96%b9%e9%81%94/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-fangda-ding-%e4%b8%81%e6%96%b9%e9%81%94/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-fangda-ding-%e4%b8%81%e6%96%b9%e9%81%94/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Fangda DING 丁方達 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "605e7ce0c7246f8ffbc89a1ee479ecc2fb522d35ff3b875fedbb9c8aaf374092",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-ian-thynne-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-ian-thynne/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-ian-thynne/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-ian-thynne/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Ian THYNNE 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "20ac954068d4fa045a38b3e1ce856228b90b0ffd761ec2aaea8c7c2ccdc21356",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-itai-sened-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-itai-sened/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-itai-sened/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-itai-sened/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Itai SENED 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "97b33435140cf930a21c0d90af4caa3913add279e048f9d3a1d1332b4a7afd4a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-jin-yutang-e9-87-91-e9-88-ba-e6-a3-a0--profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-jin-yutang-%e9%87%91%e9%88%ba%e6%a3%a0-2/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-jin-yutang-%e9%87%91%e9%88%ba%e6%a3%a0-2/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-jin-yutang-%e9%87%91%e9%88%ba%e6%a3%a0-2/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · JIN Yutang 金鈺棠 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "53a8a720ebe1b3978600637b425edd23d054efd71d7edd13453e820bdf16b17b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-john-p-burns-e5-8d-9c-e7-b4-84-e7-bf-b-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-john-p-burns-%e5%8d%9c%e7%b4%84%e7%bf%b0/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-john-p-burns-%e5%8d%9c%e7%b4%84%e7%bf%b0/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-john-p-burns-%e5%8d%9c%e7%b4%84%e7%bf%b0/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · John P. BURNS 卜約翰 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e34067e0aa16a93ba0e0c2b9d863d6e236afea053871659a99e112d15f2b0f38",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-john-tsang-chun-wah-e6-9b-be-e4-bf-8a--profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-john-tsang-chun-wah-%e6%9b%be%e4%bf%8a%e8%8f%af/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-john-tsang-chun-wah-%e6%9b%be%e4%bf%8a%e8%8f%af/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-john-tsang-chun-wah-%e6%9b%be%e4%bf%8a%e8%8f%af/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · The Honourable Professor John TSANG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "119005439dc48ffd4ad6e07cc41791c0f0da8b40cd4564f2edd7889830ec133e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-joohyung-park-e6-9c-b4-e6-9f-b1-e7-82--profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-joohyung-park-%e6%9c%b4%e6%9f%b1%e7%82%af/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-joohyung-park-%e6%9c%b4%e6%9f%b1%e7%82%af/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-joohyung-park-%e6%9c%b4%e6%9f%b1%e7%82%af/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Joohyung Park 朴柱炯 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "803415dadce03c6f274a9439cf7a1f83043afbed360bf10a33f9c3dd88869c42",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-kai-quek-e9-83-ad-e5-85-a8-e9-8e-a7-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-kai-quek-%e9%83%ad%e5%85%a8%e9%8e%a7/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-kai-quek-%e9%83%ad%e5%85%a8%e9%8e%a7/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-kai-quek-%e9%83%ad%e5%85%a8%e9%8e%a7/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Kai QUEK 郭全鎧 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b6e6c72b1f74eb66cb7726494afbdff1ee46d724b977c0155eae6d21f35faed9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-kwan-nok-chan-e9-99-b3-e5-90-9b-e8-ab--profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-kwan-nok-chan-%e9%99%b3%e5%90%9b%e8%ab%be/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-kwan-nok-chan-%e9%99%b3%e5%90%9b%e8%ab%be/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-kwan-nok-chan-%e9%99%b3%e5%90%9b%e8%ab%be/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Kwan Nok CHAN 陳君諾 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cd431e78a1ae2b574aad4e28f8e2f6a8376f71d466aae41a1a3330380d1e8a5d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-li-cheng-e6-9d-8e-e6-88-90-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-li-cheng-%e6%9d%8e%e6%88%90/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-li-cheng-%e6%9d%8e%e6%88%90/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-li-cheng-%e6%9d%8e%e6%88%90/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · LI Cheng 李成 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9be9a293b6828ce75346715216b9d19fa730a51613cacf3aca85ddf2a992d6f4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-li-hui-e6-9d-8e-e6-85-a7-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-li-hui-%e6%9d%8e%e6%85%a7/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-li-hui-%e6%9d%8e%e6%85%a7/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-li-hui-%e6%9d%8e%e6%85%a7/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · LI Hui 李慧 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7f64727366d76c41d6b84351047801cd3a67bdf496ea9e4d1ec681911f52740c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-li-lianjiang-e6-9d-8e-e9-80-a3-e6-b1-9-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-li-lianjiang-%e6%9d%8e%e9%80%a3%e6%b1%9f/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-li-lianjiang-%e6%9d%8e%e9%80%a3%e6%b1%9f/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-li-lianjiang-%e6%9d%8e%e9%80%a3%e6%b1%9f/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · LI Lianjiang 李連江 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4b6aebda2b76aafbac3059ea378480789a47ce334b6f4a7dcbb96a58597a6bc6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-li-zhengyan-e6-9d-8e-e5-b4-a2-e8-a8-80-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-li-zhengyan-%e6%9d%8e%e5%b4%a2%e8%a8%80/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-li-zhengyan-%e6%9d%8e%e5%b4%a2%e8%a8%80/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-li-zhengyan-%e6%9d%8e%e5%b4%a2%e8%a8%80/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · LI Zhengyan 李崢言 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f2853a52d6512a1aa9c9d0504130a30410cdad9756ccd1f427c6edb4863769b2",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-nicole-wu-e8-83-a1-e5-98-89-e7-a9-8e-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-nicole-wu-%e8%83%a1%e5%98%89%e7%a9%8e/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-nicole-wu-%e8%83%a1%e5%98%89%e7%a9%8e/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-nicole-wu-%e8%83%a1%e5%98%89%e7%a9%8e/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Nicole WU 胡嘉穎 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "09f5c667b0804128fdb354c2f97ea438df3e0b85635bf1b8801ed86f5803d8c9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-patrick-nip-tak-kuen-e8-81-b6-e5-be-b7-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-patrick-nip-tak-kuen-%e8%81%b6%e5%be%b7%e6%ac%8a-gbs-jp/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-patrick-nip-tak-kuen-%e8%81%b6%e5%be%b7%e6%ac%8a-gbs-jp/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-patrick-nip-tak-kuen-%e8%81%b6%e5%be%b7%e6%ac%8a-gbs-jp/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Patrick NIP Tak kuen 聶德權 GBS, JP 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "28bc6253110f2ce29d5cea52fa9187f85b8c9bca2685a8b1ee948ec550ee8689",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-peter-t-y-cheung-e5-bc-b5-e8-b4-8a-e8--profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-peter-t-y-cheung-%e5%bc%b5%e8%b4%8a%e8%b3%a2-2/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-peter-t-y-cheung-%e5%bc%b5%e8%b4%8a%e8%b3%a2-2/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-peter-t-y-cheung-%e5%bc%b5%e8%b4%8a%e8%b3%a2-2/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Peter T. Y. CHEUNG 張贊賢 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "12f92978a20c1cd6a2dbe3bccc35b2bd20c257192cdf2f14e693a988d85578c5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-robert-thomson-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-robert-thomson/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-robert-thomson/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-robert-thomson/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Robert THOMSON 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7dd7da648f96d874a7f383c032f02859556ef5233e57fb03812ca287f5e43653",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-rosemary-oleary-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-rosemary-oleary/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-rosemary-oleary/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-rosemary-oleary/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Rosemary O’LEARY 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "06d11f37e17c81e35e84753b75fb5674a12ff630509e6cb8547d1fc728ea592c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-sonny-lo-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-sonny-lo/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-sonny-lo/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-sonny-lo/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Sonny LO 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "90bc49215b5b94a0d4ed2eb76c6fe760226f22859d061cabef700cad34d74c36",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-uwe-steinhoff-e7-9f-b3-e6-a8-82-e5-87--profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-uwe-steinhoff-%e7%9f%b3%e6%a8%82%e5%87%a1/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-uwe-steinhoff-%e7%9f%b3%e6%a8%82%e5%87%a1/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-uwe-steinhoff-%e7%9f%b3%e6%a8%82%e5%87%a1/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Uwe STEINHOFF 石樂凡 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7f05283abb85c0710846125ac5c019328d802e6fcd5e3dc1e1c389756605d30e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-wai-fung-lam-e6-9e-97-e7-b6-ad-e5-b3-a-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-wai-fung-lam-%e6%9e%97%e7%b6%ad%e5%b3%af/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-wai-fung-lam-%e6%9e%97%e7%b6%ad%e5%b3%af/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-wai-fung-lam-%e6%9e%97%e7%b6%ad%e5%b3%af/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Wai-Fung LAM 林維峯 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "74b2dc81a85031a5be94ac06bded103754bd22568bc93425a1bade30437758a8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-william-bianco-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-william-bianco/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-william-bianco/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-william-bianco/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · William BIANCO 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "26fdc239f5e8e974517726882d011337b692652258f1d4cc15355410842463e6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-wong-kam-sing-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-wong-kam-sing/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-wong-kam-sing/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-wong-kam-sing/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · Wong Kam Sing 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2d6d03f0ad194afc77befdc22b53ebf12e109d19794c1395467c01e77c0701de",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-soc-ppa-professor-zhu-jiangnan-e6-9c-b1-e6-b1-9f-e5-8d-9-profile-20261204",
+      "url": "https://ppa.hku.hk/people/professor-zhu-jiangnan-%e6%9c%b1%e6%b1%9f%e5%8d%97/",
+      "originalUrl": "https://ppa.hku.hk/people/professor-zhu-jiangnan-%e6%9c%b1%e6%b1%9f%e5%8d%97/",
+      "retrievedUrl": "https://ppa.hku.hk/people/professor-zhu-jiangnan-%e6%9c%b1%e6%b1%9f%e5%8d%97/",
+      "title": "港大社会科学学院 · 政治及公共行政学系 · ZHU Jiangnan 朱江南 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8af3490a418c4662f075c906fc571c118b38385f5e5d8eee49b849c40e948186",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Politics and Public Administration；官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hku-soc-ppa-directory",
+      "universityId": "hku",
+      "unit": "社会科学学院 · 政治及公共行政学系（PPA）· 官方教职名录",
+      "url": "https://ppa.hku.hk/people/?people_type=faculty-members",
+      "sourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 49 位教职个人页已逐页核读（新增 29 位，更新 20 位）。",
+      "profileLinksObserved": 49,
+      "census": {
+        "observedTotal": 49,
+        "profilesRead": 49,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Saera Lee",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/42913/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-42913-profile-20261204",
+            "facultyId": "hku-ppa-saera-lee"
+          },
+          {
+            "name": "Daniel Barker Flores 華達禮",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/43407/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-43407-profile-20261204",
+            "facultyId": "hku-soc-ppa-43407"
+          },
+          {
+            "name": "Vincent Ekow ARKOWFUL",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/45715/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-45715-profile-20261204",
+            "facultyId": "hku-soc-ppa-45715"
+          },
+          {
+            "name": "Amy PAO 包世一",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/dr-amy-pao-%e5%8c%85%e4%b8%96%e4%b8%80/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-dr-amy-pao-e5-8c-85-e4-b8-96-e4-b8-80-profile-20261204",
+            "facultyId": "hku-soc-ppa-dr-amy-pao-e5-8c-85-e4-b8-96-e4-b8-80"
+          },
+          {
+            "name": "Cartland Zhou 周紫珏",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/dr-cartland-zhou/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-dr-cartland-zhou-profile-20261204",
+            "facultyId": "hku-soc-ppa-dr-cartland-zhou"
+          },
+          {
+            "name": "Daniel MARWECKI",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/dr-daniel-marwecki/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-dr-daniel-marwecki-profile-20261204",
+            "facultyId": "hku-ppa-daniel-marwecki"
+          },
+          {
+            "name": "David BIRKS",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/dr-david-birks/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-dr-david-birks-profile-20261204",
+            "facultyId": "hku-ppa-david-birks"
+          },
+          {
+            "name": "Hung Pham",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/dr-hung-pham/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-dr-hung-pham-profile-20261204",
+            "facultyId": "hku-soc-ppa-dr-hung-pham"
+          },
+          {
+            "name": "Jessica HUN 洪理恩",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/dr-jessica-hun-%e6%b4%aa%e7%90%86%e6%81%a9-2/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-dr-jessica-hun-e6-b4-aa-e7-90-86-e6-81-a9-2-profile-20261204",
+            "facultyId": "hku-soc-ppa-dr-jessica-hun-e6-b4-aa-e7-90-86-e6-81-a9-2"
+          },
+          {
+            "name": "Hun, Li En Jessica 洪理恩",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/dr-jessica-hun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-dr-jessica-hun-profile-20261204",
+            "facultyId": "hku-soc-ppa-dr-jessica-hun"
+          },
+          {
+            "name": "Larry LAI 賴卓彬",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/dr-larry-lai-%e8%b3%b4%e5%8d%93%e5%bd%ac/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-dr-larry-lai-e8-b3-b4-e5-8d-93-e5-bd-ac-profile-20261204",
+            "facultyId": "hku-soc-ppa-dr-larry-lai-e8-b3-b4-e5-8d-93-e5-bd-ac"
+          },
+          {
+            "name": "Martin SEBENA",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/dr-martin-sebena/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-dr-martin-sebena-profile-20261204",
+            "facultyId": "hku-soc-ppa-dr-martin-sebena"
+          },
+          {
+            "name": "Wilfred CHOW 趙為民",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/dr-wilfred-chow-%e8%b6%99%e7%82%ba%e6%b0%91/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-dr-wilfred-chow-e8-b6-99-e7-82-ba-e6-b0-91-profile-20261204",
+            "facultyId": "hku-soc-ppa-dr-wilfred-chow-e8-b6-99-e7-82-ba-e6-b0-91"
+          },
+          {
+            "name": "Xiaoqi WANG 王曉琦",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/dr-xiaoqi-wang-%e7%8e%8b%e6%9b%89%e7%90%a6/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-dr-xiaoqi-wang-e7-8e-8b-e6-9b-89-e7-90-a6-profile-20261204",
+            "facultyId": "hku-ppa-xiaoqi-wang"
+          },
+          {
+            "name": "George CHEN 陳澍",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/mr-george-chen%e9%99%b3%e6%be%8d/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-mr-george-chen-e9-99-b3-e6-be-8d-profile-20261204",
+            "facultyId": "hku-soc-ppa-mr-george-chen-e9-99-b3-e6-be-8d"
+          },
+          {
+            "name": "Jennifer M. ANG 洪美玲",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/ms-jennifer-m-ang-%e6%b4%aa%e7%be%8e%e7%8e%b2/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-ms-jennifer-m-ang-e6-b4-aa-e7-be-8e-e7-8e-b2-profile-20261204",
+            "facultyId": "hku-soc-ppa-ms-jennifer-m-ang-e6-b4-aa-e7-be-8e-e7-8e-b2"
+          },
+          {
+            "name": "Alan N. LAI 黎年",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-alan-n-lai-%e9%bb%8e%e5%b9%b4/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-alan-n-lai-e9-bb-8e-e5-b9-b4-profile-20261204",
+            "facultyId": "hku-soc-ppa-professor-alan-n-lai-e9-bb-8e-e5-b9-b4"
+          },
+          {
+            "name": "Andrew WONG Ho-yuen 黃灝玄",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-andrew-wong-ho-yuen-%e9%bb%83%e7%81%9d%e7%8e%84/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-andrew-wong-ho-yuen-e9-bb-83-e7-81-9d--profile-20261204",
+            "facultyId": "hku-soc-ppa-professor-andrew-wong-ho-yuen-e9-bb-83-e7-81-9d-"
+          },
+          {
+            "name": "Austin STRANGE 郝思誠",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-austin-strange-%e9%83%9d%e6%80%9d%e8%aa%a0/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-austin-strange-e9-83-9d-e6-80-9d-e8-aa-profile-20261204",
+            "facultyId": "hku-ppa-austin-strange"
+          },
+          {
+            "name": "CHEN Haohan 陳昊瀚",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-chen-haohan-%e9%99%b3%e6%98%8a%e7%80%9a/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-chen-haohan-e9-99-b3-e6-98-8a-e7-80-9a-profile-20261204",
+            "facultyId": "hku-ppa-haohan-chen"
+          },
+          {
+            "name": "Clement C. M. LEUNG 梁卓文",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-clement-c-m-leung-%e6%a2%81%e5%8d%93%e6%96%87/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-clement-c-m-leung-e6-a2-81-e5-8d-93-e6-profile-20261204",
+            "facultyId": "hku-soc-ppa-professor-clement-c-m-leung-e6-a2-81-e5-8d-93-e6"
+          },
+          {
+            "name": "Dov H. LEVIN 杜拉文",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-dov-h-levin-%e6%9d%9c%e6%8b%89%e6%96%87/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-dov-h-levin-e6-9d-9c-e6-8b-89-e6-96-87-profile-20261204",
+            "facultyId": "hku-ppa-dov-levin"
+          },
+          {
+            "name": "Eliza W. Y. LEE 李詠怡",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-eliza-w-y-lee-%e6%9d%8e%e8%a9%a0%e6%80%a1/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-eliza-w-y-lee-e6-9d-8e-e8-a9-a0-e6-80--profile-20261204",
+            "facultyId": "hku-soc-ppa-professor-eliza-w-y-lee-e6-9d-8e-e8-a9-a0-e6-80-"
+          },
+          {
+            "name": "Enze HAN 韓恩澤",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-enze-han-%e9%9f%93%e6%81%a9%e6%be%a4/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-enze-han-e9-9f-93-e6-81-a9-e6-be-a4-profile-20261204",
+            "facultyId": "hku-ppa-enze-han"
+          },
+          {
+            "name": "Eric J. HEIKKILA",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-eric-j-heikkila/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-eric-j-heikkila-profile-20261204",
+            "facultyId": "hku-soc-ppa-professor-eric-j-heikkila"
+          },
+          {
+            "name": "Fangda DING 丁方達",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-fangda-ding-%e4%b8%81%e6%96%b9%e9%81%94/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-fangda-ding-e4-b8-81-e6-96-b9-e9-81-94-profile-20261204",
+            "facultyId": "hku-ppa-fangda-ding"
+          },
+          {
+            "name": "Ian THYNNE",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-ian-thynne/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-ian-thynne-profile-20261204",
+            "facultyId": "hku-soc-ppa-professor-ian-thynne"
+          },
+          {
+            "name": "Itai SENED",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-itai-sened/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-itai-sened-profile-20261204",
+            "facultyId": "hku-soc-ppa-professor-itai-sened"
+          },
+          {
+            "name": "JIN Yutang 金鈺棠",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-jin-yutang-%e9%87%91%e9%88%ba%e6%a3%a0-2/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-jin-yutang-e9-87-91-e9-88-ba-e6-a3-a0--profile-20261204",
+            "facultyId": "hku-ppa-yutang-jin"
+          },
+          {
+            "name": "John P. BURNS 卜約翰",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-john-p-burns-%e5%8d%9c%e7%b4%84%e7%bf%b0/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-john-p-burns-e5-8d-9c-e7-b4-84-e7-bf-b-profile-20261204",
+            "facultyId": "hku-soc-ppa-professor-john-p-burns-e5-8d-9c-e7-b4-84-e7-bf-b"
+          },
+          {
+            "name": "The Honourable Professor John TSANG",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-john-tsang-chun-wah-%e6%9b%be%e4%bf%8a%e8%8f%af/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-john-tsang-chun-wah-e6-9b-be-e4-bf-8a--profile-20261204",
+            "facultyId": "hku-soc-ppa-professor-john-tsang-chun-wah-e6-9b-be-e4-bf-8a-"
+          },
+          {
+            "name": "Joohyung Park 朴柱炯",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-joohyung-park-%e6%9c%b4%e6%9f%b1%e7%82%af/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-joohyung-park-e6-9c-b4-e6-9f-b1-e7-82--profile-20261204",
+            "facultyId": "hku-ppa-joohyung-park"
+          },
+          {
+            "name": "Kai QUEK 郭全鎧",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-kai-quek-%e9%83%ad%e5%85%a8%e9%8e%a7/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-kai-quek-e9-83-ad-e5-85-a8-e9-8e-a7-profile-20261204",
+            "facultyId": "hku-ppa-kai-quek"
+          },
+          {
+            "name": "Kwan Nok CHAN 陳君諾",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-kwan-nok-chan-%e9%99%b3%e5%90%9b%e8%ab%be/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-kwan-nok-chan-e9-99-b3-e5-90-9b-e8-ab--profile-20261204",
+            "facultyId": "hku-ppa-kwan-nok-chan"
+          },
+          {
+            "name": "LI Cheng 李成",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-li-cheng-%e6%9d%8e%e6%88%90/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-li-cheng-e6-9d-8e-e6-88-90-profile-20261204",
+            "facultyId": "hku-soc-ppa-professor-li-cheng-e6-9d-8e-e6-88-90"
+          },
+          {
+            "name": "LI Hui 李慧",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-li-hui-%e6%9d%8e%e6%85%a7/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-li-hui-e6-9d-8e-e6-85-a7-profile-20261204",
+            "facultyId": "hku-ppa-hui-li"
+          },
+          {
+            "name": "LI Lianjiang 李連江",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-li-lianjiang-%e6%9d%8e%e9%80%a3%e6%b1%9f/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-li-lianjiang-e6-9d-8e-e9-80-a3-e6-b1-9-profile-20261204",
+            "facultyId": "hku-ppa-lianjiang-li"
+          },
+          {
+            "name": "LI Zhengyan 李崢言",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-li-zhengyan-%e6%9d%8e%e5%b4%a2%e8%a8%80/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-li-zhengyan-e6-9d-8e-e5-b4-a2-e8-a8-80-profile-20261204",
+            "facultyId": "hku-ppa-zhengyan-li"
+          },
+          {
+            "name": "Nicole WU 胡嘉穎",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-nicole-wu-%e8%83%a1%e5%98%89%e7%a9%8e/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-nicole-wu-e8-83-a1-e5-98-89-e7-a9-8e-profile-20261204",
+            "facultyId": "hku-ppa-nicole-wu"
+          },
+          {
+            "name": "Patrick NIP Tak kuen 聶德權 GBS, JP",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-patrick-nip-tak-kuen-%e8%81%b6%e5%be%b7%e6%ac%8a-gbs-jp/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-patrick-nip-tak-kuen-e8-81-b6-e5-be-b7-profile-20261204",
+            "facultyId": "hku-soc-ppa-professor-patrick-nip-tak-kuen-e8-81-b6-e5-be-b7"
+          },
+          {
+            "name": "Peter T. Y. CHEUNG 張贊賢",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-peter-t-y-cheung-%e5%bc%b5%e8%b4%8a%e8%b3%a2-2/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-peter-t-y-cheung-e5-bc-b5-e8-b4-8a-e8--profile-20261204",
+            "facultyId": "hku-soc-ppa-professor-peter-t-y-cheung-e5-bc-b5-e8-b4-8a-e8-"
+          },
+          {
+            "name": "Robert THOMSON",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-robert-thomson/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-robert-thomson-profile-20261204",
+            "facultyId": "hku-ppa-robert-thomson"
+          },
+          {
+            "name": "Rosemary O’LEARY",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-rosemary-oleary/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-rosemary-oleary-profile-20261204",
+            "facultyId": "hku-soc-ppa-professor-rosemary-oleary"
+          },
+          {
+            "name": "Sonny LO",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-sonny-lo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-sonny-lo-profile-20261204",
+            "facultyId": "hku-soc-ppa-professor-sonny-lo"
+          },
+          {
+            "name": "Uwe STEINHOFF 石樂凡",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-uwe-steinhoff-%e7%9f%b3%e6%a8%82%e5%87%a1/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-uwe-steinhoff-e7-9f-b3-e6-a8-82-e5-87--profile-20261204",
+            "facultyId": "hku-ppa-uwe-steinhoff"
+          },
+          {
+            "name": "Wai-Fung LAM 林維峯",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-wai-fung-lam-%e6%9e%97%e7%b6%ad%e5%b3%af/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-wai-fung-lam-e6-9e-97-e7-b6-ad-e5-b3-a-profile-20261204",
+            "facultyId": "hku-soc-ppa-professor-wai-fung-lam-e6-9e-97-e7-b6-ad-e5-b3-a"
+          },
+          {
+            "name": "William BIANCO",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-william-bianco/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-william-bianco-profile-20261204",
+            "facultyId": "hku-soc-ppa-professor-william-bianco"
+          },
+          {
+            "name": "Wong Kam Sing",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-wong-kam-sing/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-wong-kam-sing-profile-20261204",
+            "facultyId": "hku-soc-ppa-professor-wong-kam-sing"
+          },
+          {
+            "name": "ZHU Jiangnan 朱江南",
+            "directoryPosition": "Faculty, Department of Politics and Public Administration",
+            "profileUrl": "https://ppa.hku.hk/people/professor-zhu-jiangnan-%e6%9c%b1%e6%b1%9f%e5%8d%97/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-soc-ppa-professor-zhu-jiangnan-e6-9c-b1-e6-b1-9f-e5-8d-9-profile-20261204",
+            "facultyId": "hku-ppa-jiangnan-zhu"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "社会科学学院 · 政治及公共行政学系（PPA）· 官方教职名录",
+      "url": "https://ppa.hku.hk/people/?people_type=faculty-members",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "scopeNote": "全部 49 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hku-soc-ppa-43407",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Daniel Barker Flores 華達禮",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/43407/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/43407/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-43407-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-43407-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-43407-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-45715",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Vincent Ekow ARKOWFUL",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/45715/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/45715/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-45715-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-45715-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-45715-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-dr-amy-pao-e5-8c-85-e4-b8-96-e4-b8-80",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Amy PAO 包世一",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/dr-amy-pao-%e5%8c%85%e4%b8%96%e4%b8%80/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/dr-amy-pao-%e5%8c%85%e4%b8%96%e4%b8%80/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-dr-amy-pao-e5-8c-85-e4-b8-96-e4-b8-80-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-dr-amy-pao-e5-8c-85-e4-b8-96-e4-b8-80-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-dr-amy-pao-e5-8c-85-e4-b8-96-e4-b8-80-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-dr-cartland-zhou",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Cartland Zhou 周紫珏",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/dr-cartland-zhou/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/dr-cartland-zhou/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-dr-cartland-zhou-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-dr-cartland-zhou-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-dr-cartland-zhou-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-dr-hung-pham",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Hung Pham",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/dr-hung-pham/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/dr-hung-pham/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-dr-hung-pham-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-dr-hung-pham-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-dr-hung-pham-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-dr-jessica-hun-e6-b4-aa-e7-90-86-e6-81-a9-2",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Jessica HUN 洪理恩",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/dr-jessica-hun-%e6%b4%aa%e7%90%86%e6%81%a9-2/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/dr-jessica-hun-%e6%b4%aa%e7%90%86%e6%81%a9-2/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-dr-jessica-hun-e6-b4-aa-e7-90-86-e6-81-a9-2-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-dr-jessica-hun-e6-b4-aa-e7-90-86-e6-81-a9-2-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-dr-jessica-hun-e6-b4-aa-e7-90-86-e6-81-a9-2-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-dr-jessica-hun",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Hun, Li En Jessica 洪理恩",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/dr-jessica-hun/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/dr-jessica-hun/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-dr-jessica-hun-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-dr-jessica-hun-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-dr-jessica-hun-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-dr-larry-lai-e8-b3-b4-e5-8d-93-e5-bd-ac",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Larry LAI 賴卓彬",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/dr-larry-lai-%e8%b3%b4%e5%8d%93%e5%bd%ac/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/dr-larry-lai-%e8%b3%b4%e5%8d%93%e5%bd%ac/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-dr-larry-lai-e8-b3-b4-e5-8d-93-e5-bd-ac-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-dr-larry-lai-e8-b3-b4-e5-8d-93-e5-bd-ac-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-dr-larry-lai-e8-b3-b4-e5-8d-93-e5-bd-ac-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-dr-martin-sebena",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Martin SEBENA",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/dr-martin-sebena/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/dr-martin-sebena/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-dr-martin-sebena-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-dr-martin-sebena-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-dr-martin-sebena-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-dr-wilfred-chow-e8-b6-99-e7-82-ba-e6-b0-91",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Wilfred CHOW 趙為民",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/dr-wilfred-chow-%e8%b6%99%e7%82%ba%e6%b0%91/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/dr-wilfred-chow-%e8%b6%99%e7%82%ba%e6%b0%91/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-dr-wilfred-chow-e8-b6-99-e7-82-ba-e6-b0-91-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-dr-wilfred-chow-e8-b6-99-e7-82-ba-e6-b0-91-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-dr-wilfred-chow-e8-b6-99-e7-82-ba-e6-b0-91-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-mr-george-chen-e9-99-b3-e6-be-8d",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "George CHEN 陳澍",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/mr-george-chen%e9%99%b3%e6%be%8d/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/mr-george-chen%e9%99%b3%e6%be%8d/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-mr-george-chen-e9-99-b3-e6-be-8d-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-mr-george-chen-e9-99-b3-e6-be-8d-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-mr-george-chen-e9-99-b3-e6-be-8d-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-ms-jennifer-m-ang-e6-b4-aa-e7-be-8e-e7-8e-b2",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Jennifer M. ANG 洪美玲",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/ms-jennifer-m-ang-%e6%b4%aa%e7%be%8e%e7%8e%b2/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/ms-jennifer-m-ang-%e6%b4%aa%e7%be%8e%e7%8e%b2/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-ms-jennifer-m-ang-e6-b4-aa-e7-be-8e-e7-8e-b2-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-ms-jennifer-m-ang-e6-b4-aa-e7-be-8e-e7-8e-b2-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-ms-jennifer-m-ang-e6-b4-aa-e7-be-8e-e7-8e-b2-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-professor-alan-n-lai-e9-bb-8e-e5-b9-b4",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Alan N. LAI 黎年",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/professor-alan-n-lai-%e9%bb%8e%e5%b9%b4/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-alan-n-lai-%e9%bb%8e%e5%b9%b4/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-professor-alan-n-lai-e9-bb-8e-e5-b9-b4-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-alan-n-lai-e9-bb-8e-e5-b9-b4-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-professor-alan-n-lai-e9-bb-8e-e5-b9-b4-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-professor-andrew-wong-ho-yuen-e9-bb-83-e7-81-9d-",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Andrew WONG Ho-yuen 黃灝玄",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/professor-andrew-wong-ho-yuen-%e9%bb%83%e7%81%9d%e7%8e%84/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-andrew-wong-ho-yuen-%e9%bb%83%e7%81%9d%e7%8e%84/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-professor-andrew-wong-ho-yuen-e9-bb-83-e7-81-9d--profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-andrew-wong-ho-yuen-e9-bb-83-e7-81-9d--profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-professor-andrew-wong-ho-yuen-e9-bb-83-e7-81-9d--profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-professor-clement-c-m-leung-e6-a2-81-e5-8d-93-e6",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Clement C. M. LEUNG 梁卓文",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/professor-clement-c-m-leung-%e6%a2%81%e5%8d%93%e6%96%87/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-clement-c-m-leung-%e6%a2%81%e5%8d%93%e6%96%87/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-professor-clement-c-m-leung-e6-a2-81-e5-8d-93-e6-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-clement-c-m-leung-e6-a2-81-e5-8d-93-e6-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-professor-clement-c-m-leung-e6-a2-81-e5-8d-93-e6-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-professor-eliza-w-y-lee-e6-9d-8e-e8-a9-a0-e6-80-",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Eliza W. Y. LEE 李詠怡",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/professor-eliza-w-y-lee-%e6%9d%8e%e8%a9%a0%e6%80%a1/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-eliza-w-y-lee-%e6%9d%8e%e8%a9%a0%e6%80%a1/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-professor-eliza-w-y-lee-e6-9d-8e-e8-a9-a0-e6-80--profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-eliza-w-y-lee-e6-9d-8e-e8-a9-a0-e6-80--profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-professor-eliza-w-y-lee-e6-9d-8e-e8-a9-a0-e6-80--profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-professor-eric-j-heikkila",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Eric J. HEIKKILA",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/professor-eric-j-heikkila/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-eric-j-heikkila/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-professor-eric-j-heikkila-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-eric-j-heikkila-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-professor-eric-j-heikkila-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-professor-ian-thynne",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Ian THYNNE",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/professor-ian-thynne/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-ian-thynne/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-professor-ian-thynne-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-ian-thynne-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-professor-ian-thynne-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-professor-itai-sened",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Itai SENED",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/professor-itai-sened/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-itai-sened/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-professor-itai-sened-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-itai-sened-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-professor-itai-sened-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-professor-john-p-burns-e5-8d-9c-e7-b4-84-e7-bf-b",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "John P. BURNS 卜約翰",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/professor-john-p-burns-%e5%8d%9c%e7%b4%84%e7%bf%b0/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-john-p-burns-%e5%8d%9c%e7%b4%84%e7%bf%b0/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-professor-john-p-burns-e5-8d-9c-e7-b4-84-e7-bf-b-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-john-p-burns-e5-8d-9c-e7-b4-84-e7-bf-b-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-professor-john-p-burns-e5-8d-9c-e7-b4-84-e7-bf-b-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-professor-john-tsang-chun-wah-e6-9b-be-e4-bf-8a-",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "The Honourable Professor John TSANG",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/professor-john-tsang-chun-wah-%e6%9b%be%e4%bf%8a%e8%8f%af/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-john-tsang-chun-wah-%e6%9b%be%e4%bf%8a%e8%8f%af/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-professor-john-tsang-chun-wah-e6-9b-be-e4-bf-8a--profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-john-tsang-chun-wah-e6-9b-be-e4-bf-8a--profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-professor-john-tsang-chun-wah-e6-9b-be-e4-bf-8a--profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-professor-li-cheng-e6-9d-8e-e6-88-90",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "LI Cheng 李成",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/professor-li-cheng-%e6%9d%8e%e6%88%90/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-li-cheng-%e6%9d%8e%e6%88%90/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-professor-li-cheng-e6-9d-8e-e6-88-90-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-li-cheng-e6-9d-8e-e6-88-90-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-professor-li-cheng-e6-9d-8e-e6-88-90-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-professor-patrick-nip-tak-kuen-e8-81-b6-e5-be-b7",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Patrick NIP Tak kuen 聶德權 GBS, JP",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/professor-patrick-nip-tak-kuen-%e8%81%b6%e5%be%b7%e6%ac%8a-gbs-jp/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-patrick-nip-tak-kuen-%e8%81%b6%e5%be%b7%e6%ac%8a-gbs-jp/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-professor-patrick-nip-tak-kuen-e8-81-b6-e5-be-b7-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-patrick-nip-tak-kuen-e8-81-b6-e5-be-b7-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-professor-patrick-nip-tak-kuen-e8-81-b6-e5-be-b7-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-professor-peter-t-y-cheung-e5-bc-b5-e8-b4-8a-e8-",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Peter T. Y. CHEUNG 張贊賢",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/professor-peter-t-y-cheung-%e5%bc%b5%e8%b4%8a%e8%b3%a2-2/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-peter-t-y-cheung-%e5%bc%b5%e8%b4%8a%e8%b3%a2-2/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-professor-peter-t-y-cheung-e5-bc-b5-e8-b4-8a-e8--profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-peter-t-y-cheung-e5-bc-b5-e8-b4-8a-e8--profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-professor-peter-t-y-cheung-e5-bc-b5-e8-b4-8a-e8--profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-professor-rosemary-oleary",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Rosemary O’LEARY",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/professor-rosemary-oleary/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-rosemary-oleary/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-professor-rosemary-oleary-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-rosemary-oleary-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-professor-rosemary-oleary-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-professor-sonny-lo",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Sonny LO",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/professor-sonny-lo/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-sonny-lo/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-professor-sonny-lo-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-sonny-lo-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-professor-sonny-lo-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-professor-wai-fung-lam-e6-9e-97-e7-b6-ad-e5-b3-a",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Wai-Fung LAM 林維峯",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/professor-wai-fung-lam-%e6%9e%97%e7%b6%ad%e5%b3%af/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-wai-fung-lam-%e6%9e%97%e7%b6%ad%e5%b3%af/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-professor-wai-fung-lam-e6-9e-97-e7-b6-ad-e5-b3-a-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-wai-fung-lam-e6-9e-97-e7-b6-ad-e5-b3-a-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-professor-wai-fung-lam-e6-9e-97-e7-b6-ad-e5-b3-a-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-professor-william-bianco",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "William BIANCO",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/professor-william-bianco/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-william-bianco/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-professor-william-bianco-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-william-bianco-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-professor-william-bianco-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-soc-ppa-professor-wong-kam-sing",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "name": "Wong Kam Sing",
+      "department": "社会科学学院 · 政治及公共行政学系（Department of Politics and Public Administration）",
+      "directoryRole": "Faculty, Department of Politics and Public Administration",
+      "profileUrl": "https://ppa.hku.hk/people/professor-wong-kam-sing/",
+      "reviewedProfileUrl": "https://ppa.hku.hk/people/professor-wong-kam-sing/",
+      "summary": "官网研究方向/简介：Faculty, Department of Politics and Public Administration, Department of Politics and Public Administration",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-soc-ppa-professor-wong-kam-sing-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-wong-kam-sing-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-soc-ppa-professor-wong-kam-sing-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "hku-ppa-saera-lee",
+      "sourceIds": [
+        "hku-soc-ppa-42913-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-42913-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-daniel-marwecki",
+      "sourceIds": [
+        "hku-soc-ppa-dr-daniel-marwecki-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-dr-daniel-marwecki-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-david-birks",
+      "sourceIds": [
+        "hku-soc-ppa-dr-david-birks-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-dr-david-birks-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-xiaoqi-wang",
+      "sourceIds": [
+        "hku-soc-ppa-dr-xiaoqi-wang-e7-8e-8b-e6-9b-89-e7-90-a6-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-dr-xiaoqi-wang-e7-8e-8b-e6-9b-89-e7-90-a6-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-austin-strange",
+      "sourceIds": [
+        "hku-soc-ppa-professor-austin-strange-e9-83-9d-e6-80-9d-e8-aa-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-austin-strange-e9-83-9d-e6-80-9d-e8-aa-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-haohan-chen",
+      "sourceIds": [
+        "hku-soc-ppa-professor-chen-haohan-e9-99-b3-e6-98-8a-e7-80-9a-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-chen-haohan-e9-99-b3-e6-98-8a-e7-80-9a-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-dov-levin",
+      "sourceIds": [
+        "hku-soc-ppa-professor-dov-h-levin-e6-9d-9c-e6-8b-89-e6-96-87-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-dov-h-levin-e6-9d-9c-e6-8b-89-e6-96-87-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-enze-han",
+      "sourceIds": [
+        "hku-soc-ppa-professor-enze-han-e9-9f-93-e6-81-a9-e6-be-a4-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-enze-han-e9-9f-93-e6-81-a9-e6-be-a4-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-fangda-ding",
+      "sourceIds": [
+        "hku-soc-ppa-professor-fangda-ding-e4-b8-81-e6-96-b9-e9-81-94-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-fangda-ding-e4-b8-81-e6-96-b9-e9-81-94-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-yutang-jin",
+      "sourceIds": [
+        "hku-soc-ppa-professor-jin-yutang-e9-87-91-e9-88-ba-e6-a3-a0--profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-jin-yutang-e9-87-91-e9-88-ba-e6-a3-a0--profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-joohyung-park",
+      "sourceIds": [
+        "hku-soc-ppa-professor-joohyung-park-e6-9c-b4-e6-9f-b1-e7-82--profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-joohyung-park-e6-9c-b4-e6-9f-b1-e7-82--profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-kai-quek",
+      "sourceIds": [
+        "hku-soc-ppa-professor-kai-quek-e9-83-ad-e5-85-a8-e9-8e-a7-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-kai-quek-e9-83-ad-e5-85-a8-e9-8e-a7-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-kwan-nok-chan",
+      "sourceIds": [
+        "hku-soc-ppa-professor-kwan-nok-chan-e9-99-b3-e5-90-9b-e8-ab--profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-kwan-nok-chan-e9-99-b3-e5-90-9b-e8-ab--profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-hui-li",
+      "sourceIds": [
+        "hku-soc-ppa-professor-li-hui-e6-9d-8e-e6-85-a7-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-li-hui-e6-9d-8e-e6-85-a7-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-lianjiang-li",
+      "sourceIds": [
+        "hku-soc-ppa-professor-li-lianjiang-e6-9d-8e-e9-80-a3-e6-b1-9-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-li-lianjiang-e6-9d-8e-e9-80-a3-e6-b1-9-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-zhengyan-li",
+      "sourceIds": [
+        "hku-soc-ppa-professor-li-zhengyan-e6-9d-8e-e5-b4-a2-e8-a8-80-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-li-zhengyan-e6-9d-8e-e5-b4-a2-e8-a8-80-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-nicole-wu",
+      "sourceIds": [
+        "hku-soc-ppa-professor-nicole-wu-e8-83-a1-e5-98-89-e7-a9-8e-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-nicole-wu-e8-83-a1-e5-98-89-e7-a9-8e-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-robert-thomson",
+      "sourceIds": [
+        "hku-soc-ppa-professor-robert-thomson-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-robert-thomson-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-uwe-steinhoff",
+      "sourceIds": [
+        "hku-soc-ppa-professor-uwe-steinhoff-e7-9f-b3-e6-a8-82-e5-87--profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-uwe-steinhoff-e7-9f-b3-e6-a8-82-e5-87--profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-ppa-jiangnan-zhu",
+      "sourceIds": [
+        "hku-soc-ppa-professor-zhu-jiangnan-e6-9c-b1-e6-b1-9f-e5-8d-9-profile-20261204",
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-soc-ppa-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-soc-ppa-professor-zhu-jiangnan-e6-9c-b1-e6-b1-9f-e5-8d-9-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-10"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of Politics",
+        "Public Administration"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    }
+  ]
+}
