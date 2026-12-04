@@ -1,0 +1,818 @@
+{
+  "collegeUnitId": "cuhk-6",
+  "sources": [
+    {
+      "id": "cuhk-med-clo-dir-20261204",
+      "url": "https://www.clo.cuhk.edu.hk/staff/university-staff/",
+      "originalUrl": "https://www.clo.cuhk.edu.hk/staff/university-staff/",
+      "retrievedUrl": "https://www.clo.cuhk.edu.hk/staff/university-staff/",
+      "title": "港中文医学院 · 临床肿瘤学系（Department of Clinical Oncology）· 官方教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3e8ac52ed951bcd205a432a0e67d78c1ac5b57efbcc1d03f9cc70f14839c59fc",
+      "scope": "医学院 · 临床肿瘤学系（Department of Clinical Oncology）· 官方教职名录全部 11 位教职个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "医学院 · 临床肿瘤学系（Department of Clinical Oncology）· 官方教职名录共含 11 位教职人员，已全部逐页核读。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=1202",
+        "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=227",
+        "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=252",
+        "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=263",
+        "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=265",
+        "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=269",
+        "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=271",
+        "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=273",
+        "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=275",
+        "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=277",
+        "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=80"
+      ]
+    },
+    {
+      "id": "cuhk-med-clo-anna-kwong-profile-20261204",
+      "url": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=1202",
+      "originalUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=1202",
+      "retrievedUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=1202",
+      "title": "港中文医学院 · 临床肿瘤学系 · Anna Kwong 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "244455ff8d566a9a1a29bbb820aa83b4eb2f65c926212575af18bdb053a9a342",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "University Staff, Department of Clinical Oncology；官网研究方向/简介：University Staff, Department of Clinical Oncology, Department of Clinical Oncology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-clo-lili-li-profile-20261204",
+      "url": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=227",
+      "originalUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=227",
+      "retrievedUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=227",
+      "title": "港中文医学院 · 临床肿瘤学系 · Lili Li 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "155fa0c29e5562eb2586067b44d959e5f21bc192e67ff76ea4339e1b5e66fedc",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "University Staff, Department of Clinical Oncology；官网研究方向/简介：University Staff, Department of Clinical Oncology, Department of Clinical Oncology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-clo-anthony-chan-profile-20261204",
+      "url": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=252",
+      "originalUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=252",
+      "retrievedUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=252",
+      "title": "港中文医学院 · 临床肿瘤学系 · Anthony Chan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5b2d2ad9c90f0fd2871fcf8a9cee20f80c6ffe5b352eeaa863396ea3b98cbec6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "University Staff, Department of Clinical Oncology；官网研究方向/简介：University Staff, Department of Clinical Oncology, Department of Clinical Oncology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-clo-winnie-yeo-profile-20261204",
+      "url": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=263",
+      "originalUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=263",
+      "retrievedUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=263",
+      "title": "港中文医学院 · 临床肿瘤学系 · Winnie Yeo 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0bca75601cf0e28c312b8bc133b6f173e8e21121510f863cc6c25c5ca555af84",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor Yeo is currently Professor of；官网研究方向/简介：Professor Yeo is currently Professor of, Department of Clinical Oncology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-clo-brigette-ma-profile-20261204",
+      "url": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=265",
+      "originalUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=265",
+      "retrievedUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=265",
+      "title": "港中文医学院 · 临床肿瘤学系 · Brigette Ma 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "710bc74065202111227ec1701f3456266c76ff3988f284138a68743efc3bb74d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "University Staff, Department of Clinical Oncology；官网研究方向/简介：University Staff, Department of Clinical Oncology, Department of Clinical Oncology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-clo-stephen-chan-profile-20261204",
+      "url": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=269",
+      "originalUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=269",
+      "retrievedUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=269",
+      "title": "港中文医学院 · 临床肿瘤学系 · Stephen Chan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "579394136e82f33899743c45c5b0ad393e2a59dbc591704b0decaafbfc7be53a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor of Clinical Oncology Director；官网研究方向/简介：Professor of Clinical Oncology Director, Department of Clinical Oncology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-clo-herbert-loong-profile-20261204",
+      "url": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=271",
+      "originalUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=271",
+      "retrievedUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=271",
+      "title": "港中文医学院 · 临床肿瘤学系 · Herbert Loong 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2bcb3d9af81ff1ca44855955ee4d511487849753b1462442dc60ad3c0b2c3c84",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Clinical Associate Professor in the Department of Clinical Onc；官网研究方向/简介：Clinical Associate Professor in the Department of Clinical Onc, Department of Clinical Oncology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-clo-molly-li-profile-20261204",
+      "url": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=273",
+      "originalUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=273",
+      "retrievedUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=273",
+      "title": "港中文医学院 · 临床肿瘤学系 · Molly Li 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ea7e4086af125abc91f0c4dd5ca3d1364da4eeae73e754b0b3be26b7349f6e5e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "University Staff, Department of Clinical Oncology；官网研究方向/简介：University Staff, Department of Clinical Oncology, Department of Clinical Oncology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-clo-landon-chan-profile-20261204",
+      "url": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=275",
+      "originalUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=275",
+      "retrievedUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=275",
+      "title": "港中文医学院 · 临床肿瘤学系 · Landon Chan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e83163e43ca442a7ac8968577131d07de6142bd57d8c1a3fcefb42ad32847a9f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "University Staff, Department of Clinical Oncology；官网研究方向/简介：University Staff, Department of Clinical Oncology, Department of Clinical Oncology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-clo-kelvin-yan-profile-20261204",
+      "url": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=277",
+      "originalUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=277",
+      "retrievedUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=277",
+      "title": "港中文医学院 · 临床肿瘤学系 · Kelvin Yan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "85b041903d766950aa428e96faa0d321b0d72200159f151a06797be2c2c1f6b7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "University Staff, Department of Clinical Oncology；官网研究方向/简介：University Staff, Department of Clinical Oncology, Department of Clinical Oncology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-clo-tony-mok-bbs-profile-20261204",
+      "url": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=80",
+      "originalUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=80",
+      "retrievedUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=80",
+      "title": "港中文医学院 · 临床肿瘤学系 · Tony Mok, BBS 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6ebcbb2d7da646c9a2dd37942e0d3a39cbe531cfeaef49ebf8f894438d5854aa",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "University Staff, Department of Clinical Oncology；官网研究方向/简介：University Staff, Department of Clinical Oncology, Department of Clinical Oncology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-med-clo-directory",
+      "universityId": "cuhk",
+      "unit": "医学院 · 临床肿瘤学系（Department of Clinical Oncology）· 官方教职名录",
+      "url": "https://www.clo.cuhk.edu.hk/staff/university-staff/",
+      "sourceIds": [
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 11 位教职个人页已逐页核读（新增 11 位，更新 0 位）。",
+      "profileLinksObserved": 11,
+      "census": {
+        "observedTotal": 11,
+        "profilesRead": 11,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Anna Kwong",
+            "directoryPosition": "University Staff, Department of Clinical Oncology",
+            "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=1202",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-clo-anna-kwong-profile-20261204",
+            "facultyId": "cuhk-med-clo-anna-kwong"
+          },
+          {
+            "name": "Lili Li",
+            "directoryPosition": "University Staff, Department of Clinical Oncology",
+            "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=227",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-clo-lili-li-profile-20261204",
+            "facultyId": "cuhk-med-clo-lili-li"
+          },
+          {
+            "name": "Anthony Chan",
+            "directoryPosition": "University Staff, Department of Clinical Oncology",
+            "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=252",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-clo-anthony-chan-profile-20261204",
+            "facultyId": "cuhk-med-clo-anthony-chan"
+          },
+          {
+            "name": "Winnie Yeo",
+            "directoryPosition": "Professor Yeo is currently Professor of",
+            "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=263",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-clo-winnie-yeo-profile-20261204",
+            "facultyId": "cuhk-med-clo-winnie-yeo"
+          },
+          {
+            "name": "Brigette Ma",
+            "directoryPosition": "University Staff, Department of Clinical Oncology",
+            "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=265",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-clo-brigette-ma-profile-20261204",
+            "facultyId": "cuhk-med-clo-brigette-ma"
+          },
+          {
+            "name": "Stephen Chan",
+            "directoryPosition": "Professor of Clinical Oncology Director",
+            "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=269",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-clo-stephen-chan-profile-20261204",
+            "facultyId": "cuhk-med-clo-stephen-chan"
+          },
+          {
+            "name": "Herbert Loong",
+            "directoryPosition": "Clinical Associate Professor in the Department of Clinical Onc",
+            "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=271",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-clo-herbert-loong-profile-20261204",
+            "facultyId": "cuhk-med-clo-herbert-loong"
+          },
+          {
+            "name": "Molly Li",
+            "directoryPosition": "University Staff, Department of Clinical Oncology",
+            "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=273",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-clo-molly-li-profile-20261204",
+            "facultyId": "cuhk-med-clo-molly-li"
+          },
+          {
+            "name": "Landon Chan",
+            "directoryPosition": "University Staff, Department of Clinical Oncology",
+            "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=275",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-clo-landon-chan-profile-20261204",
+            "facultyId": "cuhk-med-clo-landon-chan"
+          },
+          {
+            "name": "Kelvin Yan",
+            "directoryPosition": "University Staff, Department of Clinical Oncology",
+            "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=277",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-clo-kelvin-yan-profile-20261204",
+            "facultyId": "cuhk-med-clo-kelvin-yan"
+          },
+          {
+            "name": "Tony Mok, BBS",
+            "directoryPosition": "University Staff, Department of Clinical Oncology",
+            "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=80",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-clo-tony-mok-bbs-profile-20261204",
+            "facultyId": "cuhk-med-clo-tony-mok-bbs"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "医学院 · 临床肿瘤学系（Department of Clinical Oncology）· 官方教职名录",
+      "url": "https://www.clo.cuhk.edu.hk/staff/university-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "scopeNote": "全部 11 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-med-clo-anna-kwong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Anna Kwong",
+      "department": "医学院 · 临床肿瘤学系（Department of Clinical Oncology）",
+      "directoryRole": "University Staff, Department of Clinical Oncology",
+      "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=1202",
+      "reviewedProfileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=1202",
+      "summary": "官网研究方向/简介：University Staff, Department of Clinical Oncology, Department of Clinical Oncology",
+      "researchKeywords": [
+        "University Staff",
+        "Department of Clinical Oncology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-clo-anna-kwong-profile-20261204",
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-clo-anna-kwong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-clo-anna-kwong-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：University Staff, Department of Clinical Oncology（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-clo-lili-li",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Lili Li",
+      "department": "医学院 · 临床肿瘤学系（Department of Clinical Oncology）",
+      "directoryRole": "University Staff, Department of Clinical Oncology",
+      "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=227",
+      "reviewedProfileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=227",
+      "summary": "官网研究方向/简介：University Staff, Department of Clinical Oncology, Department of Clinical Oncology",
+      "researchKeywords": [
+        "University Staff",
+        "Department of Clinical Oncology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-clo-lili-li-profile-20261204",
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-clo-lili-li-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-clo-lili-li-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：University Staff, Department of Clinical Oncology（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-clo-anthony-chan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Anthony Chan",
+      "department": "医学院 · 临床肿瘤学系（Department of Clinical Oncology）",
+      "directoryRole": "University Staff, Department of Clinical Oncology",
+      "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=252",
+      "reviewedProfileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=252",
+      "summary": "官网研究方向/简介：University Staff, Department of Clinical Oncology, Department of Clinical Oncology",
+      "researchKeywords": [
+        "University Staff",
+        "Department of Clinical Oncology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-clo-anthony-chan-profile-20261204",
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-clo-anthony-chan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-clo-anthony-chan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：University Staff, Department of Clinical Oncology（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-clo-winnie-yeo",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Winnie Yeo",
+      "department": "医学院 · 临床肿瘤学系（Department of Clinical Oncology）",
+      "directoryRole": "Professor Yeo is currently Professor of",
+      "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=263",
+      "reviewedProfileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=263",
+      "summary": "官网研究方向/简介：Professor Yeo is currently Professor of, Department of Clinical Oncology",
+      "researchKeywords": [
+        "Professor Yeo is currently Professor of",
+        "Department of Clinical Oncology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-clo-winnie-yeo-profile-20261204",
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-clo-winnie-yeo-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-clo-winnie-yeo-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-clo-brigette-ma",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Brigette Ma",
+      "department": "医学院 · 临床肿瘤学系（Department of Clinical Oncology）",
+      "directoryRole": "University Staff, Department of Clinical Oncology",
+      "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=265",
+      "reviewedProfileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=265",
+      "summary": "官网研究方向/简介：University Staff, Department of Clinical Oncology, Department of Clinical Oncology",
+      "researchKeywords": [
+        "University Staff",
+        "Department of Clinical Oncology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-clo-brigette-ma-profile-20261204",
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-clo-brigette-ma-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-clo-brigette-ma-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：University Staff, Department of Clinical Oncology（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-clo-stephen-chan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Stephen Chan",
+      "department": "医学院 · 临床肿瘤学系（Department of Clinical Oncology）",
+      "directoryRole": "Professor of Clinical Oncology Director",
+      "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=269",
+      "reviewedProfileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=269",
+      "summary": "官网研究方向/简介：Professor of Clinical Oncology Director, Department of Clinical Oncology",
+      "researchKeywords": [
+        "Professor of Clinical Oncology Director",
+        "Department of Clinical Oncology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-clo-stephen-chan-profile-20261204",
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-clo-stephen-chan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-clo-stephen-chan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professor of Clinical Oncology Director（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-clo-herbert-loong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Herbert Loong",
+      "department": "医学院 · 临床肿瘤学系（Department of Clinical Oncology）",
+      "directoryRole": "Clinical Associate Professor in the Department of Clinical Onc",
+      "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=271",
+      "reviewedProfileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=271",
+      "summary": "官网研究方向/简介：Clinical Associate Professor in the Department of Clinical Onc, Department of Clinical Oncology",
+      "researchKeywords": [
+        "Department of Clinical Oncology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-clo-herbert-loong-profile-20261204",
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-clo-herbert-loong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-clo-herbert-loong-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Associate Professor in the Department of Clinical Onc（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-clo-molly-li",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Molly Li",
+      "department": "医学院 · 临床肿瘤学系（Department of Clinical Oncology）",
+      "directoryRole": "University Staff, Department of Clinical Oncology",
+      "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=273",
+      "reviewedProfileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=273",
+      "summary": "官网研究方向/简介：University Staff, Department of Clinical Oncology, Department of Clinical Oncology",
+      "researchKeywords": [
+        "University Staff",
+        "Department of Clinical Oncology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-clo-molly-li-profile-20261204",
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-clo-molly-li-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-clo-molly-li-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：University Staff, Department of Clinical Oncology（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-clo-landon-chan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Landon Chan",
+      "department": "医学院 · 临床肿瘤学系（Department of Clinical Oncology）",
+      "directoryRole": "University Staff, Department of Clinical Oncology",
+      "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=275",
+      "reviewedProfileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=275",
+      "summary": "官网研究方向/简介：University Staff, Department of Clinical Oncology, Department of Clinical Oncology",
+      "researchKeywords": [
+        "University Staff",
+        "Department of Clinical Oncology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-clo-landon-chan-profile-20261204",
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-clo-landon-chan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-clo-landon-chan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：University Staff, Department of Clinical Oncology（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-clo-kelvin-yan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Kelvin Yan",
+      "department": "医学院 · 临床肿瘤学系（Department of Clinical Oncology）",
+      "directoryRole": "University Staff, Department of Clinical Oncology",
+      "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=277",
+      "reviewedProfileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=277",
+      "summary": "官网研究方向/简介：University Staff, Department of Clinical Oncology, Department of Clinical Oncology",
+      "researchKeywords": [
+        "University Staff",
+        "Department of Clinical Oncology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-clo-kelvin-yan-profile-20261204",
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-clo-kelvin-yan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-clo-kelvin-yan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：University Staff, Department of Clinical Oncology（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-clo-tony-mok-bbs",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Tony Mok, BBS",
+      "department": "医学院 · 临床肿瘤学系（Department of Clinical Oncology）",
+      "directoryRole": "University Staff, Department of Clinical Oncology",
+      "profileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=80",
+      "reviewedProfileUrl": "https://www.clo.cuhk.edu.hk/?post_type=university-staff&p=80",
+      "summary": "官网研究方向/简介：University Staff, Department of Clinical Oncology, Department of Clinical Oncology",
+      "researchKeywords": [
+        "University Staff",
+        "Department of Clinical Oncology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-clo-tony-mok-bbs-profile-20261204",
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-clo-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-clo-tony-mok-bbs-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-clo-tony-mok-bbs-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：University Staff, Department of Clinical Oncology（具体硕博指导资格须以院系及研究生院确认为准）。"
+    }
+  ],
+  "facultyUpdates": []
+}
