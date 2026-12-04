@@ -1,0 +1,948 @@
+{
+  "collegeUnitId": "hku-8",
+  "sources": [
+    {
+      "id": "hku-med-psych-dir-20261204",
+      "url": "https://www.psychiatry.hku.hk/academic-staff",
+      "originalUrl": "https://www.psychiatry.hku.hk/academic-staff",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/academic-staff",
+      "title": "港大李嘉诚医学院 · 精神医学系（Department of Psychiatry）· 官方学术教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f2165d1d38c3a7dbedae0c7531f5f01ae329501bf798f1ced0b9461af97e474e",
+      "scope": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）· 官方学术教职名录全部 13 位教职个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "李嘉诚医学院 · 精神医学系（Department of Psychiatry）· 官方学术教职名录共含 13 位教职人员，已全部逐页核读。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/临床/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.psychiatry.hku.hk/dr-calvin-cheng",
+        "https://www.psychiatry.hku.hk/dr-christy-hui",
+        "https://www.psychiatry.hku.hk/dr-edwin-lee",
+        "https://www.psychiatry.hku.hk/dr-eric-lai",
+        "https://www.psychiatry.hku.hk/dr-heidi-lo",
+        "https://www.psychiatry.hku.hk/dr-kf-chung",
+        "https://www.psychiatry.hku.hk/dr-krystal-lee",
+        "https://www.psychiatry.hku.hk/dr-sherry-chan",
+        "https://www.psychiatry.hku.hk/dr-simon-lui",
+        "https://www.psychiatry.hku.hk/dr-wc-chan",
+        "https://www.psychiatry.hku.hk/dr-wc-chang",
+        "https://www.psychiatry.hku.hk/prof-pak-sham",
+        "https://www.psychiatry.hku.hk/prof-raymond-chan"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-calvin-cheng-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-calvin-cheng",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-calvin-cheng",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-calvin-cheng",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Calvin Cheng 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d4f36d3c3d81abc3eec63c9fab5b30886b8a95645339de0ee63e5fc214bae9ab",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Psychiatry；官网研究方向/简介：Dr. Calvin Cheng joined the department in November 2017 as a clinical assistant professor. He is also the honorary associate consultant of psychogeriatric services in the Hong Kong West Cluster. Before joining the…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-christy-hui-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-christy-hui",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-christy-hui",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-christy-hui",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Christy Hui 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cf0ad303b652e63ab9574f64e3e8464f89fb577dc0ab91237af2830e2db2ed84",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Associate Professor, Department of Psychiatry, HKU Director of Graduate；官网研究方向/简介：Associate Professor, Department of Psychiatry, HKU Director of Graduate, Department of Psychiatry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-edwin-lee-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-edwin-lee",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-edwin-lee",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-edwin-lee",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Edwin Lee 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "aba18720fee055054fddce50bbbb2581d48d823ffce3d9facaf8bd735e58c303",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Psychiatry；官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-eric-lai-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-eric-lai",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-eric-lai",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-eric-lai",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Eric Lai 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c78846bfac6353021889e08597bc8b73c0979f2c2f13cf96587f00cc6e814ada",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Assistant Professor ​；官网研究方向/简介：Clinical Assistant Professor ​, Department of Psychiatry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-heidi-lo-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-heidi-lo",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-heidi-lo",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-heidi-lo",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Heidi Lo 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6549ccdca69b3d0e3775ee34fac819063cdeb72298c206409c96a34c3d784124",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Psychiatry；官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-kf-chung-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-kf-chung",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-kf-chung",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-kf-chung",
+      "title": "港大李嘉诚医学院 · 精神医学系 · KF Chung 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "211e145264d2dbc2bb7ded0a74e9b643fe73a9a80b80aa2e4876a1c519515577",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Associate Professor Member of the Departmental；官网研究方向/简介：​Sleep and Mood disorders 認知行爲睡眠練習 Traditional Chinese medicine application in mental health"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-krystal-lee-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-krystal-lee",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-krystal-lee",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-krystal-lee",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Krystal Lee 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "38526b1d8c7a56e4e05446ba114979d4c8f3a41b90cefe002710fa29196e601f",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Assistant Professor；官网研究方向/简介：and Focus: perinatal psychiatry public mental health sexuality and psychiatry HIV and psychiatry qualitative studies"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-sherry-chan-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-sherry-chan",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-sherry-chan",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-sherry-chan",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Sherry Chan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c95183de94b8f9798562253e2890432d3a9659805948ad7d2b78d51d47dda74a",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Psychiatry；官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-simon-lui-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-simon-lui",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-simon-lui",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-simon-lui",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Simon Lui 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2aef843cc9c6481c3042dff0c74d6461d32212aca01119ee2dc4db73f8d72091",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Psychiatry；官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-wc-chan-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-wc-chan",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-wc-chan",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-wc-chan",
+      "title": "港大李嘉诚医学院 · 精神医学系 · WC Chan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2ee93c9c61f48c259e0250da5bf30251e6ad4c02a698b493b094505175f48791",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Psychiatry；官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-wc-chang-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-wc-chang",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-wc-chang",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-wc-chang",
+      "title": "港大李嘉诚医学院 · 精神医学系 · WC Chang 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f5723ac13789c196801217cb099bfe1658c6b83b7903dffadded9faac2c53ee9",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Psychiatry；官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-prof-pak-sham-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/prof-pak-sham",
+      "originalUrl": "https://www.psychiatry.hku.hk/prof-pak-sham",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/prof-pak-sham",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Pak Sham 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "94f431f6fff9b46e7e6092c264ce52fd9a38e5c0e7f453de88303dd26d50d6a0",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Psychiatry；官网研究方向/简介：Genetics and epidemiology of psychiatric disorders Statistical methodology for genetic and epidemiological studies Selected Publication list: h-index according to Scopus: 95 (18th April 2017); for Sham (surname) and Pak…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-prof-raymond-chan-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/prof-raymond-chan",
+      "originalUrl": "https://www.psychiatry.hku.hk/prof-raymond-chan",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/prof-raymond-chan",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Raymond Chan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8a1bcb42cb343ad68d03369f4a70fa6f672000ade79ace0930eaebcf94ddbd0a",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Professor；官网研究方向/简介：Professor, Department of Psychiatry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hku-med-psych-directory",
+      "universityId": "hku",
+      "unit": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）· 官方学术教职名录",
+      "url": "https://www.psychiatry.hku.hk/academic-staff",
+      "sourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 13 位教职个人页已逐页核读（新增 13 位，更新 0 位）。",
+      "profileLinksObserved": 13,
+      "census": {
+        "observedTotal": 13,
+        "profilesRead": 13,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Calvin Cheng",
+            "directoryPosition": "Academic Staff, Department of Psychiatry",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-calvin-cheng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-calvin-cheng-profile-20261204",
+            "facultyId": "hku-med-psych-dr-calvin-cheng"
+          },
+          {
+            "name": "Christy Hui",
+            "directoryPosition": "Associate Professor, Department of Psychiatry, HKU Director of Graduate",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-christy-hui",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-christy-hui-profile-20261204",
+            "facultyId": "hku-med-psych-dr-christy-hui"
+          },
+          {
+            "name": "Edwin Lee",
+            "directoryPosition": "Academic Staff, Department of Psychiatry",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-edwin-lee",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-edwin-lee-profile-20261204",
+            "facultyId": "hku-med-psych-dr-edwin-lee"
+          },
+          {
+            "name": "Eric Lai",
+            "directoryPosition": "Clinical Assistant Professor ​",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-eric-lai",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-eric-lai-profile-20261204",
+            "facultyId": "hku-med-psych-dr-eric-lai"
+          },
+          {
+            "name": "Heidi Lo",
+            "directoryPosition": "Academic Staff, Department of Psychiatry",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-heidi-lo",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-heidi-lo-profile-20261204",
+            "facultyId": "hku-med-psych-dr-heidi-lo"
+          },
+          {
+            "name": "KF Chung",
+            "directoryPosition": "Clinical Associate Professor Member of the Departmental",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-kf-chung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-kf-chung-profile-20261204",
+            "facultyId": "hku-med-psych-dr-kf-chung"
+          },
+          {
+            "name": "Krystal Lee",
+            "directoryPosition": "Clinical Assistant Professor",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-krystal-lee",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-krystal-lee-profile-20261204",
+            "facultyId": "hku-med-psych-dr-krystal-lee"
+          },
+          {
+            "name": "Sherry Chan",
+            "directoryPosition": "Academic Staff, Department of Psychiatry",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-sherry-chan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-sherry-chan-profile-20261204",
+            "facultyId": "hku-med-psych-dr-sherry-chan"
+          },
+          {
+            "name": "Simon Lui",
+            "directoryPosition": "Academic Staff, Department of Psychiatry",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-simon-lui",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-simon-lui-profile-20261204",
+            "facultyId": "hku-med-psych-dr-simon-lui"
+          },
+          {
+            "name": "WC Chan",
+            "directoryPosition": "Academic Staff, Department of Psychiatry",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-wc-chan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-wc-chan-profile-20261204",
+            "facultyId": "hku-med-psych-dr-wc-chan"
+          },
+          {
+            "name": "WC Chang",
+            "directoryPosition": "Academic Staff, Department of Psychiatry",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-wc-chang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-wc-chang-profile-20261204",
+            "facultyId": "hku-med-psych-dr-wc-chang"
+          },
+          {
+            "name": "Pak Sham",
+            "directoryPosition": "Academic Staff, Department of Psychiatry",
+            "profileUrl": "https://www.psychiatry.hku.hk/prof-pak-sham",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-prof-pak-sham-profile-20261204",
+            "facultyId": "hku-med-psych-prof-pak-sham"
+          },
+          {
+            "name": "Raymond Chan",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.psychiatry.hku.hk/prof-raymond-chan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-prof-raymond-chan-profile-20261204",
+            "facultyId": "hku-med-psych-prof-raymond-chan"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）· 官方学术教职名录",
+      "url": "https://www.psychiatry.hku.hk/academic-staff",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "scopeNote": "全部 13 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hku-med-psych-dr-calvin-cheng",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Calvin Cheng",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Academic Staff, Department of Psychiatry",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-calvin-cheng",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-calvin-cheng",
+      "summary": "官网研究方向/简介：Dr. Calvin Cheng joined the department in November 2017 as a clinical assistant professor. He is also the honorary associate consultant of psychogeriatric services in the Hong Kong West Cluster. Before joining the…",
+      "researchKeywords": [
+        "Department of Psychiatry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-calvin-cheng-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-calvin-cheng-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-calvin-cheng-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-dr-christy-hui",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Christy Hui",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Associate Professor, Department of Psychiatry, HKU Director of Graduate",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-christy-hui",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-christy-hui",
+      "summary": "官网研究方向/简介：Associate Professor, Department of Psychiatry, HKU Director of Graduate, Department of Psychiatry",
+      "researchKeywords": [
+        "Associate Professor",
+        "Department of Psychiatry",
+        "HKU Director of Graduate"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-christy-hui-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-christy-hui-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-christy-hui-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-dr-edwin-lee",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Edwin Lee",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Academic Staff, Department of Psychiatry",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-edwin-lee",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-edwin-lee",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Psychiatry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-edwin-lee-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-edwin-lee-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-edwin-lee-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-dr-eric-lai",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Eric Lai",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Clinical Assistant Professor ​",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-eric-lai",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-eric-lai",
+      "summary": "官网研究方向/简介：Clinical Assistant Professor ​, Department of Psychiatry",
+      "researchKeywords": [
+        "Clinical Assistant Professor ​",
+        "Department of Psychiatry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-eric-lai-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-eric-lai-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-eric-lai-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Assistant Professor ​（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-psych-dr-heidi-lo",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Heidi Lo",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Academic Staff, Department of Psychiatry",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-heidi-lo",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-heidi-lo",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Psychiatry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-heidi-lo-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-heidi-lo-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-heidi-lo-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-dr-kf-chung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "KF Chung",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Clinical Associate Professor Member of the Departmental",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-kf-chung",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-kf-chung",
+      "summary": "官网研究方向/简介：​Sleep and Mood disorders 認知行爲睡眠練習 Traditional Chinese medicine application in mental health",
+      "researchKeywords": [
+        "​Sleep"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-kf-chung-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-kf-chung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-kf-chung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Associate Professor Member of the Departmental（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-psych-dr-krystal-lee",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Krystal Lee",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Clinical Assistant Professor",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-krystal-lee",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-krystal-lee",
+      "summary": "官网研究方向/简介：and Focus: perinatal psychiatry public mental health sexuality and psychiatry HIV and psychiatry qualitative studies",
+      "researchKeywords": [
+        "Focus: perinatal psychiatry public mental health sexuality",
+        "psychiatry HIV",
+        "psychiatry qualitative studies"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-krystal-lee-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-krystal-lee-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-krystal-lee-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Assistant Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-psych-dr-sherry-chan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Sherry Chan",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Academic Staff, Department of Psychiatry",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-sherry-chan",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-sherry-chan",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Psychiatry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-sherry-chan-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-sherry-chan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-sherry-chan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-dr-simon-lui",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Simon Lui",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Academic Staff, Department of Psychiatry",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-simon-lui",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-simon-lui",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Psychiatry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-simon-lui-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-simon-lui-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-simon-lui-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-dr-wc-chan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "WC Chan",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Academic Staff, Department of Psychiatry",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-wc-chan",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-wc-chan",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Psychiatry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-wc-chan-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-wc-chan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-wc-chan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-dr-wc-chang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "WC Chang",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Academic Staff, Department of Psychiatry",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-wc-chang",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-wc-chang",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Psychiatry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-wc-chang-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-wc-chang-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-wc-chang-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-prof-pak-sham",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Pak Sham",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Academic Staff, Department of Psychiatry",
+      "profileUrl": "https://www.psychiatry.hku.hk/prof-pak-sham",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/prof-pak-sham",
+      "summary": "官网研究方向/简介：Genetics and epidemiology of psychiatric disorders Statistical methodology for genetic and epidemiological studies Selected Publication list: h-index according to Scopus: 95 (18th April 2017); for Sham (surname) and Pak…",
+      "researchKeywords": [
+        "Genetics",
+        "for Sha"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-prof-pak-sham-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-prof-pak-sham-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-prof-pak-sham-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-prof-raymond-chan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Raymond Chan",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.psychiatry.hku.hk/prof-raymond-chan",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/prof-raymond-chan",
+      "summary": "官网研究方向/简介：Professor, Department of Psychiatry",
+      "researchKeywords": [
+        "Professor",
+        "Department of Psychiatry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-prof-raymond-chan-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-prof-raymond-chan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-prof-raymond-chan-profile-20261204"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": []
+}

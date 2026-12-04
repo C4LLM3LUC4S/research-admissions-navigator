@@ -187391,7 +187391,8 @@
       "id": "hku-sbme-cheungpuiyinjason",
       "universityId": "hku",
       "academicUnitIds": [
-        "hku-6"
+        "hku-6",
+        "hku-8"
       ],
       "name": "Cheung Pui Yin Jason",
       "department": "生物医学工程学院（School of Biomedical Engineering）",
@@ -187404,20 +187405,27 @@
         "PDipMDPath",
         "MEd",
         "FHKAM(orth)",
-        "FRCSEd(orth)"
+        "FRCSEd(orth)",
+        "Academic Staff",
+        "Department of Orthopaedics",
+        "Traumatology"
       ],
       "topics": [
         "生物医学与健康"
       ],
       "sourceIds": [
         "hku-sbme-cheungpuiyinjason-profile-20261203",
-        "hku-sbme-people-dir-20261203"
+        "hku-sbme-people-dir-20261203",
+        "hku-med-ortho-cheung-pui-yin-jason-profile-20261204",
+        "hku-med-ortho-dir-20261204"
       ],
       "directorySourceIds": [
-        "hku-sbme-people-dir-20261203"
+        "hku-sbme-people-dir-20261203",
+        "hku-med-ortho-dir-20261204"
       ],
       "keywordSourceIds": [
-        "hku-sbme-cheungpuiyinjason-profile-20261203"
+        "hku-sbme-cheungpuiyinjason-profile-20261203",
+        "hku-med-ortho-cheung-pui-yin-jason-profile-20261204"
       ],
       "extraLinks": [],
       "applicationNotes": [],
@@ -361424,6 +361432,1185 @@
         "text": "当前指导资格及当期名额待核。",
         "sourceIds": [
           "hku-med-patho-zhang-xin-vanilla-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-ortho-chan-ping-keung-lewis",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "CHAN, Ping-Keung Lewis",
+      "department": "李嘉诚医学院 · 矫形及创伤外科学系（Department of Orthopaedics and Traumatology）",
+      "directoryRole": "Academic Staff, Department of Orthopaedics and Traumatology",
+      "profileUrl": "https://www.ortho.hku.hk/biography/chan-ping-keung-lewis/",
+      "reviewedProfileUrl": "https://www.ortho.hku.hk/biography/chan-ping-keung-lewis/",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Orthopaedics",
+        "Traumatology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-ortho-chan-ping-keung-lewis-profile-20261204",
+        "hku-med-ortho-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-ortho-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-ortho-chan-ping-keung-lewis-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-ortho-chan-ping-keung-lewis-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-ortho-cheung-kenneth-man-chee",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "CHEUNG, Man-Chee Kenneth",
+      "department": "李嘉诚医学院 · 矫形及创伤外科学系（Department of Orthopaedics and Traumatology）",
+      "directoryRole": "Academic Staff, Department of Orthopaedics and Traumatology",
+      "profileUrl": "https://www.ortho.hku.hk/biography/cheung-kenneth-man-chee/",
+      "reviewedProfileUrl": "https://www.ortho.hku.hk/biography/cheung-kenneth-man-chee/",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Orthopaedics",
+        "Traumatology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-ortho-cheung-kenneth-man-chee-profile-20261204",
+        "hku-med-ortho-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-ortho-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-ortho-cheung-kenneth-man-chee-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-ortho-cheung-kenneth-man-chee-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-ortho-cheung-sin-chi-kelvin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "CHEUNG, Sin Chi Kelvin",
+      "department": "李嘉诚医学院 · 矫形及创伤外科学系（Department of Orthopaedics and Traumatology）",
+      "directoryRole": "Academic Staff, Department of Orthopaedics and Traumatology",
+      "profileUrl": "https://www.ortho.hku.hk/biography/cheung-sin-chi-kelvin/",
+      "reviewedProfileUrl": "https://www.ortho.hku.hk/biography/cheung-sin-chi-kelvin/",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Orthopaedics",
+        "Traumatology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-ortho-cheung-sin-chi-kelvin-profile-20261204",
+        "hku-med-ortho-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-ortho-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-ortho-cheung-sin-chi-kelvin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-ortho-cheung-sin-chi-kelvin-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-ortho-chung-man-ting-marvin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "CHUNG, Man Ting Marvin",
+      "department": "李嘉诚医学院 · 矫形及创伤外科学系（Department of Orthopaedics and Traumatology）",
+      "directoryRole": "Academic Staff, Department of Orthopaedics and Traumatology",
+      "profileUrl": "https://www.ortho.hku.hk/biography/chung-man-ting-marvin/",
+      "reviewedProfileUrl": "https://www.ortho.hku.hk/biography/chung-man-ting-marvin/",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Orthopaedics",
+        "Traumatology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-ortho-chung-man-ting-marvin-profile-20261204",
+        "hku-med-ortho-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-ortho-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-ortho-chung-man-ting-marvin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-ortho-chung-man-ting-marvin-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-ortho-fang-xinshuo-christian",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "FANG, Xinshuo Christian",
+      "department": "李嘉诚医学院 · 矫形及创伤外科学系（Department of Orthopaedics and Traumatology）",
+      "directoryRole": "Academic Staff, Department of Orthopaedics and Traumatology",
+      "profileUrl": "https://www.ortho.hku.hk/biography/fang-xinshuo-christian/",
+      "reviewedProfileUrl": "https://www.ortho.hku.hk/biography/fang-xinshuo-christian/",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Orthopaedics",
+        "Traumatology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-ortho-fang-xinshuo-christian-profile-20261204",
+        "hku-med-ortho-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-ortho-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-ortho-fang-xinshuo-christian-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-ortho-fang-xinshuo-christian-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-ortho-fu-chun-him-henry",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "FU, Chun Him Henry",
+      "department": "李嘉诚医学院 · 矫形及创伤外科学系（Department of Orthopaedics and Traumatology）",
+      "directoryRole": "Academic Staff, Department of Orthopaedics and Traumatology",
+      "profileUrl": "https://www.ortho.hku.hk/biography/fu-chun-him-henry/",
+      "reviewedProfileUrl": "https://www.ortho.hku.hk/biography/fu-chun-him-henry/",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Orthopaedics",
+        "Traumatology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-ortho-fu-chun-him-henry-profile-20261204",
+        "hku-med-ortho-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-ortho-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-ortho-fu-chun-him-henry-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-ortho-fu-chun-him-henry-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-ortho-ip-wing-yuk-josephine",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "IP, Wing-Yuk Josephine",
+      "department": "李嘉诚医学院 · 矫形及创伤外科学系（Department of Orthopaedics and Traumatology）",
+      "directoryRole": "Academic Staff, Department of Orthopaedics and Traumatology",
+      "profileUrl": "https://www.ortho.hku.hk/biography/ip-wing-yuk-josephine/",
+      "reviewedProfileUrl": "https://www.ortho.hku.hk/biography/ip-wing-yuk-josephine/",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Orthopaedics",
+        "Traumatology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-ortho-ip-wing-yuk-josephine-profile-20261204",
+        "hku-med-ortho-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-ortho-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-ortho-ip-wing-yuk-josephine-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-ortho-ip-wing-yuk-josephine-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-ortho-kwan-kenny-yat-hong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "KWAN, Kenny Yat Hong",
+      "department": "李嘉诚医学院 · 矫形及创伤外科学系（Department of Orthopaedics and Traumatology）",
+      "directoryRole": "Academic Staff, Department of Orthopaedics and Traumatology",
+      "profileUrl": "https://www.ortho.hku.hk/biography/kwan-kenny-yat-hong/",
+      "reviewedProfileUrl": "https://www.ortho.hku.hk/biography/kwan-kenny-yat-hong/",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Orthopaedics",
+        "Traumatology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-ortho-kwan-kenny-yat-hong-profile-20261204",
+        "hku-med-ortho-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-ortho-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-ortho-kwan-kenny-yat-hong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-ortho-kwan-kenny-yat-hong-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-ortho-lam-chor-yin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "LAM, Chor Yin",
+      "department": "李嘉诚医学院 · 矫形及创伤外科学系（Department of Orthopaedics and Traumatology）",
+      "directoryRole": "Academic Staff, Department of Orthopaedics and Traumatology",
+      "profileUrl": "https://www.ortho.hku.hk/biography/lam-chor-yin/",
+      "reviewedProfileUrl": "https://www.ortho.hku.hk/biography/lam-chor-yin/",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Orthopaedics",
+        "Traumatology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-ortho-lam-chor-yin-profile-20261204",
+        "hku-med-ortho-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-ortho-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-ortho-lam-chor-yin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-ortho-lam-chor-yin-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-ortho-lau-chun-man-lawrence",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "LAU, Chun Man Lawrence",
+      "department": "李嘉诚医学院 · 矫形及创伤外科学系（Department of Orthopaedics and Traumatology）",
+      "directoryRole": "Academic Staff, Department of Orthopaedics and Traumatology",
+      "profileUrl": "https://www.ortho.hku.hk/biography/lau-chun-man-lawrence/",
+      "reviewedProfileUrl": "https://www.ortho.hku.hk/biography/lau-chun-man-lawrence/",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Orthopaedics",
+        "Traumatology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-ortho-lau-chun-man-lawrence-profile-20261204",
+        "hku-med-ortho-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-ortho-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-ortho-lau-chun-man-lawrence-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-ortho-lau-chun-man-lawrence-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-ortho-leung-ka-li-frankie",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "LEUNG, Ka-Li Frankie",
+      "department": "李嘉诚医学院 · 矫形及创伤外科学系（Department of Orthopaedics and Traumatology）",
+      "directoryRole": "Academic Staff, Department of Orthopaedics and Traumatology",
+      "profileUrl": "https://www.ortho.hku.hk/biography/leung-ka-li-frankie/",
+      "reviewedProfileUrl": "https://www.ortho.hku.hk/biography/leung-ka-li-frankie/",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Orthopaedics",
+        "Traumatology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-ortho-leung-ka-li-frankie-profile-20261204",
+        "hku-med-ortho-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-ortho-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-ortho-leung-ka-li-frankie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-ortho-leung-ka-li-frankie-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-ortho-shea-ka-hon-graham",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "SHEA, Ka Hon Graham",
+      "department": "李嘉诚医学院 · 矫形及创伤外科学系（Department of Orthopaedics and Traumatology）",
+      "directoryRole": "Academic Staff, Department of Orthopaedics and Traumatology",
+      "profileUrl": "https://www.ortho.hku.hk/biography/shea-ka-hon-graham/",
+      "reviewedProfileUrl": "https://www.ortho.hku.hk/biography/shea-ka-hon-graham/",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Orthopaedics",
+        "Traumatology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-ortho-shea-ka-hon-graham-profile-20261204",
+        "hku-med-ortho-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-ortho-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-ortho-shea-ka-hon-graham-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-ortho-shea-ka-hon-graham-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-ortho-to-kai-tsun-michael",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "To, Kai-Tsun Michael",
+      "department": "李嘉诚医学院 · 矫形及创伤外科学系（Department of Orthopaedics and Traumatology）",
+      "directoryRole": "Academic Staff, Department of Orthopaedics and Traumatology",
+      "profileUrl": "https://www.ortho.hku.hk/biography/to-kai-tsun-michael/",
+      "reviewedProfileUrl": "https://www.ortho.hku.hk/biography/to-kai-tsun-michael/",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Orthopaedics",
+        "Traumatology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-ortho-to-kai-tsun-michael-profile-20261204",
+        "hku-med-ortho-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-ortho-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-ortho-to-kai-tsun-michael-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-ortho-to-kai-tsun-michael-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-ortho-wong-siu-him-janus",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "WONG, Siu Him Janus",
+      "department": "李嘉诚医学院 · 矫形及创伤外科学系（Department of Orthopaedics and Traumatology）",
+      "directoryRole": "Academic Staff, Department of Orthopaedics and Traumatology",
+      "profileUrl": "https://www.ortho.hku.hk/biography/wong-siu-him-janus/",
+      "reviewedProfileUrl": "https://www.ortho.hku.hk/biography/wong-siu-him-janus/",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Orthopaedics",
+        "Traumatology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-ortho-wong-siu-him-janus-profile-20261204",
+        "hku-med-ortho-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-ortho-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-ortho-wong-siu-him-janus-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-ortho-wong-siu-him-janus-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-ortho-wong-tak-man",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Wong, Tak-Man",
+      "department": "李嘉诚医学院 · 矫形及创伤外科学系（Department of Orthopaedics and Traumatology）",
+      "directoryRole": "Academic Staff, Department of Orthopaedics and Traumatology",
+      "profileUrl": "https://www.ortho.hku.hk/biography/wong-tak-man/",
+      "reviewedProfileUrl": "https://www.ortho.hku.hk/biography/wong-tak-man/",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Orthopaedics",
+        "Traumatology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-ortho-wong-tak-man-profile-20261204",
+        "hku-med-ortho-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-ortho-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-ortho-wong-tak-man-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-ortho-wong-tak-man-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-ortho-yau-wai-pan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "YAU, Wai-Pan Peter",
+      "department": "李嘉诚医学院 · 矫形及创伤外科学系（Department of Orthopaedics and Traumatology）",
+      "directoryRole": "Academic Staff, Department of Orthopaedics and Traumatology",
+      "profileUrl": "https://www.ortho.hku.hk/biography/yau-wai-pan/",
+      "reviewedProfileUrl": "https://www.ortho.hku.hk/biography/yau-wai-pan/",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Orthopaedics",
+        "Traumatology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-ortho-yau-wai-pan-profile-20261204",
+        "hku-med-ortho-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-ortho-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-ortho-yau-wai-pan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-ortho-yau-wai-pan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-dr-calvin-cheng",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Calvin Cheng",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Academic Staff, Department of Psychiatry",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-calvin-cheng",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-calvin-cheng",
+      "summary": "官网研究方向/简介：Dr. Calvin Cheng joined the department in November 2017 as a clinical assistant professor. He is also the honorary associate consultant of psychogeriatric services in the Hong Kong West Cluster. Before joining the…",
+      "researchKeywords": [
+        "Department of Psychiatry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-calvin-cheng-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-calvin-cheng-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-calvin-cheng-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-dr-christy-hui",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Christy Hui",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Associate Professor, Department of Psychiatry, HKU Director of Graduate",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-christy-hui",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-christy-hui",
+      "summary": "官网研究方向/简介：Associate Professor, Department of Psychiatry, HKU Director of Graduate, Department of Psychiatry",
+      "researchKeywords": [
+        "Associate Professor",
+        "Department of Psychiatry",
+        "HKU Director of Graduate"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-christy-hui-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-christy-hui-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-christy-hui-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-dr-edwin-lee",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Edwin Lee",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Academic Staff, Department of Psychiatry",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-edwin-lee",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-edwin-lee",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Psychiatry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-edwin-lee-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-edwin-lee-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-edwin-lee-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-dr-eric-lai",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Eric Lai",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Clinical Assistant Professor ​",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-eric-lai",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-eric-lai",
+      "summary": "官网研究方向/简介：Clinical Assistant Professor ​, Department of Psychiatry",
+      "researchKeywords": [
+        "Clinical Assistant Professor ​",
+        "Department of Psychiatry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-eric-lai-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-eric-lai-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-eric-lai-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Assistant Professor ​（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-psych-dr-heidi-lo",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Heidi Lo",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Academic Staff, Department of Psychiatry",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-heidi-lo",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-heidi-lo",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Psychiatry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-heidi-lo-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-heidi-lo-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-heidi-lo-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-dr-kf-chung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "KF Chung",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Clinical Associate Professor Member of the Departmental",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-kf-chung",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-kf-chung",
+      "summary": "官网研究方向/简介：​Sleep and Mood disorders 認知行爲睡眠練習 Traditional Chinese medicine application in mental health",
+      "researchKeywords": [
+        "​Sleep"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-kf-chung-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-kf-chung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-kf-chung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Associate Professor Member of the Departmental（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-psych-dr-krystal-lee",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Krystal Lee",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Clinical Assistant Professor",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-krystal-lee",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-krystal-lee",
+      "summary": "官网研究方向/简介：and Focus: perinatal psychiatry public mental health sexuality and psychiatry HIV and psychiatry qualitative studies",
+      "researchKeywords": [
+        "Focus: perinatal psychiatry public mental health sexuality",
+        "psychiatry HIV",
+        "psychiatry qualitative studies"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-krystal-lee-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-krystal-lee-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-krystal-lee-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Assistant Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-psych-dr-sherry-chan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Sherry Chan",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Academic Staff, Department of Psychiatry",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-sherry-chan",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-sherry-chan",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Psychiatry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-sherry-chan-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-sherry-chan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-sherry-chan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-dr-simon-lui",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Simon Lui",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Academic Staff, Department of Psychiatry",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-simon-lui",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-simon-lui",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Psychiatry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-simon-lui-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-simon-lui-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-simon-lui-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-dr-wc-chan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "WC Chan",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Academic Staff, Department of Psychiatry",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-wc-chan",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-wc-chan",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Psychiatry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-wc-chan-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-wc-chan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-wc-chan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-dr-wc-chang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "WC Chang",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Academic Staff, Department of Psychiatry",
+      "profileUrl": "https://www.psychiatry.hku.hk/dr-wc-chang",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/dr-wc-chang",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Psychiatry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-dr-wc-chang-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-dr-wc-chang-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-dr-wc-chang-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-prof-pak-sham",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Pak Sham",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Academic Staff, Department of Psychiatry",
+      "profileUrl": "https://www.psychiatry.hku.hk/prof-pak-sham",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/prof-pak-sham",
+      "summary": "官网研究方向/简介：Genetics and epidemiology of psychiatric disorders Statistical methodology for genetic and epidemiological studies Selected Publication list: h-index according to Scopus: 95 (18th April 2017); for Sham (surname) and Pak…",
+      "researchKeywords": [
+        "Genetics",
+        "for Sha"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-prof-pak-sham-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-prof-pak-sham-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-prof-pak-sham-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-prof-raymond-chan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Raymond Chan",
+      "department": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.psychiatry.hku.hk/prof-raymond-chan",
+      "reviewedProfileUrl": "https://www.psychiatry.hku.hk/prof-raymond-chan",
+      "summary": "官网研究方向/简介：Professor, Department of Psychiatry",
+      "researchKeywords": [
+        "Professor",
+        "Department of Psychiatry"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-psych-prof-raymond-chan-profile-20261204",
+        "hku-med-psych-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-psych-prof-raymond-chan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-psych-prof-raymond-chan-profile-20261204"
         ]
       }
     }
@@ -605233,6 +606420,616 @@
       "knownIssues": [
         "个人页未确认研究型硕博指导资格或当期招生名额。"
       ]
+    },
+    {
+      "id": "hku-med-ortho-dir-20261204",
+      "url": "https://www.ortho.hku.hk/about-us/staff/",
+      "originalUrl": "https://www.ortho.hku.hk/about-us/staff/",
+      "retrievedUrl": "https://www.ortho.hku.hk/about-us/staff/",
+      "title": "港大李嘉诚医学院 · 矫形及创伤外科学系（Orthopaedics & Traumatology）· 官方教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f054f8b7ad57c72188aa6e3b655c8ef2990ca77e6b35561cf9c4227b4e22132b",
+      "scope": "李嘉诚医学院 · 矫形及创伤外科学系（Orthopaedics & Traumatology）· 官方教职名录全部 17 位教职个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "李嘉诚医学院 · 矫形及创伤外科学系（Orthopaedics & Traumatology）· 官方教职名录共含 17 位教职人员，已全部逐页核读。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/临床/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.ortho.hku.hk/biography/chan-ping-keung-lewis/",
+        "https://www.ortho.hku.hk/biography/cheung-kenneth-man-chee/",
+        "https://www.ortho.hku.hk/biography/cheung-pui-yin-jason/",
+        "https://www.ortho.hku.hk/biography/cheung-sin-chi-kelvin/",
+        "https://www.ortho.hku.hk/biography/chung-man-ting-marvin/",
+        "https://www.ortho.hku.hk/biography/fang-xinshuo-christian/",
+        "https://www.ortho.hku.hk/biography/fu-chun-him-henry/",
+        "https://www.ortho.hku.hk/biography/ip-wing-yuk-josephine/",
+        "https://www.ortho.hku.hk/biography/kwan-kenny-yat-hong/",
+        "https://www.ortho.hku.hk/biography/lam-chor-yin/",
+        "https://www.ortho.hku.hk/biography/lau-chun-man-lawrence/",
+        "https://www.ortho.hku.hk/biography/leung-ka-li-frankie/",
+        "https://www.ortho.hku.hk/biography/shea-ka-hon-graham/",
+        "https://www.ortho.hku.hk/biography/to-kai-tsun-michael/",
+        "https://www.ortho.hku.hk/biography/wong-siu-him-janus/",
+        "https://www.ortho.hku.hk/biography/wong-tak-man/",
+        "https://www.ortho.hku.hk/biography/yau-wai-pan/"
+      ]
+    },
+    {
+      "id": "hku-med-ortho-chan-ping-keung-lewis-profile-20261204",
+      "url": "https://www.ortho.hku.hk/biography/chan-ping-keung-lewis/",
+      "originalUrl": "https://www.ortho.hku.hk/biography/chan-ping-keung-lewis/",
+      "retrievedUrl": "https://www.ortho.hku.hk/biography/chan-ping-keung-lewis/",
+      "title": "港大李嘉诚医学院 · 矫形及创伤外科学系 · CHAN, Ping-Keung Lewis 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b6dfc851c97073bcf8eb3e0c564545873746581f775c417fca0fdf004c2083da",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Orthopaedics and Traumatology；官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-ortho-cheung-kenneth-man-chee-profile-20261204",
+      "url": "https://www.ortho.hku.hk/biography/cheung-kenneth-man-chee/",
+      "originalUrl": "https://www.ortho.hku.hk/biography/cheung-kenneth-man-chee/",
+      "retrievedUrl": "https://www.ortho.hku.hk/biography/cheung-kenneth-man-chee/",
+      "title": "港大李嘉诚医学院 · 矫形及创伤外科学系 · CHEUNG, Man-Chee Kenneth 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0093e79a5899dba95a2a5b4ca39a853feaeea61b124e8a3d60fc882f245d0ee2",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Orthopaedics and Traumatology；官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-ortho-cheung-pui-yin-jason-profile-20261204",
+      "url": "https://www.ortho.hku.hk/biography/cheung-pui-yin-jason/",
+      "originalUrl": "https://www.ortho.hku.hk/biography/cheung-pui-yin-jason/",
+      "retrievedUrl": "https://www.ortho.hku.hk/biography/cheung-pui-yin-jason/",
+      "title": "港大李嘉诚医学院 · 矫形及创伤外科学系 · CHEUNG, Pui Yin Jason 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "12257591020879a6b7a822a7f546f2515901da48b3a87f8b0964ad37f2f6e0da",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Orthopaedics and Traumatology；官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-ortho-cheung-sin-chi-kelvin-profile-20261204",
+      "url": "https://www.ortho.hku.hk/biography/cheung-sin-chi-kelvin/",
+      "originalUrl": "https://www.ortho.hku.hk/biography/cheung-sin-chi-kelvin/",
+      "retrievedUrl": "https://www.ortho.hku.hk/biography/cheung-sin-chi-kelvin/",
+      "title": "港大李嘉诚医学院 · 矫形及创伤外科学系 · CHEUNG, Sin Chi Kelvin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8b6c55f4bcb70312a2603f745efdbe648cb99d3fb04b2dbd0d7bb7ba8a8c27c5",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Orthopaedics and Traumatology；官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-ortho-chung-man-ting-marvin-profile-20261204",
+      "url": "https://www.ortho.hku.hk/biography/chung-man-ting-marvin/",
+      "originalUrl": "https://www.ortho.hku.hk/biography/chung-man-ting-marvin/",
+      "retrievedUrl": "https://www.ortho.hku.hk/biography/chung-man-ting-marvin/",
+      "title": "港大李嘉诚医学院 · 矫形及创伤外科学系 · CHUNG, Man Ting Marvin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fe091a0e41f52f037f5377db35db981989b2f936b3634d48f88590679d9b8157",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Orthopaedics and Traumatology；官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-ortho-fang-xinshuo-christian-profile-20261204",
+      "url": "https://www.ortho.hku.hk/biography/fang-xinshuo-christian/",
+      "originalUrl": "https://www.ortho.hku.hk/biography/fang-xinshuo-christian/",
+      "retrievedUrl": "https://www.ortho.hku.hk/biography/fang-xinshuo-christian/",
+      "title": "港大李嘉诚医学院 · 矫形及创伤外科学系 · FANG, Xinshuo Christian 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "aaac3cdd31457b80de540586fd66f85b03162b140e40624de14e30362db7c327",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Orthopaedics and Traumatology；官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-ortho-fu-chun-him-henry-profile-20261204",
+      "url": "https://www.ortho.hku.hk/biography/fu-chun-him-henry/",
+      "originalUrl": "https://www.ortho.hku.hk/biography/fu-chun-him-henry/",
+      "retrievedUrl": "https://www.ortho.hku.hk/biography/fu-chun-him-henry/",
+      "title": "港大李嘉诚医学院 · 矫形及创伤外科学系 · FU, Chun Him Henry 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "49a107fa1b2d9884b9816a09472f03e2d7ec77514c24536cbf748f8a22aac5c4",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Orthopaedics and Traumatology；官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-ortho-ip-wing-yuk-josephine-profile-20261204",
+      "url": "https://www.ortho.hku.hk/biography/ip-wing-yuk-josephine/",
+      "originalUrl": "https://www.ortho.hku.hk/biography/ip-wing-yuk-josephine/",
+      "retrievedUrl": "https://www.ortho.hku.hk/biography/ip-wing-yuk-josephine/",
+      "title": "港大李嘉诚医学院 · 矫形及创伤外科学系 · IP, Wing-Yuk Josephine 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9aa1f062dfb44707f9cad9cf76c32abf8ab1f18cd379f73367309d74050d67a8",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Orthopaedics and Traumatology；官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-ortho-kwan-kenny-yat-hong-profile-20261204",
+      "url": "https://www.ortho.hku.hk/biography/kwan-kenny-yat-hong/",
+      "originalUrl": "https://www.ortho.hku.hk/biography/kwan-kenny-yat-hong/",
+      "retrievedUrl": "https://www.ortho.hku.hk/biography/kwan-kenny-yat-hong/",
+      "title": "港大李嘉诚医学院 · 矫形及创伤外科学系 · KWAN, Kenny Yat Hong 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "42b2fd428c154dd2be02610c19db5e5b8bf494f164b01879b5f6400ccc5c81c9",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Orthopaedics and Traumatology；官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-ortho-lam-chor-yin-profile-20261204",
+      "url": "https://www.ortho.hku.hk/biography/lam-chor-yin/",
+      "originalUrl": "https://www.ortho.hku.hk/biography/lam-chor-yin/",
+      "retrievedUrl": "https://www.ortho.hku.hk/biography/lam-chor-yin/",
+      "title": "港大李嘉诚医学院 · 矫形及创伤外科学系 · LAM, Chor Yin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "15a5f076fc94766c51a6a226f104447d6d062f592009ff0fbee27f5f9bf57317",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Orthopaedics and Traumatology；官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-ortho-lau-chun-man-lawrence-profile-20261204",
+      "url": "https://www.ortho.hku.hk/biography/lau-chun-man-lawrence/",
+      "originalUrl": "https://www.ortho.hku.hk/biography/lau-chun-man-lawrence/",
+      "retrievedUrl": "https://www.ortho.hku.hk/biography/lau-chun-man-lawrence/",
+      "title": "港大李嘉诚医学院 · 矫形及创伤外科学系 · LAU, Chun Man Lawrence 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dc41fe9f80232d110fef2cdedfed9e7589bce746bac8cdd2c9ab279f105559a4",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Orthopaedics and Traumatology；官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-ortho-leung-ka-li-frankie-profile-20261204",
+      "url": "https://www.ortho.hku.hk/biography/leung-ka-li-frankie/",
+      "originalUrl": "https://www.ortho.hku.hk/biography/leung-ka-li-frankie/",
+      "retrievedUrl": "https://www.ortho.hku.hk/biography/leung-ka-li-frankie/",
+      "title": "港大李嘉诚医学院 · 矫形及创伤外科学系 · LEUNG, Ka-Li Frankie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c42f0496355750b127d25c5f2b47887f548757db4f42dcd906e5c1d9903b4b04",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Orthopaedics and Traumatology；官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-ortho-shea-ka-hon-graham-profile-20261204",
+      "url": "https://www.ortho.hku.hk/biography/shea-ka-hon-graham/",
+      "originalUrl": "https://www.ortho.hku.hk/biography/shea-ka-hon-graham/",
+      "retrievedUrl": "https://www.ortho.hku.hk/biography/shea-ka-hon-graham/",
+      "title": "港大李嘉诚医学院 · 矫形及创伤外科学系 · SHEA, Ka Hon Graham 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d6e90530eed04b2016aaf5968eb7e5484f17a23fab518c8f9bb01fba0e016088",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Orthopaedics and Traumatology；官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-ortho-to-kai-tsun-michael-profile-20261204",
+      "url": "https://www.ortho.hku.hk/biography/to-kai-tsun-michael/",
+      "originalUrl": "https://www.ortho.hku.hk/biography/to-kai-tsun-michael/",
+      "retrievedUrl": "https://www.ortho.hku.hk/biography/to-kai-tsun-michael/",
+      "title": "港大李嘉诚医学院 · 矫形及创伤外科学系 · To, Kai-Tsun Michael 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "799ffba8891bb4df16f215c7e905ebf90a29f1bb2601bccabf573ee139f3389d",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Orthopaedics and Traumatology；官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-ortho-wong-siu-him-janus-profile-20261204",
+      "url": "https://www.ortho.hku.hk/biography/wong-siu-him-janus/",
+      "originalUrl": "https://www.ortho.hku.hk/biography/wong-siu-him-janus/",
+      "retrievedUrl": "https://www.ortho.hku.hk/biography/wong-siu-him-janus/",
+      "title": "港大李嘉诚医学院 · 矫形及创伤外科学系 · WONG, Siu Him Janus 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "64ea6d4d416d642d093ec24edaf4d34a3444d31f90567fe5716d16e53482fb3d",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Orthopaedics and Traumatology；官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-ortho-wong-tak-man-profile-20261204",
+      "url": "https://www.ortho.hku.hk/biography/wong-tak-man/",
+      "originalUrl": "https://www.ortho.hku.hk/biography/wong-tak-man/",
+      "retrievedUrl": "https://www.ortho.hku.hk/biography/wong-tak-man/",
+      "title": "港大李嘉诚医学院 · 矫形及创伤外科学系 · Wong, Tak-Man 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "88ecd9bfa284df778cb7adfd6721f198a2204699540928bc956acf0954975392",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Orthopaedics and Traumatology；官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-ortho-yau-wai-pan-profile-20261204",
+      "url": "https://www.ortho.hku.hk/biography/yau-wai-pan/",
+      "originalUrl": "https://www.ortho.hku.hk/biography/yau-wai-pan/",
+      "retrievedUrl": "https://www.ortho.hku.hk/biography/yau-wai-pan/",
+      "title": "港大李嘉诚医学院 · 矫形及创伤外科学系 · YAU, Wai-Pan Peter 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "64d30f4e7892328352e9fcee7d806a717bae5dcab1033540751236bfed039576",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Orthopaedics and Traumatology；官网研究方向/简介：Academic Staff, Department of Orthopaedics and Traumatology, Department of Orthopaedics and Traumatology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dir-20261204",
+      "url": "https://www.psychiatry.hku.hk/academic-staff",
+      "originalUrl": "https://www.psychiatry.hku.hk/academic-staff",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/academic-staff",
+      "title": "港大李嘉诚医学院 · 精神医学系（Department of Psychiatry）· 官方学术教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f2165d1d38c3a7dbedae0c7531f5f01ae329501bf798f1ced0b9461af97e474e",
+      "scope": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）· 官方学术教职名录全部 13 位教职个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "李嘉诚医学院 · 精神医学系（Department of Psychiatry）· 官方学术教职名录共含 13 位教职人员，已全部逐页核读。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/临床/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.psychiatry.hku.hk/dr-calvin-cheng",
+        "https://www.psychiatry.hku.hk/dr-christy-hui",
+        "https://www.psychiatry.hku.hk/dr-edwin-lee",
+        "https://www.psychiatry.hku.hk/dr-eric-lai",
+        "https://www.psychiatry.hku.hk/dr-heidi-lo",
+        "https://www.psychiatry.hku.hk/dr-kf-chung",
+        "https://www.psychiatry.hku.hk/dr-krystal-lee",
+        "https://www.psychiatry.hku.hk/dr-sherry-chan",
+        "https://www.psychiatry.hku.hk/dr-simon-lui",
+        "https://www.psychiatry.hku.hk/dr-wc-chan",
+        "https://www.psychiatry.hku.hk/dr-wc-chang",
+        "https://www.psychiatry.hku.hk/prof-pak-sham",
+        "https://www.psychiatry.hku.hk/prof-raymond-chan"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-calvin-cheng-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-calvin-cheng",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-calvin-cheng",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-calvin-cheng",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Calvin Cheng 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d4f36d3c3d81abc3eec63c9fab5b30886b8a95645339de0ee63e5fc214bae9ab",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Psychiatry；官网研究方向/简介：Dr. Calvin Cheng joined the department in November 2017 as a clinical assistant professor. He is also the honorary associate consultant of psychogeriatric services in the Hong Kong West Cluster. Before joining the…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-christy-hui-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-christy-hui",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-christy-hui",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-christy-hui",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Christy Hui 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cf0ad303b652e63ab9574f64e3e8464f89fb577dc0ab91237af2830e2db2ed84",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Associate Professor, Department of Psychiatry, HKU Director of Graduate；官网研究方向/简介：Associate Professor, Department of Psychiatry, HKU Director of Graduate, Department of Psychiatry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-edwin-lee-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-edwin-lee",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-edwin-lee",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-edwin-lee",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Edwin Lee 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "aba18720fee055054fddce50bbbb2581d48d823ffce3d9facaf8bd735e58c303",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Psychiatry；官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-eric-lai-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-eric-lai",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-eric-lai",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-eric-lai",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Eric Lai 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c78846bfac6353021889e08597bc8b73c0979f2c2f13cf96587f00cc6e814ada",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Assistant Professor ​；官网研究方向/简介：Clinical Assistant Professor ​, Department of Psychiatry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-heidi-lo-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-heidi-lo",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-heidi-lo",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-heidi-lo",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Heidi Lo 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6549ccdca69b3d0e3775ee34fac819063cdeb72298c206409c96a34c3d784124",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Psychiatry；官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-kf-chung-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-kf-chung",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-kf-chung",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-kf-chung",
+      "title": "港大李嘉诚医学院 · 精神医学系 · KF Chung 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "211e145264d2dbc2bb7ded0a74e9b643fe73a9a80b80aa2e4876a1c519515577",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Associate Professor Member of the Departmental；官网研究方向/简介：​Sleep and Mood disorders 認知行爲睡眠練習 Traditional Chinese medicine application in mental health"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-krystal-lee-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-krystal-lee",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-krystal-lee",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-krystal-lee",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Krystal Lee 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "38526b1d8c7a56e4e05446ba114979d4c8f3a41b90cefe002710fa29196e601f",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Assistant Professor；官网研究方向/简介：and Focus: perinatal psychiatry public mental health sexuality and psychiatry HIV and psychiatry qualitative studies"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-sherry-chan-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-sherry-chan",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-sherry-chan",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-sherry-chan",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Sherry Chan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c95183de94b8f9798562253e2890432d3a9659805948ad7d2b78d51d47dda74a",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Psychiatry；官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-simon-lui-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-simon-lui",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-simon-lui",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-simon-lui",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Simon Lui 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2aef843cc9c6481c3042dff0c74d6461d32212aca01119ee2dc4db73f8d72091",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Psychiatry；官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-wc-chan-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-wc-chan",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-wc-chan",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-wc-chan",
+      "title": "港大李嘉诚医学院 · 精神医学系 · WC Chan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2ee93c9c61f48c259e0250da5bf30251e6ad4c02a698b493b094505175f48791",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Psychiatry；官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-dr-wc-chang-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/dr-wc-chang",
+      "originalUrl": "https://www.psychiatry.hku.hk/dr-wc-chang",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/dr-wc-chang",
+      "title": "港大李嘉诚医学院 · 精神医学系 · WC Chang 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f5723ac13789c196801217cb099bfe1658c6b83b7903dffadded9faac2c53ee9",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Psychiatry；官网研究方向/简介：Academic Staff, Department of Psychiatry, Department of Psychiatry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-prof-pak-sham-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/prof-pak-sham",
+      "originalUrl": "https://www.psychiatry.hku.hk/prof-pak-sham",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/prof-pak-sham",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Pak Sham 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "94f431f6fff9b46e7e6092c264ce52fd9a38e5c0e7f453de88303dd26d50d6a0",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Psychiatry；官网研究方向/简介：Genetics and epidemiology of psychiatric disorders Statistical methodology for genetic and epidemiological studies Selected Publication list: h-index according to Scopus: 95 (18th April 2017); for Sham (surname) and Pak…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-psych-prof-raymond-chan-profile-20261204",
+      "url": "https://www.psychiatry.hku.hk/prof-raymond-chan",
+      "originalUrl": "https://www.psychiatry.hku.hk/prof-raymond-chan",
+      "retrievedUrl": "https://www.psychiatry.hku.hk/prof-raymond-chan",
+      "title": "港大李嘉诚医学院 · 精神医学系 · Raymond Chan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8a1bcb42cb343ad68d03369f4a70fa6f672000ade79ace0930eaebcf94ddbd0a",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Professor；官网研究方向/简介：Professor, Department of Psychiatry"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
     }
   ],
   "funding": [
@@ -687808,6 +689605,316 @@
           }
         ]
       }
+    },
+    {
+      "id": "hku-med-ortho-directory",
+      "universityId": "hku",
+      "unit": "李嘉诚医学院 · 矫形及创伤外科学系（Orthopaedics & Traumatology）· 官方教职名录",
+      "url": "https://www.ortho.hku.hk/about-us/staff/",
+      "sourceIds": [
+        "hku-med-ortho-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 17 位教职个人页已逐页核读（新增 16 位，更新 1 位）。",
+      "profileLinksObserved": 17,
+      "census": {
+        "observedTotal": 17,
+        "profilesRead": 17,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "CHAN, Ping-Keung Lewis",
+            "directoryPosition": "Academic Staff, Department of Orthopaedics and Traumatology",
+            "profileUrl": "https://www.ortho.hku.hk/biography/chan-ping-keung-lewis/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-ortho-chan-ping-keung-lewis-profile-20261204",
+            "facultyId": "hku-med-ortho-chan-ping-keung-lewis"
+          },
+          {
+            "name": "CHEUNG, Man-Chee Kenneth",
+            "directoryPosition": "Academic Staff, Department of Orthopaedics and Traumatology",
+            "profileUrl": "https://www.ortho.hku.hk/biography/cheung-kenneth-man-chee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-ortho-cheung-kenneth-man-chee-profile-20261204",
+            "facultyId": "hku-med-ortho-cheung-kenneth-man-chee"
+          },
+          {
+            "name": "CHEUNG, Pui Yin Jason",
+            "directoryPosition": "Academic Staff, Department of Orthopaedics and Traumatology",
+            "profileUrl": "https://www.ortho.hku.hk/biography/cheung-pui-yin-jason/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-ortho-cheung-pui-yin-jason-profile-20261204",
+            "facultyId": "hku-sbme-cheungpuiyinjason"
+          },
+          {
+            "name": "CHEUNG, Sin Chi Kelvin",
+            "directoryPosition": "Academic Staff, Department of Orthopaedics and Traumatology",
+            "profileUrl": "https://www.ortho.hku.hk/biography/cheung-sin-chi-kelvin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-ortho-cheung-sin-chi-kelvin-profile-20261204",
+            "facultyId": "hku-med-ortho-cheung-sin-chi-kelvin"
+          },
+          {
+            "name": "CHUNG, Man Ting Marvin",
+            "directoryPosition": "Academic Staff, Department of Orthopaedics and Traumatology",
+            "profileUrl": "https://www.ortho.hku.hk/biography/chung-man-ting-marvin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-ortho-chung-man-ting-marvin-profile-20261204",
+            "facultyId": "hku-med-ortho-chung-man-ting-marvin"
+          },
+          {
+            "name": "FANG, Xinshuo Christian",
+            "directoryPosition": "Academic Staff, Department of Orthopaedics and Traumatology",
+            "profileUrl": "https://www.ortho.hku.hk/biography/fang-xinshuo-christian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-ortho-fang-xinshuo-christian-profile-20261204",
+            "facultyId": "hku-med-ortho-fang-xinshuo-christian"
+          },
+          {
+            "name": "FU, Chun Him Henry",
+            "directoryPosition": "Academic Staff, Department of Orthopaedics and Traumatology",
+            "profileUrl": "https://www.ortho.hku.hk/biography/fu-chun-him-henry/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-ortho-fu-chun-him-henry-profile-20261204",
+            "facultyId": "hku-med-ortho-fu-chun-him-henry"
+          },
+          {
+            "name": "IP, Wing-Yuk Josephine",
+            "directoryPosition": "Academic Staff, Department of Orthopaedics and Traumatology",
+            "profileUrl": "https://www.ortho.hku.hk/biography/ip-wing-yuk-josephine/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-ortho-ip-wing-yuk-josephine-profile-20261204",
+            "facultyId": "hku-med-ortho-ip-wing-yuk-josephine"
+          },
+          {
+            "name": "KWAN, Kenny Yat Hong",
+            "directoryPosition": "Academic Staff, Department of Orthopaedics and Traumatology",
+            "profileUrl": "https://www.ortho.hku.hk/biography/kwan-kenny-yat-hong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-ortho-kwan-kenny-yat-hong-profile-20261204",
+            "facultyId": "hku-med-ortho-kwan-kenny-yat-hong"
+          },
+          {
+            "name": "LAM, Chor Yin",
+            "directoryPosition": "Academic Staff, Department of Orthopaedics and Traumatology",
+            "profileUrl": "https://www.ortho.hku.hk/biography/lam-chor-yin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-ortho-lam-chor-yin-profile-20261204",
+            "facultyId": "hku-med-ortho-lam-chor-yin"
+          },
+          {
+            "name": "LAU, Chun Man Lawrence",
+            "directoryPosition": "Academic Staff, Department of Orthopaedics and Traumatology",
+            "profileUrl": "https://www.ortho.hku.hk/biography/lau-chun-man-lawrence/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-ortho-lau-chun-man-lawrence-profile-20261204",
+            "facultyId": "hku-med-ortho-lau-chun-man-lawrence"
+          },
+          {
+            "name": "LEUNG, Ka-Li Frankie",
+            "directoryPosition": "Academic Staff, Department of Orthopaedics and Traumatology",
+            "profileUrl": "https://www.ortho.hku.hk/biography/leung-ka-li-frankie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-ortho-leung-ka-li-frankie-profile-20261204",
+            "facultyId": "hku-med-ortho-leung-ka-li-frankie"
+          },
+          {
+            "name": "SHEA, Ka Hon Graham",
+            "directoryPosition": "Academic Staff, Department of Orthopaedics and Traumatology",
+            "profileUrl": "https://www.ortho.hku.hk/biography/shea-ka-hon-graham/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-ortho-shea-ka-hon-graham-profile-20261204",
+            "facultyId": "hku-med-ortho-shea-ka-hon-graham"
+          },
+          {
+            "name": "To, Kai-Tsun Michael",
+            "directoryPosition": "Academic Staff, Department of Orthopaedics and Traumatology",
+            "profileUrl": "https://www.ortho.hku.hk/biography/to-kai-tsun-michael/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-ortho-to-kai-tsun-michael-profile-20261204",
+            "facultyId": "hku-med-ortho-to-kai-tsun-michael"
+          },
+          {
+            "name": "WONG, Siu Him Janus",
+            "directoryPosition": "Academic Staff, Department of Orthopaedics and Traumatology",
+            "profileUrl": "https://www.ortho.hku.hk/biography/wong-siu-him-janus/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-ortho-wong-siu-him-janus-profile-20261204",
+            "facultyId": "hku-med-ortho-wong-siu-him-janus"
+          },
+          {
+            "name": "Wong, Tak-Man",
+            "directoryPosition": "Academic Staff, Department of Orthopaedics and Traumatology",
+            "profileUrl": "https://www.ortho.hku.hk/biography/wong-tak-man/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-ortho-wong-tak-man-profile-20261204",
+            "facultyId": "hku-med-ortho-wong-tak-man"
+          },
+          {
+            "name": "YAU, Wai-Pan Peter",
+            "directoryPosition": "Academic Staff, Department of Orthopaedics and Traumatology",
+            "profileUrl": "https://www.ortho.hku.hk/biography/yau-wai-pan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-ortho-yau-wai-pan-profile-20261204",
+            "facultyId": "hku-med-ortho-yau-wai-pan"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hku-med-psych-directory",
+      "universityId": "hku",
+      "unit": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）· 官方学术教职名录",
+      "url": "https://www.psychiatry.hku.hk/academic-staff",
+      "sourceIds": [
+        "hku-med-psych-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 13 位教职个人页已逐页核读（新增 13 位，更新 0 位）。",
+      "profileLinksObserved": 13,
+      "census": {
+        "observedTotal": 13,
+        "profilesRead": 13,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Calvin Cheng",
+            "directoryPosition": "Academic Staff, Department of Psychiatry",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-calvin-cheng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-calvin-cheng-profile-20261204",
+            "facultyId": "hku-med-psych-dr-calvin-cheng"
+          },
+          {
+            "name": "Christy Hui",
+            "directoryPosition": "Associate Professor, Department of Psychiatry, HKU Director of Graduate",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-christy-hui",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-christy-hui-profile-20261204",
+            "facultyId": "hku-med-psych-dr-christy-hui"
+          },
+          {
+            "name": "Edwin Lee",
+            "directoryPosition": "Academic Staff, Department of Psychiatry",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-edwin-lee",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-edwin-lee-profile-20261204",
+            "facultyId": "hku-med-psych-dr-edwin-lee"
+          },
+          {
+            "name": "Eric Lai",
+            "directoryPosition": "Clinical Assistant Professor ​",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-eric-lai",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-eric-lai-profile-20261204",
+            "facultyId": "hku-med-psych-dr-eric-lai"
+          },
+          {
+            "name": "Heidi Lo",
+            "directoryPosition": "Academic Staff, Department of Psychiatry",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-heidi-lo",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-heidi-lo-profile-20261204",
+            "facultyId": "hku-med-psych-dr-heidi-lo"
+          },
+          {
+            "name": "KF Chung",
+            "directoryPosition": "Clinical Associate Professor Member of the Departmental",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-kf-chung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-kf-chung-profile-20261204",
+            "facultyId": "hku-med-psych-dr-kf-chung"
+          },
+          {
+            "name": "Krystal Lee",
+            "directoryPosition": "Clinical Assistant Professor",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-krystal-lee",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-krystal-lee-profile-20261204",
+            "facultyId": "hku-med-psych-dr-krystal-lee"
+          },
+          {
+            "name": "Sherry Chan",
+            "directoryPosition": "Academic Staff, Department of Psychiatry",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-sherry-chan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-sherry-chan-profile-20261204",
+            "facultyId": "hku-med-psych-dr-sherry-chan"
+          },
+          {
+            "name": "Simon Lui",
+            "directoryPosition": "Academic Staff, Department of Psychiatry",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-simon-lui",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-simon-lui-profile-20261204",
+            "facultyId": "hku-med-psych-dr-simon-lui"
+          },
+          {
+            "name": "WC Chan",
+            "directoryPosition": "Academic Staff, Department of Psychiatry",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-wc-chan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-wc-chan-profile-20261204",
+            "facultyId": "hku-med-psych-dr-wc-chan"
+          },
+          {
+            "name": "WC Chang",
+            "directoryPosition": "Academic Staff, Department of Psychiatry",
+            "profileUrl": "https://www.psychiatry.hku.hk/dr-wc-chang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-dr-wc-chang-profile-20261204",
+            "facultyId": "hku-med-psych-dr-wc-chang"
+          },
+          {
+            "name": "Pak Sham",
+            "directoryPosition": "Academic Staff, Department of Psychiatry",
+            "profileUrl": "https://www.psychiatry.hku.hk/prof-pak-sham",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-prof-pak-sham-profile-20261204",
+            "facultyId": "hku-med-psych-prof-pak-sham"
+          },
+          {
+            "name": "Raymond Chan",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.psychiatry.hku.hk/prof-raymond-chan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-psych-prof-raymond-chan-profile-20261204",
+            "facultyId": "hku-med-psych-prof-raymond-chan"
+          }
+        ]
+      }
     }
   ],
   "directApplicationRoutes": {
@@ -693292,6 +695399,30 @@
                 "hku-med-patho-dir-20261204"
               ],
               "scopeNote": "全部 22 位教职逐页核读入库/关联；不推断指导资格与名额。",
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
+            },
+            {
+              "label": "李嘉诚医学院 · 矫形及创伤外科学系（Orthopaedics & Traumatology）· 官方教职名录",
+              "url": "https://www.ortho.hku.hk/about-us/staff/",
+              "entryBodyStatus": "body_read",
+              "sourceIds": [
+                "hku-med-ortho-dir-20261204"
+              ],
+              "scopeNote": "全部 17 位教职逐页核读入库/关联；不推断指导资格与名额。",
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
+            },
+            {
+              "label": "李嘉诚医学院 · 精神医学系（Department of Psychiatry）· 官方学术教职名录",
+              "url": "https://www.psychiatry.hku.hk/academic-staff",
+              "entryBodyStatus": "body_read",
+              "sourceIds": [
+                "hku-med-psych-dir-20261204"
+              ],
+              "scopeNote": "全部 13 位教职逐页核读入库/关联；不推断指导资格与名额。",
               "enumerationComplete": false,
               "teacherProfilesTotal": null,
               "profileLeads": []
@@ -743938,5 +746069,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:baf6e6c2c7bb46542a970a0b3ccb7fd57373dc63163b84013c5da329823ee641"
+  "snapshotId": "sha256:ef795cba4d7ae3cc0f879e77c8ca84d01646718b2b2e6806daa51e700657cff3"
 }
