@@ -1,0 +1,2523 @@
+{
+  "collegeUnitId": "cuhk-6",
+  "sources": [
+    {
+      "id": "cuhk-med-scm-teaching-dir-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/",
+      "title": "港中文中医学院 · 教学人员（Teaching Staff）",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b8601fbcc203d8dfcb540a2f63687e8ed1c320ef9fb49967b801f5cb2c022aa3",
+      "scope": "中医学院 · 教学人员（Teaching Staff）教职个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "中医学院 · 教学人员（Teaching Staff）共含 34 位教职人员，已全部逐页核读。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Chan-Kam-Leung/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Chan-Sze-Nga-Sarah/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Hua-Heyu/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-LEUNG-Kwan-Chi/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-LEUNG-Wai-Kei/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Liong-Ching/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Mok-Tik-Lun/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-SO-Tsz-Ho/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Tsoi-Yan-Wang/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Zhang-Hongwei/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Zhang-Miao/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-Cheung-Ching-Sheung/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-Lu-Guoan/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-MOK-Ho-Yin/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-YUEN-Ka-Chun/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Cheung-Po-Cheuk/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Chu-Oi-Yu-Emily/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-FOK-Sze-Tik/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Fan-Ka-Yuen/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Hung-Hing-Yu-Ada/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Chung-Kiu-Lam-Kenny/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Fu-Wenshu/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Miao-Jiangxia/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Sun-Waizhu/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Tiu-Hang-Fong/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Wang-Qian/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Xian-Yanfang-Lisa/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Yew-Tai-Wai-David/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-ZHANG-Jianguo/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Zhang-Zongkang-Max/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/YUM-PO-YEE/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-jiang-yuanan/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-lin-zhixiu/",
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-zhang-baoting/"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-research-dir-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/research-staff/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/research-staff/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/research-staff/",
+      "title": "港中文中医学院 · 研究教职（Research Faculty）",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "14ea05029f3206a931e31013b5dedc6475d61475820f7b9affddbd0e8719313a",
+      "scope": "中医学院 · 研究教职（Research Faculty）教职个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "中医学院 · 研究教职（Research Faculty）共含 1 位教职人员，已全部逐页核读。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.scm.cuhk.edu.hk/en-gb/staff/research-staff/prof-ma-yuan/"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-dr-chan-kam-leung-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Chan-Kam-Leung/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Chan-Kam-Leung/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Chan-Kam-Leung/",
+      "title": "港中文医学院 · 中医学院 · Chan Kam Leung 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "69a35273616314e7b633933be2975735e3c1bc3185af8137b7e0dd634ab2d1fa",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer Development Manager；官网研究方向/简介：Clinical trial study of the efficacy and safet"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-dr-chan-sze-nga-sarah-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Chan-Sze-Nga-Sarah/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Chan-Sze-Nga-Sarah/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Chan-Sze-Nga-Sarah/",
+      "title": "港中文医学院 · 中医学院 · Chan Sze Nga Sarah 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "00affd1b6bd621c3cd6145520db1bae8e88b0c2787f0515fb01729dbec6389c1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Lecturer；官网研究方向/简介：Senior Lecturer, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-dr-hua-heyu-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Hua-Heyu/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Hua-Heyu/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Hua-Heyu/",
+      "title": "港中文医学院 · 中医学院 · Hua Heyu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e0e34db2e0313ce002c4524638904d81bc1e6d98baf07557682f01e264a56e88",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professional Consultant；官网研究方向/简介：Professional Consultant, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-dr-leung-kwan-chi-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-LEUNG-Kwan-Chi/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-LEUNG-Kwan-Chi/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-LEUNG-Kwan-Chi/",
+      "title": "港中文医学院 · 中医学院 · LEUNG Kwan Chi 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1cbdf921de3be7c5a619a94ad64abc739432c592c7e22119c4ea1defbd653516",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Medical Biochemistry Nutrition and Metabolism Molecular Biology and DNA Technology e-Learning Database Programming and System Development"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-dr-leung-wai-kei-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-LEUNG-Wai-Kei/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-LEUNG-Wai-Kei/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-LEUNG-Wai-Kei/",
+      "title": "港中文医学院 · 中医学院 · Leung Wai Kei 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e53f4404530498285884366e0d26628cd64d1ae049ffe3795985eb4f5242ec40",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Lecturer；官网研究方向/简介：Assistant Lecturer, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-dr-liong-ching-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Liong-Ching/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Liong-Ching/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Liong-Ching/",
+      "title": "港中文医学院 · 中医学院 · Liong Ching 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "626bf6124df37179b8299de959e04189f464db1f06f00740b4c4df3a07ae4444",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Head of Clinical Division, Professional Consultant；官网研究方向/简介：Head of Clinical Division, Professional Consultant, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-dr-mok-tik-lun-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Mok-Tik-Lun/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Mok-Tik-Lun/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Mok-Tik-Lun/",
+      "title": "港中文医学院 · 中医学院 · Mok Tik Lun 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5de65ad2ac5ce082006781fd16faa606a3a123429fcb648c5206f62686ff31a5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-dr-so-tsz-ho-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-SO-Tsz-Ho/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-SO-Tsz-Ho/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-SO-Tsz-Ho/",
+      "title": "港中文医学院 · 中医学院 · SO Tsz Ho 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7de4bb3c2d558f5f0ce4886b9ba6b5ec4f462de31d7d1d3adf2f81eea9e53324",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Lecturer；官网研究方向/简介：Assistant Lecturer, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-dr-tsoi-yan-wang-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Tsoi-Yan-Wang/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Tsoi-Yan-Wang/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Tsoi-Yan-Wang/",
+      "title": "港中文医学院 · 中医学院 · Tsoi Yan Wang 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "078ad9ec19e72c0c243fefdf3695282b4ced8e494ac02e5de2f365562f333159",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professional Consultant；官网研究方向/简介：Professional Consultant, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-dr-zhang-hongwei-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Zhang-Hongwei/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Zhang-Hongwei/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Zhang-Hongwei/",
+      "title": "港中文医学院 · 中医学院 · Zhang Hongwei 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ead3e1862f2809ad524e5a7a523dcd4f0e1cde51414636e5412f44c0f26112c3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professional Consultant；官网研究方向/简介：Professional Consultant, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-dr-zhang-miao-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Zhang-Miao/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Zhang-Miao/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Zhang-Miao/",
+      "title": "港中文医学院 · 中医学院 · Zhang Miao 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "63386bc6cf1a039f03c4c666f7eb8912be2bb37582225eb3cfab51613641cf6e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Lecturer；官网研究方向/简介：Assistant Lecturer, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-mr-cheung-ching-sheung-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-Cheung-Ching-Sheung/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-Cheung-Ching-Sheung/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-Cheung-Ching-Sheung/",
+      "title": "港中文医学院 · 中医学院 · Cheung Ching Sheung 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "53b4f95906db96e7df5afd43c8a159e16ae5e9e8c9ad48929d7b5d49bcee4514",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Teaching Assistant；官网研究方向/简介：Teaching Assistant, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-mr-lu-guoan-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-Lu-Guoan/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-Lu-Guoan/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-Lu-Guoan/",
+      "title": "港中文医学院 · 中医学院 · Lu Guoan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9ad9771b77cd915bdc54c35a5d78d5f1ed2be141096163bcdb684bf734b9808c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-mr-mok-ho-yin-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-MOK-Ho-Yin/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-MOK-Ho-Yin/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-MOK-Ho-Yin/",
+      "title": "港中文医学院 · 中医学院 · MOK Ho Yin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e19841c31d345389694726bd4750d5a4b7fd8e69ecd42020dadad35c4adeefba",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Teaching Assistant；官网研究方向/简介：Teaching Assistant, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-mr-yuen-ka-chun-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-YUEN-Ka-Chun/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-YUEN-Ka-Chun/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-YUEN-Ka-Chun/",
+      "title": "港中文医学院 · 中医学院 · YUEN Ka Chun 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "313bb6a7be9e6bc10facfa2459cc65566d2e1c58cb55392015ef117ce2437f49",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Teaching Assistant；官网研究方向/简介：Teaching Assistant, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-ms-cheung-po-cheuk-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Cheung-Po-Cheuk/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Cheung-Po-Cheuk/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Cheung-Po-Cheuk/",
+      "title": "港中文医学院 · 中医学院 ·  官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8530a22fc096b7c3ca0563f5a6cb2a8d949f28fc571895bcda32d6b75103f9a4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Teaching Assistant；官网研究方向/简介：Teaching Assistant, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-ms-chu-oi-yu-emily-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Chu-Oi-Yu-Emily/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Chu-Oi-Yu-Emily/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Chu-Oi-Yu-Emily/",
+      "title": "港中文医学院 · 中医学院 · Chu Oi Yu Emily 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c483475872cb6d904554bbb84e78e73b2604722707e05c9b26c8e8f2f00ac336",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-ms-fok-sze-tik-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-FOK-Sze-Tik/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-FOK-Sze-Tik/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-FOK-Sze-Tik/",
+      "title": "港中文医学院 · 中医学院 · FOK Sze Tik 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b8d6922137e688f6be1a7180a6386e8e51bd1bfd5ee55ddb3cc8351c5f1c1179",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Teaching Assistant；官网研究方向/简介：Teaching Assistant, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-ms-fan-ka-yuen-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Fan-Ka-Yuen/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Fan-Ka-Yuen/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Fan-Ka-Yuen/",
+      "title": "港中文医学院 · 中医学院 · Fan Ka Yuen 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "75bf1b8ef99519816ccf0c53e22abeed0740a771bc3efd725870f4601fd25e4b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Teaching Assistant；官网研究方向/简介：Teaching Assistant, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-ms-hung-hing-yu-ada-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Hung-Hing-Yu-Ada/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Hung-Hing-Yu-Ada/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Hung-Hing-Yu-Ada/",
+      "title": "港中文医学院 · 中医学院 · Hung Hing Yu Ada 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d33e2ff92bb2595c7477cf46fb83fb2bfb1565d978b5833d2b24b18663b5b799",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Clinical trials on Chinese medicine Spinal disease Pain Management Selected"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-prof-chung-kiu-lam-kenny-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Chung-Kiu-Lam-Kenny/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Chung-Kiu-Lam-Kenny/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Chung-Kiu-Lam-Kenny/",
+      "title": "港中文医学院 · 中医学院 · Chung Kiu Lam Kenny 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b5043d2fb1c0102da8a0858788f774dd2d71252a443e4cc73dedd9122c872bb3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor of Practice in Chinese Medicine；官网研究方向/简介：Associate Professor of Practice in Chinese Medicine, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-prof-fu-wenshu-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Fu-Wenshu/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Fu-Wenshu/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Fu-Wenshu/",
+      "title": "港中文医学院 · 中医学院 · Fu Wenshu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4e7af225cfff0d4537dbf91b43acded93f424625888780aa85295376b7df7939",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Associate Professor；官网研究方向/简介：Adjunct Associate Professor, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-prof-miao-jiangxia-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Miao-Jiangxia/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Miao-Jiangxia/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Miao-Jiangxia/",
+      "title": "港中文医学院 · 中医学院 · Miao Jiangxia 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c4a451a864a2fa2b06ed43d4ab52293acc0575dc751d6f9f7f6e08926c90ea5a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Head, Continuing and Professional Education Division；官网研究方向/简介：Head, Continuing and Professional Education Division, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-prof-sun-waizhu-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Sun-Waizhu/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Sun-Waizhu/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Sun-Waizhu/",
+      "title": "港中文医学院 · 中医学院 · Sun Waizhu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f4f237bb3b94a533d775e1eb0e541d89e8e51d6bcff8ccd986825377b778219c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Visiting Professor；官网研究方向/简介：Visiting Professor, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-prof-tiu-hang-fong-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Tiu-Hang-Fong/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Tiu-Hang-Fong/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Tiu-Hang-Fong/",
+      "title": "港中文医学院 · 中医学院 · Tiu Hang Fong 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0e6a2cc4c36501395d281c3f75671d84af6676d6f51a57eb5b43e0990b489032",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Associate Professor；官网研究方向/简介：Adjunct Associate Professor, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-prof-wang-qian-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Wang-Qian/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Wang-Qian/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Wang-Qian/",
+      "title": "港中文医学院 · 中医学院 · Wang Qian 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7d55f8f66ec3b0b8bf171e320fa6bbface34238e536f5aa5444fc7612551e1e3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Visiting Professor；官网研究方向/简介：Visiting Professor, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-prof-xian-yanfang-lisa-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Xian-Yanfang-Lisa/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Xian-Yanfang-Lisa/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Xian-Yanfang-Lisa/",
+      "title": "港中文医学院 · 中医学院 · Xian Yanfang Lisa 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "52c21ec93cc6846d25494edba182c0b37cf2ddc7f8c04a5bd203f26db72b8db7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Assistant Professor, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-prof-yew-tai-wai-david-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Yew-Tai-Wai-David/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Yew-Tai-Wai-David/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Yew-Tai-Wai-David/",
+      "title": "港中文医学院 · 中医学院 · Yew Tai Wai David 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ca4a81fbf19d0e49dd5855eccefe45e92cebb95417de2d7ff5c399f28519fdcf",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：Neuroscience Toxicity Clinical Anatomy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-prof-zhang-jianguo-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-ZHANG-Jianguo/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-ZHANG-Jianguo/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-ZHANG-Jianguo/",
+      "title": "港中文医学院 · 中医学院 · ZHANG Jianguo 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0cdc4a456850cd553a1669484b07a1231a9d813e86a2d7b150a3f582ea9c17d1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor of Practice in Chinese Medicine；官网研究方向/简介：Associate Professor of Practice in Chinese Medicine, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-prof-zhang-zongkang-max-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Zhang-Zongkang-Max/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Zhang-Zongkang-Max/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Zhang-Zongkang-Max/",
+      "title": "港中文医学院 · 中医学院 · Zhang Zongkang Max 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "239a222a340cb4abbc095336894a1bcb88639bb83c3897c4fe0b8da82e852afe",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Assistant Professor, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-yum-po-yee-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/YUM-PO-YEE/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/YUM-PO-YEE/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/YUM-PO-YEE/",
+      "title": "港中文医学院 · 中医学院 · YUM PO YEE 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0a1598337d1d0216894f6e9c22ba9cb0eede92bb3e5f398d04b2da99911a6e9f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professional Consultant；官网研究方向/简介：Professional Consultant, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-prof-jiang-yuanan-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-jiang-yuanan/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-jiang-yuanan/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-jiang-yuanan/",
+      "title": "港中文医学院 · 中医学院 · Jiang Yuanan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5e80885219a95d57da56ef35f9aa1827da4a7f61588bdddbb924f2805d5aeeeb",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Head, Teaching Division；官网研究方向/简介：Head, Teaching Division, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-prof-lin-zhixiu-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-lin-zhixiu/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-lin-zhixiu/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-lin-zhixiu/",
+      "title": "港中文医学院 · 中医学院 · Lin Zhixiu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "324f123c54d291d39405e4dacf5d32bb87484ff195d76fdcc401feb6eb9806f1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Director；官网研究方向/简介：Director, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-prof-zhang-baoting-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-zhang-baoting/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-zhang-baoting/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-zhang-baoting/",
+      "title": "港中文医学院 · 中医学院 · Zhang Baoting 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "222e5a42361a31a8f61d88dd8816e7e8850505d89a3a5ed65e23d2aa7e3400c6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Director；官网研究方向/简介：Associate Director, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-scm-prof-ma-yuan-profile-20261204",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/research-staff/prof-ma-yuan/",
+      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/research-staff/prof-ma-yuan/",
+      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/research-staff/prof-ma-yuan/",
+      "title": "港中文医学院 · 中医学院 · Ma Yuan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9a945c135d1509ce1fafd7da57b50549e680ee15bc98b7ce3abd4fe0457af76e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Research Assistant Professor, School of Chinese Medicine"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-med-scm-teaching-directory",
+      "universityId": "cuhk",
+      "unit": "中医学院 · 教学人员（Teaching Staff）",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/",
+      "sourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 34 位教职个人页已逐页核读。",
+      "profileLinksObserved": 34,
+      "census": {
+        "observedTotal": 34,
+        "profilesRead": 34,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Chan Kam Leung",
+            "directoryPosition": "Lecturer Development Manager",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Chan-Kam-Leung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-dr-chan-kam-leung-profile-20261204",
+            "facultyId": "cuhk-med-scm-dr-chan-kam-leung"
+          },
+          {
+            "name": "Chan Sze Nga Sarah",
+            "directoryPosition": "Senior Lecturer",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Chan-Sze-Nga-Sarah/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-dr-chan-sze-nga-sarah-profile-20261204",
+            "facultyId": "cuhk-med-scm-dr-chan-sze-nga-sarah"
+          },
+          {
+            "name": "Hua Heyu",
+            "directoryPosition": "Professional Consultant",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Hua-Heyu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-dr-hua-heyu-profile-20261204",
+            "facultyId": "cuhk-med-scm-dr-hua-heyu"
+          },
+          {
+            "name": "LEUNG Kwan Chi",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-LEUNG-Kwan-Chi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-dr-leung-kwan-chi-profile-20261204",
+            "facultyId": "cuhk-med-scm-dr-leung-kwan-chi"
+          },
+          {
+            "name": "Leung Wai Kei",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-LEUNG-Wai-Kei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-dr-leung-wai-kei-profile-20261204",
+            "facultyId": "cuhk-med-scm-dr-leung-wai-kei"
+          },
+          {
+            "name": "Liong Ching",
+            "directoryPosition": "Head of Clinical Division, Professional Consultant",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Liong-Ching/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-dr-liong-ching-profile-20261204",
+            "facultyId": "cuhk-med-scm-dr-liong-ching"
+          },
+          {
+            "name": "Mok Tik Lun",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Mok-Tik-Lun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-dr-mok-tik-lun-profile-20261204",
+            "facultyId": "cuhk-med-scm-dr-mok-tik-lun"
+          },
+          {
+            "name": "SO Tsz Ho",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-SO-Tsz-Ho/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-dr-so-tsz-ho-profile-20261204",
+            "facultyId": "cuhk-med-scm-dr-so-tsz-ho"
+          },
+          {
+            "name": "Tsoi Yan Wang",
+            "directoryPosition": "Professional Consultant",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Tsoi-Yan-Wang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-dr-tsoi-yan-wang-profile-20261204",
+            "facultyId": "cuhk-med-scm-dr-tsoi-yan-wang"
+          },
+          {
+            "name": "Zhang Hongwei",
+            "directoryPosition": "Professional Consultant",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Zhang-Hongwei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-dr-zhang-hongwei-profile-20261204",
+            "facultyId": "cuhk-med-scm-dr-zhang-hongwei"
+          },
+          {
+            "name": "Zhang Miao",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Zhang-Miao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-dr-zhang-miao-profile-20261204",
+            "facultyId": "cuhk-med-scm-dr-zhang-miao"
+          },
+          {
+            "name": "Cheung Ching Sheung",
+            "directoryPosition": "Teaching Assistant",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-Cheung-Ching-Sheung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-mr-cheung-ching-sheung-profile-20261204",
+            "facultyId": "cuhk-med-scm-mr-cheung-ching-sheung"
+          },
+          {
+            "name": "Lu Guoan",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-Lu-Guoan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-mr-lu-guoan-profile-20261204",
+            "facultyId": "cuhk-med-scm-mr-lu-guoan"
+          },
+          {
+            "name": "MOK Ho Yin",
+            "directoryPosition": "Teaching Assistant",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-MOK-Ho-Yin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-mr-mok-ho-yin-profile-20261204",
+            "facultyId": "cuhk-med-scm-mr-mok-ho-yin"
+          },
+          {
+            "name": "YUEN Ka Chun",
+            "directoryPosition": "Teaching Assistant",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-YUEN-Ka-Chun/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-mr-yuen-ka-chun-profile-20261204",
+            "facultyId": "cuhk-med-scm-mr-yuen-ka-chun"
+          },
+          {
+            "name": "",
+            "directoryPosition": "Teaching Assistant",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Cheung-Po-Cheuk/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-ms-cheung-po-cheuk-profile-20261204",
+            "facultyId": "cuhk-med-scm-ms-cheung-po-cheuk"
+          },
+          {
+            "name": "Chu Oi Yu Emily",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Chu-Oi-Yu-Emily/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-ms-chu-oi-yu-emily-profile-20261204",
+            "facultyId": "cuhk-med-scm-ms-chu-oi-yu-emily"
+          },
+          {
+            "name": "FOK Sze Tik",
+            "directoryPosition": "Teaching Assistant",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-FOK-Sze-Tik/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-ms-fok-sze-tik-profile-20261204",
+            "facultyId": "cuhk-med-scm-ms-fok-sze-tik"
+          },
+          {
+            "name": "Fan Ka Yuen",
+            "directoryPosition": "Teaching Assistant",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Fan-Ka-Yuen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-ms-fan-ka-yuen-profile-20261204",
+            "facultyId": "cuhk-med-scm-ms-fan-ka-yuen"
+          },
+          {
+            "name": "Hung Hing Yu Ada",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Hung-Hing-Yu-Ada/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-ms-hung-hing-yu-ada-profile-20261204",
+            "facultyId": "cuhk-med-scm-ms-hung-hing-yu-ada"
+          },
+          {
+            "name": "Chung Kiu Lam Kenny",
+            "directoryPosition": "Associate Professor of Practice in Chinese Medicine",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Chung-Kiu-Lam-Kenny/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-prof-chung-kiu-lam-kenny-profile-20261204",
+            "facultyId": "cuhk-med-scm-prof-chung-kiu-lam-kenny"
+          },
+          {
+            "name": "Fu Wenshu",
+            "directoryPosition": "Adjunct Associate Professor",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Fu-Wenshu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-prof-fu-wenshu-profile-20261204",
+            "facultyId": "cuhk-med-scm-prof-fu-wenshu"
+          },
+          {
+            "name": "Miao Jiangxia",
+            "directoryPosition": "Head, Continuing and Professional Education Division",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Miao-Jiangxia/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-prof-miao-jiangxia-profile-20261204",
+            "facultyId": "cuhk-med-scm-prof-miao-jiangxia"
+          },
+          {
+            "name": "Sun Waizhu",
+            "directoryPosition": "Visiting Professor",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Sun-Waizhu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-prof-sun-waizhu-profile-20261204",
+            "facultyId": "cuhk-med-scm-prof-sun-waizhu"
+          },
+          {
+            "name": "Tiu Hang Fong",
+            "directoryPosition": "Adjunct Associate Professor",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Tiu-Hang-Fong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-prof-tiu-hang-fong-profile-20261204",
+            "facultyId": "cuhk-med-scm-prof-tiu-hang-fong"
+          },
+          {
+            "name": "Wang Qian",
+            "directoryPosition": "Visiting Professor",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Wang-Qian/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-prof-wang-qian-profile-20261204",
+            "facultyId": "cuhk-med-scm-prof-wang-qian"
+          },
+          {
+            "name": "Xian Yanfang Lisa",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Xian-Yanfang-Lisa/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-prof-xian-yanfang-lisa-profile-20261204",
+            "facultyId": "cuhk-med-scm-prof-xian-yanfang-lisa"
+          },
+          {
+            "name": "Yew Tai Wai David",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Yew-Tai-Wai-David/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-prof-yew-tai-wai-david-profile-20261204",
+            "facultyId": "cuhk-med-scm-prof-yew-tai-wai-david"
+          },
+          {
+            "name": "ZHANG Jianguo",
+            "directoryPosition": "Associate Professor of Practice in Chinese Medicine",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-ZHANG-Jianguo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-prof-zhang-jianguo-profile-20261204",
+            "facultyId": "cuhk-med-scm-prof-zhang-jianguo"
+          },
+          {
+            "name": "Zhang Zongkang Max",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Zhang-Zongkang-Max/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-prof-zhang-zongkang-max-profile-20261204",
+            "facultyId": "cuhk-med-scm-prof-zhang-zongkang-max"
+          },
+          {
+            "name": "YUM PO YEE",
+            "directoryPosition": "Professional Consultant",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/YUM-PO-YEE/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-yum-po-yee-profile-20261204",
+            "facultyId": "cuhk-med-scm-yum-po-yee"
+          },
+          {
+            "name": "Jiang Yuanan",
+            "directoryPosition": "Head, Teaching Division",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-jiang-yuanan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-prof-jiang-yuanan-profile-20261204",
+            "facultyId": "cuhk-med-scm-prof-jiang-yuanan"
+          },
+          {
+            "name": "Lin Zhixiu",
+            "directoryPosition": "Director",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-lin-zhixiu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-prof-lin-zhixiu-profile-20261204",
+            "facultyId": "cuhk-med-scm-prof-lin-zhixiu"
+          },
+          {
+            "name": "Zhang Baoting",
+            "directoryPosition": "Associate Director",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-zhang-baoting/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-prof-zhang-baoting-profile-20261204",
+            "facultyId": "cuhk-med-scm-prof-zhang-baoting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-scm-research-directory",
+      "universityId": "cuhk",
+      "unit": "中医学院 · 研究教职（Research Faculty）",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/research-staff/",
+      "sourceIds": [
+        "cuhk-med-scm-research-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 1 位教职个人页已逐页核读。",
+      "profileLinksObserved": 1,
+      "census": {
+        "observedTotal": 1,
+        "profilesRead": 1,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Ma Yuan",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/research-staff/prof-ma-yuan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-scm-prof-ma-yuan-profile-20261204",
+            "facultyId": "cuhk-med-scm-prof-ma-yuan"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "中医学院 · 教学人员（Teaching Staff）",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "scopeNote": "全部 34 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    },
+    {
+      "label": "中医学院 · 研究教职（Research Faculty）",
+      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/research-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-med-scm-research-dir-20261204"
+      ],
+      "scopeNote": "全部 1 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-med-scm-dr-chan-kam-leung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Chan Kam Leung",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Lecturer Development Manager",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Chan-Kam-Leung/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Chan-Kam-Leung/",
+      "summary": "官网研究方向/简介：Clinical trial study of the efficacy and safet",
+      "researchKeywords": [
+        "Clinical trial study of the efficacy",
+        "safet"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-dr-chan-kam-leung-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-dr-chan-kam-leung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-dr-chan-kam-leung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer Development Manager（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-dr-chan-sze-nga-sarah",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Chan Sze Nga Sarah",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Senior Lecturer",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Chan-Sze-Nga-Sarah/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Chan-Sze-Nga-Sarah/",
+      "summary": "官网研究方向/简介：Senior Lecturer, School of Chinese Medicine",
+      "researchKeywords": [
+        "Senior Lecturer",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-dr-chan-sze-nga-sarah-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-dr-chan-sze-nga-sarah-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-dr-chan-sze-nga-sarah-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-dr-hua-heyu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Hua Heyu",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Professional Consultant",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Hua-Heyu/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Hua-Heyu/",
+      "summary": "官网研究方向/简介：Professional Consultant, School of Chinese Medicine",
+      "researchKeywords": [
+        "Professional Consultant",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-dr-hua-heyu-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-dr-hua-heyu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-dr-hua-heyu-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-dr-leung-kwan-chi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "LEUNG Kwan Chi",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-LEUNG-Kwan-Chi/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-LEUNG-Kwan-Chi/",
+      "summary": "官网研究方向/简介：Medical Biochemistry Nutrition and Metabolism Molecular Biology and DNA Technology e-Learning Database Programming and System Development",
+      "researchKeywords": [
+        "Medical Biochemistry Nutrition",
+        "Metabolism Molecular Biology",
+        "DNA Technology e-Learning Database Programming",
+        "System Development"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-dr-leung-kwan-chi-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-dr-leung-kwan-chi-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-dr-leung-kwan-chi-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-dr-leung-wai-kei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Leung Wai Kei",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-LEUNG-Wai-Kei/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-LEUNG-Wai-Kei/",
+      "summary": "官网研究方向/简介：Assistant Lecturer, School of Chinese Medicine",
+      "researchKeywords": [
+        "Assistant Lecturer",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-dr-leung-wai-kei-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-dr-leung-wai-kei-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-dr-leung-wai-kei-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Assistant Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-dr-liong-ching",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Liong Ching",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Head of Clinical Division, Professional Consultant",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Liong-Ching/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Liong-Ching/",
+      "summary": "官网研究方向/简介：Head of Clinical Division, Professional Consultant, School of Chinese Medicine",
+      "researchKeywords": [
+        "Head of Clinical Division",
+        "Professional Consultant",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-dr-liong-ching-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-dr-liong-ching-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-dr-liong-ching-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Head of Clinical Division, Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-dr-mok-tik-lun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Mok Tik Lun",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Mok-Tik-Lun/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Mok-Tik-Lun/",
+      "summary": "官网研究方向/简介：Lecturer, School of Chinese Medicine",
+      "researchKeywords": [
+        "Lecturer",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-dr-mok-tik-lun-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-dr-mok-tik-lun-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-dr-mok-tik-lun-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-dr-so-tsz-ho",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "SO Tsz Ho",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-SO-Tsz-Ho/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-SO-Tsz-Ho/",
+      "summary": "官网研究方向/简介：Assistant Lecturer, School of Chinese Medicine",
+      "researchKeywords": [
+        "Assistant Lecturer",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-dr-so-tsz-ho-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-dr-so-tsz-ho-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-dr-so-tsz-ho-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Assistant Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-dr-tsoi-yan-wang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Tsoi Yan Wang",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Professional Consultant",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Tsoi-Yan-Wang/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Tsoi-Yan-Wang/",
+      "summary": "官网研究方向/简介：Professional Consultant, School of Chinese Medicine",
+      "researchKeywords": [
+        "Professional Consultant",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-dr-tsoi-yan-wang-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-dr-tsoi-yan-wang-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-dr-tsoi-yan-wang-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-dr-zhang-hongwei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Zhang Hongwei",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Professional Consultant",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Zhang-Hongwei/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Zhang-Hongwei/",
+      "summary": "官网研究方向/简介：Professional Consultant, School of Chinese Medicine",
+      "researchKeywords": [
+        "Professional Consultant",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-dr-zhang-hongwei-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-dr-zhang-hongwei-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-dr-zhang-hongwei-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-dr-zhang-miao",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Zhang Miao",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Zhang-Miao/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Dr-Zhang-Miao/",
+      "summary": "官网研究方向/简介：Assistant Lecturer, School of Chinese Medicine",
+      "researchKeywords": [
+        "Assistant Lecturer",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-dr-zhang-miao-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-dr-zhang-miao-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-dr-zhang-miao-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Assistant Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-mr-cheung-ching-sheung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Cheung Ching Sheung",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Teaching Assistant",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-Cheung-Ching-Sheung/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-Cheung-Ching-Sheung/",
+      "summary": "官网研究方向/简介：Teaching Assistant, School of Chinese Medicine",
+      "researchKeywords": [
+        "Teaching Assistant",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-mr-cheung-ching-sheung-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-mr-cheung-ching-sheung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-mr-cheung-ching-sheung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching Assistant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-mr-lu-guoan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Lu Guoan",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-Lu-Guoan/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-Lu-Guoan/",
+      "summary": "官网研究方向/简介：Lecturer, School of Chinese Medicine",
+      "researchKeywords": [
+        "Lecturer",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-mr-lu-guoan-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-mr-lu-guoan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-mr-lu-guoan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-mr-mok-ho-yin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "MOK Ho Yin",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Teaching Assistant",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-MOK-Ho-Yin/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-MOK-Ho-Yin/",
+      "summary": "官网研究方向/简介：Teaching Assistant, School of Chinese Medicine",
+      "researchKeywords": [
+        "Teaching Assistant",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-mr-mok-ho-yin-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-mr-mok-ho-yin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-mr-mok-ho-yin-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching Assistant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-mr-yuen-ka-chun",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "YUEN Ka Chun",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Teaching Assistant",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-YUEN-Ka-Chun/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Mr-YUEN-Ka-Chun/",
+      "summary": "官网研究方向/简介：Teaching Assistant, School of Chinese Medicine",
+      "researchKeywords": [
+        "Teaching Assistant",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-mr-yuen-ka-chun-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-mr-yuen-ka-chun-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-mr-yuen-ka-chun-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching Assistant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-ms-cheung-po-cheuk",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Teaching Assistant",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Cheung-Po-Cheuk/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Cheung-Po-Cheuk/",
+      "summary": "官网研究方向/简介：Teaching Assistant, School of Chinese Medicine",
+      "researchKeywords": [
+        "Teaching Assistant",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-ms-cheung-po-cheuk-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-ms-cheung-po-cheuk-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-ms-cheung-po-cheuk-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching Assistant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-ms-chu-oi-yu-emily",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Chu Oi Yu Emily",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Chu-Oi-Yu-Emily/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Chu-Oi-Yu-Emily/",
+      "summary": "官网研究方向/简介：Lecturer, School of Chinese Medicine",
+      "researchKeywords": [
+        "Lecturer",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-ms-chu-oi-yu-emily-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-ms-chu-oi-yu-emily-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-ms-chu-oi-yu-emily-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-ms-fok-sze-tik",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "FOK Sze Tik",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Teaching Assistant",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-FOK-Sze-Tik/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-FOK-Sze-Tik/",
+      "summary": "官网研究方向/简介：Teaching Assistant, School of Chinese Medicine",
+      "researchKeywords": [
+        "Teaching Assistant",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-ms-fok-sze-tik-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-ms-fok-sze-tik-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-ms-fok-sze-tik-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching Assistant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-ms-fan-ka-yuen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Fan Ka Yuen",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Teaching Assistant",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Fan-Ka-Yuen/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Fan-Ka-Yuen/",
+      "summary": "官网研究方向/简介：Teaching Assistant, School of Chinese Medicine",
+      "researchKeywords": [
+        "Teaching Assistant",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-ms-fan-ka-yuen-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-ms-fan-ka-yuen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-ms-fan-ka-yuen-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Teaching Assistant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-ms-hung-hing-yu-ada",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Hung Hing Yu Ada",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Hung-Hing-Yu-Ada/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Hung-Hing-Yu-Ada/",
+      "summary": "官网研究方向/简介：Clinical trials on Chinese medicine Spinal disease Pain Management Selected",
+      "researchKeywords": [
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-ms-hung-hing-yu-ada-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-ms-hung-hing-yu-ada-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-ms-hung-hing-yu-ada-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-prof-chung-kiu-lam-kenny",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Chung Kiu Lam Kenny",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Associate Professor of Practice in Chinese Medicine",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Chung-Kiu-Lam-Kenny/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Chung-Kiu-Lam-Kenny/",
+      "summary": "官网研究方向/简介：Associate Professor of Practice in Chinese Medicine, School of Chinese Medicine",
+      "researchKeywords": [
+        "Associate Professor of Practice in Chinese Medicine",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-prof-chung-kiu-lam-kenny-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-prof-chung-kiu-lam-kenny-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-prof-chung-kiu-lam-kenny-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Associate Professor of Practice in Chinese Medicine（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-prof-fu-wenshu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Fu Wenshu",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Adjunct Associate Professor",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Fu-Wenshu/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Fu-Wenshu/",
+      "summary": "官网研究方向/简介：Adjunct Associate Professor, School of Chinese Medicine",
+      "researchKeywords": [
+        "Adjunct Associate Professor",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-prof-fu-wenshu-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-prof-fu-wenshu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-prof-fu-wenshu-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Associate Professor（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-prof-miao-jiangxia",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Miao Jiangxia",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Head, Continuing and Professional Education Division",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Miao-Jiangxia/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Miao-Jiangxia/",
+      "summary": "官网研究方向/简介：Head, Continuing and Professional Education Division, School of Chinese Medicine",
+      "researchKeywords": [
+        "Head",
+        "Continuing",
+        "Professional Education Division",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-prof-miao-jiangxia-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-prof-miao-jiangxia-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-prof-miao-jiangxia-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-scm-prof-sun-waizhu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Sun Waizhu",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Visiting Professor",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Sun-Waizhu/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Sun-Waizhu/",
+      "summary": "官网研究方向/简介：Visiting Professor, School of Chinese Medicine",
+      "researchKeywords": [
+        "Visiting Professor",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-prof-sun-waizhu-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-prof-sun-waizhu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-prof-sun-waizhu-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Visiting Professor（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-prof-tiu-hang-fong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Tiu Hang Fong",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Adjunct Associate Professor",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Tiu-Hang-Fong/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Tiu-Hang-Fong/",
+      "summary": "官网研究方向/简介：Adjunct Associate Professor, School of Chinese Medicine",
+      "researchKeywords": [
+        "Adjunct Associate Professor",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-prof-tiu-hang-fong-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-prof-tiu-hang-fong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-prof-tiu-hang-fong-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Associate Professor（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-prof-wang-qian",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Wang Qian",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Visiting Professor",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Wang-Qian/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Wang-Qian/",
+      "summary": "官网研究方向/简介：Visiting Professor, School of Chinese Medicine",
+      "researchKeywords": [
+        "Visiting Professor",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-prof-wang-qian-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-prof-wang-qian-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-prof-wang-qian-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Visiting Professor（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-prof-xian-yanfang-lisa",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Xian Yanfang Lisa",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Xian-Yanfang-Lisa/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Xian-Yanfang-Lisa/",
+      "summary": "官网研究方向/简介：Assistant Professor, School of Chinese Medicine",
+      "researchKeywords": [
+        "Assistant Professor",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-prof-xian-yanfang-lisa-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-prof-xian-yanfang-lisa-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-prof-xian-yanfang-lisa-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-scm-prof-yew-tai-wai-david",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Yew Tai Wai David",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Yew-Tai-Wai-David/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Yew-Tai-Wai-David/",
+      "summary": "官网研究方向/简介：Neuroscience Toxicity Clinical Anatomy",
+      "researchKeywords": [
+        "Neuroscience Toxicity Clinical Anatomy"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-prof-yew-tai-wai-david-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-prof-yew-tai-wai-david-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-prof-yew-tai-wai-david-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-prof-zhang-jianguo",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "ZHANG Jianguo",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Associate Professor of Practice in Chinese Medicine",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-ZHANG-Jianguo/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-ZHANG-Jianguo/",
+      "summary": "官网研究方向/简介：Associate Professor of Practice in Chinese Medicine, School of Chinese Medicine",
+      "researchKeywords": [
+        "Associate Professor of Practice in Chinese Medicine",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-prof-zhang-jianguo-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-prof-zhang-jianguo-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-prof-zhang-jianguo-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Associate Professor of Practice in Chinese Medicine（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-prof-zhang-zongkang-max",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Zhang Zongkang Max",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Zhang-Zongkang-Max/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Prof-Zhang-Zongkang-Max/",
+      "summary": "官网研究方向/简介：Assistant Professor, School of Chinese Medicine",
+      "researchKeywords": [
+        "Assistant Professor",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-prof-zhang-zongkang-max-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-prof-zhang-zongkang-max-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-prof-zhang-zongkang-max-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-scm-yum-po-yee",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "YUM PO YEE",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Professional Consultant",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/YUM-PO-YEE/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/YUM-PO-YEE/",
+      "summary": "官网研究方向/简介：Professional Consultant, School of Chinese Medicine",
+      "researchKeywords": [
+        "Professional Consultant",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-yum-po-yee-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-yum-po-yee-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-yum-po-yee-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-prof-jiang-yuanan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Jiang Yuanan",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Head, Teaching Division",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-jiang-yuanan/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-jiang-yuanan/",
+      "summary": "官网研究方向/简介：Head, Teaching Division, School of Chinese Medicine",
+      "researchKeywords": [
+        "Head",
+        "Teaching Division",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-prof-jiang-yuanan-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-prof-jiang-yuanan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-prof-jiang-yuanan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Head, Teaching Division（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-scm-prof-lin-zhixiu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Lin Zhixiu",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Director",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-lin-zhixiu/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-lin-zhixiu/",
+      "summary": "官网研究方向/简介：Director, School of Chinese Medicine",
+      "researchKeywords": [
+        "Director",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-prof-lin-zhixiu-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-prof-lin-zhixiu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-prof-lin-zhixiu-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-scm-prof-zhang-baoting",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Zhang Baoting",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Associate Director",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-zhang-baoting/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/prof-zhang-baoting/",
+      "summary": "官网研究方向/简介：Associate Director, School of Chinese Medicine",
+      "researchKeywords": [
+        "Associate Director",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-prof-zhang-baoting-profile-20261204",
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-teaching-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-prof-zhang-baoting-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-prof-zhang-baoting-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-scm-prof-ma-yuan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Ma Yuan",
+      "department": "医学院 · 中医学院（School of Chinese Medicine）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/research-staff/prof-ma-yuan/",
+      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/research-staff/prof-ma-yuan/",
+      "summary": "官网研究方向/简介：Research Assistant Professor, School of Chinese Medicine",
+      "researchKeywords": [
+        "Research Assistant Professor",
+        "School of Chinese Medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-scm-prof-ma-yuan-profile-20261204",
+        "cuhk-med-scm-research-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-scm-research-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-scm-prof-ma-yuan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-scm-prof-ma-yuan-profile-20261204"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": []
+}
