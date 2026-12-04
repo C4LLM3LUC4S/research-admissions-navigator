@@ -1,0 +1,722 @@
+{
+  "collegeUnitId": "hku-2",
+  "sources": [
+    {
+      "id": "hku-arts-smlc-dir-20261204",
+      "url": "https://web.smlc.hku.hk/teachingstaff",
+      "originalUrl": "https://web.smlc.hku.hk/teachingstaff",
+      "retrievedUrl": "https://web.smlc.hku.hk/teachingstaff",
+      "title": "港大文学院 · 现代语言及文化学院（School of Modern Languages and Cultures）· 官方教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "423b73ec2c176f8b590ee24591d555b73a3fcf59735b407c6c0939d4540729aa",
+      "scope": "官网教职名录全部 10 位教职个人页原始 HTTP 正文已逐页核读（已过滤行政助理岗位）。",
+      "claims": [
+        "官网教职名录共含 10 位教职人员。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://web.smlc.hku.hk/teachingstaff/auer-stefan",
+        "https://web.smlc.hku.hk/teachingstaff/bautista-anna-marie",
+        "https://web.smlc.hku.hk/teachingstaff/bezabeh-samson",
+        "https://web.smlc.hku.hk/teachingstaff/blasco-garc%C3%ADa-roc%C3%ADo",
+        "https://web.smlc.hku.hk/teachingstaff/camporese-nadia",
+        "https://web.smlc.hku.hk/teachingstaff/chang-eunkyung",
+        "https://web.smlc.hku.hk/teachingstaff/chong-li",
+        "https://web.smlc.hku.hk/teachingstaff/comino-p-deyanira",
+        "https://web.smlc.hku.hk/teachingstaff/fern%C3%A1ndez-melleda-b%C3%A1rbara",
+        "https://web.smlc.hku.hk/teachingstaff/fichter-james"
+      ]
+    },
+    {
+      "id": "hku-arts-smlc-auer-stefan-profile-20261204",
+      "url": "https://web.smlc.hku.hk/teachingstaff/auer-stefan",
+      "originalUrl": "https://web.smlc.hku.hk/teachingstaff/auer-stefan",
+      "retrievedUrl": "https://web.smlc.hku.hk/teachingstaff/auer-stefan",
+      "title": "港大文学院 · 现代语言及文化学院 · Auer Stefan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e4b1eb6308af4140577c782126cd24e875d7b248a7ff52e9944ca5f3d4204c57",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Political philosophy, Comparative study of nationalism, Various aspects of the crisis of the European project Key Publications LOAD MORE > Courses offered in 2026–2027 Contact Us School of Modern Languages and Cultures T"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-smlc-bautista-anna-marie-profile-20261204",
+      "url": "https://web.smlc.hku.hk/teachingstaff/bautista-anna-marie",
+      "originalUrl": "https://web.smlc.hku.hk/teachingstaff/bautista-anna-marie",
+      "retrievedUrl": "https://web.smlc.hku.hk/teachingstaff/bautista-anna-marie",
+      "title": "港大文学院 · 现代语言及文化学院 · Bautista Anna Marie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8f0cff3d268f1884688e06fc72a135621025389d1a0960e115c869e3d42a086a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：gender and feminism, media and popular culture, television studies Key Publications LOAD MORE > Courses offered in 2026–2027 Contact Us School of Modern Languages and Cultures The University of Hong Kong Email: For GLAS-"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-smlc-bezabeh-samson-profile-20261204",
+      "url": "https://web.smlc.hku.hk/teachingstaff/bezabeh-samson",
+      "originalUrl": "https://web.smlc.hku.hk/teachingstaff/bezabeh-samson",
+      "retrievedUrl": "https://web.smlc.hku.hk/teachingstaff/bezabeh-samson",
+      "title": "港大文学院 · 现代语言及文化学院 · Bezabeh Samson 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3a36ebab840ee50e2f46e9610ed236d174755dcbce0201b0892240eb4dbeaad1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Assistant Professor, School of Modern Languages and Cultures"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-smlc-blasco-garc-c3-ada-roc-c3-ado-profile-20261204",
+      "url": "https://web.smlc.hku.hk/teachingstaff/blasco-garc%C3%ADa-roc%C3%ADo",
+      "originalUrl": "https://web.smlc.hku.hk/teachingstaff/blasco-garc%C3%ADa-roc%C3%ADo",
+      "retrievedUrl": "https://web.smlc.hku.hk/teachingstaff/blasco-garc%C3%ADa-roc%C3%ADo",
+      "title": "港大文学院 · 现代语言及文化学院 · Blasco-García Rocío 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3bba467d902a6acbc567954926a0a381f61bb194d453ea6c2e6a083edbcd8a53",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Modern Languages and Cultures；官网研究方向/简介：are in the area of Teaching Spanish as a Foreign Language, with a particular interest in Telecollaboration in language learning, Intercultural development, the teaching of Culture and Translation in the foreign language "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-smlc-camporese-nadia-profile-20261204",
+      "url": "https://web.smlc.hku.hk/teachingstaff/camporese-nadia",
+      "originalUrl": "https://web.smlc.hku.hk/teachingstaff/camporese-nadia",
+      "retrievedUrl": "https://web.smlc.hku.hk/teachingstaff/camporese-nadia",
+      "title": "港大文学院 · 现代语言及文化学院 · Camporese Nadia 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1d809051e94a178890c10bda3f6d8435ddc59b719909cc790edbf60f404d108f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Comparative Syntax in Chinese and Italian, Romance linguistics, Second language acquisition, Italian pop culture Key Publications LOAD MORE > Courses offered in 2026–2027 Contact Us School of Modern Languages and Culture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-smlc-chang-eunkyung-profile-20261204",
+      "url": "https://web.smlc.hku.hk/teachingstaff/chang-eunkyung",
+      "originalUrl": "https://web.smlc.hku.hk/teachingstaff/chang-eunkyung",
+      "retrievedUrl": "https://web.smlc.hku.hk/teachingstaff/chang-eunkyung",
+      "title": "港大文学院 · 现代语言及文化学院 · Chang Eunkyung 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1307c45faba77f09b3acb59eca9762387adca5f65f8c4dd74eb46ae01398ae61",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Modern Languages and Cultures；官网研究方向/简介：​ Key Publications LOAD MORE > Courses offered in 2026–2027 Contact Us School of Modern Languages and Cultures The University of Hong Kong Email: For GLAS-related enquires: ​ ​ ​ ​ 5.01 Run Run Shaw Tower, Centennial Cam"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-smlc-chong-li-profile-20261204",
+      "url": "https://web.smlc.hku.hk/teachingstaff/chong-li",
+      "originalUrl": "https://web.smlc.hku.hk/teachingstaff/chong-li",
+      "retrievedUrl": "https://web.smlc.hku.hk/teachingstaff/chong-li",
+      "title": "港大文学院 · 现代语言及文化学院 · Chong Li 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "788539a794652d6b511cf36c3e6930b5b713257c088eddd64831addcb8c770ef",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Fellow；官网研究方向/简介：Fellow, School of Modern Languages and Cultures"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-smlc-comino-p-deyanira-profile-20261204",
+      "url": "https://web.smlc.hku.hk/teachingstaff/comino-p-deyanira",
+      "originalUrl": "https://web.smlc.hku.hk/teachingstaff/comino-p-deyanira",
+      "retrievedUrl": "https://web.smlc.hku.hk/teachingstaff/comino-p-deyanira",
+      "title": "港大文学院 · 现代语言及文化学院 · Comino Deyanira P. 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "49717a9f16657c26a8148bf3240d4e4bf3168c18c8a90f0d73ca92db67a181b1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "lecturer；官网研究方向/简介：​ Key Publications LOAD MORE > Courses offered in 2026–2027 Contact Us School of Modern Languages and Cultures The University of Hong Kong Email: For GLAS-related enquires: ​ ​ ​ ​ 5.01 Run Run Shaw Tower, Centennial Cam"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-smlc-fern-c3-a1ndez-melleda-b-c3-a1rbara-profile-20261204",
+      "url": "https://web.smlc.hku.hk/teachingstaff/fern%C3%A1ndez-melleda-b%C3%A1rbara",
+      "originalUrl": "https://web.smlc.hku.hk/teachingstaff/fern%C3%A1ndez-melleda-b%C3%A1rbara",
+      "retrievedUrl": "https://web.smlc.hku.hk/teachingstaff/fern%C3%A1ndez-melleda-b%C3%A1rbara",
+      "title": "港大文学院 · 现代语言及文化学院 · Fernández Melleda Bárbara 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "850c2440208270cca05b779bfff2997e3201b494ea4b4cd147b197762fd843ec",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Associate Professor, School of Modern Languages and Cultures"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-smlc-fichter-james-profile-20261204",
+      "url": "https://web.smlc.hku.hk/teachingstaff/fichter-james",
+      "originalUrl": "https://web.smlc.hku.hk/teachingstaff/fichter-james",
+      "retrievedUrl": "https://web.smlc.hku.hk/teachingstaff/fichter-james",
+      "title": "港大文学院 · 现代语言及文化学院 · Fichter James 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a1d86ec824df5783fefb0e154cd61f20a1c9ed3db02ee610db64b974ef78dacf",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Modern Languages and Cultures；官网研究方向/简介：International, economic, imperial, maritime and environmental history in the eighteen and nineteenth centuries Key Publications LOAD MORE > Courses offered in 2026–2027 Contact Us School of Modern Languages and Cultures "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hku-arts-smlc-directory",
+      "universityId": "hku",
+      "unit": "文学院 · 现代语言及文化学院（School of Modern Languages and Cultures）· 官方教职名录",
+      "url": "https://web.smlc.hku.hk/teachingstaff",
+      "sourceIds": [
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 10 位教职个人页已逐页核读（新增 8 位，更新 2 位）。",
+      "profileLinksObserved": 10,
+      "census": {
+        "observedTotal": 10,
+        "profilesRead": 10,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Auer Stefan",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://web.smlc.hku.hk/teachingstaff/auer-stefan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-smlc-auer-stefan-profile-20261204",
+            "facultyId": "hku-arts-smlc-auer-stefan"
+          },
+          {
+            "name": "Bautista Anna Marie",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://web.smlc.hku.hk/teachingstaff/bautista-anna-marie",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-smlc-bautista-anna-marie-profile-20261204",
+            "facultyId": "hku-arts-smlc-bautista-anna-marie"
+          },
+          {
+            "name": "Bezabeh Samson",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://web.smlc.hku.hk/teachingstaff/bezabeh-samson",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-smlc-bezabeh-samson-profile-20261204",
+            "facultyId": "hku-arts-smlc-bezabeh-samson"
+          },
+          {
+            "name": "Blasco-García Rocío",
+            "directoryPosition": "Faculty, School of Modern Languages and Cultures",
+            "profileUrl": "https://web.smlc.hku.hk/teachingstaff/blasco-garc%C3%ADa-roc%C3%ADo",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-smlc-blasco-garc-c3-ada-roc-c3-ado-profile-20261204",
+            "facultyId": "hku-arts-smlc-blasco-garc-c3-ada-roc-c3-ado"
+          },
+          {
+            "name": "Camporese Nadia",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://web.smlc.hku.hk/teachingstaff/camporese-nadia",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-smlc-camporese-nadia-profile-20261204",
+            "facultyId": "hku-arts-smlc-camporese-nadia"
+          },
+          {
+            "name": "Chang Eunkyung",
+            "directoryPosition": "Faculty, School of Modern Languages and Cultures",
+            "profileUrl": "https://web.smlc.hku.hk/teachingstaff/chang-eunkyung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-smlc-chang-eunkyung-profile-20261204",
+            "facultyId": "hku-arts-smlc-chang-eunkyung"
+          },
+          {
+            "name": "Chong Li",
+            "directoryPosition": "Fellow",
+            "profileUrl": "https://web.smlc.hku.hk/teachingstaff/chong-li",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-smlc-chong-li-profile-20261204",
+            "facultyId": "hku-mechanical-42"
+          },
+          {
+            "name": "Comino Deyanira P.",
+            "directoryPosition": "lecturer",
+            "profileUrl": "https://web.smlc.hku.hk/teachingstaff/comino-p-deyanira",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-smlc-comino-p-deyanira-profile-20261204",
+            "facultyId": "hku-arts-smlc-comino-p-deyanira"
+          },
+          {
+            "name": "Fernández Melleda Bárbara",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://web.smlc.hku.hk/teachingstaff/fern%C3%A1ndez-melleda-b%C3%A1rbara",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-smlc-fern-c3-a1ndez-melleda-b-c3-a1rbara-profile-20261204",
+            "facultyId": "hku-arts-smlc-fern-c3-a1ndez-melleda-b-c3-a1rbara"
+          },
+          {
+            "name": "Fichter James",
+            "directoryPosition": "Faculty, School of Modern Languages and Cultures",
+            "profileUrl": "https://web.smlc.hku.hk/teachingstaff/fichter-james",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-smlc-fichter-james-profile-20261204",
+            "facultyId": "hku-arts-hist-james-fichter"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "文学院 · 现代语言及文化学院（School of Modern Languages and Cultures）· 官方教职名录",
+      "url": "https://web.smlc.hku.hk/teachingstaff",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "scopeNote": "全部 10 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hku-arts-smlc-auer-stefan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Auer Stefan",
+      "department": "文学院 · 现代语言及文化学院（School of Modern Languages and Cultures）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://web.smlc.hku.hk/teachingstaff/auer-stefan",
+      "reviewedProfileUrl": "https://web.smlc.hku.hk/teachingstaff/auer-stefan",
+      "summary": "官网研究方向/简介：Political philosophy, Comparative study of nationalism, Various aspects of the crisis of the European project Key Publications LOAD MORE > Courses offered in 2026–2027 Contact Us School of Modern Languages and Cultures The University of…",
+      "researchKeywords": [
+        "Political philosophy",
+        "Comparative study of nationalism"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-smlc-auer-stefan-profile-20261204",
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-smlc-auer-stefan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-smlc-auer-stefan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arts-smlc-bautista-anna-marie",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Bautista Anna Marie",
+      "department": "文学院 · 现代语言及文化学院（School of Modern Languages and Cultures）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://web.smlc.hku.hk/teachingstaff/bautista-anna-marie",
+      "reviewedProfileUrl": "https://web.smlc.hku.hk/teachingstaff/bautista-anna-marie",
+      "summary": "官网研究方向/简介：gender and feminism, media and popular culture, television studies Key Publications LOAD MORE > Courses offered in 2026–2027 Contact Us School of Modern Languages and Cultures The University of Hong Kong Email: For GLAS-related enquires: ​…",
+      "researchKeywords": [
+        "gender",
+        "feminism",
+        "media",
+        "popular culture",
+        "Cultures The University of Hong K"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-smlc-bautista-anna-marie-profile-20261204",
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-smlc-bautista-anna-marie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-smlc-bautista-anna-marie-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-smlc-bezabeh-samson",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Bezabeh Samson",
+      "department": "文学院 · 现代语言及文化学院（School of Modern Languages and Cultures）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://web.smlc.hku.hk/teachingstaff/bezabeh-samson",
+      "reviewedProfileUrl": "https://web.smlc.hku.hk/teachingstaff/bezabeh-samson",
+      "summary": "官网研究方向/简介：Assistant Professor, School of Modern Languages and Cultures",
+      "researchKeywords": [
+        "Assistant Professor",
+        "School of Modern Languages",
+        "Cultures"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-smlc-bezabeh-samson-profile-20261204",
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-smlc-bezabeh-samson-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-smlc-bezabeh-samson-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arts-smlc-blasco-garc-c3-ada-roc-c3-ado",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Blasco-García Rocío",
+      "department": "文学院 · 现代语言及文化学院（School of Modern Languages and Cultures）",
+      "directoryRole": "Faculty, School of Modern Languages and Cultures",
+      "profileUrl": "https://web.smlc.hku.hk/teachingstaff/blasco-garc%C3%ADa-roc%C3%ADo",
+      "reviewedProfileUrl": "https://web.smlc.hku.hk/teachingstaff/blasco-garc%C3%ADa-roc%C3%ADo",
+      "summary": "官网研究方向/简介：are in the area of Teaching Spanish as a Foreign Language, with a particular interest in Telecollaboration in language learning, Intercultural development, the teaching of Culture and Translation in the foreign language classroom and the…",
+      "researchKeywords": [
+        "are in the area of Teaching Spanish as a Foreign Language",
+        "Intercultural development",
+        "the teaching of Culture",
+        "Translation in t"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-smlc-blasco-garc-c3-ada-roc-c3-ado-profile-20261204",
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-smlc-blasco-garc-c3-ada-roc-c3-ado-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-smlc-blasco-garc-c3-ada-roc-c3-ado-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Modern Languages and Cultures（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-smlc-camporese-nadia",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Camporese Nadia",
+      "department": "文学院 · 现代语言及文化学院（School of Modern Languages and Cultures）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://web.smlc.hku.hk/teachingstaff/camporese-nadia",
+      "reviewedProfileUrl": "https://web.smlc.hku.hk/teachingstaff/camporese-nadia",
+      "summary": "官网研究方向/简介：Comparative Syntax in Chinese and Italian, Romance linguistics, Second language acquisition, Italian pop culture Key Publications LOAD MORE > Courses offered in 2026–2027 Contact Us School of Modern Languages and Cultures The University of…",
+      "researchKeywords": [
+        "Comparative Syntax in Chinese",
+        "Italian",
+        "Romance linguistics",
+        "Second language acquisition"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-smlc-camporese-nadia-profile-20261204",
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-smlc-camporese-nadia-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-smlc-camporese-nadia-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-smlc-chang-eunkyung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Chang Eunkyung",
+      "department": "文学院 · 现代语言及文化学院（School of Modern Languages and Cultures）",
+      "directoryRole": "Faculty, School of Modern Languages and Cultures",
+      "profileUrl": "https://web.smlc.hku.hk/teachingstaff/chang-eunkyung",
+      "reviewedProfileUrl": "https://web.smlc.hku.hk/teachingstaff/chang-eunkyung",
+      "summary": "官网研究方向/简介：​ Key Publications LOAD MORE > Courses offered in 2026–2027 Contact Us School of Modern Languages and Cultures The University of Hong Kong Email: For GLAS-related enquires: ​ ​ ​ ​ 5.01 Run Run Shaw Tower, Centennial Campus, The University…",
+      "researchKeywords": [
+        "School of Modern Languages and Cultures"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-smlc-chang-eunkyung-profile-20261204",
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-smlc-chang-eunkyung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-smlc-chang-eunkyung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Modern Languages and Cultures（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-smlc-comino-p-deyanira",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Comino Deyanira P.",
+      "department": "文学院 · 现代语言及文化学院（School of Modern Languages and Cultures）",
+      "directoryRole": "lecturer",
+      "profileUrl": "https://web.smlc.hku.hk/teachingstaff/comino-p-deyanira",
+      "reviewedProfileUrl": "https://web.smlc.hku.hk/teachingstaff/comino-p-deyanira",
+      "summary": "官网研究方向/简介：​ Key Publications LOAD MORE > Courses offered in 2026–2027 Contact Us School of Modern Languages and Cultures The University of Hong Kong Email: For GLAS-related enquires: ​ ​ ​ ​ 5.01 Run Run Shaw Tower, Centennial Campus, The University…",
+      "researchKeywords": [
+        "School of Modern Languages and Cultures"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-smlc-comino-p-deyanira-profile-20261204",
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-smlc-comino-p-deyanira-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-smlc-comino-p-deyanira-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：lecturer（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-smlc-fern-c3-a1ndez-melleda-b-c3-a1rbara",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Fernández Melleda Bárbara",
+      "department": "文学院 · 现代语言及文化学院（School of Modern Languages and Cultures）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://web.smlc.hku.hk/teachingstaff/fern%C3%A1ndez-melleda-b%C3%A1rbara",
+      "reviewedProfileUrl": "https://web.smlc.hku.hk/teachingstaff/fern%C3%A1ndez-melleda-b%C3%A1rbara",
+      "summary": "官网研究方向/简介：Associate Professor, School of Modern Languages and Cultures",
+      "researchKeywords": [
+        "Associate Professor",
+        "School of Modern Languages",
+        "Cultures"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-smlc-fern-c3-a1ndez-melleda-b-c3-a1rbara-profile-20261204",
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-smlc-fern-c3-a1ndez-melleda-b-c3-a1rbara-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-smlc-fern-c3-a1ndez-melleda-b-c3-a1rbara-profile-20261204"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "hku-mechanical-42",
+      "sourceIds": [
+        "hku-arts-smlc-chong-li-profile-20261204",
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-smlc-chong-li-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "researchKeywords": [
+        "Fellow",
+        "School of Modern Languages",
+        "Cultures"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-james-fichter",
+      "sourceIds": [
+        "hku-arts-smlc-fichter-james-profile-20261204",
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-smlc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-smlc-fichter-james-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "researchKeywords": [
+        "International",
+        "economic",
+        "imperial"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    }
+  ]
+}

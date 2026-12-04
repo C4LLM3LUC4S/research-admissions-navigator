@@ -1,0 +1,3148 @@
+{
+  "collegeUnitId": "hku-2",
+  "sources": [
+    {
+      "id": "hku-arts-hist-dir-20261204",
+      "url": "https://history.hku.hk/people/",
+      "originalUrl": "https://history.hku.hk/people/",
+      "retrievedUrl": "https://history.hku.hk/people/",
+      "title": "港大文学院 · 历史系（Department of History）· 官方教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8604f006cd688f9f50ef9866c19540691a1ee4dff0c61ae9e8fa545a2bdadbcb",
+      "scope": "官网教职名录全部 45 位教职个人页原始 HTTP 正文已逐页核读（已过滤行政助理岗位）。",
+      "claims": [
+        "官网教职名录共含 45 位教职人员。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.history.hku.hk/people/alastair-mcclure",
+        "https://www.history.hku.hk/people/alison-so",
+        "https://www.history.hku.hk/people/bai-tongrui",
+        "https://www.history.hku.hk/people/bobby-tam",
+        "https://www.history.hku.hk/people/carol-tsang",
+        "https://www.history.hku.hk/people/christine-walker",
+        "https://www.history.hku.hk/people/crystal-kwok",
+        "https://www.history.hku.hk/people/david-m",
+        "https://www.history.hku.hk/people/devika-shankar",
+        "https://www.history.hku.hk/people/elizabeth-lacouture",
+        "https://www.history.hku.hk/people/fang-yi",
+        "https://www.history.hku.hk/people/frank-dik%C3%B6tter",
+        "https://www.history.hku.hk/people/ghassan-moazzin",
+        "https://www.history.hku.hk/people/iris-boyun-lei",
+        "https://www.history.hku.hk/people/james-fichter",
+        "https://www.history.hku.hk/people/jason-petrulis",
+        "https://www.history.hku.hk/people/javier-cha",
+        "https://www.history.hku.hk/people/jiang-yiming",
+        "https://www.history.hku.hk/people/jiayin-wan",
+        "https://www.history.hku.hk/people/john-carroll",
+        "https://www.history.hku.hk/people/kylie-c",
+        "https://www.history.hku.hk/people/le-ha-thu-oanh-alicia",
+        "https://www.history.hku.hk/people/lee-ching-nga",
+        "https://www.history.hku.hk/people/li-ji",
+        "https://www.history.hku.hk/people/loretta-kim",
+        "https://www.history.hku.hk/people/m%C3%A5ns-ahlstedt-%C3%A5berg",
+        "https://www.history.hku.hk/people/ma-linquan",
+        "https://www.history.hku.hk/people/matthew-wong-foreman",
+        "https://www.history.hku.hk/people/michael-ng",
+        "https://www.history.hku.hk/people/nargis-nurulla-khoja",
+        "https://www.history.hku.hk/people/nicole-vaughan",
+        "https://www.history.hku.hk/people/oscar-sanchez-sibony",
+        "https://www.history.hku.hk/people/otis-edwards",
+        "https://www.history.hku.hk/people/ouyang-jiaorui",
+        "https://www.history.hku.hk/people/ria-sinha",
+        "https://www.history.hku.hk/people/sahil-bhagat",
+        "https://www.history.hku.hk/people/stacilee-ford",
+        "https://www.history.hku.hk/people/su-jingqi",
+        "https://www.history.hku.hk/people/theara-thun",
+        "https://www.history.hku.hk/people/thomas-soden",
+        "https://www.history.hku.hk/people/thomas-ye",
+        "https://www.history.hku.hk/people/tim-yung",
+        "https://www.history.hku.hk/people/vincent-ho",
+        "https://www.history.hku.hk/people/xu-guoqi",
+        "https://www.history.hku.hk/people/yi-samuel-chen"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-alastair-mcclure-profile-20261204",
+      "url": "https://www.history.hku.hk/people/alastair-mcclure",
+      "originalUrl": "https://www.history.hku.hk/people/alastair-mcclure",
+      "retrievedUrl": "https://www.history.hku.hk/people/alastair-mcclure",
+      "title": "港大文学院 · 历史系 · Alastair MCCLURE 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "15af230b36de349f662c62ed98ddad352e84cdf6f08920b95ef8c21f4c331d46",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-alison-so-profile-20261204",
+      "url": "https://www.history.hku.hk/people/alison-so",
+      "originalUrl": "https://www.history.hku.hk/people/alison-so",
+      "retrievedUrl": "https://www.history.hku.hk/people/alison-so",
+      "title": "港大文学院 · 历史系 · Alison SO 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "01d5cf9b0f4d18f53325a4aa08cb5782696913d763eac8a4789ad3c7e3d6240f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-bai-tongrui-profile-20261204",
+      "url": "https://www.history.hku.hk/people/bai-tongrui",
+      "originalUrl": "https://www.history.hku.hk/people/bai-tongrui",
+      "retrievedUrl": "https://www.history.hku.hk/people/bai-tongrui",
+      "title": "港大文学院 · 历史系 · BAI Tongrui 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "54e075c9ce28c8e58710ad073a4857dc2865f3748de3f7a0f87c6a72226214db",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-bobby-tam-profile-20261204",
+      "url": "https://www.history.hku.hk/people/bobby-tam",
+      "originalUrl": "https://www.history.hku.hk/people/bobby-tam",
+      "retrievedUrl": "https://www.history.hku.hk/people/bobby-tam",
+      "title": "港大文学院 · 历史系 · Bobby TAM 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "311f71ecb4005bd3c4349b42cfadc4533413ef0d6ebdcc897104991daa24a76c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-carol-tsang-profile-20261204",
+      "url": "https://www.history.hku.hk/people/carol-tsang",
+      "originalUrl": "https://www.history.hku.hk/people/carol-tsang",
+      "retrievedUrl": "https://www.history.hku.hk/people/carol-tsang",
+      "title": "港大文学院 · 历史系 · Carol TSANG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "012a148ec5e951896d189f0f952209d6b31f5c657f8b55c28ac879d8d2481b97",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-christine-walker-profile-20261204",
+      "url": "https://www.history.hku.hk/people/christine-walker",
+      "originalUrl": "https://www.history.hku.hk/people/christine-walker",
+      "retrievedUrl": "https://www.history.hku.hk/people/christine-walker",
+      "title": "港大文学院 · 历史系 · Christine WALKER 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a1e54ea7855569a44b2bc58bed69872bfeb91487ca18f1cd145bb8b21b6fe019",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-crystal-kwok-profile-20261204",
+      "url": "https://www.history.hku.hk/people/crystal-kwok",
+      "originalUrl": "https://www.history.hku.hk/people/crystal-kwok",
+      "retrievedUrl": "https://www.history.hku.hk/people/crystal-kwok",
+      "title": "港大文学院 · 历史系 · Crystal KWOK 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ca6430f436ae160526b6bb89643e649c18e9b86eff0ef3a74aeb7efbf1a1bc43",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-david-m-profile-20261204",
+      "url": "https://www.history.hku.hk/people/david-m",
+      "originalUrl": "https://www.history.hku.hk/people/david-m",
+      "retrievedUrl": "https://www.history.hku.hk/people/david-m",
+      "title": "港大文学院 · 历史系 · Home 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ca60535acb0690ea878ac7b0171ac11418974e4d37b2896e9c79c8d61fd35a43",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-devika-shankar-profile-20261204",
+      "url": "https://www.history.hku.hk/people/devika-shankar",
+      "originalUrl": "https://www.history.hku.hk/people/devika-shankar",
+      "retrievedUrl": "https://www.history.hku.hk/people/devika-shankar",
+      "title": "港大文学院 · 历史系 · Devika SHANKAR 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "13f811113a3668543576836a709c8d680e8eb5e78fca70fb49d7358f88cbbb13",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-elizabeth-lacouture-profile-20261204",
+      "url": "https://www.history.hku.hk/people/elizabeth-lacouture",
+      "originalUrl": "https://www.history.hku.hk/people/elizabeth-lacouture",
+      "retrievedUrl": "https://www.history.hku.hk/people/elizabeth-lacouture",
+      "title": "港大文学院 · 历史系 · Elizabeth LaCOUTURE 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6dce93ff1b0c28d42a236085218ac81016392217c3b54996c82429b71ead92c1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-fang-yi-profile-20261204",
+      "url": "https://www.history.hku.hk/people/fang-yi",
+      "originalUrl": "https://www.history.hku.hk/people/fang-yi",
+      "retrievedUrl": "https://www.history.hku.hk/people/fang-yi",
+      "title": "港大文学院 · 历史系 · FANG Yi 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5ae9895ae1b8b6a032174bc15bb861d0953c3e2f10a188524c4a26b023f43b37",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-frank-dik-c3-b6tter-profile-20261204",
+      "url": "https://www.history.hku.hk/people/frank-dik%C3%B6tter",
+      "originalUrl": "https://www.history.hku.hk/people/frank-dik%C3%B6tter",
+      "retrievedUrl": "https://www.history.hku.hk/people/frank-dik%C3%B6tter",
+      "title": "港大文学院 · 历史系 · Frank DIKÖTTER 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8882b23e5d0cc61368447a138a3284a9749dedaac2681ac759aeb9d2e079857a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-ghassan-moazzin-profile-20261204",
+      "url": "https://www.history.hku.hk/people/ghassan-moazzin",
+      "originalUrl": "https://www.history.hku.hk/people/ghassan-moazzin",
+      "retrievedUrl": "https://www.history.hku.hk/people/ghassan-moazzin",
+      "title": "港大文学院 · 历史系 · Ghassan MOAZZIN 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "62041896c5b5a33bce06f6d1f4aa56d674aff03116888f0778230d7e91a27cb1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-iris-boyun-lei-profile-20261204",
+      "url": "https://www.history.hku.hk/people/iris-boyun-lei",
+      "originalUrl": "https://www.history.hku.hk/people/iris-boyun-lei",
+      "retrievedUrl": "https://www.history.hku.hk/people/iris-boyun-lei",
+      "title": "港大文学院 · 历史系 · Iris Boyun LEI 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8e894cc2a6573555a707185711a7dab7b56eca59b4048b469de9765106438cec",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-james-fichter-profile-20261204",
+      "url": "https://www.history.hku.hk/people/james-fichter",
+      "originalUrl": "https://www.history.hku.hk/people/james-fichter",
+      "retrievedUrl": "https://www.history.hku.hk/people/james-fichter",
+      "title": "港大文学院 · 历史系 · James FICHTER 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "13a855e632bd6a131ce309bf3e6e632bc68bca5a434e86a62defc8240a4f90e8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-jason-petrulis-profile-20261204",
+      "url": "https://www.history.hku.hk/people/jason-petrulis",
+      "originalUrl": "https://www.history.hku.hk/people/jason-petrulis",
+      "retrievedUrl": "https://www.history.hku.hk/people/jason-petrulis",
+      "title": "港大文学院 · 历史系 · Jason PETRULIS 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "834d3ecc0e4ba66ae5108df97c3f09c7d6ce7dbb3987a9c67a2560a153c9b120",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-javier-cha-profile-20261204",
+      "url": "https://www.history.hku.hk/people/javier-cha",
+      "originalUrl": "https://www.history.hku.hk/people/javier-cha",
+      "retrievedUrl": "https://www.history.hku.hk/people/javier-cha",
+      "title": "港大文学院 · 历史系 · Javier CHA 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "54700ede432c69e569c2a35413d3ce9e0c9a6921de783f5e92c66b970ef7ec44",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-jiang-yiming-profile-20261204",
+      "url": "https://www.history.hku.hk/people/jiang-yiming",
+      "originalUrl": "https://www.history.hku.hk/people/jiang-yiming",
+      "retrievedUrl": "https://www.history.hku.hk/people/jiang-yiming",
+      "title": "港大文学院 · 历史系 · JIANG Yiming 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6b08ca8e688e03503d324d1afe1e269b2facd3f2ceb10647078e465a702eb4a1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-jiayin-wan-profile-20261204",
+      "url": "https://www.history.hku.hk/people/jiayin-wan",
+      "originalUrl": "https://www.history.hku.hk/people/jiayin-wan",
+      "retrievedUrl": "https://www.history.hku.hk/people/jiayin-wan",
+      "title": "港大文学院 · 历史系 · Jiayin WAN 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bfe8b7dfe860a76541679b498e90c4ddaea6cdcf50d8df0b3236b567477004d1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-john-carroll-profile-20261204",
+      "url": "https://www.history.hku.hk/people/john-carroll",
+      "originalUrl": "https://www.history.hku.hk/people/john-carroll",
+      "retrievedUrl": "https://www.history.hku.hk/people/john-carroll",
+      "title": "港大文学院 · 历史系 · John CARROLL 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b37f81a77880ecaa16507f442a68ba59e26e4d2d562f89b2b10a737f9b7637cc",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-kylie-c-profile-20261204",
+      "url": "https://www.history.hku.hk/people/kylie-c",
+      "originalUrl": "https://www.history.hku.hk/people/kylie-c",
+      "retrievedUrl": "https://www.history.hku.hk/people/kylie-c",
+      "title": "港大文学院 · 历史系 · Home 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5fd4bd2f8b6205deb4445979ee2bc8b9e08adf77cb2ad54f0ad8990dd9df587f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-le-ha-thu-oanh-alicia-profile-20261204",
+      "url": "https://www.history.hku.hk/people/le-ha-thu-oanh-alicia",
+      "originalUrl": "https://www.history.hku.hk/people/le-ha-thu-oanh-alicia",
+      "retrievedUrl": "https://www.history.hku.hk/people/le-ha-thu-oanh-alicia",
+      "title": "港大文学院 · 历史系 · LE Ha Thu Oanh Alicia 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6ea85355cc48c7707c87dff1f2a894286547ba53d63fc3fdfa8dc5538a3705c9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-lee-ching-nga-profile-20261204",
+      "url": "https://www.history.hku.hk/people/lee-ching-nga",
+      "originalUrl": "https://www.history.hku.hk/people/lee-ching-nga",
+      "retrievedUrl": "https://www.history.hku.hk/people/lee-ching-nga",
+      "title": "港大文学院 · 历史系 · LEE Ching Nga 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e376718eecb82acebd5498c658126229dfcb75abb24a23851c9061a10bba01c2",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-li-ji-profile-20261204",
+      "url": "https://www.history.hku.hk/people/li-ji",
+      "originalUrl": "https://www.history.hku.hk/people/li-ji",
+      "retrievedUrl": "https://www.history.hku.hk/people/li-ji",
+      "title": "港大文学院 · 历史系 · LI Ji 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3797d5440365a082ce20c4d4a625452f23775b480022763e65ccea8c022d03d6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-loretta-kim-profile-20261204",
+      "url": "https://www.history.hku.hk/people/loretta-kim",
+      "originalUrl": "https://www.history.hku.hk/people/loretta-kim",
+      "retrievedUrl": "https://www.history.hku.hk/people/loretta-kim",
+      "title": "港大文学院 · 历史系 · Loretta KIM 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e53053a4e6a02a51b71a516e856d342cb1de6356cc8b1a839b142af27ce7c580",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-m-c3-a5ns-ahlstedt-c3-a5berg-profile-20261204",
+      "url": "https://www.history.hku.hk/people/m%C3%A5ns-ahlstedt-%C3%A5berg",
+      "originalUrl": "https://www.history.hku.hk/people/m%C3%A5ns-ahlstedt-%C3%A5berg",
+      "retrievedUrl": "https://www.history.hku.hk/people/m%C3%A5ns-ahlstedt-%C3%A5berg",
+      "title": "港大文学院 · 历史系 · Måns Ahlstedt ÅBERG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f443865c4e78572e4535799add4d762765c2407501c8fd2b5b474ad68d9741db",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-ma-linquan-profile-20261204",
+      "url": "https://www.history.hku.hk/people/ma-linquan",
+      "originalUrl": "https://www.history.hku.hk/people/ma-linquan",
+      "retrievedUrl": "https://www.history.hku.hk/people/ma-linquan",
+      "title": "港大文学院 · 历史系 · MA Linquan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b8c47d3f60ea6ea9bef4c25828c5f04bccc4e06e67485146def88db14dcbeee5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-matthew-wong-foreman-profile-20261204",
+      "url": "https://www.history.hku.hk/people/matthew-wong-foreman",
+      "originalUrl": "https://www.history.hku.hk/people/matthew-wong-foreman",
+      "retrievedUrl": "https://www.history.hku.hk/people/matthew-wong-foreman",
+      "title": "港大文学院 · 历史系 · Matthew Wong Foreman 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0591727ce3ba2b181caef2e0e0807c23b9d967c1970a6204fc509a61fba08c40",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-michael-ng-profile-20261204",
+      "url": "https://www.history.hku.hk/people/michael-ng",
+      "originalUrl": "https://www.history.hku.hk/people/michael-ng",
+      "retrievedUrl": "https://www.history.hku.hk/people/michael-ng",
+      "title": "港大文学院 · 历史系 · Michael NG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a94f1f8ec55ece9529e42c2c279d78102ba35b6ca0052ffe671300b7b0c32686",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-nargis-nurulla-khoja-profile-20261204",
+      "url": "https://www.history.hku.hk/people/nargis-nurulla-khoja",
+      "originalUrl": "https://www.history.hku.hk/people/nargis-nurulla-khoja",
+      "retrievedUrl": "https://www.history.hku.hk/people/nargis-nurulla-khoja",
+      "title": "港大文学院 · 历史系 · Nargis NURULLA-KHOJA 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3d5fe060a5d4b6979088c40999cd8f3d0f8316abdec8ea83e508597bcd0ffc09",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-nicole-vaughan-profile-20261204",
+      "url": "https://www.history.hku.hk/people/nicole-vaughan",
+      "originalUrl": "https://www.history.hku.hk/people/nicole-vaughan",
+      "retrievedUrl": "https://www.history.hku.hk/people/nicole-vaughan",
+      "title": "港大文学院 · 历史系 · Nicole VAUGHAN 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1beb180ae6643d36be42e0e1cc5f3e52590cdfd611754ace7e7dec6e0c7246e1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-oscar-sanchez-sibony-profile-20261204",
+      "url": "https://www.history.hku.hk/people/oscar-sanchez-sibony",
+      "originalUrl": "https://www.history.hku.hk/people/oscar-sanchez-sibony",
+      "retrievedUrl": "https://www.history.hku.hk/people/oscar-sanchez-sibony",
+      "title": "港大文学院 · 历史系 · Oscar SANCHEZ-SIBONY 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "557091f44530a97316c4818c22e5ae47182dc40530912b8d949e7e75b42a5126",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-otis-edwards-profile-20261204",
+      "url": "https://www.history.hku.hk/people/otis-edwards",
+      "originalUrl": "https://www.history.hku.hk/people/otis-edwards",
+      "retrievedUrl": "https://www.history.hku.hk/people/otis-edwards",
+      "title": "港大文学院 · 历史系 · Otis EDWARDS 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1de9434759203e6b9b907fa0935645f34d9141a78c97517931d2ddfe487fa5df",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-ouyang-jiaorui-profile-20261204",
+      "url": "https://www.history.hku.hk/people/ouyang-jiaorui",
+      "originalUrl": "https://www.history.hku.hk/people/ouyang-jiaorui",
+      "retrievedUrl": "https://www.history.hku.hk/people/ouyang-jiaorui",
+      "title": "港大文学院 · 历史系 · OUYANG Jiaorui 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "72c1d1a47e36d2a6bdd6921a41a6845ba5b8a11759e506015c6652cefb0547ec",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-ria-sinha-profile-20261204",
+      "url": "https://www.history.hku.hk/people/ria-sinha",
+      "originalUrl": "https://www.history.hku.hk/people/ria-sinha",
+      "retrievedUrl": "https://www.history.hku.hk/people/ria-sinha",
+      "title": "港大文学院 · 历史系 · Ria SINHA 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8b583918d8f5b622590809a8512b51204e919a40d1b626e4c3b637d2472a6de5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-sahil-bhagat-profile-20261204",
+      "url": "https://www.history.hku.hk/people/sahil-bhagat",
+      "originalUrl": "https://www.history.hku.hk/people/sahil-bhagat",
+      "retrievedUrl": "https://www.history.hku.hk/people/sahil-bhagat",
+      "title": "港大文学院 · 历史系 · Sahil BHAGAT 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f693d0ea88c2b2187a4d69f91f3c253df0e356cf631e192be3124ba33bdb74a1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-stacilee-ford-profile-20261204",
+      "url": "https://www.history.hku.hk/people/stacilee-ford",
+      "originalUrl": "https://www.history.hku.hk/people/stacilee-ford",
+      "retrievedUrl": "https://www.history.hku.hk/people/stacilee-ford",
+      "title": "港大文学院 · 历史系 · Stacilee FORD 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c81d5f15b4a8361d5846b2e529d1d55532ecd082d75cfa4ca63b0e2b8757f343",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-su-jingqi-profile-20261204",
+      "url": "https://www.history.hku.hk/people/su-jingqi",
+      "originalUrl": "https://www.history.hku.hk/people/su-jingqi",
+      "retrievedUrl": "https://www.history.hku.hk/people/su-jingqi",
+      "title": "港大文学院 · 历史系 · SU Jingqi 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "259e1a88dc047e0f3bc71d9a5a04b060a378bc43fd881c3a611f5a643466229c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-theara-thun-profile-20261204",
+      "url": "https://www.history.hku.hk/people/theara-thun",
+      "originalUrl": "https://www.history.hku.hk/people/theara-thun",
+      "retrievedUrl": "https://www.history.hku.hk/people/theara-thun",
+      "title": "港大文学院 · 历史系 · Theara THUN 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "87d667a27f0cacead65f689803f25ebdd6cb58385aadae6db437401dfdd83ea0",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-thomas-soden-profile-20261204",
+      "url": "https://www.history.hku.hk/people/thomas-soden",
+      "originalUrl": "https://www.history.hku.hk/people/thomas-soden",
+      "retrievedUrl": "https://www.history.hku.hk/people/thomas-soden",
+      "title": "港大文学院 · 历史系 · Thomas SODEN 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ebec191a883f2c2441d41710778a739d4dbdf9e86edd707386c6f39fa32eb705",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-thomas-ye-profile-20261204",
+      "url": "https://www.history.hku.hk/people/thomas-ye",
+      "originalUrl": "https://www.history.hku.hk/people/thomas-ye",
+      "retrievedUrl": "https://www.history.hku.hk/people/thomas-ye",
+      "title": "港大文学院 · 历史系 · Thomas YE 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ff05d3b8e1bfcfef8f53401ca87c11d2f9f3387984b75dd981e3d17c0df1e9e6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-tim-yung-profile-20261204",
+      "url": "https://www.history.hku.hk/people/tim-yung",
+      "originalUrl": "https://www.history.hku.hk/people/tim-yung",
+      "retrievedUrl": "https://www.history.hku.hk/people/tim-yung",
+      "title": "港大文学院 · 历史系 · Tim YUNG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3a714d60a75a10e53375550734dadb6382d38f6be1e6c5746f15ae06e49fa63a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：of Charles Ridley Duppuy, Bishop of Hong Kong [杜培義主教傳略] Religious Education Resource Centre 2021 Scroll for more >"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-vincent-ho-profile-20261204",
+      "url": "https://www.history.hku.hk/people/vincent-ho",
+      "originalUrl": "https://www.history.hku.hk/people/vincent-ho",
+      "retrievedUrl": "https://www.history.hku.hk/people/vincent-ho",
+      "title": "港大文学院 · 历史系 · Vincent HO 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "11fd2f91b9de7df959f3c3d3ab0cc61252e22793e441d65670f0a6e77f8e1436",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-xu-guoqi-profile-20261204",
+      "url": "https://www.history.hku.hk/people/xu-guoqi",
+      "originalUrl": "https://www.history.hku.hk/people/xu-guoqi",
+      "retrievedUrl": "https://www.history.hku.hk/people/xu-guoqi",
+      "title": "港大文学院 · 历史系 · XU Guoqi 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b6fdebaf00511beac433242d99a27431803163fabb5e12c37765c7ca0e792435",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-hist-yi-samuel-chen-profile-20261204",
+      "url": "https://www.history.hku.hk/people/yi-samuel-chen",
+      "originalUrl": "https://www.history.hku.hk/people/yi-samuel-chen",
+      "retrievedUrl": "https://www.history.hku.hk/people/yi-samuel-chen",
+      "title": "港大文学院 · 历史系 · Yi Samuel CHEN 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d7b8caffec4dbd4344cbf9a6f707cbe3a01aed286568298a841cc7895603094c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of History；官网研究方向/简介：Faculty, Department of History, Department of History"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hku-arts-hist-directory",
+      "universityId": "hku",
+      "unit": "文学院 · 历史系（Department of History）· 官方教职名录",
+      "url": "https://history.hku.hk/people/",
+      "sourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 45 位教职个人页已逐页核读（新增 44 位，更新 1 位）。",
+      "profileLinksObserved": 45,
+      "census": {
+        "observedTotal": 45,
+        "profilesRead": 45,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Alastair MCCLURE",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/alastair-mcclure",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-alastair-mcclure-profile-20261204",
+            "facultyId": "hku-arts-hist-alastair-mcclure"
+          },
+          {
+            "name": "Alison SO",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/alison-so",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-alison-so-profile-20261204",
+            "facultyId": "hku-arts-hist-alison-so"
+          },
+          {
+            "name": "BAI Tongrui",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/bai-tongrui",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-bai-tongrui-profile-20261204",
+            "facultyId": "hku-arts-hist-bai-tongrui"
+          },
+          {
+            "name": "Bobby TAM",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/bobby-tam",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-bobby-tam-profile-20261204",
+            "facultyId": "hku-arts-hist-bobby-tam"
+          },
+          {
+            "name": "Carol TSANG",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/carol-tsang",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-carol-tsang-profile-20261204",
+            "facultyId": "hku-arts-hist-carol-tsang"
+          },
+          {
+            "name": "Christine WALKER",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/christine-walker",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-christine-walker-profile-20261204",
+            "facultyId": "hku-arts-hist-christine-walker"
+          },
+          {
+            "name": "Crystal KWOK",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/crystal-kwok",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-crystal-kwok-profile-20261204",
+            "facultyId": "hku-arts-hist-crystal-kwok"
+          },
+          {
+            "name": "Home",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/david-m",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-david-m-profile-20261204",
+            "facultyId": "hku-arts-hist-david-m"
+          },
+          {
+            "name": "Devika SHANKAR",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/devika-shankar",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-devika-shankar-profile-20261204",
+            "facultyId": "hku-arts-hist-devika-shankar"
+          },
+          {
+            "name": "Elizabeth LaCOUTURE",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/elizabeth-lacouture",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-elizabeth-lacouture-profile-20261204",
+            "facultyId": "hku-arts-hist-elizabeth-lacouture"
+          },
+          {
+            "name": "FANG Yi",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/fang-yi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-fang-yi-profile-20261204",
+            "facultyId": "hku-arts-hist-fang-yi"
+          },
+          {
+            "name": "Frank DIKÖTTER",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/frank-dik%C3%B6tter",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-frank-dik-c3-b6tter-profile-20261204",
+            "facultyId": "hku-arts-hist-frank-dik-c3-b6tter"
+          },
+          {
+            "name": "Ghassan MOAZZIN",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/ghassan-moazzin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-ghassan-moazzin-profile-20261204",
+            "facultyId": "hku-arts-hist-ghassan-moazzin"
+          },
+          {
+            "name": "Iris Boyun LEI",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/iris-boyun-lei",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-iris-boyun-lei-profile-20261204",
+            "facultyId": "hku-arts-hist-iris-boyun-lei"
+          },
+          {
+            "name": "James FICHTER",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/james-fichter",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-james-fichter-profile-20261204",
+            "facultyId": "hku-arts-hist-james-fichter"
+          },
+          {
+            "name": "Jason PETRULIS",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/jason-petrulis",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-jason-petrulis-profile-20261204",
+            "facultyId": "hku-arts-hist-jason-petrulis"
+          },
+          {
+            "name": "Javier CHA",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/javier-cha",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-javier-cha-profile-20261204",
+            "facultyId": "hku-arts-hist-javier-cha"
+          },
+          {
+            "name": "JIANG Yiming",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/jiang-yiming",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-jiang-yiming-profile-20261204",
+            "facultyId": "hku-arts-hist-jiang-yiming"
+          },
+          {
+            "name": "Jiayin WAN",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/jiayin-wan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-jiayin-wan-profile-20261204",
+            "facultyId": "hku-arts-hist-jiayin-wan"
+          },
+          {
+            "name": "John CARROLL",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/john-carroll",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-john-carroll-profile-20261204",
+            "facultyId": "hku-arts-hist-john-carroll"
+          },
+          {
+            "name": "Home",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/kylie-c",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-kylie-c-profile-20261204",
+            "facultyId": "hku-arts-hist-kylie-c"
+          },
+          {
+            "name": "LE Ha Thu Oanh Alicia",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/le-ha-thu-oanh-alicia",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-le-ha-thu-oanh-alicia-profile-20261204",
+            "facultyId": "hku-arts-hist-le-ha-thu-oanh-alicia"
+          },
+          {
+            "name": "LEE Ching Nga",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/lee-ching-nga",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-lee-ching-nga-profile-20261204",
+            "facultyId": "hku-arts-hist-lee-ching-nga"
+          },
+          {
+            "name": "LI Ji",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/li-ji",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-li-ji-profile-20261204",
+            "facultyId": "hku-arts-hist-li-ji"
+          },
+          {
+            "name": "Loretta KIM",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/loretta-kim",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-loretta-kim-profile-20261204",
+            "facultyId": "hku-arts-hist-loretta-kim"
+          },
+          {
+            "name": "Måns Ahlstedt ÅBERG",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/m%C3%A5ns-ahlstedt-%C3%A5berg",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-m-c3-a5ns-ahlstedt-c3-a5berg-profile-20261204",
+            "facultyId": "hku-arts-hist-m-c3-a5ns-ahlstedt-c3-a5berg"
+          },
+          {
+            "name": "MA Linquan",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/ma-linquan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-ma-linquan-profile-20261204",
+            "facultyId": "hku-arts-hist-ma-linquan"
+          },
+          {
+            "name": "Matthew Wong Foreman",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/matthew-wong-foreman",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-matthew-wong-foreman-profile-20261204",
+            "facultyId": "hku-arts-hist-matthew-wong-foreman"
+          },
+          {
+            "name": "Michael NG",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/michael-ng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-michael-ng-profile-20261204",
+            "facultyId": "hku-law-dr-michael-ng"
+          },
+          {
+            "name": "Nargis NURULLA-KHOJA",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/nargis-nurulla-khoja",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-nargis-nurulla-khoja-profile-20261204",
+            "facultyId": "hku-arts-hist-nargis-nurulla-khoja"
+          },
+          {
+            "name": "Nicole VAUGHAN",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/nicole-vaughan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-nicole-vaughan-profile-20261204",
+            "facultyId": "hku-arts-hist-nicole-vaughan"
+          },
+          {
+            "name": "Oscar SANCHEZ-SIBONY",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/oscar-sanchez-sibony",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-oscar-sanchez-sibony-profile-20261204",
+            "facultyId": "hku-arts-hist-oscar-sanchez-sibony"
+          },
+          {
+            "name": "Otis EDWARDS",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/otis-edwards",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-otis-edwards-profile-20261204",
+            "facultyId": "hku-arts-hist-otis-edwards"
+          },
+          {
+            "name": "OUYANG Jiaorui",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/ouyang-jiaorui",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-ouyang-jiaorui-profile-20261204",
+            "facultyId": "hku-arts-hist-ouyang-jiaorui"
+          },
+          {
+            "name": "Ria SINHA",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/ria-sinha",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-ria-sinha-profile-20261204",
+            "facultyId": "hku-arts-hist-ria-sinha"
+          },
+          {
+            "name": "Sahil BHAGAT",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/sahil-bhagat",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-sahil-bhagat-profile-20261204",
+            "facultyId": "hku-arts-hist-sahil-bhagat"
+          },
+          {
+            "name": "Stacilee FORD",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/stacilee-ford",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-stacilee-ford-profile-20261204",
+            "facultyId": "hku-arts-hist-stacilee-ford"
+          },
+          {
+            "name": "SU Jingqi",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/su-jingqi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-su-jingqi-profile-20261204",
+            "facultyId": "hku-arts-hist-su-jingqi"
+          },
+          {
+            "name": "Theara THUN",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/theara-thun",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-theara-thun-profile-20261204",
+            "facultyId": "hku-arts-hist-theara-thun"
+          },
+          {
+            "name": "Thomas SODEN",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/thomas-soden",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-thomas-soden-profile-20261204",
+            "facultyId": "hku-arts-hist-thomas-soden"
+          },
+          {
+            "name": "Thomas YE",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/thomas-ye",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-thomas-ye-profile-20261204",
+            "facultyId": "hku-arts-hist-thomas-ye"
+          },
+          {
+            "name": "Tim YUNG",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/tim-yung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-tim-yung-profile-20261204",
+            "facultyId": "hku-arts-hist-tim-yung"
+          },
+          {
+            "name": "Vincent HO",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/vincent-ho",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-vincent-ho-profile-20261204",
+            "facultyId": "hku-arts-hist-vincent-ho"
+          },
+          {
+            "name": "XU Guoqi",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/xu-guoqi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-xu-guoqi-profile-20261204",
+            "facultyId": "hku-arts-hist-xu-guoqi"
+          },
+          {
+            "name": "Yi Samuel CHEN",
+            "directoryPosition": "Faculty, Department of History",
+            "profileUrl": "https://www.history.hku.hk/people/yi-samuel-chen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-hist-yi-samuel-chen-profile-20261204",
+            "facultyId": "hku-arts-hist-yi-samuel-chen"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "文学院 · 历史系（Department of History）· 官方教职名录",
+      "url": "https://history.hku.hk/people/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "scopeNote": "全部 45 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hku-arts-hist-alastair-mcclure",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Alastair MCCLURE",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/alastair-mcclure",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/alastair-mcclure",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-alastair-mcclure-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-alastair-mcclure-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-alastair-mcclure-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-alison-so",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Alison SO",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/alison-so",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/alison-so",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-alison-so-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-alison-so-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-alison-so-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-bai-tongrui",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "BAI Tongrui",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/bai-tongrui",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/bai-tongrui",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-bai-tongrui-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-bai-tongrui-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-bai-tongrui-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-bobby-tam",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Bobby TAM",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/bobby-tam",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/bobby-tam",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-bobby-tam-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-bobby-tam-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-bobby-tam-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-carol-tsang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Carol TSANG",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/carol-tsang",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/carol-tsang",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-carol-tsang-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-carol-tsang-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-carol-tsang-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-christine-walker",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Christine WALKER",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/christine-walker",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/christine-walker",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-christine-walker-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-christine-walker-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-christine-walker-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-crystal-kwok",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Crystal KWOK",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/crystal-kwok",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/crystal-kwok",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-crystal-kwok-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-crystal-kwok-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-crystal-kwok-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-david-m",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Home",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/david-m",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/david-m",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-david-m-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-david-m-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-david-m-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-devika-shankar",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Devika SHANKAR",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/devika-shankar",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/devika-shankar",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-devika-shankar-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-devika-shankar-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-devika-shankar-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-elizabeth-lacouture",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Elizabeth LaCOUTURE",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/elizabeth-lacouture",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/elizabeth-lacouture",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-elizabeth-lacouture-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-elizabeth-lacouture-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-elizabeth-lacouture-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-fang-yi",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "FANG Yi",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/fang-yi",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/fang-yi",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-fang-yi-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-fang-yi-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-fang-yi-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-frank-dik-c3-b6tter",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Frank DIKÖTTER",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/frank-dik%C3%B6tter",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/frank-dik%C3%B6tter",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-frank-dik-c3-b6tter-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-frank-dik-c3-b6tter-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-frank-dik-c3-b6tter-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-ghassan-moazzin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Ghassan MOAZZIN",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/ghassan-moazzin",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/ghassan-moazzin",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-ghassan-moazzin-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-ghassan-moazzin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-ghassan-moazzin-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-iris-boyun-lei",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Iris Boyun LEI",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/iris-boyun-lei",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/iris-boyun-lei",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-iris-boyun-lei-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-iris-boyun-lei-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-iris-boyun-lei-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-james-fichter",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "James FICHTER",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/james-fichter",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/james-fichter",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-james-fichter-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-james-fichter-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-james-fichter-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-jason-petrulis",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Jason PETRULIS",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/jason-petrulis",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/jason-petrulis",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-jason-petrulis-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-jason-petrulis-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-jason-petrulis-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-javier-cha",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Javier CHA",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/javier-cha",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/javier-cha",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-javier-cha-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-javier-cha-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-javier-cha-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-jiang-yiming",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "JIANG Yiming",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/jiang-yiming",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/jiang-yiming",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-jiang-yiming-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-jiang-yiming-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-jiang-yiming-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-jiayin-wan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Jiayin WAN",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/jiayin-wan",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/jiayin-wan",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-jiayin-wan-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-jiayin-wan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-jiayin-wan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-john-carroll",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "John CARROLL",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/john-carroll",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/john-carroll",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-john-carroll-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-john-carroll-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-john-carroll-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-kylie-c",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Home",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/kylie-c",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/kylie-c",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-kylie-c-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-kylie-c-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-kylie-c-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-le-ha-thu-oanh-alicia",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "LE Ha Thu Oanh Alicia",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/le-ha-thu-oanh-alicia",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/le-ha-thu-oanh-alicia",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-le-ha-thu-oanh-alicia-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-le-ha-thu-oanh-alicia-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-le-ha-thu-oanh-alicia-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-lee-ching-nga",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "LEE Ching Nga",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/lee-ching-nga",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/lee-ching-nga",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-lee-ching-nga-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-lee-ching-nga-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-lee-ching-nga-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-li-ji",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "LI Ji",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/li-ji",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/li-ji",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-li-ji-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-li-ji-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-li-ji-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-loretta-kim",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Loretta KIM",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/loretta-kim",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/loretta-kim",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-loretta-kim-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-loretta-kim-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-loretta-kim-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-m-c3-a5ns-ahlstedt-c3-a5berg",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Måns Ahlstedt ÅBERG",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/m%C3%A5ns-ahlstedt-%C3%A5berg",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/m%C3%A5ns-ahlstedt-%C3%A5berg",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-m-c3-a5ns-ahlstedt-c3-a5berg-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-m-c3-a5ns-ahlstedt-c3-a5berg-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-m-c3-a5ns-ahlstedt-c3-a5berg-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-ma-linquan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "MA Linquan",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/ma-linquan",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/ma-linquan",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-ma-linquan-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-ma-linquan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-ma-linquan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-matthew-wong-foreman",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Matthew Wong Foreman",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/matthew-wong-foreman",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/matthew-wong-foreman",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-matthew-wong-foreman-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-matthew-wong-foreman-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-matthew-wong-foreman-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-nargis-nurulla-khoja",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Nargis NURULLA-KHOJA",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/nargis-nurulla-khoja",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/nargis-nurulla-khoja",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-nargis-nurulla-khoja-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-nargis-nurulla-khoja-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-nargis-nurulla-khoja-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-nicole-vaughan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Nicole VAUGHAN",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/nicole-vaughan",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/nicole-vaughan",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-nicole-vaughan-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-nicole-vaughan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-nicole-vaughan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-oscar-sanchez-sibony",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Oscar SANCHEZ-SIBONY",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/oscar-sanchez-sibony",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/oscar-sanchez-sibony",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-oscar-sanchez-sibony-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-oscar-sanchez-sibony-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-oscar-sanchez-sibony-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-otis-edwards",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Otis EDWARDS",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/otis-edwards",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/otis-edwards",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-otis-edwards-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-otis-edwards-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-otis-edwards-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-ouyang-jiaorui",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "OUYANG Jiaorui",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/ouyang-jiaorui",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/ouyang-jiaorui",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-ouyang-jiaorui-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-ouyang-jiaorui-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-ouyang-jiaorui-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-ria-sinha",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Ria SINHA",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/ria-sinha",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/ria-sinha",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-ria-sinha-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-ria-sinha-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-ria-sinha-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-sahil-bhagat",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Sahil BHAGAT",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/sahil-bhagat",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/sahil-bhagat",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-sahil-bhagat-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-sahil-bhagat-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-sahil-bhagat-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-stacilee-ford",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Stacilee FORD",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/stacilee-ford",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/stacilee-ford",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-stacilee-ford-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-stacilee-ford-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-stacilee-ford-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-su-jingqi",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "SU Jingqi",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/su-jingqi",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/su-jingqi",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-su-jingqi-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-su-jingqi-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-su-jingqi-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-theara-thun",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Theara THUN",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/theara-thun",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/theara-thun",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-theara-thun-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-theara-thun-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-theara-thun-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-thomas-soden",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Thomas SODEN",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/thomas-soden",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/thomas-soden",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-thomas-soden-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-thomas-soden-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-thomas-soden-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-thomas-ye",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Thomas YE",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/thomas-ye",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/thomas-ye",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-thomas-ye-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-thomas-ye-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-thomas-ye-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-tim-yung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Tim YUNG",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/tim-yung",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/tim-yung",
+      "summary": "官网研究方向/简介：of Charles Ridley Duppuy, Bishop of Hong Kong [杜培義主教傳略] Religious Education Resource Centre 2021 Scroll for more >",
+      "researchKeywords": [
+        "of Charles Ridley Duppuy"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-tim-yung-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-tim-yung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-tim-yung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-vincent-ho",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Vincent HO",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/vincent-ho",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/vincent-ho",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-vincent-ho-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-vincent-ho-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-vincent-ho-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-xu-guoqi",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "XU Guoqi",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/xu-guoqi",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/xu-guoqi",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-xu-guoqi-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-xu-guoqi-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-xu-guoqi-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-hist-yi-samuel-chen",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Yi Samuel CHEN",
+      "department": "文学院 · 历史系（Department of History）",
+      "directoryRole": "Faculty, Department of History",
+      "profileUrl": "https://www.history.hku.hk/people/yi-samuel-chen",
+      "reviewedProfileUrl": "https://www.history.hku.hk/people/yi-samuel-chen",
+      "summary": "官网研究方向/简介：Faculty, Department of History, Department of History",
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-hist-yi-samuel-chen-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-yi-samuel-chen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-hist-yi-samuel-chen-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of History（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "hku-law-dr-michael-ng",
+      "sourceIds": [
+        "hku-arts-hist-michael-ng-profile-20261204",
+        "hku-arts-hist-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-hist-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-hist-michael-ng-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "researchKeywords": [
+        "Faculty",
+        "Department of History"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    }
+  ]
+}
