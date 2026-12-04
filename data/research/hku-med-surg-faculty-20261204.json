@@ -1,0 +1,2537 @@
+{
+  "collegeUnitId": "hku-8",
+  "sources": [
+    {
+      "id": "hku-med-surg-dir-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff",
+      "title": "港大李嘉诚医学院 · 外科学系（Department of Surgery）· 官方学术教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f616f7fd63a98000d9d97d499d038a8cc04eec1ca620257d589a200c8bdcf0a4",
+      "scope": "李嘉诚医学院 · 外科学系（Department of Surgery）· 官方学术教职名录全部 35 位教职个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "李嘉诚医学院 · 外科学系（Department of Surgery）· 官方学术教职名录共含 35 位教职人员，已全部逐页核读。"
+      ],
+      "knownIssues": [
+        "名录列名及临床/兼任/名誉/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Assistant-Professor/Professor-Clara-Sze-Man-TANG/Professor-Clara-Sze-Man-TANG-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Associate-Professor-Principal-Lecturer/Dr-Vincent-Chi-Hang-LUI/Dr-Vincent-Chi-Hang-LUI-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Chair-Professor/Professor-Chung-Mau-LO/Professor-Chung-Mau-LO-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Chair-Professor/Professor-Nancy-Kwan-MAN/Professor-Nancy-Kwan-MAN-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Adrian-Chi-Heng-FUNG/Professor-Adrian-Chi-Heng-FUNG-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Billy-Ho-Hung-Cheung/Professor-Billy-Ho-Hung-Cheung-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Hailei-LI/Professor-Hailei-LI-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Jacky-Siu-Chung-TAM/Professor-Jacky-TAM-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-John-Shung-Lai-LEUNG/Professor-John-Shung-Lai-Leung-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Matrix-Man-Him-FUNG/Professor-Matrix-Man-Him-FUNG-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Stephanie-Nga-Sze-Wong/Professor-Stephanie-WONG-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-ThomasTing-Fung-WONG/Professor-Thomas-Ting-Fung-WONG-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Victor-KUNG/Professor-Victor-KUNG-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Daniel-Tai-Leung-CHAN/Professor-Daniel-Tai-Leung-CHAN",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Dominic-Chi-Chung-FOO/Professor-Dominic-Chi-Chung-FOO-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Ian-Yu-Hong-WONG/Professor-Ian-Yu-Hong-WONG-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Michael-Kuan-Yew-HSIN/Professor-Michael-Kuan-Yew-HSIN-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Michael-Tiong-Hong-CO/Professor-Michael-Tiong-Hong-CO-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Patrick-Ho-Yu-CHUNG/Professor-Patrick-Ho-Yu-CHUNG-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Tiffany-Cho-Lam-Wong/Professor-Tiffany-Cho-Lam-Wong-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Velda-Ling-Yu-CHOW/Professor-Velda-Ling-Yu-CHOW-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Yiu-Che-CHAN/Professor-Yiu-Che-CHAN-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Prof-Albert-Chi-Yan-CHAN/Prof-Albert-Chi-Yan-CHAN-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Ava-KWONG/Professor-Ava-KWONG-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Gilberto-Ka-Kit-LEUNG/Professor-Gilberto-Ka-Kit-LEUNG-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Kenneth-Kak-Yuen-WONG/Professor-Kenneth-Kak-Yuen-WONG-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Kent-Man-CHU/Professor-Kent-Man-CHU-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Stephen-Wing-Keung-CHENG/Professor-Stephen-Wing-Keung-CHENG-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Tan-To-CHEUNG/Professor-Tan-To-CHEUNG-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Department-Chairperson/Professor-Simon-Ying-Kit-LAW/Professor-Simon-Ying-Kit-LAW-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Professor/Professor-Elly-Sau-Wai-NGAN/Professor-Elly-Sau-Wai-NGAN-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Jiang-LIU/Dr-Jiang-LIU-profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Karrie-Mei-Yee-KIANG/Dr-Karrie-Mei-Yee-KIANG-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Paul-David-BLAKELEY/Dr-Paul-David-BLAKELEY-Profile",
+        "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Sze-Keong-TEY/Dr-Sze-Keong-TEY-profile"
+      ]
+    },
+    {
+      "id": "hku-med-surg-clara-sze-man-tang-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Assistant-Professor/Professor-Clara-Sze-Man-TANG/Professor-Clara-Sze-Man-TANG-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Assistant-Professor/Professor-Clara-Sze-Man-TANG/Professor-Clara-Sze-Man-TANG-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Assistant-Professor/Professor-Clara-Sze-Man-TANG/Professor-Clara-Sze-Man-TANG-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Clara Sze Man TANG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5432d4e4a92ef50e4b435f65cfe34f05e264e4beb51ef5a33802e4b900fe2b9c",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-vincent-chi-hang-lui-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Associate-Professor-Principal-Lecturer/Dr-Vincent-Chi-Hang-LUI/Dr-Vincent-Chi-Hang-LUI-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Associate-Professor-Principal-Lecturer/Dr-Vincent-Chi-Hang-LUI/Dr-Vincent-Chi-Hang-LUI-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Associate-Professor-Principal-Lecturer/Dr-Vincent-Chi-Hang-LUI/Dr-Vincent-Chi-Hang-LUI-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Vincent Chi Hang LUI 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "688b8dbb0aaa795d286495a6b9d872e9d988a8d45bda833db35ac6662e311564",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Associate Professor Principal Lecturer；官网研究方向/简介：Associate Professor Principal Lecturer, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-chung-mau-lo-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Chair-Professor/Professor-Chung-Mau-LO/Professor-Chung-Mau-LO-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Chair-Professor/Professor-Chung-Mau-LO/Professor-Chung-Mau-LO-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Chair-Professor/Professor-Chung-Mau-LO/Professor-Chung-Mau-LO-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Chung Mau LO 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "342d78073f520c4b08710a330f58654ebe44bfd46911111baf350b96bb9e302c",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Chair Professor；官网研究方向/简介：Chair Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-nancy-kwan-man-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Chair-Professor/Professor-Nancy-Kwan-MAN/Professor-Nancy-Kwan-MAN-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Chair-Professor/Professor-Nancy-Kwan-MAN/Professor-Nancy-Kwan-MAN-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Chair-Professor/Professor-Nancy-Kwan-MAN/Professor-Nancy-Kwan-MAN-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Nancy Kwan MAN 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "792777e0f82cedeabd15671fd6e4d07c3fcd87dbb7ca90c3a27aed8f2869f33d",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Chair Professor；官网研究方向/简介：Chair Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-adrian-chi-heng-fung-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Adrian-Chi-Heng-FUNG/Professor-Adrian-Chi-Heng-FUNG-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Adrian-Chi-Heng-FUNG/Professor-Adrian-Chi-Heng-FUNG-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Adrian-Chi-Heng-FUNG/Professor-Adrian-Chi-Heng-FUNG-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Adrian Chi Heng FUNG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "406e01e9d72e07b3cc800ccf8b88219057f731342934f7fcddcb98fe1f6ed1a0",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Assistant Professor；官网研究方向/简介：Clinical Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-billy-ho-hung-cheung-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Billy-Ho-Hung-Cheung/Professor-Billy-Ho-Hung-Cheung-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Billy-Ho-Hung-Cheung/Professor-Billy-Ho-Hung-Cheung-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Billy-Ho-Hung-Cheung/Professor-Billy-Ho-Hung-Cheung-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Billy Ho Hung Cheung 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b79ac0eb38b37fd95b1def5d0e9bc487915b0419b95376632eabb5b6109c5664",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Assistant Professor；官网研究方向/简介：Clinical Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-hailei-li-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Hailei-LI/Professor-Hailei-LI-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Hailei-LI/Professor-Hailei-LI-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Hailei-LI/Professor-Hailei-LI-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Hailei LI 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ebca2fcd273d6a95760d3149e2f9c7bff789a107dce271086d23e869566e08b8",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Assistant Professor；官网研究方向/简介：Clinical Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-jacky-siu-chung-tam-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Jacky-Siu-Chung-TAM/Professor-Jacky-TAM-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Jacky-Siu-Chung-TAM/Professor-Jacky-TAM-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Jacky-Siu-Chung-TAM/Professor-Jacky-TAM-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Jacky Siu Chung TAM 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "736cb75d7f670728c906b1f03c5c3b220e5853671e4b455fae6605e0f9f243e9",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Assistant Professor；官网研究方向/简介：Clinical Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-john-shung-lai-leung-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-John-Shung-Lai-LEUNG/Professor-John-Shung-Lai-Leung-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-John-Shung-Lai-LEUNG/Professor-John-Shung-Lai-Leung-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-John-Shung-Lai-LEUNG/Professor-John-Shung-Lai-Leung-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · John Shung Lai LEUNG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b43481b7875a7fda329178fc2260da36c0a112a9ac0627e6a6b6aedc17860543",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Assistant Professor；官网研究方向/简介：Clinical Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-matrix-man-him-fung-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Matrix-Man-Him-FUNG/Professor-Matrix-Man-Him-FUNG-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Matrix-Man-Him-FUNG/Professor-Matrix-Man-Him-FUNG-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Matrix-Man-Him-FUNG/Professor-Matrix-Man-Him-FUNG-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Matrix Man Him FUNG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "be272656e54c3017f8faedb511a06246767760862ba3123ddee6f10da4b3f4b2",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Assistant Professor；官网研究方向/简介：Clinical Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-stephanie-nga-sze-wong-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Stephanie-Nga-Sze-Wong/Professor-Stephanie-WONG-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Stephanie-Nga-Sze-Wong/Professor-Stephanie-WONG-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Stephanie-Nga-Sze-Wong/Professor-Stephanie-WONG-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Stephanie Nga Sze Wong 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ac33748388f7da717f77bdc809cb4d491d653744b6efca1c85e7acfd4906536a",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Assistant Professor；官网研究方向/简介：Clinical Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-thomasting-fung-wong-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-ThomasTing-Fung-WONG/Professor-Thomas-Ting-Fung-WONG-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-ThomasTing-Fung-WONG/Professor-Thomas-Ting-Fung-WONG-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-ThomasTing-Fung-WONG/Professor-Thomas-Ting-Fung-WONG-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · ThomasTing Fung WONG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bf3a44ebec59cfa09784534ac4c36b57116329b51246d59b3963d4e132e76569",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Assistant Professor；官网研究方向/简介：Clinical Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-victor-kung-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Victor-KUNG/Professor-Victor-KUNG-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Victor-KUNG/Professor-Victor-KUNG-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Victor-KUNG/Professor-Victor-KUNG-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Victor KUNG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "632c1e2f95da0c7426c63d5390b3448223f03aff61514cd97324d575d759abd2",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Assistant Professor；官网研究方向/简介：Clinical Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-daniel-tai-leung-chan-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Daniel-Tai-Leung-CHAN/Professor-Daniel-Tai-Leung-CHAN",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Daniel-Tai-Leung-CHAN/Professor-Daniel-Tai-Leung-CHAN",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Daniel-Tai-Leung-CHAN/Professor-Daniel-Tai-Leung-CHAN",
+      "title": "港大李嘉诚医学院 · 外科学系 · Daniel Tai Leung CHAN 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d8b0350627058ed456ac6133e41029ef98ea0c33df27359c3fe7f69fe920752d",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Associate Professor；官网研究方向/简介：Clinical Associate Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-dominic-chi-chung-foo-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Dominic-Chi-Chung-FOO/Professor-Dominic-Chi-Chung-FOO-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Dominic-Chi-Chung-FOO/Professor-Dominic-Chi-Chung-FOO-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Dominic-Chi-Chung-FOO/Professor-Dominic-Chi-Chung-FOO-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Dominic Chi Chung FOO 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a4acc1762e3bcc73253981f24547c7acdbe0773b683ab3fa25004070d7fd76b3",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Associate Professor；官网研究方向/简介：Clinical Associate Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-ian-yu-hong-wong-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Ian-Yu-Hong-WONG/Professor-Ian-Yu-Hong-WONG-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Ian-Yu-Hong-WONG/Professor-Ian-Yu-Hong-WONG-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Ian-Yu-Hong-WONG/Professor-Ian-Yu-Hong-WONG-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Ian Yu Hong WONG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ca0b7208264d26d28a3084dcb2ae185697a5ef563cefeeeab7927a986ea5a8d2",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Associate Professor；官网研究方向/简介：Clinical Associate Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-michael-kuan-yew-hsin-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Michael-Kuan-Yew-HSIN/Professor-Michael-Kuan-Yew-HSIN-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Michael-Kuan-Yew-HSIN/Professor-Michael-Kuan-Yew-HSIN-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Michael-Kuan-Yew-HSIN/Professor-Michael-Kuan-Yew-HSIN-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Michael Kuan Yew HSIN 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "458a15da47b406625181d2bf0defbd05f33c4cd5eb580f29b1e2c12c0c99d15c",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Associate Professor；官网研究方向/简介：Clinical Associate Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-michael-tiong-hong-co-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Michael-Tiong-Hong-CO/Professor-Michael-Tiong-Hong-CO-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Michael-Tiong-Hong-CO/Professor-Michael-Tiong-Hong-CO-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Michael-Tiong-Hong-CO/Professor-Michael-Tiong-Hong-CO-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Michael Tiong Hong CO 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "745caed667e5e8eb761828ef86f83a858c4bca66d733a66c56152e6e85a6a82a",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Associate Professor；官网研究方向/简介：Clinical Associate Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-patrick-ho-yu-chung-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Patrick-Ho-Yu-CHUNG/Professor-Patrick-Ho-Yu-CHUNG-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Patrick-Ho-Yu-CHUNG/Professor-Patrick-Ho-Yu-CHUNG-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Patrick-Ho-Yu-CHUNG/Professor-Patrick-Ho-Yu-CHUNG-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Patrick Ho Yu CHUNG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a56fea55f51915f2200d01ac9172d7655c786f9b942e53c9ecb87ff3f85dd001",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Associate Professor；官网研究方向/简介：Clinical Associate Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-tiffany-cho-lam-wong-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Tiffany-Cho-Lam-Wong/Professor-Tiffany-Cho-Lam-Wong-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Tiffany-Cho-Lam-Wong/Professor-Tiffany-Cho-Lam-Wong-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Tiffany-Cho-Lam-Wong/Professor-Tiffany-Cho-Lam-Wong-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Tiffany Cho Lam Wong 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "37cdfaec0928551b974cb218651ce2b9927eaf4412a84775fd065dc7b939e856",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Associate Professor；官网研究方向/简介：Clinical Associate Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-velda-ling-yu-chow-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Velda-Ling-Yu-CHOW/Professor-Velda-Ling-Yu-CHOW-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Velda-Ling-Yu-CHOW/Professor-Velda-Ling-Yu-CHOW-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Velda-Ling-Yu-CHOW/Professor-Velda-Ling-Yu-CHOW-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Velda Ling Yu CHOW 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b53181483ae69cd008893e3a1b418d46026f3aacddc270ab5d55e3ad1378ff56",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Associate Professor；官网研究方向/简介：Clinical Associate Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-yiu-che-chan-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Yiu-Che-CHAN/Professor-Yiu-Che-CHAN-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Yiu-Che-CHAN/Professor-Yiu-Che-CHAN-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Yiu-Che-CHAN/Professor-Yiu-Che-CHAN-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Yiu Che CHAN 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9f5593f91762db079b6748d412a3779314c192288cbc3ad1ddd1f37a39b6ae1f",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Associate Professor；官网研究方向/简介：Clinical Associate Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-albert-chi-yan-chan-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Prof-Albert-Chi-Yan-CHAN/Prof-Albert-Chi-Yan-CHAN-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Prof-Albert-Chi-Yan-CHAN/Prof-Albert-Chi-Yan-CHAN-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Prof-Albert-Chi-Yan-CHAN/Prof-Albert-Chi-Yan-CHAN-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Albert Chi Yan CHAN 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f9763d4e877ff93e026610cfd1faa4163e98ee35f46d2cd947ce0dfba7d4fa06",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Professor；官网研究方向/简介：Clinical Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-ava-kwong-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Ava-KWONG/Professor-Ava-KWONG-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Ava-KWONG/Professor-Ava-KWONG-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Ava-KWONG/Professor-Ava-KWONG-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Ava KWONG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ff7df74a8dad16385bc210d7f238c7c7157c9bc11ab79506eefe374d45f22034",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Professor；官网研究方向/简介：Clinical Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-gilberto-ka-kit-leung-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Gilberto-Ka-Kit-LEUNG/Professor-Gilberto-Ka-Kit-LEUNG-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Gilberto-Ka-Kit-LEUNG/Professor-Gilberto-Ka-Kit-LEUNG-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Gilberto-Ka-Kit-LEUNG/Professor-Gilberto-Ka-Kit-LEUNG-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Gilberto Ka Kit LEUNG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1af9bb884d487fa55ce1c8ea42af96c04e26f726efdfe22444f254d15e844f5d",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Professor；官网研究方向/简介：Clinical Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-kenneth-kak-yuen-wong-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Kenneth-Kak-Yuen-WONG/Professor-Kenneth-Kak-Yuen-WONG-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Kenneth-Kak-Yuen-WONG/Professor-Kenneth-Kak-Yuen-WONG-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Kenneth-Kak-Yuen-WONG/Professor-Kenneth-Kak-Yuen-WONG-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Kenneth Kak Yuen WONG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "326388257f06cf36b1e8f2dabcc9d5e97a179bd78f82cdad7e6d1cd156d0b61d",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Professor；官网研究方向/简介：Clinical Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-kent-man-chu-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Kent-Man-CHU/Professor-Kent-Man-CHU-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Kent-Man-CHU/Professor-Kent-Man-CHU-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Kent-Man-CHU/Professor-Kent-Man-CHU-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Kent Man CHU 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e364db474788c290f43134b53f5cdbb9ef4e82eb65cd1f35bddeb6633ff03b68",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Professor；官网研究方向/简介：Clinical Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-stephen-wing-keung-cheng-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Stephen-Wing-Keung-CHENG/Professor-Stephen-Wing-Keung-CHENG-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Stephen-Wing-Keung-CHENG/Professor-Stephen-Wing-Keung-CHENG-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Stephen-Wing-Keung-CHENG/Professor-Stephen-Wing-Keung-CHENG-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Stephen Wing Keung CHENG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "07fef71db91a36d95d5401b458e49c1cc41edf7f484badec63e0b7350050b4fa",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Professor；官网研究方向/简介：Clinical Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-tan-to-cheung-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Tan-To-CHEUNG/Professor-Tan-To-CHEUNG-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Tan-To-CHEUNG/Professor-Tan-To-CHEUNG-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Tan-To-CHEUNG/Professor-Tan-To-CHEUNG-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Tan To CHEUNG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "26e5bd5d61e6fede2b8e38280fafddd6e02b19d6ed37fc07e1d481df2ab00522",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Clinical Professor；官网研究方向/简介：Clinical Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-simon-ying-kit-law-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Department-Chairperson/Professor-Simon-Ying-Kit-LAW/Professor-Simon-Ying-Kit-LAW-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Department-Chairperson/Professor-Simon-Ying-Kit-LAW/Professor-Simon-Ying-Kit-LAW-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Department-Chairperson/Professor-Simon-Ying-Kit-LAW/Professor-Simon-Ying-Kit-LAW-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Simon Ying Kit LAW 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "05c7210a0d505fca445199553ccf2561ce04c6776dfca94731c06d9b4797f7c6",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Department Chairperson；官网研究方向/简介：Department Chairperson, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-elly-sau-wai-ngan-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Professor/Professor-Elly-Sau-Wai-NGAN/Professor-Elly-Sau-Wai-NGAN-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Professor/Professor-Elly-Sau-Wai-NGAN/Professor-Elly-Sau-Wai-NGAN-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Professor/Professor-Elly-Sau-Wai-NGAN/Professor-Elly-Sau-Wai-NGAN-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Elly Sau Wai NGAN 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7f78bb11108b91c65ca0116db659af14f2876b6777d6125754a586156c3afae7",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Professor；官网研究方向/简介：Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-jiang-liu-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Jiang-LIU/Dr-Jiang-LIU-profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Jiang-LIU/Dr-Jiang-LIU-profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Jiang-LIU/Dr-Jiang-LIU-profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Jiang LIU 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0f3f8862b6155f86181db9d685804184f723f655633101299fd166311803d10c",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Research Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-karrie-mei-yee-kiang-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Karrie-Mei-Yee-KIANG/Dr-Karrie-Mei-Yee-KIANG-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Karrie-Mei-Yee-KIANG/Dr-Karrie-Mei-Yee-KIANG-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Karrie-Mei-Yee-KIANG/Dr-Karrie-Mei-Yee-KIANG-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Karrie Mei Yee KIANG 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "757fc4c2f2bcd06a023107038c80094ea9aaa9d52b1bc66cba6da2ee08a53756",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Research Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-paul-david-blakeley-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Paul-David-BLAKELEY/Dr-Paul-David-BLAKELEY-Profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Paul-David-BLAKELEY/Dr-Paul-David-BLAKELEY-Profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Paul-David-BLAKELEY/Dr-Paul-David-BLAKELEY-Profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Paul David BLAKELEY 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2f3f81a7b7f3ad26231fb75794c3b640a11a8f71f45830bd41a22ad405ed6c09",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Research Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-med-surg-sze-keong-tey-profile-20261204",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Sze-Keong-TEY/Dr-Sze-Keong-TEY-profile",
+      "originalUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Sze-Keong-TEY/Dr-Sze-Keong-TEY-profile",
+      "retrievedUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Sze-Keong-TEY/Dr-Sze-Keong-TEY-profile",
+      "title": "港大李嘉诚医学院 · 外科学系 · Sze Keong TEY 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6a6fdea7e155ff3f2a4f0a093141e487ac98fb027b976618a8dd565b92309a4b",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Research Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hku-med-surg-directory",
+      "universityId": "hku",
+      "unit": "李嘉诚医学院 · 外科学系（Department of Surgery）· 官方学术教职名录",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff",
+      "sourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 35 位教职个人页已逐页核读（新增 35 位，更新 0 位）。",
+      "profileLinksObserved": 35,
+      "census": {
+        "observedTotal": 35,
+        "profilesRead": 35,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Clara Sze Man TANG",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Assistant-Professor/Professor-Clara-Sze-Man-TANG/Professor-Clara-Sze-Man-TANG-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-clara-sze-man-tang-profile-20261204",
+            "facultyId": "hku-med-surg-clara-sze-man-tang"
+          },
+          {
+            "name": "Vincent Chi Hang LUI",
+            "directoryPosition": "Associate Professor Principal Lecturer",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Associate-Professor-Principal-Lecturer/Dr-Vincent-Chi-Hang-LUI/Dr-Vincent-Chi-Hang-LUI-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-vincent-chi-hang-lui-profile-20261204",
+            "facultyId": "hku-med-surg-vincent-chi-hang-lui"
+          },
+          {
+            "name": "Chung Mau LO",
+            "directoryPosition": "Chair Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Chair-Professor/Professor-Chung-Mau-LO/Professor-Chung-Mau-LO-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-chung-mau-lo-profile-20261204",
+            "facultyId": "hku-med-surg-chung-mau-lo"
+          },
+          {
+            "name": "Nancy Kwan MAN",
+            "directoryPosition": "Chair Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Chair-Professor/Professor-Nancy-Kwan-MAN/Professor-Nancy-Kwan-MAN-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-nancy-kwan-man-profile-20261204",
+            "facultyId": "hku-med-surg-nancy-kwan-man"
+          },
+          {
+            "name": "Adrian Chi Heng FUNG",
+            "directoryPosition": "Clinical Assistant Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Adrian-Chi-Heng-FUNG/Professor-Adrian-Chi-Heng-FUNG-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-adrian-chi-heng-fung-profile-20261204",
+            "facultyId": "hku-med-surg-adrian-chi-heng-fung"
+          },
+          {
+            "name": "Billy Ho Hung Cheung",
+            "directoryPosition": "Clinical Assistant Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Billy-Ho-Hung-Cheung/Professor-Billy-Ho-Hung-Cheung-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-billy-ho-hung-cheung-profile-20261204",
+            "facultyId": "hku-med-surg-billy-ho-hung-cheung"
+          },
+          {
+            "name": "Hailei LI",
+            "directoryPosition": "Clinical Assistant Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Hailei-LI/Professor-Hailei-LI-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-hailei-li-profile-20261204",
+            "facultyId": "hku-med-surg-hailei-li"
+          },
+          {
+            "name": "Jacky Siu Chung TAM",
+            "directoryPosition": "Clinical Assistant Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Jacky-Siu-Chung-TAM/Professor-Jacky-TAM-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-jacky-siu-chung-tam-profile-20261204",
+            "facultyId": "hku-med-surg-jacky-siu-chung-tam"
+          },
+          {
+            "name": "John Shung Lai LEUNG",
+            "directoryPosition": "Clinical Assistant Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-John-Shung-Lai-LEUNG/Professor-John-Shung-Lai-Leung-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-john-shung-lai-leung-profile-20261204",
+            "facultyId": "hku-med-surg-john-shung-lai-leung"
+          },
+          {
+            "name": "Matrix Man Him FUNG",
+            "directoryPosition": "Clinical Assistant Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Matrix-Man-Him-FUNG/Professor-Matrix-Man-Him-FUNG-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-matrix-man-him-fung-profile-20261204",
+            "facultyId": "hku-med-surg-matrix-man-him-fung"
+          },
+          {
+            "name": "Stephanie Nga Sze Wong",
+            "directoryPosition": "Clinical Assistant Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Stephanie-Nga-Sze-Wong/Professor-Stephanie-WONG-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-stephanie-nga-sze-wong-profile-20261204",
+            "facultyId": "hku-med-surg-stephanie-nga-sze-wong"
+          },
+          {
+            "name": "ThomasTing Fung WONG",
+            "directoryPosition": "Clinical Assistant Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-ThomasTing-Fung-WONG/Professor-Thomas-Ting-Fung-WONG-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-thomasting-fung-wong-profile-20261204",
+            "facultyId": "hku-med-surg-thomasting-fung-wong"
+          },
+          {
+            "name": "Victor KUNG",
+            "directoryPosition": "Clinical Assistant Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Victor-KUNG/Professor-Victor-KUNG-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-victor-kung-profile-20261204",
+            "facultyId": "hku-med-surg-victor-kung"
+          },
+          {
+            "name": "Daniel Tai Leung CHAN",
+            "directoryPosition": "Clinical Associate Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Daniel-Tai-Leung-CHAN/Professor-Daniel-Tai-Leung-CHAN",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-daniel-tai-leung-chan-profile-20261204",
+            "facultyId": "hku-med-surg-daniel-tai-leung-chan"
+          },
+          {
+            "name": "Dominic Chi Chung FOO",
+            "directoryPosition": "Clinical Associate Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Dominic-Chi-Chung-FOO/Professor-Dominic-Chi-Chung-FOO-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-dominic-chi-chung-foo-profile-20261204",
+            "facultyId": "hku-med-surg-dominic-chi-chung-foo"
+          },
+          {
+            "name": "Ian Yu Hong WONG",
+            "directoryPosition": "Clinical Associate Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Ian-Yu-Hong-WONG/Professor-Ian-Yu-Hong-WONG-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-ian-yu-hong-wong-profile-20261204",
+            "facultyId": "hku-med-surg-ian-yu-hong-wong"
+          },
+          {
+            "name": "Michael Kuan Yew HSIN",
+            "directoryPosition": "Clinical Associate Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Michael-Kuan-Yew-HSIN/Professor-Michael-Kuan-Yew-HSIN-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-michael-kuan-yew-hsin-profile-20261204",
+            "facultyId": "hku-med-surg-michael-kuan-yew-hsin"
+          },
+          {
+            "name": "Michael Tiong Hong CO",
+            "directoryPosition": "Clinical Associate Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Michael-Tiong-Hong-CO/Professor-Michael-Tiong-Hong-CO-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-michael-tiong-hong-co-profile-20261204",
+            "facultyId": "hku-med-surg-michael-tiong-hong-co"
+          },
+          {
+            "name": "Patrick Ho Yu CHUNG",
+            "directoryPosition": "Clinical Associate Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Patrick-Ho-Yu-CHUNG/Professor-Patrick-Ho-Yu-CHUNG-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-patrick-ho-yu-chung-profile-20261204",
+            "facultyId": "hku-med-surg-patrick-ho-yu-chung"
+          },
+          {
+            "name": "Tiffany Cho Lam Wong",
+            "directoryPosition": "Clinical Associate Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Tiffany-Cho-Lam-Wong/Professor-Tiffany-Cho-Lam-Wong-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-tiffany-cho-lam-wong-profile-20261204",
+            "facultyId": "hku-med-surg-tiffany-cho-lam-wong"
+          },
+          {
+            "name": "Velda Ling Yu CHOW",
+            "directoryPosition": "Clinical Associate Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Velda-Ling-Yu-CHOW/Professor-Velda-Ling-Yu-CHOW-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-velda-ling-yu-chow-profile-20261204",
+            "facultyId": "hku-med-surg-velda-ling-yu-chow"
+          },
+          {
+            "name": "Yiu Che CHAN",
+            "directoryPosition": "Clinical Associate Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Yiu-Che-CHAN/Professor-Yiu-Che-CHAN-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-yiu-che-chan-profile-20261204",
+            "facultyId": "hku-med-surg-yiu-che-chan"
+          },
+          {
+            "name": "Albert Chi Yan CHAN",
+            "directoryPosition": "Clinical Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Prof-Albert-Chi-Yan-CHAN/Prof-Albert-Chi-Yan-CHAN-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-albert-chi-yan-chan-profile-20261204",
+            "facultyId": "hku-med-surg-albert-chi-yan-chan"
+          },
+          {
+            "name": "Ava KWONG",
+            "directoryPosition": "Clinical Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Ava-KWONG/Professor-Ava-KWONG-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-ava-kwong-profile-20261204",
+            "facultyId": "hku-med-surg-ava-kwong"
+          },
+          {
+            "name": "Gilberto Ka Kit LEUNG",
+            "directoryPosition": "Clinical Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Gilberto-Ka-Kit-LEUNG/Professor-Gilberto-Ka-Kit-LEUNG-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-gilberto-ka-kit-leung-profile-20261204",
+            "facultyId": "hku-med-surg-gilberto-ka-kit-leung"
+          },
+          {
+            "name": "Kenneth Kak Yuen WONG",
+            "directoryPosition": "Clinical Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Kenneth-Kak-Yuen-WONG/Professor-Kenneth-Kak-Yuen-WONG-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-kenneth-kak-yuen-wong-profile-20261204",
+            "facultyId": "hku-med-surg-kenneth-kak-yuen-wong"
+          },
+          {
+            "name": "Kent Man CHU",
+            "directoryPosition": "Clinical Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Kent-Man-CHU/Professor-Kent-Man-CHU-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-kent-man-chu-profile-20261204",
+            "facultyId": "hku-med-surg-kent-man-chu"
+          },
+          {
+            "name": "Stephen Wing Keung CHENG",
+            "directoryPosition": "Clinical Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Stephen-Wing-Keung-CHENG/Professor-Stephen-Wing-Keung-CHENG-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-stephen-wing-keung-cheng-profile-20261204",
+            "facultyId": "hku-med-surg-stephen-wing-keung-cheng"
+          },
+          {
+            "name": "Tan To CHEUNG",
+            "directoryPosition": "Clinical Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Tan-To-CHEUNG/Professor-Tan-To-CHEUNG-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-tan-to-cheung-profile-20261204",
+            "facultyId": "hku-med-surg-tan-to-cheung"
+          },
+          {
+            "name": "Simon Ying Kit LAW",
+            "directoryPosition": "Department Chairperson",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Department-Chairperson/Professor-Simon-Ying-Kit-LAW/Professor-Simon-Ying-Kit-LAW-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-simon-ying-kit-law-profile-20261204",
+            "facultyId": "hku-med-surg-simon-ying-kit-law"
+          },
+          {
+            "name": "Elly Sau Wai NGAN",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Professor/Professor-Elly-Sau-Wai-NGAN/Professor-Elly-Sau-Wai-NGAN-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-elly-sau-wai-ngan-profile-20261204",
+            "facultyId": "hku-med-surg-elly-sau-wai-ngan"
+          },
+          {
+            "name": "Jiang LIU",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Jiang-LIU/Dr-Jiang-LIU-profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-jiang-liu-profile-20261204",
+            "facultyId": "hku-med-surg-jiang-liu"
+          },
+          {
+            "name": "Karrie Mei Yee KIANG",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Karrie-Mei-Yee-KIANG/Dr-Karrie-Mei-Yee-KIANG-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-karrie-mei-yee-kiang-profile-20261204",
+            "facultyId": "hku-med-surg-karrie-mei-yee-kiang"
+          },
+          {
+            "name": "Paul David BLAKELEY",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Paul-David-BLAKELEY/Dr-Paul-David-BLAKELEY-Profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-paul-david-blakeley-profile-20261204",
+            "facultyId": "hku-med-surg-paul-david-blakeley"
+          },
+          {
+            "name": "Sze Keong TEY",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Sze-Keong-TEY/Dr-Sze-Keong-TEY-profile",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-med-surg-sze-keong-tey-profile-20261204",
+            "facultyId": "hku-med-surg-sze-keong-tey"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "李嘉诚医学院 · 外科学系（Department of Surgery）· 官方学术教职名录",
+      "url": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "scopeNote": "全部 35 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hku-med-surg-clara-sze-man-tang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Clara Sze Man TANG",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Assistant-Professor/Professor-Clara-Sze-Man-TANG/Professor-Clara-Sze-Man-TANG-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Assistant-Professor/Professor-Clara-Sze-Man-TANG/Professor-Clara-Sze-Man-TANG-Profile",
+      "summary": "官网研究方向/简介：Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Assistant Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-clara-sze-man-tang-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-clara-sze-man-tang-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-clara-sze-man-tang-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-surg-vincent-chi-hang-lui",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Vincent Chi Hang LUI",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Associate Professor Principal Lecturer",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Associate-Professor-Principal-Lecturer/Dr-Vincent-Chi-Hang-LUI/Dr-Vincent-Chi-Hang-LUI-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Associate-Professor-Principal-Lecturer/Dr-Vincent-Chi-Hang-LUI/Dr-Vincent-Chi-Hang-LUI-Profile",
+      "summary": "官网研究方向/简介：Associate Professor Principal Lecturer, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Associate Professor Principal Lecturer",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-vincent-chi-hang-lui-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-vincent-chi-hang-lui-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-vincent-chi-hang-lui-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Associate Professor Principal Lecturer（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-chung-mau-lo",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Chung Mau LO",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Chair Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Chair-Professor/Professor-Chung-Mau-LO/Professor-Chung-Mau-LO-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Chair-Professor/Professor-Chung-Mau-LO/Professor-Chung-Mau-LO-Profile",
+      "summary": "官网研究方向/简介：Chair Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Chair Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-chung-mau-lo-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-chung-mau-lo-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-chung-mau-lo-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-surg-nancy-kwan-man",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Nancy Kwan MAN",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Chair Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Chair-Professor/Professor-Nancy-Kwan-MAN/Professor-Nancy-Kwan-MAN-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Chair-Professor/Professor-Nancy-Kwan-MAN/Professor-Nancy-Kwan-MAN-Profile",
+      "summary": "官网研究方向/简介：Chair Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Chair Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-nancy-kwan-man-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-nancy-kwan-man-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-nancy-kwan-man-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-surg-adrian-chi-heng-fung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Adrian Chi Heng FUNG",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Assistant Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Adrian-Chi-Heng-FUNG/Professor-Adrian-Chi-Heng-FUNG-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Adrian-Chi-Heng-FUNG/Professor-Adrian-Chi-Heng-FUNG-Profile",
+      "summary": "官网研究方向/简介：Clinical Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Assistant Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-adrian-chi-heng-fung-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-adrian-chi-heng-fung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-adrian-chi-heng-fung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Assistant Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-billy-ho-hung-cheung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Billy Ho Hung Cheung",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Assistant Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Billy-Ho-Hung-Cheung/Professor-Billy-Ho-Hung-Cheung-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Billy-Ho-Hung-Cheung/Professor-Billy-Ho-Hung-Cheung-Profile",
+      "summary": "官网研究方向/简介：Clinical Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Assistant Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-billy-ho-hung-cheung-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-billy-ho-hung-cheung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-billy-ho-hung-cheung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Assistant Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-hailei-li",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Hailei LI",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Assistant Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Hailei-LI/Professor-Hailei-LI-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Hailei-LI/Professor-Hailei-LI-Profile",
+      "summary": "官网研究方向/简介：Clinical Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Assistant Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-hailei-li-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-hailei-li-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-hailei-li-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Assistant Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-jacky-siu-chung-tam",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Jacky Siu Chung TAM",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Assistant Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Jacky-Siu-Chung-TAM/Professor-Jacky-TAM-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Jacky-Siu-Chung-TAM/Professor-Jacky-TAM-Profile",
+      "summary": "官网研究方向/简介：Clinical Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Assistant Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-jacky-siu-chung-tam-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-jacky-siu-chung-tam-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-jacky-siu-chung-tam-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Assistant Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-john-shung-lai-leung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "John Shung Lai LEUNG",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Assistant Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-John-Shung-Lai-LEUNG/Professor-John-Shung-Lai-Leung-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-John-Shung-Lai-LEUNG/Professor-John-Shung-Lai-Leung-Profile",
+      "summary": "官网研究方向/简介：Clinical Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Assistant Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-john-shung-lai-leung-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-john-shung-lai-leung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-john-shung-lai-leung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Assistant Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-matrix-man-him-fung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Matrix Man Him FUNG",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Assistant Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Matrix-Man-Him-FUNG/Professor-Matrix-Man-Him-FUNG-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Matrix-Man-Him-FUNG/Professor-Matrix-Man-Him-FUNG-Profile",
+      "summary": "官网研究方向/简介：Clinical Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Assistant Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-matrix-man-him-fung-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-matrix-man-him-fung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-matrix-man-him-fung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Assistant Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-stephanie-nga-sze-wong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Stephanie Nga Sze Wong",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Assistant Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Stephanie-Nga-Sze-Wong/Professor-Stephanie-WONG-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Stephanie-Nga-Sze-Wong/Professor-Stephanie-WONG-Profile",
+      "summary": "官网研究方向/简介：Clinical Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Assistant Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-stephanie-nga-sze-wong-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-stephanie-nga-sze-wong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-stephanie-nga-sze-wong-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Assistant Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-thomasting-fung-wong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "ThomasTing Fung WONG",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Assistant Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-ThomasTing-Fung-WONG/Professor-Thomas-Ting-Fung-WONG-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-ThomasTing-Fung-WONG/Professor-Thomas-Ting-Fung-WONG-Profile",
+      "summary": "官网研究方向/简介：Clinical Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Assistant Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-thomasting-fung-wong-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-thomasting-fung-wong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-thomasting-fung-wong-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Assistant Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-victor-kung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Victor KUNG",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Assistant Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Victor-KUNG/Professor-Victor-KUNG-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Assistant-Professor/Professor-Victor-KUNG/Professor-Victor-KUNG-Profile",
+      "summary": "官网研究方向/简介：Clinical Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Assistant Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-victor-kung-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-victor-kung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-victor-kung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Assistant Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-daniel-tai-leung-chan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Daniel Tai Leung CHAN",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Associate Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Daniel-Tai-Leung-CHAN/Professor-Daniel-Tai-Leung-CHAN",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Daniel-Tai-Leung-CHAN/Professor-Daniel-Tai-Leung-CHAN",
+      "summary": "官网研究方向/简介：Clinical Associate Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Associate Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-daniel-tai-leung-chan-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-daniel-tai-leung-chan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-daniel-tai-leung-chan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Associate Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-dominic-chi-chung-foo",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Dominic Chi Chung FOO",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Associate Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Dominic-Chi-Chung-FOO/Professor-Dominic-Chi-Chung-FOO-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Dominic-Chi-Chung-FOO/Professor-Dominic-Chi-Chung-FOO-Profile",
+      "summary": "官网研究方向/简介：Clinical Associate Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Associate Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-dominic-chi-chung-foo-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-dominic-chi-chung-foo-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-dominic-chi-chung-foo-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Associate Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-ian-yu-hong-wong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Ian Yu Hong WONG",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Associate Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Ian-Yu-Hong-WONG/Professor-Ian-Yu-Hong-WONG-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Ian-Yu-Hong-WONG/Professor-Ian-Yu-Hong-WONG-Profile",
+      "summary": "官网研究方向/简介：Clinical Associate Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Associate Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-ian-yu-hong-wong-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-ian-yu-hong-wong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-ian-yu-hong-wong-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Associate Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-michael-kuan-yew-hsin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Michael Kuan Yew HSIN",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Associate Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Michael-Kuan-Yew-HSIN/Professor-Michael-Kuan-Yew-HSIN-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Michael-Kuan-Yew-HSIN/Professor-Michael-Kuan-Yew-HSIN-Profile",
+      "summary": "官网研究方向/简介：Clinical Associate Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Associate Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-michael-kuan-yew-hsin-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-michael-kuan-yew-hsin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-michael-kuan-yew-hsin-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Associate Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-michael-tiong-hong-co",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Michael Tiong Hong CO",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Associate Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Michael-Tiong-Hong-CO/Professor-Michael-Tiong-Hong-CO-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Michael-Tiong-Hong-CO/Professor-Michael-Tiong-Hong-CO-Profile",
+      "summary": "官网研究方向/简介：Clinical Associate Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Associate Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-michael-tiong-hong-co-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-michael-tiong-hong-co-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-michael-tiong-hong-co-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Associate Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-patrick-ho-yu-chung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Patrick Ho Yu CHUNG",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Associate Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Patrick-Ho-Yu-CHUNG/Professor-Patrick-Ho-Yu-CHUNG-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Patrick-Ho-Yu-CHUNG/Professor-Patrick-Ho-Yu-CHUNG-Profile",
+      "summary": "官网研究方向/简介：Clinical Associate Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Associate Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-patrick-ho-yu-chung-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-patrick-ho-yu-chung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-patrick-ho-yu-chung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Associate Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-tiffany-cho-lam-wong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Tiffany Cho Lam Wong",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Associate Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Tiffany-Cho-Lam-Wong/Professor-Tiffany-Cho-Lam-Wong-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Tiffany-Cho-Lam-Wong/Professor-Tiffany-Cho-Lam-Wong-Profile",
+      "summary": "官网研究方向/简介：Clinical Associate Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Associate Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-tiffany-cho-lam-wong-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-tiffany-cho-lam-wong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-tiffany-cho-lam-wong-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Associate Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-velda-ling-yu-chow",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Velda Ling Yu CHOW",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Associate Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Velda-Ling-Yu-CHOW/Professor-Velda-Ling-Yu-CHOW-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Velda-Ling-Yu-CHOW/Professor-Velda-Ling-Yu-CHOW-Profile",
+      "summary": "官网研究方向/简介：Clinical Associate Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Associate Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-velda-ling-yu-chow-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-velda-ling-yu-chow-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-velda-ling-yu-chow-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Associate Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-yiu-che-chan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Yiu Che CHAN",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Associate Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Yiu-Che-CHAN/Professor-Yiu-Che-CHAN-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Associate-Professor/Professor-Yiu-Che-CHAN/Professor-Yiu-Che-CHAN-Profile",
+      "summary": "官网研究方向/简介：Clinical Associate Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Associate Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-yiu-che-chan-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-yiu-che-chan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-yiu-che-chan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Associate Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-albert-chi-yan-chan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Albert Chi Yan CHAN",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Prof-Albert-Chi-Yan-CHAN/Prof-Albert-Chi-Yan-CHAN-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Prof-Albert-Chi-Yan-CHAN/Prof-Albert-Chi-Yan-CHAN-Profile",
+      "summary": "官网研究方向/简介：Clinical Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-albert-chi-yan-chan-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-albert-chi-yan-chan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-albert-chi-yan-chan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-ava-kwong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Ava KWONG",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Ava-KWONG/Professor-Ava-KWONG-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Ava-KWONG/Professor-Ava-KWONG-Profile",
+      "summary": "官网研究方向/简介：Clinical Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-ava-kwong-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-ava-kwong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-ava-kwong-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-gilberto-ka-kit-leung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Gilberto Ka Kit LEUNG",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Gilberto-Ka-Kit-LEUNG/Professor-Gilberto-Ka-Kit-LEUNG-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Gilberto-Ka-Kit-LEUNG/Professor-Gilberto-Ka-Kit-LEUNG-Profile",
+      "summary": "官网研究方向/简介：Clinical Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-gilberto-ka-kit-leung-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-gilberto-ka-kit-leung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-gilberto-ka-kit-leung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-kenneth-kak-yuen-wong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Kenneth Kak Yuen WONG",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Kenneth-Kak-Yuen-WONG/Professor-Kenneth-Kak-Yuen-WONG-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Kenneth-Kak-Yuen-WONG/Professor-Kenneth-Kak-Yuen-WONG-Profile",
+      "summary": "官网研究方向/简介：Clinical Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-kenneth-kak-yuen-wong-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-kenneth-kak-yuen-wong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-kenneth-kak-yuen-wong-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-kent-man-chu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Kent Man CHU",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Kent-Man-CHU/Professor-Kent-Man-CHU-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Kent-Man-CHU/Professor-Kent-Man-CHU-Profile",
+      "summary": "官网研究方向/简介：Clinical Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-kent-man-chu-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-kent-man-chu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-kent-man-chu-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-stephen-wing-keung-cheng",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Stephen Wing Keung CHENG",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Stephen-Wing-Keung-CHENG/Professor-Stephen-Wing-Keung-CHENG-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Stephen-Wing-Keung-CHENG/Professor-Stephen-Wing-Keung-CHENG-Profile",
+      "summary": "官网研究方向/简介：Clinical Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-stephen-wing-keung-cheng-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-stephen-wing-keung-cheng-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-stephen-wing-keung-cheng-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-tan-to-cheung",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Tan To CHEUNG",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Clinical Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Tan-To-CHEUNG/Professor-Tan-To-CHEUNG-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Clinical-Professor/Professor-Tan-To-CHEUNG/Professor-Tan-To-CHEUNG-Profile",
+      "summary": "官网研究方向/简介：Clinical Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Clinical Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-tan-to-cheung-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-tan-to-cheung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-tan-to-cheung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Clinical Professor（具体硕博指导资格须以医学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-med-surg-simon-ying-kit-law",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Simon Ying Kit LAW",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Department Chairperson",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Department-Chairperson/Professor-Simon-Ying-Kit-LAW/Professor-Simon-Ying-Kit-LAW-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Department-Chairperson/Professor-Simon-Ying-Kit-LAW/Professor-Simon-Ying-Kit-LAW-Profile",
+      "summary": "官网研究方向/简介：Department Chairperson, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Department Chairperson",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-simon-ying-kit-law-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-simon-ying-kit-law-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-simon-ying-kit-law-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-surg-elly-sau-wai-ngan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Elly Sau Wai NGAN",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Professor/Professor-Elly-Sau-Wai-NGAN/Professor-Elly-Sau-Wai-NGAN-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Professor/Professor-Elly-Sau-Wai-NGAN/Professor-Elly-Sau-Wai-NGAN-Profile",
+      "summary": "官网研究方向/简介：Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-elly-sau-wai-ngan-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-elly-sau-wai-ngan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-elly-sau-wai-ngan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-surg-jiang-liu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Jiang LIU",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Jiang-LIU/Dr-Jiang-LIU-profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Jiang-LIU/Dr-Jiang-LIU-profile",
+      "summary": "官网研究方向/简介：Research Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Research Assistant Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-jiang-liu-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-jiang-liu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-jiang-liu-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-surg-karrie-mei-yee-kiang",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Karrie Mei Yee KIANG",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Karrie-Mei-Yee-KIANG/Dr-Karrie-Mei-Yee-KIANG-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Karrie-Mei-Yee-KIANG/Dr-Karrie-Mei-Yee-KIANG-Profile",
+      "summary": "官网研究方向/简介：Research Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Research Assistant Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-karrie-mei-yee-kiang-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-karrie-mei-yee-kiang-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-karrie-mei-yee-kiang-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-surg-paul-david-blakeley",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Paul David BLAKELEY",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Paul-David-BLAKELEY/Dr-Paul-David-BLAKELEY-Profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Paul-David-BLAKELEY/Dr-Paul-David-BLAKELEY-Profile",
+      "summary": "官网研究方向/简介：Research Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Research Assistant Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-paul-david-blakeley-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-paul-david-blakeley-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-paul-david-blakeley-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-med-surg-sze-keong-tey",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-8"
+      ],
+      "name": "Sze Keong TEY",
+      "department": "李嘉诚医学院 · 外科学系（Department of Surgery）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Sze-Keong-TEY/Dr-Sze-Keong-TEY-profile",
+      "reviewedProfileUrl": "https://www.surgery.hku.hk/en/Our-Team/Academic-Staff/Research-Assistant-Professor/Dr-Sze-Keong-TEY/Dr-Sze-Keong-TEY-profile",
+      "summary": "官网研究方向/简介：Research Assistant Professor, Department of Surgery, LKS Faculty of Medicine, HKU",
+      "researchKeywords": [
+        "Research Assistant Professor",
+        "Department of Surgery",
+        "LKS Faculty of Medicine",
+        "HKU"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "hku-med-surg-sze-keong-tey-profile-20261204",
+        "hku-med-surg-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-med-surg-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-med-surg-sze-keong-tey-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-med-surg-sze-keong-tey-profile-20261204"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": []
+}
