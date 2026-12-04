@@ -1,0 +1,2835 @@
+{
+  "collegeUnitId": "hku-2",
+  "sources": [
+    {
+      "id": "hku-arts-phil-dir-20261204",
+      "url": "https://philosophy.hku.hk/people/",
+      "originalUrl": "https://philosophy.hku.hk/people/",
+      "retrievedUrl": "https://philosophy.hku.hk/people/",
+      "title": "港大文学院 · 哲学系（Department of Philosophy）· 官方教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "57b1d7a57adc4c7c2dd0159895964480986c214cf147af0e26e4c873241b125c",
+      "scope": "官网教职名录全部 40 位教职个人页原始 HTTP 正文已逐页核读（已过滤行政助理岗位）。",
+      "claims": [
+        "官网教职名录共含 40 位教职人员。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://philosophy.hku.hk/people/alice-wong",
+        "https://philosophy.hku.hk/people/amit-chaturvedi",
+        "https://philosophy.hku.hk/people/arthur-chin",
+        "https://philosophy.hku.hk/people/boris-babic",
+        "https://philosophy.hku.hk/people/brian-wong",
+        "https://philosophy.hku.hk/people/calvin-kwok",
+        "https://philosophy.hku.hk/people/cao-chenxi",
+        "https://philosophy.hku.hk/people/chen-xingzhi",
+        "https://philosophy.hku.hk/people/chris-fraser",
+        "https://philosophy.hku.hk/people/daniel-bell",
+        "https://philosophy.hku.hk/people/david-mccarthy",
+        "https://philosophy.hku.hk/people/david-villena",
+        "https://philosophy.hku.hk/people/fang-kaicheng",
+        "https://philosophy.hku.hk/people/gina-lebkuecher",
+        "https://philosophy.hku.hk/people/herman-cappelen",
+        "https://philosophy.hku.hk/people/jennifer-nado",
+        "https://philosophy.hku.hk/people/jesse-hill",
+        "https://philosophy.hku.hk/people/jin-yijun-lilian",
+        "https://philosophy.hku.hk/people/joe-lau",
+        "https://philosophy.hku.hk/people/justin-tiwald",
+        "https://philosophy.hku.hk/people/kwok-ho-ching",
+        "https://philosophy.hku.hk/people/lam-ka-ho",
+        "https://philosophy.hku.hk/people/lee-elkin",
+        "https://philosophy.hku.hk/people/lei-muchun",
+        "https://philosophy.hku.hk/people/li-zhixuan",
+        "https://philosophy.hku.hk/people/liu-yumin",
+        "https://philosophy.hku.hk/people/max-deutsch",
+        "https://philosophy.hku.hk/people/michael-johnson",
+        "https://philosophy.hku.hk/people/nathaniel-sharadin",
+        "https://philosophy.hku.hk/people/ou-bilan-heidi",
+        "https://philosophy.hku.hk/people/rachel-sterken",
+        "https://philosophy.hku.hk/people/sean-donahue",
+        "https://philosophy.hku.hk/people/shirley-wong",
+        "https://philosophy.hku.hk/people/simon-goldstein",
+        "https://philosophy.hku.hk/people/tao-junbo",
+        "https://philosophy.hku.hk/people/wang-kangyu",
+        "https://philosophy.hku.hk/people/wang-xiangqun",
+        "https://philosophy.hku.hk/people/xindi-ye-martinsky",
+        "https://philosophy.hku.hk/people/yuen-ho-yin",
+        "https://philosophy.hku.hk/people/zach-gudmunsen"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-alice-wong-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/alice-wong",
+      "originalUrl": "https://philosophy.hku.hk/people/alice-wong",
+      "retrievedUrl": "https://philosophy.hku.hk/people/alice-wong",
+      "title": "港大文学院 · 哲学系 · Alice Wong 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b129386135e0731b565ae6681d532d374a2ce9d2902261a968f443a5987060f9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Lecturer；官网研究方向/简介：is on its way. Listed under Philosophy of AI Mind, language and cognition Metaphysics, science and history Research interests Psychology Cognitive Science Neuroscience Data Science Sense of Agency Philosophy of AI AI Saf"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-amit-chaturvedi-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/amit-chaturvedi",
+      "originalUrl": "https://philosophy.hku.hk/people/amit-chaturvedi",
+      "retrievedUrl": "https://philosophy.hku.hk/people/amit-chaturvedi",
+      "title": "港大文学院 · 哲学系 · Amit Chaturvedi 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "be13710f702ea0b0e664f55db46af87eabed00bdee144f3a4d95a0112a722d4f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Chinese and comparative philosophy Mind, language and cognition Research interests Indian Philosophy Buddhist Philosophy Philosophy of Mind Education B.A. (Tufts), M.A., Ph.D. (Hawai'i)"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-arthur-chin-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/arthur-chin",
+      "originalUrl": "https://philosophy.hku.hk/people/arthur-chin",
+      "retrievedUrl": "https://philosophy.hku.hk/people/arthur-chin",
+      "title": "港大文学院 · 哲学系 · Arthur Chin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "232b3ba45a1975b2ade8b185f80a8bc743d0c7ab9c40efc3b39bdbe224cc4404",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Lecturer；官网研究方向/简介：Ethics and political philosophy Epistemology and method Metaphysics, science and history Research interests Political Philosophy History of Philosophy Logic and Critical Thinking Education B.A., Ph.D. (HKU)"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-boris-babic-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/boris-babic",
+      "originalUrl": "https://philosophy.hku.hk/people/boris-babic",
+      "retrievedUrl": "https://philosophy.hku.hk/people/boris-babic",
+      "title": "港大文学院 · 哲学系 · Boris Babic 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7ff5f89df875e144cdca43dc422ff7961b62c778e50507c8799e2fd3db482356",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Philosophy of AI Ethics and political philosophy Epistemology and method Metaphysics, science and history Research interests Law and Ethics of AI Bayesian Statistics Philosophy of Science Epistemology Legal Philosophy Ed"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-brian-wong-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/brian-wong",
+      "originalUrl": "https://philosophy.hku.hk/people/brian-wong",
+      "retrievedUrl": "https://philosophy.hku.hk/people/brian-wong",
+      "title": "港大文学院 · 哲学系 · Brian Wong 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9c81177ea712e9648f108171676537a4c962adfe2342b02a0eb55a9c412e7670",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Philosophy of AI Ethics and political philosophy Metaphysics, science and history Research interests Political Philosophy Applied Ethics Geopolitics Philosophy of AI Education M.A., M.Phil., D.Phil. (Oxford)"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-calvin-kwok-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/calvin-kwok",
+      "originalUrl": "https://philosophy.hku.hk/people/calvin-kwok",
+      "retrievedUrl": "https://philosophy.hku.hk/people/calvin-kwok",
+      "title": "港大文学院 · 哲学系 · Calvin Kwok 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a055621b91160a17e5dd456ff9bf284c7d0fd4ff01e35fa31835b6d046ed3c0c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Lecturer；官网研究方向/简介：Mind, language and cognition Metaphysics, science and history Research interests Philosophy of Mind Philosophy of Perception Analytic Aesthetics Education B.A., M.Phil. (Lingnan), Ph.D. (HKU)"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-cao-chenxi-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/cao-chenxi",
+      "originalUrl": "https://philosophy.hku.hk/people/cao-chenxi",
+      "retrievedUrl": "https://philosophy.hku.hk/people/cao-chenxi",
+      "title": "港大文学院 · 哲学系 · Cao Chenxi 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a9c318d60260ed0daba3b1186d6ead7692ad28fcdddd01f47502126006b8fa5c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Philosophy；官网研究方向/简介：Ethics and political philosophy Epistemology and method Research interests Political Philosophy Moral Philosophy Decision Theory Education B.A. (McGill), MSc. (LSE) Programme PhD, Department of Philosophy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-chen-xingzhi-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/chen-xingzhi",
+      "originalUrl": "https://philosophy.hku.hk/people/chen-xingzhi",
+      "retrievedUrl": "https://philosophy.hku.hk/people/chen-xingzhi",
+      "title": "港大文学院 · 哲学系 · Chen Xingzhi 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3b0b3a5083e4904c63a9d4fae84d9f2db96459f5f781ecd97acece505eea65fe",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Philosophy；官网研究方向/简介：Philosophy of AI Research interests Philosophy of AI AI Governance AI Safety Programme PhD, Department of Philosophy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-chris-fraser-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/chris-fraser",
+      "originalUrl": "https://philosophy.hku.hk/people/chris-fraser",
+      "retrievedUrl": "https://philosophy.hku.hk/people/chris-fraser",
+      "title": "港大文学院 · 哲学系 · Chris Fraser 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "56dc7916242657aac0ef03e823ce4cf7d03041fef06cb928e4ae9c00604f217f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：is on its way. Listed under Ethics and political philosophy Chinese and comparative philosophy Mind, language and cognition Epistemology and method Research interests Chinese Philosophy of Language and Logic Philosophy o"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-daniel-bell-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/daniel-bell",
+      "originalUrl": "https://philosophy.hku.hk/people/daniel-bell",
+      "retrievedUrl": "https://philosophy.hku.hk/people/daniel-bell",
+      "title": "港大文学院 · 哲学系 · Daniel Bell 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e4addd7f24ad732ecd039919eddcff153dac1dd96269b5db39b581dfe7c4af3b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Ethics and political philosophy Chinese and comparative philosophy Research interests Comparative Political Theory Confucianism Legalism"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-david-mccarthy-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/david-mccarthy",
+      "originalUrl": "https://philosophy.hku.hk/people/david-mccarthy",
+      "retrievedUrl": "https://philosophy.hku.hk/people/david-mccarthy",
+      "title": "港大文学院 · 哲学系 · David McCarthy 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "62ca7f75696a90468a80410002d4fcc65808ed39e66f3a6c2679f1e3853a808a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Honorary Associate Professor；官网研究方向/简介：Ethics and political philosophy Epistemology and method Research interests Ethics decision theory philosophy of probability epistemology social epistemology category theory philosophy of mathematics Education M.A. (Oxfor"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-david-villena-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/david-villena",
+      "originalUrl": "https://philosophy.hku.hk/people/david-villena",
+      "retrievedUrl": "https://philosophy.hku.hk/people/david-villena",
+      "title": "港大文学院 · 哲学系 · David Villena 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "abda1a477d1234cbbcc4e4869704514288fb956be1456014c2baf37f5c45d4d3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Philosophy of AI Ethics and political philosophy Mind, language and cognition Research interests Philosophy and Ethics of Digital Technologies and AI Philosophy of Mind and Psychology Philosophy of Language Applied Ethic"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-fang-kaicheng-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/fang-kaicheng",
+      "originalUrl": "https://philosophy.hku.hk/people/fang-kaicheng",
+      "retrievedUrl": "https://philosophy.hku.hk/people/fang-kaicheng",
+      "title": "港大文学院 · 哲学系 · Fang Kaicheng 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d09e80db125458433f2c590b1d2086ce71d7d024dbcecf2d2b4643ec99625aa1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Fellow；官网研究方向/简介：s/kaicheng-fang A fuller profile is on its way. Listed under Ethics and political philosophy Chinese and comparative philosophy Metaphysics, science and history Research interests Ancient Greek, Roman and Chinese Ethics "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-gina-lebkuecher-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/gina-lebkuecher",
+      "originalUrl": "https://philosophy.hku.hk/people/gina-lebkuecher",
+      "retrievedUrl": "https://philosophy.hku.hk/people/gina-lebkuecher",
+      "title": "港大文学院 · 哲学系 · Gina Lebkuecher 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "10cb5cf8e6e9bb4e22ae159833233d79e1af89b027e88892a65b0ea22e155754",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Lecturer；官网研究方向/简介：is on its way. Listed under Ethics and political philosophy Chinese and comparative philosophy Research interests Comparative Ethics Applied Ethics Social Philosophy Classical Chinese Philosophy Education B.A. (Vanderbil"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-herman-cappelen-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/herman-cappelen",
+      "originalUrl": "https://philosophy.hku.hk/people/herman-cappelen",
+      "retrievedUrl": "https://philosophy.hku.hk/people/herman-cappelen",
+      "title": "港大文学院 · 哲学系 · Herman Cappelen 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "30c54690d4fa536dc88e1afd67317c87309b8e6bbb46b3169760d2d46ff7201a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Chair Professor；官网研究方向/简介：Philosophy of AI Mind, language and cognition Epistemology and method Metaphysics, science and history Research interests Philosophy of Artificial Intelligence Metaphilosophy Philosophy of Language Conceptual Engineering"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-jennifer-nado-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/jennifer-nado",
+      "originalUrl": "https://philosophy.hku.hk/people/jennifer-nado",
+      "retrievedUrl": "https://philosophy.hku.hk/people/jennifer-nado",
+      "title": "港大文学院 · 哲学系 · Jennifer Nado 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7fb98d648f460f784185c134bf59a47825749ab4bae672912965cc6c7750a83e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Mind, language and cognition Epistemology and method Research interests Metaphilosophy Epistemology Philosophy of Psychology Education B.A. (Pomona), Ph.D. (Rutgers)"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-jesse-hill-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/jesse-hill",
+      "originalUrl": "https://philosophy.hku.hk/people/jesse-hill",
+      "retrievedUrl": "https://philosophy.hku.hk/people/jesse-hill",
+      "title": "港大文学院 · 哲学系 · Jesse Hill 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "893125f0fd82bdbb808d2e08ca85bb39908a49f5c61796278fd23d81b01829e4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Fellow；官网研究方向/简介：s/jesse-hill A fuller profile is on its way. Listed under Ethics and political philosophy Epistemology and method Metaphysics, science and history Research interests Metaphysics and Epistemology Applied Ethics Normative "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-jin-yijun-lilian-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/jin-yijun-lilian",
+      "originalUrl": "https://philosophy.hku.hk/people/jin-yijun-lilian",
+      "retrievedUrl": "https://philosophy.hku.hk/people/jin-yijun-lilian",
+      "title": "港大文学院 · 哲学系 · Lilian Yiyun Jin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d874a00e28ba89e0058d20454c62cb79eb07b5a094bc8cc77e3e1f6e682da0bb",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Lecturer；官网研究方向/简介：Ethics, Moral psychology, Philosophy of Emotion and Agency Education B.S. (UCLA), PhD (MIT)"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-joe-lau-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/joe-lau",
+      "originalUrl": "https://philosophy.hku.hk/people/joe-lau",
+      "retrievedUrl": "https://philosophy.hku.hk/people/joe-lau",
+      "title": "港大文学院 · 哲学系 · Joe Lau 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a26e109969d36e07a05e668393c7f37d3a715d136879a92ec7ad3fb956818210",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Philosophy of AI Mind, language and cognition Epistemology and method Research interests Philosophy of Mind Cognitive Science Critical Thinking Education B.A. (Oxford), Ph.D. (MIT)"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-justin-tiwald-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/justin-tiwald",
+      "originalUrl": "https://philosophy.hku.hk/people/justin-tiwald",
+      "retrievedUrl": "https://philosophy.hku.hk/people/justin-tiwald",
+      "title": "港大文学院 · 哲学系 · Justin Tiwald 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6d28b78ce0e4f82df7dc2129e250d5acce32998507dcb343f20b4e1256ed735d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Ethics and political philosophy Chinese and comparative philosophy Mind, language and cognition Metaphysics, science and history Research interests Chinese Philosophy Ethics Moral Psychology History of Political Thought "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-kwok-ho-ching-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/kwok-ho-ching",
+      "originalUrl": "https://philosophy.hku.hk/people/kwok-ho-ching",
+      "retrievedUrl": "https://philosophy.hku.hk/people/kwok-ho-ching",
+      "title": "港大文学院 · 哲学系 · Kwok Ho Ching 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "aac0f36e3153c90354ee2259d167440a60d81d56a082e742034173dc1ffeeef9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Philosophy；官网研究方向/简介：is on its way. Listed under Mind, language and cognition Epistemology and method Research interests Social Philosophy Conceptual Engineering Philosophy of Language Programme PhD, Department of Philosophy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-lam-ka-ho-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/lam-ka-ho",
+      "originalUrl": "https://philosophy.hku.hk/people/lam-ka-ho",
+      "retrievedUrl": "https://philosophy.hku.hk/people/lam-ka-ho",
+      "title": "港大文学院 · 哲学系 · Lam Ka Ho 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fac36548d3896736c29192b291b6bc0ccf2b1ba354160619cb0f6e5c30d8691e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Lecturer；官网研究方向/简介：Mind, language and cognition Metaphysics, science and history Research interests Metaphysics Philosophy of Science Philosophy of Language Education B.A., M.Phil. (HKU), Ph.D. (Alberta)"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-lee-elkin-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/lee-elkin",
+      "originalUrl": "https://philosophy.hku.hk/people/lee-elkin",
+      "retrievedUrl": "https://philosophy.hku.hk/people/lee-elkin",
+      "title": "港大文学院 · 哲学系 · Lee Elkin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3afa4c9308951a9835fedd6335e11d9511d9484338873976118f8f01c648ec72",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Lecturer；官网研究方向/简介：Philosophy of AI Ethics and political philosophy Epistemology and method Research interests AI Decision Theory Epistemology Ethics Education B.A. (Pittsburgh), M.A. (Calgary), Ph.D. (LMU Munich)"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-lei-muchun-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/lei-muchun",
+      "originalUrl": "https://philosophy.hku.hk/people/lei-muchun",
+      "retrievedUrl": "https://philosophy.hku.hk/people/lei-muchun",
+      "title": "港大文学院 · 哲学系 · Lei Muchun 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "eeddbaee591cfbd331ee7c69c1cc0af2dc6265de96e14872d4d74a46525e5e3e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Philosophy；官网研究方向/简介：is on its way. Listed under Chinese and comparative philosophy Mind, language and cognition Metaphysics, science and history Research interests Philosophy of Mind Buddhist Philosophy Philosophy of Cognitive Science Progr"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-li-zhixuan-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/li-zhixuan",
+      "originalUrl": "https://philosophy.hku.hk/people/li-zhixuan",
+      "retrievedUrl": "https://philosophy.hku.hk/people/li-zhixuan",
+      "title": "港大文学院 · 哲学系 · Li Zhixuan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8cb4a38edac2389ea9a1c7840fbbc765318255b74fa45c1db8e339f036ec19be",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Philosophy；官网研究方向/简介：Ethics and political philosophy Mind, language and cognition Epistemology and method Research interests Social Epistemology Social Ontology Feminist Philosophy Philosophy of Language Education B.A. (HKU), M.PHIL. (HKU), "
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-liu-yumin-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/liu-yumin",
+      "originalUrl": "https://philosophy.hku.hk/people/liu-yumin",
+      "retrievedUrl": "https://philosophy.hku.hk/people/liu-yumin",
+      "title": "港大文学院 · 哲学系 · Liu Yumin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "aa76781ec378112ed5fa88eb693ed9d8d5076f642c513ad5ee63a7dcb5bd017a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Philosophy；官网研究方向/简介：is on its way. Listed under Philosophy of AI Ethics and political philosophy Epistemology and method Research interests Formal Epistemology Decision Theory Philosophy of AI Ethics Programme PhD, Department of Philosophy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-max-deutsch-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/max-deutsch",
+      "originalUrl": "https://philosophy.hku.hk/people/max-deutsch",
+      "retrievedUrl": "https://philosophy.hku.hk/people/max-deutsch",
+      "title": "港大文学院 · 哲学系 · Max Deutsch 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "007f08f42eb817d1ea7ddfff5889a86e294db58f04355380f7f06e9b6fb88fab",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Mind, language and cognition Epistemology and method Research interests Metaphilosophy Philosophy of Language Epistemology Philosophy of Mind Education B.A. (UCSB), M.A. (UC Berkeley), Ph.D. (Rutgers)"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-michael-johnson-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/michael-johnson",
+      "originalUrl": "https://philosophy.hku.hk/people/michael-johnson",
+      "retrievedUrl": "https://philosophy.hku.hk/people/michael-johnson",
+      "title": "港大文学院 · 哲学系 · Michael Johnson 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "45929adfdad7e48fb784a5f59056efefdd4e7abfd0b6f4540484dc4e9098315f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Mind, language and cognition Metaphysics, science and history Research interests Philosophy of Language Philosophy of Mind Cognitive Science Education B.A. (U Texas Austin), Ph.D. (Rutgers)"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-nathaniel-sharadin-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/nathaniel-sharadin",
+      "originalUrl": "https://philosophy.hku.hk/people/nathaniel-sharadin",
+      "retrievedUrl": "https://philosophy.hku.hk/people/nathaniel-sharadin",
+      "title": "港大文学院 · 哲学系 · Nathaniel Sharadin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7656d7082edc7cfb8fab05dd523562a39d19933091fb0e8744e98dd4808cee71",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Assistant Professor, Department of Philosophy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-ou-bilan-heidi-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/ou-bilan-heidi",
+      "originalUrl": "https://philosophy.hku.hk/people/ou-bilan-heidi",
+      "retrievedUrl": "https://philosophy.hku.hk/people/ou-bilan-heidi",
+      "title": "港大文学院 · 哲学系 · Ou Bilan, Heidi 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "45d702d6f6665c80ebe809590b19909c03a319042001e986db791a0b89d85683",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Philosophy；官网研究方向/简介：Chinese and comparative philosophy Research interests Political Philosophy, Political Legitimacy Education B.A. (Durham), MSc. (LSE)"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-rachel-sterken-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/rachel-sterken",
+      "originalUrl": "https://philosophy.hku.hk/people/rachel-sterken",
+      "retrievedUrl": "https://philosophy.hku.hk/people/rachel-sterken",
+      "title": "港大文学院 · 哲学系 · Rachel Sterken 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "32fb43852907b8624c431648f8002f9f6ddec792d24b9570dda009df63136c96",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Philosophy of AI Mind, language and cognition Metaphysics, science and history Research interests Philosophy of Language Philosophy of Mind Metaphysics Education B.Sc. (Toronto), M.Sc. (Amsterdam), Ph.D. (St Andrews/Oslo"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-sean-donahue-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/sean-donahue",
+      "originalUrl": "https://philosophy.hku.hk/people/sean-donahue",
+      "retrievedUrl": "https://philosophy.hku.hk/people/sean-donahue",
+      "title": "港大文学院 · 哲学系 · Sean Donahue 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "36a33b94df728e3b4b5770061ac5c21f9fa3c760b49f022f2f2d87923df08e30",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Lecturer；官网研究方向/简介：Philosophy of AI Ethics and political philosophy Epistemology and method Research interests Political Philosophy AI Ethics Epistemology Education B.A. (St. John's College, Annapolis), M.A. (LMU Munich), Ph.D. (USC)"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-shirley-wong-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/shirley-wong",
+      "originalUrl": "https://philosophy.hku.hk/people/shirley-wong",
+      "retrievedUrl": "https://philosophy.hku.hk/people/shirley-wong",
+      "title": "港大文学院 · 哲学系 · Shirley Wong 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "348c560594c515f970094b4eefe890cc183d66c9187c5a08dc12fec4028c3440",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Philosophy；官网研究方向/简介：Faculty, Department of Philosophy, Department of Philosophy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-simon-goldstein-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/simon-goldstein",
+      "originalUrl": "https://philosophy.hku.hk/people/simon-goldstein",
+      "retrievedUrl": "https://philosophy.hku.hk/people/simon-goldstein",
+      "title": "港大文学院 · 哲学系 · Simon Goldstein 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "692911fed689c2ff388d7a4d06bbe3c87537790d80a479fc13779a1b0e82e40b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Philosophy of AI Ethics and political philosophy Mind, language and cognition Epistemology and method Research interests AI Safety AI Governance AI Welfare and Rights Epistemology Philosophy of Language Education B.A. (Y"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-tao-junbo-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/tao-junbo",
+      "originalUrl": "https://philosophy.hku.hk/people/tao-junbo",
+      "retrievedUrl": "https://philosophy.hku.hk/people/tao-junbo",
+      "title": "港大文学院 · 哲学系 · Tao Junbo 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b43e0f4ffa5c0edde29eda7a979129d21b3cdeb84a213713e58e3a4ae5fe00b9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Philosophy；官网研究方向/简介：Ethics and political philosophy Chinese and comparative philosophy Research interests Confucian Political Philosophy Power and Humility Education BLAS Hon I (USyd), MSc (LSE), MA (Durham) Programme PhD, Department of Phi"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-wang-kangyu-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/wang-kangyu",
+      "originalUrl": "https://philosophy.hku.hk/people/wang-kangyu",
+      "retrievedUrl": "https://philosophy.hku.hk/people/wang-kangyu",
+      "title": "港大文学院 · 哲学系 · Wang Kangyu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4d15e78ed48a1ab76af2141992da89953c01fd8ed0c2a52633728d921d005b93",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Lecturer；官网研究方向/简介：is on its way. Listed under Philosophy of AI Ethics and political philosophy Epistemology and method Metaphysics, science and history Research interests Decision Theory and Practical Reason Philosophy of AI Philosophy of"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-wang-xiangqun-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/wang-xiangqun",
+      "originalUrl": "https://philosophy.hku.hk/people/wang-xiangqun",
+      "retrievedUrl": "https://philosophy.hku.hk/people/wang-xiangqun",
+      "title": "港大文学院 · 哲学系 · Wang Xiangqun 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4c8c303af5821021860f1ad4675af10a79356a30375f296b20b59081af6c2932",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Philosophy；官网研究方向/简介：include Mahāyāna philosophy, classical Indian philosophy, and Buddhist iconography. Listed under Chinese and comparative philosophy Research interests Buddhist Philosophy Indian Philosophy Education B.A. (Zhejiang), M.A."
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-xindi-ye-martinsky-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/xindi-ye-martinsky",
+      "originalUrl": "https://philosophy.hku.hk/people/xindi-ye-martinsky",
+      "retrievedUrl": "https://philosophy.hku.hk/people/xindi-ye-martinsky",
+      "title": "港大文学院 · 哲学系 · Xindi Ye-Martinsky 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0af8adfd032641bf21d4459aa40dc6356f8ee7a41a11d14644b3455d67152baa",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, Department of Philosophy；官网研究方向/简介：is on its way. Listed under Philosophy of AI Mind, language and cognition Epistemology and method Research interests Philosophy of Language Philosophical Methodology Philosophy of AI Programme PhD, Department of Philosop"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-yuen-ho-yin-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/yuen-ho-yin",
+      "originalUrl": "https://philosophy.hku.hk/people/yuen-ho-yin",
+      "retrievedUrl": "https://philosophy.hku.hk/people/yuen-ho-yin",
+      "title": "港大文学院 · 哲学系 · Yuen Ho Yin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a90204d8adfac80a59e6f7dcec8e0e2ffe54a43377652d52b8c127b72d9cd4be",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Lecturer；官网研究方向/简介：is on its way. Listed under Ethics and political philosophy Research interests Social and Global Justice Culture and Justification Responsibility Ethics Global Political Economy Education B.Soc.Sc., M.Phil. (HKU), D.Phil"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "hku-arts-phil-zach-gudmunsen-profile-20261204",
+      "url": "https://philosophy.hku.hk/people/zach-gudmunsen",
+      "originalUrl": "https://philosophy.hku.hk/people/zach-gudmunsen",
+      "retrievedUrl": "https://philosophy.hku.hk/people/zach-gudmunsen",
+      "title": "港大文学院 · 哲学系 · Zach Gudmunsen 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "33a7ab59dd4913ecec26d92283112f8d9f2153fa87896eaed1711875d6bc9b5b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Lecturer；官网研究方向/简介：is on its way. Listed under Philosophy of AI Ethics and political philosophy Mind, language and cognition Research interests Philosophy of AI Philosophy of Action Philosophy of Mind Ethics Education B.A. (Liverpool), M.A"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "hku-arts-phil-directory",
+      "universityId": "hku",
+      "unit": "文学院 · 哲学系（Department of Philosophy）· 官方教职名录",
+      "url": "https://philosophy.hku.hk/people/",
+      "sourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 40 位教职个人页已逐页核读（新增 37 位，更新 3 位）。",
+      "profileLinksObserved": 40,
+      "census": {
+        "observedTotal": 40,
+        "profilesRead": 40,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "Alice Wong",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://philosophy.hku.hk/people/alice-wong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-alice-wong-profile-20261204",
+            "facultyId": "hku-sbme-alice"
+          },
+          {
+            "name": "Amit Chaturvedi",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://philosophy.hku.hk/people/amit-chaturvedi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-amit-chaturvedi-profile-20261204",
+            "facultyId": "hku-arts-phil-amit-chaturvedi"
+          },
+          {
+            "name": "Arthur Chin",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://philosophy.hku.hk/people/arthur-chin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-arthur-chin-profile-20261204",
+            "facultyId": "hku-arts-phil-arthur-chin"
+          },
+          {
+            "name": "Boris Babic",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://philosophy.hku.hk/people/boris-babic",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-boris-babic-profile-20261204",
+            "facultyId": "hku-arts-phil-boris-babic"
+          },
+          {
+            "name": "Brian Wong",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://philosophy.hku.hk/people/brian-wong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-brian-wong-profile-20261204",
+            "facultyId": "hku-arts-phil-brian-wong"
+          },
+          {
+            "name": "Calvin Kwok",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://philosophy.hku.hk/people/calvin-kwok",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-calvin-kwok-profile-20261204",
+            "facultyId": "hku-arts-phil-calvin-kwok"
+          },
+          {
+            "name": "Cao Chenxi",
+            "directoryPosition": "Faculty, Department of Philosophy",
+            "profileUrl": "https://philosophy.hku.hk/people/cao-chenxi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-cao-chenxi-profile-20261204",
+            "facultyId": "hku-arts-phil-cao-chenxi"
+          },
+          {
+            "name": "Chen Xingzhi",
+            "directoryPosition": "Faculty, Department of Philosophy",
+            "profileUrl": "https://philosophy.hku.hk/people/chen-xingzhi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-chen-xingzhi-profile-20261204",
+            "facultyId": "hku-arts-phil-chen-xingzhi"
+          },
+          {
+            "name": "Chris Fraser",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://philosophy.hku.hk/people/chris-fraser",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-chris-fraser-profile-20261204",
+            "facultyId": "hku-arts-chi-192"
+          },
+          {
+            "name": "Daniel Bell",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://philosophy.hku.hk/people/daniel-bell",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-daniel-bell-profile-20261204",
+            "facultyId": "hku-law-professor-daniel-bell"
+          },
+          {
+            "name": "David McCarthy",
+            "directoryPosition": "Honorary Associate Professor",
+            "profileUrl": "https://philosophy.hku.hk/people/david-mccarthy",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-david-mccarthy-profile-20261204",
+            "facultyId": "hku-arts-phil-david-mccarthy"
+          },
+          {
+            "name": "David Villena",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://philosophy.hku.hk/people/david-villena",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-david-villena-profile-20261204",
+            "facultyId": "hku-arts-phil-david-villena"
+          },
+          {
+            "name": "Fang Kaicheng",
+            "directoryPosition": "Fellow",
+            "profileUrl": "https://philosophy.hku.hk/people/fang-kaicheng",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-fang-kaicheng-profile-20261204",
+            "facultyId": "hku-arts-phil-fang-kaicheng"
+          },
+          {
+            "name": "Gina Lebkuecher",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://philosophy.hku.hk/people/gina-lebkuecher",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-gina-lebkuecher-profile-20261204",
+            "facultyId": "hku-arts-phil-gina-lebkuecher"
+          },
+          {
+            "name": "Herman Cappelen",
+            "directoryPosition": "Chair Professor",
+            "profileUrl": "https://philosophy.hku.hk/people/herman-cappelen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-herman-cappelen-profile-20261204",
+            "facultyId": "hku-arts-phil-herman-cappelen"
+          },
+          {
+            "name": "Jennifer Nado",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://philosophy.hku.hk/people/jennifer-nado",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-jennifer-nado-profile-20261204",
+            "facultyId": "hku-arts-phil-jennifer-nado"
+          },
+          {
+            "name": "Jesse Hill",
+            "directoryPosition": "Fellow",
+            "profileUrl": "https://philosophy.hku.hk/people/jesse-hill",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-jesse-hill-profile-20261204",
+            "facultyId": "hku-arts-phil-jesse-hill"
+          },
+          {
+            "name": "Lilian Yiyun Jin",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://philosophy.hku.hk/people/jin-yijun-lilian",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-jin-yijun-lilian-profile-20261204",
+            "facultyId": "hku-arts-phil-jin-yijun-lilian"
+          },
+          {
+            "name": "Joe Lau",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://philosophy.hku.hk/people/joe-lau",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-joe-lau-profile-20261204",
+            "facultyId": "hku-arts-phil-joe-lau"
+          },
+          {
+            "name": "Justin Tiwald",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://philosophy.hku.hk/people/justin-tiwald",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-justin-tiwald-profile-20261204",
+            "facultyId": "hku-arts-phil-justin-tiwald"
+          },
+          {
+            "name": "Kwok Ho Ching",
+            "directoryPosition": "Faculty, Department of Philosophy",
+            "profileUrl": "https://philosophy.hku.hk/people/kwok-ho-ching",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-kwok-ho-ching-profile-20261204",
+            "facultyId": "hku-arts-phil-kwok-ho-ching"
+          },
+          {
+            "name": "Lam Ka Ho",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://philosophy.hku.hk/people/lam-ka-ho",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-lam-ka-ho-profile-20261204",
+            "facultyId": "hku-arts-phil-lam-ka-ho"
+          },
+          {
+            "name": "Lee Elkin",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://philosophy.hku.hk/people/lee-elkin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-lee-elkin-profile-20261204",
+            "facultyId": "hku-arts-phil-lee-elkin"
+          },
+          {
+            "name": "Lei Muchun",
+            "directoryPosition": "Faculty, Department of Philosophy",
+            "profileUrl": "https://philosophy.hku.hk/people/lei-muchun",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-lei-muchun-profile-20261204",
+            "facultyId": "hku-arts-phil-lei-muchun"
+          },
+          {
+            "name": "Li Zhixuan",
+            "directoryPosition": "Faculty, Department of Philosophy",
+            "profileUrl": "https://philosophy.hku.hk/people/li-zhixuan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-li-zhixuan-profile-20261204",
+            "facultyId": "hku-arts-phil-li-zhixuan"
+          },
+          {
+            "name": "Liu Yumin",
+            "directoryPosition": "Faculty, Department of Philosophy",
+            "profileUrl": "https://philosophy.hku.hk/people/liu-yumin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-liu-yumin-profile-20261204",
+            "facultyId": "hku-arts-phil-liu-yumin"
+          },
+          {
+            "name": "Max Deutsch",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://philosophy.hku.hk/people/max-deutsch",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-max-deutsch-profile-20261204",
+            "facultyId": "hku-arts-phil-max-deutsch"
+          },
+          {
+            "name": "Michael Johnson",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://philosophy.hku.hk/people/michael-johnson",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-michael-johnson-profile-20261204",
+            "facultyId": "hku-arts-phil-michael-johnson"
+          },
+          {
+            "name": "Nathaniel Sharadin",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://philosophy.hku.hk/people/nathaniel-sharadin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-nathaniel-sharadin-profile-20261204",
+            "facultyId": "hku-arts-phil-nathaniel-sharadin"
+          },
+          {
+            "name": "Ou Bilan, Heidi",
+            "directoryPosition": "Faculty, Department of Philosophy",
+            "profileUrl": "https://philosophy.hku.hk/people/ou-bilan-heidi",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-ou-bilan-heidi-profile-20261204",
+            "facultyId": "hku-arts-phil-ou-bilan-heidi"
+          },
+          {
+            "name": "Rachel Sterken",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://philosophy.hku.hk/people/rachel-sterken",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-rachel-sterken-profile-20261204",
+            "facultyId": "hku-arts-phil-rachel-sterken"
+          },
+          {
+            "name": "Sean Donahue",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://philosophy.hku.hk/people/sean-donahue",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-sean-donahue-profile-20261204",
+            "facultyId": "hku-arts-phil-sean-donahue"
+          },
+          {
+            "name": "Shirley Wong",
+            "directoryPosition": "Faculty, Department of Philosophy",
+            "profileUrl": "https://philosophy.hku.hk/people/shirley-wong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-shirley-wong-profile-20261204",
+            "facultyId": "hku-arts-phil-shirley-wong"
+          },
+          {
+            "name": "Simon Goldstein",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://philosophy.hku.hk/people/simon-goldstein",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-simon-goldstein-profile-20261204",
+            "facultyId": "hku-arts-phil-simon-goldstein"
+          },
+          {
+            "name": "Tao Junbo",
+            "directoryPosition": "Faculty, Department of Philosophy",
+            "profileUrl": "https://philosophy.hku.hk/people/tao-junbo",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-tao-junbo-profile-20261204",
+            "facultyId": "hku-arts-phil-tao-junbo"
+          },
+          {
+            "name": "Wang Kangyu",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://philosophy.hku.hk/people/wang-kangyu",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-wang-kangyu-profile-20261204",
+            "facultyId": "hku-arts-phil-wang-kangyu"
+          },
+          {
+            "name": "Wang Xiangqun",
+            "directoryPosition": "Faculty, Department of Philosophy",
+            "profileUrl": "https://philosophy.hku.hk/people/wang-xiangqun",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-wang-xiangqun-profile-20261204",
+            "facultyId": "hku-arts-phil-wang-xiangqun"
+          },
+          {
+            "name": "Xindi Ye-Martinsky",
+            "directoryPosition": "Faculty, Department of Philosophy",
+            "profileUrl": "https://philosophy.hku.hk/people/xindi-ye-martinsky",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-xindi-ye-martinsky-profile-20261204",
+            "facultyId": "hku-arts-phil-xindi-ye-martinsky"
+          },
+          {
+            "name": "Yuen Ho Yin",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://philosophy.hku.hk/people/yuen-ho-yin",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-yuen-ho-yin-profile-20261204",
+            "facultyId": "hku-arts-phil-yuen-ho-yin"
+          },
+          {
+            "name": "Zach Gudmunsen",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://philosophy.hku.hk/people/zach-gudmunsen",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "hku-arts-phil-zach-gudmunsen-profile-20261204",
+            "facultyId": "hku-arts-phil-zach-gudmunsen"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "文学院 · 哲学系（Department of Philosophy）· 官方教职名录",
+      "url": "https://philosophy.hku.hk/people/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "scopeNote": "全部 40 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "hku-arts-phil-amit-chaturvedi",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Amit Chaturvedi",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://philosophy.hku.hk/people/amit-chaturvedi",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/amit-chaturvedi",
+      "summary": "官网研究方向/简介：Chinese and comparative philosophy Mind, language and cognition Research interests Indian Philosophy Buddhist Philosophy Philosophy of Mind Education B.A. (Tufts), M.A., Ph.D. (Hawai'i)",
+      "researchKeywords": [
+        "Chinese",
+        "comparative philosophy Mind",
+        "language",
+        "M.A",
+        "Ph.D. (Hawai'i)"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-amit-chaturvedi-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-amit-chaturvedi-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-amit-chaturvedi-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arts-phil-arthur-chin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Arthur Chin",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://philosophy.hku.hk/people/arthur-chin",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/arthur-chin",
+      "summary": "官网研究方向/简介：Ethics and political philosophy Epistemology and method Metaphysics, science and history Research interests Political Philosophy History of Philosophy Logic and Critical Thinking Education B.A., Ph.D. (HKU)",
+      "researchKeywords": [
+        "Ethics",
+        "political philosophy Epistemology",
+        "method Metaphysics",
+        "science",
+        "Critical Thinking Education B.A"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-arthur-chin-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-arthur-chin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-arthur-chin-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Assistant Lecturer（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-boris-babic",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Boris Babic",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://philosophy.hku.hk/people/boris-babic",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/boris-babic",
+      "summary": "官网研究方向/简介：Philosophy of AI Ethics and political philosophy Epistemology and method Metaphysics, science and history Research interests Law and Ethics of AI Bayesian Statistics Philosophy of Science Epistemology Legal Philosophy Education B.A. (York…",
+      "researchKeywords": [
+        "Philosophy of AI Ethics",
+        "political philosophy Epistemology",
+        "method Metaphysics",
+        "science",
+        "history Research interests Law"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-boris-babic-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-boris-babic-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-boris-babic-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arts-phil-brian-wong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Brian Wong",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://philosophy.hku.hk/people/brian-wong",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/brian-wong",
+      "summary": "官网研究方向/简介：Philosophy of AI Ethics and political philosophy Metaphysics, science and history Research interests Political Philosophy Applied Ethics Geopolitics Philosophy of AI Education M.A., M.Phil., D.Phil. (Oxford)",
+      "researchKeywords": [
+        "Philosophy of AI Ethics",
+        "political philosophy Metaphysics",
+        "science",
+        "M.Phil",
+        "D.Phil. ("
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-brian-wong-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-brian-wong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-brian-wong-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arts-phil-calvin-kwok",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Calvin Kwok",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://philosophy.hku.hk/people/calvin-kwok",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/calvin-kwok",
+      "summary": "官网研究方向/简介：Mind, language and cognition Metaphysics, science and history Research interests Philosophy of Mind Philosophy of Perception Analytic Aesthetics Education B.A., M.Phil. (Lingnan), Ph.D. (HKU)",
+      "researchKeywords": [
+        "Mind",
+        "language",
+        "cognition Metaphysics",
+        "science",
+        "M.Phil. (Lingnan)"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-calvin-kwok-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-calvin-kwok-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-calvin-kwok-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Assistant Lecturer（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-cao-chenxi",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Cao Chenxi",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Faculty, Department of Philosophy",
+      "profileUrl": "https://philosophy.hku.hk/people/cao-chenxi",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/cao-chenxi",
+      "summary": "官网研究方向/简介：Ethics and political philosophy Epistemology and method Research interests Political Philosophy Moral Philosophy Decision Theory Education B.A. (McGill), MSc. (LSE) Programme PhD, Department of Philosophy",
+      "researchKeywords": [
+        "Ethics",
+        "political philosophy Epistemology",
+        "MSc. (LSE) Programme PhD",
+        "Department of Philos"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-cao-chenxi-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-cao-chenxi-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-cao-chenxi-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Philosophy（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-chen-xingzhi",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Chen Xingzhi",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Faculty, Department of Philosophy",
+      "profileUrl": "https://philosophy.hku.hk/people/chen-xingzhi",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/chen-xingzhi",
+      "summary": "官网研究方向/简介：Philosophy of AI Research interests Philosophy of AI AI Governance AI Safety Programme PhD, Department of Philosophy",
+      "researchKeywords": [
+        "Department of Philosophy"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-chen-xingzhi-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-chen-xingzhi-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-chen-xingzhi-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Philosophy（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-david-mccarthy",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "David McCarthy",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Honorary Associate Professor",
+      "profileUrl": "https://philosophy.hku.hk/people/david-mccarthy",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/david-mccarthy",
+      "summary": "官网研究方向/简介：Ethics and political philosophy Epistemology and method Research interests Ethics decision theory philosophy of probability epistemology social epistemology category theory philosophy of mathematics Education M.A. (Oxford), Ph.D. (USC)",
+      "researchKeywords": [
+        "Ethics",
+        "political philosophy Epistemology"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-david-mccarthy-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-david-mccarthy-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-david-mccarthy-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Honorary Associate Professor（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-david-villena",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "David Villena",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://philosophy.hku.hk/people/david-villena",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/david-villena",
+      "summary": "官网研究方向/简介：Philosophy of AI Ethics and political philosophy Mind, language and cognition Research interests Philosophy and Ethics of Digital Technologies and AI Philosophy of Mind and Psychology Philosophy of Language Applied Ethics Education B.A.,…",
+      "researchKeywords": [
+        "Philosophy of AI Ethics",
+        "political philosophy Mind",
+        "language",
+        "cognition Research interests Philosophy",
+        "Ethics of Digital Technologies"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-david-villena-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-david-villena-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-david-villena-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-fang-kaicheng",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Fang Kaicheng",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Fellow",
+      "profileUrl": "https://philosophy.hku.hk/people/fang-kaicheng",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/fang-kaicheng",
+      "summary": "官网研究方向/简介：s/kaicheng-fang A fuller profile is on its way. Listed under Ethics and political philosophy Chinese and comparative philosophy Metaphysics, science and history Research interests Ancient Greek, Roman and Chinese Ethics Stoicism…",
+      "researchKeywords": [
+        "political philosophy Chinese",
+        "comparative philosophy Metaphysics",
+        "science",
+        "history Research interests Ancient Greek",
+        "Roman"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-fang-kaicheng-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-fang-kaicheng-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-fang-kaicheng-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Fellow（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-gina-lebkuecher",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Gina Lebkuecher",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://philosophy.hku.hk/people/gina-lebkuecher",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/gina-lebkuecher",
+      "summary": "官网研究方向/简介：is on its way. Listed under Ethics and political philosophy Chinese and comparative philosophy Research interests Comparative Ethics Applied Ethics Social Philosophy Classical Chinese Philosophy Education B.A. (Vanderbilt University), M.A.…",
+      "researchKeywords": [
+        "is on its way. Listed under Ethics",
+        "political philosophy Chinese"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-gina-lebkuecher-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-gina-lebkuecher-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-gina-lebkuecher-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Assistant Lecturer（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-herman-cappelen",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Herman Cappelen",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Chair Professor",
+      "profileUrl": "https://philosophy.hku.hk/people/herman-cappelen",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/herman-cappelen",
+      "summary": "官网研究方向/简介：Philosophy of AI Mind, language and cognition Epistemology and method Metaphysics, science and history Research interests Philosophy of Artificial Intelligence Metaphilosophy Philosophy of Language Conceptual Engineering Metaphysics…",
+      "researchKeywords": [
+        "Philosophy of AI Mind",
+        "language",
+        "cognition Epistemology",
+        "method Metaphysics",
+        "science"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-herman-cappelen-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-herman-cappelen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-herman-cappelen-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arts-phil-jennifer-nado",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Jennifer Nado",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://philosophy.hku.hk/people/jennifer-nado",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/jennifer-nado",
+      "summary": "官网研究方向/简介：Mind, language and cognition Epistemology and method Research interests Metaphilosophy Epistemology Philosophy of Psychology Education B.A. (Pomona), Ph.D. (Rutgers)",
+      "researchKeywords": [
+        "Mind",
+        "language",
+        "cognition Epistemology",
+        "Ph.D. (Rutgers)"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-jennifer-nado-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-jennifer-nado-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-jennifer-nado-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arts-phil-jesse-hill",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Jesse Hill",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Fellow",
+      "profileUrl": "https://philosophy.hku.hk/people/jesse-hill",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/jesse-hill",
+      "summary": "官网研究方向/简介：s/jesse-hill A fuller profile is on its way. Listed under Ethics and political philosophy Epistemology and method Metaphysics, science and history Research interests Metaphysics and Epistemology Applied Ethics Normative Ethics Social and…",
+      "researchKeywords": [
+        "political philosophy Epistemology",
+        "method Metaphysics",
+        "science",
+        "history Research interests Metaphysics",
+        "Epistemology Appli"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-jesse-hill-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-jesse-hill-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-jesse-hill-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Fellow（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-jin-yijun-lilian",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Lilian Yiyun Jin",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://philosophy.hku.hk/people/jin-yijun-lilian",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/jin-yijun-lilian",
+      "summary": "官网研究方向/简介：Ethics, Moral psychology, Philosophy of Emotion and Agency Education B.S. (UCLA), PhD (MIT)",
+      "researchKeywords": [
+        "Ethics",
+        "Moral psychology",
+        "Philosophy of Emotion",
+        "Agency Education B.S. (UCLA)",
+        "PhD (MIT)"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-jin-yijun-lilian-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-jin-yijun-lilian-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-jin-yijun-lilian-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Assistant Lecturer（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-joe-lau",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Joe Lau",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://philosophy.hku.hk/people/joe-lau",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/joe-lau",
+      "summary": "官网研究方向/简介：Philosophy of AI Mind, language and cognition Epistemology and method Research interests Philosophy of Mind Cognitive Science Critical Thinking Education B.A. (Oxford), Ph.D. (MIT)",
+      "researchKeywords": [
+        "Philosophy of AI Mind",
+        "language",
+        "cognition Epistemology",
+        "Ph.D. (MIT)"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-joe-lau-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-joe-lau-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-joe-lau-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arts-phil-justin-tiwald",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Justin Tiwald",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://philosophy.hku.hk/people/justin-tiwald",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/justin-tiwald",
+      "summary": "官网研究方向/简介：Ethics and political philosophy Chinese and comparative philosophy Mind, language and cognition Metaphysics, science and history Research interests Chinese Philosophy Ethics Moral Psychology History of Political Thought Education B.A.…",
+      "researchKeywords": [
+        "Ethics",
+        "political philosophy Chinese",
+        "comparative philosophy Mind",
+        "language",
+        "cognition Metaphysics"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-justin-tiwald-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-justin-tiwald-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-justin-tiwald-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arts-phil-kwok-ho-ching",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Kwok Ho Ching",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Faculty, Department of Philosophy",
+      "profileUrl": "https://philosophy.hku.hk/people/kwok-ho-ching",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/kwok-ho-ching",
+      "summary": "官网研究方向/简介：is on its way. Listed under Mind, language and cognition Epistemology and method Research interests Social Philosophy Conceptual Engineering Philosophy of Language Programme PhD, Department of Philosophy",
+      "researchKeywords": [
+        "is on its way. Listed under Mind",
+        "language",
+        "cognition Epistemology",
+        "Department of Philoso"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-kwok-ho-ching-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-kwok-ho-ching-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-kwok-ho-ching-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Philosophy（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-lam-ka-ho",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Lam Ka Ho",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://philosophy.hku.hk/people/lam-ka-ho",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/lam-ka-ho",
+      "summary": "官网研究方向/简介：Mind, language and cognition Metaphysics, science and history Research interests Metaphysics Philosophy of Science Philosophy of Language Education B.A., M.Phil. (HKU), Ph.D. (Alberta)",
+      "researchKeywords": [
+        "Mind",
+        "language",
+        "cognition Metaphysics",
+        "science",
+        "M.Phil. (HKU)"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-lam-ka-ho-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-lam-ka-ho-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-lam-ka-ho-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Assistant Lecturer（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-lee-elkin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Lee Elkin",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://philosophy.hku.hk/people/lee-elkin",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/lee-elkin",
+      "summary": "官网研究方向/简介：Philosophy of AI Ethics and political philosophy Epistemology and method Research interests AI Decision Theory Epistemology Ethics Education B.A. (Pittsburgh), M.A. (Calgary), Ph.D. (LMU Munich)",
+      "researchKeywords": [
+        "Philosophy of AI Ethics",
+        "political philosophy Epistemology",
+        "M.A. (Calgary)",
+        "Ph.D. (LMU Munich)"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-lee-elkin-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-lee-elkin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-lee-elkin-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Assistant Lecturer（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-lei-muchun",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Lei Muchun",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Faculty, Department of Philosophy",
+      "profileUrl": "https://philosophy.hku.hk/people/lei-muchun",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/lei-muchun",
+      "summary": "官网研究方向/简介：is on its way. Listed under Chinese and comparative philosophy Mind, language and cognition Metaphysics, science and history Research interests Philosophy of Mind Buddhist Philosophy Philosophy of Cognitive Science Programme PhD,…",
+      "researchKeywords": [
+        "is on its way. Listed under Chinese",
+        "comparative philosophy Mind",
+        "language",
+        "cognition Metaphysics",
+        "science"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-lei-muchun-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-lei-muchun-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-lei-muchun-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Philosophy（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-li-zhixuan",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Li Zhixuan",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Faculty, Department of Philosophy",
+      "profileUrl": "https://philosophy.hku.hk/people/li-zhixuan",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/li-zhixuan",
+      "summary": "官网研究方向/简介：Ethics and political philosophy Mind, language and cognition Epistemology and method Research interests Social Epistemology Social Ontology Feminist Philosophy Philosophy of Language Education B.A. (HKU), M.PHIL. (HKU), Ph.D. (HKU-KCL)…",
+      "researchKeywords": [
+        "Ethics",
+        "political philosophy Mind",
+        "language",
+        "cognition Epistemology"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-li-zhixuan-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-li-zhixuan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-li-zhixuan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Philosophy（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-liu-yumin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Liu Yumin",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Faculty, Department of Philosophy",
+      "profileUrl": "https://philosophy.hku.hk/people/liu-yumin",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/liu-yumin",
+      "summary": "官网研究方向/简介：is on its way. Listed under Philosophy of AI Ethics and political philosophy Epistemology and method Research interests Formal Epistemology Decision Theory Philosophy of AI Ethics Programme PhD, Department of Philosophy",
+      "researchKeywords": [
+        "is on its way. Listed under Philosophy of AI Ethics",
+        "political philosophy Epistemology",
+        "Depar"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-liu-yumin-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-liu-yumin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-liu-yumin-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Philosophy（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-max-deutsch",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Max Deutsch",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://philosophy.hku.hk/people/max-deutsch",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/max-deutsch",
+      "summary": "官网研究方向/简介：Mind, language and cognition Epistemology and method Research interests Metaphilosophy Philosophy of Language Epistemology Philosophy of Mind Education B.A. (UCSB), M.A. (UC Berkeley), Ph.D. (Rutgers)",
+      "researchKeywords": [
+        "Mind",
+        "language",
+        "cognition Epistemology",
+        "M.A. (UC Berkeley)",
+        "Ph.D. (Rutgers)"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-max-deutsch-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-max-deutsch-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-max-deutsch-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arts-phil-michael-johnson",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Michael Johnson",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://philosophy.hku.hk/people/michael-johnson",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/michael-johnson",
+      "summary": "官网研究方向/简介：Mind, language and cognition Metaphysics, science and history Research interests Philosophy of Language Philosophy of Mind Cognitive Science Education B.A. (U Texas Austin), Ph.D. (Rutgers)",
+      "researchKeywords": [
+        "Mind",
+        "language",
+        "cognition Metaphysics",
+        "science",
+        "Ph.D. (Rutgers)"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-michael-johnson-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-michael-johnson-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-michael-johnson-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-nathaniel-sharadin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Nathaniel Sharadin",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://philosophy.hku.hk/people/nathaniel-sharadin",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/nathaniel-sharadin",
+      "summary": "官网研究方向/简介：Assistant Professor, Department of Philosophy",
+      "researchKeywords": [
+        "Assistant Professor",
+        "Department of Philosophy"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-nathaniel-sharadin-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-nathaniel-sharadin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-nathaniel-sharadin-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arts-phil-ou-bilan-heidi",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Ou Bilan, Heidi",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Faculty, Department of Philosophy",
+      "profileUrl": "https://philosophy.hku.hk/people/ou-bilan-heidi",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/ou-bilan-heidi",
+      "summary": "官网研究方向/简介：Chinese and comparative philosophy Research interests Political Philosophy, Political Legitimacy Education B.A. (Durham), MSc. (LSE)",
+      "researchKeywords": [
+        "Chinese",
+        "Political Legitimacy Education B.A. (Durham)",
+        "MSc. (LSE)"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-ou-bilan-heidi-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-ou-bilan-heidi-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-ou-bilan-heidi-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Philosophy（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-rachel-sterken",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Rachel Sterken",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://philosophy.hku.hk/people/rachel-sterken",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/rachel-sterken",
+      "summary": "官网研究方向/简介：Philosophy of AI Mind, language and cognition Metaphysics, science and history Research interests Philosophy of Language Philosophy of Mind Metaphysics Education B.Sc. (Toronto), M.Sc. (Amsterdam), Ph.D. (St Andrews/Oslo)",
+      "researchKeywords": [
+        "Philosophy of AI Mind",
+        "language",
+        "cognition Metaphysics",
+        "science",
+        "M.Sc. (Amsterdam)"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-rachel-sterken-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-rachel-sterken-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-rachel-sterken-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arts-phil-sean-donahue",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Sean Donahue",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://philosophy.hku.hk/people/sean-donahue",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/sean-donahue",
+      "summary": "官网研究方向/简介：Philosophy of AI Ethics and political philosophy Epistemology and method Research interests Political Philosophy AI Ethics Epistemology Education B.A. (St. John's College, Annapolis), M.A. (LMU Munich), Ph.D. (USC)",
+      "researchKeywords": [
+        "Philosophy of AI Ethics",
+        "political philosophy Epistemology",
+        "Annapolis)",
+        "M.A. (LMU Munich"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-sean-donahue-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-sean-donahue-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-sean-donahue-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Assistant Lecturer（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-shirley-wong",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Shirley Wong",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Faculty, Department of Philosophy",
+      "profileUrl": "https://philosophy.hku.hk/people/shirley-wong",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/shirley-wong",
+      "summary": "官网研究方向/简介：Faculty, Department of Philosophy, Department of Philosophy",
+      "researchKeywords": [
+        "Faculty",
+        "Department of Philosophy"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-shirley-wong-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-shirley-wong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-shirley-wong-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Philosophy（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-simon-goldstein",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Simon Goldstein",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://philosophy.hku.hk/people/simon-goldstein",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/simon-goldstein",
+      "summary": "官网研究方向/简介：Philosophy of AI Ethics and political philosophy Mind, language and cognition Epistemology and method Research interests AI Safety AI Governance AI Welfare and Rights Epistemology Philosophy of Language Education B.A. (Yale University),…",
+      "researchKeywords": [
+        "Philosophy of AI Ethics",
+        "political philosophy Mind",
+        "language",
+        "cognition Epistemology",
+        "method Research interests AI Safety AI Governance AI Welfare"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-simon-goldstein-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-simon-goldstein-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-simon-goldstein-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "hku-arts-phil-tao-junbo",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Tao Junbo",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Faculty, Department of Philosophy",
+      "profileUrl": "https://philosophy.hku.hk/people/tao-junbo",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/tao-junbo",
+      "summary": "官网研究方向/简介：Ethics and political philosophy Chinese and comparative philosophy Research interests Confucian Political Philosophy Power and Humility Education BLAS Hon I (USyd), MSc (LSE), MA (Durham) Programme PhD, Department of Philosophy",
+      "researchKeywords": [
+        "Ethics",
+        "political philosophy Chinese",
+        "Humility Education BLAS Hon I (USyd)",
+        "MSc (LSE)",
+        "MA (Durham) Programme Ph"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-tao-junbo-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-tao-junbo-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-tao-junbo-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Philosophy（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-wang-kangyu",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Wang Kangyu",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://philosophy.hku.hk/people/wang-kangyu",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/wang-kangyu",
+      "summary": "官网研究方向/简介：is on its way. Listed under Philosophy of AI Ethics and political philosophy Epistemology and method Metaphysics, science and history Research interests Decision Theory and Practical Reason Philosophy of AI Philosophy of Economics and…",
+      "researchKeywords": [
+        "is on its way. Listed under Philosophy of AI Ethics",
+        "political philosophy Epistemology",
+        "method Metaphysics",
+        "science",
+        "history Research interests Decision Theory"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-wang-kangyu-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-wang-kangyu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-wang-kangyu-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Assistant Lecturer（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-wang-xiangqun",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Wang Xiangqun",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Faculty, Department of Philosophy",
+      "profileUrl": "https://philosophy.hku.hk/people/wang-xiangqun",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/wang-xiangqun",
+      "summary": "官网研究方向/简介：include Mahāyāna philosophy, classical Indian philosophy, and Buddhist iconography. Listed under Chinese and comparative philosophy Research interests Buddhist Philosophy Indian Philosophy Education B.A. (Zhejiang), M.A. (Zhejiang)…",
+      "researchKeywords": [
+        "include Mahāyāna philosophy",
+        "classical Indian philosophy",
+        "Buddhist iconography. Listed under Chinese"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-wang-xiangqun-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-wang-xiangqun-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-wang-xiangqun-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Philosophy（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-xindi-ye-martinsky",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Xindi Ye-Martinsky",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Faculty, Department of Philosophy",
+      "profileUrl": "https://philosophy.hku.hk/people/xindi-ye-martinsky",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/xindi-ye-martinsky",
+      "summary": "官网研究方向/简介：is on its way. Listed under Philosophy of AI Mind, language and cognition Epistemology and method Research interests Philosophy of Language Philosophical Methodology Philosophy of AI Programme PhD, Department of Philosophy",
+      "researchKeywords": [
+        "is on its way. Listed under Philosophy of AI Mind",
+        "language",
+        "cognition Epistemology"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-xindi-ye-martinsky-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-xindi-ye-martinsky-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-xindi-ye-martinsky-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, Department of Philosophy（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-yuen-ho-yin",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Yuen Ho Yin",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://philosophy.hku.hk/people/yuen-ho-yin",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/yuen-ho-yin",
+      "summary": "官网研究方向/简介：is on its way. Listed under Ethics and political philosophy Research interests Social and Global Justice Culture and Justification Responsibility Ethics Global Political Economy Education B.Soc.Sc., M.Phil. (HKU), D.Phil. (Oxford)",
+      "researchKeywords": [
+        "is on its way. Listed under Ethics",
+        "political philosophy Research interests Social",
+        "Global Justice Culture"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-yuen-ho-yin-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-yuen-ho-yin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-yuen-ho-yin-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Assistant Lecturer（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    },
+    {
+      "id": "hku-arts-phil-zach-gudmunsen",
+      "universityId": "hku",
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "name": "Zach Gudmunsen",
+      "department": "文学院 · 哲学系（Department of Philosophy）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://philosophy.hku.hk/people/zach-gudmunsen",
+      "reviewedProfileUrl": "https://philosophy.hku.hk/people/zach-gudmunsen",
+      "summary": "官网研究方向/简介：is on its way. Listed under Philosophy of AI Ethics and political philosophy Mind, language and cognition Research interests Philosophy of AI Philosophy of Action Philosophy of Mind Ethics Education B.A. (Liverpool), M.A. (Bilkent), Ph.D.…",
+      "researchKeywords": [
+        "is on its way. Listed under Philosophy of AI Ethics",
+        "political philosophy Mind",
+        "language"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "hku-arts-phil-zach-gudmunsen-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-zach-gudmunsen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "hku-arts-phil-zach-gudmunsen-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Assistant Lecturer（具体硕博指导资格须以港大文学院及研究生院确认为准）。"
+    }
+  ],
+  "facultyUpdates": [
+    {
+      "id": "hku-sbme-alice",
+      "sourceIds": [
+        "hku-arts-phil-alice-wong-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-alice-wong-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "researchKeywords": [
+        "is on its way. Listed under Philosophy of AI Mind",
+        "language",
+        "cognition Metaphysics"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-arts-chi-192",
+      "sourceIds": [
+        "hku-arts-phil-chris-fraser-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-chris-fraser-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "researchKeywords": [
+        "is on its way. Listed under Ethics",
+        "political philosophy Chinese",
+        "comparative philosophy Mind"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    },
+    {
+      "id": "hku-law-professor-daniel-bell",
+      "sourceIds": [
+        "hku-arts-phil-daniel-bell-profile-20261204",
+        "hku-arts-phil-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "hku-arts-phil-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "hku-arts-phil-daniel-bell-profile-20261204"
+      ],
+      "academicUnitIds": [
+        "hku-2"
+      ],
+      "researchKeywords": [
+        "Ethics",
+        "political philosophy Chinese"
+      ],
+      "topics": [
+        "人文与社会科学"
+      ]
+    }
+  ]
+}
