@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a100",
-  "stage": "百版里程碑！港大单校突破 2,000+ 导师，全库突破 6,800+ 导师与 240 份官方名录：港大文学院哲学/历史/现代语言及文化补齐",
+  "version": "0.1.0a101",
+  "stage": "CUHK Nursing (64/64) + HKU Sociology (47/47) & JMSC (53/53) — 6,957 faculty & 10,048 verified sources",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-04",
   "working_name": "研向",
@@ -9,15 +9,15 @@
     "universities": 7,
     "programme_or_route_cards": 192,
     "degree_routes": 326,
-    "faculty": 6800,
-    "official_sources": 8940,
+    "faculty": 6957,
+    "official_sources": 9109,
     "programmes_with_partial_requirements": 190,
     "requirement_items": 793,
     "programmes_with_partial_finances": 185,
     "finance_items": 382,
-    "official_directory_entries": 240,
+    "official_directory_entries": 245,
     "teacher_linked_sources": 963,
-    "total_sources": 9879,
+    "total_sources": 10048,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -501,11 +501,8 @@
     "补齐一批 2027/28 当期研究学位与申请材料入口。",
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
-  "changes_in_this_version": [
-    "港大文学院哲学系、历史系（45/45）、现代语言及文化学院（10/10）逐页核读入库，港大单校突破 2,000+ 导师",
-    "全库突破 6,800+ 位实读导师、9,880+ 条来源、240 份官方名录，七校数据全量通过校验与测试"
-  ],
-  "catalogue_snapshot": "sha256:8a0afa5634e5d2dd9985dbdd2b1dfe712fbe10ee39cd85aefe153bf7e9e5cf8e",
+  "changes_in_this_version": [],
+  "catalogue_snapshot": "sha256:17872cee5071bfd45e5685722f562d148199fdfc5816ebb21330d115bab576b9",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
