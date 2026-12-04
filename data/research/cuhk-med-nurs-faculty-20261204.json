@@ -1,0 +1,4547 @@
+{
+  "collegeUnitId": "cuhk-6",
+  "sources": [
+    {
+      "id": "cuhk-med-nurs-prof-dir-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/",
+      "title": "港中文那打素护理学院 · 教授团队（Professoriate Academic Staff）",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2a170736e27f3f58889c9a73af9c4cb54a45533d9d645de8c00eeac2368065f1",
+      "scope": "那打素护理学院 · 教授团队（Professoriate Academic Staff）全部教职个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "那打素护理学院 · 教授团队（Professoriate Academic Staff）共含 28 位教职人员，已全部逐页核读。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/dr-choi-kai-chow/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chair-sek-ying/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-ngo-sheung-dorothy/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-sau-man-conny/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-wai-kiu-aileen/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-yip-wing-han-carmen/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-yue-lai-helen/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chau-pak-chun-janita/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-cheng-ho-yu/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-cheung-tan-ankie/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chien-wai-tong/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chong-yuen-yu-connie/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chow-ka-ming/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-ho-long-kwan-laurie/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-huang-zehao/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-keung-sau-ho-connie/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lam-yuen-tung-thomas/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lau-ying/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-li-jiaying/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lo-hoi-shan-suzanne/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-ng-shek-nam-marques/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-so-kwok-wei-winnie/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-tam-hon-lon-alan/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-tang-wing-ki-fiona/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-wan-yuet-mei-connie/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-waye-miu-yee-mary/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-wong-cho-lee-jojo/",
+        "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-xiao-sarah/"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-lec-dir-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/",
+      "title": "港中文那打素护理学院 · 讲师团队（Lecturers）",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c4fc26474d8941e89091d56164e989ef40c567940762396058d68e03c26f3134",
+      "scope": "那打素护理学院 · 讲师团队（Lecturers）全部教职个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "那打素护理学院 · 讲师团队（Lecturers）共含 22 位教职人员，已全部逐页核读。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.nur.cuhk.edu.hk/people/lecturers/dr-chan-wai-ling-cecilia/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/dr-cheng-yeung-hung/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/mr-chim-wong-kit-roy/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/mr-leung-wai-hin-willis/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/mr-yau-chun-lung-kevin/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-elaine/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-jasmine/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-yu-yan/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chau-ka-wing-vanessa/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/ms-cheung-ka-lai-kelly/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/ms-fong-hoi-yin/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ho-pui-yee-rosa/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ip-yan-yi-serene/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/ms-lam-hiu-man-human/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/ms-lam-yuk-ki-anastasia/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/ms-leung-suk-kit-cass/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ng-sze-wing-vincci/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/ms-sin-po-yan-jade/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/ms-to-pui-ling-elaine/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/ms-tong-lee-sha-liza/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/ms-wong-so-yan-christina/",
+        "https://www.nur.cuhk.edu.hk/people/lecturers/ms-yau-wai-yan-winnie/"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-pc-dir-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professional-consultants/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/",
+      "title": "港中文那打素护理学院 · 专业顾问（Professional Consultants）",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a3d8fc3d37b849a72b2501322d7aff85c874d5f5b17d447c3d072f243ec42fe8",
+      "scope": "那打素护理学院 · 专业顾问（Professional Consultants）全部教职个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "那打素护理学院 · 专业顾问（Professional Consultants）共含 14 位教职人员，已全部逐页核读。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ahmat-ricky/",
+        "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-cheung-pui-han-alison/",
+        "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ling-cheuk-chi-gigi/",
+        "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ng-ka-lai-emily/",
+        "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ngan-hau-yi-anna/",
+        "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-pang-cho-kwan-rebecca/",
+        "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-tang-pui-yin-winnie/",
+        "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-wong-yuk-shim-doris/",
+        "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-yeung-chi-yan-cheryl/",
+        "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-yeung-wing-yan-joanna/",
+        "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-kwan-siu-kuen-winnie/",
+        "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-kwok-ching-man-zoe/",
+        "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-lo-hin-man-hermione/",
+        "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-wong-ho-yan/"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-dr-choi-kai-chow-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/dr-choi-kai-chow/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/dr-choi-kai-chow/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/dr-choi-kai-chow/",
+      "title": "港中文医学院 · 那打素护理学院 · CHOI Kai Chow 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "96c30963253c8872b0f156e85150c55494ee52d57cc04ef21ec74968d38a687e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Senior Research Fellow；官网研究方向/简介：Epidemiology and biostatistics Health behaviour research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chair-sek-ying-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chair-sek-ying/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chair-sek-ying/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chair-sek-ying/",
+      "title": "港中文医学院 · 那打素护理学院 · CHAIR Sek Ying 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "712264f4269fde8738a94edcea044c580efde52fd4bc0942d10a560a7610d3c4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Vice-Director of Research / Professor；官网研究方向/简介：Cardiovascular nursing and critical care nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chan-ngo-sheung-dorothy-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-ngo-sheung-dorothy/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-ngo-sheung-dorothy/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-ngo-sheung-dorothy/",
+      "title": "港中文医学院 · 那打素护理学院 · CHAN Ngo Sheung, Dorothy 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9d496b1623af9caa3ffb2bd22f2305292df8f6c5b1ba1e7dcd2da6e707c1cbcf",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Cancer nursing Cancer prevention Health-related issues of ethnic minorities"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chan-sau-man-conny-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-sau-man-conny/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-sau-man-conny/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-sau-man-conny/",
+      "title": "港中文医学院 · 那打素护理学院 · CHAN Sau Man, Conny 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "15f2260119a5625183f982913842481e6077a5dc67dc1172d986768fe2809d4f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor (Practice in Nursing)​；官网研究方向/简介：focuses on peri-operative nursing and surgical nursing. In recognition of her outstanding publication, she was presented with the Mary Hanna Memorial Journalism Award in 2017. She was inducted as a Fellow of the Hong…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chan-wai-kiu-aileen-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-wai-kiu-aileen/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-wai-kiu-aileen/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-wai-kiu-aileen/",
+      "title": "港中文医学院 · 那打素护理学院 · CHAN Wai Kiu, Aileen 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3aea0be776f79f5339894d5ee8b54b7ab471afb5625a21f9a8eb2faa2275205b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Associate Professor；官网研究方向/简介：Tai Chi Chronic care"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chan-yip-wing-han-carmen-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-yip-wing-han-carmen/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-yip-wing-han-carmen/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-yip-wing-han-carmen/",
+      "title": "港中文医学院 · 那打素护理学院 · Chan Yip Wing Han Carmen 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e7ad8a5b3ed6e004e85c554eb6ea54a1b36dddf96065bd4d5d91c1a31274a7f9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professoriate/Academic Staff；官网研究方向/简介：Cancer nursing and palliative care"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chan-yue-lai-helen-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-yue-lai-helen/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-yue-lai-helen/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-yue-lai-helen/",
+      "title": "港中文医学院 · 那打素护理学院 · CHAN Yue Lai, Helen 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9d0946be315656ca7a40d6f85fb55398684613f20d153c3767cafd599ab565f6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：End-of-life care Palliative care needs Chronic illness and long-term care Geriatric care Nursing ethics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chau-pak-chun-janita-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chau-pak-chun-janita/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chau-pak-chun-janita/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chau-pak-chun-janita/",
+      "title": "港中文医学院 · 那打素护理学院 · CHAU Pak Chun, Janita Emeritus 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "679d7066ce1590cb20c49a3d00cf876dec05247072033bfd2825d61ed05d2796",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Evidence synthesis and knowledge transfer Stroke rehabilitation Infection control Health informatics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-cheng-ho-yu-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-cheng-ho-yu/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-cheng-ho-yu/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-cheng-ho-yu/",
+      "title": "港中文医学院 · 那打素护理学院 · Cheng Ho Yu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8c8a473d6c5864fbbd74b0c973abb0e57c0452ef2fd3ed687fa3e267face1a9e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professoriate/Academic Staff；官网研究方向/简介：Cardiovascular care Mental health nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-cheung-tan-ankie-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-cheung-tan-ankie/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-cheung-tan-ankie/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-cheung-tan-ankie/",
+      "title": "港中文医学院 · 那打素护理学院 · CHEUNG Tan, Ankie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "321752872041833e0c4d3bb12d26fc325c99513bc4834dde211e259e95b53caa",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Child and adolescent health Digital health interventions Survivorship care Symptom management"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chien-wai-tong-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chien-wai-tong/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chien-wai-tong/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chien-wai-tong/",
+      "title": "港中文医学院 · 那打素护理学院 · CHIEN Wai Tong 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "018c216290982428fab6c5bd756966ac0eb5240430edf59b87444816ee5d68b7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Director and Professor；官网研究方向/简介：Psychosocial intervention for people with mental health problems Family intervention for psychosis, dementia, and children with SEN Patient and family needs assessment in acute care Randomised controlled trials;…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chong-yuen-yu-connie-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chong-yuen-yu-connie/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chong-yuen-yu-connie/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chong-yuen-yu-connie/",
+      "title": "港中文医学院 · 那打素护理学院 · CHONG Yuen Yu, Connie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c66eead88b8af667991e2a8526010d8f7da2f85298c1d78b7c10bf4c18317e78",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Family and child health Acceptance and Commitment Therapy Psychotherapies using acceptance, mindfulness and compassion-based approaches Artificial intelligence and digital mental health"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chow-ka-ming-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chow-ka-ming/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chow-ka-ming/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chow-ka-ming/",
+      "title": "港中文医学院 · 那打素护理学院 · Chow Ka Ming 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3b12cf862bad206024f3467e8de6665532935501076ee6422201faedf370a36b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professoriate/Academic Staff；官网研究方向/简介：Gynaecological cancer Breast cancer Obstetrics and midwifery Interprofessional"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-ho-long-kwan-laurie-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-ho-long-kwan-laurie/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-ho-long-kwan-laurie/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-ho-long-kwan-laurie/",
+      "title": "港中文医学院 · 那打素护理学院 · HO Long Kwan, Laurie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "530c8c043869f8c3b47f6b9eb54d6fed5d046da3110de34f0508a26a63ad2b45",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Addictive behaviours Dialectical behaviour therapy-informed interventions Non-communicable diseases"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-huang-zehao-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-huang-zehao/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-huang-zehao/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-huang-zehao/",
+      "title": "港中文医学院 · 那打素护理学院 · HUANG Zehao, Burgess 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "593e2b63280674b0a35ac793620b0bb1f16a8c8c6e8b1a195d646c6859ba52ef",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Cardiovascular care Behavioural interventions"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-keung-sau-ho-connie-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-keung-sau-ho-connie/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-keung-sau-ho-connie/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-keung-sau-ho-connie/",
+      "title": "港中文医学院 · 那打素护理学院 · KEUNG Sau Ho, Connie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2735b99982d995894de6c4693f7b6f8d27f615a0dfe0865cfe0c4e72d5db15b9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Associate Professor；官网研究方向/简介：Management and Leadership"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-lam-yuen-tung-thomas-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lam-yuen-tung-thomas/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lam-yuen-tung-thomas/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lam-yuen-tung-thomas/",
+      "title": "港中文医学院 · 那打素护理学院 · LAM Yuen Tung, Thomas 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "06a2ed29f98812b461fd44b2bb5a780ea0a52898c38a3e508e36e1ddb7c01fe3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Endoscopy nursing Gastroenterology Cancer and disease prevention Digital health and artificial intelligence in healthcare"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-lau-ying-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lau-ying/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lau-ying/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lau-ying/",
+      "title": "港中文医学院 · 那打素护理学院 · LAU Ying 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e24a6773495da01360ec94f2a3fcc24a4b38df087a4b02bca6e83d768a77cfb9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Preventive medicine Systematic review Instrument development and validation"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-li-jiaying-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-li-jiaying/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-li-jiaying/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-li-jiaying/",
+      "title": "港中文医学院 · 那打素护理学院 · LI Jiaying 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ca0d75d23b4e79a90c12a53c98f0f7ce79e50d2190988331b3fa308b804b4f44",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Cognitive ageing and dementia prevention Sleep health Digital and screen-based leisure Functional independence Modifiable behavioural determinants Behavioural interventions Ageing epidemiology Randomised controlled…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-lo-hoi-shan-suzanne-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lo-hoi-shan-suzanne/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lo-hoi-shan-suzanne/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lo-hoi-shan-suzanne/",
+      "title": "港中文医学院 · 那打素护理学院 · LO Hoi Shan, Suzanne 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "897fff6c1b6c662eb68ef1a7ee54dc00f4cc196978e84d82ddad2fb73b6dc5e5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Community care Evidence-based Nursing Practice Knowledge Transfer Promotion of Public Health Stroke Rehabilitation"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-ng-shek-nam-marques-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-ng-shek-nam-marques/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-ng-shek-nam-marques/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-ng-shek-nam-marques/",
+      "title": "港中文医学院 · 那打素护理学院 · NG Shek Nam, Marques 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7a4928f7d4beb43a4bccf9c777b7212e640f4b4237ba06628db11d1648dc0535",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor；官网研究方向/简介：Palliative care Renal nursing Mixed methods research"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-so-kwok-wei-winnie-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-so-kwok-wei-winnie/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-so-kwok-wei-winnie/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-so-kwok-wei-winnie/",
+      "title": "港中文医学院 · 那打素护理学院 · SO Kwok Wei, Winnie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ad81e880167feae7fc5163b3d83125646c06dc0b845928a5988332d4da5fe960",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professor；官网研究方向/简介：Cancer prevention Symptom experience and management Supportive care needs Quality of life of cancer patients"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-tam-hon-lon-alan-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-tam-hon-lon-alan/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-tam-hon-lon-alan/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-tam-hon-lon-alan/",
+      "title": "港中文医学院 · 那打素护理学院 · TAM Hon Lon, Alan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b36fb805fb792e78bc98032ffab6f2d344c09abce98440e738f77578883b0707",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Cardiometabolic disease management Geriatric care Evidence-based practice"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-tang-wing-ki-fiona-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-tang-wing-ki-fiona/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-tang-wing-ki-fiona/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-tang-wing-ki-fiona/",
+      "title": "港中文医学院 · 那打素护理学院 · TANG Wing Ki, Fiona 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "97609d67b1cfc08acc7bb5faa052ecc3fff79e44b57693487a3c7aeb3805b3a4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor (Practice in Nursing)；官网研究方向/简介：Chronic disease management Phenomenology"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-wan-yuet-mei-connie-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-wan-yuet-mei-connie/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-wan-yuet-mei-connie/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-wan-yuet-mei-connie/",
+      "title": "港中文医学院 · 那打素护理学院 · WAN Yuet Mei, Connie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0d4360f1e6ebfb688bd94247fad973d9f67fb6de782a96ec79e097713cb4b5f4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor (Practice in Nursing)；官网研究方向/简介：Management and Leadership"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-waye-miu-yee-mary-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-waye-miu-yee-mary/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-waye-miu-yee-mary/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-waye-miu-yee-mary/",
+      "title": "港中文医学院 · 那打素护理学院 · WAYE Miu Yee, Mary 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e983bcf1fa5aaee0b5b997406e9808b051f578bd08a0a221cb4da5d41f25eb3f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Adjunct Professor；官网研究方向/简介：Study of Association of Genetic Variants with Human Conditions, including Psychiatric Disorders Human Genetic Study of Developmental Dyslexia Studies on Twins and Language Development Molecular Characterization of Gene…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-wong-cho-lee-jojo-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-wong-cho-lee-jojo/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-wong-cho-lee-jojo/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-wong-cho-lee-jojo/",
+      "title": "港中文医学院 · 那打素护理学院 · WONG Cho Lee, Jojo 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ada82790f46f2d7126521a1e208b4c61c652cc625a97ebfcb5f29c96779e89e6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor；官网研究方向/简介：Cancer nursing Paediatric and adolescent care Psychological intervention"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-professor-xiao-sarah-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-xiao-sarah/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-xiao-sarah/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-xiao-sarah/",
+      "title": "港中文医学院 · 那打素护理学院 · XIAO Sarah 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "db538daef808c87163be2deab10b7c9aca499865af440fa7b2c492053b1f3f5b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor；官网研究方向/简介：Disadvantaged populations Instrument development Mental health care Qualitative methodologies Quality measurement Patient experience"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-dr-chan-wai-ling-cecilia-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/dr-chan-wai-ling-cecilia/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/dr-chan-wai-ling-cecilia/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/dr-chan-wai-ling-cecilia/",
+      "title": "港中文医学院 · 那打素护理学院 · CHAN Wai Ling, Cecilia 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "539ed6e9a587ea70b072a7a64f2fd0157e82cd980d3b68fa973eeada6aa0758e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-dr-cheng-yeung-hung-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/dr-cheng-yeung-hung/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/dr-cheng-yeung-hung/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/dr-cheng-yeung-hung/",
+      "title": "港中文医学院 · 那打素护理学院 · CHENG Yeung Hung Part-time 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6b769bed1ea98bb922bec42b2677994376da03f8ff5d923910446ce579f4b3f5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-mr-chim-wong-kit-roy-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/mr-chim-wong-kit-roy/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/mr-chim-wong-kit-roy/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/mr-chim-wong-kit-roy/",
+      "title": "港中文医学院 · 那打素护理学院 · CHIM Wong Kit, Roy 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f4f471eb74988f26d4b67fc4420849134e199a4bb6231d03c350ce58e8e361db",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Nurse (Cardiac Care Nursing) ELB801 Areas of Expertise Cardiac care nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-mr-leung-wai-hin-willis-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/mr-leung-wai-hin-willis/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/mr-leung-wai-hin-willis/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/mr-leung-wai-hin-willis/",
+      "title": "港中文医学院 · 那打素护理学院 · LEUNG Wai Hin, Willis 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9664f41f8da6f17c93e0cb0eea2962a4014c9ccf681804ae5ad085949b53be05",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-mr-yau-chun-lung-kevin-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/mr-yau-chun-lung-kevin/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/mr-yau-chun-lung-kevin/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/mr-yau-chun-lung-kevin/",
+      "title": "港中文医学院 · 那打素护理学院 · YAU Chun Lung, Kevin 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ef9239acf882b4f1001f8d4c204d9118aa0873fb083593b08281a02e83392303",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-chan-elaine-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-elaine/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-elaine/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-elaine/",
+      "title": "港中文医学院 · 那打素护理学院 · CHAN Elaine 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d68c69964db6638f7d3c25a6983fed9e8ee1c7c83af93ce83715f027ab2e0f03",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-chan-jasmine-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-jasmine/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-jasmine/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-jasmine/",
+      "title": "港中文医学院 · 那打素护理学院 · CHAN Jasmine 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3ecc53064efef97a99d338a5272044db88899c04505fc1707eff697cceb9a7f1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-chan-yu-yan-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-yu-yan/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-yu-yan/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-yu-yan/",
+      "title": "港中文医学院 · 那打素护理学院 · CHAN Yu Yan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f2abdefac9e26368c21e84f73b44f910403de0f6bbb17c5033fee36973006ae4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Nurse (Intensive Care Nursing), APN (Critical Care Nursing) ELB801 Areas of Expertise Intensive care nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-chau-ka-wing-vanessa-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chau-ka-wing-vanessa/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chau-ka-wing-vanessa/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chau-ka-wing-vanessa/",
+      "title": "港中文医学院 · 那打素护理学院 · CHAU Ka Wing, Vanessa 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d8172967cdfd0bf225b603532f435aa66bc3a6a93b73eed0422beac88fa85023",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Lecturer；官网研究方向/简介：Assistant Lecturer, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-cheung-ka-lai-kelly-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-cheung-ka-lai-kelly/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-cheung-ka-lai-kelly/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-cheung-ka-lai-kelly/",
+      "title": "港中文医学院 · 那打素护理学院 · CHEUNG Ka Lai, Kelly 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1b0190973700fe2fd685c8b077a72c889802f497f0bb22946b51569a2a618fad",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-fong-hoi-yin-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-fong-hoi-yin/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-fong-hoi-yin/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-fong-hoi-yin/",
+      "title": "港中文医学院 · 那打素护理学院 · FONG Hoi Yin, Aiki 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1b565aa03dd2b7d88d33c9f9d6d812d821fa29bffb27750464fc311f1306b40b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Nurse (cardiothoracic surgical nursing), MPH ELB801 Areas of Expertise Critical care"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-ho-pui-yee-rosa-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ho-pui-yee-rosa/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ho-pui-yee-rosa/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ho-pui-yee-rosa/",
+      "title": "港中文医学院 · 那打素护理学院 · HO Pui Yee, Rosa 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "313c59a8d97da05b61c942531329b8cc918911c5083df526771aa457c4cbdf75",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-ip-yan-yi-serene-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ip-yan-yi-serene/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ip-yan-yi-serene/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ip-yan-yi-serene/",
+      "title": "港中文医学院 · 那打素护理学院 · IP Yan Yi, Serene 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "994d7b505b52ba9e2914aa1914adbb7f045ec5a91cd31e8e71355c35f024ca3d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-lam-hiu-man-human-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-lam-hiu-man-human/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-lam-hiu-man-human/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-lam-hiu-man-human/",
+      "title": "港中文医学院 · 那打素护理学院 · LAM Hiu Man, Human 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "137a62e6d16eba6fcb4a3f5340bf5dbce60572e1c91e1d0523e0cb4c9b0cb552",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-lam-yuk-ki-anastasia-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-lam-yuk-ki-anastasia/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-lam-yuk-ki-anastasia/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-lam-yuk-ki-anastasia/",
+      "title": "港中文医学院 · 那打素护理学院 · LAM YUK KI, Anastasia 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8b214791ded4daa8d409db1235a5f484fdcb5828e0057deec4c498643dd1ab96",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-leung-suk-kit-cass-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-leung-suk-kit-cass/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-leung-suk-kit-cass/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-leung-suk-kit-cass/",
+      "title": "港中文医学院 · 那打素护理学院 · LEUNG Suk Kit, Cass 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "21c83af91616da026885cf6cafa4776ed9a5d6d4e1feb271f8475622021e3cd5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Nurse (Neuroscience Nursing) ELB801 Areas of Expertise Neurosurgery"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-ng-sze-wing-vincci-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ng-sze-wing-vincci/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ng-sze-wing-vincci/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ng-sze-wing-vincci/",
+      "title": "港中文医学院 · 那打素护理学院 · NG Sze Wing, Vincci 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "df8d82222905cf037f993ea40eac930e1d17328e38e28d05ae076fd7d8ab781f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-sin-po-yan-jade-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-sin-po-yan-jade/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-sin-po-yan-jade/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-sin-po-yan-jade/",
+      "title": "港中文医学院 · 那打素护理学院 · Sin Po Yan, Jade 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f40be1fe6b5e6476f75efbfa9c91c25da633d391044fc5e3b212b02c056ed579",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-to-pui-ling-elaine-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-to-pui-ling-elaine/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-to-pui-ling-elaine/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-to-pui-ling-elaine/",
+      "title": "港中文医学院 · 那打素护理学院 · TO Pui Ling, Elaine 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6d25e25ea5cbf7ffa29200ee93e99a264fbe3f6c9306c1b1bdc9f53cb1003294",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Nurse (Child and Adolescent Nursing), MA in Psychology ELB801 Areas of Expertise Paediatric nursing Paediatric oncology and haematology Palliative nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-tong-lee-sha-liza-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-tong-lee-sha-liza/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-tong-lee-sha-liza/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-tong-lee-sha-liza/",
+      "title": "港中文医学院 · 那打素护理学院 · TONG Lee Sha, Liza 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "948e78f05a0ef06d40236a69a6bfafe2b7f16f4c6bd2bbdcde9b6571e65161d7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-wong-so-yan-christina-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-wong-so-yan-christina/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-wong-so-yan-christina/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-wong-so-yan-christina/",
+      "title": "港中文医学院 · 那打素护理学院 · WONG So Yan, Christina 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "160ab7bf1fcb4a46184da988c2f5d49cb5f8f89064a1e4f874792f0723f79ad9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Nurse (Child and Adolescent Nursing), Certificate in Infection Control, Certificate in Research Methods in Gerontology, Certificate in Tropical Medicine ELB801 Areas of Expertise Paediatrics Bone marrow transplant…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-yau-wai-yan-winnie-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-yau-wai-yan-winnie/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-yau-wai-yan-winnie/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-yau-wai-yan-winnie/",
+      "title": "港中文医学院 · 那打素护理学院 · YAU Wai Yan, Winnie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6bc3d83171957a375bd5e13bd878c6746a469c5d0b97d4a62129ce9bf6ec558b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer；官网研究方向/简介：Lecturer, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-dr-ahmat-ricky-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ahmat-ricky/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ahmat-ricky/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ahmat-ricky/",
+      "title": "港中文医学院 · 那打素护理学院 · AHMAT Ricky 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b00be53687444e25761b874c9cf515105bed3ca0262cc02e1e2ac18dc8b8a87e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professional Consultant；官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-dr-cheung-pui-han-alison-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-cheung-pui-han-alison/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-cheung-pui-han-alison/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-cheung-pui-han-alison/",
+      "title": "港中文医学院 · 那打素护理学院 · CHEUNG Pui Han, Alison 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e3fbae89fe3f0b76aa16df3d0fcf2d01b34bd764c607ad28fb80f0901d99b590",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professional Consultant；官网研究方向/简介：Nurse (Surgical Nursing), Cert. (Infection Control), MBA (HSM), Dip.(Biostatistics), DNurs, FHKANM ("
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-dr-ling-cheuk-chi-gigi-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ling-cheuk-chi-gigi/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ling-cheuk-chi-gigi/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ling-cheuk-chi-gigi/",
+      "title": "港中文医学院 · 那打素护理学院 · LING Cheuk Chi, Gigi 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cd705d8a3d77ce5c3e78d08a6397f60532c50eb3fd5e320aaef13579c7c3fb92",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professional Consultant；官网研究方向/简介：Nurse (Hospice and Palliative Nursing), FHKANM ("
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-dr-ng-ka-lai-emily-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ng-ka-lai-emily/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ng-ka-lai-emily/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ng-ka-lai-emily/",
+      "title": "港中文医学院 · 那打素护理学院 · NG Ka Lai, Emily 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "09b253e5ed915949f29b7e44ebe1b81edd51a165a2518f08be55f47df281b92c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professional Consultant；官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-dr-ngan-hau-yi-anna-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ngan-hau-yi-anna/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ngan-hau-yi-anna/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ngan-hau-yi-anna/",
+      "title": "港中文医学院 · 那打素护理学院 · NGAN Hau Yi, Anna 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "99dbc69347b41e26c4027bb5f00a5cdac3f5ddb3f957d5e8f236b66d4a526536",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professional Consultant；官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-dr-pang-cho-kwan-rebecca-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-pang-cho-kwan-rebecca/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-pang-cho-kwan-rebecca/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-pang-cho-kwan-rebecca/",
+      "title": "港中文医学院 · 那打素护理学院 · PANG Cho Kwan, Rebecca 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c7f00177df4bbd8740d0709f697bc35481c61b39111f82e39eee0e084e910010",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professional Consultant；官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-dr-tang-pui-yin-winnie-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-tang-pui-yin-winnie/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-tang-pui-yin-winnie/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-tang-pui-yin-winnie/",
+      "title": "港中文医学院 · 那打素护理学院 · TANG Pui Yin, Winnie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "323d661984ea7d5ec75a5efe57a4b8917a5c70610623a8ee4c71ece1d4586099",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professional Consultant；官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-dr-wong-yuk-shim-doris-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-wong-yuk-shim-doris/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-wong-yuk-shim-doris/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-wong-yuk-shim-doris/",
+      "title": "港中文医学院 · 那打素护理学院 · WONG Yuk Shim, Doris 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2cd3eb2effa7ea4462c6c7c0b47edf7c314ab94968e6246f6c44382400b6dc7f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professional Consultant；官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-dr-yeung-chi-yan-cheryl-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-yeung-chi-yan-cheryl/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-yeung-chi-yan-cheryl/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-yeung-chi-yan-cheryl/",
+      "title": "港中文医学院 · 那打素护理学院 · YEUNG Chi Yan, Cheryl 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9d121903eb98ba7ba30a6f3f2c0d3dc36ea7280b43cf3b85e003460dc838050b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professional Consultant；官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-dr-yeung-wing-yan-joanna-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-yeung-wing-yan-joanna/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-yeung-wing-yan-joanna/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-yeung-wing-yan-joanna/",
+      "title": "港中文医学院 · 那打素护理学院 · YEUNG Wing Yan, Joanna 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0866431e783724f836ec29e7940db0ce25c6bbd29b0e84ad61cdfeb001e74d5b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professional Consultant；官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-kwan-siu-kuen-winnie-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-kwan-siu-kuen-winnie/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-kwan-siu-kuen-winnie/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-kwan-siu-kuen-winnie/",
+      "title": "港中文医学院 · 那打素护理学院 · KWAN Siu Kuen, Winnie 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ecadd2fe6bb3cbc422cd0ad347ad7cda10a0ca8327a8e16e2cd78a64915e64ef",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professional Consultant；官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-kwok-ching-man-zoe-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-kwok-ching-man-zoe/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-kwok-ching-man-zoe/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-kwok-ching-man-zoe/",
+      "title": "港中文医学院 · 那打素护理学院 · KWOK Ching Man, Zoe 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a9bb5fec371a1409b21bd09dd9050be553d8c22727c6b0d6471b471d5427ff34",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professional Consultant；官网研究方向/简介：Nurse (Gerentological Nursing) ELB626 Areas of Expertise Gerontology Health promotion Primary healthcare"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-lo-hin-man-hermione-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-lo-hin-man-hermione/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-lo-hin-man-hermione/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-lo-hin-man-hermione/",
+      "title": "港中文医学院 · 那打素护理学院 · LO Hin Man, Hermione 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bbd21967efff275cee4813350872442e098d169419b0caf80559754756c399c7",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professional Consultant；官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-nurs-ms-wong-ho-yan-profile-20261204",
+      "url": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-wong-ho-yan/",
+      "originalUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-wong-ho-yan/",
+      "retrievedUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-wong-ho-yan/",
+      "title": "港中文医学院 · 那打素护理学院 · WONG Ho Yan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "161d76b761ee2762ddf81ffae422bf64c9e06118875eac4a909125523b1128ec",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Professional Consultant；官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-med-nurs-prof-directory",
+      "universityId": "cuhk",
+      "unit": "那打素护理学院 · 教授团队（Professoriate Academic Staff）",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/",
+      "sourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 28 位教职个人页已逐页核读。",
+      "profileLinksObserved": 28,
+      "census": {
+        "observedTotal": 28,
+        "profilesRead": 28,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "CHOI Kai Chow",
+            "directoryPosition": "Senior Research Fellow",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/dr-choi-kai-chow/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-dr-choi-kai-chow-profile-20261204",
+            "facultyId": "cuhk-med-nurs-dr-choi-kai-chow"
+          },
+          {
+            "name": "CHAIR Sek Ying",
+            "directoryPosition": "Vice-Director of Research / Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chair-sek-ying/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-chair-sek-ying-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-chair-sek-ying"
+          },
+          {
+            "name": "CHAN Ngo Sheung, Dorothy",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-ngo-sheung-dorothy/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-chan-ngo-sheung-dorothy-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-chan-ngo-sheung-dorothy"
+          },
+          {
+            "name": "CHAN Sau Man, Conny",
+            "directoryPosition": "Associate Professor (Practice in Nursing)​",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-sau-man-conny/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-chan-sau-man-conny-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-chan-sau-man-conny"
+          },
+          {
+            "name": "CHAN Wai Kiu, Aileen",
+            "directoryPosition": "Adjunct Associate Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-wai-kiu-aileen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-chan-wai-kiu-aileen-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-chan-wai-kiu-aileen"
+          },
+          {
+            "name": "Chan Yip Wing Han Carmen",
+            "directoryPosition": "Professoriate/Academic Staff",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-yip-wing-han-carmen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-chan-yip-wing-han-carmen-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-chan-yip-wing-han-carmen"
+          },
+          {
+            "name": "CHAN Yue Lai, Helen",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-yue-lai-helen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-chan-yue-lai-helen-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-chan-yue-lai-helen"
+          },
+          {
+            "name": "CHAU Pak Chun, Janita Emeritus",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chau-pak-chun-janita/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-chau-pak-chun-janita-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-chau-pak-chun-janita"
+          },
+          {
+            "name": "Cheng Ho Yu",
+            "directoryPosition": "Professoriate/Academic Staff",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-cheng-ho-yu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-cheng-ho-yu-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-cheng-ho-yu"
+          },
+          {
+            "name": "CHEUNG Tan, Ankie",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-cheung-tan-ankie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-cheung-tan-ankie-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-cheung-tan-ankie"
+          },
+          {
+            "name": "CHIEN Wai Tong",
+            "directoryPosition": "Director and Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chien-wai-tong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-chien-wai-tong-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-chien-wai-tong"
+          },
+          {
+            "name": "CHONG Yuen Yu, Connie",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chong-yuen-yu-connie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-chong-yuen-yu-connie-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-chong-yuen-yu-connie"
+          },
+          {
+            "name": "Chow Ka Ming",
+            "directoryPosition": "Professoriate/Academic Staff",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chow-ka-ming/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-chow-ka-ming-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-chow-ka-ming"
+          },
+          {
+            "name": "HO Long Kwan, Laurie",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-ho-long-kwan-laurie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-ho-long-kwan-laurie-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-ho-long-kwan-laurie"
+          },
+          {
+            "name": "HUANG Zehao, Burgess",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-huang-zehao/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-huang-zehao-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-huang-zehao"
+          },
+          {
+            "name": "KEUNG Sau Ho, Connie",
+            "directoryPosition": "Adjunct Associate Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-keung-sau-ho-connie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-keung-sau-ho-connie-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-keung-sau-ho-connie"
+          },
+          {
+            "name": "LAM Yuen Tung, Thomas",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lam-yuen-tung-thomas/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-lam-yuen-tung-thomas-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-lam-yuen-tung-thomas"
+          },
+          {
+            "name": "LAU Ying",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lau-ying/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-lau-ying-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-lau-ying"
+          },
+          {
+            "name": "LI Jiaying",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-li-jiaying/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-li-jiaying-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-li-jiaying"
+          },
+          {
+            "name": "LO Hoi Shan, Suzanne",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lo-hoi-shan-suzanne/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-lo-hoi-shan-suzanne-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-lo-hoi-shan-suzanne"
+          },
+          {
+            "name": "NG Shek Nam, Marques",
+            "directoryPosition": "Assistant Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-ng-shek-nam-marques/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-ng-shek-nam-marques-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-ng-shek-nam-marques"
+          },
+          {
+            "name": "SO Kwok Wei, Winnie",
+            "directoryPosition": "Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-so-kwok-wei-winnie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-so-kwok-wei-winnie-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-so-kwok-wei-winnie"
+          },
+          {
+            "name": "TAM Hon Lon, Alan",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-tam-hon-lon-alan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-tam-hon-lon-alan-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-tam-hon-lon-alan"
+          },
+          {
+            "name": "TANG Wing Ki, Fiona",
+            "directoryPosition": "Associate Professor (Practice in Nursing)",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-tang-wing-ki-fiona/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-tang-wing-ki-fiona-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-tang-wing-ki-fiona"
+          },
+          {
+            "name": "WAN Yuet Mei, Connie",
+            "directoryPosition": "Associate Professor (Practice in Nursing)",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-wan-yuet-mei-connie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-wan-yuet-mei-connie-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-wan-yuet-mei-connie"
+          },
+          {
+            "name": "WAYE Miu Yee, Mary",
+            "directoryPosition": "Adjunct Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-waye-miu-yee-mary/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-waye-miu-yee-mary-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-waye-miu-yee-mary"
+          },
+          {
+            "name": "WONG Cho Lee, Jojo",
+            "directoryPosition": "Associate Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-wong-cho-lee-jojo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-wong-cho-lee-jojo-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-wong-cho-lee-jojo"
+          },
+          {
+            "name": "XIAO Sarah",
+            "directoryPosition": "Research Assistant Professor",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-xiao-sarah/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-professor-xiao-sarah-profile-20261204",
+            "facultyId": "cuhk-med-nurs-professor-xiao-sarah"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-lec-directory",
+      "universityId": "cuhk",
+      "unit": "那打素护理学院 · 讲师团队（Lecturers）",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/",
+      "sourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 22 位教职个人页已逐页核读。",
+      "profileLinksObserved": 22,
+      "census": {
+        "observedTotal": 22,
+        "profilesRead": 22,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "CHAN Wai Ling, Cecilia",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/dr-chan-wai-ling-cecilia/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-dr-chan-wai-ling-cecilia-profile-20261204",
+            "facultyId": "cuhk-med-nurs-dr-chan-wai-ling-cecilia"
+          },
+          {
+            "name": "CHENG Yeung Hung Part-time",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/dr-cheng-yeung-hung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-dr-cheng-yeung-hung-profile-20261204",
+            "facultyId": "cuhk-med-nurs-dr-cheng-yeung-hung"
+          },
+          {
+            "name": "CHIM Wong Kit, Roy",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/mr-chim-wong-kit-roy/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-mr-chim-wong-kit-roy-profile-20261204",
+            "facultyId": "cuhk-med-nurs-mr-chim-wong-kit-roy"
+          },
+          {
+            "name": "LEUNG Wai Hin, Willis",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/mr-leung-wai-hin-willis/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-mr-leung-wai-hin-willis-profile-20261204",
+            "facultyId": "cuhk-med-nurs-mr-leung-wai-hin-willis"
+          },
+          {
+            "name": "YAU Chun Lung, Kevin",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/mr-yau-chun-lung-kevin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-mr-yau-chun-lung-kevin-profile-20261204",
+            "facultyId": "cuhk-med-nurs-mr-yau-chun-lung-kevin"
+          },
+          {
+            "name": "CHAN Elaine",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-elaine/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-chan-elaine-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-chan-elaine"
+          },
+          {
+            "name": "CHAN Jasmine",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-jasmine/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-chan-jasmine-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-chan-jasmine"
+          },
+          {
+            "name": "CHAN Yu Yan",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-yu-yan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-chan-yu-yan-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-chan-yu-yan"
+          },
+          {
+            "name": "CHAU Ka Wing, Vanessa",
+            "directoryPosition": "Assistant Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chau-ka-wing-vanessa/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-chau-ka-wing-vanessa-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-chau-ka-wing-vanessa"
+          },
+          {
+            "name": "CHEUNG Ka Lai, Kelly",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-cheung-ka-lai-kelly/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-cheung-ka-lai-kelly-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-cheung-ka-lai-kelly"
+          },
+          {
+            "name": "FONG Hoi Yin, Aiki",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-fong-hoi-yin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-fong-hoi-yin-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-fong-hoi-yin"
+          },
+          {
+            "name": "HO Pui Yee, Rosa",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ho-pui-yee-rosa/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-ho-pui-yee-rosa-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-ho-pui-yee-rosa"
+          },
+          {
+            "name": "IP Yan Yi, Serene",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ip-yan-yi-serene/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-ip-yan-yi-serene-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-ip-yan-yi-serene"
+          },
+          {
+            "name": "LAM Hiu Man, Human",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-lam-hiu-man-human/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-lam-hiu-man-human-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-lam-hiu-man-human"
+          },
+          {
+            "name": "LAM YUK KI, Anastasia",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-lam-yuk-ki-anastasia/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-lam-yuk-ki-anastasia-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-lam-yuk-ki-anastasia"
+          },
+          {
+            "name": "LEUNG Suk Kit, Cass",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-leung-suk-kit-cass/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-leung-suk-kit-cass-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-leung-suk-kit-cass"
+          },
+          {
+            "name": "NG Sze Wing, Vincci",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ng-sze-wing-vincci/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-ng-sze-wing-vincci-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-ng-sze-wing-vincci"
+          },
+          {
+            "name": "Sin Po Yan, Jade",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-sin-po-yan-jade/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-sin-po-yan-jade-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-sin-po-yan-jade"
+          },
+          {
+            "name": "TO Pui Ling, Elaine",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-to-pui-ling-elaine/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-to-pui-ling-elaine-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-to-pui-ling-elaine"
+          },
+          {
+            "name": "TONG Lee Sha, Liza",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-tong-lee-sha-liza/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-tong-lee-sha-liza-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-tong-lee-sha-liza"
+          },
+          {
+            "name": "WONG So Yan, Christina",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-wong-so-yan-christina/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-wong-so-yan-christina-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-wong-so-yan-christina"
+          },
+          {
+            "name": "YAU Wai Yan, Winnie",
+            "directoryPosition": "Lecturer",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-yau-wai-yan-winnie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-yau-wai-yan-winnie-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-yau-wai-yan-winnie"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-pc-directory",
+      "universityId": "cuhk",
+      "unit": "那打素护理学院 · 专业顾问（Professional Consultants）",
+      "url": "https://www.nur.cuhk.edu.hk/people/professional-consultants/",
+      "sourceIds": [
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 14 位教职个人页已逐页核读。",
+      "profileLinksObserved": 14,
+      "census": {
+        "observedTotal": 14,
+        "profilesRead": 14,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "AHMAT Ricky",
+            "directoryPosition": "Professional Consultant",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ahmat-ricky/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-dr-ahmat-ricky-profile-20261204",
+            "facultyId": "cuhk-med-nurs-dr-ahmat-ricky"
+          },
+          {
+            "name": "CHEUNG Pui Han, Alison",
+            "directoryPosition": "Professional Consultant",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-cheung-pui-han-alison/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-dr-cheung-pui-han-alison-profile-20261204",
+            "facultyId": "cuhk-med-nurs-dr-cheung-pui-han-alison"
+          },
+          {
+            "name": "LING Cheuk Chi, Gigi",
+            "directoryPosition": "Professional Consultant",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ling-cheuk-chi-gigi/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-dr-ling-cheuk-chi-gigi-profile-20261204",
+            "facultyId": "cuhk-med-nurs-dr-ling-cheuk-chi-gigi"
+          },
+          {
+            "name": "NG Ka Lai, Emily",
+            "directoryPosition": "Professional Consultant",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ng-ka-lai-emily/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-dr-ng-ka-lai-emily-profile-20261204",
+            "facultyId": "cuhk-med-nurs-dr-ng-ka-lai-emily"
+          },
+          {
+            "name": "NGAN Hau Yi, Anna",
+            "directoryPosition": "Professional Consultant",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ngan-hau-yi-anna/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-dr-ngan-hau-yi-anna-profile-20261204",
+            "facultyId": "cuhk-med-nurs-dr-ngan-hau-yi-anna"
+          },
+          {
+            "name": "PANG Cho Kwan, Rebecca",
+            "directoryPosition": "Professional Consultant",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-pang-cho-kwan-rebecca/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-dr-pang-cho-kwan-rebecca-profile-20261204",
+            "facultyId": "cuhk-med-nurs-dr-pang-cho-kwan-rebecca"
+          },
+          {
+            "name": "TANG Pui Yin, Winnie",
+            "directoryPosition": "Professional Consultant",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-tang-pui-yin-winnie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-dr-tang-pui-yin-winnie-profile-20261204",
+            "facultyId": "cuhk-med-nurs-dr-tang-pui-yin-winnie"
+          },
+          {
+            "name": "WONG Yuk Shim, Doris",
+            "directoryPosition": "Professional Consultant",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-wong-yuk-shim-doris/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-dr-wong-yuk-shim-doris-profile-20261204",
+            "facultyId": "cuhk-med-nurs-dr-wong-yuk-shim-doris"
+          },
+          {
+            "name": "YEUNG Chi Yan, Cheryl",
+            "directoryPosition": "Professional Consultant",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-yeung-chi-yan-cheryl/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-dr-yeung-chi-yan-cheryl-profile-20261204",
+            "facultyId": "cuhk-med-nurs-dr-yeung-chi-yan-cheryl"
+          },
+          {
+            "name": "YEUNG Wing Yan, Joanna",
+            "directoryPosition": "Professional Consultant",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-yeung-wing-yan-joanna/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-dr-yeung-wing-yan-joanna-profile-20261204",
+            "facultyId": "cuhk-med-nurs-dr-yeung-wing-yan-joanna"
+          },
+          {
+            "name": "KWAN Siu Kuen, Winnie",
+            "directoryPosition": "Professional Consultant",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-kwan-siu-kuen-winnie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-kwan-siu-kuen-winnie-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-kwan-siu-kuen-winnie"
+          },
+          {
+            "name": "KWOK Ching Man, Zoe",
+            "directoryPosition": "Professional Consultant",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-kwok-ching-man-zoe/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-kwok-ching-man-zoe-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-kwok-ching-man-zoe"
+          },
+          {
+            "name": "LO Hin Man, Hermione",
+            "directoryPosition": "Professional Consultant",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-lo-hin-man-hermione/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-lo-hin-man-hermione-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-lo-hin-man-hermione"
+          },
+          {
+            "name": "WONG Ho Yan",
+            "directoryPosition": "Professional Consultant",
+            "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-wong-ho-yan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-nurs-ms-wong-ho-yan-profile-20261204",
+            "facultyId": "cuhk-med-nurs-ms-wong-ho-yan"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "那打素护理学院 · 教授团队（Professoriate Academic Staff）",
+      "url": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "scopeNote": "全部 28 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    },
+    {
+      "label": "那打素护理学院 · 讲师团队（Lecturers）",
+      "url": "https://www.nur.cuhk.edu.hk/people/lecturers/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "scopeNote": "全部 22 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    },
+    {
+      "label": "那打素护理学院 · 专业顾问（Professional Consultants）",
+      "url": "https://www.nur.cuhk.edu.hk/people/professional-consultants/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "scopeNote": "全部 14 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-med-nurs-dr-choi-kai-chow",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHOI Kai Chow",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Senior Research Fellow",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/dr-choi-kai-chow/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/dr-choi-kai-chow/",
+      "summary": "官网研究方向/简介：Epidemiology and biostatistics Health behaviour research",
+      "researchKeywords": [
+        "Epidemiology",
+        "biostatistics Health behaviour research"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-dr-choi-kai-chow-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-dr-choi-kai-chow-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-dr-choi-kai-chow-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Senior Research Fellow（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chair-sek-ying",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHAIR Sek Ying",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Vice-Director of Research / Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chair-sek-ying/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chair-sek-ying/",
+      "summary": "官网研究方向/简介：Cardiovascular nursing and critical care nursing",
+      "researchKeywords": [
+        "Cardiovascular nursing",
+        "critical care nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-chair-sek-ying-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-chair-sek-ying-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-chair-sek-ying-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chan-ngo-sheung-dorothy",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHAN Ngo Sheung, Dorothy",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-ngo-sheung-dorothy/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-ngo-sheung-dorothy/",
+      "summary": "官网研究方向/简介：Cancer nursing Cancer prevention Health-related issues of ethnic minorities",
+      "researchKeywords": [
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-chan-ngo-sheung-dorothy-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-chan-ngo-sheung-dorothy-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-chan-ngo-sheung-dorothy-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chan-sau-man-conny",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHAN Sau Man, Conny",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Associate Professor (Practice in Nursing)​",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-sau-man-conny/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-sau-man-conny/",
+      "summary": "官网研究方向/简介：focuses on peri-operative nursing and surgical nursing. In recognition of her outstanding publication, she was presented with the Mary Hanna Memorial Journalism Award in 2017. She was inducted as a Fellow of the Hong…",
+      "researchKeywords": [
+        "focuses on peri-operative nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-chan-sau-man-conny-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-chan-sau-man-conny-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-chan-sau-man-conny-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Associate Professor (Practice in Nursing)​（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chan-wai-kiu-aileen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHAN Wai Kiu, Aileen",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Adjunct Associate Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-wai-kiu-aileen/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-wai-kiu-aileen/",
+      "summary": "官网研究方向/简介：Tai Chi Chronic care",
+      "researchKeywords": [
+        "Tai Chi Chronic care"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-chan-wai-kiu-aileen-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-chan-wai-kiu-aileen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-chan-wai-kiu-aileen-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Associate Professor（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chan-yip-wing-han-carmen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Chan Yip Wing Han Carmen",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professoriate/Academic Staff",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-yip-wing-han-carmen/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-yip-wing-han-carmen/",
+      "summary": "官网研究方向/简介：Cancer nursing and palliative care",
+      "researchKeywords": [
+        "Cancer nursing",
+        "palliative care"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-chan-yip-wing-han-carmen-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-chan-yip-wing-han-carmen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-chan-yip-wing-han-carmen-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chan-yue-lai-helen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHAN Yue Lai, Helen",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-yue-lai-helen/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chan-yue-lai-helen/",
+      "summary": "官网研究方向/简介：End-of-life care Palliative care needs Chronic illness and long-term care Geriatric care Nursing ethics",
+      "researchKeywords": [
+        "End-of-life care Palliative care needs Chronic illness",
+        "long-term care Geriatric care Nursing ethics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-chan-yue-lai-helen-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-chan-yue-lai-helen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-chan-yue-lai-helen-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chau-pak-chun-janita",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHAU Pak Chun, Janita Emeritus",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chau-pak-chun-janita/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chau-pak-chun-janita/",
+      "summary": "官网研究方向/简介：Evidence synthesis and knowledge transfer Stroke rehabilitation Infection control Health informatics",
+      "researchKeywords": [
+        "Evidence synthesis"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-chau-pak-chun-janita-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-chau-pak-chun-janita-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-chau-pak-chun-janita-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-cheng-ho-yu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Cheng Ho Yu",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professoriate/Academic Staff",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-cheng-ho-yu/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-cheng-ho-yu/",
+      "summary": "官网研究方向/简介：Cardiovascular care Mental health nursing",
+      "researchKeywords": [
+        "Cardiovascular care Mental health nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-cheng-ho-yu-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-cheng-ho-yu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-cheng-ho-yu-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-cheung-tan-ankie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHEUNG Tan, Ankie",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-cheung-tan-ankie/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-cheung-tan-ankie/",
+      "summary": "官网研究方向/简介：Child and adolescent health Digital health interventions Survivorship care Symptom management",
+      "researchKeywords": [
+        "Child"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-cheung-tan-ankie-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-cheung-tan-ankie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-cheung-tan-ankie-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chien-wai-tong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHIEN Wai Tong",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Director and Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chien-wai-tong/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chien-wai-tong/",
+      "summary": "官网研究方向/简介：Psychosocial intervention for people with mental health problems Family intervention for psychosis, dementia, and children with SEN Patient and family needs assessment in acute care Randomised controlled trials;…",
+      "researchKeywords": [
+        "dementia",
+        "children with SEN Patient",
+        "family needs assessment in acute care Randomised control"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-chien-wai-tong-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-chien-wai-tong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-chien-wai-tong-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chong-yuen-yu-connie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHONG Yuen Yu, Connie",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chong-yuen-yu-connie/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chong-yuen-yu-connie/",
+      "summary": "官网研究方向/简介：Family and child health Acceptance and Commitment Therapy Psychotherapies using acceptance, mindfulness and compassion-based approaches Artificial intelligence and digital mental health",
+      "researchKeywords": [
+        "Family",
+        "child health Acceptance",
+        "Commitment Therapy Psychotherapies using acceptance",
+        "mindfulness",
+        "compassion-based approaches Artificial intelligence"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-chong-yuen-yu-connie-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-chong-yuen-yu-connie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-chong-yuen-yu-connie-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-chow-ka-ming",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Chow Ka Ming",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professoriate/Academic Staff",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chow-ka-ming/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-chow-ka-ming/",
+      "summary": "官网研究方向/简介：Gynaecological cancer Breast cancer Obstetrics and midwifery Interprofessional",
+      "researchKeywords": [
+        "Gynaecological cancer Breast cancer Obstetrics",
+        "midwifery Interprofessional"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-chow-ka-ming-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-chow-ka-ming-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-chow-ka-ming-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-ho-long-kwan-laurie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "HO Long Kwan, Laurie",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-ho-long-kwan-laurie/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-ho-long-kwan-laurie/",
+      "summary": "官网研究方向/简介：Addictive behaviours Dialectical behaviour therapy-informed interventions Non-communicable diseases",
+      "researchKeywords": [
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-ho-long-kwan-laurie-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-ho-long-kwan-laurie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-ho-long-kwan-laurie-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-huang-zehao",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "HUANG Zehao, Burgess",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-huang-zehao/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-huang-zehao/",
+      "summary": "官网研究方向/简介：Cardiovascular care Behavioural interventions",
+      "researchKeywords": [
+        "Cardiovascular care Behavioural interventions"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-huang-zehao-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-huang-zehao-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-huang-zehao-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-keung-sau-ho-connie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "KEUNG Sau Ho, Connie",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Adjunct Associate Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-keung-sau-ho-connie/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-keung-sau-ho-connie/",
+      "summary": "官网研究方向/简介：Management and Leadership",
+      "researchKeywords": [
+        "Management",
+        "Leadership"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-keung-sau-ho-connie-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-keung-sau-ho-connie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-keung-sau-ho-connie-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Associate Professor（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-professor-lam-yuen-tung-thomas",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "LAM Yuen Tung, Thomas",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lam-yuen-tung-thomas/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lam-yuen-tung-thomas/",
+      "summary": "官网研究方向/简介：Endoscopy nursing Gastroenterology Cancer and disease prevention Digital health and artificial intelligence in healthcare",
+      "researchKeywords": [
+        "Endoscopy nursing Gastroenterology Cancer",
+        "disease prevention Digital health",
+        "artificial intelligence in healthcare"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-lam-yuen-tung-thomas-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-lam-yuen-tung-thomas-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-lam-yuen-tung-thomas-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-lau-ying",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "LAU Ying",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lau-ying/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lau-ying/",
+      "summary": "官网研究方向/简介：Preventive medicine Systematic review Instrument development and validation",
+      "researchKeywords": [
+        "Preventive medicine Systematic review Instrument development",
+        "validation"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-lau-ying-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-lau-ying-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-lau-ying-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-li-jiaying",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "LI Jiaying",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-li-jiaying/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-li-jiaying/",
+      "summary": "官网研究方向/简介：Cognitive ageing and dementia prevention Sleep health Digital and screen-based leisure Functional independence Modifiable behavioural determinants Behavioural interventions Ageing epidemiology Randomised controlled…",
+      "researchKeywords": [
+        "Cognitive ageing",
+        "dementia prevention Sleep health Digital"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-li-jiaying-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-li-jiaying-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-li-jiaying-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-lo-hoi-shan-suzanne",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "LO Hoi Shan, Suzanne",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lo-hoi-shan-suzanne/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-lo-hoi-shan-suzanne/",
+      "summary": "官网研究方向/简介：Community care Evidence-based Nursing Practice Knowledge Transfer Promotion of Public Health Stroke Rehabilitation",
+      "researchKeywords": [
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-lo-hoi-shan-suzanne-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-lo-hoi-shan-suzanne-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-lo-hoi-shan-suzanne-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-ng-shek-nam-marques",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "NG Shek Nam, Marques",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Assistant Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-ng-shek-nam-marques/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-ng-shek-nam-marques/",
+      "summary": "官网研究方向/简介：Palliative care Renal nursing Mixed methods research",
+      "researchKeywords": [
+        "Palliative care Renal nursing Mixed methods research"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-ng-shek-nam-marques-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-ng-shek-nam-marques-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-ng-shek-nam-marques-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-so-kwok-wei-winnie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "SO Kwok Wei, Winnie",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-so-kwok-wei-winnie/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-so-kwok-wei-winnie/",
+      "summary": "官网研究方向/简介：Cancer prevention Symptom experience and management Supportive care needs Quality of life of cancer patients",
+      "researchKeywords": [
+        "Cancer prevention Symptom experience"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-so-kwok-wei-winnie-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-so-kwok-wei-winnie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-so-kwok-wei-winnie-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-tam-hon-lon-alan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "TAM Hon Lon, Alan",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-tam-hon-lon-alan/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-tam-hon-lon-alan/",
+      "summary": "官网研究方向/简介：Cardiometabolic disease management Geriatric care Evidence-based practice",
+      "researchKeywords": [
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-tam-hon-lon-alan-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-tam-hon-lon-alan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-tam-hon-lon-alan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-tang-wing-ki-fiona",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "TANG Wing Ki, Fiona",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Associate Professor (Practice in Nursing)",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-tang-wing-ki-fiona/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-tang-wing-ki-fiona/",
+      "summary": "官网研究方向/简介：Chronic disease management Phenomenology",
+      "researchKeywords": [
+        "Chronic disease management Phenomenology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-tang-wing-ki-fiona-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-tang-wing-ki-fiona-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-tang-wing-ki-fiona-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Associate Professor (Practice in Nursing)（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-professor-wan-yuet-mei-connie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "WAN Yuet Mei, Connie",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Associate Professor (Practice in Nursing)",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-wan-yuet-mei-connie/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-wan-yuet-mei-connie/",
+      "summary": "官网研究方向/简介：Management and Leadership",
+      "researchKeywords": [
+        "Management",
+        "Leadership"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-wan-yuet-mei-connie-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-wan-yuet-mei-connie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-wan-yuet-mei-connie-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Associate Professor (Practice in Nursing)（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-professor-waye-miu-yee-mary",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "WAYE Miu Yee, Mary",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Adjunct Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-waye-miu-yee-mary/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-waye-miu-yee-mary/",
+      "summary": "官网研究方向/简介：Study of Association of Genetic Variants with Human Conditions, including Psychiatric Disorders Human Genetic Study of Developmental Dyslexia Studies on Twins and Language Development Molecular Characterization of Gene…",
+      "researchKeywords": [
+        "Language Development Molecular Charac"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-waye-miu-yee-mary-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-waye-miu-yee-mary-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-waye-miu-yee-mary-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Adjunct Professor（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-professor-wong-cho-lee-jojo",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "WONG Cho Lee, Jojo",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Associate Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-wong-cho-lee-jojo/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-wong-cho-lee-jojo/",
+      "summary": "官网研究方向/简介：Cancer nursing Paediatric and adolescent care Psychological intervention",
+      "researchKeywords": [
+        "Cancer nursing Paediatric",
+        "adolescent care Psychological intervention"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-wong-cho-lee-jojo-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-wong-cho-lee-jojo-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-wong-cho-lee-jojo-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-professor-xiao-sarah",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "XIAO Sarah",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Research Assistant Professor",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-xiao-sarah/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/professor-xiao-sarah/",
+      "summary": "官网研究方向/简介：Disadvantaged populations Instrument development Mental health care Qualitative methodologies Quality measurement Patient experience",
+      "researchKeywords": [
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-professor-xiao-sarah-profile-20261204",
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-prof-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-professor-xiao-sarah-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-professor-xiao-sarah-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-nurs-dr-chan-wai-ling-cecilia",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHAN Wai Ling, Cecilia",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/dr-chan-wai-ling-cecilia/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/dr-chan-wai-ling-cecilia/",
+      "summary": "官网研究方向/简介：Lecturer, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Lecturer",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-dr-chan-wai-ling-cecilia-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-dr-chan-wai-ling-cecilia-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-dr-chan-wai-ling-cecilia-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-dr-cheng-yeung-hung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHENG Yeung Hung Part-time",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/dr-cheng-yeung-hung/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/dr-cheng-yeung-hung/",
+      "summary": "官网研究方向/简介：Lecturer, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Lecturer",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-dr-cheng-yeung-hung-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-dr-cheng-yeung-hung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-dr-cheng-yeung-hung-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-mr-chim-wong-kit-roy",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHIM Wong Kit, Roy",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/mr-chim-wong-kit-roy/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/mr-chim-wong-kit-roy/",
+      "summary": "官网研究方向/简介：Nurse (Cardiac Care Nursing) ELB801 Areas of Expertise Cardiac care nursing",
+      "researchKeywords": [
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-mr-chim-wong-kit-roy-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-mr-chim-wong-kit-roy-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-mr-chim-wong-kit-roy-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-mr-leung-wai-hin-willis",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "LEUNG Wai Hin, Willis",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/mr-leung-wai-hin-willis/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/mr-leung-wai-hin-willis/",
+      "summary": "官网研究方向/简介：Lecturer, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Lecturer",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-mr-leung-wai-hin-willis-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-mr-leung-wai-hin-willis-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-mr-leung-wai-hin-willis-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-mr-yau-chun-lung-kevin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "YAU Chun Lung, Kevin",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/mr-yau-chun-lung-kevin/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/mr-yau-chun-lung-kevin/",
+      "summary": "官网研究方向/简介：Lecturer, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Lecturer",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-mr-yau-chun-lung-kevin-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-mr-yau-chun-lung-kevin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-mr-yau-chun-lung-kevin-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-chan-elaine",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHAN Elaine",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-elaine/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-elaine/",
+      "summary": "官网研究方向/简介：Lecturer, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Lecturer",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-chan-elaine-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-chan-elaine-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-chan-elaine-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-chan-jasmine",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHAN Jasmine",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-jasmine/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-jasmine/",
+      "summary": "官网研究方向/简介：Lecturer, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Lecturer",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-chan-jasmine-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-chan-jasmine-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-chan-jasmine-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-chan-yu-yan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHAN Yu Yan",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-yu-yan/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chan-yu-yan/",
+      "summary": "官网研究方向/简介：Nurse (Intensive Care Nursing), APN (Critical Care Nursing) ELB801 Areas of Expertise Intensive care nursing",
+      "researchKeywords": [
+        "Nurse (Intensive Care Nursing)"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-chan-yu-yan-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-chan-yu-yan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-chan-yu-yan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-chau-ka-wing-vanessa",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHAU Ka Wing, Vanessa",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Assistant Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chau-ka-wing-vanessa/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-chau-ka-wing-vanessa/",
+      "summary": "官网研究方向/简介：Assistant Lecturer, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Assistant Lecturer",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-chau-ka-wing-vanessa-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-chau-ka-wing-vanessa-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-chau-ka-wing-vanessa-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Assistant Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-cheung-ka-lai-kelly",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHEUNG Ka Lai, Kelly",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-cheung-ka-lai-kelly/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-cheung-ka-lai-kelly/",
+      "summary": "官网研究方向/简介：Lecturer, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Lecturer",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-cheung-ka-lai-kelly-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-cheung-ka-lai-kelly-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-cheung-ka-lai-kelly-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-fong-hoi-yin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "FONG Hoi Yin, Aiki",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-fong-hoi-yin/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-fong-hoi-yin/",
+      "summary": "官网研究方向/简介：Nurse (cardiothoracic surgical nursing), MPH ELB801 Areas of Expertise Critical care",
+      "researchKeywords": [
+        "Nurse (cardiothoracic surgical nursing)",
+        "MPH ELB801 Areas of Expertise Critical care"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-fong-hoi-yin-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-fong-hoi-yin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-fong-hoi-yin-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-ho-pui-yee-rosa",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "HO Pui Yee, Rosa",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ho-pui-yee-rosa/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ho-pui-yee-rosa/",
+      "summary": "官网研究方向/简介：Lecturer, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Lecturer",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-ho-pui-yee-rosa-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-ho-pui-yee-rosa-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-ho-pui-yee-rosa-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-ip-yan-yi-serene",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "IP Yan Yi, Serene",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ip-yan-yi-serene/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ip-yan-yi-serene/",
+      "summary": "官网研究方向/简介：Lecturer, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Lecturer",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-ip-yan-yi-serene-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-ip-yan-yi-serene-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-ip-yan-yi-serene-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-lam-hiu-man-human",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "LAM Hiu Man, Human",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-lam-hiu-man-human/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-lam-hiu-man-human/",
+      "summary": "官网研究方向/简介：Lecturer, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Lecturer",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-lam-hiu-man-human-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-lam-hiu-man-human-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-lam-hiu-man-human-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-lam-yuk-ki-anastasia",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "LAM YUK KI, Anastasia",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-lam-yuk-ki-anastasia/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-lam-yuk-ki-anastasia/",
+      "summary": "官网研究方向/简介：Lecturer, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Lecturer",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-lam-yuk-ki-anastasia-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-lam-yuk-ki-anastasia-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-lam-yuk-ki-anastasia-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-leung-suk-kit-cass",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "LEUNG Suk Kit, Cass",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-leung-suk-kit-cass/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-leung-suk-kit-cass/",
+      "summary": "官网研究方向/简介：Nurse (Neuroscience Nursing) ELB801 Areas of Expertise Neurosurgery",
+      "researchKeywords": [
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-leung-suk-kit-cass-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-leung-suk-kit-cass-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-leung-suk-kit-cass-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-ng-sze-wing-vincci",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "NG Sze Wing, Vincci",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ng-sze-wing-vincci/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-ng-sze-wing-vincci/",
+      "summary": "官网研究方向/简介：Lecturer, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Lecturer",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-ng-sze-wing-vincci-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-ng-sze-wing-vincci-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-ng-sze-wing-vincci-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-sin-po-yan-jade",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Sin Po Yan, Jade",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-sin-po-yan-jade/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-sin-po-yan-jade/",
+      "summary": "官网研究方向/简介：Lecturer, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Lecturer",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-sin-po-yan-jade-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-sin-po-yan-jade-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-sin-po-yan-jade-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-to-pui-ling-elaine",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "TO Pui Ling, Elaine",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-to-pui-ling-elaine/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-to-pui-ling-elaine/",
+      "summary": "官网研究方向/简介：Nurse (Child and Adolescent Nursing), MA in Psychology ELB801 Areas of Expertise Paediatric nursing Paediatric oncology and haematology Palliative nursing",
+      "researchKeywords": [
+        "Nurse (Child",
+        "Adolescent Nursing)",
+        "haematology Palliative nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-to-pui-ling-elaine-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-to-pui-ling-elaine-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-to-pui-ling-elaine-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-tong-lee-sha-liza",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "TONG Lee Sha, Liza",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-tong-lee-sha-liza/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-tong-lee-sha-liza/",
+      "summary": "官网研究方向/简介：Lecturer, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Lecturer",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-tong-lee-sha-liza-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-tong-lee-sha-liza-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-tong-lee-sha-liza-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-wong-so-yan-christina",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "WONG So Yan, Christina",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-wong-so-yan-christina/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-wong-so-yan-christina/",
+      "summary": "官网研究方向/简介：Nurse (Child and Adolescent Nursing), Certificate in Infection Control, Certificate in Research Methods in Gerontology, Certificate in Tropical Medicine ELB801 Areas of Expertise Paediatrics Bone marrow transplant…",
+      "researchKeywords": [
+        "Nurse (Child",
+        "Adolescent Nursing)",
+        "Certificate in Infection Control",
+        "Certificate in Research Methods in Gerontology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-wong-so-yan-christina-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-wong-so-yan-christina-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-wong-so-yan-christina-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-yau-wai-yan-winnie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "YAU Wai Yan, Winnie",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Lecturer",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-yau-wai-yan-winnie/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/lecturers/ms-yau-wai-yan-winnie/",
+      "summary": "官网研究方向/简介：Lecturer, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Lecturer",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-yau-wai-yan-winnie-profile-20261204",
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-lec-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-yau-wai-yan-winnie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-yau-wai-yan-winnie-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-dr-ahmat-ricky",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "AHMAT Ricky",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professional Consultant",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ahmat-ricky/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ahmat-ricky/",
+      "summary": "官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Professional Consultant",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-dr-ahmat-ricky-profile-20261204",
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-dr-ahmat-ricky-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-dr-ahmat-ricky-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-dr-cheung-pui-han-alison",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHEUNG Pui Han, Alison",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professional Consultant",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-cheung-pui-han-alison/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-cheung-pui-han-alison/",
+      "summary": "官网研究方向/简介：Nurse (Surgical Nursing), Cert. (Infection Control), MBA (HSM), Dip.(Biostatistics), DNurs, FHKANM (",
+      "researchKeywords": [
+        "Nurse (Surgical Nursing)",
+        "Cert. (Infection Control)",
+        "MBA (HSM)",
+        "Dip.(Biostatistics)",
+        "DNurs"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-dr-cheung-pui-han-alison-profile-20261204",
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-dr-cheung-pui-han-alison-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-dr-cheung-pui-han-alison-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-dr-ling-cheuk-chi-gigi",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "LING Cheuk Chi, Gigi",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professional Consultant",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ling-cheuk-chi-gigi/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ling-cheuk-chi-gigi/",
+      "summary": "官网研究方向/简介：Nurse (Hospice and Palliative Nursing), FHKANM (",
+      "researchKeywords": [
+        "Nurse (Hospice",
+        "Palliative Nursing)",
+        "FHKANM ("
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-dr-ling-cheuk-chi-gigi-profile-20261204",
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-dr-ling-cheuk-chi-gigi-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-dr-ling-cheuk-chi-gigi-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-dr-ng-ka-lai-emily",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "NG Ka Lai, Emily",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professional Consultant",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ng-ka-lai-emily/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ng-ka-lai-emily/",
+      "summary": "官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Professional Consultant",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-dr-ng-ka-lai-emily-profile-20261204",
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-dr-ng-ka-lai-emily-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-dr-ng-ka-lai-emily-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-dr-ngan-hau-yi-anna",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "NGAN Hau Yi, Anna",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professional Consultant",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ngan-hau-yi-anna/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-ngan-hau-yi-anna/",
+      "summary": "官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Professional Consultant",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-dr-ngan-hau-yi-anna-profile-20261204",
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-dr-ngan-hau-yi-anna-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-dr-ngan-hau-yi-anna-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-dr-pang-cho-kwan-rebecca",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "PANG Cho Kwan, Rebecca",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professional Consultant",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-pang-cho-kwan-rebecca/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-pang-cho-kwan-rebecca/",
+      "summary": "官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Professional Consultant",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-dr-pang-cho-kwan-rebecca-profile-20261204",
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-dr-pang-cho-kwan-rebecca-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-dr-pang-cho-kwan-rebecca-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-dr-tang-pui-yin-winnie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "TANG Pui Yin, Winnie",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professional Consultant",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-tang-pui-yin-winnie/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-tang-pui-yin-winnie/",
+      "summary": "官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Professional Consultant",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-dr-tang-pui-yin-winnie-profile-20261204",
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-dr-tang-pui-yin-winnie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-dr-tang-pui-yin-winnie-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-dr-wong-yuk-shim-doris",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "WONG Yuk Shim, Doris",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professional Consultant",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-wong-yuk-shim-doris/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-wong-yuk-shim-doris/",
+      "summary": "官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Professional Consultant",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-dr-wong-yuk-shim-doris-profile-20261204",
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-dr-wong-yuk-shim-doris-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-dr-wong-yuk-shim-doris-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-dr-yeung-chi-yan-cheryl",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "YEUNG Chi Yan, Cheryl",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professional Consultant",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-yeung-chi-yan-cheryl/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-yeung-chi-yan-cheryl/",
+      "summary": "官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Professional Consultant",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-dr-yeung-chi-yan-cheryl-profile-20261204",
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-dr-yeung-chi-yan-cheryl-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-dr-yeung-chi-yan-cheryl-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-dr-yeung-wing-yan-joanna",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "YEUNG Wing Yan, Joanna",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professional Consultant",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-yeung-wing-yan-joanna/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/dr-yeung-wing-yan-joanna/",
+      "summary": "官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Professional Consultant",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-dr-yeung-wing-yan-joanna-profile-20261204",
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-dr-yeung-wing-yan-joanna-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-dr-yeung-wing-yan-joanna-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-kwan-siu-kuen-winnie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "KWAN Siu Kuen, Winnie",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professional Consultant",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-kwan-siu-kuen-winnie/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-kwan-siu-kuen-winnie/",
+      "summary": "官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Professional Consultant",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-kwan-siu-kuen-winnie-profile-20261204",
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-kwan-siu-kuen-winnie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-kwan-siu-kuen-winnie-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-kwok-ching-man-zoe",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "KWOK Ching Man, Zoe",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professional Consultant",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-kwok-ching-man-zoe/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-kwok-ching-man-zoe/",
+      "summary": "官网研究方向/简介：Nurse (Gerentological Nursing) ELB626 Areas of Expertise Gerontology Health promotion Primary healthcare",
+      "researchKeywords": [
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-kwok-ching-man-zoe-profile-20261204",
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-kwok-ching-man-zoe-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-kwok-ching-man-zoe-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-lo-hin-man-hermione",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "LO Hin Man, Hermione",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professional Consultant",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-lo-hin-man-hermione/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-lo-hin-man-hermione/",
+      "summary": "官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Professional Consultant",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-lo-hin-man-hermione-profile-20261204",
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-lo-hin-man-hermione-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-lo-hin-man-hermione-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-nurs-ms-wong-ho-yan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "WONG Ho Yan",
+      "department": "医学院 · 那打素护理学院（The Nethersole School of Nursing）",
+      "directoryRole": "Professional Consultant",
+      "profileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-wong-ho-yan/",
+      "reviewedProfileUrl": "https://www.nur.cuhk.edu.hk/people/professional-consultants/ms-wong-ho-yan/",
+      "summary": "官网研究方向/简介：Professional Consultant, The Nethersole School of Nursing",
+      "researchKeywords": [
+        "Professional Consultant",
+        "The Nethersole School of Nursing"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-nurs-ms-wong-ho-yan-profile-20261204",
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-nurs-pc-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-nurs-ms-wong-ho-yan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-nurs-ms-wong-ho-yan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Professional Consultant（具体硕博指导资格须以院系及研究生院确认为准）。"
+    }
+  ],
+  "facultyUpdates": []
+}
