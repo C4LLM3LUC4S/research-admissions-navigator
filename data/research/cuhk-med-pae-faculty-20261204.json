@@ -1,0 +1,1082 @@
+{
+  "collegeUnitId": "cuhk-6",
+  "sources": [
+    {
+      "id": "cuhk-med-pae-dir-20261204",
+      "url": "https://www.pae.cuhk.edu.hk/academic-staff",
+      "originalUrl": "https://www.pae.cuhk.edu.hk/academic-staff",
+      "retrievedUrl": "https://www.pae.cuhk.edu.hk/academic-staff",
+      "title": "港中文医学院 · 儿科学系（Department of Paediatrics）· 官方学术教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ee80d158f12a235248713cbfb67e279661233c3c19210b4d7f13f5948f9319fc",
+      "scope": "医学院 · 儿科学系（Department of Paediatrics）· 官方学术教职名录全部 15 位教职个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "医学院 · 儿科学系（Department of Paediatrics）· 官方学术教职名录共含 15 位教职人员，已全部逐页核读。"
+      ],
+      "knownIssues": [
+        "名录列名及临床/兼任/名誉/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://pae.cuhk.edu.hk/academic-staff/agnes-leung",
+        "https://pae.cuhk.edu.hk/academic-staff/albert-li",
+        "https://pae.cuhk.edu.hk/academic-staff/christine-wai",
+        "https://pae.cuhk.edu.hk/academic-staff/ck-li",
+        "https://pae.cuhk.edu.hk/academic-staff/eugene-chan",
+        "https://pae.cuhk.edu.hk/academic-staff/genevieve-fung",
+        "https://pae.cuhk.edu.hk/academic-staff/josephine-chong",
+        "https://pae.cuhk.edu.hk/academic-staff/kate-chan",
+        "https://pae.cuhk.edu.hk/academic-staff/kt-leung",
+        "https://pae.cuhk.edu.hk/academic-staff/renee-chan",
+        "https://pae.cuhk.edu.hk/academic-staff/simon-lam",
+        "https://pae.cuhk.edu.hk/academic-staff/tf-fok",
+        "https://pae.cuhk.edu.hk/academic-staff/tf-leung",
+        "https://pae.cuhk.edu.hk/academic-staff/tony-nelson",
+        "https://pae.cuhk.edu.hk/academic-staff/zhang-hui"
+      ]
+    },
+    {
+      "id": "cuhk-med-pae-agnes-leung-profile-20261204",
+      "url": "https://pae.cuhk.edu.hk/academic-staff/agnes-leung",
+      "originalUrl": "https://pae.cuhk.edu.hk/academic-staff/agnes-leung",
+      "retrievedUrl": "https://pae.cuhk.edu.hk/academic-staff/agnes-leung",
+      "title": "港中文医学院 · 儿科学系 · LEUNG Sze Yin, Agnes 梁詩彥 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "31d57a91b1b0c7f84e18358e14a0d0efa19392efd3e555cb39a5970f63956c73",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Paediatrics；官网研究方向/简介：Academic Staff, Department of Paediatrics, Department of Paediatrics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pae-albert-li-profile-20261204",
+      "url": "https://pae.cuhk.edu.hk/academic-staff/albert-li",
+      "originalUrl": "https://pae.cuhk.edu.hk/academic-staff/albert-li",
+      "retrievedUrl": "https://pae.cuhk.edu.hk/academic-staff/albert-li",
+      "title": "港中文医学院 · 儿科学系 · LI Man Chim, Albert Martin 李民瞻 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f1cbe6f5d05ff7858d93de8331ba198176d83d68547b2be06897365991b2f568",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Paediatrics；官网研究方向/简介：Albert Li is currently Professor of Paediatrics and Chairman at the Department of Paediatrics of the Chinese University of Hong Kong. He graduated from the School of Medicine, Cardiff University in 1993 and moved back…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pae-christine-wai-profile-20261204",
+      "url": "https://pae.cuhk.edu.hk/academic-staff/christine-wai",
+      "originalUrl": "https://pae.cuhk.edu.hk/academic-staff/christine-wai",
+      "retrievedUrl": "https://pae.cuhk.edu.hk/academic-staff/christine-wai",
+      "title": "港中文医学院 · 儿科学系 · WAI Yee Yan, Christine 衛懿欣 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3f02c37c4461167747bce3860968fa1a1218634cba9118ac577b93c30f481b44",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Paediatrics；官网研究方向/简介：Academic Staff, Department of Paediatrics, Department of Paediatrics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pae-ck-li-profile-20261204",
+      "url": "https://pae.cuhk.edu.hk/academic-staff/ck-li",
+      "originalUrl": "https://pae.cuhk.edu.hk/academic-staff/ck-li",
+      "retrievedUrl": "https://pae.cuhk.edu.hk/academic-staff/ck-li",
+      "title": "港中文医学院 · 儿科学系 · LI Chi Kong 李志光 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "999644c8457939f5d650ed14a9617caad2ee6ea1bfa1b5a70dc0d158612f5437",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Professor LI Chi Kong 李志光教授；官网研究方向/简介：Professor LI Chi Kong 李志光教授, Department of Paediatrics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pae-eugene-chan-profile-20261204",
+      "url": "https://pae.cuhk.edu.hk/academic-staff/eugene-chan",
+      "originalUrl": "https://pae.cuhk.edu.hk/academic-staff/eugene-chan",
+      "retrievedUrl": "https://pae.cuhk.edu.hk/academic-staff/eugene-chan",
+      "title": "港中文医学院 · 儿科学系 · CHAN Yu Hin, Eugene 陳宇軒 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d2cc1d1c4026ce3ad74c75d854f65784737df2e94cc4f7830340362953b51995",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Paediatrics；官网研究方向/简介：Academic Staff, Department of Paediatrics, Department of Paediatrics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pae-genevieve-fung-profile-20261204",
+      "url": "https://pae.cuhk.edu.hk/academic-staff/genevieve-fung",
+      "originalUrl": "https://pae.cuhk.edu.hk/academic-staff/genevieve-fung",
+      "retrievedUrl": "https://pae.cuhk.edu.hk/academic-staff/genevieve-fung",
+      "title": "港中文医学院 · 儿科学系 · FUNG Po Gee, Genevieve 馮寶姿 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e9f391d17bbbfd522128b4d33d35436b2a185b3ca802abc9afcc24b7a9d2510f",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Paediatrics；官网研究方向/简介：Academic Staff, Department of Paediatrics, Department of Paediatrics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pae-josephine-chong-profile-20261204",
+      "url": "https://pae.cuhk.edu.hk/academic-staff/josephine-chong",
+      "originalUrl": "https://pae.cuhk.edu.hk/academic-staff/josephine-chong",
+      "retrievedUrl": "https://pae.cuhk.edu.hk/academic-staff/josephine-chong",
+      "title": "港中文医学院 · 儿科学系 · CHONG Shuk Ching, Josephine 莊淑貞 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d7a4d9992813743db515711c2e384a085f5b38f5affbc55da3251e2dac0e6158",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Paediatrics；官网研究方向/简介：Dr. Josephine Chong received her medical degree from The University of Hong Kong. She then received her Paediatrics training in Prince of Wales Hospital. She was granted fellowship by the Hong Kong College of"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pae-kate-chan-profile-20261204",
+      "url": "https://pae.cuhk.edu.hk/academic-staff/kate-chan",
+      "originalUrl": "https://pae.cuhk.edu.hk/academic-staff/kate-chan",
+      "retrievedUrl": "https://pae.cuhk.edu.hk/academic-staff/kate-chan",
+      "title": "港中文医学院 · 儿科学系 · CHAN Ching Ching, Kate 陳晶晶 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5ef775cdbf6c2b250440f2e873d9a859ae9fa2b5ee92d3eb98f65ee68970ea18",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Paediatrics；官网研究方向/简介：Academic Staff, Department of Paediatrics, Department of Paediatrics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pae-kt-leung-profile-20261204",
+      "url": "https://pae.cuhk.edu.hk/academic-staff/kt-leung",
+      "originalUrl": "https://pae.cuhk.edu.hk/academic-staff/kt-leung",
+      "retrievedUrl": "https://pae.cuhk.edu.hk/academic-staff/kt-leung",
+      "title": "港中文医学院 · 儿科学系 · LEUNG Kam Tong 梁錦堂 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dbb8c69fcaac7096628ba18252858ed4089bf054518efe7919d8e4513b0543a9",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Paediatrics；官网研究方向/简介：Academic Staff, Department of Paediatrics, Department of Paediatrics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pae-renee-chan-profile-20261204",
+      "url": "https://pae.cuhk.edu.hk/academic-staff/renee-chan",
+      "originalUrl": "https://pae.cuhk.edu.hk/academic-staff/renee-chan",
+      "retrievedUrl": "https://pae.cuhk.edu.hk/academic-staff/renee-chan",
+      "title": "港中文医学院 · 儿科学系 · CHAN Wan Yi, Renee 陳韻怡 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "58bd7ef432c9d12588d9d87e7251b189ce7820a593c1990b764ba7004fd05d69",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Associate Professor in the Department of Paediatrics at The；官网研究方向/简介：Renee Chan is an internationally recognised researcher in paediatric respiratory research, with over 20 years of experience spanning clinical paediatrics, respiratory virology, mucosal immunology, and extracellular…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pae-simon-lam-profile-20261204",
+      "url": "https://pae.cuhk.edu.hk/academic-staff/simon-lam",
+      "originalUrl": "https://pae.cuhk.edu.hk/academic-staff/simon-lam",
+      "retrievedUrl": "https://pae.cuhk.edu.hk/academic-staff/simon-lam",
+      "title": "港中文医学院 · 儿科学系 · LAM Hugh Simon Hung San 林鴻生 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8105a7b2b117e785dab1fd3ac4d664b0feda117ca9740d865131bc8dc3234f7d",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Paediatrics；官网研究方向/简介：are in neonatology, paediatric respiratory medicine and the environmental impact on child health. Recently he has been focusing on the g"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pae-tf-fok-profile-20261204",
+      "url": "https://pae.cuhk.edu.hk/academic-staff/tf-fok",
+      "originalUrl": "https://pae.cuhk.edu.hk/academic-staff/tf-fok",
+      "retrievedUrl": "https://pae.cuhk.edu.hk/academic-staff/tf-fok",
+      "title": "港中文医学院 · 儿科学系 · FOK Tai Fai 霍泰輝 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a757703d02108039e484500020468c39ea16b3aa8ecf00918e8c1a491b91643c",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Paediatrics；官网研究方向/简介：is in newborn care, especially the prevention and management of respiratory conditions, newborn infection, newborn growth, and medical education. Research Interests Neonatology in"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pae-tf-leung-profile-20261204",
+      "url": "https://pae.cuhk.edu.hk/academic-staff/tf-leung",
+      "originalUrl": "https://pae.cuhk.edu.hk/academic-staff/tf-leung",
+      "retrievedUrl": "https://pae.cuhk.edu.hk/academic-staff/tf-leung",
+      "title": "港中文医学院 · 儿科学系 · LEUNG Ting Fan 梁廷勳 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0fd4ee5d2ebd0d004fec8a3ef1de04abe2b5c68fd6670aa127da507ea137c06b",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Professor Leung graduated from The Chinese University of Hong Kong in 1992, and he；官网研究方向/简介：Professor Leung graduated from The Chinese University of Hong Kong in 1992, and he"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pae-tony-nelson-profile-20261204",
+      "url": "https://pae.cuhk.edu.hk/academic-staff/tony-nelson",
+      "originalUrl": "https://pae.cuhk.edu.hk/academic-staff/tony-nelson",
+      "retrievedUrl": "https://pae.cuhk.edu.hk/academic-staff/tony-nelson",
+      "title": "港中文医学院 · 儿科学系 · NELSON Edmund Anthony Severn (Tony) 倪以信 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "4b557261ab53d6efee680144df805dd5e114c0c4671c9b456e66c7ee266e805d",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Paediatrics；官网研究方向/简介：Academic Staff, Department of Paediatrics, Department of Paediatrics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pae-zhang-hui-profile-20261204",
+      "url": "https://pae.cuhk.edu.hk/academic-staff/zhang-hui",
+      "originalUrl": "https://pae.cuhk.edu.hk/academic-staff/zhang-hui",
+      "retrievedUrl": "https://pae.cuhk.edu.hk/academic-staff/zhang-hui",
+      "title": "港中文医学院 · 儿科学系 · ZHANG Hui 張輝副 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fa9351b0793fdadf3cb1643d2d9e302b509a32a7b58c80b38d02cb43205e0554",
+      "scope": "官方个人页列出的职级及临床/科研方向。",
+      "claims": [
+        "Academic Staff, Department of Paediatrics；官网研究方向/简介：Academic Staff, Department of Paediatrics, Department of Paediatrics"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-med-pae-directory",
+      "universityId": "cuhk",
+      "unit": "医学院 · 儿科学系（Department of Paediatrics）· 官方学术教职名录",
+      "url": "https://www.pae.cuhk.edu.hk/academic-staff",
+      "sourceIds": [
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 15 位教职个人页已逐页核读（新增 15 位，更新 0 位）。",
+      "profileLinksObserved": 15,
+      "census": {
+        "observedTotal": 15,
+        "profilesRead": 15,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "LEUNG Sze Yin, Agnes 梁詩彥",
+            "directoryPosition": "Academic Staff, Department of Paediatrics",
+            "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/agnes-leung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pae-agnes-leung-profile-20261204",
+            "facultyId": "cuhk-med-pae-agnes-leung"
+          },
+          {
+            "name": "LI Man Chim, Albert Martin 李民瞻",
+            "directoryPosition": "Academic Staff, Department of Paediatrics",
+            "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/albert-li",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pae-albert-li-profile-20261204",
+            "facultyId": "cuhk-med-pae-albert-li"
+          },
+          {
+            "name": "WAI Yee Yan, Christine 衛懿欣",
+            "directoryPosition": "Academic Staff, Department of Paediatrics",
+            "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/christine-wai",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pae-christine-wai-profile-20261204",
+            "facultyId": "cuhk-med-pae-christine-wai"
+          },
+          {
+            "name": "LI Chi Kong 李志光",
+            "directoryPosition": "Professor LI Chi Kong 李志光教授",
+            "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/ck-li",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pae-ck-li-profile-20261204",
+            "facultyId": "cuhk-med-pae-ck-li"
+          },
+          {
+            "name": "CHAN Yu Hin, Eugene 陳宇軒",
+            "directoryPosition": "Academic Staff, Department of Paediatrics",
+            "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/eugene-chan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pae-eugene-chan-profile-20261204",
+            "facultyId": "cuhk-med-pae-eugene-chan"
+          },
+          {
+            "name": "FUNG Po Gee, Genevieve 馮寶姿",
+            "directoryPosition": "Academic Staff, Department of Paediatrics",
+            "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/genevieve-fung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pae-genevieve-fung-profile-20261204",
+            "facultyId": "cuhk-med-pae-genevieve-fung"
+          },
+          {
+            "name": "CHONG Shuk Ching, Josephine 莊淑貞",
+            "directoryPosition": "Academic Staff, Department of Paediatrics",
+            "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/josephine-chong",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pae-josephine-chong-profile-20261204",
+            "facultyId": "cuhk-med-pae-josephine-chong"
+          },
+          {
+            "name": "CHAN Ching Ching, Kate 陳晶晶",
+            "directoryPosition": "Academic Staff, Department of Paediatrics",
+            "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/kate-chan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pae-kate-chan-profile-20261204",
+            "facultyId": "cuhk-med-pae-kate-chan"
+          },
+          {
+            "name": "LEUNG Kam Tong 梁錦堂",
+            "directoryPosition": "Academic Staff, Department of Paediatrics",
+            "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/kt-leung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pae-kt-leung-profile-20261204",
+            "facultyId": "cuhk-med-pae-kt-leung"
+          },
+          {
+            "name": "CHAN Wan Yi, Renee 陳韻怡",
+            "directoryPosition": "Associate Professor in the Department of Paediatrics at The",
+            "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/renee-chan",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pae-renee-chan-profile-20261204",
+            "facultyId": "cuhk-med-pae-renee-chan"
+          },
+          {
+            "name": "LAM Hugh Simon Hung San 林鴻生",
+            "directoryPosition": "Academic Staff, Department of Paediatrics",
+            "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/simon-lam",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pae-simon-lam-profile-20261204",
+            "facultyId": "cuhk-med-pae-simon-lam"
+          },
+          {
+            "name": "FOK Tai Fai 霍泰輝",
+            "directoryPosition": "Academic Staff, Department of Paediatrics",
+            "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/tf-fok",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pae-tf-fok-profile-20261204",
+            "facultyId": "cuhk-med-pae-tf-fok"
+          },
+          {
+            "name": "LEUNG Ting Fan 梁廷勳",
+            "directoryPosition": "Professor Leung graduated from The Chinese University of Hong Kong in 1992, and he",
+            "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/tf-leung",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pae-tf-leung-profile-20261204",
+            "facultyId": "cuhk-med-pae-tf-leung"
+          },
+          {
+            "name": "NELSON Edmund Anthony Severn (Tony) 倪以信",
+            "directoryPosition": "Academic Staff, Department of Paediatrics",
+            "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/tony-nelson",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pae-tony-nelson-profile-20261204",
+            "facultyId": "cuhk-med-pae-tony-nelson"
+          },
+          {
+            "name": "ZHANG Hui 張輝副",
+            "directoryPosition": "Academic Staff, Department of Paediatrics",
+            "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/zhang-hui",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pae-zhang-hui-profile-20261204",
+            "facultyId": "cuhk-med-pae-zhang-hui"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "医学院 · 儿科学系（Department of Paediatrics）· 官方学术教职名录",
+      "url": "https://www.pae.cuhk.edu.hk/academic-staff",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "scopeNote": "全部 15 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-med-pae-agnes-leung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "LEUNG Sze Yin, Agnes 梁詩彥",
+      "department": "医学院 · 儿科学系（Department of Paediatrics）",
+      "directoryRole": "Academic Staff, Department of Paediatrics",
+      "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/agnes-leung",
+      "reviewedProfileUrl": "https://pae.cuhk.edu.hk/academic-staff/agnes-leung",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Paediatrics, Department of Paediatrics",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Paediatrics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pae-agnes-leung-profile-20261204",
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pae-agnes-leung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pae-agnes-leung-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-pae-albert-li",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "LI Man Chim, Albert Martin 李民瞻",
+      "department": "医学院 · 儿科学系（Department of Paediatrics）",
+      "directoryRole": "Academic Staff, Department of Paediatrics",
+      "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/albert-li",
+      "reviewedProfileUrl": "https://pae.cuhk.edu.hk/academic-staff/albert-li",
+      "summary": "官网研究方向/简介：Albert Li is currently Professor of Paediatrics and Chairman at the Department of Paediatrics of the Chinese University of Hong Kong. He graduated from the School of Medicine, Cardiff University in 1993 and moved back…",
+      "researchKeywords": [
+        "Albert Li is currently Professor of Paediatrics",
+        "Cardiff University in 19"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pae-albert-li-profile-20261204",
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pae-albert-li-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pae-albert-li-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-pae-christine-wai",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "WAI Yee Yan, Christine 衛懿欣",
+      "department": "医学院 · 儿科学系（Department of Paediatrics）",
+      "directoryRole": "Academic Staff, Department of Paediatrics",
+      "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/christine-wai",
+      "reviewedProfileUrl": "https://pae.cuhk.edu.hk/academic-staff/christine-wai",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Paediatrics, Department of Paediatrics",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Paediatrics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pae-christine-wai-profile-20261204",
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pae-christine-wai-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pae-christine-wai-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-pae-ck-li",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "LI Chi Kong 李志光",
+      "department": "医学院 · 儿科学系（Department of Paediatrics）",
+      "directoryRole": "Professor LI Chi Kong 李志光教授",
+      "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/ck-li",
+      "reviewedProfileUrl": "https://pae.cuhk.edu.hk/academic-staff/ck-li",
+      "summary": "官网研究方向/简介：Professor LI Chi Kong 李志光教授, Department of Paediatrics",
+      "researchKeywords": [
+        "Professor LI Chi Kong 李志光教授",
+        "Department of Paediatrics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pae-ck-li-profile-20261204",
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pae-ck-li-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pae-ck-li-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-pae-eugene-chan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHAN Yu Hin, Eugene 陳宇軒",
+      "department": "医学院 · 儿科学系（Department of Paediatrics）",
+      "directoryRole": "Academic Staff, Department of Paediatrics",
+      "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/eugene-chan",
+      "reviewedProfileUrl": "https://pae.cuhk.edu.hk/academic-staff/eugene-chan",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Paediatrics, Department of Paediatrics",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Paediatrics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pae-eugene-chan-profile-20261204",
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pae-eugene-chan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pae-eugene-chan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-pae-genevieve-fung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "FUNG Po Gee, Genevieve 馮寶姿",
+      "department": "医学院 · 儿科学系（Department of Paediatrics）",
+      "directoryRole": "Academic Staff, Department of Paediatrics",
+      "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/genevieve-fung",
+      "reviewedProfileUrl": "https://pae.cuhk.edu.hk/academic-staff/genevieve-fung",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Paediatrics, Department of Paediatrics",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Paediatrics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pae-genevieve-fung-profile-20261204",
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pae-genevieve-fung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pae-genevieve-fung-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-pae-josephine-chong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHONG Shuk Ching, Josephine 莊淑貞",
+      "department": "医学院 · 儿科学系（Department of Paediatrics）",
+      "directoryRole": "Academic Staff, Department of Paediatrics",
+      "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/josephine-chong",
+      "reviewedProfileUrl": "https://pae.cuhk.edu.hk/academic-staff/josephine-chong",
+      "summary": "官网研究方向/简介：Dr. Josephine Chong received her medical degree from The University of Hong Kong. She then received her Paediatrics training in Prince of Wales Hospital. She was granted fellowship by the Hong Kong College of",
+      "researchKeywords": [
+        "Department of Paediatrics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pae-josephine-chong-profile-20261204",
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pae-josephine-chong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pae-josephine-chong-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-pae-kate-chan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHAN Ching Ching, Kate 陳晶晶",
+      "department": "医学院 · 儿科学系（Department of Paediatrics）",
+      "directoryRole": "Academic Staff, Department of Paediatrics",
+      "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/kate-chan",
+      "reviewedProfileUrl": "https://pae.cuhk.edu.hk/academic-staff/kate-chan",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Paediatrics, Department of Paediatrics",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Paediatrics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pae-kate-chan-profile-20261204",
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pae-kate-chan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pae-kate-chan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-pae-kt-leung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "LEUNG Kam Tong 梁錦堂",
+      "department": "医学院 · 儿科学系（Department of Paediatrics）",
+      "directoryRole": "Academic Staff, Department of Paediatrics",
+      "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/kt-leung",
+      "reviewedProfileUrl": "https://pae.cuhk.edu.hk/academic-staff/kt-leung",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Paediatrics, Department of Paediatrics",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Paediatrics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pae-kt-leung-profile-20261204",
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pae-kt-leung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pae-kt-leung-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-pae-renee-chan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "CHAN Wan Yi, Renee 陳韻怡",
+      "department": "医学院 · 儿科学系（Department of Paediatrics）",
+      "directoryRole": "Associate Professor in the Department of Paediatrics at The",
+      "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/renee-chan",
+      "reviewedProfileUrl": "https://pae.cuhk.edu.hk/academic-staff/renee-chan",
+      "summary": "官网研究方向/简介：Renee Chan is an internationally recognised researcher in paediatric respiratory research, with over 20 years of experience spanning clinical paediatrics, respiratory virology, mucosal immunology, and extracellular…",
+      "researchKeywords": [
+        "respiratory virology",
+        "mucosal immunology"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pae-renee-chan-profile-20261204",
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pae-renee-chan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pae-renee-chan-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-pae-simon-lam",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "LAM Hugh Simon Hung San 林鴻生",
+      "department": "医学院 · 儿科学系（Department of Paediatrics）",
+      "directoryRole": "Academic Staff, Department of Paediatrics",
+      "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/simon-lam",
+      "reviewedProfileUrl": "https://pae.cuhk.edu.hk/academic-staff/simon-lam",
+      "summary": "官网研究方向/简介：are in neonatology, paediatric respiratory medicine and the environmental impact on child health. Recently he has been focusing on the g",
+      "researchKeywords": [
+        "are in neonatology",
+        "paediatric respiratory medicine"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pae-simon-lam-profile-20261204",
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pae-simon-lam-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pae-simon-lam-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-pae-tf-fok",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "FOK Tai Fai 霍泰輝",
+      "department": "医学院 · 儿科学系（Department of Paediatrics）",
+      "directoryRole": "Academic Staff, Department of Paediatrics",
+      "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/tf-fok",
+      "reviewedProfileUrl": "https://pae.cuhk.edu.hk/academic-staff/tf-fok",
+      "summary": "官网研究方向/简介：is in newborn care, especially the prevention and management of respiratory conditions, newborn infection, newborn growth, and medical education. Research Interests Neonatology in",
+      "researchKeywords": [
+        "is in newborn care",
+        "especially the prevention",
+        "management of respiratory conditions",
+        "newborn infection",
+        "newborn growth"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pae-tf-fok-profile-20261204",
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pae-tf-fok-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pae-tf-fok-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-pae-tf-leung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "LEUNG Ting Fan 梁廷勳",
+      "department": "医学院 · 儿科学系（Department of Paediatrics）",
+      "directoryRole": "Professor Leung graduated from The Chinese University of Hong Kong in 1992, and he",
+      "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/tf-leung",
+      "reviewedProfileUrl": "https://pae.cuhk.edu.hk/academic-staff/tf-leung",
+      "summary": "官网研究方向/简介：Professor Leung graduated from The Chinese University of Hong Kong in 1992, and he",
+      "researchKeywords": [
+        "Department of Paediatrics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pae-tf-leung-profile-20261204",
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pae-tf-leung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pae-tf-leung-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-pae-tony-nelson",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "NELSON Edmund Anthony Severn (Tony) 倪以信",
+      "department": "医学院 · 儿科学系（Department of Paediatrics）",
+      "directoryRole": "Academic Staff, Department of Paediatrics",
+      "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/tony-nelson",
+      "reviewedProfileUrl": "https://pae.cuhk.edu.hk/academic-staff/tony-nelson",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Paediatrics, Department of Paediatrics",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Paediatrics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pae-tony-nelson-profile-20261204",
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pae-tony-nelson-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pae-tony-nelson-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-pae-zhang-hui",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "ZHANG Hui 張輝副",
+      "department": "医学院 · 儿科学系（Department of Paediatrics）",
+      "directoryRole": "Academic Staff, Department of Paediatrics",
+      "profileUrl": "https://pae.cuhk.edu.hk/academic-staff/zhang-hui",
+      "reviewedProfileUrl": "https://pae.cuhk.edu.hk/academic-staff/zhang-hui",
+      "summary": "官网研究方向/简介：Academic Staff, Department of Paediatrics, Department of Paediatrics",
+      "researchKeywords": [
+        "Academic Staff",
+        "Department of Paediatrics"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pae-zhang-hui-profile-20261204",
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pae-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pae-zhang-hui-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pae-zhang-hui-profile-20261204"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": []
+}
