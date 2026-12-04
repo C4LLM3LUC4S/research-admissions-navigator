@@ -50,7 +50,7 @@ def run_audit(as_of: date):
             missing_finances.append({"id": pid, "universityId": uni, "title": p.get("title", "")})
 
         for dl in p.get("deadlines", []):
-            d = parse_iso_date(dl.get("at"))
+            d = parse_iso_date(dl.get("at")) or parse_iso_date(dl.get("date"))
             if not d:
                 continue
             if d >= as_of:
@@ -71,7 +71,7 @@ def run_audit(as_of: date):
             if sid in sources and sources[sid].get("checkedAt")
         ]
         if checked_dates:
-            oldest_programs.append((max(checked_dates), uni, pid, p.get("title", "")))
+            oldest_programs.append((min(checked_dates), uni, pid, p.get("title", "")))
 
     upcoming_30d.sort(key=lambda x: (x["date"], x["universityId"], x["programId"]))
     oldest_programs.sort()
