@@ -347,24 +347,6 @@
       ]
     },
     {
-      "id": "cuhk-med-scm-ms-cheung-po-cheuk-profile-20261204",
-      "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Cheung-Po-Cheuk/",
-      "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Cheung-Po-Cheuk/",
-      "retrievedUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Cheung-Po-Cheuk/",
-      "title": "港中文医学院 · 中医学院 ·  官方个人页",
-      "checkedAt": "2026-12-04",
-      "evidenceLevel": "official_profile_body_read",
-      "readMethod": "anonymous_HTTP",
-      "bodySha256": "8530a22fc096b7c3ca0563f5a6cb2a8d949f28fc571895bcda32d6b75103f9a4",
-      "scope": "官方个人页列出的职级及研究方向/简介。",
-      "claims": [
-        "Teaching Assistant；官网研究方向/简介：Teaching Assistant, School of Chinese Medicine"
-      ],
-      "knownIssues": [
-        "个人页未确认研究型硕博指导资格或当期招生名额。"
-      ]
-    },
-    {
       "id": "cuhk-med-scm-ms-chu-oi-yu-emily-profile-20261204",
       "url": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Chu-Oi-Yu-Emily/",
       "originalUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Chu-Oi-Yu-Emily/",
@@ -718,10 +700,10 @@
       ],
       "coverageComplete": false,
       "coverageNotes": "官网名录全部 34 位教职个人页已逐页核读。",
-      "profileLinksObserved": 34,
+      "profileLinksObserved": 33,
       "census": {
-        "observedTotal": 34,
-        "profilesRead": 34,
+        "observedTotal": 33,
+        "profilesRead": 33,
         "profilesFailed": 0,
         "pendingReasonCounts": {},
         "entries": [
@@ -859,15 +841,6 @@
             "reviewStatus": "body_read",
             "linkedSourceId": "cuhk-med-scm-mr-yuen-ka-chun-profile-20261204",
             "facultyId": "cuhk-med-scm-mr-yuen-ka-chun"
-          },
-          {
-            "name": "",
-            "directoryPosition": "Teaching Assistant",
-            "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Cheung-Po-Cheuk/",
-            "profileRead": true,
-            "reviewStatus": "body_read",
-            "linkedSourceId": "cuhk-med-scm-ms-cheung-po-cheuk-profile-20261204",
-            "facultyId": "cuhk-med-scm-ms-cheung-po-cheuk"
           },
           {
             "name": "Chu Oi Yu Emily",
@@ -1699,47 +1672,6 @@
         "text": "当前指导资格及当期名额待核。",
         "sourceIds": [
           "cuhk-med-scm-mr-yuen-ka-chun-profile-20261204"
-        ]
-      },
-      "identityNote": "官网标注身份：Teaching Assistant（具体硕博指导资格须以院系及研究生院确认为准）。"
-    },
-    {
-      "id": "cuhk-med-scm-ms-cheung-po-cheuk",
-      "universityId": "cuhk",
-      "academicUnitIds": [
-        "cuhk-6"
-      ],
-      "name": "",
-      "department": "医学院 · 中医学院（School of Chinese Medicine）",
-      "directoryRole": "Teaching Assistant",
-      "profileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Cheung-Po-Cheuk/",
-      "reviewedProfileUrl": "https://www.scm.cuhk.edu.hk/en-gb/staff/teaching-staff/Ms-Cheung-Po-Cheuk/",
-      "summary": "官网研究方向/简介：Teaching Assistant, School of Chinese Medicine",
-      "researchKeywords": [
-        "Teaching Assistant",
-        "School of Chinese Medicine"
-      ],
-      "topics": [
-        "生物医学与健康"
-      ],
-      "sourceIds": [
-        "cuhk-med-scm-ms-cheung-po-cheuk-profile-20261204",
-        "cuhk-med-scm-teaching-dir-20261204"
-      ],
-      "directorySourceIds": [
-        "cuhk-med-scm-teaching-dir-20261204"
-      ],
-      "keywordSourceIds": [
-        "cuhk-med-scm-ms-cheung-po-cheuk-profile-20261204"
-      ],
-      "extraLinks": [],
-      "applicationNotes": [],
-      "availability": {
-        "state": "unknown",
-        "cycle": null,
-        "text": "当前指导资格及当期名额待核。",
-        "sourceIds": [
-          "cuhk-med-scm-ms-cheung-po-cheuk-profile-20261204"
         ]
       },
       "identityNote": "官网标注身份：Teaching Assistant（具体硕博指导资格须以院系及研究生院确认为准）。"
