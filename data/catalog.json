@@ -248717,7 +248717,8 @@
       "id": "cuhk-bus-htm-tieben-hendrik",
       "universityId": "cuhk",
       "academicUnitIds": [
-        "cuhk-2"
+        "cuhk-2",
+        "cuhk-8"
       ],
       "name": "Hendrik Tieben",
       "department": "商学院 · 酒店及旅游管理学院（School of Hotel and Tourism Management）",
@@ -248726,20 +248727,28 @@
       "reviewedProfileUrl": "https://www.bschool.cuhk.edu.hk/staff/tieben-hendrik/",
       "summary": "官网研究/简介：Urban Design History and Theory Sustainable Communities Public Space Community Empowerment",
       "researchKeywords": [
-        "School of Hotel and Tourism Management"
+        "School of Hotel and Tourism Management",
+        "Faculty",
+        "School of Architecture"
       ],
       "topics": [
-        "经济与管理"
+        "经济与管理",
+        "设计与创意",
+        "人文与社会科学"
       ],
       "sourceIds": [
         "cuhk-bus-htm-tieben-hendrik-profile-20261203",
-        "cuhk-bus-htm-dir-20261203"
+        "cuhk-bus-htm-dir-20261203",
+        "cuhk-soc-arch-tieben-hendrik-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
       ],
       "directorySourceIds": [
-        "cuhk-bus-htm-dir-20261203"
+        "cuhk-bus-htm-dir-20261203",
+        "cuhk-soc-arch-dir-20261204"
       ],
       "keywordSourceIds": [
-        "cuhk-bus-htm-tieben-hendrik-profile-20261203"
+        "cuhk-bus-htm-tieben-hendrik-profile-20261203",
+        "cuhk-soc-arch-tieben-hendrik-profile-20261204"
       ],
       "extraLinks": [],
       "applicationNotes": [],
@@ -349672,6 +349681,2276 @@
         ]
       },
       "identityNote": "官网标注身份：Faculty, Department of Politics and Public Administration（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-aoki-nobuo",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "AOKI, Nobuo (青木信夫)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/aoki-nobuo/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/aoki-nobuo/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-aoki-nobuo-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-aoki-nobuo-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-aoki-nobuo-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-cai-jiaxiu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CAI, Jiaxiu",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/cai-jiaxiu/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/cai-jiaxiu/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-cai-jiaxiu-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-cai-jiaxiu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-cai-jiaxiu-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-chan-chi-yan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CHAN, Chi Yan (陳芷欣)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/chan-chi-yan/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/chan-chi-yan/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-chan-chi-yan-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-chan-chi-yan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-chan-chi-yan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-chan-man-ha-sylvia",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CHAN, Man Ha Sylvia (陳曼霞)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Associate Professor at The Chinese University of Hong Kong and the Communications Manager –",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/chan-man-ha-sylvia/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/chan-man-ha-sylvia/",
+      "summary": "官网研究方向/简介：Associate Professor at The Chinese University of Hong Kong and the Communications Manager –, School of Architecture",
+      "researchKeywords": [
+        "Associate Professor at The Chinese University of Hong Kong",
+        "the Communications Manager",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-chan-man-ha-sylvia-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-chan-man-ha-sylvia-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-chan-man-ha-sylvia-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-soc-arch-chen-nelson",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CHEN, Nelson (陳丙驊)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/chen-nelson/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/chen-nelson/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-chen-nelson-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-chen-nelson-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-chen-nelson-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-cheung-tin-yan-jessica",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CHEUNG, Tin Yan Jessica (張天欣)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/cheung-tin-yan-jessica/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/cheung-tin-yan-jessica/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-cheung-tin-yan-jessica-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-cheung-tin-yan-jessica-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-cheung-tin-yan-jessica-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-chow-chi-wai-kelly",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CHOW, Chi Wai Kelly (周志偉)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/chow-chi-wai-kelly/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/chow-chi-wai-kelly/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-chow-chi-wai-kelly-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-chow-chi-wai-kelly-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-chow-chi-wai-kelly-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-chu-cecilia-l",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CHU, Cecilia L. (朱慰先)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/chu-cecilia-l/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/chu-cecilia-l/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-chu-cecilia-l-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-chu-cecilia-l-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-chu-cecilia-l-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-chung-wang-leung-thomas",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "CHUNG, Wang Leung Thomas (鍾宏亮)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/chung-wang-leung-thomas/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/chung-wang-leung-thomas/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-chung-wang-leung-thomas-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-chung-wang-leung-thomas-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-chung-wang-leung-thomas-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-ferretto-peter-w",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "FERRETTO, Peter W",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/ferretto-peter-w/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/ferretto-peter-w/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-ferretto-peter-w-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-ferretto-peter-w-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-ferretto-peter-w-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-fingrut-adam",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "FINGRUT, Adam",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/fingrut-adam/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/fingrut-adam/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-fingrut-adam-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-fingrut-adam-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-fingrut-adam-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-fung-stanislaus",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "FUNG, Stanislaus (馮仕達)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Lecturer in Landscape Architecture in the Graduate School of Design at Harv",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/fung-stanislaus/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/fung-stanislaus/",
+      "summary": "官网研究方向/简介：Lecturer in Landscape Architecture in the Graduate School of Design at Harv, School of Architecture",
+      "researchKeywords": [
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-fung-stanislaus-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-fung-stanislaus-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-fung-stanislaus-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer in Landscape Architecture in the Graduate School of Design at Harv（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-ghelichi-pedram",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "GHELICHI, Pedram",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/ghelichi-pedram/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/ghelichi-pedram/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-ghelichi-pedram-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-ghelichi-pedram-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-ghelichi-pedram-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-goudsmit-inge",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "GOUDSMIT, Inge (伊葛)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/goudsmit-inge/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/goudsmit-inge/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-goudsmit-inge-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-goudsmit-inge-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-goudsmit-inge-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-gu-daqing",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "GU, Daqing (顧大慶)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/gu-daqing/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/gu-daqing/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-gu-daqing-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-gu-daqing-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-gu-daqing-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-han-man",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "HAN, Man (韓曼)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/han-man/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/han-man/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-han-man-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-han-man-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-han-man-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-he-yueyang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "HE, Yueyang (Aaron) (何越陽)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Research Assistant Professor (Full-time) Introduction Yueyang (Aaron) HE is a",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/he-yueyang/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/he-yueyang/",
+      "summary": "官网研究方向/简介：Research Assistant Professor (Full-time) Introduction Yueyang (Aaron) HE is a, School of Architecture",
+      "researchKeywords": [
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-he-yueyang-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-he-yueyang-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-he-yueyang-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-soc-arch-ho-eric",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "HO, Eric (何力輝)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/ho-eric/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/ho-eric/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-ho-eric-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-ho-eric-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-ho-eric-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-ho-puay-peng",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "HO, Puay Peng (何培斌)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/ho-puay-peng/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/ho-puay-peng/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-ho-puay-peng-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-ho-puay-peng-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-ho-puay-peng-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-hsu-chung-wan-simon",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "HSU, Chung Wan Simon (徐宗文)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/hsu-chung-wan-simon/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/hsu-chung-wan-simon/",
+      "summary": "官网研究方向/简介：projects. He started the first twelve years of his career at Pei Cobb Freed & Partners in New York, where he worked on numerous institutional and commercial projects, such as the Musee d’Art Moderne of Luxembourg and…",
+      "researchKeywords": [
+        "where he worked on numerous institutional",
+        "commercial projects",
+        "such as the Musee d’Art Moderne o"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-hsu-chung-wan-simon-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-hsu-chung-wan-simon-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-hsu-chung-wan-simon-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-jasper-adam",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "JASPER, Adam",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/jasper-adam/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/jasper-adam/",
+      "summary": "官网研究方向/简介：in the history, theory, and criticism of architecture range from the design of Hong Kong’s hospitals to irrigation infrastructure in Eastern Indonesia. He studied philosophy and art history in Sydney, Melbourne, and…",
+      "researchKeywords": [
+        "in the history",
+        "theory",
+        "art history in Sydney"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-jasper-adam-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-jasper-adam-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-jasper-adam-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-ko-rina",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "KO, Rina (高家揚)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/ko-rina/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/ko-rina/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-ko-rina-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-ko-rina-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-ko-rina-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-lam-joshua-wai-hon",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LAM, Joshua Wai Hon (林偉瀚)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/lam-joshua-wai-hon/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/lam-joshua-wai-hon/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-lam-joshua-wai-hon-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-lam-joshua-wai-hon-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-lam-joshua-wai-hon-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-lam-tat",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LAM, Tat (林達)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/lam-tat/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/lam-tat/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-lam-tat-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-lam-tat-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-lam-tat-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-lau-s-y-sunnie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LAU, S.Y. Sunnie (劉昇陽)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/lau-s-y-sunnie/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/lau-s-y-sunnie/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-lau-s-y-sunnie-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-lau-s-y-sunnie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-lau-s-y-sunnie-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-lee-ching-margo",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LEE, Ching Margo",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/lee-ching-margo/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/lee-ching-margo/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-lee-ching-margo-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-lee-ching-margo-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-lee-ching-margo-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-leung-man-kit",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LEUNG, Man Kit (梁文傑)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/leung-man-kit/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/leung-man-kit/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-leung-man-kit-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-leung-man-kit-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-leung-man-kit-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-liu-xinyu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LIU, Xinyu (劉欣宇)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/liu-xinyu/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/liu-xinyu/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-liu-xinyu-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-liu-xinyu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-liu-xinyu-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-lu-ronald",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "LU, Ronald (呂元祥)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/lu-ronald/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/lu-ronald/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-lu-ronald-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-lu-ronald-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-lu-ronald-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-ma-kingsley-maggie",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "MA KINGSLEY, Maggie (馬潔怡)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/ma-kingsley-maggie/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/ma-kingsley-maggie/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-ma-kingsley-maggie-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-ma-kingsley-maggie-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-ma-kingsley-maggie-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-minguez-juan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "MINGUEZ, Juan",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/minguez-juan/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/minguez-juan/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-minguez-juan-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-minguez-juan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-minguez-juan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-mo-kar-him",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "MO, Kar Him (毛家謙)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/mo-kar-him/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/mo-kar-him/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-mo-kar-him-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-mo-kar-him-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-mo-kar-him-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-ng-betty",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "NG, Betty (吳家瑩)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/ng-betty/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/ng-betty/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-ng-betty-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-ng-betty-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-ng-betty-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-ng-yan-yung-edward",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "NG, Yan Yung Edward (吳恩融)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/ng-yan-yung-edward/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/ng-yan-yung-edward/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-ng-yan-yung-edward-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-ng-yan-yung-edward-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-ng-yan-yung-edward-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-patzold-daniel",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "PÄTZOLD, Daniel (白崇德)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/patzold-daniel/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/patzold-daniel/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-patzold-daniel-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-patzold-daniel-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-patzold-daniel-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-rossini-francesco",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "ROSSINI, Francesco",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/rossini-francesco/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/rossini-francesco/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-rossini-francesco-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-rossini-francesco-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-rossini-francesco-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-shinji-wataru",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "SHINJI, Wataru (進士涉)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/shinji-wataru/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/shinji-wataru/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-shinji-wataru-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-shinji-wataru-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-shinji-wataru-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-shinohara-hiroyuki",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "SHINOHARA, Hiroyuki (篠原寬之)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/shinohara-hiroyuki/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/shinohara-hiroyuki/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-shinohara-hiroyuki-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-shinohara-hiroyuki-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-shinohara-hiroyuki-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-tam-sin-lung-nelson",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "TAM, Sin-lung Nelson (譚善隆)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/tam-sin-lung-nelson/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/tam-sin-lung-nelson/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-tam-sin-lung-nelson-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-tam-sin-lung-nelson-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-tam-sin-lung-nelson-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-tang-elva",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "TANG, Elva (鄧可欣)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/tang-elva/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/tang-elva/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-tang-elva-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-tang-elva-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-tang-elva-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-tsou-jin-yeu",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "TSOU, Jin Yeu (鄒經宇)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/tsou-jin-yeu/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/tsou-jin-yeu/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-tsou-jin-yeu-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-tsou-jin-yeu-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-tsou-jin-yeu-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-un-hubert-y-b",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "UN, Hubert Y.B. (源耀邦)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/un-hubert-y-b/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/un-hubert-y-b/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-un-hubert-y-b-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-un-hubert-y-b-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-un-hubert-y-b-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-van-ameijde-jeroen-bastiaan",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "VAN AMEIJDE, Jeroen Bastiaan (梵敏淵)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/van-ameijde-jeroen-bastiaan/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/van-ameijde-jeroen-bastiaan/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-van-ameijde-jeroen-bastiaan-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-van-ameijde-jeroen-bastiaan-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-van-ameijde-jeroen-bastiaan-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-wang-shuaizhong",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "WANG, Shuaizhong (王帥中)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/wang-shuaizhong/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/wang-shuaizhong/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-wang-shuaizhong-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-wang-shuaizhong-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-wang-shuaizhong-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-wang-zhenfei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "WANG, Zhenfei (王振飛)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/wang-zhenfei/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/wang-zhenfei/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-wang-zhenfei-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-wang-zhenfei-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-wang-zhenfei-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-wong-kam-sing-gbs-jp",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "WONG, Kam Sing, GBS, JP (黃錦星)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/wong-kam-sing-gbs-jp/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/wong-kam-sing-gbs-jp/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-wong-kam-sing-gbs-jp-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-wong-kam-sing-gbs-jp-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-wong-kam-sing-gbs-jp-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-wong-zachary",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "WONG, Zachary (黃瑋皓)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/wong-zachary/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/wong-zachary/",
+      "summary": "官网研究方向/简介：projects, including Mei Ho House, Taikoo Li, East Kowloon Cultural Centre, Baoan Performance Centre, and New Territories East Cultural Centre. Zachary specializes in institutional design, especially theatrical design,…",
+      "researchKeywords": [
+        "projects",
+        "including Mei Ho House",
+        "Taikoo Li",
+        "East Kowloon Cultural Centre",
+        "Baoan Performance Centre"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-wong-zachary-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-wong-zachary-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-wong-zachary-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-wuethrich-caroline",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "WUETHRICH, Caroline",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/wuethrich-caroline/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/wuethrich-caroline/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-wuethrich-caroline-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-wuethrich-caroline-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-wuethrich-caroline-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-xu-liang-leon",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "XU, Liang Leon (徐亮)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/xu-liang-leon/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/xu-liang-leon/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-xu-liang-leon-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-xu-liang-leon-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-xu-liang-leon-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-xu-subin",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "XU, Subin (徐蘇斌)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Visiting Associat",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/xu-subin/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/xu-subin/",
+      "summary": "官网研究方向/简介：Visiting Associat, School of Architecture",
+      "researchKeywords": [
+        "Visiting Associat",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-xu-subin-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-xu-subin-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-xu-subin-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Visiting Associat（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-yim-rocco",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "YIM, Rocco",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/yim-rocco/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/yim-rocco/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-yim-rocco-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-yim-rocco-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-yim-rocco-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-yiu-hoi-lam-melody",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "YIU, Hoi Lam Melody (姚凱琳)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/yiu-hoi-lam-melody/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/yiu-hoi-lam-melody/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-yiu-hoi-lam-melody-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-yiu-hoi-lam-melody-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-yiu-hoi-lam-melody-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-zhang-lily",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "ZHANG, Lily (張徑)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/zhang-lily/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/zhang-lily/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-zhang-lily-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-zhang-lily-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-zhang-lily-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
+    },
+    {
+      "id": "cuhk-soc-arch-zhu-jingxiang",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-8"
+      ],
+      "name": "ZHU, Jingxiang (朱競翔)",
+      "department": "社会科学院 · 建筑学院（School of Architecture）",
+      "directoryRole": "Faculty, School of Architecture",
+      "profileUrl": "https://www.arch.cuhk.edu.hk/profile/zhu-jingxiang/",
+      "reviewedProfileUrl": "https://www.arch.cuhk.edu.hk/profile/zhu-jingxiang/",
+      "summary": "官网研究方向/简介：Faculty, School of Architecture, School of Architecture",
+      "researchKeywords": [
+        "Faculty",
+        "School of Architecture"
+      ],
+      "topics": [
+        "设计与创意",
+        "人文与社会科学"
+      ],
+      "sourceIds": [
+        "cuhk-soc-arch-zhu-jingxiang-profile-20261204",
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-soc-arch-zhu-jingxiang-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-soc-arch-zhu-jingxiang-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Faculty, School of Architecture（具体硕博指导资格须以港中文建筑学院及研究院确认为准）。"
     }
   ],
   "sources": [
@@ -585718,6 +587997,1071 @@
       "knownIssues": [
         "个人页未确认研究型硕博指导资格或当期招生名额。"
       ]
+    },
+    {
+      "id": "cuhk-soc-arch-dir-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/people/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/people/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/people/",
+      "title": "港中文社会科学院 · 建筑学院（School of Architecture）· 官方教职名录",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ebeb1ac22f2283b804aa0aa4b24753f6edb61a45515bcec259b8a6e152d33ab8",
+      "scope": "社会科学院 · 建筑学院（School of Architecture）· 官方教职名录全部 55 位教职个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "社会科学院 · 建筑学院（School of Architecture）· 官方教职名录共含 55 位教职人员，已全部逐页核读。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.arch.cuhk.edu.hk/profile/aoki-nobuo/",
+        "https://www.arch.cuhk.edu.hk/profile/cai-jiaxiu/",
+        "https://www.arch.cuhk.edu.hk/profile/chan-chi-yan/",
+        "https://www.arch.cuhk.edu.hk/profile/chan-man-ha-sylvia/",
+        "https://www.arch.cuhk.edu.hk/profile/chen-nelson/",
+        "https://www.arch.cuhk.edu.hk/profile/cheung-tin-yan-jessica/",
+        "https://www.arch.cuhk.edu.hk/profile/chow-chi-wai-kelly/",
+        "https://www.arch.cuhk.edu.hk/profile/chu-cecilia-l/",
+        "https://www.arch.cuhk.edu.hk/profile/chung-wang-leung-thomas/",
+        "https://www.arch.cuhk.edu.hk/profile/ferretto-peter-w/",
+        "https://www.arch.cuhk.edu.hk/profile/fingrut-adam/",
+        "https://www.arch.cuhk.edu.hk/profile/fung-stanislaus/",
+        "https://www.arch.cuhk.edu.hk/profile/ghelichi-pedram/",
+        "https://www.arch.cuhk.edu.hk/profile/goudsmit-inge/",
+        "https://www.arch.cuhk.edu.hk/profile/gu-daqing/",
+        "https://www.arch.cuhk.edu.hk/profile/han-man/",
+        "https://www.arch.cuhk.edu.hk/profile/he-yueyang/",
+        "https://www.arch.cuhk.edu.hk/profile/ho-eric/",
+        "https://www.arch.cuhk.edu.hk/profile/ho-puay-peng/",
+        "https://www.arch.cuhk.edu.hk/profile/hsu-chung-wan-simon/",
+        "https://www.arch.cuhk.edu.hk/profile/jasper-adam/",
+        "https://www.arch.cuhk.edu.hk/profile/ko-rina/",
+        "https://www.arch.cuhk.edu.hk/profile/lam-joshua-wai-hon/",
+        "https://www.arch.cuhk.edu.hk/profile/lam-tat/",
+        "https://www.arch.cuhk.edu.hk/profile/lau-s-y-sunnie/",
+        "https://www.arch.cuhk.edu.hk/profile/lee-ching-margo/",
+        "https://www.arch.cuhk.edu.hk/profile/leung-man-kit/",
+        "https://www.arch.cuhk.edu.hk/profile/liu-xinyu/",
+        "https://www.arch.cuhk.edu.hk/profile/lu-ronald/",
+        "https://www.arch.cuhk.edu.hk/profile/ma-kingsley-maggie/",
+        "https://www.arch.cuhk.edu.hk/profile/minguez-juan/",
+        "https://www.arch.cuhk.edu.hk/profile/mo-kar-him/",
+        "https://www.arch.cuhk.edu.hk/profile/ng-betty/",
+        "https://www.arch.cuhk.edu.hk/profile/ng-yan-yung-edward/",
+        "https://www.arch.cuhk.edu.hk/profile/patzold-daniel/",
+        "https://www.arch.cuhk.edu.hk/profile/rossini-francesco/",
+        "https://www.arch.cuhk.edu.hk/profile/shinji-wataru/",
+        "https://www.arch.cuhk.edu.hk/profile/shinohara-hiroyuki/",
+        "https://www.arch.cuhk.edu.hk/profile/tam-sin-lung-nelson/",
+        "https://www.arch.cuhk.edu.hk/profile/tang-elva/",
+        "https://www.arch.cuhk.edu.hk/profile/tieben-hendrik/",
+        "https://www.arch.cuhk.edu.hk/profile/tsou-jin-yeu/",
+        "https://www.arch.cuhk.edu.hk/profile/un-hubert-y-b/",
+        "https://www.arch.cuhk.edu.hk/profile/van-ameijde-jeroen-bastiaan/",
+        "https://www.arch.cuhk.edu.hk/profile/wang-shuaizhong/",
+        "https://www.arch.cuhk.edu.hk/profile/wang-zhenfei/",
+        "https://www.arch.cuhk.edu.hk/profile/wong-kam-sing-gbs-jp/",
+        "https://www.arch.cuhk.edu.hk/profile/wong-zachary/",
+        "https://www.arch.cuhk.edu.hk/profile/wuethrich-caroline/",
+        "https://www.arch.cuhk.edu.hk/profile/xu-liang-leon/",
+        "https://www.arch.cuhk.edu.hk/profile/xu-subin/",
+        "https://www.arch.cuhk.edu.hk/profile/yim-rocco/",
+        "https://www.arch.cuhk.edu.hk/profile/yiu-hoi-lam-melody/",
+        "https://www.arch.cuhk.edu.hk/profile/zhang-lily/",
+        "https://www.arch.cuhk.edu.hk/profile/zhu-jingxiang/"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-aoki-nobuo-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/aoki-nobuo/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/aoki-nobuo/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/aoki-nobuo/",
+      "title": "港中文社会科学院 · 建筑学院 · AOKI, Nobuo (青木信夫) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "dae18c21c481a8a9b0b400aa432bb0e16df0ab3738b63407f1515255e2984987",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-cai-jiaxiu-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/cai-jiaxiu/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/cai-jiaxiu/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/cai-jiaxiu/",
+      "title": "港中文社会科学院 · 建筑学院 · CAI, Jiaxiu 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "96c463952c8bf8c0c424abd1349c1c1991c88278d1b58cf93084f574c281d13e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-chan-chi-yan-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/chan-chi-yan/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/chan-chi-yan/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/chan-chi-yan/",
+      "title": "港中文社会科学院 · 建筑学院 · CHAN, Chi Yan (陳芷欣) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d2215decb3abaa7b26a0971175dc027689ee3a3b2f263a55bc440c1763e6103b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-chan-man-ha-sylvia-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/chan-man-ha-sylvia/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/chan-man-ha-sylvia/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/chan-man-ha-sylvia/",
+      "title": "港中文社会科学院 · 建筑学院 · CHAN, Man Ha Sylvia (陳曼霞) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3c59206a39101d41168d11de4af6c51fb1020abc36de3fa67ba7da6045be632d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor at The Chinese University of Hong Kong and the Communications Manager –；官网研究方向/简介：Associate Professor at The Chinese University of Hong Kong and the Communications Manager –, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-chen-nelson-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/chen-nelson/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/chen-nelson/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/chen-nelson/",
+      "title": "港中文社会科学院 · 建筑学院 · CHEN, Nelson (陳丙驊) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c4cd4c0e62fce426717371b928ccef4961a01d52fc1f8a9e3d290b595f565faf",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-cheung-tin-yan-jessica-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/cheung-tin-yan-jessica/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/cheung-tin-yan-jessica/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/cheung-tin-yan-jessica/",
+      "title": "港中文社会科学院 · 建筑学院 · CHEUNG, Tin Yan Jessica (張天欣) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "23462d19f72ed425583402ff1e6132a79aefe11f16177bab01e8f66afaff36f5",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-chow-chi-wai-kelly-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/chow-chi-wai-kelly/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/chow-chi-wai-kelly/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/chow-chi-wai-kelly/",
+      "title": "港中文社会科学院 · 建筑学院 · CHOW, Chi Wai Kelly (周志偉) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "63aec152217a92fd0b089136b96c9b83f5c64ec7a7820ce2db3944d6ca19edac",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-chu-cecilia-l-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/chu-cecilia-l/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/chu-cecilia-l/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/chu-cecilia-l/",
+      "title": "港中文社会科学院 · 建筑学院 · CHU, Cecilia L. (朱慰先) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "3d09e26218a2e770531230cb3f693192a3f1643364bc0d7e900842d05a7bc0fd",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-chung-wang-leung-thomas-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/chung-wang-leung-thomas/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/chung-wang-leung-thomas/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/chung-wang-leung-thomas/",
+      "title": "港中文社会科学院 · 建筑学院 · CHUNG, Wang Leung Thomas (鍾宏亮) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b12dd75a7d43d70c53ccd0c30eec9d9e0d96155006f2c34d17e52627dc2a4040",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-ferretto-peter-w-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/ferretto-peter-w/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/ferretto-peter-w/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/ferretto-peter-w/",
+      "title": "港中文社会科学院 · 建筑学院 · FERRETTO, Peter W 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5bc6964b49726a40dbe43cfdd3f9d15a0eb1849ac7f96637759b65795d371bfe",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-fingrut-adam-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/fingrut-adam/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/fingrut-adam/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/fingrut-adam/",
+      "title": "港中文社会科学院 · 建筑学院 · FINGRUT, Adam 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a0642f29747182424641f4bbf2129bef31739bbf55d6ec7267cbb2e376a3f733",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-fung-stanislaus-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/fung-stanislaus/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/fung-stanislaus/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/fung-stanislaus/",
+      "title": "港中文社会科学院 · 建筑学院 · FUNG, Stanislaus (馮仕達) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "1518c2dc109edfb90cd53beaf7817a93a0b30ac859dcbbe59aba0ddac6955c40",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer in Landscape Architecture in the Graduate School of Design at Harv；官网研究方向/简介：Lecturer in Landscape Architecture in the Graduate School of Design at Harv, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-ghelichi-pedram-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/ghelichi-pedram/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/ghelichi-pedram/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/ghelichi-pedram/",
+      "title": "港中文社会科学院 · 建筑学院 · GHELICHI, Pedram 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "696ce5750cb567737307260bec71c0782e7f32bac924bf373aa36631eeeb57f2",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-goudsmit-inge-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/goudsmit-inge/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/goudsmit-inge/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/goudsmit-inge/",
+      "title": "港中文社会科学院 · 建筑学院 · GOUDSMIT, Inge (伊葛) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "adf6241ce1d0030ee6e0bb47db8b54c0278269fd0859d0ed630eefefdb3c9f46",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-gu-daqing-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/gu-daqing/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/gu-daqing/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/gu-daqing/",
+      "title": "港中文社会科学院 · 建筑学院 · GU, Daqing (顧大慶) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d1ff372e9c1a07c499dee0b972a907a2ca471d2ef9e1a478e2976b69b76fd72c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-han-man-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/han-man/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/han-man/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/han-man/",
+      "title": "港中文社会科学院 · 建筑学院 · HAN, Man (韓曼) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bc50c25fae18a2484f71ef075f1caff8ba7006ae5fb6a84fb2bd20fbc1365fe6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-he-yueyang-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/he-yueyang/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/he-yueyang/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/he-yueyang/",
+      "title": "港中文社会科学院 · 建筑学院 · HE, Yueyang (Aaron) (何越陽) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e1f610b70dd73b7a6a50eac12ecda6a5785f587df7292e0ed6cc06b48fbe5fe6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor (Full-time) Introduction Yueyang (Aaron) HE is a；官网研究方向/简介：Research Assistant Professor (Full-time) Introduction Yueyang (Aaron) HE is a, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-ho-eric-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/ho-eric/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/ho-eric/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/ho-eric/",
+      "title": "港中文社会科学院 · 建筑学院 · HO, Eric (何力輝) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0aa1dc7147b7beea7bb52c6d78689226bae0759fa231853b89dd8dc31833c976",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-ho-puay-peng-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/ho-puay-peng/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/ho-puay-peng/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/ho-puay-peng/",
+      "title": "港中文社会科学院 · 建筑学院 · HO, Puay Peng (何培斌) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d4dbab9fc203ca089d6af838cca3b897ef7ec1fb247602bc8c7edbaee4d9faa3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-hsu-chung-wan-simon-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/hsu-chung-wan-simon/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/hsu-chung-wan-simon/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/hsu-chung-wan-simon/",
+      "title": "港中文社会科学院 · 建筑学院 · HSU, Chung Wan Simon (徐宗文) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b0416d8dc799522fdc8187c28c095ddaae7399a587213a696773f41f1e61f400",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：projects. He started the first twelve years of his career at Pei Cobb Freed & Partners in New York, where he worked on numerous institutional and commercial projects, such as the Musee d’Art Moderne of Luxembourg and…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-jasper-adam-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/jasper-adam/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/jasper-adam/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/jasper-adam/",
+      "title": "港中文社会科学院 · 建筑学院 · JASPER, Adam 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "75650f5a566592ae66ca2389ac87a1c6ece8bff1d6e8fd3703b05638a7e65b49",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：in the history, theory, and criticism of architecture range from the design of Hong Kong’s hospitals to irrigation infrastructure in Eastern Indonesia. He studied philosophy and art history in Sydney, Melbourne, and…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-ko-rina-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/ko-rina/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/ko-rina/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/ko-rina/",
+      "title": "港中文社会科学院 · 建筑学院 · KO, Rina (高家揚) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "482b2059766b30bf65b4b1f10a8a2d5429267d713c3a1dd0ba6302d8e2766107",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-lam-joshua-wai-hon-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/lam-joshua-wai-hon/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/lam-joshua-wai-hon/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/lam-joshua-wai-hon/",
+      "title": "港中文社会科学院 · 建筑学院 · LAM, Joshua Wai Hon (林偉瀚) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "934c782fab508464142a07c854a3e9cd2b73745a5dda62d6069093920fc2654a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-lam-tat-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/lam-tat/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/lam-tat/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/lam-tat/",
+      "title": "港中文社会科学院 · 建筑学院 · LAM, Tat (林達) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "09a81c426cdb6a2d0aeee418a18a9768e9c43c0db16b08c4951aeb173444eecc",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-lau-s-y-sunnie-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/lau-s-y-sunnie/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/lau-s-y-sunnie/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/lau-s-y-sunnie/",
+      "title": "港中文社会科学院 · 建筑学院 · LAU, S.Y. Sunnie (劉昇陽) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "981b3e0c6bd7f28bf42f3915ff3c844e660eee0a8895c64cf430ac4756d36db8",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-lee-ching-margo-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/lee-ching-margo/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/lee-ching-margo/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/lee-ching-margo/",
+      "title": "港中文社会科学院 · 建筑学院 · LEE, Ching Margo 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "68aab6792ad0eb35d819694cfaaf09c1efaa8f8f861d11a6167120a6dc9c3a84",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-leung-man-kit-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/leung-man-kit/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/leung-man-kit/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/leung-man-kit/",
+      "title": "港中文社会科学院 · 建筑学院 · LEUNG, Man Kit (梁文傑) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "87dae1b4577692881a7bc04074eb1d07b2889194f6b9eec2d6143645870a307f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-liu-xinyu-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/liu-xinyu/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/liu-xinyu/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/liu-xinyu/",
+      "title": "港中文社会科学院 · 建筑学院 · LIU, Xinyu (劉欣宇) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9f5d73821db0666e3c9850ea0f20186a95f93774c94e7e98f4cf786a007da4ca",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-lu-ronald-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/lu-ronald/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/lu-ronald/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/lu-ronald/",
+      "title": "港中文社会科学院 · 建筑学院 · LU, Ronald (呂元祥) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "437fa7be94d061efe54502c096f331f7ddcf3599440cac88c8e75d3a3adc2b5a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-ma-kingsley-maggie-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/ma-kingsley-maggie/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/ma-kingsley-maggie/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/ma-kingsley-maggie/",
+      "title": "港中文社会科学院 · 建筑学院 · MA KINGSLEY, Maggie (馬潔怡) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "031780a881b7c45a1509acaad669166b5dcd725f1ddb20dbe9d73a2582ed36e1",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-minguez-juan-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/minguez-juan/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/minguez-juan/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/minguez-juan/",
+      "title": "港中文社会科学院 · 建筑学院 · MINGUEZ, Juan 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "221d789e8d4164cb9363030016758888241f85743d3f3f2385402d9c45484a74",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-mo-kar-him-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/mo-kar-him/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/mo-kar-him/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/mo-kar-him/",
+      "title": "港中文社会科学院 · 建筑学院 · MO, Kar Him (毛家謙) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "34792296a59c8da5896c470354d92c9af4a49127174bcac0384542dd9fc50f41",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-ng-betty-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/ng-betty/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/ng-betty/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/ng-betty/",
+      "title": "港中文社会科学院 · 建筑学院 · NG, Betty (吳家瑩) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "45711c965e46a4cd156703f66d83f754e064bf5b44692016f0dc514f8d2c2ff6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-ng-yan-yung-edward-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/ng-yan-yung-edward/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/ng-yan-yung-edward/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/ng-yan-yung-edward/",
+      "title": "港中文社会科学院 · 建筑学院 · NG, Yan Yung Edward (吳恩融) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b16cff9acc990ca04f8255303c90eefbcd3354489a35166d1378ad2e95fab8c2",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-patzold-daniel-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/patzold-daniel/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/patzold-daniel/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/patzold-daniel/",
+      "title": "港中文社会科学院 · 建筑学院 · PÄTZOLD, Daniel (白崇德) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "68bcd934e784c11dfcf7555d5c7a850c79f79ae36880a60b4601b4778e2844d4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-rossini-francesco-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/rossini-francesco/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/rossini-francesco/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/rossini-francesco/",
+      "title": "港中文社会科学院 · 建筑学院 · ROSSINI, Francesco 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "fd555b2b34d548458ca6e177bdd1ffe591d4c75941b88440149f5fd5a31de077",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-shinji-wataru-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/shinji-wataru/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/shinji-wataru/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/shinji-wataru/",
+      "title": "港中文社会科学院 · 建筑学院 · SHINJI, Wataru (進士涉) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "66e1b7f3a885a40eb6195e4477d20ce0e94ffa06a910bc19ef45add373e9a675",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-shinohara-hiroyuki-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/shinohara-hiroyuki/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/shinohara-hiroyuki/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/shinohara-hiroyuki/",
+      "title": "港中文社会科学院 · 建筑学院 · SHINOHARA, Hiroyuki (篠原寬之) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "40afc82b30d9ab4e9adb0c3e15afc50bb88a0edce8685f46ae0058c9e1d3731a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-tam-sin-lung-nelson-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/tam-sin-lung-nelson/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/tam-sin-lung-nelson/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/tam-sin-lung-nelson/",
+      "title": "港中文社会科学院 · 建筑学院 · TAM, Sin-lung Nelson (譚善隆) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7f9f2e513ea552b0cd09de6f135fe299141e6d38989b0ff0a62893fdfe53c62c",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-tang-elva-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/tang-elva/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/tang-elva/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/tang-elva/",
+      "title": "港中文社会科学院 · 建筑学院 · TANG, Elva (鄧可欣) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "744893cdcf354b856d663dfaf43e2ca7193c9d47c093212b39e03c6fcd5734b3",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-tieben-hendrik-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/tieben-hendrik/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/tieben-hendrik/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/tieben-hendrik/",
+      "title": "港中文社会科学院 · 建筑学院 · TIEBEN, Hendrik (田恆德) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8536de00a30ef8561dbbe1fd9ed0fc83a3c9d47a4e089b81e22d559aaacd544b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-tsou-jin-yeu-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/tsou-jin-yeu/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/tsou-jin-yeu/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/tsou-jin-yeu/",
+      "title": "港中文社会科学院 · 建筑学院 · TSOU, Jin Yeu (鄒經宇) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "58a445ea203fae37c515e2d36e3eeba1adc52871f79a1611eaaaa74c82103717",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-un-hubert-y-b-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/un-hubert-y-b/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/un-hubert-y-b/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/un-hubert-y-b/",
+      "title": "港中文社会科学院 · 建筑学院 · UN, Hubert Y.B. (源耀邦) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e739c0a13785c8d94e9e1d08fa7439a4933e46896f749e935d8c8e48b2dbb28b",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-van-ameijde-jeroen-bastiaan-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/van-ameijde-jeroen-bastiaan/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/van-ameijde-jeroen-bastiaan/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/van-ameijde-jeroen-bastiaan/",
+      "title": "港中文社会科学院 · 建筑学院 · VAN AMEIJDE, Jeroen Bastiaan (梵敏淵) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "2bcf53cd1e99943424ef176b0424aec21c214295b583d42a7c6af8f405f55556",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-wang-shuaizhong-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/wang-shuaizhong/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/wang-shuaizhong/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/wang-shuaizhong/",
+      "title": "港中文社会科学院 · 建筑学院 · WANG, Shuaizhong (王帥中) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7584316a6e1a7b91ecd2a5f61ccae287f9cfb3d8a93a2a1a9b66a3954e61e47a",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-wang-zhenfei-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/wang-zhenfei/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/wang-zhenfei/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/wang-zhenfei/",
+      "title": "港中文社会科学院 · 建筑学院 · WANG, Zhenfei (王振飛) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "bd78fefbfe2c54682d4d9a877baafab85d7a6de6e1ca5e8da5c94579c6035669",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-wong-kam-sing-gbs-jp-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/wong-kam-sing-gbs-jp/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/wong-kam-sing-gbs-jp/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/wong-kam-sing-gbs-jp/",
+      "title": "港中文社会科学院 · 建筑学院 · WONG, Kam Sing, GBS, JP (黃錦星) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "c98f224cd741dda275037f1dd31292d414e8232606d568ca478e302e43e2f503",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-wong-zachary-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/wong-zachary/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/wong-zachary/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/wong-zachary/",
+      "title": "港中文社会科学院 · 建筑学院 · WONG, Zachary (黃瑋皓) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "14cd38f1b5f5cb1996e9ae5ba99fa9662eb06c403d48bfad329384cd63844636",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：projects, including Mei Ho House, Taikoo Li, East Kowloon Cultural Centre, Baoan Performance Centre, and New Territories East Cultural Centre. Zachary specializes in institutional design, especially theatrical design,…"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-wuethrich-caroline-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/wuethrich-caroline/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/wuethrich-caroline/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/wuethrich-caroline/",
+      "title": "港中文社会科学院 · 建筑学院 · WUETHRICH, Caroline 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "47a01594c6c26f00c2c9ec0476c87c9ee341fb38adbc6a8c0bb6f38aaf4ff6da",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-xu-liang-leon-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/xu-liang-leon/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/xu-liang-leon/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/xu-liang-leon/",
+      "title": "港中文社会科学院 · 建筑学院 · XU, Liang Leon (徐亮) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ee55468e7ddfa5e3698b15a60cb709d955d75067645cb72279da35e2f38f4d65",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-xu-subin-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/xu-subin/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/xu-subin/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/xu-subin/",
+      "title": "港中文社会科学院 · 建筑学院 · XU, Subin (徐蘇斌) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "75149193e591e498fc6674618a8f4ee44a69413ed1ca3252e9a6d2e0cbc015ea",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Visiting Associat；官网研究方向/简介：Visiting Associat, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-yim-rocco-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/yim-rocco/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/yim-rocco/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/yim-rocco/",
+      "title": "港中文社会科学院 · 建筑学院 · YIM, Rocco 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "71f3f7292fbe48d83593895af7143b7a2f17dd9aa2e6a71858be7621de117cf4",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-yiu-hoi-lam-melody-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/yiu-hoi-lam-melody/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/yiu-hoi-lam-melody/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/yiu-hoi-lam-melody/",
+      "title": "港中文社会科学院 · 建筑学院 · YIU, Hoi Lam Melody (姚凱琳) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cd49c71daca4b57f1c1378d21d03dba78760149dd3dcac2c76d7d423e2dd34dd",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-zhang-lily-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/zhang-lily/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/zhang-lily/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/zhang-lily/",
+      "title": "港中文社会科学院 · 建筑学院 · ZHANG, Lily (張徑) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e6963f7703a76f81f716e4e66b28df3b10aac6f995977d687362ad3f59962cd9",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-soc-arch-zhu-jingxiang-profile-20261204",
+      "url": "https://www.arch.cuhk.edu.hk/profile/zhu-jingxiang/",
+      "originalUrl": "https://www.arch.cuhk.edu.hk/profile/zhu-jingxiang/",
+      "retrievedUrl": "https://www.arch.cuhk.edu.hk/profile/zhu-jingxiang/",
+      "title": "港中文社会科学院 · 建筑学院 · ZHU, Jingxiang (朱競翔) 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b2abecb581b1ad9092fa9959553f37644ff01046cf0bede14c0dda24292d3b5d",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Faculty, School of Architecture；官网研究方向/简介：Faculty, School of Architecture, School of Architecture"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
     }
   ],
   "funding": [
@@ -664522,6 +667866,521 @@
           }
         ]
       }
+    },
+    {
+      "id": "cuhk-soc-arch-directory",
+      "universityId": "cuhk",
+      "unit": "社会科学院 · 建筑学院（School of Architecture）· 官方教职名录",
+      "url": "https://www.arch.cuhk.edu.hk/people/",
+      "sourceIds": [
+        "cuhk-soc-arch-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 55 位教职个人页已逐页核读（新增 54 位，更新 1 位）。",
+      "profileLinksObserved": 55,
+      "census": {
+        "observedTotal": 55,
+        "profilesRead": 55,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "AOKI, Nobuo (青木信夫)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/aoki-nobuo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-aoki-nobuo-profile-20261204",
+            "facultyId": "cuhk-soc-arch-aoki-nobuo"
+          },
+          {
+            "name": "CAI, Jiaxiu",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/cai-jiaxiu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-cai-jiaxiu-profile-20261204",
+            "facultyId": "cuhk-soc-arch-cai-jiaxiu"
+          },
+          {
+            "name": "CHAN, Chi Yan (陳芷欣)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/chan-chi-yan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-chan-chi-yan-profile-20261204",
+            "facultyId": "cuhk-soc-arch-chan-chi-yan"
+          },
+          {
+            "name": "CHAN, Man Ha Sylvia (陳曼霞)",
+            "directoryPosition": "Associate Professor at The Chinese University of Hong Kong and the Communications Manager –",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/chan-man-ha-sylvia/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-chan-man-ha-sylvia-profile-20261204",
+            "facultyId": "cuhk-soc-arch-chan-man-ha-sylvia"
+          },
+          {
+            "name": "CHEN, Nelson (陳丙驊)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/chen-nelson/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-chen-nelson-profile-20261204",
+            "facultyId": "cuhk-soc-arch-chen-nelson"
+          },
+          {
+            "name": "CHEUNG, Tin Yan Jessica (張天欣)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/cheung-tin-yan-jessica/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-cheung-tin-yan-jessica-profile-20261204",
+            "facultyId": "cuhk-soc-arch-cheung-tin-yan-jessica"
+          },
+          {
+            "name": "CHOW, Chi Wai Kelly (周志偉)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/chow-chi-wai-kelly/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-chow-chi-wai-kelly-profile-20261204",
+            "facultyId": "cuhk-soc-arch-chow-chi-wai-kelly"
+          },
+          {
+            "name": "CHU, Cecilia L. (朱慰先)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/chu-cecilia-l/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-chu-cecilia-l-profile-20261204",
+            "facultyId": "cuhk-soc-arch-chu-cecilia-l"
+          },
+          {
+            "name": "CHUNG, Wang Leung Thomas (鍾宏亮)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/chung-wang-leung-thomas/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-chung-wang-leung-thomas-profile-20261204",
+            "facultyId": "cuhk-soc-arch-chung-wang-leung-thomas"
+          },
+          {
+            "name": "FERRETTO, Peter W",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/ferretto-peter-w/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-ferretto-peter-w-profile-20261204",
+            "facultyId": "cuhk-soc-arch-ferretto-peter-w"
+          },
+          {
+            "name": "FINGRUT, Adam",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/fingrut-adam/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-fingrut-adam-profile-20261204",
+            "facultyId": "cuhk-soc-arch-fingrut-adam"
+          },
+          {
+            "name": "FUNG, Stanislaus (馮仕達)",
+            "directoryPosition": "Lecturer in Landscape Architecture in the Graduate School of Design at Harv",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/fung-stanislaus/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-fung-stanislaus-profile-20261204",
+            "facultyId": "cuhk-soc-arch-fung-stanislaus"
+          },
+          {
+            "name": "GHELICHI, Pedram",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/ghelichi-pedram/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-ghelichi-pedram-profile-20261204",
+            "facultyId": "cuhk-soc-arch-ghelichi-pedram"
+          },
+          {
+            "name": "GOUDSMIT, Inge (伊葛)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/goudsmit-inge/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-goudsmit-inge-profile-20261204",
+            "facultyId": "cuhk-soc-arch-goudsmit-inge"
+          },
+          {
+            "name": "GU, Daqing (顧大慶)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/gu-daqing/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-gu-daqing-profile-20261204",
+            "facultyId": "cuhk-soc-arch-gu-daqing"
+          },
+          {
+            "name": "HAN, Man (韓曼)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/han-man/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-han-man-profile-20261204",
+            "facultyId": "cuhk-soc-arch-han-man"
+          },
+          {
+            "name": "HE, Yueyang (Aaron) (何越陽)",
+            "directoryPosition": "Research Assistant Professor (Full-time) Introduction Yueyang (Aaron) HE is a",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/he-yueyang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-he-yueyang-profile-20261204",
+            "facultyId": "cuhk-soc-arch-he-yueyang"
+          },
+          {
+            "name": "HO, Eric (何力輝)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/ho-eric/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-ho-eric-profile-20261204",
+            "facultyId": "cuhk-soc-arch-ho-eric"
+          },
+          {
+            "name": "HO, Puay Peng (何培斌)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/ho-puay-peng/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-ho-puay-peng-profile-20261204",
+            "facultyId": "cuhk-soc-arch-ho-puay-peng"
+          },
+          {
+            "name": "HSU, Chung Wan Simon (徐宗文)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/hsu-chung-wan-simon/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-hsu-chung-wan-simon-profile-20261204",
+            "facultyId": "cuhk-soc-arch-hsu-chung-wan-simon"
+          },
+          {
+            "name": "JASPER, Adam",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/jasper-adam/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-jasper-adam-profile-20261204",
+            "facultyId": "cuhk-soc-arch-jasper-adam"
+          },
+          {
+            "name": "KO, Rina (高家揚)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/ko-rina/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-ko-rina-profile-20261204",
+            "facultyId": "cuhk-soc-arch-ko-rina"
+          },
+          {
+            "name": "LAM, Joshua Wai Hon (林偉瀚)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/lam-joshua-wai-hon/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-lam-joshua-wai-hon-profile-20261204",
+            "facultyId": "cuhk-soc-arch-lam-joshua-wai-hon"
+          },
+          {
+            "name": "LAM, Tat (林達)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/lam-tat/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-lam-tat-profile-20261204",
+            "facultyId": "cuhk-soc-arch-lam-tat"
+          },
+          {
+            "name": "LAU, S.Y. Sunnie (劉昇陽)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/lau-s-y-sunnie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-lau-s-y-sunnie-profile-20261204",
+            "facultyId": "cuhk-soc-arch-lau-s-y-sunnie"
+          },
+          {
+            "name": "LEE, Ching Margo",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/lee-ching-margo/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-lee-ching-margo-profile-20261204",
+            "facultyId": "cuhk-soc-arch-lee-ching-margo"
+          },
+          {
+            "name": "LEUNG, Man Kit (梁文傑)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/leung-man-kit/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-leung-man-kit-profile-20261204",
+            "facultyId": "cuhk-soc-arch-leung-man-kit"
+          },
+          {
+            "name": "LIU, Xinyu (劉欣宇)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/liu-xinyu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-liu-xinyu-profile-20261204",
+            "facultyId": "cuhk-soc-arch-liu-xinyu"
+          },
+          {
+            "name": "LU, Ronald (呂元祥)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/lu-ronald/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-lu-ronald-profile-20261204",
+            "facultyId": "cuhk-soc-arch-lu-ronald"
+          },
+          {
+            "name": "MA KINGSLEY, Maggie (馬潔怡)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/ma-kingsley-maggie/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-ma-kingsley-maggie-profile-20261204",
+            "facultyId": "cuhk-soc-arch-ma-kingsley-maggie"
+          },
+          {
+            "name": "MINGUEZ, Juan",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/minguez-juan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-minguez-juan-profile-20261204",
+            "facultyId": "cuhk-soc-arch-minguez-juan"
+          },
+          {
+            "name": "MO, Kar Him (毛家謙)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/mo-kar-him/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-mo-kar-him-profile-20261204",
+            "facultyId": "cuhk-soc-arch-mo-kar-him"
+          },
+          {
+            "name": "NG, Betty (吳家瑩)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/ng-betty/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-ng-betty-profile-20261204",
+            "facultyId": "cuhk-soc-arch-ng-betty"
+          },
+          {
+            "name": "NG, Yan Yung Edward (吳恩融)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/ng-yan-yung-edward/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-ng-yan-yung-edward-profile-20261204",
+            "facultyId": "cuhk-soc-arch-ng-yan-yung-edward"
+          },
+          {
+            "name": "PÄTZOLD, Daniel (白崇德)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/patzold-daniel/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-patzold-daniel-profile-20261204",
+            "facultyId": "cuhk-soc-arch-patzold-daniel"
+          },
+          {
+            "name": "ROSSINI, Francesco",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/rossini-francesco/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-rossini-francesco-profile-20261204",
+            "facultyId": "cuhk-soc-arch-rossini-francesco"
+          },
+          {
+            "name": "SHINJI, Wataru (進士涉)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/shinji-wataru/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-shinji-wataru-profile-20261204",
+            "facultyId": "cuhk-soc-arch-shinji-wataru"
+          },
+          {
+            "name": "SHINOHARA, Hiroyuki (篠原寬之)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/shinohara-hiroyuki/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-shinohara-hiroyuki-profile-20261204",
+            "facultyId": "cuhk-soc-arch-shinohara-hiroyuki"
+          },
+          {
+            "name": "TAM, Sin-lung Nelson (譚善隆)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/tam-sin-lung-nelson/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-tam-sin-lung-nelson-profile-20261204",
+            "facultyId": "cuhk-soc-arch-tam-sin-lung-nelson"
+          },
+          {
+            "name": "TANG, Elva (鄧可欣)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/tang-elva/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-tang-elva-profile-20261204",
+            "facultyId": "cuhk-soc-arch-tang-elva"
+          },
+          {
+            "name": "TIEBEN, Hendrik (田恆德)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/tieben-hendrik/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-tieben-hendrik-profile-20261204",
+            "facultyId": "cuhk-bus-htm-tieben-hendrik"
+          },
+          {
+            "name": "TSOU, Jin Yeu (鄒經宇)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/tsou-jin-yeu/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-tsou-jin-yeu-profile-20261204",
+            "facultyId": "cuhk-soc-arch-tsou-jin-yeu"
+          },
+          {
+            "name": "UN, Hubert Y.B. (源耀邦)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/un-hubert-y-b/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-un-hubert-y-b-profile-20261204",
+            "facultyId": "cuhk-soc-arch-un-hubert-y-b"
+          },
+          {
+            "name": "VAN AMEIJDE, Jeroen Bastiaan (梵敏淵)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/van-ameijde-jeroen-bastiaan/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-van-ameijde-jeroen-bastiaan-profile-20261204",
+            "facultyId": "cuhk-soc-arch-van-ameijde-jeroen-bastiaan"
+          },
+          {
+            "name": "WANG, Shuaizhong (王帥中)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/wang-shuaizhong/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-wang-shuaizhong-profile-20261204",
+            "facultyId": "cuhk-soc-arch-wang-shuaizhong"
+          },
+          {
+            "name": "WANG, Zhenfei (王振飛)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/wang-zhenfei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-wang-zhenfei-profile-20261204",
+            "facultyId": "cuhk-soc-arch-wang-zhenfei"
+          },
+          {
+            "name": "WONG, Kam Sing, GBS, JP (黃錦星)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/wong-kam-sing-gbs-jp/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-wong-kam-sing-gbs-jp-profile-20261204",
+            "facultyId": "cuhk-soc-arch-wong-kam-sing-gbs-jp"
+          },
+          {
+            "name": "WONG, Zachary (黃瑋皓)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/wong-zachary/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-wong-zachary-profile-20261204",
+            "facultyId": "cuhk-soc-arch-wong-zachary"
+          },
+          {
+            "name": "WUETHRICH, Caroline",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/wuethrich-caroline/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-wuethrich-caroline-profile-20261204",
+            "facultyId": "cuhk-soc-arch-wuethrich-caroline"
+          },
+          {
+            "name": "XU, Liang Leon (徐亮)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/xu-liang-leon/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-xu-liang-leon-profile-20261204",
+            "facultyId": "cuhk-soc-arch-xu-liang-leon"
+          },
+          {
+            "name": "XU, Subin (徐蘇斌)",
+            "directoryPosition": "Visiting Associat",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/xu-subin/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-xu-subin-profile-20261204",
+            "facultyId": "cuhk-soc-arch-xu-subin"
+          },
+          {
+            "name": "YIM, Rocco",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/yim-rocco/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-yim-rocco-profile-20261204",
+            "facultyId": "cuhk-soc-arch-yim-rocco"
+          },
+          {
+            "name": "YIU, Hoi Lam Melody (姚凱琳)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/yiu-hoi-lam-melody/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-yiu-hoi-lam-melody-profile-20261204",
+            "facultyId": "cuhk-soc-arch-yiu-hoi-lam-melody"
+          },
+          {
+            "name": "ZHANG, Lily (張徑)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/zhang-lily/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-zhang-lily-profile-20261204",
+            "facultyId": "cuhk-soc-arch-zhang-lily"
+          },
+          {
+            "name": "ZHU, Jingxiang (朱競翔)",
+            "directoryPosition": "Faculty, School of Architecture",
+            "profileUrl": "https://www.arch.cuhk.edu.hk/profile/zhu-jingxiang/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-soc-arch-zhu-jingxiang-profile-20261204",
+            "facultyId": "cuhk-soc-arch-zhu-jingxiang"
+          }
+        ]
+      }
     }
   ],
   "directApplicationRoutes": {
@@ -678952,6 +682811,18 @@
                 "cuhk-com-dir-20261204"
               ],
               "scopeNote": "全部 33 位教职逐页核读入库/关联；不推断指导资格与名额。",
+              "enumerationComplete": false,
+              "teacherProfilesTotal": null,
+              "profileLeads": []
+            },
+            {
+              "label": "社会科学院 · 建筑学院（School of Architecture）· 官方教职名录",
+              "url": "https://www.arch.cuhk.edu.hk/people/",
+              "entryBodyStatus": "body_read",
+              "sourceIds": [
+                "cuhk-soc-arch-dir-20261204"
+              ],
+              "scopeNote": "全部 55 位教职逐页核读入库/关联；不推断指导资格与名额。",
               "enumerationComplete": false,
               "teacherProfilesTotal": null,
               "profileLeads": []
@@ -720544,5 +724415,5 @@
   "facultyAliases": {
     "cuhksz-sds-zhengrui-jiang": "cuhksz-sme-003ea2dac10457"
   },
-  "snapshotId": "sha256:6b18316c19d4452dd17dedaaf816663c30284a2368f60cd4390a37fe4cd532cf"
+  "snapshotId": "sha256:ff921bda77ea8a7bb68242fb6b4b3a7c3184727d3008808144696ab96a5c6d27"
 }
