@@ -8,6 +8,23 @@
 
 **网页入口：<https://c4llm3luc4s.github.io/research-admissions-navigator/>**。网页部署状态见仓库的Pages环境；若暂时打不开，可用下面的离线方式。网页使用当前目录，离线包保留对应发行版的资料。个人选择保存在本机；换设备时，请在“我的清单”下载完整备份。
 
+**最新完整离线包（GitHub Releases Latest）**：<https://github.com/C4LLM3LUC4S/research-admissions-navigator/releases/latest>（下载 `Yanxiang-*-offline.zip`，完整解压后直接打开 `app/index.html`）。
+
+### 当前覆盖规模（七校全部非 WAF 阻断学院已覆盖）
+
+| 学校 | 导师档案 | 官方名录入口 | 学院覆盖状态 |
+| :--- | :---: | :---: | :--- |
+| 香港大学（HKU） | 2,334 | 72 | 10/10 学院（100%） |
+| 香港理工大学（PolyU） | 1,506 | 52 | 10/10 学院（100%） |
+| 香港中文大学（CUHK） | 1,444 | 58 | 8/8 学院（100%） |
+| 香港科技大学（HKUST） | 864 | 34 | 5/5 现有学院（100%，医学院筹建中） |
+| 香港中文大学（深圳）（CUHK-SZ） | 769 | 14 | 8/8 学院（100%） |
+| 香港城市大学（CityU） | 445 | 23 | 全部非 Incapsula WAF 阻断学院已覆盖 |
+| 香港科技大学（广州）（HKUST-GZ） | 402 | 19 | 6/6 教学单位（100%） |
+| **合计** | **7,764** | **272** | **192 个硕博项目 / 326 条学位路线 / 10,871 条官方来源** |
+
+> 完整实时计数见 [STATUS.json](STATUS.json)，定期核验与申请季维护流程见 [MAINTENANCE.md](MAINTENANCE.md)。
+
 下载源码后直接打开 `dist/index.html`，不需要注册、账户、API 密钥或服务器。[GitHub Releases](https://github.com/C4LLM3LUC4S/research-admissions-navigator/releases)中有离线包时，选择`Yanxiang-版本-offline.zip`，先完整解压，再打开 `app/index.html`；只想使用页面，不必运行下面的开发命令。数据入口为 `data/catalog.json`，页面使用由脚本生成的 `dist/catalog.js`。
 
 ```powershell
