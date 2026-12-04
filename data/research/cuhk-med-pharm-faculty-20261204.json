@@ -1,0 +1,601 @@
+{
+  "collegeUnitId": "cuhk-6",
+  "sources": [
+    {
+      "id": "cuhk-med-pharm-dir-20261204",
+      "url": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/",
+      "originalUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/",
+      "retrievedUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/",
+      "title": "港中文药学院 · 学术教职（Academic Staff）",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_directory_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "e1f62ca36ecf845fbe98a27d4eff204c99afc83fe0571f8b1910a3859e521507",
+      "scope": "药学院 · 学术教职（Academic Staff）教职个人页原始 HTTP 正文已逐页核读。",
+      "claims": [
+        "药学院 · 学术教职（Academic Staff）共含 8 位教职人员，已全部逐页核读。"
+      ],
+      "knownIssues": [
+        "名录列名及兼任/讲师/名誉/访问/荣休岗位不自动证明研究型硕博独立指导资格或当期招生名额。"
+      ],
+      "discoveredLinks": [
+        "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/bilvicktai/",
+        "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/cheungyinting/",
+        "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/johnnyyuen/",
+        "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/lipikachatterjee/",
+        "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/sharonleung/",
+        "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/shi-yufei/",
+        "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/yvonnekam/",
+        "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/zhou-junwen/"
+      ]
+    },
+    {
+      "id": "cuhk-med-pharm-bilvicktai-profile-20261204",
+      "url": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/bilvicktai/",
+      "originalUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/bilvicktai/",
+      "retrievedUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/bilvicktai/",
+      "title": "港中文医学院 · 药学院 · TAI Bik Wai, Bilvick 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7c0b5f721cfd8383d86bc445f95513df829c72e33661b8ea9be46d15f8c21c7e",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer School of Pharmacy Faculty of Medicine The Chinese University of Hong；官网研究方向/简介：Lecturer School of Pharmacy Faculty of Medicine The Chinese University of Hong, School of Pharmacy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pharm-cheungyinting-profile-20261204",
+      "url": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/cheungyinting/",
+      "originalUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/cheungyinting/",
+      "retrievedUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/cheungyinting/",
+      "title": "港中文医学院 · 药学院 · Cheung Yin Ting 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "9a43a14450ea5f1fa7e79856e6dcf2494b77e6e9d63a18b60ea3cc3f5f4b9225",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Director (Research) Associate Professor School of Pharmacy Faculty of Medicine；官网研究方向/简介：Associate Director (Research) Associate Professor School of Pharmacy Faculty of Medicine, School of Pharmacy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pharm-johnnyyuen-profile-20261204",
+      "url": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/johnnyyuen/",
+      "originalUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/johnnyyuen/",
+      "retrievedUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/johnnyyuen/",
+      "title": "港中文医学院 · 药学院 · YUEN Siu Hong, Johnny 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "00924f06e43344d5f7de96b8738af0f489b6ff8a78b4cbceb5a0fe6c8eff0f61",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer Programme Co-Director (Master of Clinical Pharmacy) School of Pharmac；官网研究方向/简介：Lecturer Programme Co-Director (Master of Clinical Pharmacy) School of Pharmac, School of Pharmacy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pharm-lipikachatterjee-profile-20261204",
+      "url": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/lipikachatterjee/",
+      "originalUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/lipikachatterjee/",
+      "retrievedUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/lipikachatterjee/",
+      "title": "港中文医学院 · 药学院 · Chatterjee Lipika Alok 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "67df412bc95c12715ce87e9b17176d223aa5a03b380870ec522dcb092c34a74f",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer School of Pharmacy Faculty of Medicine The Chinese University of Hong；官网研究方向/简介：Lecturer School of Pharmacy Faculty of Medicine The Chinese University of Hong, School of Pharmacy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pharm-sharonleung-profile-20261204",
+      "url": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/sharonleung/",
+      "originalUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/sharonleung/",
+      "retrievedUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/sharonleung/",
+      "title": "港中文医学院 · 药学院 · LEUNG Shui Yee, Sharon 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "b9ffc25a936177696339dad3b4a9942c4ef118587d7aae9af89309474dba2137",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Associate Professor School of Pharmacy Faculty of Medicine The Chinese University of Hong；官网研究方向/简介：Associate Professor School of Pharmacy Faculty of Medicine The Chinese University of Hong, School of Pharmacy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pharm-shi-yufei-profile-20261204",
+      "url": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/shi-yufei/",
+      "originalUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/shi-yufei/",
+      "retrievedUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/shi-yufei/",
+      "title": "港中文医学院 · 药学院 · SHI Yufei 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5e92b324fa8bf3b675e8ad8f16b43a3c3926592011e17743b799e5887670e542",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Lecturer School of Pharmacy Faculty of Medicine The Chinese University of Hong；官网研究方向/简介：Lecturer School of Pharmacy Faculty of Medicine The Chinese University of Hong, School of Pharmacy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pharm-yvonnekam-profile-20261204",
+      "url": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/yvonnekam/",
+      "originalUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/yvonnekam/",
+      "retrievedUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/yvonnekam/",
+      "title": "港中文医学院 · 药学院 · Prof.KAM Ngar Woon, Yvonne 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "96746c8e449f7883fa7a9cf1595b59f6033cf23439ceceabd41e7ab458982946",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Research Assistant Professor School of Pharmacy Faculty of Medicine The Chinese University of…；官网研究方向/简介：Research Assistant Professor School of Pharmacy Faculty of Medicine The Chinese University of…, School of Pharmacy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    },
+    {
+      "id": "cuhk-med-pharm-zhou-junwen-profile-20261204",
+      "url": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/zhou-junwen/",
+      "originalUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/zhou-junwen/",
+      "retrievedUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/zhou-junwen/",
+      "title": "港中文医学院 · 药学院 · ZHOU Junwen 官方个人页",
+      "checkedAt": "2026-12-04",
+      "evidenceLevel": "official_profile_body_read",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "5e0eb6c624e3f8c6b30f0c7045be8c50bad22d3d4b3c31943a201d361c675bc6",
+      "scope": "官方个人页列出的职级及研究方向/简介。",
+      "claims": [
+        "Assistant Professor School of Pharmacy Faculty of Medicine The Chinese University of Hong；官网研究方向/简介：Assistant Professor School of Pharmacy Faculty of Medicine The Chinese University of Hong, School of Pharmacy"
+      ],
+      "knownIssues": [
+        "个人页未确认研究型硕博指导资格或当期招生名额。"
+      ]
+    }
+  ],
+  "directories": [
+    {
+      "id": "cuhk-med-pharm-directory",
+      "universityId": "cuhk",
+      "unit": "药学院 · 学术教职（Academic Staff）",
+      "url": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/",
+      "sourceIds": [
+        "cuhk-med-pharm-dir-20261204"
+      ],
+      "coverageComplete": false,
+      "coverageNotes": "官网名录全部 8 位教职个人页已逐页核读。",
+      "profileLinksObserved": 8,
+      "census": {
+        "observedTotal": 8,
+        "profilesRead": 8,
+        "profilesFailed": 0,
+        "pendingReasonCounts": {},
+        "entries": [
+          {
+            "name": "TAI Bik Wai, Bilvick",
+            "directoryPosition": "Lecturer School of Pharmacy Faculty of Medicine The Chinese University of Hong",
+            "profileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/bilvicktai/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pharm-bilvicktai-profile-20261204",
+            "facultyId": "cuhk-med-pharm-bilvicktai"
+          },
+          {
+            "name": "Cheung Yin Ting",
+            "directoryPosition": "Associate Director (Research) Associate Professor School of Pharmacy Faculty of Medicine",
+            "profileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/cheungyinting/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pharm-cheungyinting-profile-20261204",
+            "facultyId": "cuhk-med-pharm-cheungyinting"
+          },
+          {
+            "name": "YUEN Siu Hong, Johnny",
+            "directoryPosition": "Lecturer Programme Co-Director (Master of Clinical Pharmacy) School of Pharmac",
+            "profileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/johnnyyuen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pharm-johnnyyuen-profile-20261204",
+            "facultyId": "cuhk-med-pharm-johnnyyuen"
+          },
+          {
+            "name": "Chatterjee Lipika Alok",
+            "directoryPosition": "Lecturer School of Pharmacy Faculty of Medicine The Chinese University of Hong",
+            "profileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/lipikachatterjee/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pharm-lipikachatterjee-profile-20261204",
+            "facultyId": "cuhk-med-pharm-lipikachatterjee"
+          },
+          {
+            "name": "LEUNG Shui Yee, Sharon",
+            "directoryPosition": "Associate Professor School of Pharmacy Faculty of Medicine The Chinese University of Hong",
+            "profileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/sharonleung/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pharm-sharonleung-profile-20261204",
+            "facultyId": "cuhk-med-pharm-sharonleung"
+          },
+          {
+            "name": "SHI Yufei",
+            "directoryPosition": "Lecturer School of Pharmacy Faculty of Medicine The Chinese University of Hong",
+            "profileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/shi-yufei/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pharm-shi-yufei-profile-20261204",
+            "facultyId": "cuhk-med-pharm-shi-yufei"
+          },
+          {
+            "name": "Prof.KAM Ngar Woon, Yvonne",
+            "directoryPosition": "Research Assistant Professor School of Pharmacy Faculty of Medicine The Chinese University of…",
+            "profileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/yvonnekam/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pharm-yvonnekam-profile-20261204",
+            "facultyId": "cuhk-med-pharm-yvonnekam"
+          },
+          {
+            "name": "ZHOU Junwen",
+            "directoryPosition": "Assistant Professor School of Pharmacy Faculty of Medicine The Chinese University of Hong",
+            "profileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/zhou-junwen/",
+            "profileRead": true,
+            "reviewStatus": "body_read",
+            "linkedSourceId": "cuhk-med-pharm-zhou-junwen-profile-20261204",
+            "facultyId": "cuhk-med-pharm-zhou-junwen"
+          }
+        ]
+      }
+    }
+  ],
+  "staffEntries": [
+    {
+      "label": "药学院 · 学术教职（Academic Staff）",
+      "url": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/",
+      "entryBodyStatus": "body_read",
+      "sourceIds": [
+        "cuhk-med-pharm-dir-20261204"
+      ],
+      "scopeNote": "全部 8 位教职逐页核读入库/关联；不推断指导资格与名额。"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "cuhk-med-pharm-bilvicktai",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "TAI Bik Wai, Bilvick",
+      "department": "医学院 · 药学院（School of Pharmacy）",
+      "directoryRole": "Lecturer School of Pharmacy Faculty of Medicine The Chinese University of Hong",
+      "profileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/bilvicktai/",
+      "reviewedProfileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/bilvicktai/",
+      "summary": "官网研究方向/简介：Lecturer School of Pharmacy Faculty of Medicine The Chinese University of Hong, School of Pharmacy",
+      "researchKeywords": [
+        "School of Pharmacy"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pharm-bilvicktai-profile-20261204",
+        "cuhk-med-pharm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pharm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pharm-bilvicktai-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pharm-bilvicktai-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer School of Pharmacy Faculty of Medicine The Chinese University of Hong（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-pharm-cheungyinting",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Cheung Yin Ting",
+      "department": "医学院 · 药学院（School of Pharmacy）",
+      "directoryRole": "Associate Director (Research) Associate Professor School of Pharmacy Faculty of Medicine",
+      "profileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/cheungyinting/",
+      "reviewedProfileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/cheungyinting/",
+      "summary": "官网研究方向/简介：Associate Director (Research) Associate Professor School of Pharmacy Faculty of Medicine, School of Pharmacy",
+      "researchKeywords": [
+        "School of Pharmacy"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pharm-cheungyinting-profile-20261204",
+        "cuhk-med-pharm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pharm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pharm-cheungyinting-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pharm-cheungyinting-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-pharm-johnnyyuen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "YUEN Siu Hong, Johnny",
+      "department": "医学院 · 药学院（School of Pharmacy）",
+      "directoryRole": "Lecturer Programme Co-Director (Master of Clinical Pharmacy) School of Pharmac",
+      "profileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/johnnyyuen/",
+      "reviewedProfileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/johnnyyuen/",
+      "summary": "官网研究方向/简介：Lecturer Programme Co-Director (Master of Clinical Pharmacy) School of Pharmac, School of Pharmacy",
+      "researchKeywords": [
+        "School of Pharmacy"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pharm-johnnyyuen-profile-20261204",
+        "cuhk-med-pharm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pharm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pharm-johnnyyuen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pharm-johnnyyuen-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer Programme Co-Director (Master of Clinical Pharmacy) School of Pharmac（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-pharm-lipikachatterjee",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Chatterjee Lipika Alok",
+      "department": "医学院 · 药学院（School of Pharmacy）",
+      "directoryRole": "Lecturer School of Pharmacy Faculty of Medicine The Chinese University of Hong",
+      "profileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/lipikachatterjee/",
+      "reviewedProfileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/lipikachatterjee/",
+      "summary": "官网研究方向/简介：Lecturer School of Pharmacy Faculty of Medicine The Chinese University of Hong, School of Pharmacy",
+      "researchKeywords": [
+        "School of Pharmacy"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pharm-lipikachatterjee-profile-20261204",
+        "cuhk-med-pharm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pharm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pharm-lipikachatterjee-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pharm-lipikachatterjee-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer School of Pharmacy Faculty of Medicine The Chinese University of Hong（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-pharm-sharonleung",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "LEUNG Shui Yee, Sharon",
+      "department": "医学院 · 药学院（School of Pharmacy）",
+      "directoryRole": "Associate Professor School of Pharmacy Faculty of Medicine The Chinese University of Hong",
+      "profileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/sharonleung/",
+      "reviewedProfileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/sharonleung/",
+      "summary": "官网研究方向/简介：Associate Professor School of Pharmacy Faculty of Medicine The Chinese University of Hong, School of Pharmacy",
+      "researchKeywords": [
+        "School of Pharmacy"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pharm-sharonleung-profile-20261204",
+        "cuhk-med-pharm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pharm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pharm-sharonleung-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pharm-sharonleung-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-pharm-shi-yufei",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "SHI Yufei",
+      "department": "医学院 · 药学院（School of Pharmacy）",
+      "directoryRole": "Lecturer School of Pharmacy Faculty of Medicine The Chinese University of Hong",
+      "profileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/shi-yufei/",
+      "reviewedProfileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/shi-yufei/",
+      "summary": "官网研究方向/简介：Lecturer School of Pharmacy Faculty of Medicine The Chinese University of Hong, School of Pharmacy",
+      "researchKeywords": [
+        "School of Pharmacy"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pharm-shi-yufei-profile-20261204",
+        "cuhk-med-pharm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pharm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pharm-shi-yufei-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pharm-shi-yufei-profile-20261204"
+        ]
+      },
+      "identityNote": "官网标注身份：Lecturer School of Pharmacy Faculty of Medicine The Chinese University of Hong（具体硕博指导资格须以院系及研究生院确认为准）。"
+    },
+    {
+      "id": "cuhk-med-pharm-yvonnekam",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "Prof.KAM Ngar Woon, Yvonne",
+      "department": "医学院 · 药学院（School of Pharmacy）",
+      "directoryRole": "Research Assistant Professor School of Pharmacy Faculty of Medicine The Chinese University of…",
+      "profileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/yvonnekam/",
+      "reviewedProfileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/yvonnekam/",
+      "summary": "官网研究方向/简介：Research Assistant Professor School of Pharmacy Faculty of Medicine The Chinese University of…, School of Pharmacy",
+      "researchKeywords": [
+        "School of Pharmacy"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pharm-yvonnekam-profile-20261204",
+        "cuhk-med-pharm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pharm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pharm-yvonnekam-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pharm-yvonnekam-profile-20261204"
+        ]
+      }
+    },
+    {
+      "id": "cuhk-med-pharm-zhou-junwen",
+      "universityId": "cuhk",
+      "academicUnitIds": [
+        "cuhk-6"
+      ],
+      "name": "ZHOU Junwen",
+      "department": "医学院 · 药学院（School of Pharmacy）",
+      "directoryRole": "Assistant Professor School of Pharmacy Faculty of Medicine The Chinese University of Hong",
+      "profileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/zhou-junwen/",
+      "reviewedProfileUrl": "https://www.pharmacy.cuhk.edu.hk/1/about-us/academic-staff/zhou-junwen/",
+      "summary": "官网研究方向/简介：Assistant Professor School of Pharmacy Faculty of Medicine The Chinese University of Hong, School of Pharmacy",
+      "researchKeywords": [
+        "School of Pharmacy"
+      ],
+      "topics": [
+        "生物医学与健康"
+      ],
+      "sourceIds": [
+        "cuhk-med-pharm-zhou-junwen-profile-20261204",
+        "cuhk-med-pharm-dir-20261204"
+      ],
+      "directorySourceIds": [
+        "cuhk-med-pharm-dir-20261204"
+      ],
+      "keywordSourceIds": [
+        "cuhk-med-pharm-zhou-junwen-profile-20261204"
+      ],
+      "extraLinks": [],
+      "applicationNotes": [],
+      "availability": {
+        "state": "unknown",
+        "cycle": null,
+        "text": "当前指导资格及当期名额待核。",
+        "sourceIds": [
+          "cuhk-med-pharm-zhou-junwen-profile-20261204"
+        ]
+      }
+    }
+  ],
+  "facultyUpdates": []
+}
