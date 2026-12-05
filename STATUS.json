@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0a114",
-  "stage": "CityU CLASS 4 depts (SSWEB 55 + CAH 29 + EN 21 + LT 17 = 122) — all non-WAF faculties across 7 universities 100% covered (7,764 faculty, 10,871 sources, 272 dirs)",
+  "version": "0.1.0a115",
+  "stage": "alpha115_discovery_ui",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
   "checked_date": "2026-12-04",
   "working_name": "研向",
@@ -462,8 +462,8 @@
       "envrStaticShellExcluded": true
     }
   },
-  "release_scope_note": "七校全部非 WAF 阻断教学学院已覆盖（7,764 位导师、10,871 条官方核验来源、272 份官方名录、192 个硕博项目）。实际公开附件和浏览器验收分别记录。",
-  "unreleased_source_note": "当前网页与 GitHub Releases Latest 离线包（v0.1.0a114）保持同步；收藏与待办均保存在本机浏览器，换设备请导出完整备份。",
+  "release_scope_note": "搜索入口、手机筛选和项目卡片阅读层级优化；备份恢复与申请季巡检接续验收。",
+  "unreleased_source_note": "版本发布与公开附件见 GitHub Releases；个人清单保存在本机，换设备前下载完整备份。",
   "released_changes_a27": [
     "港大法学院2024行政统一声明与城大商学院实给HTTPS入口",
     "港大2026/27理学院小册子口径差异、三个下层系与三项研究机构",
@@ -501,7 +501,12 @@
     "补齐一批 2027/28 当期研究学位与申请材料入口。",
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
-  "changes_in_this_version": [],
+  "changes_in_this_version": [
+    "搜索入口前置，按钮和回车均可查询导师。",
+    "手机按需展开筛选，当前学位和学校选择保持可见。",
+    "项目卡片突出标题、联系要求与截止日期。",
+    "接续截止巡检及完整备份恢复验收。"
+  ],
   "catalogue_snapshot": "sha256:ae0327bdf580bdea658dc050754461369be5d3a353d1925224522898092c6356",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,

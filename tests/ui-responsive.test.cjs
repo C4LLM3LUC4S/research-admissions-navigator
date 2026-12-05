@@ -19,7 +19,7 @@ test('long filters and result lists keep their next controls reachable', () => {
   const discovery = read('docs/discovery.css');
   assert.match(discovery, /\.results-jump\{position:sticky;bottom:12px/);
   assert.match(discovery, /\.results-toolbar\{position:sticky;top:0/);
-  assert.match(discovery, /@media\(min-width:1001px\)\{\.profile-panel\{max-height:calc\(100dvh - 44px\);overflow-y:auto/);
+  assert.match(discovery, /@media\(min-width:1001px\)\{\.profile-panel\{position:static;max-height:none;overflow:visible/);
   assert.equal(discovery, read('dist/discovery.css'));
   assert.equal(read('docs/styles.css'), read('dist/styles.css'));
 });

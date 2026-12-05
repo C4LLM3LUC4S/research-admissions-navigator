@@ -11,8 +11,8 @@ input[type=search]{width:100%;border:1px solid #d7dfd8;border-radius:7px;backgro
 .provided-college-entry{margin:10px 0}.provided-college-entry>.field-help{font-size:12px;margin:8px 0}
 .college-next-actions{margin:14px 0;padding:12px 14px;border-left:3px solid var(--teal);background:#f3f8f6;border-radius:6px}.college-next-actions h4{margin:0 0 10px;font-size:14px}.college-next-action+.college-next-action{margin-top:12px}.college-next-action a{font-size:14px;font-weight:600;line-height:1.8}.college-next-action .field-help{margin:5px 0 0;line-height:1.8}
 
-/* A tall sticky sidebar must have its own reachable bottom on desktop. */
-@media(min-width:1001px){.profile-panel{max-height:calc(100dvh - 44px);overflow-y:auto;overscroll-behavior-y:contain;scrollbar-gutter:stable}}
+/* Optional filters use the page's scroll instead of a second scroll region. */
+@media(min-width:1001px){.profile-panel{position:static;max-height:none;overflow:visible}}
 .subject-browser summary{font-size:14px;font-weight:600}.subject-browser .details-body{margin-top:12px}.subject-options{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;margin:12px 0}.subject-option{text-align:left;width:100%;white-space:normal;overflow-wrap:anywhere;border:1px solid var(--line);border-radius:7px;background:#f5f8f5;color:var(--ink);padding:8px 10px;font-size:12px;line-height:1.65}.subject-option:hover{border-color:var(--teal);background:var(--teal-soft)}.subject-kind{color:var(--muted);font-size:10px;margin:0 5px 7px}.subject-browser select{max-width:100%}
 
 .profile-panel:focus-visible{outline:3px solid #609f96;outline-offset:4px}
@@ -52,3 +52,265 @@ input[type=search]{width:100%;border:1px solid #d7dfd8;border-radius:7px;backgro
 .program-status { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
 .program-status .small-tag { overflow-wrap: anywhere; }
 .small-tag.deadline-alert { background: #f7ebd8; color: #734511; }
+
+/* Put search and results ahead of optional application filters. */
+#view-explore .page-heading {
+  margin: 26px 0 22px;
+}
+#view-explore .subtitle {
+  font-size: 14px;
+  margin-bottom: 0;
+}
+.discovery-search {
+  grid-column: 1 / -1;
+  padding: 20px 24px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.discovery-search .field-label {
+  margin: 0 0 10px;
+  font-size: 15px;
+}
+.discovery-search-controls {
+  display: flex;
+  gap: 10px;
+}
+.discovery-search input[type=search] {
+  min-width: 0;
+  min-height: 48px;
+  padding: 11px 14px;
+  font-size: 16px;
+  border-color: #a8c4bc;
+  border-radius: 9px;
+}
+.discovery-search .button {
+  flex-shrink: 0;
+  min-height: 48px;
+  padding: 10px 22px;
+  font-size: 14px;
+  border-radius: 9px;
+}
+.discovery-search .field-help {
+  margin: 8px 0 0;
+  font-size: 12px;
+}
+.filter-disclosure > summary {
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.6;
+}
+.filter-disclosure[open] > summary {
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+.profile-panel .field-label,
+.profile-panel legend {
+  font-size: 14px;
+}
+.profile-panel select,
+.profile-panel textarea,
+.profile-panel .button {
+  font-size: 14px;
+}
+.profile-panel .university-list label {
+  font-size: 14px;
+  min-height: 32px;
+}
+.results-toolbar .segmented button {
+  min-height: 44px;
+  font-size: 15px;
+}
+.quiet-count {
+  font-size: 12px;
+}
+.program-controls {
+  padding: 12px 16px;
+  font-size: 13px;
+}
+.program-controls label {
+  min-height: 36px;
+}
+.program-controls select {
+  font-size: 14px;
+  min-height: 40px;
+}
+.result-card {
+  padding: 24px;
+  box-shadow: 0 3px 16px rgba(24, 47, 49, .025);
+}
+.result-card h3 {
+  font-size: 21px;
+}
+.university-kicker,
+.cycle-pill,
+.small-tag {
+  font-size: 12px;
+}
+.contact-next-step {
+  margin: 12px 0;
+}
+.deadlines {
+  gap: 8px;
+  margin: 16px 0;
+}
+.deadline {
+  font-size: 12px;
+  background: #f4f7f3;
+  border-color: #d8e3db;
+  padding: 10px 13px;
+}
+.deadline strong {
+  font-size: 15px;
+}
+.deadline .deadline-state {
+  font-size: 12px;
+}
+.deadline.expired {
+  background: #f5f2ec;
+}
+.application-process,
+.result-card > .source-details {
+  border-top: 1px solid #e8ece6;
+  padding-top: 10px;
+  margin-top: 10px;
+}
+.result-card > .source-details > summary {
+  min-height: 32px;
+  font-size: 14px;
+  color: var(--ink);
+}
+.card-bottom a,
+.card-bottom .subtle-button {
+  font-size: 14px;
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+}
+.card-bottom .subtle-button {
+  padding: 5px 12px;
+  border: 1px solid #b8d1c8;
+  border-radius: 7px;
+  background: var(--teal-soft);
+}
+@media (max-width: 740px) {
+  .site-header {
+    padding-top: 12px;
+  }
+  .brand {
+    margin-bottom: 8px;
+  }
+  .brand-mark {
+    width: 32px;
+    height: 32px;
+    font-size: 19px;
+  }
+  .brand small {
+    display: none;
+  }
+  .navigation button {
+    min-height: 42px;
+    font-size: 12px;
+  }
+  #view-explore .page-heading {
+    margin: 18px 0 16px;
+  }
+  #view-explore h1 {
+    font-size: 26px;
+    margin-bottom: 3px;
+  }
+  #view-explore .subtitle {
+    font-size: 13px;
+  }
+  .explore-layout {
+    gap: 14px;
+  }
+  .discovery-search {
+    padding: 16px;
+  }
+  .discovery-search .field-label {
+    font-size: 14px;
+  }
+  .discovery-search-controls {
+    gap: 8px;
+  }
+  .discovery-search .button {
+    padding: 10px 13px;
+    font-size: 13px;
+  }
+  .profile-panel {
+    padding: 14px 16px;
+  }
+  .filter-disclosure > summary {
+    min-height: 26px;
+    font-size: 15px;
+  }
+  .results-toolbar {
+    margin: 0;
+    padding: 0;
+    background: var(--paper);
+  }
+  .results-toolbar .segmented button {
+    font-size: 13px;
+  }
+  .results-note {
+    font-size: 12px;
+    margin: 8px 0 12px;
+  }
+  .program-controls {
+    padding: 10px 12px;
+    gap: 4px 12px;
+  }
+  .result-card {
+    padding: 18px;
+  }
+  .result-card h3 {
+    font-size: 19px;
+  }
+  .result-card .scope-text {
+    font-size: 13px;
+  }
+  .result-card .cycle-pill {
+    font-size: 11px;
+  }
+  .card-bottom {
+    gap: 8px;
+  }
+}
+
+.filter-summary {
+  display: block;
+  margin: 5px 0 0 17px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--muted);
+}
+.program-options {
+  margin-bottom: 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.program-options > summary {
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 550;
+  cursor: pointer;
+}
+.program-options .program-controls {
+  border: 0;
+  margin-bottom: 0;
+  padding-top: 0;
+}
+@media (max-width: 740px) {
+  .filter-summary {
+    display: inline;
+    float: right;
+    margin: 3px 0 0 8px;
+  }
+  .program-options > summary {
+    min-height: 24px;
+    padding: 12px 14px;
+  }
+}
