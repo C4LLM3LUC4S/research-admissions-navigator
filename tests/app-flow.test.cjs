@@ -6,6 +6,26 @@ const C=JSON.parse(fs.readFileSync(path.join(__dirname,'../data/catalog.json'),'
 const html=fs.readFileSync(path.join(__dirname,'../dist/index.html'),'utf8');
 const script=fs.readFileSync(path.join(__dirname,'../dist/app.js'),'utf8');
 
+test('prominent search supports input, button and Enter outside the filter form',async()=>{
+ const h=harness(),el=id=>h.byId.get(id);
+ el('research-query').value='machine learning';
+ await el('research-query').emit('input',{target:el('research-query')});
+ assert.match(el('result-count').textContent,/找到 .* 位老师/);
+ assert.ok(el('results').children.length>0);
+ await el('show-programs').emit('click');
+ await el('search-faculty').emit('click');
+ assert.equal(el('show-faculty').attributes['aria-pressed'],'true');
+ await el('show-programs').emit('click');
+ await el('research-query').emit('keydown',{key:'Enter',isComposing:true});
+ assert.equal(el('show-programs').attributes['aria-pressed'],'true');
+ await el('research-query').emit('keydown',{key:'Enter',isComposing:false});
+ assert.equal(el('show-faculty').attributes['aria-pressed'],'true');
+ await el('profile-form').emit('submit');
+ await el('export-local').emit('click');
+ const backup=JSON.parse(await h.downloads.at(-1).blob.text());
+ assert.equal(backup.profile.researchQuery,'machine learning');
+});
+
 test('project controls sort and filter cards, show closed routes, and stay out of the backup',async()=>{
  const fixedDate=class extends Date {static now(){return Date.parse('2026-12-01T14:00:00+08:00');}};
  const h=harness(undefined,{date:fixedDate}), el=id=>h.byId.get(id);
@@ -432,7 +452,7 @@ test('CUHK Shenzhen science projects distinguish term dates and degree requireme
  el('intake-cycle').value='2026/27 Spring';
  await el('profile-form').emit('input');
  const energy=project('能源科学与工程');
- assert.match(energy.textContent,/博士学历要求.*2026-10-15/);
+ assert.match(energy.textContent,/2026-10-15.*博士学历要求/);
  assert.doesNotMatch(energy.textContent,/2027-05-31|研究型硕士学历要求/);
  assert.equal(h.networkCalls(),0);
 });
