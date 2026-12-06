@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🌐 在线打开「研向」网页版
+    url: https://c4llm3luc4s.github.io/research-admissions-navigator/
+    about: 免登录直接检索七校 7,764 位导师与 192 个硕博项目
+  - name: 📦 下载最新完整离线包（GitHub Releases Latest）
+    url: https://github.com/C4LLM3LUC4S/research-admissions-navigator/releases/latest
+    about: 下载 Yanxiang-*-offline.zip，解压后打开 app/index.html 即可离线使用
