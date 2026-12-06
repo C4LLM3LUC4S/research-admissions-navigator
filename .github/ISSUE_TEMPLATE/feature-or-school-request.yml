@@ -1,0 +1,34 @@
+name: "✨ 许愿新增学校 / 功能建议"
+description: "希望扩展新的院校（如新加坡、港浸会、澳大等）或新增实用功能"
+title: "[许愿] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎提出任何能帮你更省心准备研究型硕博申请的想法！
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: "建议类型"
+      options:
+        - "新增学校 / 学院"
+        - "检索与筛选体验优化"
+        - "申请清单 / 备份 / 时间线工具"
+        - "其他建议"
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: "你希望解决什么问题？"
+      placeholder: "例如：希望补充新加坡国立大学（NUS）和南洋理工大学（NTU）的计算机与电子方向..."
+    validations:
+      required: true
+  - type: input
+    id: reference_url
+    attributes:
+      label: "相关官网入口（选填）"
+      placeholder: "如果是许愿新增学校或学院，附上官网链接会加快收录"
+    validations:
+      required: false
