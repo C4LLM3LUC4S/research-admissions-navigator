@@ -1,0 +1,51 @@
+name: "🛠️ 信息纠错 / 截止日期更新"
+description: "反馈导师信息变动、项目要求更新、截止日期变化或链接失效（请尽量附官网链接）"
+title: "[纠错/更新] "
+labels: ["data-update"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢帮忙捉虫！为了确保每条信息都可溯源，请尽量附上**学校/学院官网原始链接**。
+  - type: dropdown
+    id: university
+    attributes:
+      label: "涉及学校"
+      options:
+        - "香港大学（HKU）"
+        - "香港中文大学（CUHK）"
+        - "香港科技大学（HKUST）"
+        - "香港理工大学（PolyU）"
+        - "香港城市大学（CityU）"
+        - "香港中文大学（深圳）（CUHK-SZ）"
+        - "香港科技大学（广州）（HKUST-GZ）"
+        - "跨校 / 其他"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: "问题类型"
+      options:
+        - "截止日期 / 招生轮次更新"
+        - "申请要求 / 英语 / 学费与资助变动"
+        - "导师职级 / 研究方向 / 离职或新入职更新"
+        - "官网链接失效或跳转错误"
+        - "页面显示或筛选 Bug"
+    validations:
+      required: true
+  - type: input
+    id: official_url
+    attributes:
+      label: "官网出处链接"
+      placeholder: "https://..."
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: "具体说明"
+      description: "写清当前页面显示的内容，以及官网最新内容即可。"
+      placeholder: "例如：港大 XX 学院 2027/28 轮次截止日期已延至..."
+    validations:
+      required: true
