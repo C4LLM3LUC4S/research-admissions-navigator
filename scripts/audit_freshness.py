@@ -8,18 +8,24 @@ Run anytime with:
 import argparse
 import json
 from collections import Counter
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = ROOT / "data" / "catalog.json"
 
 
+HONG_KONG = timezone(timedelta(hours=8))
+
+
 def parse_iso_date(value):
     if not value or not isinstance(value, str):
         return None
     try:
-        return date.fromisoformat(value[:10])
+        if len(value) > 10:
+            instant = datetime.fromisoformat(value)
+            return instant.astimezone(HONG_KONG).date() if instant.tzinfo else None
+        return date.fromisoformat(value)
     except ValueError:
         return None
 
@@ -40,14 +46,15 @@ def run_audit(as_of: date):
     oldest_programs = []
 
     for p in programs:
+        title = p.get("name") or p.get("title", "")
         pid = p["id"]
         uni = p["universityId"]
         if p.get("cycleVerified") is False:
-            undated_programs.append({"id": pid, "universityId": uni, "title": p.get("title", "")})
+            undated_programs.append({"id": pid, "universityId": uni, "title": title})
         if not p.get("requirements"):
-            missing_requirements.append({"id": pid, "universityId": uni, "title": p.get("title", "")})
+            missing_requirements.append({"id": pid, "universityId": uni, "title": title})
         if not p.get("finances"):
-            missing_finances.append({"id": pid, "universityId": uni, "title": p.get("title", "")})
+            missing_finances.append({"id": pid, "universityId": uni, "title": title})
 
         for dl in p.get("deadlines", []):
             d = parse_iso_date(dl.get("at")) or parse_iso_date(dl.get("date"))
@@ -60,18 +67,29 @@ def run_audit(as_of: date):
                         "date": d.isoformat(),
                         "universityId": uni,
                         "programId": pid,
+                        "title": title,
+                        "cycle": dl.get("cycle") or p.get("cycle"),
+                        "degree": dl.get("degree"),
                         "label": dl.get("label", ""),
+                        "sourceIds": dl.get("sourceIds", []),
+                        "notice": p.get("deadlineNotice"),
                     })
             else:
                 passed_all += 1
 
+        evidence_ids = set(p.get("sourceIds", []))
+        for field in ("deadlines", "requirements", "finances"):
+            for entry in p.get(field, []):
+                evidence_ids.update(entry.get("sourceIds", []))
+        for field in ("selection", "contact"):
+            evidence_ids.update((p.get(field) or {}).get("sourceIds", []))
         checked_dates = [
             sources[sid]["checkedAt"]
-            for sid in p.get("sourceIds", [])
+            for sid in evidence_ids
             if sid in sources and sources[sid].get("checkedAt")
         ]
         if checked_dates:
-            oldest_programs.append((min(checked_dates), uni, pid, p.get("title", "")))
+            oldest_programs.append((min(checked_dates), uni, pid, title))
 
     upcoming_30d.sort(key=lambda x: (x["date"], x["universityId"], x["programId"]))
     oldest_programs.sort()
@@ -122,7 +140,7 @@ def run_audit(as_of: date):
 
 def main():
     parser = argparse.ArgumentParser(description="Audit Yanxiang catalog freshness for application-cycle maintenance.")
-    parser.add_argument("--as-of", default=date.today().isoformat(), help="Reference date YYYY-MM-DD (default: today)")
+    parser.add_argument("--as-of", default=datetime.now(HONG_KONG).date().isoformat(), help="Reference date YYYY-MM-DD (default: today)")
     parser.add_argument("--json", action="store_true", help="Print machine-readable JSON")
     args = parser.parse_args()
 
@@ -138,7 +156,9 @@ def main():
     print(f"Totals: {t['universities']} unis | {t['programs']} programs | {t['faculty']} faculty | {t['sources']} sources | {t['directories']} directories")
     print(f"Deadlines: {d['upcomingCount']} upcoming, {d['passedCount']} passed, {len(d['upcomingWithin30Days'])} within next 30 days")
     for item in d["upcomingWithin30Days"][:10]:
-        print(f"  - {item['date']} [{item['universityId']}] {item['programId']} ({item['label']})")
+        print(f"  - {item['date']} [{item['universityId']}] {item['programId']} {item['title']} ({item['label']})")
+        if item["notice"]:
+            print("    " + item["notice"])
     print(f"Undated cycle programs (cycleVerified=False): {len(g['undatedCyclePrograms'])}")
     print(f"Missing requirements: {len(g['missingRequirements'])} | Missing finances: {len(g['missingFinances'])}")
     print(f"Watchlist 0-faculty units (establishing or WAF-gated): {len(g['zeroFacultyWatchlistUnits'])}")

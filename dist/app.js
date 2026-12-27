@@ -17,7 +17,7 @@
   function append(parent,...children) { children.filter(Boolean).forEach(child=>parent.append(child));return parent; }
   function clear(parent) { parent.replaceChildren(); }
   let noticeTimer;
-  function notify(message,error) { const box=$('notice');box.textContent=message;box.classList.toggle('error',!!error);box.hidden=false;clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>{box.hidden=true;},9500); }
+  function notify(message,error) { const box=$('notice');box.textContent=message;box.classList.toggle('error',!!error);box.hidden=false;clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>{box.hidden=true;},error?9500:3500); }
   if (!L || !C || C.schemaVersion!==1 || !['universities','programs','faculty','sources'].every(k=>Array.isArray(C[k]))) {
     const quickSearch=$('startup-search');
     const searchAvailable=quickSearch && !quickSearch.hidden;
@@ -28,22 +28,38 @@
       : '完整资料暂时没能载入。可以先按学校打开项目官网，或重新载入完整页面。';
     return;
   }
-  let state={profile:L.defaultProfile(C),shortlist:[],tasks:[],sourceIds:[]},savedProfile=L.defaultProfile(C),mode='programs',facultyLimit=24,resultCards=[];
+  let state={profile:L.defaultProfile(C),plans:{},shortlist:[],tasks:[],sourceIds:[]},savedProfile=L.defaultProfile(C),mode='programs',facultyLimit=24,resultCards=[];
   const resultBookmarkButtons=new Map();
-  try { const raw=localStorage.getItem(KEY);if(raw){const previous=L.parsePortable(raw,C),prepared=L.portable(C,previous);state=prepared;savedProfile=structuredClone(state.profile);if(!previous.catalogSnapshotId||previous.catalogSnapshotId!==C.snapshotId)notify('已恢复本机清单；招生资料版本已变化或未注明，申请前请重新核对政策。旧版本信息已保留在“我的清单”。');} } catch (_) { notify('本机旧记录没有载入。原记录没有被覆盖；可以在“我的清单”载入完整备份。',true); }
+  const P=window.YXPlanner;
+  const planButtons=new Map();
+  const compare=window.YXCompare?.create({
+    catalog:C, logic:L, host:$('compare-dock'), getProfile:()=>state.profile, openProgram
+  });
+  let protectedRecord=false;
+  try { const raw=localStorage.getItem(KEY);if(raw){const previous=L.parsePortable(raw,C),prepared=L.portable(C,previous);state=prepared;savedProfile=structuredClone(state.profile);if(!previous.catalogSnapshotId||previous.catalogSnapshotId!==C.snapshotId)notify('已恢复本机清单；招生资料版本已变化或未注明，申请前请重新核对政策。旧版本信息已保留在“我的清单”。');} } catch (_) { protectedRecord=true;notify('本机旧记录没有载入。原记录没有被覆盖；可以在“我的清单”载入完整备份。',true); }
+  state.plans ??= {};
   function university(id) { return C.universities.find(u=>u.id===id); }
   function button(text, action, cls) { const b=node('button',text,cls||'button secondary');b.type='button';b.addEventListener('click',action);return b; }
   function link(label,url) { const safe=L.officialUrl(url);if(!safe)return node('span','官方链接待核实','field-help');const a=node('a',label);a.href=safe;a.target='_blank';a.rel='noopener noreferrer';return a; }
   function verifiedLink(label,safe) {if(!safe)return node('span','链接来源待核实','field-help');const a=node('a',label);a.href=safe;a.target='_blank';a.rel='noopener noreferrer';return a;}
   function observedProfileLink(label,url,sourceIds) {const safe=L.observedProfileUrl(C,url,sourceIds);return safe?verifiedLink(label,safe):node('span',label+'（原链接待核）','field-help');}
-  function sourceIdsForState() { return [...new Set([...state.sourceIds,...state.shortlist.flatMap(id=>(C.faculty.find(f=>f.id===id)||{}).sourceIds||[]),...state.tasks.flatMap(t=>(C.programs.find(p=>p.id===t.programId)||{}).sourceIds||[])])].filter(id=>C.sources.some(s=>s.id===id)); }
+  let sourceList, bySourceId;
+  function sourceFor(id) {
+    if(sourceList!==C.sources||bySourceId.size!==C.sources.length){
+      sourceList=C.sources;
+      bySourceId=new Map(C.sources.map(s=>[s.id,s]));
+    }
+    return bySourceId.get(id);
+  }
+  function sourceIdsForState() { return [...new Set([...state.sourceIds,...state.shortlist.flatMap(id=>(C.faculty.find(f=>f.id===id)||{}).sourceIds||[]),...[...Object.keys(state.plans||{}),...state.tasks.map(t=>t.programId)].flatMap(id=>C.programs.find(p=>p.id===id)?.sourceIds||[])])].filter(id=>sourceFor(id)); }
   function writeLocalRecord(value) {
     const facultyIds=new Set([...value.shortlist,...value.tasks.map(task=>task.facultyId).filter(Boolean)]);
     const facultySchools=C.faculty.filter(person=>facultyIds.has(person.id)).map(person=>[person.id,person.universityId]);
-    localStorage.setItem(KEY,JSON.stringify({...value,facultySchools}));
+    localStorage.setItem(KEY,L.serializePortable(value,facultySchools));
   }
   function persist(saveProfile) {
     try {
+      if(protectedRecord) throw new Error('旧记录无法读取，已保护原记录。请先导出当前清单，再恢复有效备份或手动清空。');
       const value=L.portable(C,{...state,profile:saveProfile?state.profile:savedProfile,sourceIds:sourceIdsForState()});
       writeLocalRecord(value);
       state.catalogHistory=value.catalogHistory;
@@ -56,12 +72,12 @@
       return false;
     }
   }
-  function download(name,value) { const blob=new Blob([JSON.stringify(value,null,2)+'\n'],{type:'application/json;charset=utf-8'}),url=URL.createObjectURL(blob),a=node('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000); }
+  function download(name,value) { const json=value.schemaVersion>=3?L.serializePortable(value):JSON.stringify(value,null,2)+'\n'; const blob=new Blob([json],{type:'application/json;charset=utf-8'}),url=URL.createObjectURL(blob),a=node('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000); }
   function empty(parent,title,description) { const box=node('div',null,'empty-state');append(box,node('strong',title),node('span',description));parent.append(box); }
   function evidence(ids,note) {
     const details=node('details',null,'source-details'),summary=node('summary','看依据与适用范围'),body=node('div',null,'source-details-body');append(details,summary,body);
     if(note)body.append(node('p',note,'evidence-note'));
-    const list=node('ul');[...new Set(ids||[])].forEach(id=>{const s=C.sources.find(x=>x.id===id);if(!s)return;const li=node('li');append(li,verifiedLink(s.title,L.sourceUrl(C,s)),node('div','适用范围：'+(s.scope||'待核实')),node('div','核查日期：'+(s.checkedAt||'未知')));(s.knownIssues||[]).forEach(x=>li.append(node('div','待留意：'+x)));list.append(li);});body.append(list);if(!list.childElementCount)body.append(node('p','这条信息暂缺可核对来源，请先查看项目官方入口。'));return details;
+    const list=node('ul');[...new Set(ids||[])].forEach(id=>{const s=sourceFor(id);if(!s)return;const li=node('li');append(li,verifiedLink(s.title,L.sourceUrl(C,s)),node('div','适用范围：'+(s.scope||'待核实')),node('div','核查日期：'+(s.checkedAt||'未知')));(s.knownIssues||[]).forEach(x=>li.append(node('div','待留意：'+x)));list.append(li);});body.append(list);if(!list.childElementCount)body.append(node('p','这条信息暂缺可核对来源，请先查看项目官方入口。'));return details;
   }
   function deadlineCard(d, cycle, now) {
     const status=L.deadlineState(d,cycle,now),box=node('div',null,'deadline'+(status.code==='expired'?' expired':'')+(status.code==='out_of_scope'?' out-of-scope':''));
@@ -72,7 +88,11 @@
   }
   function formatDate(value) { if(/^\d{4}-\d\d-\d\d$/.test(value))return value+'（具体时间请核对原页）';const stamp=Date.parse(value);if(!Number.isFinite(stamp))return '日期待核实';return new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Hong_Kong',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).format(stamp)+'（UTC+8）'; }
   function topLine(u,cycle) { const row=node('div',null,'card-topline'),kicker=node('div',null,'university-kicker');append(kicker,node('strong',u?u.short||u.name:'学校待核实'),node('span',u?u.region:'','region-pill'));append(row,kicker,cycle?node('span',cycle,'cycle-pill'):null);return row; }
-  function taskForProgram(p) { if(state.tasks.length>=200){notify('待办已到 200 条，请先整理或备份现有清单。',true);return;}const text='核对 '+p.name+' 的联系要求、申请轮次和材料清单';state.tasks.push({id:'task-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,7),text,done:false,programId:p.id,facultyId:null});state.sourceIds=[...new Set([...state.sourceIds,...(p.sourceIds||[])])];const saved=persist(false);renderShortlist();if(saved)notify('已加入准备清单。先核对要求，再决定是否联系。'); }
+  function taskForProgram(p) {
+    if(state.tasks.some(t=>t.programId===p.id&&t.text==='核对 '+p.name+' 的联系要求、申请轮次和材料清单')){
+      notify('这项准备待办已在清单中。');return;
+    }
+    if(state.tasks.length>=200){notify('待办已到 200 条，请先整理或备份现有清单。',true);return;}const text='核对 '+p.name+' 的联系要求、申请轮次和材料清单';state.tasks.push({id:'task-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,7),text,done:false,programId:p.id,facultyId:null});state.sourceIds=[...new Set([...state.sourceIds,...(p.sourceIds||[])])];const saved=persist(false);renderShortlist();if(saved)notify('已加入准备清单。先核对要求，再决定是否联系。'); }
   function taskForRequirement(p,item) {
     const cycleText=p.cycleVerified===false?'计划'+L.cycleLabel(state.profile.cycle)+'（项目轮次待核）':L.cycleLabel(state.profile.cycle||p.cycle);
     const text=cycleText+' · '+state.profile.degree+' · '+p.name+'：'+item.action;
@@ -114,18 +134,79 @@
     if (higherEnglish) badges.append(node('span','英语要求高于校级','small-tag neutral'));
     return badges;
   }
+  function planButton(p) {
+    const control=button('',()=>{
+      if(state.plans[p.id])return removePlan(p.id);
+      state.plans[p.id]=P.createPlan(C,p,state.profile,L);
+      if(savePlans())notify('已收藏项目，在“我的清单”里选择阶段、查看截止日期。');
+    },'save-program');
+    control.dataset.programId=p.id;
+    control.setAttribute('aria-label','收藏项目 '+(university(p.universityId)?.short||'')+' '+p.name);
+    planButtons.set(p.id,control);
+    refreshPlanButton(control,p.id);
+    return control;
+  }
+  function refreshPlanButton(control,id) {
+    const selected=!!state.plans[id];
+    control.textContent=selected?'已收藏项目':'收藏项目';
+    control.setAttribute('aria-pressed',String(selected));
+    control.title=selected?'取消收藏，移除这个项目的申请进度':'加入我的清单并跟进申请';
+  }
+  function savePlans() {
+    const ok=persist(false);
+    renderShortlist();
+    return ok;
+  }
+  function removePlan(id) {
+    if(!state.plans[id])return;
+    if(state.plans[id].stage!=='saved'&&!window.confirm('移除这个项目及其申请进度？已添加的待办会保留。'))return;
+    delete state.plans[id];
+    if(savePlans())notify('项目已移除，原有待办已保留。');
+  }
+  function resetProgramFilters() {
+    $('program-query').value='';
+    $('program-sort').value='default';
+    for(const key of ['upcoming','exam','english','contact'])$('program-'+key).checked=false;
+  }
+  function openProgram(id, selection={}) {
+    const program=C.programs.find(p=>p.id===id);
+    if(!program)return;
+    const degrees=L.applicationDegrees(C,program);
+    const degree=degrees.includes(selection.degree)?selection.degree:degrees[0];
+    state.profile={...state.profile,degree,cycle:selection.cycle??program.cycle??'',universityIds:[program.universityId]};
+    resetProgramFilters();
+    populateProfile();
+    chooseMode('programs');
+    showView('explore');
+    const card=resultCards.find(el=>el.dataset.programId===id);
+    if(card){
+      card.focus({preventScroll:true});
+      card.scrollIntoView?.({block:'start'});
+    }
+  }
   function programCard(row, now) {
     const p = row.program;
-    const u=university(p.universityId),card=node('article',null,'result-card');append(card,topLine(u,p.cycleVerified===false?'入学轮次待核':L.cycleLabel(state.profile.cycle||p.cycle)),node('h3',p.name));const tags=node('div',null,'degree-line');L.applicationDegrees(C,p).forEach(d=>tags.append(node('span',d==='MPhil'?'MPhil · 研究型硕士':'PhD · 博士','small-tag')));card.append(tags);card.append(node('p',p.scope||'具体适用范围待核实','scope-text'));if(p.cycleVerified===false)card.append(node('p','入学年份未注明，请先查看项目当前招生安排。','evidence-note'));else if(state.profile.cycle&&state.profile.cycle!==p.cycle)card.append(node('p','你选择了另一入学轮次，请核对这一轮的申请流程。','evidence-note'));
+    const u=university(p.universityId),card=node('article',null,'result-card program-card');
+    card.dataset.programId=p.id;
+    card.setAttribute('aria-label', (u?.short||'')+' '+p.name);
+    card.tabIndex=-1;
+    append(card,topLine(u,p.cycleVerified===false?'入学轮次待核':L.cycleLabel(state.profile.cycle||p.cycle)),node('h3',p.name));const tags=node('div',null,'degree-line');L.applicationDegrees(C,p).forEach(d=>tags.append(node('span',d==='MPhil'?'MPhil · 研究型硕士':'PhD · 博士','small-tag')));card.append(tags);card.append(node('p',p.scope||'具体适用范围待核实','scope-text'));if(p.cycleVerified===false)card.append(node('p','入学年份未注明，请先查看项目当前招生安排。','evidence-note'));else if(state.profile.cycle&&state.profile.cycle!==p.cycle)card.append(node('p','你选择了另一入学轮次，请核对这一轮的申请流程。','evidence-note'));
     card.append(programBadges(row,L.applicationDegrees(C,p)));
+    const actions=node('div',null,'project-actions');
+    if(P)actions.append(planButton(p));
+    if(compare)actions.append(compare.button(p));
+    if(actions.childElementCount)card.append(actions);
     card.append(node('p',contactLabels[p.contact?.status]||'导师联系要求待确认，请先查看项目招生页。','contact-next-step'));
+    if(p.deadlineNotice && (!state.profile.cycle||p.cycle===state.profile.cycle)){
+      card.append(node('p',p.deadlineNotice,'deadline-notice'));
+    }
     const dates=node('div',null,'deadlines'),visible=L.deadlinesFor(p,state.profile,u);visible.forEach(d=>dates.append(deadlineCard({...d,cycle:d.cycle||p.cycle},state.profile.cycle,now)));if(!visible.length)dates.append(deadlineCard({label:p.cycleVerified===false?'当期申请时间待核':'本轮申请时间',at:null,cycle:p.cycleVerified===false?null:state.profile.cycle||p.cycle},state.profile.cycle,now));card.append(dates);
     const process=node('details',null,'source-details application-process');process.append(node('summary','联系导师与申请流程'));const questions=node('div',null,'question-grid');[['申请前要不要先联系导师',p.contact&&p.contact.text],['谁参与审核',p.selection&&p.selection.text]].forEach(([heading,text])=>{const part=node('div');append(part,node('h4',heading),node('p',text||'请向项目办公室确认具体流程。'));questions.append(part);});process.append(questions);card.append(process);
     const items=L.requirementsFor(p,state.profile);
     if(items.length){const requirements=node('details',null,'source-details');requirements.append(node('summary','申请材料与准备事项'));const body=node('div',null,'source-details-body');body.append(node('p','按下面各项准备，完整材料清单可从项目官网查看。','evidence-note'));items.forEach(item=>{append(body,node('h4',item.label),node('p',item.text));if(item.url)body.append(link('打开这一步的官方入口 ↗',item.url));body.append(evidence(item.sourceIds));if(item.action)body.append(button('把这一步加入待办 ＋',()=>taskForRequirement(p,item),'subtle-button'));});requirements.append(body);card.append(requirements);}
     else card.append(node('p','请在项目官网查看学历、语言和材料要求。','evidence-note'));
     card.append(financeSection(p));
-    const primary=(p.sourceIds||[]).map(id=>C.sources.find(s=>s.id===id)).find(s=>s&&L.officialUrl(s.url));
+    const primary=(p.sourceIds||[]).map(id=>sourceFor(id)).find(s=>s&&L.officialUrl(s.url));
     const bottom=node('div',null,'card-bottom');append(bottom,link('打开官方原页 ↗',p.entryUrl||(primary&&primary.url)||(u&&u.entryUrl)),button('加入准备清单 ＋',()=>taskForProgram(p),'subtle-button'));card.append(bottom);card.append(evidence([...(p.sourceIds||[]),...((p.contact||{}).sourceIds||[]),...((p.selection||{}).sourceIds||[]),...visible.flatMap(d=>d.sourceIds||[])],p.evidenceNote));return card;
   }
   function bookmarkLabel(saved) { return saved?'已在清单中 · 移除':'放入我的清单 ＋'; }
@@ -218,12 +299,12 @@
     const status=d.observedNamedCards!==undefined?'本页已核对 '+d.observedNamedCards+' 张人员卡。'+(census.observedTotal?'其中 '+census.observedTotal+' 个给出个人主页，已读 '+census.profilesRead+' 个，待核 '+census.profilesFailed+' 个。':'所给网站与逐人核查进度见下方；暂未归类不等于没有个人主页。'):census?directoryCensusProgress(census):count?'已整理其中 '+count+' 位老师的研究方向，仍有其他老师尚未收录。':'这个院系的个人页还没整理好，可以先从官网继续找。';
     append(card,topLine(u),academicTitle('h3',d.unit),node('p',status,'coverage-status'),link('查看官方师资目录 ↗',d.url));
     if(d.applicationGuideSourceId){
-      const guide=C.sources.find(s=>s.id===d.applicationGuideSourceId);
+      const guide=sourceFor(d.applicationGuideSourceId);
       if(guide&&d.sourceIds.includes(guide.id))card.append(append(node('p'),link('查看研究学位申请指南 ↗',guide.url)));
     }
     const progress=node('details',null,'source-details');append(progress,node('summary',census?'展开老师名单与资料详情':'查看目录与资料详情'),node('p',d.coverageNotes,'evidence-note'));
     function appendReviewedSource(row,entry) {
-      const source=entry.linkedSourceId&&C.sources.find(item=>item.id===entry.linkedSourceId);
+      const source=entry.linkedSourceId&&sourceFor(entry.linkedSourceId);
       const destination=source&&L.sourceUrl(C,source);
       if(destination&&destination!==entry.profileUrl)row.append(link('打开已核资料 ↗',destination));
     }
@@ -260,7 +341,7 @@
         if(review)append(schoolInfo,node('p','学院名单：'+(review.status==='research_degree_list_matched'?'已逐项核对研究学位页的名单；校级完整架构仍待核。':'已逐项核对所引校级名单。')+' 核查：'+review.checkedAt,'field-help'),node('p','下属院系：尚未核齐；教师：按院逐步核对。','field-help'),node('p',review.next,'field-help'),evidence(review.sourceIds));
       }
       (row.institutionalReferences||[]).forEach(reference=>{
-        const panel=node('details',null,'source-details institutional-reference'),source=C.sources.find(s=>s.id===reference.sourceId);
+        const panel=node('details',null,'source-details institutional-reference'),source=sourceFor(reference.sourceId);
         const receipt = reference.entries.length ? '介绍或名录正文核查：'+reference.checkedAt+'；下列入口正文待核。' : '资料核查：'+reference.checkedAt+'。';
         append(panel,node('summary',reference.title),node('p',reference.summary,'evidence-note'),node('p',reference.caution,'evidence-note'),link('查看这份校级资料 ↗',source.url),node('p',receipt,'field-help'),node('p',reference.entryNote,'field-help'));
         if (reference.entries.length) {
@@ -293,7 +374,7 @@
           }
           unitInfo.append(history);
         }
-        if((unit.reviewedNavigation||[]).length){const actions=node('div',null,'college-next-actions');actions.append(node('h4','接下来可以这样查'));unit.reviewedNavigation.forEach(action=>{const source=C.sources.find(s=>s.id===action.sourceId),card=node('div',null,'college-next-action');append(card,link(action.label+' ↗',source.url),node('p',action.scope,'field-help'));actions.append(card);});section.append(actions);}
+        if((unit.reviewedNavigation||[]).length){const actions=node('div',null,'college-next-actions');actions.append(node('h4','接下来可以这样查'));unit.reviewedNavigation.forEach(action=>{const source=sourceFor(action.sourceId),card=node('div',null,'college-next-action');append(card,link(action.label+' ↗',source.url),node('p',action.scope,'field-help'));actions.append(card);});section.append(actions);}
         if(!supportUnit&&!unit.children.length&&!unit.organizationReview)section.append(node('p','可先打开学院官网，查看下属单位和师资。','field-help'));
         if(unit.children.length){section.append(node('h4','继续查看这些学术单位'));const children=node('ul');
           unit.children.forEach(child=>{
@@ -311,13 +392,13 @@
             append(item,childTarget&&childTarget.startsWith('https://')?link(L.academicLabel(child.name)+' ↗',childTarget):academicTitle('span',child.name),node('details',null,'source-details child-entry-state'));const entryState=item.children[item.children.length-1];append(entryState,node('summary','资料更新'),node('p',stateText,'field-help'));if(child.relationship==='affiliated_school')append(item,node('span','关联学术单位','small-tag neutral'),node('details',null,'affiliation-details'));if(child.relationship==='affiliated_school')item.children[item.children.length-1].append(node('summary','查看关联关系'),node('p','关联学校：保留与本学院的关系，不算作它的直属学系。','field-help'));if(child.responseKind==='access_challenge'&&followup?.bodyStatus!=='body_read')item.append(node('p','入口返回访问检查页，尚未读到院系正文；保留原链接，待正常访问后再核。','field-help'));if(child.url&&child.url.startsWith('http://'))item.append(node('div','官网原链接为 HTTP，原地址保留供核对：'+child.url,'field-help'));
             if(child.organizationEvidence){
               const proof=child.organizationEvidence;
-              const source=C.sources.find(record=>record.id===proof.sourceId);
+              const source=sourceFor(proof.sourceId);
               append(entryState,node('p',proof.note,'field-help'),link(proof.label+' ↗',source.url));
             }
             const documentedUrls = new Set();
             for (const document of C.academicChildDocuments || []) {
               if (document.parentUnitId !== unit.id || document.childUrl !== child.url) continue;
-              const source = C.sources.find(s => s.id === document.sourceId);
+              const source = sourceFor(document.sourceId);
               documentedUrls.add(source.url);
               const panel = node('details', null, 'source-details unit-related-document');
               append(panel, node('summary', document.title), node('p', document.summary, 'evidence-note'),
@@ -345,7 +426,7 @@
               item.append(panel);
             }
             if(sharedRead){const proof=node('details',null,'source-details shared-school-read');append(proof,node('summary','查看原网页的核查记录'),node('p','沿用'+sharedRead.checkedDates.join('、')+'的原网页记录，本次没有重新下载或改日期。这只说明读过该入口页，完整师资、指导资格和当期余位仍需逐项核对。原有关联学校关系及其记录保持分开。','field-help'),evidence(sharedRead.sourceIds));item.append(proof);}
-            (C.academicUnitNotes||[]).filter(note=>note.parentUnitId===unit.id&&note.childName===child.name).forEach(note=>{const box=node('details',null,'source-details unit-scope-note');append(box,node('summary',note.title),node('p',note.summary,'evidence-note'),node('p','当期申请要求、完整师资、指导资格和实时余位仍待核对。','field-help'));note.sourceIds.forEach(id=>{const source=C.sources.find(s=>s.id===id);if(source)box.append(link(source.title+' ↗',source.url));});box.append(evidence(note.sourceIds));item.append(box);});
+            (C.academicUnitNotes||[]).filter(note=>note.parentUnitId===unit.id&&note.childName===child.name).forEach(note=>{const box=node('details',null,'source-details unit-scope-note');append(box,node('summary',note.title),node('p',note.summary,'evidence-note'),node('p','当期申请要求、完整师资、指导资格和实时余位仍待核对。','field-help'));note.sourceIds.forEach(id=>{const source=sourceFor(id);if(source)box.append(link(source.title+' ↗',source.url));});box.append(evidence(note.sourceIds));item.append(box);});
             if (followup) {
               const review = node('details', null, 'source-details unit-entry-followup');
               const summary = documentedUrls.size ? '首页核查（' + followup.checkedAt + '）：' + followup.summary : followup.summary;
@@ -404,7 +485,7 @@
               pending.append(node('summary','按官网页码浏览 '+entry.profileLeads.length+' 个主页'));
               pending.addEventListener('toggle',()=>{
                 if(!pending.open||pending.childElementCount>1)return;
-                const rosterPages=entry.pageSourceIds.map(id=>C.sources.find(source=>source.id===id));
+                const rosterPages=entry.pageSourceIds.map(id=>sourceFor(id));
                 rosterPages.forEach((page,index)=>{
                   const roster=node('details',null,'source-details');
                   roster.append(node('summary','第 '+(index+1)+' 页'));
@@ -484,6 +565,8 @@
     return {panel:append(node('div'),message,list),message,showResearch};
   }
   function renderResults() {
+    planButtons.clear();
+    $('program-find').hidden=mode!=='programs';
     $('program-controls').hidden=mode!=='programs';
     $('program-options').hidden=mode!=='programs';
     $('filter-summary').textContent=state.profile.degree+' · '+(state.profile.universityIds.length?state.profile.universityIds.length+' 所学校':'全部学校');
@@ -555,9 +638,13 @@
     const target=$('results');clear(target);resultCards=[];resultBookmarkButtons.clear();
     const now=Date.now();
     const controls={
-      sort:$('program-sort').value,upcoming:$('program-upcoming').checked,exam:$('program-exam').checked,
+      query:$('program-query').value,sort:$('program-sort').value,upcoming:$('program-upcoming').checked,exam:$('program-exam').checked,
       higherEnglish:$('program-english').checked,noContact:$('program-contact').checked
     };
+    const filterCount=[controls.upcoming,controls.exam,controls.higherEnglish,controls.noContact].filter(Boolean).length;
+    const summary=$('program-options').querySelector?.('summary');
+    if(summary)summary.textContent='排序与更多条件'+(controls.sort==='deadline'?' · 最近截止优先':'')+(filterCount?' · 已选 '+filterCount+' 项':'');
+    $('reset-program').hidden=!controls.query.trim()&&!filterCount&&controls.sort!=='deadline';
     const items=mode==='programs'?L.programResults(C,state.profile,controls,now):mode==='directories'?L.directoriesFor(C,state.profile):L.facultyFor(C,state.profile);
     $('result-count').textContent=mode==='faculty'?'找到 '+items.length+' 位老师（已整理研究方向）':items.length+(mode==='directories'?' 个目录':' 条项目路线');$('results-jump').textContent='查看筛选结果（'+items.length+'）';
     $('filter-note').textContent=mode==='programs'?'':mode==='directories'?'选学院，再打开相关院系和师资目录。':'按研究词找老师，打开主页了解近期工作，再加入自己的清单。';
@@ -565,7 +652,10 @@
     const preparation=L.preparationNote(state.profile);$('preparation-note').textContent=preparation;$('preparation-note').hidden=!preparation||mode!=='programs';
     const shown=mode==='faculty'?items.slice(0,facultyLimit):items;shown.forEach(item=>{const card=mode==='programs'?programCard(item,now):mode==='directories'?directoryCard(item):facultyCard(item,true);resultCards.push(card);target.append(card);});
     $('show-more-faculty').hidden=mode!=='faculty'||shown.length>=items.length;$('show-more-faculty').textContent='再看一些老师（已显示 '+shown.length+' / '+items.length+'）';
-    if(!items.length)empty(target,'这组条件下暂时没有已核到的资料。','可以清除部分筛选，或查看院系目录。未收录不等于没有项目、没有导师或不招生。');renderAcademicCoverage();renderFunding();
+    if(!items.length&&mode==='programs'&&controls.query.trim()){
+      empty(target,'当前学位和筛选条件下没有匹配的项目。','可换一个关键词，检查学位或学校，或改用研究方向搜索导师。');
+      target.append(button('清除项目条件',()=>{resetProgramFilters();renderResults();$('program-query').focus();}));
+    }else if(!items.length)empty(target,'这组条件下暂时没有已核到的资料。','可以清除部分筛选，或查看院系目录。未收录不等于没有项目、没有导师或不招生。');renderAcademicCoverage();renderFunding();
   }
   function chooseMode(value) { mode=value;facultyLimit=24;[['show-programs','programs'],['show-faculty','faculty'],['show-directories','directories']].forEach(([id,target])=>$(id).setAttribute('aria-pressed',String(mode===target)));renderResults(); }
   let subjectLimit=12,coverageTarget=null,coverageGroupTarget=null,coverageTargetElement=null;
@@ -602,7 +692,14 @@
   function populateProfile() { document.querySelectorAll('[name=degree]').forEach(x=>{x.checked=x.value===state.profile.degree;});document.querySelectorAll('[name=university]').forEach(x=>{x.checked=state.profile.universityIds.includes(x.value);});document.querySelectorAll('[name=interest]').forEach(x=>{x.checked=state.profile.interests.includes(x.value);});$('intake-cycle').value=state.profile.cycle||'';$('research-query').value=state.profile.researchQuery||'';$('education').value=state.profile.education;$('english').value=state.profile.english;$('gpa-note').value=state.profile.gpaNote;updateInterestSummary(); }
   function buildFilters() { $('intake-cycle').append(new Option(L.cycleLabel(''),''));L.cyclesFor(C).forEach(cycle=>$('intake-cycle').append(new Option(L.cycleLabel(cycle),cycle)));C.universities.forEach(u=>{const label=node('label',null,'check-label'),input=node('input');input.type='checkbox';input.name='university';input.value=u.id;append(label,input,node('span',u.short||u.name),node('span',u.region,'campus-label'));$('university-filters').append(label);});L.INTERESTS.forEach(tag=>{const label=node('label',null,'interest-label'),input=node('input');input.type='checkbox';input.name='interest';input.value=tag;append(label,input,node('span',tag));$('interest-filters').append(label);});populateProfile(); }
   function renderShortlist() {
-    const saved=$('saved-faculty');clear(saved);state.shortlist.forEach(id=>{const f=C.faculty.find(x=>x.id===id);if(f)saved.append(facultyCard(f));});if(!state.shortlist.length)empty(saved,'先留下一两位想了解的老师。','在“找学校和导师”里选择“找相关老师”，读过研究说明和来源后再收藏。这里不会替你发邮件。');
+    state.plans ??= {};
+    const count=Object.keys(state.plans).length;
+    $('plan-count').textContent=String(count);
+    $('plan-count').hidden=!count;
+    $('plan-count').setAttribute('aria-label',count+' 个收藏项目');
+    for(const [id,el] of planButtons)refreshPlanButton(el,id);
+    P?.render($('application-planner'),{catalog:C,logic:L,state,now:new Date(),save:savePlans,openProgram,removePlan});
+    const saved=$('saved-faculty');clear(saved);state.shortlist.forEach(id=>{const f=C.faculty.find(x=>x.id===id);if(f)saved.append(facultyCard(f));});if(!state.shortlist.length)empty(saved,'先留下一两位想了解的老师。','在“探索”里选择“找相关老师”，读过研究说明和来源后再收藏。这里不会替你发邮件。');
     const tasks=$('tasks');clear(tasks);state.tasks.forEach(t=>{const li=node('li'),label=node('label'),input=node('input');input.type='checkbox';input.checked=t.done;const span=node('span',t.text,t.done?'done':'');input.addEventListener('change',()=>{t.done=input.checked;persist(false);renderShortlist();});append(label,input,span);append(li,label,button('移除',()=>{state.tasks=state.tasks.filter(x=>x.id!==t.id);persist(false);renderShortlist();},'remove-button'));tasks.append(li);});if(!state.tasks.length)tasks.append(node('li','还没有待办。可以从项目卡片加入，或写一件自己的小事。','field-help'));
     const history=$('catalog-history');clear(history);const versions=state.catalogHistory||[];$('catalog-history-panel').hidden=!versions.length;versions.forEach(entry=>history.append(node('li','核查日期：'+(entry.checkedDate||'未知')+' · '+(entry.snapshotId?entry.snapshotId:'当时未注明资料摘要'))));
   }
@@ -638,16 +735,38 @@
     sourceMatches=sourceIndex.filter(([,key])=>terms.every(term=>key.includes(term))).map(([source])=>source);
     sourcesShown=0;clear($('source-list'));appendSourcePage();
   }
-  function showView(name) { if(!['explore','shortlist','sources','community'].includes(name))name='explore';document.querySelectorAll('.view').forEach(view=>{view.hidden=view.id!=='view-'+name;});document.querySelectorAll('[data-view]').forEach(b=>{if(b.dataset.view===name)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});if(name==='shortlist')renderShortlist();if(name==='sources'&&!sourceIndex)filterSources();history.replaceState(null,'','#'+name); }
+  function showView(name) { if(!['explore','shortlist','sources','community'].includes(name))name='explore';document.querySelectorAll('.view').forEach(view=>{view.hidden=view.id!=='view-'+name;});document.querySelectorAll('[data-view]').forEach(b=>{if(b.dataset.view===name)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});if(name==='explore')compare?.show();else compare?.hide();
+    if(name==='shortlist')renderShortlist();if(name==='sources'&&!sourceIndex)filterSources();history.replaceState(null,'','#'+name); }
   function renderCommunityPrograms() { const universityId=$('community-university').value;clear($('community-program'));$('community-program').append(new Option('请选择项目',''));C.programs.filter(p=>p.universityId===universityId).forEach(p=>$('community-program').append(new Option(p.name+' · '+L.applicationDegrees(C,p).join('/'),p.id))); }
   const startupSearch=$('startup-search'), startupQuery=$('startup-research-query');
   const moveSearchFocus=startupSearch?.contains?.(document.activeElement);
   if(startupQuery?.value.trim())state.profile.researchQuery=startupQuery.value;
   buildFilters();chooseMode(state.profile.researchQuery.trim()?'faculty':'programs');renderShortlist();
-  $('data-stamp').replaceChildren(node('strong','资料更新 · '+(C.checkedDate||'日期待更新')),node('span','申请前可打开项目官网确认最新安排'));
+  $('data-stamp').replaceChildren(node('strong','资料更新 · '+(C.checkedDate||'日期待更新')),node('span','具体安排以项目官网为准'));
   $('faculty-coverage').textContent='';
   $('faculty-coverage').hidden=true;
-  document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));
+  document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>{
+    showView(b.dataset.view);
+    if(!$('notice').classList?.contains?.('error'))$('notice').hidden=true;
+    window.scrollTo?.(0,0);
+  }));
+  document.querySelector?.('.jump-top')?.addEventListener('click',event=>{
+    event.preventDefault();
+    window.scrollTo(0,0);
+    $('home-link').focus({preventScroll:true});
+  });
+  $('return-to-filters').addEventListener('click',()=>{
+    const target=mode==='programs'?$('program-query'):$('research-query');
+    target.focus({preventScroll:true});
+    $('explore-workspace').scrollIntoView({block:'start'});
+  });
+  $('home-link').addEventListener('click',event=>{event.preventDefault();showView('explore');window.scrollTo?.(0,0);});
+  $('program-query').addEventListener('input',event=>{if(!event.isComposing)renderResults();});
+  $('program-query').addEventListener('compositionend',renderResults);
+  $('program-query').addEventListener('keydown',event=>{
+    if(event.key==='Enter'&&!event.isComposing){event.preventDefault();resultCards[0]?.focus();}
+  });
+  $('reset-program').addEventListener('click',()=>{resetProgramFilters();renderResults();$('program-query').focus();});
   $('source-query').addEventListener('input',filterSources);
   $('show-more-sources').addEventListener('click',()=>appendSourcePage(true));
   ['program-sort','program-upcoming','program-exam','program-english','program-contact'].forEach(id=>$(id).addEventListener('change',renderResults));
@@ -655,6 +774,7 @@
     readProfile();
     facultyLimit=24;
     if(event.target.id==='research-query')chooseMode('faculty');
+    else if(['gpa-note','subject-search','subject-kind'].includes(event.target.id))return;
     else renderResults();
   }
   function searchFaculty() {
@@ -664,7 +784,8 @@
     $('results-panel').focus();
   }
   $('profile-form').addEventListener('input',updateProfile);
-  $('research-query').addEventListener('input',updateProfile);
+  $('research-query').addEventListener('input',event=>{if(!event.isComposing)updateProfile(event);});
+  $('research-query').addEventListener('compositionend',updateProfile);
   $('research-query').addEventListener('keydown',event=>{
     if(event.key==='Enter'&&!event.isComposing){event.preventDefault();searchFaculty();}
   });
@@ -674,19 +795,20 @@
     const filterViewport=window.matchMedia('(max-width:740px)');
     const updateFilterPanel=()=>{
       $('filter-panel').open=!filterViewport.matches;
-      $('program-options').open=!filterViewport.matches;
+      if(filterViewport.matches)$('program-options').open=false;
     };
     updateFilterPanel();
     filterViewport.addEventListener('change',updateFilterPanel);
   }
   [['show-programs','programs'],['show-faculty','faculty'],['show-directories','directories']].forEach(([id,value])=>$(id).addEventListener('click',()=>chooseMode(value)));
   $('show-more-faculty').addEventListener('click',()=>{const previous=facultyLimit;facultyLimit+=24;renderResults();if(resultCards[previous])resultCards[previous].focus();});
-  $('clear-filters').addEventListener('click',()=>{state.profile.universityIds=[];state.profile.interests=[];state.profile.researchQuery='';facultyLimit=24;populateProfile();renderResults();notify('已清除学校和方向筛选，学位、入学轮次及保存的清单保留。');});
+  $('clear-filters').addEventListener('click',()=>{resetProgramFilters();state.profile.universityIds=[];state.profile.interests=[];state.profile.researchQuery='';facultyLimit=24;populateProfile();renderResults();notify('已清除学校和方向筛选，学位、入学轮次及保存的清单保留。');});
   $('task-form').addEventListener('submit',event=>{event.preventDefault();const text=$('task-text').value.trim();if(!text)return;if(state.tasks.length>=200){notify('待办已到 200 条，请先整理现有清单。',true);return;}state.tasks.push({id:'task-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,7),text,done:false,programId:null,facultyId:null});persist(false);$('task-text').value='';renderShortlist();});
   $('export-local').addEventListener('click',()=>{try{download('研向-完整备份.json',L.portable(C,{...state,sourceIds:sourceIdsForState()}));notify('已请求浏览器保存备份，请核对文件是否实际保存。');}catch(e){notify(e.message,true);}});
   let importSequence=0;
-  $('import-local').addEventListener('change',async event=>{const sequence=++importSequence,file=event.target.files[0];if(!file)return;try{if(file.size>1024*1024)throw new Error('备份超过 1 MiB，请保留原文件。');const contents=await file.text();if(window.APP_LOAD_ALL){notify('正在核对备份中的学校、老师和来源编号…');await window.APP_LOAD_ALL();sourceIndex=null;subjectOptions=L.researchOptions(C);renderSubjectOptions();}const next=L.parsePortable(contents,C),prepared=L.portable(C,next);if(sequence!==importSequence)return;writeLocalRecord(prepared);state=prepared;savedProfile=structuredClone(prepared.profile);populateProfile();if(state.profile.researchQuery.trim())chooseMode('faculty');else renderResults();renderShortlist();notify(next.catalogSnapshotId&&next.catalogSnapshotId===C.snapshotId?'已载入完整备份。原文件没有修改，来源编号也已核对。':'已载入你的清单，并保留旧资料版本信息。页面显示当前资料，请重新核对政策。');}catch(e){if(sequence===importSequence)notify('没有替换当前清单：'+e.message,true);}finally{if(sequence===importSequence)event.target.value='';}});
-  $('reset-local').addEventListener('click',()=>{try{localStorage.removeItem(KEY);state={profile:L.defaultProfile(C),shortlist:[],tasks:[],sourceIds:[]};savedProfile=L.defaultProfile(C);populateProfile();renderResults();renderShortlist();notify('已清空这个浏览器的记录。你下载的文件不会被删除。');}catch(e){notify('本机记录暂时无法清空：'+e.message,true);}});
+  $('import-local').addEventListener('change',async event=>{const sequence=++importSequence,file=event.target.files[0];if(!file)return;try{if(file.size>1024*1024)throw new Error('备份超过 1 MiB，请保留原文件。');const contents=await file.text();if(window.APP_LOAD_ALL){notify('正在核对备份中的学校、老师和来源编号…');await window.APP_LOAD_ALL();sourceIndex=null;subjectOptions=L.researchOptions(C);renderSubjectOptions();}const next=L.parsePortable(contents,C),prepared=L.portable(C,next);if(sequence!==importSequence)return;const existing=localStorage.getItem(KEY)||state.tasks.length||state.shortlist.length||Object.keys(state.plans).length||state.profile.gpaNote;
+    if(window.confirm&&existing&&!window.confirm('载入备份会替换本机的计划、导师、待办和备注。确定继续？'))return;writeLocalRecord(prepared);protectedRecord=false;state=prepared;state.plans ??= {};resetProgramFilters();savedProfile=structuredClone(prepared.profile);populateProfile();if(state.profile.researchQuery.trim())chooseMode('faculty');else renderResults();renderShortlist();notify(next.catalogSnapshotId&&next.catalogSnapshotId===C.snapshotId?'已载入完整备份。原文件没有修改，来源编号也已核对。':'已载入你的清单，并保留旧资料版本信息。页面显示当前资料，请重新核对政策。');}catch(e){if(sequence===importSequence)notify('没有替换当前清单：'+e.message,true);}finally{if(sequence===importSequence)event.target.value='';}});
+  $('reset-local').addEventListener('click',()=>{try{if(window.confirm&&!window.confirm('确定清空本机的计划、导师、待办和备注？下载的备份不受影响。'))return;localStorage.removeItem(KEY);protectedRecord=false;importSequence++;resetProgramFilters();state={profile:L.defaultProfile(C),plans:{},shortlist:[],tasks:[],sourceIds:[]};savedProfile=L.defaultProfile(C);populateProfile();renderResults();renderShortlist();notify('已清空这个浏览器的记录。你下载的文件不会被删除。');}catch(e){notify('本机记录暂时无法清空：'+e.message,true);}});
   $('community-university').append(new Option('请选择学校 / 校区',''));C.universities.forEach(u=>$('community-university').append(new Option(u.name+' · '+u.region,u.id)));$('community-university').addEventListener('change',renderCommunityPrograms);renderCommunityPrograms();$('community-cycle').value=C.cycle||'';
   $('community-form').addEventListener('submit',event=>{event.preventDefault();if(!$('community-consent').checked)return;const uid=$('community-university').value,pid=$('community-program').value;if(!C.programs.some(p=>p.id===pid&&p.universityId===uid)){notify('请先选对应学校的项目。',true);return;}const draft={kind:'anonymous-community-draft',schemaVersion:1,publiclySubmitted:false,consentToLocalExport:true,universityId:uid,programId:pid,cycle:$('community-cycle').value.trim(),outcome:$('community-outcome').value,notes:$('community-notes').value.trim(),scope:'个人匿名经历草稿，非官方要求，不用于计算录取率。'};download('研向-匿名经历草稿.json',draft);notify('已发起草稿下载，可在浏览器下载列表中查看。');});
   showView(location.hash.slice(1));

@@ -114,7 +114,14 @@ test('four PolyU engineering cards preserve distinct materials and degree scope'
   const p=byId(id);
   assert.deepEqual(L.applicationDegrees(expected,p),['MPhil','PhD']);
   assert.deepEqual(p.deadlines.map(d=>[d.date,d.at]),[['2027-05-31',null]]);
-  assert.deepEqual(p.finances.flatMap(f=>f.rates.map(r=>r.value)),[600,99000,49500,49500]);
+  assert.deepEqual(p.finances.filter(f=>f.kind!=='studentship').flatMap(f=>f.rates.map(r=>r.value)),[600,99000,49500,49500]);
+  const awards=degree=>L.financesFor(p,{degree,cycle:'2027/28'}).filter(f=>f.kind==='studentship');
+  assert.deepEqual(awards('MPhil').flatMap(f=>f.rates.map(r=>r.value)),[230640]);
+  assert.deepEqual(awards('PhD').flatMap(f=>f.rates.map(r=>r.value)),[230640,235920]);
+  for(const item of awards('PhD')) {
+   assert.deepEqual(item.sourceIds,['review-polyu-prpgs-20261227']);
+   assert.deepEqual(L.financeRates(item,{cycle:'2027/28'}).matched,[]);
+  }
   for(const degree of ['MPhil','PhD']){
    assert.deepEqual(L.requirementsFor(p,{degree}).map(r=>r.label),[degree+' 学历','英语证明','申请材料']);
   }

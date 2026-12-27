@@ -4,6 +4,7 @@ const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
 const L=require('../dist/logic.js');
 const C=JSON.parse(fs.readFileSync(path.join(__dirname,'../data/catalog.json'),'utf8'));
 const html=fs.readFileSync(path.join(__dirname,'../dist/index.html'),'utf8');
+const plannerScript=fs.readFileSync(path.join(__dirname,'../dist/planner.js'),'utf8');
 const script=fs.readFileSync(path.join(__dirname,'../dist/app.js'),'utf8');
 
 test('prominent search supports input, button and Enter outside the filter form',async()=>{
@@ -630,6 +631,7 @@ function harness(initialStorage,options={}) {
   // This is a hang guard, not a startup-speed requirement; locale cold starts vary on shared runners.
   Object.assign(context.window,options.window||{});
   if(options.date)context.Date=options.date;
+  vm.runInNewContext(plannerScript,context,{timeout:10000});
   vm.runInNewContext(script,context,{timeout:10000});
   const walk=(element)=>[element,...element.children.flatMap(walk)];
   const button=(parent,text)=>{const found=walk(byId.get(parent)).find(x=>x.tagName==='button'&&x.textContent.includes(text));assert.ok(found,text);return found;};
@@ -637,6 +639,132 @@ function harness(initialStorage,options={}) {
   const openView=name=>query('[data-view]').find(n=>n.dataset.view===name).emit('click');
   return {byId,saved,downloads,button,select,walk,openView,networkCalls:()=>networkCalls};
 }
+
+test('project search matches partial terms, respects Chinese input and clears only project controls',async()=>{
+ const h=harness(),el=id=>h.byId.get(id),query=el('program-query');
+ h.select('hkust','PhD',[]);await el('profile-form').emit('input');
+ const ids=()=>el('results').children.map(n=>n.dataset.programId);
+ const original=ids();assert.ok(original.length>1);
+ query.value='ＨｋＵＳＴ，营运管';await query.emit('input',{isComposing:true});
+ assert.deepEqual(ids(),original);
+ await query.emit('compositionend');
+ assert.deepEqual(ids(),['hkust-om-rpg-2027']);
+ await query.emit('keydown',{key:'Enter'});
+ assert.ok(el('results').children[0].focusRequested);
+ assert.equal(el('reset-program').hidden,false);
+ el('program-exam').checked=true;el('program-sort').value='deadline';
+ query.value='营运管 不存在的项目';await query.emit('input');
+ assert.match(el('results').textContent,/没有匹配/);
+ await h.button('results','清除项目条件').emit('click');
+ assert.equal(query.value,'');assert.equal(el('program-exam').checked,false);
+ assert.equal(el('program-sort').value,'default');assert.ok(query.focusRequested);
+ assert.deepEqual(ids(),original);
+ query.value='HKUST-oM-rpg';await query.emit('input');
+ assert.deepEqual(ids(),['hkust-om-rpg-2027']);
+ await el('reset-program').emit('click');
+ assert.equal(query.value,'');assert.equal(el('reset-program').hidden,true);
+ assert.deepEqual(ids(),original);assert.equal(h.saved.size,0);
+});
+
+function importBackup(h,backup) {
+ const input=h.byId.get('import-local'),raw=JSON.stringify(backup);
+ input.files=[{size:Buffer.byteLength(raw),text:async()=>raw}];
+ return input.emit('change');
+}
+function plannerField(h,name) {
+ return h.walk(h.byId.get('application-planner')).find(n=>n.className==='yx-'+name);
+}
+
+test('project planner keeps the selected route and tasks across local and portable restores',async()=>{
+ const h=harness(),el=id=>h.byId.get(id),id='hkust-om-rpg-2027';
+ h.select('hkust','PhD',[]);await el('profile-form').emit('input');
+ el('program-query').value='营运管';await el('program-query').emit('input');
+ const save=h.button('results','收藏项目');
+ assert.equal(save.attributes['aria-pressed'],'false');
+ await save.emit('click');
+ assert.equal(save.attributes['aria-pressed'],'true');
+ assert.equal(el('plan-count').textContent,'1');
+ await h.button('results','加入准备清单').emit('click');
+ await h.openView('shortlist');
+ assert.equal(plannerField(h,'degree').value,'PhD');assert.ok(plannerField(h,'degree').disabled);
+ assert.equal(plannerField(h,'cycle').value,'2027/28');
+ assert.match(el('application-planner').textContent,/已完成 0\/1/);
+ const check=h.walk(el('tasks')).find(n=>n.type==='checkbox');
+ check.checked=true;await check.emit('change');
+ assert.match(el('application-planner').textContent,/已完成 1\/1/);
+ const stage=plannerField(h,'stage');stage.value='preparing';await stage.emit('change');
+ await el('export-local').emit('click');
+ const backup=JSON.parse(await h.downloads.at(-1).blob.text());
+ assert.equal(backup.schemaVersion,4);
+ assert.deepEqual(backup.plans,{[id]:{degree:'PhD',cycle:'2027/28',stage:'preparing'}});
+ assert.equal(backup.tasks[0].programId,id);assert.equal(backup.tasks[0].done,true);
+ for(const source of C.programs.find(p=>p.id===id).sourceIds)assert.ok(backup.sourceIds.includes(source));
+ const fresh=harness();await importBackup(fresh,backup);
+ assert.match(fresh.byId.get('notice').textContent,/已载入完整备份/);
+ for(const reopened of [fresh,harness(h.saved)]){
+   const get=id=>reopened.byId.get(id);
+   assert.equal(plannerField(reopened,'stage').value,'preparing');
+   assert.match(get('application-planner').textContent,/已完成 1\/1/);
+   get('program-query').value='无匹配';await get('program-query').emit('input');
+   await reopened.openView('shortlist');
+   await reopened.button('application-planner','查看项目').emit('click');
+   assert.equal(get('view-explore').hidden,false);
+   assert.equal(get('program-query').value,'');assert.equal(get('intake-cycle').value,'2027/28');
+   const card=get('results').children.find(n=>n.dataset.programId===id);
+   assert.ok(card.focusRequested);
+   assert.equal(reopened.walk(card).find(n=>n.className==='save-program').attributes['aria-pressed'],'true');
+   assert.equal(reopened.networkCalls(),0);
+ }
+});
+
+test('project planner accepts v1 to v3 imports and approved reset leaves usable project cards',async()=>{
+ const h=harness(undefined,{window:{confirm:()=>true}}),el=id=>h.byId.get(id);
+ for(const version of [1,2,3]){
+   const backup=L.portable(C,{profile:L.defaultProfile(C),shortlist:[],tasks:[],sourceIds:[]});
+   backup.schemaVersion=version;backup.profile.gpaNote='旧备份 '+version;
+   if(version<3)delete backup.profile.researchQuery;
+   if(version<2)delete backup.catalogHistory;
+   await importBackup(h,backup);
+   assert.match(el('notice').textContent,/已载入完整备份/);
+   assert.equal(el('gpa-note').value,backup.profile.gpaNote);
+   assert.equal(el('plan-count').hidden,true);
+   await h.button('results','收藏项目').emit('click');
+   assert.equal(el('plan-count').textContent,'1');
+ }
+ await el('reset-local').emit('click');
+ assert.equal(h.saved.size,0);assert.equal(el('plan-count').hidden,true);
+ assert.equal(el('gpa-note').value,'');
+ assert.equal(h.button('results','收藏项目').attributes['aria-pressed'],'false');
+ await el('export-local').emit('click');
+ const empty=JSON.parse(await h.downloads.at(-1).blob.text());
+ assert.equal(empty.schemaVersion,3);assert.ok(!Object.hasOwn(empty,'plans'));
+});
+
+test('project planner rejects malformed imports and protects progress on cancelled replacement, reset or removal',async()=>{
+ const prompts=[];let allow=false;
+ const h=harness(undefined,{window:{confirm:message=>{prompts.push(message);return allow;}}});
+ const el=id=>h.byId.get(id),key='yanxiang-local-v1';
+ await h.button('results','收藏项目').emit('click');
+ await h.button('results','加入准备清单').emit('click');
+ const field=plannerField(h,'stage');field.value='submitted';await field.emit('change');
+ const before=h.saved.get(key),bad=JSON.parse(before);
+ Object.values(bad.plans)[0].stage='unknown';
+ await importBackup(h,bad);
+ assert.match(el('notice').textContent,/没有替换当前清单/);
+ assert.equal(prompts.length,0);assert.equal(h.saved.get(key),before);
+ const old=L.portable(C,{profile:L.defaultProfile(C),shortlist:[],tasks:[],sourceIds:[]});
+ for(const action of [()=>importBackup(h,old),()=>el('reset-local').emit('click'),
+   ()=>h.button('results','已收藏项目').emit('click'),()=>h.button('application-planner','移除收藏').emit('click')]){
+   const count=prompts.length;await action();
+   assert.equal(prompts.length,count+1);
+   assert.equal(h.saved.get(key),before);assert.equal(plannerField(h,'stage').value,'submitted');
+ }
+ allow=true;await h.button('application-planner','移除收藏').emit('click');
+ assert.equal(el('plan-count').hidden,true);
+ const after=JSON.parse(h.saved.get(key));
+ assert.deepEqual(after.tasks,JSON.parse(before).tasks);assert.ok(!Object.hasOwn(after,'plans'));
+ assert.equal(h.button('results','收藏项目').attributes['aria-pressed'],'false');
+});
 
 test('a ready catalogue replaces the initial waiting guide rather than retaining a false loading state',()=>{
  const h=harness(undefined,{initialLoadingNote:'正在读取学校与研究资料；若学校一直没有出现，可下载完整离线包。'}),stamp=h.byId.get('data-stamp');

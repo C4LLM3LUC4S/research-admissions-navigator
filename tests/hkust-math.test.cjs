@@ -1,4 +1,5 @@
 'use strict';
+const {beforeDecemberReview}=require('./helpers/catalog-history.cjs');
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p),'utf8'));
 const C=read('data/catalog.json'),P=read('data/research/hkust-math-census-20261028.json'),L=require('../dist/logic.js');
@@ -42,10 +43,13 @@ test('specific STEM queries preserve a next action and an existing saved identit
 });
 
 test('new research inventory does not convert old departmental English or funding wording into new admissions promises',()=>{
- const {entryUrl, ...admissions}=C.programs.find(x=>x.id==='hkust-math-rpg');
+ const current=C.programs.find(x=>x.id==='hkust-math-rpg');
+ const {entryUrl, ...admissions}=beforeDecemberReview(current);
  const previous=old.programs.find(x=>x.id==='hkust-math-rpg');
  assert.equal(entryUrl,old.sources.find(source=>source.id==='hkust-math-2027').url);
  assert.deepEqual(admissions,previous);
+ assert.deepEqual(current.finances.slice(-2).map(item=>item.sourceIds),[['review-hkust-tuition-20261227'],['review-hkust-pgs-20261227']]);
+ assert.deepEqual(L.financeRates(current.finances.at(-1),profile('')).matched,[]);
  assert.deepEqual(P.programmeUpdates,[]);assert.ok(!P.faculty.some(x=>x.availability.state!=='unknown'));
  assert.ok(P.faculty.every(x=>!x.researchKeywords.some(k=>k.includes('document.title'))));
 });

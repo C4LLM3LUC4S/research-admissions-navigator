@@ -1,0 +1,2857 @@
+{
+  "sources": [
+    {
+      "id": "review-hku-rounds-20261227",
+      "title": "港大研究院 · 主轮与两轮补录",
+      "url": "https://gradsch.hku.hk/prospective_students/application/application_period",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "2027/28 校级时间表与余位限制",
+      "claims": [
+        "主轮于 2026-12-01 截止。两轮补录分别为 2026-12-02 至 2027-04-30、2027-05-01 至 2027-08-31，均于香港时间 23:59 截止。",
+        "补录取决于主轮后的空缺。院系可能提前开始审核。"
+      ],
+      "knownIssues": [],
+      "originalUrl": "https://gradsch.hku.hk/prospective_students/application/application_period",
+      "retrievedUrl": "https://gradsch.hku.hk/prospective_students/application/application_period",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "6d1b1db2a005f43c2dc98f8daf9e2303520862ac14c2e0b877bc7f358047d90d"
+    },
+    {
+      "id": "review-hku-cds-20261227",
+      "title": "港大计算与数据科学学院 · 2027 提前招募第二轮",
+      "url": "https://i.cs.hku.hk/~gradappl/index.html",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "仅限已结束的提前申请",
+      "claims": [
+        "2026-08-31 截止。须按偏好排列三个研究方向，提交英文简历，可选附研究陈述。提前申请时无需正式托福或雅思成绩。",
+        "合资格申请人月奖学金 19,135 港元，MPhil 为两年、PhD 为四年。每年会议及科研差旅补助上限 13,500 港元。"
+      ],
+      "knownIssues": [
+        "页面仍有开放横幅，以明确日期为准。不据此推断常规轮语言要求或资助。"
+      ],
+      "originalUrl": "https://i.cs.hku.hk/~gradappl/index.html",
+      "retrievedUrl": "https://i.cs.hku.hk/~gradappl/index.html",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "346d52606141f00aff21563b3a2b0cd0c4227551602d30a8791907e3161a6610"
+    },
+    {
+      "id": "review-hku-pgs-20261227",
+      "title": "港大研究院 · 研究生奖学金 PGS",
+      "url": "https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/postgraduate_scholarships",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "全日制研究学位的奖学金条件及生效日期",
+      "claims": [
+        "除 HKU-PS、HKPFS 等路径外，通常考虑学士二级甲等荣誉或同等以上的全日制 MPhil 和 PhD，视经费和进度而定。",
+        "2026-09-01 起，基础月额 19,135 港元，完成博士候选资格确认的次月起提高至 19,655 港元。"
+      ],
+      "knownIssues": [],
+      "originalUrl": "https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/postgraduate_scholarships",
+      "retrievedUrl": "https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/postgraduate_scholarships",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "d57126136cf14abc7f834e8a7ed0d4700db5b8632334c68f03e4387a78e93212"
+    },
+    {
+      "id": "review-hku-fees-20261227",
+      "title": "港大研究院 · 学费与网上申请费",
+      "url": "https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/fees",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "统计与精算项目的校级对照",
+      "claims": [
+        "2027/28 全日制学费每年 49,500 港元，网上申请费列 780 港元。"
+      ],
+      "knownIssues": [],
+      "originalUrl": "https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/fees",
+      "retrievedUrl": "https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/fees",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "74fb9e61d34aa3acaf8f6a57dc13f0ce2b6b5a832692159ad278be7e89dbbd76"
+    },
+    {
+      "id": "review-cuhk-cse-20261227",
+      "title": "港中文计算机科学与工程系 · 常规面试及材料",
+      "url": "https://www.cse.cuhk.edu.hk/admission/mphil-phd/regular-admission/",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "2027/28 系内暂定安排",
+      "claims": [
+        "第二轮截止 2027-01-12，暂定 1 月 25 日当周发邀请、2 月 18 至 19 日面试。第三轮截止 3 月 31 日。HKPFS 仅限首轮。",
+        "系内系统要求简历、最新成绩单和班级排名证明三项齐备。"
+      ],
+      "knownIssues": [],
+      "originalUrl": "https://www.cse.cuhk.edu.hk/admission/mphil-phd/regular-admission/",
+      "retrievedUrl": "https://www.cse.cuhk.edu.hk/admission/mphil-phd/regular-admission/",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "cd621701f917dfeec7760390db73195eea51bb813576947b81cb0eba822786cc"
+    },
+    {
+      "id": "review-cuhk-pgs-20261227",
+      "title": "港中文研究院 · 研究生助学金",
+      "url": "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/studentships",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "2026/27 校级参考，仅限香港校区",
+      "claims": [
+        "合资格全日制研究型硕博在正常修读期内可获考虑。2026/27 年额 229,200 港元，结果随录取公布。"
+      ],
+      "knownIssues": [],
+      "originalUrl": "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/studentships",
+      "retrievedUrl": "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/studentships",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f6bbe650fb8aef6d6496c791abc913a6a3c482b45285f8a707aac471d762ce3d"
+    },
+    {
+      "id": "review-cuhk-fees-20261227",
+      "title": "港中文研究院 · 按项目收取的申请费",
+      "url": "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/fees",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "香港校区研究学位",
+      "claims": [
+        "研究院列每申请一个项目收取 500 港元，工商管理授课项目另计。"
+      ],
+      "knownIssues": [],
+      "originalUrl": "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/fees",
+      "retrievedUrl": "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/fees",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7e850c2e783986260e84135fbc9bef9c84a4b1d648d634b6a69fdbfb26d5e049"
+    },
+    {
+      "id": "review-hkust-om-20261227",
+      "title": "港科大香港校区 · 营运管理",
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-om",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "2027/28 秋季入学常规申请及 HKPFS 分流",
+      "claims": [
+        "常规截止为第一轮 2026-12-31、第二轮 2027-04-01，官网只列日期，滚动审理。",
+        "仅博士 HKPFS 另设两步，2026-12-01 香港时间 12:00 和 23:59 已截止。"
+      ],
+      "knownIssues": [],
+      "originalUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-om",
+      "retrievedUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-om",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "f87f35400369e07b4bb9752b2d6e081b6f1f2122b205fe3b71ad7781f49b5a59"
+    },
+    {
+      "id": "review-hkust-sosc-20261227",
+      "title": "港科大香港校区 · 社会科学",
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-sosc",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "2027/28 秋季入学常规申请及 HKPFS 分流",
+      "claims": [
+        "常规截止为2027-01-03，官网只列日期，滚动审理。",
+        "仅博士 HKPFS 另设两步，2026-12-01 香港时间 12:00 和 23:59 已截止。"
+      ],
+      "knownIssues": [],
+      "originalUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-sosc",
+      "retrievedUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-sosc",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "754a1d29a7c85b78d0c8d4725f7c4864e25130ec0bea10565ef30aba2d928386"
+    },
+    {
+      "id": "review-hkust-mark-20261227",
+      "title": "港科大香港校区 · 市场学",
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-mark",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "2027/28 秋季入学常规申请及 HKPFS 分流",
+      "claims": [
+        "常规截止为2027-01-15，官网只列日期，滚动审理。",
+        "仅博士 HKPFS 另设两步，2026-12-01 香港时间 12:00 和 23:59 已截止。"
+      ],
+      "knownIssues": [],
+      "originalUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-mark",
+      "retrievedUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-mark",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "7f1870349c5f473b167c457b52f00e399e569fc753d7d0dafd2a72161699c959"
+    },
+    {
+      "id": "review-hkust-tuition-20261227",
+      "title": "港科大教务处 · 研究学位学费表",
+      "url": "https://registry.hkust.edu.hk/sites/default/files/2025-08/RPG_Tuition_adjustment%20details_Aug25.pdf",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "香港校区全日制与兼读",
+      "claims": [
+        "2026/27、2027/28 学年每年分别为 47,000、49,500 港元。"
+      ],
+      "knownIssues": [],
+      "originalUrl": "https://registry.hkust.edu.hk/sites/default/files/2025-08/RPG_Tuition_adjustment%20details_Aug25.pdf",
+      "retrievedUrl": "https://registry.hkust.edu.hk/sites/default/files/2025-08/RPG_Tuition_adjustment%20details_Aug25.pdf",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "0c07ab214bd163b85c47b66dae1f3dd7463c9b66f615248b4faf840b90728022"
+    },
+    {
+      "id": "review-hkust-amc-20261227",
+      "title": "港科大 AMC · 网上申请费",
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-amc",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "2027/28 课程目录",
+      "claims": [
+        "研究学位申请费 180 港元。"
+      ],
+      "knownIssues": [],
+      "originalUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-amc",
+      "retrievedUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-amc",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "ffed2cebdd319396b7d0b0891b166e6b9357de44645c13c41c471a4110c680dc"
+    },
+    {
+      "id": "review-hkust-pgs-20261227",
+      "title": "港科大香港校区 · 研究生助学金 PGS",
+      "url": "https://fytgs.hkust.edu.hk/admissions/Admissions-to-Hong-Kong-Campus/submitting-an-application/scholarships-and-fees",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "全日制 PGS 金额与最长年限",
+      "claims": [
+        "校级页面列每年 229,620 港元，全日制 MPhil 最长两年、PhD 最长四年。"
+      ],
+      "knownIssues": [
+        "金额段未注明适用入学年，不作为新学年承诺。"
+      ],
+      "originalUrl": "https://fytgs.hkust.edu.hk/admissions/Admissions-to-Hong-Kong-Campus/submitting-an-application/scholarships-and-fees",
+      "retrievedUrl": "https://fytgs.hkust.edu.hk/admissions/Admissions-to-Hong-Kong-Campus/submitting-an-application/scholarships-and-fees",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "af270bf7569de45df92b40e4ea13849fba62b05d9d135ec8ffcaf53b791271bd"
+    },
+    {
+      "id": "review-polyu-shtm-20261227",
+      "title": "港理工酒店及旅游业管理学院 · 九月入学",
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/shtm",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "2027 年 9 月全日制博士",
+      "claims": [
+        "常规截止 2027-01-15，网页未列时刻。简历须注明工作性质、发表论文作者角色和 JCR 分区，以及奖励年度和颁发机构等。",
+        "学院优先考虑智慧旅游、绩效衡量与管理、旅游未来与预测、政策与规划课题。"
+      ],
+      "knownIssues": [],
+      "originalUrl": "https://www.polyu.edu.hk/study/pg/rpg/2027/shtm",
+      "retrievedUrl": "https://www.polyu.edu.hk/study/pg/rpg/2027/shtm",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "682299eca363deff0272934a06e42789e4f7cb50dcdd442b045d7ba057150cc9"
+    },
+    {
+      "id": "review-polyu-cee-may-20261227",
+      "title": "港理工土木与环境工程系 · 五月入学递交要求",
+      "url": "https://www.polyu.edu.hk/cee/prospective-students/research-postgraduate-programme/application-procedures-and-admission-timeline/",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "学系第三学期申请指引，校级目录另列截止",
+      "claims": [
+        "五月入学仅应意向导师要求开放个别申请，须先联系导师。学系要求完整申请于十二月底前经 RPgAdmission 提交。"
+      ],
+      "knownIssues": [
+        "学系未列具体日或时刻。2027 年 1 月 31 日为另一份校级目录日期。"
+      ],
+      "originalUrl": "https://www.polyu.edu.hk/cee/prospective-students/research-postgraduate-programme/application-procedures-and-admission-timeline/",
+      "retrievedUrl": "https://www.polyu.edu.hk/cee/prospective-students/research-postgraduate-programme/application-procedures-and-admission-timeline/",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "8a078ce4649818de97e30975227fa190121a62c1f5c493e1617becc880626607"
+    },
+    {
+      "id": "review-polyu-prpgs-20261227",
+      "title": "港理工研究生院 · PRPgS",
+      "url": "https://www.polyu.edu.hk/gs/prospective-students/fellowship-scholarship-schemes/",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "全日制研究生奖学金、互斥和续领规则",
+      "claims": [
+        "提交 RPgAdmission 时同步考虑 PRPgS，无须另申。仅限全日制研究学位，与同页其他计划互斥，续领取决于表现及资金。",
+        "年津贴一般档 230,640 港元，已确认注册的博士 235,920 港元。"
+      ],
+      "knownIssues": [
+        "官网标注更新于 2026-07-13，金额未限定具体入学年。"
+      ],
+      "originalUrl": "https://www.polyu.edu.hk/gs/prospective-students/fellowship-scholarship-schemes/",
+      "retrievedUrl": "https://www.polyu.edu.hk/gs/prospective-students/fellowship-scholarship-schemes/",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "55f3f470fb5fae38d9505fb20e6f9c9467bf4efd639a4e28908712683d4dab20"
+    },
+    {
+      "id": "review-polyu-fee-20261227",
+      "title": "港理工 · 研究型硕博申请费",
+      "url": "https://www.polyu.edu.hk/study/pg/research-postgraduate-application-fee",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "2027/28 入学申请",
+      "claims": [
+        "2027/28 入学申请费 600 港元，不退款或转让。"
+      ],
+      "knownIssues": [],
+      "originalUrl": "https://www.polyu.edu.hk/study/pg/research-postgraduate-application-fee",
+      "retrievedUrl": "https://www.polyu.edu.hk/study/pg/research-postgraduate-application-fee",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "a03184cb70453296841c762b237fc3176d57e0df7eb5c769f50169366768770a"
+    },
+    {
+      "id": "review-polyu-tuition-20261227",
+      "title": "港理工 · 研究型硕博学费",
+      "url": "https://www.polyu.edu.hk/study/pg/research-postgraduate/tuition-fee-and-registration-fee-rpg",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "2027/28 学年，按资助和修读模式分档",
+      "claims": [
+        "全日制无津贴每年 99,000 港元，有津贴全日制或兼读每年 49,500 港元。"
+      ],
+      "knownIssues": [],
+      "originalUrl": "https://www.polyu.edu.hk/study/pg/research-postgraduate/tuition-fee-and-registration-fee-rpg",
+      "retrievedUrl": "https://www.polyu.edu.hk/study/pg/research-postgraduate/tuition-fee-and-registration-fee-rpg",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "33b3342eb6c66da463788b09d69a508e280d3d7c3dde316abd0fc122884593c1"
+    },
+    {
+      "id": "review-cityu-main-20261227",
+      "title": "港城大 · 研究学位申请流程",
+      "url": "https://www.cb.cityu.edu.hk/pg/research-degree-programmes/steps-and-procedures",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "仅适用于大学公布的 2027/28 主轮",
+      "claims": [
+        "香港时间 2026-12-01 23:59 主轮截止。全年接收申请，逾主轮只在有学额时考虑。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "7bb6ff4ade91e65a9eb0ecaef20d1fe59cddcc309c8cde7ae90e78aa09260f70"
+    },
+    {
+      "id": "review-cityu-entrance-20261227",
+      "title": "港城大 · 研究学位最低入学条件",
+      "url": "https://www.cb.cityu.edu.hk/en/pg/research-degree-programmes/entrance-requirements",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "校级学历和英语要求，具体学系仍须另核",
+      "claims": [
+        "MPhil 通常须相关一等或二等荣誉学士或认可同等资格。PhD 有校内 MPhil 转读、研究型高等学位、硕士、一等荣誉学士等路径。",
+        "非英语授课背景通常须 IELTS 6.5 或 TOEFL iBT 79（2026-01-21 前）或 4.5（自该日起），也可提供其他等同资格。院系可另设条件。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "7bb6ff4ade91e65a9eb0ecaef20d1fe59cddcc309c8cde7ae90e78aa09260f70"
+    },
+    {
+      "id": "review-cityu-application-20261227",
+      "title": "港城大 · 研究学位申请费",
+      "url": "https://www.cb.cityu.edu.hk/pg/research-degree-programmes/apply-now",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "仅为 2026/27 网上申请的过往标准",
+      "claims": [
+        "2026/27 研究学位申请费为 500 港元，不可退款或转让。不同于专业博士。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "7bb6ff4ade91e65a9eb0ecaef20d1fe59cddcc309c8cde7ae90e78aa09260f70"
+    },
+    {
+      "id": "review-cityu-pgs-20261227",
+      "title": "港城大 · 研究生助学金及学费",
+      "url": "https://www.cb.cityu.edu.hk/en/pg/research-degree-programmes/scholarships-financial-aid-and-fees",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "仅为 2026/27 校级标准",
+      "claims": [
+        "合资格的政府资助全日制新生获同步考虑，按表现评选。基础月额 19,100 港元，通过资格考试的博士提高至 19,600 港元。",
+        "2026/27 全日制 UGC 资助每年 46,992 港元。院校支持自费或本地直接自费 93,984 港元，非本地直接自费 190,000 港元。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "7bb6ff4ade91e65a9eb0ecaef20d1fe59cddcc309c8cde7ae90e78aa09260f70"
+    },
+    {
+      "id": "review-sz-ai-20261227",
+      "title": "港中深人工智能学院 · 申请与研究组",
+      "url": "https://sai.cuhk.edu.cn/en/node/35",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "2027 年春、秋入学及申请材料",
+      "claims": [
+        "春季 2026-10-31 截止，秋季 2027-06-30 截止。滚动录取，额满提前关闭。部分研究组只招 MPhil。",
+        "内地申请人须用身份证。提交后系统自动联系两位推荐人，须交齐材料、缴清 600 元才进入审理。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "287c9cbb87fb79577670e36737760fafe2977777cde805e27329bc0fbef03324"
+    },
+    {
+      "id": "review-sz-ai-fees-20261227",
+      "title": "港中深人工智能学院 · 博士奖学金与 2027 入学学费",
+      "url": "https://sai.cuhk.edu.cn/node/35",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "仅限博士资助方案，不推断 MPhil 收费",
+      "claims": [
+        "2027 入学博士全额学费奖学金对应每年人民币 162,000 元，半额学费奖学金为 81,000 元。",
+        "校长或院长奖学金提供全额学费及每年 180,000 元生活费，获奖学期须承担每周不超过 10 小时的助教或助研工作。录取委员会自动评定。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "8aa55dfc5b0fe8a195ba69f500d7de4a1824d8dd888709b596d30d260980ae43"
+    },
+    {
+      "id": "review-sz-sme-20261227",
+      "title": "港中深经管学院 · 2027 秋季博士项目招生",
+      "url": "https://sme.cuhk.edu.cn/article/3684",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "学院公布的六个博士项目",
+      "claims": [
+        "金融、经济、会计、市场、信息管理与商业分析、管理博士申请期为 2026-11-01 至 2027-04-15。多数项目滚动录取。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "c2f86513d87905e81faeab9bf5a66235f1a824ee7bfe970967458fa6052e3038"
+    },
+    {
+      "id": "review-sz-sse-20261227",
+      "title": "港中深理工学院 · 春秋两季硕博招生",
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/en/article/304",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "理工学院通知，含联合培养的生物医学工程",
+      "claims": [
+        "理工学院列春季 2026-10-15 截止、秋季 2027-05-31 截止。生物医学工程另有医学院申请时间。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "afebbcbf4af9f12f5885f4cf4e40e1728e1f258f7aba5a6c865487daa848060d"
+    },
+    {
+      "id": "review-sz-sse-cie-20261227",
+      "title": "港中深理工学院 · 计算机与信息工程",
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/en/program/CIE",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "项目页公布的入学时间、学费与奖助条件",
+      "claims": [
+        "春季截止 2026-10-15，秋季截止 2027-05-31。2027 年起年学费为人民币 162,000 元。",
+        "校长奖学金列税后生活津贴每年人民币 180,000 元。前四个学期完成四份助教工作量，暑期计一学期，按年复核。学院还设分档学费减免，按表现择优评定，无须单独申请。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "afebbcbf4af9f12f5885f4cf4e40e1728e1f258f7aba5a6c865487daa848060d"
+    },
+    {
+      "id": "review-sz-sse-mat-20261227",
+      "title": "港中深理工学院 · 数学",
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/program/MAT",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "项目页公布的入学时间、学费与奖助条件",
+      "claims": [
+        "春季截止 2026-10-15，秋季截止 2027-05-31。2027 年起年学费为人民币 162,000 元。",
+        "校长奖学金列税后生活津贴每年人民币 180,000 元。正常修读期内须担任至少四个学期的助教，含暑期学期。学院还设分档学费减免，按表现择优评定，无须单独申请。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "afebbcbf4af9f12f5885f4cf4e40e1728e1f258f7aba5a6c865487daa848060d"
+    },
+    {
+      "id": "review-sz-sse-phy-20261227",
+      "title": "港中深理工学院 · 物理学",
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/program/PHY",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "项目页公布的入学时间、学费与奖助条件",
+      "claims": [
+        "春季截止 2026-10-15，秋季截止 2027-05-31。2027 年起年学费为人民币 162,000 元。",
+        "校长奖学金列税后生活津贴每年人民币 180,000 元。正常修读期内须担任至少四个学期的助教，含暑期学期。学院还设分档学费减免，按表现择优评定，无须单独申请。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "afebbcbf4af9f12f5885f4cf4e40e1728e1f258f7aba5a6c865487daa848060d"
+    },
+    {
+      "id": "review-sz-sse-ene-20261227",
+      "title": "港中深理工学院 · 能源科学与工程",
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/program/ENE",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "项目页公布的入学时间、学费与奖助条件",
+      "claims": [
+        "春季截止 2026-10-15，秋季截止 2027-05-31。2027 年起年学费为人民币 162,000 元。",
+        "校长奖学金列税后生活津贴每年人民币 180,000 元。正常修读期内须担任至少四个学期的助教，含暑期学期。学院还设分档学费减免，按表现择优评定，无须单独申请。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "afebbcbf4af9f12f5885f4cf4e40e1728e1f258f7aba5a6c865487daa848060d"
+    },
+    {
+      "id": "review-sz-sse-mse-20261227",
+      "title": "港中深理工学院 · 材料科学与工程",
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/program/MSE",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "项目页公布的入学时间、学费与奖助条件",
+      "claims": [
+        "春季截止 2026-10-15，秋季截止 2027-05-31。2027 年起年学费为人民币 162,000 元。",
+        "校长奖学金列税后生活津贴每年人民币 180,000 元。正常修读期内须担任至少四个学期的助教，含暑期学期。学院还设分档学费减免，按表现择优评定，无须单独申请。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "afebbcbf4af9f12f5885f4cf4e40e1728e1f258f7aba5a6c865487daa848060d"
+    },
+    {
+      "id": "review-sz-sse-chm-20261227",
+      "title": "港中深理工学院 · 化学",
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/program/CHM",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "项目页公布的入学时间、学费与奖助条件",
+      "claims": [
+        "春季截止 2026-10-15，秋季截止 2027-05-31。2027 年起年学费为人民币 162,000 元。",
+        "校长奖学金列税后生活津贴每年人民币 180,000 元。正常修读期内须担任至少四个学期的助教，含暑期学期。学院还设分档学费减免，按表现择优评定，无须单独申请。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "afebbcbf4af9f12f5885f4cf4e40e1728e1f258f7aba5a6c865487daa848060d"
+    },
+    {
+      "id": "review-sz-med-biology-20261227",
+      "title": "港中深医学院 · 生物科学",
+      "url": "https://medpg.cuhk.edu.cn/node/25",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "医学院 2027 秋季入学与博士奖学金",
+      "claims": [
+        "医学院秋季申请期 2026-09-30 至 2027-04-15。校长奖学金面向获选博士生，税后生活补贴每年人民币 180,000 元，须兼任四个学期助教。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "c927aad47ea1fbaa72e5958e9eb839bee4f464fcd952035ede58e91033a050ed"
+    },
+    {
+      "id": "review-sz-med-biomedinfo-20261227",
+      "title": "港中深医学院 · 计算生物与医学信息学",
+      "url": "https://medpg.cuhk.edu.cn/node/109",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "医学院 2027 秋季入学与博士奖学金",
+      "claims": [
+        "医学院秋季申请期 2026-09-30 至 2027-04-15。校长奖学金面向获选博士生，税后生活补贴每年人民币 180,000 元，须兼任四个学期助教。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "c927aad47ea1fbaa72e5958e9eb839bee4f464fcd952035ede58e91033a050ed"
+    },
+    {
+      "id": "review-sz-med-clinical-20261227",
+      "title": "港中深医学院 · 临床医学",
+      "url": "https://medpg.cuhk.edu.cn/en/node/117",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "医学院 2027 秋季入学与博士奖学金",
+      "claims": [
+        "医学院秋季申请期 2026-09-30 至 2027-04-15。校长奖学金面向获选博士生，税后生活补贴每年人民币 180,000 元，须兼任四个学期助教。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "c927aad47ea1fbaa72e5958e9eb839bee4f464fcd952035ede58e91033a050ed"
+    },
+    {
+      "id": "review-sz-med-epi-20261227",
+      "title": "港中深医学院 · 流行病学与生物统计学",
+      "url": "https://medpg.cuhk.edu.cn/en/node/108",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "医学院 2027 秋季入学与博士奖学金",
+      "claims": [
+        "医学院秋季申请期 2026-09-30 至 2027-04-15。校长奖学金面向获选博士生，税后生活补贴每年人民币 180,000 元，须兼任四个学期助教。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "c927aad47ea1fbaa72e5958e9eb839bee4f464fcd952035ede58e91033a050ed"
+    },
+    {
+      "id": "review-sz-med-pharmacology-20261227",
+      "title": "港中深医学院 · 药理学",
+      "url": "https://medpg.cuhk.edu.cn/node/110",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "医学院 2027 秋季入学与博士奖学金",
+      "claims": [
+        "医学院秋季申请期 2026-09-30 至 2027-04-15。校长奖学金面向获选博士生，税后生活补贴每年人民币 180,000 元，须兼任四个学期助教。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "c927aad47ea1fbaa72e5958e9eb839bee4f464fcd952035ede58e91033a050ed"
+    },
+    {
+      "id": "review-sz-med-bme-20261227",
+      "title": "港中深医学院 · 生物医学工程",
+      "url": "https://medpg.cuhk.edu.cn/en/node/32",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "医学院 2027 秋季入学与博士奖学金",
+      "claims": [
+        "医学院秋季申请期 2026-09-30 至 2027-04-15。校长奖学金面向获选博士生，税后生活补贴每年人民币 180,000 元，须兼任四个学期助教。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "c927aad47ea1fbaa72e5958e9eb839bee4f464fcd952035ede58e91033a050ed"
+    },
+    {
+      "id": "review-sz-sds-cs-20261227",
+      "title": "港中深数据科学学院 · 计算机科学",
+      "url": "https://sds.cuhk.edu.cn/en/phd-programmes-CSE/applications",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "项目申请时间",
+      "claims": [
+        "2027 入学申请截止日期为 2027-05-31，滚动录取。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "854261b63aba2bcb303f23bffb32b126821c79002635625023074874ba4a4b38"
+    },
+    {
+      "id": "review-sz-sds-ds-20261227",
+      "title": "港中深数据科学学院 · 数据科学",
+      "url": "https://sds.cuhk.edu.cn/en/node/365",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "项目申请时间",
+      "claims": [
+        "2027 入学申请截止日期为 2027-05-31，滚动录取。"
+      ],
+      "knownIssues": [
+        "通过网页阅读工具读取公开正文。此次直接请求未获取该页正文，访问时可能需重新从学校入口导航。"
+      ],
+      "readMethod": "web_reader",
+      "receiptKind": "web_reader_returned_text",
+      "receiptScope": "batched_tool_response",
+      "readReceiptSha256": "854261b63aba2bcb303f23bffb32b126821c79002635625023074874ba4a4b38"
+    },
+    {
+      "id": "review-gz-timeline-20261227",
+      "title": "港科广研究生院 · 春秋入学安排",
+      "url": "https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application/admission-timeline",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "按申请人身份与学期区分博士申请",
+      "claims": [
+        "2026/27 春季国际、中国申请者分别于 2026-12-04、2026-12-25 截止。",
+        "2027/28 秋季博士国际申请者截止 2027-06-15，中国申请者截止 2027-07-15，均为 UTC+8 的 23:59。按项目滚动发录取，红鸟硕士另行安排。"
+      ],
+      "knownIssues": [],
+      "originalUrl": "https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application/admission-timeline",
+      "retrievedUrl": "https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application/admission-timeline",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "559d85b8de09637f425c4c6e99e071b65f4abafb8229838406b5425047e536aa"
+    },
+    {
+      "id": "review-gz-fees-20261227",
+      "title": "港科广研究生院 · 申请费、学费与 PGS",
+      "url": "https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application/scholarships-fees",
+      "checkedAt": "2026-12-27",
+      "evidenceLevel": "official_verified_page_scoped",
+      "scope": "广州校区研究学位",
+      "claims": [
+        "MPhil 或 PhD 申请费 150 元。全日制博士 PGS 每月 15,000 元，最长四年。",
+        "获 PGS 的全日制研究生自 2027/28 入学起每学年 60,000 元。自费全日制及非全日制列每学年 150,000 元，未单列适用入学年。"
+      ],
+      "knownIssues": [],
+      "originalUrl": "https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application/scholarships-fees",
+      "retrievedUrl": "https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application/scholarships-fees",
+      "readMethod": "anonymous_HTTP",
+      "bodySha256": "054352e9928252d36588a026bb7c8a17cdae0b0180a7d8783b2a79babcdd4132"
+    }
+  ],
+  "updates": [
+    {
+      "universityId": "hku",
+      "programIds": [
+        "hku-cs-rpg",
+        "hku-saas-rpg",
+        "hku-dase-rpg",
+        "hku-mechanical-rpg",
+        "hku-earth-rpg",
+        "hku-math-rpg",
+        "hku-civil-rpg-2027",
+        "hku-ece-rpg-2027",
+        "hku-mse-rpg-2027",
+        "hku-chemistry-rpg-2027",
+        "hku-physics-rpg-2027",
+        "hku-biosciences-rpg-2027",
+        "hku-medicine-rpg-2027",
+        "hku-socsc-rpg-2027",
+        "hku-education-rpg-2027",
+        "hku-architecture-rpg-2027",
+        "hku-dentistry-rpg-2027",
+        "hku-arts-rpg-2027"
+      ],
+      "sourceIds": [
+        "review-hku-rounds-20261227"
+      ],
+      "requirements": [
+        {
+          "label": "补录先确认余位",
+          "text": "港大研究院只在主轮后仍有学额时考虑补录。院系可能在截止日前开始审理。",
+          "action": "向院系确认本轮是否接受申请，再核对网申状态和材料提交时间。",
+          "sourceIds": [
+            "review-hku-rounds-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "hku",
+      "programIds": [
+        "hku-cds-early-2027"
+      ],
+      "sourceIds": [
+        "review-hku-cds-20261227"
+      ],
+      "requirements": [
+        {
+          "label": "提前轮材料存档",
+          "text": "第二轮已截止。该轮要求英文简历及按优先顺序排列的三个研究方向，可附研究陈述。成绩单、排名、英语证明和学术获奖等材料尽量用英文。",
+          "action": "改申常规轮时重新核对材料。仅提前申请阶段允许暂不提供正式托福或雅思成绩。",
+          "sourceIds": [
+            "review-hku-cds-20261227"
+          ]
+        }
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-early-pgs",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 19135,
+              "currency": "HKD",
+              "unit": "month",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "已结束的提前申请，仅供参考"
+            },
+            {
+              "value": 13500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "该轮会议及科研差旅补助上限"
+            }
+          ],
+          "label": "已结束提前轮的资助参考",
+          "text": "当时列出的 PGS 面向合资格申请人，MPhil 两年、PhD 四年。差旅补助为另列的年度上限。",
+          "action": "申请其他轮次时重新确认资助细则和个人获批结果。",
+          "sourceIds": [
+            "review-hku-cds-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "hku",
+      "programIds": [
+        "hku-cs-rpg",
+        "hku-saas-rpg",
+        "hku-dase-rpg",
+        "hku-mechanical-rpg",
+        "hku-earth-rpg",
+        "hku-math-rpg",
+        "hku-civil-rpg-2027",
+        "hku-ece-rpg-2027",
+        "hku-mse-rpg-2027",
+        "hku-chemistry-rpg-2027",
+        "hku-physics-rpg-2027",
+        "hku-biosciences-rpg-2027",
+        "hku-business-phd-2027",
+        "hku-law-mphil-2027",
+        "hku-law-phd-2027",
+        "hku-medicine-rpg-2027",
+        "hku-socsc-rpg-2027",
+        "hku-education-rpg-2027",
+        "hku-architecture-rpg-2027",
+        "hku-dentistry-rpg-2027",
+        "hku-arts-rpg-2027"
+      ],
+      "sourceIds": [
+        "review-hku-pgs-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-pgs",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 19135,
+              "currency": "HKD",
+              "unit": "month",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "2026-09-01 起基础档，入学时复核"
+            }
+          ],
+          "label": "研究院 PGS 基础档",
+          "text": "全日制硕博通常须有二级甲等荣誉或同等以上学士学位。评定还取决于经费和进度，HKU-PS、HKPFS 另有安排。",
+          "action": "确认录取通知中的奖励类别和续领条件。",
+          "sourceIds": [
+            "review-hku-pgs-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "hku",
+      "programIds": [
+        "hku-cs-rpg",
+        "hku-saas-rpg",
+        "hku-dase-rpg",
+        "hku-mechanical-rpg",
+        "hku-earth-rpg",
+        "hku-math-rpg",
+        "hku-civil-rpg-2027",
+        "hku-ece-rpg-2027",
+        "hku-mse-rpg-2027",
+        "hku-chemistry-rpg-2027",
+        "hku-physics-rpg-2027",
+        "hku-biosciences-rpg-2027",
+        "hku-business-phd-2027",
+        "hku-law-phd-2027",
+        "hku-medicine-rpg-2027",
+        "hku-socsc-rpg-2027",
+        "hku-education-rpg-2027",
+        "hku-architecture-rpg-2027",
+        "hku-dentistry-rpg-2027",
+        "hku-arts-rpg-2027"
+      ],
+      "sourceIds": [
+        "review-hku-pgs-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-pgs-confirmed",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 19655,
+              "currency": "HKD",
+              "unit": "month",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "2026-09-01 起提高档，不与基础档相加"
+            }
+          ],
+          "label": "博士候选资格确认后的 PGS",
+          "text": "博士候选资格完全确认后，从次月起按提高档计发，替代基础档。",
+          "action": "按正式确认日期核对生效月份。",
+          "sourceIds": [
+            "review-hku-pgs-20261227"
+          ],
+          "degrees": [
+            "PhD"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "hku",
+      "programIds": [
+        "hku-saas-rpg"
+      ],
+      "sourceIds": [
+        "review-hku-fees-20261227"
+      ],
+      "financeReplacements": [
+        {
+          "before": {
+            "id": "hku-saas-reference-tuition",
+            "kind": "tuition",
+            "label": "这里列的是2026/27旧学费",
+            "text": "本页仅列2026/27：全日制每年HK$47,000，兼读每年HK$63,000，分两期缴付。2027/28金额本轮未核实；全日制有资格获考虑资助不等于已经获批，也不能先抵扣学费。",
+            "action": "核对统计与精算研究学位入学年度、修读模式的实际学费及资助结果",
+            "sourceIds": [
+              "hku-saas-programme-20261027"
+            ],
+            "rates": [
+              {
+                "value": 47000,
+                "currency": "HKD",
+                "unit": "year",
+                "basis": "academic_year",
+                "cycle": "2026/27",
+                "condition": "全日制；本页旧年度"
+              },
+              {
+                "value": 63000,
+                "currency": "HKD",
+                "unit": "year",
+                "basis": "academic_year",
+                "cycle": "2026/27",
+                "condition": "兼读；本页旧年度"
+              }
+            ]
+          },
+          "after": {
+            "id": "hku-saas-reference-tuition",
+            "kind": "tuition",
+            "label": "这里列的是2026/27旧学费",
+            "text": "系页仅列 2026/27 的全日制与兼读学费。2027/28 全日制学费见研究院新表，兼读当期金额仍待核。",
+            "action": "核对统计与精算研究学位入学年度、修读模式的实际学费及资助结果",
+            "sourceIds": [
+              "hku-saas-programme-20261027",
+              "review-hku-fees-20261227"
+            ],
+            "rates": [
+              {
+                "value": 47000,
+                "currency": "HKD",
+                "unit": "year",
+                "basis": "academic_year",
+                "cycle": "2026/27",
+                "condition": "全日制；本页旧年度"
+              },
+              {
+                "value": 63000,
+                "currency": "HKD",
+                "unit": "year",
+                "basis": "academic_year",
+                "cycle": "2026/27",
+                "condition": "兼读；本页旧年度"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "universityId": "hku",
+      "programIds": [
+        "hku-saas-rpg"
+      ],
+      "sourceIds": [
+        "review-hku-fees-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-tuition",
+          "kind": "tuition",
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "全日制"
+            }
+          ],
+          "label": "研究院全日制学费",
+          "text": "2027/28 学年全日制研究学位适用。",
+          "action": "按修读模式核对最新费用。",
+          "sourceIds": [
+            "review-hku-fees-20261227"
+          ]
+        },
+        {
+          "id": "review-20261227-application",
+          "kind": "application_fee",
+          "rates": [
+            {
+              "value": 780,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "网上申请"
+            }
+          ],
+          "label": "网申费用",
+          "text": "研究院公布网上申请费 780 港元。",
+          "action": "提交前以网申金额为准。",
+          "sourceIds": [
+            "review-hku-fees-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cuhk",
+      "programIds": [
+        "cuhk-cse-rpg"
+      ],
+      "sourceIds": [
+        "review-cuhk-cse-20261227"
+      ],
+      "requirements": [
+        {
+          "label": "系内系统必交的三份材料",
+          "text": "截止前须在 CSE 系内系统上传简历、最新成绩单及班级排名证明。缺其中一项将不获考虑。",
+          "action": "逐份核实上传状态。第二轮暂定 1 月 25 日当周发邀请，2 月 18 至 19 日面试，以正式通知为准。",
+          "sourceIds": [
+            "review-cuhk-cse-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cuhk",
+      "programIds": [
+        "cuhk-statistics-rpg",
+        "cuhk-chemistry-rpg",
+        "cuhk-ees-rpg",
+        "cuhk-physics-rpg-2027",
+        "cuhk-ee-rpg-2027",
+        "cuhk-ie-rpg-2027",
+        "cuhk-mae-rpg-2027",
+        "cuhk-math-rpg-2027",
+        "cuhk-mse-rpg-2027",
+        "cuhk-architecture-rpg-2027",
+        "cuhk-biochemistry-rpg-2027",
+        "cuhk-biology-rpg-2027",
+        "cuhk-cmb-rpg-2027",
+        "cuhk-envsci-rpg-2027",
+        "cuhk-fns-rpg-2027",
+        "cuhk-mbt-rpg-2027",
+        "cuhk-biomedsci-rpg-2027",
+        "cuhk-transgenomics-rpg-2027",
+        "cuhk-publichealth-rpg-2027",
+        "cuhk-nursing-rpg-2027",
+        "cuhk-ent-rpg-2027",
+        "cuhk-dot-rpg-2027",
+        "cuhk-finance-rpg-2027",
+        "cuhk-accountancy-rpg-2027",
+        "cuhk-management-rpg-2027",
+        "cuhk-marketing-rpg-2027",
+        "cuhk-esgs-rpg-2027",
+        "cuhk-econ-rpg-2027",
+        "cuhk-grm-rpg-2027",
+        "cuhk-psychology-rpg-2027",
+        "cuhk-sociology-rpg-2027",
+        "cuhk-education-phd-2027",
+        "cuhk-law-mphil-2027",
+        "cuhk-law-phd-2027",
+        "cuhk-gpa-rpg-2027",
+        "cuhk-swk-rpg-2027",
+        "cuhk-linguistics-rpg-2027",
+        "cuhk-comm-mphil-2027",
+        "cuhk-comm-phd-2027",
+        "cuhk-gdrs-rpg-2027",
+        "cuhk-iop-phd-2027",
+        "cuhk-clinpsy-phd-2027",
+        "cuhk-culs-rpg-2027",
+        "cuhk-rels-rpg-2027",
+        "cuhk-chart-rpg-2027",
+        "cuhk-jpn-rpg-2027"
+      ],
+      "sourceIds": [
+        "review-cuhk-pgs-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-pgs",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 229200,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2026/27",
+              "basis": "academic_year",
+              "condition": "仅限 2026/27 学年"
+            }
+          ],
+          "label": "2026/27 研究生助学金参考",
+          "text": "适用于合资格的全日制研究型硕博，通常在正常修读期发放。研究院列出的年额仅适用于 2026/27。",
+          "action": "核对录取通知中的评定结果及入学年度金额。",
+          "sourceIds": [
+            "review-cuhk-pgs-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cuhk",
+      "programIds": [
+        "cuhk-chemistry-rpg",
+        "cuhk-ees-rpg"
+      ],
+      "sourceIds": [
+        "review-cuhk-fees-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-application",
+          "kind": "application_fee",
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "每个研究学位项目"
+            }
+          ],
+          "label": "校级申请费",
+          "text": "每个研究学位项目单独收费。",
+          "action": "逐项核对申请费和付款状态。",
+          "sourceIds": [
+            "review-cuhk-fees-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cuhk",
+      "programIds": [
+        "cuhk-physics-rpg-2027"
+      ],
+      "sourceIds": [
+        "review-cuhk-fees-20261227"
+      ],
+      "financeReplacements": [
+        {
+          "before": {
+            "id": "cuhk-physics-application-fee",
+            "kind": "application_fee",
+            "label": "申请费",
+            "rates": [],
+            "text": "申请费500港元。",
+            "action": "在正式申请系统核对付款安排。",
+            "sourceIds": [
+              "cuhk-physics-20261111-programme"
+            ]
+          },
+          "after": {
+            "id": "cuhk-physics-application-fee",
+            "kind": "application_fee",
+            "label": "申请费",
+            "rates": [
+              {
+                "value": 500,
+                "currency": "HKD",
+                "unit": "application",
+                "cycle": null,
+                "basis": "page_reference",
+                "condition": "每个研究学位项目"
+              }
+            ],
+            "text": "申请费500港元。",
+            "action": "在正式申请系统核对付款安排。",
+            "sourceIds": [
+              "cuhk-physics-20261111-programme",
+              "review-cuhk-fees-20261227"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "universityId": "hkust",
+      "programIds": [
+        "hkust-om-rpg-2027"
+      ],
+      "sourceIds": [
+        "review-hkust-om-20261227"
+      ]
+    },
+    {
+      "universityId": "hkust",
+      "programIds": [
+        "hkust-sosc-rpg-2027"
+      ],
+      "sourceIds": [
+        "review-hkust-sosc-20261227"
+      ]
+    },
+    {
+      "universityId": "hkust",
+      "programIds": [
+        "hkust-mark-rpg-2027"
+      ],
+      "sourceIds": [
+        "review-hkust-mark-20261227"
+      ]
+    },
+    {
+      "universityId": "hkust",
+      "programIds": [
+        "hkust-math-rpg",
+        "hkust-fina-rpg",
+        "hkust-is-rpg",
+        "hkust-cbme-rpg",
+        "hkust-bien-rpg",
+        "hkust-chemistry-rpg",
+        "hkust-ieda-rpg",
+        "hkust-civl-rpg",
+        "hkust-evng-rpg"
+      ],
+      "sourceIds": [
+        "review-hkust-tuition-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-tuition",
+          "kind": "tuition",
+          "rates": [
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "全日制及兼读"
+            },
+            {
+              "value": 47000,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": "2026/27",
+              "basis": "academic_year",
+              "condition": "全日制及兼读"
+            }
+          ],
+          "label": "香港校区研究学位学费",
+          "text": "全日制及兼读的年学费相同，按实际修读学年计收。",
+          "action": "核对每年适用的费用及入学通知。",
+          "sourceIds": [
+            "review-hkust-tuition-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "hkust",
+      "programIds": [
+        "hkust-amc-rpg-2027"
+      ],
+      "sourceIds": [
+        "review-hkust-amc-20261227"
+      ],
+      "financeReplacements": [
+        {
+          "before": {
+            "id": "hkust-amc-application-fee",
+            "kind": "application_fee",
+            "label": "申请费",
+            "text": "180 港元。",
+            "action": "在申请系统核对付款。",
+            "sourceIds": [
+              "hkust-amc-2027-catalog"
+            ],
+            "rates": []
+          },
+          "after": {
+            "id": "hkust-amc-application-fee",
+            "kind": "application_fee",
+            "label": "申请费",
+            "text": "180 港元。",
+            "action": "在申请系统核对付款。",
+            "sourceIds": [
+              "hkust-amc-2027-catalog",
+              "review-hkust-amc-20261227"
+            ],
+            "rates": [
+              {
+                "value": 180,
+                "currency": "HKD",
+                "unit": "application",
+                "cycle": "2027/28",
+                "basis": "intake",
+                "condition": "2027/28 项目页"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "universityId": "hkust",
+      "programIds": [
+        "hkust-hk-cse-rpg",
+        "hkust-hk-ece-rpg",
+        "hkust-math-rpg",
+        "hkust-fina-rpg",
+        "hkust-is-rpg",
+        "hkust-cbme-rpg",
+        "hkust-bien-rpg",
+        "hkust-chemistry-rpg",
+        "hkust-ieda-rpg",
+        "hkust-civl-rpg",
+        "hkust-evng-rpg",
+        "hkust-mes-rpg-2027",
+        "hkust-amc-rpg-2027",
+        "hkust-life-science-rpg-2027",
+        "hkust-iip-rpg-2027",
+        "hkust-isd-rpg-2027",
+        "hkust-mech-rpg-2027",
+        "hkust-aes-rpg-2027",
+        "hkust-espm-rpg-2027",
+        "hkust-acct-rpg-2027",
+        "hkust-econ-rpg-2027",
+        "hkust-mark-rpg-2027",
+        "hkust-mgmt-rpg-2027",
+        "hkust-om-rpg-2027",
+        "hkust-huma-rpg-2027",
+        "hkust-sosc-rpg-2027"
+      ],
+      "sourceIds": [
+        "review-hkust-pgs-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-pgs",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 229620,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "香港校区全日制，获批后适用"
+            }
+          ],
+          "label": "香港校区 PGS 参考",
+          "text": "全日制 MPhil 最长两年，PhD 最长四年。校级网页未为此金额标明具体入学年。",
+          "action": "核对录取结果中的资助额度、年限及续领条件。",
+          "sourceIds": [
+            "review-hkust-pgs-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "polyu",
+      "programIds": [
+        "polyu-shtm-rpg-sept-2027"
+      ],
+      "sourceIds": [
+        "review-polyu-shtm-20261227"
+      ],
+      "requirements": [
+        {
+          "label": "核对学术简历和选题",
+          "text": "简历列明发表成果中的作者角色及期刊 JCR 分区，奖项附年份和颁发机构。学院优先考虑智慧旅游、绩效管理、旅游预测、政策规划等课题。",
+          "action": "逐项核查成果记录及证明，并说明课题与学院的研究方向如何对应。",
+          "sourceIds": [
+            "review-polyu-shtm-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "polyu",
+      "programIds": [
+        "polyu-cee-rpg-may-2027"
+      ],
+      "sourceIds": [
+        "review-polyu-cee-may-20261227"
+      ],
+      "deadlineNotice": "2027 年 5 月入学须先联系导师，学系要求 12 月底前交齐申请，校级目录列 1 月 31 日。请立即向学系确认，勿等到 1 月。"
+    },
+    {
+      "universityId": "polyu",
+      "programIds": [
+        "polyu-computing-rpg",
+        "polyu-ama-rpg",
+        "polyu-dsai-rpg",
+        "polyu-cee-rpg-route",
+        "polyu-sft-rpg-sept-2027",
+        "polyu-sd-rpg-sept-2027",
+        "polyu-so-rpg-sept-2027",
+        "polyu-shtm-rpg-sept-2027",
+        "polyu-chem-rpg-sept-2027",
+        "polyu-fsn-rpg-sept-2027",
+        "polyu-ls-rpg-sept-2027",
+        "polyu-pm-rpg-sept-2027",
+        "polyu-me-rpg-sept-2027",
+        "polyu-beee-rpg-sept-2027",
+        "polyu-eee-rpg-sept-2027",
+        "polyu-cmi-rpg-sept-2027",
+        "polyu-lsgs-rpg-sept-2027",
+        "polyu-aae-rpg-sept-2027",
+        "polyu-ise-rpg-sept-2027",
+        "polyu-cee-rpg-may-2027",
+        "polyu-best-rpg-sept-2027",
+        "polyu-hti-rpg-sept-2027",
+        "polyu-rs-rpg-sept-2027",
+        "polyu-sn-rpg-sept-2027",
+        "polyu-af-phd-sept-2027",
+        "polyu-lms-phd-sept-2027",
+        "polyu-mm-phd-sept-2027",
+        "polyu-apss-rpg-sept-2027",
+        "polyu-engl-phd-sept-2027",
+        "polyu-chc-rpg-sept-2027",
+        "polyu-lst-rpg-sept-2027",
+        "polyu-aih-rpg-sept-2027"
+      ],
+      "sourceIds": [
+        "review-polyu-prpgs-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-prpgs",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 230640,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "PRPgS 一般档，入学时复核"
+            }
+          ],
+          "label": "PRPgS 全日制资助参考",
+          "text": "递交 RPgAdmission 后同时获考虑，无须另交 PRPgS 申请。只可获其中一项计划，续领取决于进度和经费。",
+          "action": "核对获批计划和注册状态，不重复计算津贴。",
+          "sourceIds": [
+            "review-polyu-prpgs-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "polyu",
+      "programIds": [
+        "polyu-computing-rpg",
+        "polyu-ama-rpg",
+        "polyu-dsai-rpg",
+        "polyu-cee-rpg-route",
+        "polyu-sft-rpg-sept-2027",
+        "polyu-sd-rpg-sept-2027",
+        "polyu-so-rpg-sept-2027",
+        "polyu-shtm-rpg-sept-2027",
+        "polyu-chem-rpg-sept-2027",
+        "polyu-fsn-rpg-sept-2027",
+        "polyu-ls-rpg-sept-2027",
+        "polyu-pm-rpg-sept-2027",
+        "polyu-me-rpg-sept-2027",
+        "polyu-beee-rpg-sept-2027",
+        "polyu-eee-rpg-sept-2027",
+        "polyu-cmi-rpg-sept-2027",
+        "polyu-lsgs-rpg-sept-2027",
+        "polyu-aae-rpg-sept-2027",
+        "polyu-ise-rpg-sept-2027",
+        "polyu-cee-rpg-may-2027",
+        "polyu-best-rpg-sept-2027",
+        "polyu-hti-rpg-sept-2027",
+        "polyu-rs-rpg-sept-2027",
+        "polyu-sn-rpg-sept-2027",
+        "polyu-af-phd-sept-2027",
+        "polyu-lms-phd-sept-2027",
+        "polyu-mm-phd-sept-2027",
+        "polyu-apss-rpg-sept-2027",
+        "polyu-engl-phd-sept-2027",
+        "polyu-chc-rpg-sept-2027",
+        "polyu-lst-rpg-sept-2027",
+        "polyu-aih-rpg-sept-2027"
+      ],
+      "sourceIds": [
+        "review-polyu-prpgs-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-prpgs-confirmed",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 235920,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "仅已确认注册的博士"
+            }
+          ],
+          "label": "博士确认注册后 PRPgS 参考",
+          "text": "确认注册后适用的博士年津贴是替代一般档的金额。",
+          "action": "根据正式注册状态确认生效时间。",
+          "sourceIds": [
+            "review-polyu-prpgs-20261227"
+          ],
+          "degrees": [
+            "PhD"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "polyu",
+      "programIds": [
+        "polyu-computing-rpg"
+      ],
+      "sourceIds": [
+        "review-polyu-fee-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-application",
+          "kind": "application_fee",
+          "rates": [
+            {
+              "value": 600,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": "2027/28",
+              "basis": "intake",
+              "condition": "研究学位网上申请"
+            }
+          ],
+          "label": "校级研究学位申请费",
+          "text": "提交时须缴付，不退款或转让。",
+          "action": "按入学年度核对网上申请费。",
+          "sourceIds": [
+            "review-polyu-fee-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "polyu",
+      "programIds": [
+        "polyu-computing-rpg"
+      ],
+      "sourceIds": [
+        "review-polyu-tuition-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-tuition",
+          "kind": "tuition",
+          "rates": [
+            {
+              "value": 99000,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "全日制无津贴"
+            },
+            {
+              "value": 49500,
+              "currency": "HKD",
+              "unit": "academic_year",
+              "cycle": "2027/28",
+              "basis": "academic_year",
+              "condition": "全日制有津贴或兼读"
+            }
+          ],
+          "label": "校级学费按是否有津贴区分",
+          "text": "全日制须先区分是否获批津贴。申请兼读时还须核实项目是否提供该模式。",
+          "action": "按录取信确认修读模式、津贴和学费档位，勿叠加计算。",
+          "sourceIds": [
+            "review-polyu-tuition-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cityu",
+      "programIds": [
+        "cityu-cs-rpg",
+        "cityu-ee-phd-route",
+        "cityu-ds-phd-2027",
+        "cityu-mne-rpg-2027",
+        "cityu-mse-rpg-2027",
+        "cityu-ace-rpg-2027",
+        "cityu-sye-rpg-2027",
+        "cityu-phy-rpg-2027",
+        "cityu-chem-rpg-2027",
+        "cityu-ma-rpg-2027",
+        "cityu-see-rpg-2027",
+        "cityu-bme-rpg-2027"
+      ],
+      "sourceIds": [
+        "review-cityu-main-20261227"
+      ]
+    },
+    {
+      "universityId": "cityu",
+      "programIds": [
+        "cityu-neuro-rpg",
+        "cityu-bios-rpg"
+      ],
+      "sourceIds": [
+        "review-cityu-entrance-20261227"
+      ],
+      "requirements": [
+        {
+          "label": "校级 MPhil 学历门槛",
+          "text": "通常须具认可大学的相关一等或二等荣誉学士学位，或获认可的同等资格。",
+          "action": "向学系核对专业背景及当期附加条件。",
+          "sourceIds": [
+            "review-cityu-entrance-20261227"
+          ],
+          "degrees": [
+            "MPhil"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cityu",
+      "programIds": [
+        "cityu-neuro-rpg",
+        "cityu-bios-rpg",
+        "cityu-ph-phd",
+        "cityu-vcs-phd",
+        "cityu-scm-phd"
+      ],
+      "sourceIds": [
+        "review-cityu-entrance-20261227"
+      ],
+      "requirements": [
+        {
+          "label": "校级 PhD 学历门槛",
+          "text": "可按校内 MPhil 转读、研究型高等学位、硕士学位、一等荣誉学士或获认可同等资格等路径申请。",
+          "action": "核实适用学历路径及学系当期要求。",
+          "sourceIds": [
+            "review-cityu-entrance-20261227"
+          ],
+          "degrees": [
+            "PhD"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cityu",
+      "programIds": [
+        "cityu-neuro-rpg",
+        "cityu-ph-phd",
+        "cityu-vcs-phd",
+        "cityu-scm-phd"
+      ],
+      "sourceIds": [
+        "review-cityu-entrance-20261227"
+      ],
+      "requirements": [
+        {
+          "label": "校级英语最低要求",
+          "text": "入学资格来自非英语授课院校时，校级最低要求为 IELTS 6.5，或 TOEFL iBT 79（2026-01-21 前考试）、4.5（自该日起），或认可同等资格。",
+          "action": "核对考试日期、成绩有效期及院系更高要求。招生年度和截止日仍待确认。",
+          "sourceIds": [
+            "review-cityu-entrance-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cityu",
+      "programIds": [
+        "cityu-ee-mphil-route",
+        "cityu-neuro-rpg",
+        "cityu-bios-rpg",
+        "cityu-ph-phd",
+        "cityu-vcs-phd",
+        "cityu-scm-phd"
+      ],
+      "sourceIds": [
+        "review-cityu-application-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-application",
+          "kind": "application_fee",
+          "rates": [
+            {
+              "value": 500,
+              "currency": "HKD",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "仅供参考，2026/27 研究学位网申"
+            }
+          ],
+          "label": "2026/27 申请费参考",
+          "text": "校级研究学位网申曾收 500 港元，不能退款或转让。目标项目招生年度和当期费用仍待核。",
+          "action": "提交前复核入学年度和实际付款金额。",
+          "sourceIds": [
+            "review-cityu-application-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cityu",
+      "programIds": [
+        "cityu-ee-mphil-route",
+        "cityu-neuro-rpg",
+        "cityu-bios-rpg",
+        "cityu-ph-phd",
+        "cityu-vcs-phd",
+        "cityu-scm-phd"
+      ],
+      "sourceIds": [
+        "review-cityu-pgs-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-tuition",
+          "kind": "tuition",
+          "rates": [
+            {
+              "value": 46992,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "2026/27 UGC 资助全日制"
+            },
+            {
+              "value": 93984,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "2026/27 院校支持自费或本地直接自费全日制"
+            },
+            {
+              "value": 190000,
+              "currency": "HKD",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "2026/27 非本地直接自费全日制"
+            }
+          ],
+          "label": "2026/27 全日制学费参考",
+          "text": "旧表按学额类别收费。院校支持自费与本地直接自费同档，非本地直接自费另计。招生年度未核。",
+          "action": "先向学校确认学额类别，再核对当期学费。",
+          "sourceIds": [
+            "review-cityu-pgs-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cityu",
+      "programIds": [
+        "cityu-cs-rpg",
+        "cityu-ee-phd-route",
+        "cityu-ee-mphil-route",
+        "cityu-ds-phd-2027",
+        "cityu-mne-rpg-2027",
+        "cityu-mse-rpg-2027",
+        "cityu-ace-rpg-2027",
+        "cityu-sye-rpg-2027",
+        "cityu-phy-rpg-2027",
+        "cityu-chem-rpg-2027",
+        "cityu-ma-rpg-2027",
+        "cityu-see-rpg-2027",
+        "cityu-bme-rpg-2027",
+        "cityu-bms-phd-2027",
+        "cityu-neuro-rpg",
+        "cityu-bios-rpg",
+        "cityu-ph-phd",
+        "cityu-vcs-phd",
+        "cityu-scm-phd",
+        "cityu-law-rpg-2027"
+      ],
+      "sourceIds": [
+        "review-cityu-pgs-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-pgs",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 19100,
+              "currency": "HKD",
+              "unit": "month",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "2026/27 政府资助全日制基础档"
+            }
+          ],
+          "label": "2026/27 校级助学金参考",
+          "text": "限政府资助学额。合资格全日制新生无须另申，按学业表现评定，通常逐年复核。入学年度标准另核。",
+          "action": "确认学额性质、正式获批结果、教学或研究职责及续领要求。",
+          "sourceIds": [
+            "review-cityu-pgs-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cityu",
+      "programIds": [
+        "cityu-cs-rpg",
+        "cityu-ee-phd-route",
+        "cityu-ds-phd-2027",
+        "cityu-mne-rpg-2027",
+        "cityu-mse-rpg-2027",
+        "cityu-ace-rpg-2027",
+        "cityu-sye-rpg-2027",
+        "cityu-phy-rpg-2027",
+        "cityu-chem-rpg-2027",
+        "cityu-ma-rpg-2027",
+        "cityu-see-rpg-2027",
+        "cityu-bme-rpg-2027",
+        "cityu-bms-phd-2027",
+        "cityu-neuro-rpg",
+        "cityu-bios-rpg",
+        "cityu-ph-phd",
+        "cityu-vcs-phd",
+        "cityu-scm-phd",
+        "cityu-law-rpg-2027"
+      ],
+      "sourceIds": [
+        "review-cityu-pgs-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-pgs-advanced",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 19600,
+              "currency": "HKD",
+              "unit": "month",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "2026/27 政府资助全日制博士通过 QE 后"
+            }
+          ],
+          "label": "2026/27 博士提高档参考",
+          "text": "通过资格考试的博士可按提高档计发，不与基础档叠加。",
+          "action": "按正式通知核对入学年金额和资格考试结果。",
+          "sourceIds": [
+            "review-cityu-pgs-20261227"
+          ],
+          "degrees": [
+            "PhD"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-ai-rpg"
+      ],
+      "sourceIds": [
+        "review-sz-ai-20261227"
+      ],
+      "requirements": [
+        {
+          "label": "核对身份、研究组和推荐信",
+          "text": "内地申请人应使用身份证。部分研究组只招 MPhil。系统在提交申请后才向推荐人发邮件，材料齐全且缴费后才进入审核。",
+          "action": "先核对研究组接收的学位，再跟进两封推荐信和缴费状态。滚动录取可能提前满额。",
+          "sourceIds": [
+            "review-sz-ai-20261227"
+          ]
+        }
+      ],
+      "deadlineNotice": "2027 秋季，教师个人页写 5 月 31 日，学院项目页写 6 月 30 日。请提前向学院复核，滚动录取可能提前满额。"
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-ai-rpg"
+      ],
+      "sourceIds": [
+        "review-sz-ai-fees-20261227"
+      ],
+      "financeReplacements": [
+        {
+          "before": {
+            "id": "cuhksz-ai-phd-support",
+            "kind": "studentship",
+            "label": "博士奖学金与助研助教",
+            "degrees": [
+              "PhD"
+            ],
+            "text": "奖学金/资助由招生委员会自动考虑，无须另行申请。页面含2026入学学费减免示例与每年18万元生活津贴说明，也列其他学费奖学金及助理岗位；不同方案、进度和职责条件需分别核对，不能叠加为统一收入。2027标准及个人获批结果未知。",
+            "action": "先看自己对应的奖项、入学年份和助理职责，再以正式资助通知核预算。",
+            "sourceIds": [
+              "cuhksz-sai-finance-20261027"
+            ],
+            "url": "https://sai.cuhk.edu.cn/en/node/35",
+            "rates": []
+          },
+          "after": {
+            "id": "cuhksz-ai-phd-support",
+            "kind": "studentship",
+            "label": "博士奖学金与助研助教",
+            "degrees": [
+              "PhD"
+            ],
+            "text": "2027 入学博士由招生委员会自动评定。校长或院长奖学金含全额学费和每年 18 万元生活费，获奖学期须承担每周不超过 10 小时的助教或助研工作。另有全额或半额学费奖学金及岗位津贴，不能叠加为统一收入。",
+            "action": "核对正式资助通知中的奖项、学费减免、职责和津贴。",
+            "sourceIds": [
+              "review-sz-ai-fees-20261227"
+            ],
+            "url": "https://sai.cuhk.edu.cn/en/node/35",
+            "rates": [
+              {
+                "value": 180000,
+                "currency": "CNY",
+                "unit": "year",
+                "cycle": null,
+                "basis": "page_reference",
+                "condition": "校长或院长奖学金生活费，获批后适用"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-ai-rpg"
+      ],
+      "sourceIds": [
+        "review-sz-ai-fees-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-tuition",
+          "kind": "tuition",
+          "rates": [
+            {
+              "value": 162000,
+              "currency": "CNY",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "intake",
+              "condition": "2027 入学博士，减免前"
+            }
+          ],
+          "label": "2027 入学博士学费",
+          "text": "学院奖学金说明列 2027 入学年学费为 16.2 万元，半额学费奖学金为每年 8.1 万元。个人获批情况另核。",
+          "action": "按资助通知核对实际学费和减免金额。",
+          "sourceIds": [
+            "review-sz-ai-fees-20261227"
+          ],
+          "degrees": [
+            "PhD"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-sme-finance-phd",
+        "cuhksz-sme-economics-phd",
+        "cuhksz-sme-accounting-phd",
+        "cuhksz-sme-marketing-phd",
+        "cuhksz-sme-management-phd",
+        "cuhksz-sme-imba-phd"
+      ],
+      "sourceIds": [
+        "review-sz-sme-20261227"
+      ]
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-sse-med-bme-rpg"
+      ],
+      "sourceIds": [
+        "review-sz-sse-20261227"
+      ],
+      "requirements": [
+        {
+          "label": "生物医学工程有两份时间表",
+          "text": "理工学院和医学院分别公布了秋季截止时间。联合开办项目须确认适用的日期。",
+          "action": "按拟申请的学院核对入口和截止日。向两院确认是否须分别提交。",
+          "sourceIds": [
+            "review-sz-sse-20261227"
+          ]
+        }
+      ],
+      "deadlineNotice": "2027 秋季，医学院项目页写 4 月 15 日，理工学院总通知写 5 月 31 日。请在较早日期前向两院确认适用截止日。"
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-sse-cie"
+      ],
+      "sourceIds": [
+        "review-sz-sse-cie-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-tuition",
+          "kind": "tuition",
+          "rates": [
+            {
+              "value": 162000,
+              "currency": "CNY",
+              "unit": "year",
+              "cycle": "2027/28",
+              "basis": "intake",
+              "condition": "2027 年起，秋季申请"
+            }
+          ],
+          "label": "理工学院 CIE 年学费",
+          "text": "项目页列自 2027 年起每年人民币 162,000 元。",
+          "action": "核对入学学期，并单独确认减免。",
+          "sourceIds": [
+            "review-sz-sse-cie-20261227"
+          ]
+        },
+        {
+          "id": "review-20261227-presidential",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 180000,
+              "currency": "CNY",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "校长奖学金税后生活津贴，择优评定"
+            }
+          ],
+          "label": "校长奖学金及学院学费资助",
+          "text": "校长奖学金列税后生活津贴。前四个学期完成四份助教工作量，暑期计一学期，按年复核。另有全额、半额或四分之一学费资助，按评审结果确定。",
+          "action": "无需另交奖学金申请。核实入学年资格、助教工作量及具体获批项目。",
+          "sourceIds": [
+            "review-sz-sse-cie-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-sse-mat-rpg"
+      ],
+      "sourceIds": [
+        "review-sz-sse-mat-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-presidential",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 180000,
+              "currency": "CNY",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "校长奖学金税后生活津贴，择优评定"
+            }
+          ],
+          "label": "校长奖学金及学院学费资助",
+          "text": "校长奖学金列税后生活津贴。正常修读期内须担任至少四个学期的助教，含暑期学期。另有全额、半额或四分之一学费资助，按评审结果确定。",
+          "action": "无需另交奖学金申请。核实入学年资格、助教工作量及具体获批项目。",
+          "sourceIds": [
+            "review-sz-sse-mat-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-sse-phy-rpg"
+      ],
+      "sourceIds": [
+        "review-sz-sse-phy-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-presidential",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 180000,
+              "currency": "CNY",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "校长奖学金税后生活津贴，择优评定"
+            }
+          ],
+          "label": "校长奖学金及学院学费资助",
+          "text": "校长奖学金列税后生活津贴。正常修读期内须担任至少四个学期的助教，含暑期学期。另有全额、半额或四分之一学费资助，按评审结果确定。",
+          "action": "无需另交奖学金申请。核实入学年资格、助教工作量及具体获批项目。",
+          "sourceIds": [
+            "review-sz-sse-phy-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-sse-ene-rpg"
+      ],
+      "sourceIds": [
+        "review-sz-sse-ene-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-presidential",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 180000,
+              "currency": "CNY",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "校长奖学金税后生活津贴，择优评定"
+            }
+          ],
+          "label": "校长奖学金及学院学费资助",
+          "text": "校长奖学金列税后生活津贴。正常修读期内须担任至少四个学期的助教，含暑期学期。另有全额、半额或四分之一学费资助，按评审结果确定。",
+          "action": "无需另交奖学金申请。核实入学年资格、助教工作量及具体获批项目。",
+          "sourceIds": [
+            "review-sz-sse-ene-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-sse-mse-rpg"
+      ],
+      "sourceIds": [
+        "review-sz-sse-mse-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-presidential",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 180000,
+              "currency": "CNY",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "校长奖学金税后生活津贴，择优评定"
+            }
+          ],
+          "label": "校长奖学金及学院学费资助",
+          "text": "校长奖学金列税后生活津贴。正常修读期内须担任至少四个学期的助教，含暑期学期。另有全额、半额或四分之一学费资助，按评审结果确定。",
+          "action": "无需另交奖学金申请。核实入学年资格、助教工作量及具体获批项目。",
+          "sourceIds": [
+            "review-sz-sse-mse-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-sse-chm-rpg"
+      ],
+      "sourceIds": [
+        "review-sz-sse-chm-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-presidential",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 180000,
+              "currency": "CNY",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "校长奖学金税后生活津贴，择优评定"
+            }
+          ],
+          "label": "校长奖学金及学院学费资助",
+          "text": "校长奖学金列税后生活津贴。正常修读期内须担任至少四个学期的助教，含暑期学期。另有全额、半额或四分之一学费资助，按评审结果确定。",
+          "action": "无需另交奖学金申请。核实入学年资格、助教工作量及具体获批项目。",
+          "sourceIds": [
+            "review-sz-sse-chm-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-med-biology-rpg"
+      ],
+      "sourceIds": [
+        "review-sz-med-biology-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-presidential",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 180000,
+              "currency": "CNY",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "校长奖学金税后生活补贴，择优评定"
+            }
+          ],
+          "label": "医学院博士奖学金参考",
+          "text": "医学院列出的校长奖学金面向入选的博士生，须在资助期间承担四个学期助教工作。",
+          "action": "核对录取学院、助教任务及正式奖学金通知。",
+          "sourceIds": [
+            "review-sz-med-biology-20261227"
+          ],
+          "degrees": [
+            "PhD"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-med-biomedinfo-rpg"
+      ],
+      "sourceIds": [
+        "review-sz-med-biomedinfo-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-presidential",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 180000,
+              "currency": "CNY",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "校长奖学金税后生活补贴，择优评定"
+            }
+          ],
+          "label": "医学院博士奖学金参考",
+          "text": "医学院列出的校长奖学金面向入选的博士生，须在资助期间承担四个学期助教工作。",
+          "action": "核对录取学院、助教任务及正式奖学金通知。",
+          "sourceIds": [
+            "review-sz-med-biomedinfo-20261227"
+          ],
+          "degrees": [
+            "PhD"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-med-clinical-rpg"
+      ],
+      "sourceIds": [
+        "review-sz-med-clinical-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-presidential",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 180000,
+              "currency": "CNY",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "校长奖学金税后生活补贴，择优评定"
+            }
+          ],
+          "label": "医学院博士奖学金参考",
+          "text": "医学院列出的校长奖学金面向入选的博士生，须在资助期间承担四个学期助教工作。",
+          "action": "核对录取学院、助教任务及正式奖学金通知。",
+          "sourceIds": [
+            "review-sz-med-clinical-20261227"
+          ],
+          "degrees": [
+            "PhD"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-med-epi-rpg"
+      ],
+      "sourceIds": [
+        "review-sz-med-epi-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-presidential",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 180000,
+              "currency": "CNY",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "校长奖学金税后生活补贴，择优评定"
+            }
+          ],
+          "label": "医学院博士奖学金参考",
+          "text": "医学院列出的校长奖学金面向入选的博士生，须在资助期间承担四个学期助教工作。",
+          "action": "核对录取学院、助教任务及正式奖学金通知。",
+          "sourceIds": [
+            "review-sz-med-epi-20261227"
+          ],
+          "degrees": [
+            "PhD"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-med-pharmacology-rpg"
+      ],
+      "sourceIds": [
+        "review-sz-med-pharmacology-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-presidential",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 180000,
+              "currency": "CNY",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "校长奖学金税后生活补贴，择优评定"
+            }
+          ],
+          "label": "医学院博士奖学金参考",
+          "text": "医学院列出的校长奖学金面向入选的博士生，须在资助期间承担四个学期助教工作。",
+          "action": "核对录取学院、助教任务及正式奖学金通知。",
+          "sourceIds": [
+            "review-sz-med-pharmacology-20261227"
+          ],
+          "degrees": [
+            "PhD"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-sse-med-bme-rpg"
+      ],
+      "sourceIds": [
+        "review-sz-med-bme-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-presidential",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 180000,
+              "currency": "CNY",
+              "unit": "year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "校长奖学金税后生活补贴，择优评定"
+            }
+          ],
+          "label": "医学院博士奖学金参考",
+          "text": "医学院列出的校长奖学金面向入选的博士生，须在资助期间承担四个学期助教工作。",
+          "action": "核对录取学院、助教任务及正式奖学金通知。",
+          "sourceIds": [
+            "review-sz-med-bme-20261227"
+          ],
+          "degrees": [
+            "PhD"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-sds-cs-rpg-2027"
+      ],
+      "sourceIds": [
+        "review-sz-sds-cs-20261227"
+      ]
+    },
+    {
+      "universityId": "cuhksz",
+      "programIds": [
+        "cuhksz-sds-ds-rpg-2027"
+      ],
+      "sourceIds": [
+        "review-sz-sds-ds-20261227"
+      ]
+    },
+    {
+      "universityId": "hkustgz",
+      "programIds": [
+        "hkust-gz-phd-entry",
+        "hkustgz-function-amat-phd",
+        "hkustgz-function-eoas-phd",
+        "hkustgz-function-mics-phd",
+        "hkustgz-function-see-phd",
+        "hkustgz-dsa-phd-2027",
+        "hkustgz-bsbe-phd-2027",
+        "hkustgz-intr-phd-2027",
+        "hkustgz-roas-phd-2027",
+        "hkustgz-smmg-phd-2027",
+        "hkustgz-cma-phd-2027",
+        "hkustgz-ai-phd-2027",
+        "hkustgz-iot-phd-2027",
+        "hkustgz-cncc-phd-2027",
+        "hkustgz-ftec-phd-2027",
+        "hkustgz-ipe-phd-2027",
+        "hkustgz-ugod-phd-2027"
+      ],
+      "sourceIds": [
+        "review-gz-timeline-20261227"
+      ]
+    },
+    {
+      "universityId": "hkustgz",
+      "programIds": [
+        "hkust-gz-phd-entry"
+      ],
+      "sourceIds": [
+        "review-gz-timeline-20261227"
+      ],
+      "requirements": [
+        {
+          "label": "选择正确的学期和申请人类别",
+          "text": "2026/27 春季博士申请已结束。秋季按国际、中国申请者分别截止，各项目按进度滚动录取。",
+          "action": "按申请人类别选择秋季时间，向学域确认余位。红鸟硕士另查其报名入口。",
+          "sourceIds": [
+            "review-gz-timeline-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "hkustgz",
+      "programIds": [
+        "hkustgz-function-amat-phd",
+        "hkustgz-function-eoas-phd",
+        "hkustgz-function-mics-phd",
+        "hkustgz-function-see-phd"
+      ],
+      "sourceIds": [
+        "review-gz-fees-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-tuition",
+          "kind": "tuition",
+          "rates": [
+            {
+              "value": 60000,
+              "currency": "CNY",
+              "unit": "academic_year",
+              "cycle": "2027/28",
+              "basis": "intake",
+              "condition": "有 PGS 的全日制研究生"
+            },
+            {
+              "value": 150000,
+              "currency": "CNY",
+              "unit": "academic_year",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "自费全日制或非全日制，具体入学年另核"
+            }
+          ],
+          "label": "按 PGS 资格区分学费",
+          "text": "2027/28 起获 PGS 的全日制研究生每学年 60,000 元。自费档另列，每学年 150,000 元，未注明入学年。",
+          "action": "核对资助结果及适用学费档位。",
+          "sourceIds": [
+            "review-gz-fees-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "hkustgz",
+      "programIds": [
+        "hkustgz-bsbe-phd-2027"
+      ],
+      "sourceIds": [
+        "review-gz-fees-20261227"
+      ],
+      "financeReplacements": [
+        {
+          "before": {
+            "id": "hkustgz-bsbe-phd-tuition",
+            "kind": "tuition",
+            "label": "学费",
+            "text": "2027/28起，获研究生助学金的全日制研究生每学年人民币6万元，自费每学年人民币15万元。",
+            "action": "按录取及资助安排核对学费。",
+            "sourceIds": [
+              "gz-scholarships-fees"
+            ],
+            "rates": []
+          },
+          "after": {
+            "id": "hkustgz-bsbe-phd-tuition",
+            "kind": "tuition",
+            "label": "学费",
+            "text": "2027/28 入学起，获 PGS 的全日制研究生每学年 60,000 元。官网另列自费每学年 150,000 元，未单列该档适用入学年。",
+            "action": "按录取及资助安排核对学费。",
+            "sourceIds": [
+              "gz-scholarships-fees",
+              "review-gz-fees-20261227"
+            ],
+            "rates": [
+              {
+                "value": 60000,
+                "currency": "CNY",
+                "unit": "academic_year",
+                "cycle": "2027/28",
+                "basis": "intake",
+                "condition": "有 PGS 的全日制研究生"
+              },
+              {
+                "value": 150000,
+                "currency": "CNY",
+                "unit": "academic_year",
+                "cycle": null,
+                "basis": "page_reference",
+                "condition": "自费全日制或非全日制，具体入学年另核"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "universityId": "hkustgz",
+      "programIds": [
+        "hkustgz-intr-phd-2027"
+      ],
+      "sourceIds": [
+        "review-gz-fees-20261227"
+      ],
+      "financeReplacements": [
+        {
+          "before": {
+            "id": "hkustgz-intr-phd-2027-tuition",
+            "kind": "tuition",
+            "label": "学费",
+            "text": "2027/28起，获研究生助学金的全日制研究生每学年人民币6万元，自费每学年人民币15万元。",
+            "action": "按录取及资助安排核对学费。",
+            "sourceIds": [
+              "gz-scholarships-fees"
+            ],
+            "rates": []
+          },
+          "after": {
+            "id": "hkustgz-intr-phd-2027-tuition",
+            "kind": "tuition",
+            "label": "学费",
+            "text": "2027/28 入学起，获 PGS 的全日制研究生每学年 60,000 元。官网另列自费每学年 150,000 元，未单列该档适用入学年。",
+            "action": "按录取及资助安排核对学费。",
+            "sourceIds": [
+              "gz-scholarships-fees",
+              "review-gz-fees-20261227"
+            ],
+            "rates": [
+              {
+                "value": 60000,
+                "currency": "CNY",
+                "unit": "academic_year",
+                "cycle": "2027/28",
+                "basis": "intake",
+                "condition": "有 PGS 的全日制研究生"
+              },
+              {
+                "value": 150000,
+                "currency": "CNY",
+                "unit": "academic_year",
+                "cycle": null,
+                "basis": "page_reference",
+                "condition": "自费全日制或非全日制，具体入学年另核"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "universityId": "hkustgz",
+      "programIds": [
+        "hkustgz-roas-phd-2027"
+      ],
+      "sourceIds": [
+        "review-gz-fees-20261227"
+      ],
+      "financeReplacements": [
+        {
+          "before": {
+            "id": "hkustgz-roas-phd-2027-tuition",
+            "kind": "tuition",
+            "label": "学费",
+            "text": "2027/28起，获研究生助学金的全日制研究生每学年人民币6万元，自费每学年人民币15万元。",
+            "action": "按录取及资助安排核对学费。",
+            "sourceIds": [
+              "gz-scholarships-fees"
+            ],
+            "rates": []
+          },
+          "after": {
+            "id": "hkustgz-roas-phd-2027-tuition",
+            "kind": "tuition",
+            "label": "学费",
+            "text": "2027/28 入学起，获 PGS 的全日制研究生每学年 60,000 元。官网另列自费每学年 150,000 元，未单列该档适用入学年。",
+            "action": "按录取及资助安排核对学费。",
+            "sourceIds": [
+              "gz-scholarships-fees",
+              "review-gz-fees-20261227"
+            ],
+            "rates": [
+              {
+                "value": 60000,
+                "currency": "CNY",
+                "unit": "academic_year",
+                "cycle": "2027/28",
+                "basis": "intake",
+                "condition": "有 PGS 的全日制研究生"
+              },
+              {
+                "value": 150000,
+                "currency": "CNY",
+                "unit": "academic_year",
+                "cycle": null,
+                "basis": "page_reference",
+                "condition": "自费全日制或非全日制，具体入学年另核"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "universityId": "hkustgz",
+      "programIds": [
+        "hkustgz-smmg-phd-2027"
+      ],
+      "sourceIds": [
+        "review-gz-fees-20261227"
+      ],
+      "financeReplacements": [
+        {
+          "before": {
+            "id": "hkustgz-smmg-phd-2027-tuition",
+            "kind": "tuition",
+            "label": "学费",
+            "text": "2027/28起，获研究生助学金的全日制研究生每学年人民币6万元，自费每学年人民币15万元。",
+            "action": "按录取及资助安排核对学费。",
+            "sourceIds": [
+              "gz-scholarships-fees"
+            ],
+            "rates": []
+          },
+          "after": {
+            "id": "hkustgz-smmg-phd-2027-tuition",
+            "kind": "tuition",
+            "label": "学费",
+            "text": "2027/28 入学起，获 PGS 的全日制研究生每学年 60,000 元。官网另列自费每学年 150,000 元，未单列该档适用入学年。",
+            "action": "按录取及资助安排核对学费。",
+            "sourceIds": [
+              "gz-scholarships-fees",
+              "review-gz-fees-20261227"
+            ],
+            "rates": [
+              {
+                "value": 60000,
+                "currency": "CNY",
+                "unit": "academic_year",
+                "cycle": "2027/28",
+                "basis": "intake",
+                "condition": "有 PGS 的全日制研究生"
+              },
+              {
+                "value": 150000,
+                "currency": "CNY",
+                "unit": "academic_year",
+                "cycle": null,
+                "basis": "page_reference",
+                "condition": "自费全日制或非全日制，具体入学年另核"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "universityId": "hkustgz",
+      "programIds": [
+        "hkustgz-function-amat-phd",
+        "hkustgz-function-eoas-phd",
+        "hkustgz-function-mics-phd",
+        "hkustgz-function-see-phd",
+        "hkustgz-bsbe-phd-2027",
+        "hkustgz-intr-phd-2027",
+        "hkustgz-roas-phd-2027",
+        "hkustgz-smmg-phd-2027"
+      ],
+      "sourceIds": [
+        "review-gz-fees-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-pgs",
+          "kind": "studentship",
+          "rates": [
+            {
+              "value": 15000,
+              "currency": "CNY",
+              "unit": "month",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "全日制博士，最长四年"
+            }
+          ],
+          "label": "广州校区全日制博士 PGS",
+          "text": "全日制博士 PGS 最长四年，具体资助以正式通知为准。",
+          "action": "核对个人获批结果及续领要求。",
+          "sourceIds": [
+            "review-gz-fees-20261227"
+          ],
+          "degrees": [
+            "PhD"
+          ]
+        }
+      ]
+    },
+    {
+      "universityId": "hkustgz",
+      "programIds": [
+        "hkust-gz-rbm",
+        "hkustgz-cncc-phd-2027",
+        "hkustgz-ftec-phd-2027",
+        "hkustgz-ipe-phd-2027",
+        "hkustgz-ugod-phd-2027"
+      ],
+      "sourceIds": [
+        "review-gz-fees-20261227"
+      ],
+      "finances": [
+        {
+          "id": "review-20261227-application",
+          "kind": "application_fee",
+          "rates": [
+            {
+              "value": 150,
+              "currency": "CNY",
+              "unit": "application",
+              "cycle": null,
+              "basis": "page_reference",
+              "condition": "广州校区研究学位"
+            }
+          ],
+          "label": "研究学位申请费",
+          "text": "广州校区 MPhil 或 PhD 申请费为人民币 150 元。",
+          "action": "在网申页面核对实付金额。",
+          "sourceIds": [
+            "review-gz-fees-20261227"
+          ]
+        }
+      ]
+    }
+  ]
+}

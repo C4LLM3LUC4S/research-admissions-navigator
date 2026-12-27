@@ -10,11 +10,15 @@ test('SAI separates a current fee reference, doctoral support and unconfirmed MP
   const mphil=L.financesFor(p,profile('MPhil','2027/28'));
   const phd=L.financesFor(p,profile('PhD','2027/28'));
   assert.deepEqual(mphil.map(x=>x.id),['cuhksz-ai-application-fee','cuhksz-ai-mphil-support']);
-  assert.deepEqual(phd.map(x=>x.id),['cuhksz-ai-application-fee','cuhksz-ai-phd-support']);
+  assert.deepEqual(phd.map(x=>x.id),['cuhksz-ai-application-fee','cuhksz-ai-phd-support','cuhksz-ai-rpg-review-20261227-tuition']);
   assert.equal(mphil[0].rates[0].value,600);assert.equal(mphil[0].rates[0].basis,'page_reference');
   assert.equal(mphil[0].rates[0].cycle,null);assert.equal(L.financeRates(mphil[0],profile('MPhil','2027/28')).matched.length,0);
   assert.equal(mphil[1].rates.length,0);assert.match(mphil[1].text,/仍在探索/);
-  assert.equal(phd[1].rates.length,0);assert.match(phd[1].text,/2026入学/);assert.match(phd[1].text,/2027标准.*未知/);
+  assert.match(phd[1].text,/2027 入学博士/);assert.match(phd[1].text,/每周不超过 10 小时/);
+  assert.equal(L.financeRates(phd[1],profile('PhD','2027/28')).matched.length,0);
+  assert.equal(phd[1].rates[0].value,180000);
+  assert.deepEqual(L.financeRates(phd[2],profile('PhD','2027/28')).matched.map(r=>r.value),[162000]);
+  assert.equal(L.financeRates(phd[2],profile('PhD','2026/27 Spring')).matched.length,0);
   assert.match(p.evidenceNote,/6月30日.*5月31日/);
   assert.ok(p.deadlines.some(d=>d.date==='2027-06-30'&&d.at===null));
 });
