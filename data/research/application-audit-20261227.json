@@ -1,0 +1,2903 @@
+{
+  "asOf": "2026-12-27",
+  "baseSnapshotId": "sha256:ae0327bdf580bdea658dc050754461369be5d3a353d1925224522898092c6356",
+  "scope": [
+    "deadlines",
+    "requirements",
+    "finances"
+  ],
+  "pages": [
+    {
+      "url": "https://amc.hkust.edu.hk/mphil-phd-program-application-admission-requirement",
+      "status": "body",
+      "bodySha256": "db41c6bf740ee3ae7797af3b021a02560deb9c76f30d55ff1ac6aff9e07d35d1",
+      "sourceIds": [
+        "hkust-amc-2027-division"
+      ]
+    },
+    {
+      "url": "https://app.phy.cuhk.edu.hk/postgraduate-admissions/mphil-phd-in-physics/",
+      "status": "body",
+      "bodySha256": "31b0b3c830785c9b1e38a8b05dd6de5ec545b6524cc70de3b4c1ee958000d88b",
+      "sourceIds": [
+        "cuhk-physics-20261111-programme"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://arts.hku.hk/admissions/research-postgraduate-admissions/research-postgraduate/",
+      "status": "http_403",
+      "sourceIds": [
+        "hku-arts-rpg-2027-20261130"
+      ]
+    },
+    {
+      "url": "https://ce.hkust.edu.hk/Programs-and-Admissions/Postgraduate-Programs/Admission-and-Opportunities",
+      "status": "body",
+      "bodySha256": "654d96e16cf0c6bf48e2ab6bee165010520ed6edc371ddb14a413e42367f342d",
+      "sourceIds": [
+        "hkust-civl-20261109-admission"
+      ]
+    },
+    {
+      "url": "https://cft.hkust-gz.edu.cn/RBM%20Program/Admission/",
+      "status": "body",
+      "bodySha256": "ee777a2c1ebc043a29a305b16bef00e9ed6747146e2f7b16ebd5bf2f27a16a7b",
+      "sourceIds": [
+        "gz-redbird"
+      ],
+      "matchedDates": [
+        "2027-03-01"
+      ]
+    },
+    {
+      "url": "https://chem.cuhk.edu.hk/postgraduate/mphil-phd/",
+      "status": "body",
+      "bodySha256": "c7534d36fdbb917a7aff2012cc3626c66ea22acc80dc2e3f2ea10f06bd2e8cac",
+      "sourceIds": [
+        "cuhk-chemistry-20261109-department-programme"
+      ]
+    },
+    {
+      "url": "https://chem.hkust.edu.hk/programs/postgraduate-admission",
+      "status": "body",
+      "bodySha256": "4c30830bd4298dc53bb6833925a4ebac99b92f9280b081d463cb956b80ed1345",
+      "sourceIds": [
+        "chemistry-programme-admission-20261028"
+      ]
+    },
+    {
+      "url": "https://chemistry.hku.hk/study/postgraduate_students/1/",
+      "status": "body",
+      "bodySha256": "ba02950f71fc5c7d6d27df744bfebac2f66bfd3ab89dbe91f45556cc08df7438",
+      "sourceIds": [
+        "hku-chemistry-requirements-20261129"
+      ]
+    },
+    {
+      "url": "https://chemistry.hku.hk/study/postgraduate_students/2/",
+      "status": "body",
+      "bodySha256": "e81ad43c8451e96348709568276cef9eafd746f471df1847e6a746482c934792",
+      "sourceIds": [
+        "hku-chemistry-procedure-20261129"
+      ]
+    },
+    {
+      "url": "https://chemistry.hku.hk/study/postgraduate_students/4/",
+      "status": "body",
+      "bodySha256": "f7570835a04f8286b3e0b10a5921dde833cb59413747df67d038e1ee2cf94d5e",
+      "sourceIds": [
+        "hku-chemistry-fees-20261129"
+      ]
+    },
+    {
+      "url": "https://dsa.hkust-gz.edu.cn/programs/research-postgraduate-program/mphil-in-data-science-and-analytics/",
+      "status": "body",
+      "bodySha256": "26db63e66c1370436f6d0a22ec5b859c6804df2123a52df376c35ba35eb4b1f3",
+      "sourceIds": [
+        "gz-dsa-mphil"
+      ]
+    },
+    {
+      "url": "https://dsa.hkust-gz.edu.cn/wp-content/uploads/2026/09/DSA-Brochure-202606.pdf",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "gz-dsa-phd",
+        "hkustgz-dsa-thrust-brochure-20261125"
+      ]
+    },
+    {
+      "url": "https://ece.hku.hk/study/rpg/",
+      "status": "http_403",
+      "sourceIds": [
+        "hku-ece-rpg-20261122"
+      ]
+    },
+    {
+      "url": "https://facdent.hku.hk/learning/research-postgraduate.php",
+      "status": "body",
+      "bodySha256": "bebe5e4ed0f1737d90e1102e9fff3891fcc35d7e3b1cbc1232c9ec755ad8d2c8",
+      "sourceIds": [
+        "hku-dentistry-rpg-2027-20261130"
+      ]
+    },
+    {
+      "url": "https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application/admission-requirements",
+      "status": "body",
+      "bodySha256": "edd6c70c86efacf02e2cd49eb87b4525adc11d2b83e30e1df35aab024ef66899",
+      "sourceIds": [
+        "gz-central-requirements"
+      ]
+    },
+    {
+      "url": "https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application/admission-timeline",
+      "status": "body",
+      "bodySha256": "559d85b8de09637f425c4c6e99e071b65f4abafb8229838406b5425047e536aa",
+      "sourceIds": [
+        "gz-timeline"
+      ],
+      "matchedDates": [
+        "2026-12-04",
+        "2026-12-25",
+        "2027-06-15",
+        "2027-07-15"
+      ]
+    },
+    {
+      "url": "https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application/documents-required",
+      "status": "body",
+      "bodySha256": "2c6683e31df3519ec6c3dbd802c14b7cdd05eb60664af7688ccae24b02682387",
+      "sourceIds": [
+        "hkustgz-bsbe-materials-20261111"
+      ]
+    },
+    {
+      "url": "https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application/scholarships-fees",
+      "status": "body",
+      "bodySha256": "054352e9928252d36588a026bb7c8a17cdae0b0180a7d8783b2a79babcdd4132",
+      "sourceIds": [
+        "gz-scholarships-fees"
+      ]
+    },
+    {
+      "url": "https://fytgs.hkust-gz.edu.cn/programs/2024-25/information-hub/data-science-and-analytics-3",
+      "status": "body",
+      "bodySha256": "1785a811057972d4921258a35b7c7ad1018fd443bb383b64dce04e58f4e7ee0a",
+      "sourceIds": [
+        "gz-dsa-mphil-curriculum-2024-25"
+      ]
+    },
+    {
+      "url": "https://fytgs.hkust-gz.edu.cn/programs/artificial-intelligence",
+      "status": "body",
+      "bodySha256": "ad9322e95d34e7711a9c8e29c62db8e7af79feddf61948f6ecc00662a8ef1e43",
+      "sourceIds": [
+        "hkustgz-ait-fytgs-programme-20261122"
+      ]
+    },
+    {
+      "url": "https://fytgs.hkust-gz.edu.cn/programs/artificial-intelligence-3",
+      "status": "body",
+      "bodySha256": "e2279fa6ae36499cacba8b37171ff0ecfff2d5c450b8ea0e8e9f0a778b15e6a7",
+      "sourceIds": [
+        "gz-ai-programme-general"
+      ]
+    },
+    {
+      "url": "https://fytgs.hkust-gz.edu.cn/programs/computational-media-and-arts-5",
+      "status": "body",
+      "bodySha256": "a2bfd675a76b0c026b5e1b4d6f194719c07c4642e922532309fe711a110efe87",
+      "sourceIds": [
+        "hkustgz-cma-fytgs-programme-20261122"
+      ]
+    },
+    {
+      "url": "https://fytgs.hkust-gz.edu.cn/programs/internet-of-things",
+      "status": "body",
+      "bodySha256": "f9552be8aa54b3dce9d3b1cff46ea2b7b0c06766951e62c205e1daea6b7eb19f",
+      "sourceIds": [
+        "hkustgz-iot-fytgs-programme-20261122"
+      ]
+    },
+    {
+      "url": "https://fytgs.hkust-gz.edu.cn/wp-content/uploads/2026/10/Postgraduate-Programs-Information-Hub-2027-28.pdf",
+      "status": "body",
+      "bodySha256": "11218b4eaad1db10f9ba1dbab34f5603703f2872718a7c36661b24f299ab8463",
+      "sourceIds": [
+        "hkustgz-inf-hub-cma-brochure-2027-20261122"
+      ],
+      "matchedDates": [
+        "2027-06-15",
+        "2027-07-15"
+      ]
+    },
+    {
+      "url": "https://fytgs.hkust.edu.hk/admissions/Admission-to-Hong-Kong-Campus/submitting-an-application/documents-required",
+      "status": "body",
+      "bodySha256": "b7a2e8b80baa41f821369d6215dc7cb186bc2a7b13d6c58aaeb843de712452e8",
+      "sourceIds": [
+        "hkust-fytgs-documents-20261129",
+        "hkust-tie-2027-materials-20261119"
+      ]
+    },
+    {
+      "url": "https://fytgs.hkust.edu.hk/admissions/Admission-to-Hong-Kong-Campus/submitting-an-application/online-application",
+      "status": "body",
+      "bodySha256": "4ea4247fdf31f62f62966b04376849f840e2474b979e146d39f98e964cac9c1e",
+      "sourceIds": [
+        "hkust-mech-online-application-20261124"
+      ]
+    },
+    {
+      "url": "https://gradsch.hku.hk/prospective_students/application/admission_requirement",
+      "status": "body",
+      "bodySha256": "de5353feb51be7423631dabdd60828b8b7775d0d47b5788834595c919e149f43",
+      "sourceIds": [
+        "hku-central-language"
+      ]
+    },
+    {
+      "url": "https://gradsch.hku.hk/prospective_students/application/application_period",
+      "status": "body",
+      "bodySha256": "6d1b1db2a005f43c2dc98f8daf9e2303520862ac14c2e0b877bc7f358047d90d",
+      "sourceIds": [
+        "HKU-CENTRAL-PERIOD",
+        "hku-mech-central-application_period-20261029"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-04-30",
+        "2027-08-31"
+      ]
+    },
+    {
+      "url": "https://gradsch.hku.hk/prospective_students/application/how_to_apply",
+      "status": "body",
+      "bodySha256": "7c03113b189fd2cd506851af785dacb8e37e19b9def0140c67d6dbbb5396af8c",
+      "sourceIds": [
+        "hku-central-how-apply-20261027",
+        "hku-mech-central-how_to_apply-20261029"
+      ]
+    },
+    {
+      "url": "https://gradsch.hku.hk/prospective_students/application/supporting_docum/requirements_of_the_faculty_and_programme",
+      "status": "body",
+      "bodySha256": "ceea1edeb7e8eb2a442d1652366e5a00572a0a83f2697db1591dd68827a57de2",
+      "sourceIds": [
+        "hku-dase-2027-research-proposal"
+      ]
+    },
+    {
+      "url": "https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/fees",
+      "status": "body",
+      "bodySha256": "74fb9e61d34aa3acaf8f6a57dc13f0ce2b6b5a832692159ad278be7e89dbbd76",
+      "sourceIds": [
+        "hku-dase-2027-fees"
+      ]
+    },
+    {
+      "url": "https://gradsch.hku.hk/prospective_students/programmes/doctor_of_philosophy",
+      "status": "body",
+      "bodySha256": "24562930dbe76381d66644fe8d0f2644288925b5ca33e80a1b2078b091f06396",
+      "sourceIds": [
+        "hku-phd-qualification"
+      ]
+    },
+    {
+      "url": "https://gradsch.hku.hk/prospective_students/research_areas",
+      "status": "body",
+      "bodySha256": "26abc68e9a6086d252e67665b197b7bfd047129d02c7828d9178d9914acd39d5",
+      "sourceIds": [
+        "hku-dase-2027-areas",
+        "hku-ece-central-area-20261122",
+        "hku-mse-graduate-research-areas-20261128"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://gradsch.hku.hk/sites/default/files/content/3_prospective_students/application/admission_requirement/admission_requirement_01_0.png",
+      "status": "body",
+      "bodySha256": "60c3413a5a9aecff833b5062b9ce4061ee138e235a1f80be1bf435b0d3e545bc",
+      "sourceIds": [
+        "hku-dase-2027-mphil"
+      ]
+    },
+    {
+      "url": "https://gradsch.hku.hk/sites/default/files/content/3_prospective_students/application/admission_requirement/admission_requirement_02_0.png",
+      "status": "body",
+      "bodySha256": "02d43000a0cfa5e3bf50552cc6d02f764801c62873526e02229a8099919335c8",
+      "sourceIds": [
+        "hku-dase-2027-phd-3"
+      ]
+    },
+    {
+      "url": "https://gradsch.hku.hk/sites/default/files/content/3_prospective_students/application/admission_requirement/admission_requirement_03_0.png",
+      "status": "body",
+      "bodySha256": "1c653c3217e8d82225a2ffb523cac11557a0faeff002c8bd869b32970b1f2d70",
+      "sourceIds": [
+        "hku-dase-2027-phd-4"
+      ]
+    },
+    {
+      "url": "https://i.cs.hku.hk/~gradappl/index.html",
+      "status": "body",
+      "bodySha256": "346d52606141f00aff21563b3a2b0cd0c4227551602d30a8791907e3161a6610",
+      "sourceIds": [
+        "HKU-EARLY-2027"
+      ],
+      "matchedDates": [
+        "2026-08-31"
+      ]
+    },
+    {
+      "url": "https://isd.hkust.edu.hk/academics/early-admission/",
+      "status": "body",
+      "bodySha256": "74a3c283e70abbe5ddd5318b0eb62a718b836325f8eb068b31944f32e22a23f8",
+      "sourceIds": [
+        "hkust-isd-2027-department"
+      ]
+    },
+    {
+      "url": "https://isd.hkust.edu.hk/academics/mphil-in-tie/",
+      "status": "body",
+      "bodySha256": "f01fcfc1a933155787ff9a4598da2747c3b275f8e080648d61777a8e65e81919",
+      "sourceIds": [
+        "hkust-tie-2027-department-20261119",
+        "hkust-tie-2027-studentship"
+      ]
+    },
+    {
+      "url": "https://isd.hkust.edu.hk/resources/TIE_statement_of_purpose.docx",
+      "status": "body",
+      "bodySha256": "5898ad7d65da351f04b9d6d20d9a14e3b27c2811b6fa8e2f503d10112e22a841",
+      "sourceIds": [
+        "hkust-tie-2027-sop-20261119"
+      ]
+    },
+    {
+      "url": "https://life-sci.hkust.edu.hk/postgraduate/admission/",
+      "status": "body",
+      "bodySha256": "85ca597bc3f8e6011122545ad82a1c68a25fcedd447506ef5cb2053af0ad35da",
+      "sourceIds": [
+        "hkust-life-science-admission-20261111"
+      ]
+    },
+    {
+      "url": "https://mae.hkust.edu.hk/en/academics/research-postgraduate-programs/admission",
+      "status": "body",
+      "bodySha256": "7338f7183864ac08334135d08fd772e2bdbc7e198255ac99cd06bc72b47c5c80",
+      "sourceIds": [
+        "hkust-mech-dept-admissions-20261124"
+      ]
+    },
+    {
+      "url": "https://mech.hku.hk/research-postgraduate/",
+      "status": "http_403",
+      "sourceIds": [
+        "hku-mech-directory-e6361f69e6f3"
+      ]
+    },
+    {
+      "url": "https://medpg.cuhk.edu.cn/en/node/108",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-med-20261109-epi"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://medpg.cuhk.edu.cn/en/node/117",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-med-20261109-clinical"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://medpg.cuhk.edu.cn/en/node/32",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-bme-2027-fees",
+        "cuhksz-med-bme-autumn-20261106"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://medpg.cuhk.edu.cn/medpg-prod/sites/default/files/inline-files/Annex%20I%EF%BC%9AList%20of%20Clinical%20Supervisors%20The%20Second%20Affliated%20Hospital%2C%20CUHK-Shenzhen.pdf",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-med-20261109-clinical-annex"
+      ]
+    },
+    {
+      "url": "https://medpg.cuhk.edu.cn/node/109",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-med-20261109-biomedinfo"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://medpg.cuhk.edu.cn/node/110",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-med-20261109-pharmacology"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://medpg.cuhk.edu.cn/node/25",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-med-20261109-biology"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://medpg.cuhk.edu.cn/page/112",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-med-20261109-intake"
+      ]
+    },
+    {
+      "url": "https://oces.hkust.edu.hk/admissions",
+      "status": "body",
+      "bodySha256": "3e372f79ebb064b947d42cc802005504a5b218693fd21d4fe978b008868f8249",
+      "sourceIds": [
+        "hkust-oces-admissions-page-20261129"
+      ]
+    },
+    {
+      "url": "https://pcc.hkust-gz.edu.cn/postgraduate/program-catalog",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "hkustgz-bsbe-phd-source-2027",
+        "hkustgz-function-amat-phd-2027",
+        "hkustgz-function-eoas-phd-2027",
+        "hkustgz-function-mics-phd-2027",
+        "hkustgz-function-see-phd-2027",
+        "hkustgz-intr-phd-source-2027",
+        "hkustgz-roas-phd-source-2027",
+        "hkustgz-smmg-phd-source-2027"
+      ]
+    },
+    {
+      "url": "https://phd.hkubs.hku.hk/admissions/admission-application-and-tuition-fee/",
+      "status": "body",
+      "bodySha256": "52e7a6c7ac957208e054e86a7909af076aac2acef341f1f3f81102cb212c03cc",
+      "sourceIds": [
+        "hku-business-phd-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01"
+      ]
+    },
+    {
+      "url": "https://physics.hkust.edu.hk/admissions/postgraduate-pg-admissions",
+      "status": "body",
+      "bodySha256": "705ae83fabe8887e8a96d840b10b0bffda60039fce7ca9cd8f55a5e65e374c1a",
+      "sourceIds": [
+        "physics-admissions-20261028"
+      ]
+    },
+    {
+      "url": "https://physics.hkust.edu.hk/programs/postgraduate-programs/mphil-physics",
+      "status": "body",
+      "bodySha256": "d22b8cb4d333dc36009210563e7fd537a75a8d9a2455bd0d947b91fd1a0e08c6",
+      "sourceIds": [
+        "physics-mphil-20261028"
+      ]
+    },
+    {
+      "url": "https://physics.hkust.edu.hk/programs/postgraduate-programs/phd-physics",
+      "status": "body",
+      "bodySha256": "c40cf6162376fa191dc0a3c34c8bbbb1d1984d93eaea3232835a2d27302be920",
+      "sourceIds": [
+        "physics-phd-20261028"
+      ]
+    },
+    {
+      "url": "https://physics.hkust.edu.hk/programs/postgraduate-programs/program-nano-science-and-technology",
+      "status": "body",
+      "bodySha256": "31e41f7c0e378f7d6924e98dda17815ceb988aa5bc86f4c666b20da7b045c35d",
+      "sourceIds": [
+        "physics-nano-20261028"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-acct",
+      "status": "body",
+      "bodySha256": "540ff984e64f2f8485fdf2223bab42adbd65a979d55f9f5e285ae3cfcbe01fc7",
+      "sourceIds": [
+        "hkust-acct-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-15",
+        "2027-07-15"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-aes",
+      "status": "body",
+      "bodySha256": "aa4cb7bea673fb4bea74a5e1f65fd2bec33ff6df43a18505c8ed3048c5b04715",
+      "sourceIds": [
+        "hkust-aes-catalogue-20261129"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-06-01",
+        "2027-07-15"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-amc",
+      "status": "body",
+      "bodySha256": "ffed2cebdd319396b7d0b0891b166e6b9357de44645c13c41c471a4110c680dc",
+      "sourceIds": [
+        "hkust-amc-2027-catalog"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-06-01"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-bien",
+      "status": "body",
+      "bodySha256": "a9eb8f278eb21cb96a456eec1d397a9abf6047128fe91cf9090d27df33fd9203",
+      "sourceIds": [
+        "hkust-cbe-bien-2027-20261027"
+      ],
+      "matchedDates": [
+        "2026-11-01",
+        "2026-12-01",
+        "2026-12-15",
+        "2027-06-01",
+        "2027-07-01"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-cbme",
+      "status": "body",
+      "bodySha256": "77ea5d3519c930b770f8080d3bbdb44502040113aa15d21052e3d3269c952944",
+      "sourceIds": [
+        "hkust-cbe-cbme-2027-20261027"
+      ],
+      "matchedDates": [
+        "2026-11-01",
+        "2026-12-01",
+        "2026-12-15",
+        "2027-06-01",
+        "2027-07-01"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-chem",
+      "status": "body",
+      "bodySha256": "cc25db9c909b757b6d232df5d5401b5b1d6e3eb676b27902a6c473aab7bfb76f",
+      "sourceIds": [
+        "chemistry-programme-catalogue2027-20261028"
+      ],
+      "matchedDates": [
+        "2026-11-01",
+        "2026-12-01",
+        "2026-12-15",
+        "2027-06-01",
+        "2027-07-15"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-civl",
+      "status": "body",
+      "bodySha256": "b60cf85feb231cf211ff29c33558edbadb4816b95e195cc60f03d8d5b6ce5bea",
+      "sourceIds": [
+        "hkust-civl-20261109-civl"
+      ],
+      "matchedDates": [
+        "2026-11-01",
+        "2026-12-15",
+        "2027-06-01",
+        "2027-07-15"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-cse",
+      "status": "body",
+      "bodySha256": "13ea48652c96e65ad6f4444fc590894367845eba5278d6320d3969d8671970b3",
+      "sourceIds": [
+        "hk-cse-2027",
+        "hkust-cse-2027-fee"
+      ],
+      "matchedDates": [
+        "2026-11-01",
+        "2026-12-01",
+        "2027-06-01",
+        "2027-07-15"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-ece",
+      "status": "body",
+      "bodySha256": "cc7939d2cc427807b6b3f88ed91dfd707101078fd03c543497514c6d31dae447",
+      "sourceIds": [
+        "hk-ece-2027",
+        "hkust-ece-2027-fee"
+      ],
+      "matchedDates": [
+        "2026-11-01",
+        "2026-12-01",
+        "2027-06-01",
+        "2027-07-15"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-econ",
+      "status": "body",
+      "bodySha256": "58f119be96c5234f6c519111769f7eb76edf3411fc39f582774c0807a55dbc57",
+      "sourceIds": [
+        "hkust-econ-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-espm",
+      "status": "body",
+      "bodySha256": "5417e37b86bd49157798e41b73af45580a12112b636e8b4eed4ccff869a6717c",
+      "sourceIds": [
+        "hkust-espm-catalogue-20261129"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-06-01",
+        "2027-07-15"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-evng",
+      "status": "body",
+      "bodySha256": "2d5470543c06912812611149cb7159c6486dd0bbec1c2ca8d1708eea0389faed",
+      "sourceIds": [
+        "hkust-civl-20261109-evng"
+      ],
+      "matchedDates": [
+        "2026-11-01",
+        "2026-12-15",
+        "2027-06-01",
+        "2027-07-15"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-fina",
+      "status": "body",
+      "bodySha256": "c0eca03a4241f11747a5fd039123bc244a88441485d9001992ff04e80ca5263e",
+      "sourceIds": [
+        "hkust-fina-2027"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-02-01"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-huma",
+      "status": "body",
+      "bodySha256": "cb6a949eb35181f2230fff741766a5a4a33299014629cc7e292aaedf709abbfb",
+      "sourceIds": [
+        "hkust-huma-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-01-28"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-ieda",
+      "status": "body",
+      "bodySha256": "7d10684929cdfd7495aa7bef426c7751e83544ecad788257651aff028a6a0142",
+      "sourceIds": [
+        "hkust-ieda-20261109-programme"
+      ],
+      "matchedDates": [
+        "2026-11-01",
+        "2026-12-15",
+        "2027-06-01",
+        "2027-07-15"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-iip",
+      "status": "body",
+      "bodySha256": "95676f493eff424207ad461acb25dfc5c8dea3032435988ccd6bbac8e7970219",
+      "sourceIds": [
+        "hkust-iip-2027-catalogue"
+      ],
+      "matchedDates": [
+        "2027-06-01"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-is",
+      "status": "body",
+      "bodySha256": "0b6fca6eb0b4c5a010f80497496ee5ba9693624de8eb91a57aa598db799bf251",
+      "sourceIds": [
+        "hkust-is-2027"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-02-01"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-isd",
+      "status": "body",
+      "bodySha256": "240a3cfd8c34f34391fa8a40d34c3798f819aa7e8c7a7bb011c6e99f17bf052e",
+      "sourceIds": [
+        "hkust-isd-2027-catalogue"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-06-01",
+        "2027-07-15"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-lifs",
+      "status": "body",
+      "bodySha256": "43c94c8045fb1c3fc03218bf96814d7e2ee20c3a80dec78d6a5fc604863f8f3e",
+      "sourceIds": [
+        "hkust-life-science-programme-20261111",
+        "hkust-lifs-catalogue-deadlines-20261129"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-06-01",
+        "2027-07-15"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-mark",
+      "status": "body",
+      "bodySha256": "7f1870349c5f473b167c457b52f00e399e569fc753d7d0dafd2a72161699c959",
+      "sourceIds": [
+        "hkust-mark-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-01-15"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-math",
+      "status": "body",
+      "bodySha256": "1e17893fd44ac382ec999d50bdebdc88324175559992c02bf38d937ffd65fc82",
+      "sourceIds": [
+        "hkust-math-2027"
+      ],
+      "matchedDates": [
+        "2026-11-01",
+        "2026-12-01",
+        "2026-12-15",
+        "2027-06-01"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-mech",
+      "status": "body",
+      "bodySha256": "31a3dc5c7278bd9a34344313ceab08e48fae6fd3ab02d4266593ed402574d0bb",
+      "sourceIds": [
+        "hkust-mech-catalog-20261124",
+        "hkust-mech-catalogue-deadlines-20261129"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-06-01",
+        "2027-07-15"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-mes",
+      "status": "body",
+      "bodySha256": "5be33270b71dbc2fafb5b37e082a9153e5b89e1bbe7f0d777cfdc835bb886496",
+      "sourceIds": [
+        "hkust-oces-admissions-catalogue-20261129"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-06-01",
+        "2027-07-15"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-mgmt",
+      "status": "body",
+      "bodySha256": "f45c7ca99f25cc430bc221ea8ecd79cb100790a5494d692595f64a77bb53b1d6",
+      "sourceIds": [
+        "hkust-mgmt-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-nsnt",
+      "status": "body",
+      "bodySha256": "1e6d69647673aa0df4cffe5db376021827c5b639727fca6a86f3c913cc48ec6d",
+      "sourceIds": [
+        "hkust-nano-rpg-catalog-2027"
+      ],
+      "matchedDates": [
+        "2027-06-01",
+        "2027-07-15"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-om",
+      "status": "body",
+      "bodySha256": "f87f35400369e07b4bb9752b2d6e081b6f1f2122b205fe3b71ad7781f49b5a59",
+      "sourceIds": [
+        "hkust-om-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2026-12-31",
+        "2027-04-01"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-phys",
+      "status": "body",
+      "bodySha256": "892c860c53b85996d96a48446ba36264cba3a81e2308f0f15bbd4a950933e766",
+      "sourceIds": [
+        "hkust-physics-rpg-catalog-2027"
+      ],
+      "matchedDates": [
+        "2027-06-01",
+        "2027-07-15"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-sosc",
+      "status": "body",
+      "bodySha256": "754a1d29a7c85b78d0c8d4725f7c4864e25130ec0bea10565ef30aba2d928386",
+      "sourceIds": [
+        "hkust-sosc-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-01-03"
+      ]
+    },
+    {
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-tie",
+      "status": "body",
+      "bodySha256": "2071b9fffdd13dbd64b7d9285791e895930979393ab73c85c7340fc9e9d38e10",
+      "sourceIds": [
+        "hkust-tie-2027-catalogue"
+      ],
+      "matchedDates": [
+        "2027-06-01",
+        "2027-07-15"
+      ]
+    },
+    {
+      "url": "https://registry.hkust.edu.hk/sites/default/files/2025-08/RPG_Tuition_adjustment%20details_Aug25.pdf",
+      "status": "body",
+      "bodySha256": "0c07ab214bd163b85c47b66dae1f3dd7463c9b66f615248b4faf840b90728022",
+      "sourceIds": [
+        "hkust-amc-2027-tuition"
+      ]
+    },
+    {
+      "url": "https://saasweb.hku.hk/programme/rpg/mphil-phd",
+      "status": "body",
+      "bodySha256": "f59b282b91202e268eecdc27141c7e8f63cc0faede255f8d6e24d6da8be86f8b",
+      "sourceIds": [
+        "hku-saas-programme-20261027"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-04-30",
+        "2027-08-31"
+      ]
+    },
+    {
+      "url": "https://sai.cuhk.edu.cn/en/node/35",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-ai-programme",
+        "cuhksz-sai-application-20261027",
+        "cuhksz-sai-faq-20261027",
+        "cuhksz-sai-finance-20261027"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://sds.cuhk.edu.cn/en/node/365",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-sds-ds-application-2027"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://sds.cuhk.edu.cn/en/phd-programmes-CSE/applications",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-sds-cs-application-2027"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://sds.cuhk.edu.cn/en/phd-programmes-CSE/scholarships",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-sds-cs-fees-2027"
+      ]
+    },
+    {
+      "url": "https://sds.cuhk.edu.cn/en/phd-programmes/scholarships",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-sds-ds-fees-2027"
+      ]
+    },
+    {
+      "url": "https://sme.cuhk.edu.cn/article/3684",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-sme-autumn-phd-call-2027"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://sme.cuhk.edu.cn/page/1957",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-sme-economics-phd-2027"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://sme.cuhk.edu.cn/page/1958",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-sme-finance-phd-2027"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://sme.cuhk.edu.cn/page/1959",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-sme-accounting-phd-2027"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://sme.cuhk.edu.cn/page/2098",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-sme-marketing-phd-2027"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://sme.cuhk.edu.cn/page/2107",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-sme-imba-phd-2027"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://sme.cuhk.edu.cn/page/3255",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-sme-management-phd-2027"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://soch.hkust-gz.edu.cn/academics/cncc/programs/",
+      "status": "body",
+      "bodySha256": "d6543ed391b0e4a96519bae0cbb4fd0432c1b4e915197afc55c35c3a627ebc0e",
+      "sourceIds": [
+        "hkustgz-cncc-programme-20261128"
+      ]
+    },
+    {
+      "url": "https://soch.hkust-gz.edu.cn/academics/ftec/programs/",
+      "status": "body",
+      "bodySha256": "ce1a67192d4b5480ad7bf8e204e3c0ba9fd41f51b748597554966743638f92fe",
+      "sourceIds": [
+        "hkustgz-ftec-programme-20261128"
+      ]
+    },
+    {
+      "url": "https://soch.hkust-gz.edu.cn/academics/ipe/programs/",
+      "status": "body",
+      "bodySha256": "a1fe7371901dd5bf98d59d8d639cb038d18d79a0b72b4be982f232c1be1ec333",
+      "sourceIds": [
+        "hkustgz-ipe-programme-20261128"
+      ]
+    },
+    {
+      "url": "https://soch.hkust-gz.edu.cn/academics/ugod/programs/",
+      "status": "body",
+      "bodySha256": "64449e7611b309894d47ea89bb7dee1112a8daf0f7c09ec5b9ffb5778054f0cc",
+      "sourceIds": [
+        "hkustgz-ugod-programme-20261128"
+      ]
+    },
+    {
+      "url": "https://soch.hkust-gz.edu.cn/wp-content/uploads/2026/07/Society-Hub-Brochure-EN-2027-28-Intake-20260706.pdf",
+      "status": "http_404",
+      "sourceIds": [
+        "hkustgz-society-brochure-20261128"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/en/article/304",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-sse-autumn-notice-20261106"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/en/program/CHM",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-chm-2027-fees"
+      ]
+    },
+    {
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/en/program/CIE",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-cie"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/en/program/ENE",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-ene-2027-fees"
+      ]
+    },
+    {
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/en/program/MAT",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-mat-2027-fees"
+      ]
+    },
+    {
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/en/program/MSE",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-mse-2027-fees"
+      ]
+    },
+    {
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/en/program/PHY",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-phy-2027-fees"
+      ]
+    },
+    {
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/program/CHM",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-sse-chm-20261106"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/program/ENE",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-sse-ene-20261106"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/program/MAT",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-sse-mat-20261106"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/program/MSE",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-sse-mse-20261106"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://sse-mphil-phd.cuhk.edu.cn/program/PHY",
+      "status": "tls_failure",
+      "sourceIds": [
+        "cuhksz-sse-phy-20261106"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://web.edu.hku.hk/programme/mphil-phd",
+      "status": "body",
+      "bodySha256": "d8c0cfefc4fddbe8981eed800350d7b67aaa8c8e60f11cc453b90626d3fe89dd",
+      "sourceIds": [
+        "hku-education-rpg-2027-20261130"
+      ]
+    },
+    {
+      "url": "https://web.socsc.hku.hk/mphil-phd/",
+      "status": "body",
+      "bodySha256": "317997c306bba60e9f277777eb86c3e12b0bc84f3b9823a16d2598151fad6250",
+      "sourceIds": [
+        "hku-socsc-rpg-2027-20261130"
+      ]
+    },
+    {
+      "url": "https://www.arch.hku.hk/research/rpg/",
+      "status": "body",
+      "bodySha256": "d1a36bf71d5481eb7976e744cfc5c89e34b1713d1d580ddcc4865e4d01e24db5",
+      "sourceIds": [
+        "hku-architecture-rpg-2027-20261130"
+      ]
+    },
+    {
+      "url": "https://www.biosch.hku.hk/teaching/research-postgraduate-programmes/",
+      "status": "body",
+      "bodySha256": "62a81df282f2f5bfc22b73c0c3dfe5afd7d2dd6adfac8b65b0e43bc7175cf552",
+      "sourceIds": [
+        "hku-biosch-rpg-20261129"
+      ]
+    },
+    {
+      "url": "https://www.bme.cuhk.edu.hk/new/files/BMEWebsiteApplication_Requirements2027-28.pdf",
+      "status": "body",
+      "bodySha256": "1db69228f26573b6f5d537717a5b798e3fef3c94e2e5e2d69775d818fc167387",
+      "sourceIds": [
+        "bme-requirements-2027-28"
+      ],
+      "matchedDates": [
+        "2026-11-15",
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.bme.cuhk.edu.hk/new/mphil-phd.php",
+      "status": "body",
+      "bodySha256": "401e6dde4aa5c7225b8ab5e71960ded642bdb5f406361edcd39f7763d4cb1898",
+      "sourceIds": [
+        "bme-rpg-entry-20261028"
+      ]
+    },
+    {
+      "url": "https://www.cb.cityu.edu.hk/pg/research-degree-programmes/steps-and-procedures",
+      "status": "http_404",
+      "sourceIds": [
+        "cityu-steps"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://www.cityu.edu.hk/ace/programmes-admissions/research-degree-programmes",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-ace-rpg-20261201"
+      ]
+    },
+    {
+      "url": "https://www.cityu.edu.hk/bme/prg-phdmphil.htm",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-bme-rpg-20261201"
+      ]
+    },
+    {
+      "url": "https://www.cityu.edu.hk/bms/doc/pg/rpg/adm-checksheet.pdf",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-bms-phd-checksheet-20261203"
+      ]
+    },
+    {
+      "url": "https://www.cityu.edu.hk/bms/pg/rpg.htm",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-bms-phd-20261203"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://www.cityu.edu.hk/cc/programmes/research-degree-programmes/admission-overview",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-cc-admission-overview-20261203"
+      ]
+    },
+    {
+      "url": "https://www.cityu.edu.hk/chem/programmes/research-postgraduate-programme",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-chem-rpg-20261201"
+      ]
+    },
+    {
+      "url": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/apply-now",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-rpg-apply-fee-20261201"
+      ]
+    },
+    {
+      "url": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/entrance-requirements",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-rpg-entrance-20261201"
+      ]
+    },
+    {
+      "url": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/research-areas",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-rpg-research-areas-20261201"
+      ]
+    },
+    {
+      "url": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/scholarships-financial-aid-and-fees",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-rpg-fees-20261201"
+      ]
+    },
+    {
+      "url": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/steps-and-procedures",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-rpg-steps-20261201"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://www.cityu.edu.hk/en/ph/education/research-degree-programme-phd",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-ph-phd-20261203"
+      ]
+    },
+    {
+      "url": "https://www.cityu.edu.hk/en/slw/prospective-students/research-programmes/master-of-philosophy-mphil-and-doctor-of-philosophy-phd",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-law-degree-20261203"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-ma-phd-leaflet-2027-20261201"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://www.cityu.edu.hk/ma/programmes/postgraduate/master-of-philosophy-mphil",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-ma-rpg-20261201"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://www.cityu.edu.hk/mne/programmes/doctor-philosophy-phd-and-master-philosophy-mphil",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-mne-rpg-20261201"
+      ]
+    },
+    {
+      "url": "https://www.cityu.edu.hk/mse/prospective-students/admission/research-degree",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-mse-rpg-20261201"
+      ]
+    },
+    {
+      "url": "https://www.cityu.edu.hk/phy/research-degree/phd-physics",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-phy-rpg-20261201"
+      ]
+    },
+    {
+      "url": "https://www.cityu.edu.hk/see/programmes/research-degree-programme",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-see-rpg-20261201"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://www.cityu.edu.hk/sye/phdmphil.htm",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-sye-rpg-20261201"
+      ]
+    },
+    {
+      "url": "https://www.cityu.edu.hk/vcs/en/programmes/phd.htm",
+      "status": "challenge_or_empty",
+      "sourceIds": [
+        "cityu-vcs-phd-20261203"
+      ]
+    },
+    {
+      "url": "https://www.cs.cityu.edu.hk/en/academic-programmes/master-philosophy-doctor-philosophy/admissions",
+      "status": "http_403",
+      "sourceIds": [
+        "cityu-cs"
+      ]
+    },
+    {
+      "url": "https://www.cse.cuhk.edu.hk/admission/mphil-phd/regular-admission/",
+      "status": "body",
+      "bodySha256": "cd621701f917dfeec7760390db73195eea51bb813576947b81cb0eba822786cc",
+      "sourceIds": [
+        "CUHK-CSE-REGULAR-2027"
+      ],
+      "matchedDates": [
+        "2026-10-06",
+        "2027-01-12",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.dase.hku.hk/teaching-and-learning/prospective-students/mphil-phd",
+      "status": "body",
+      "bodySha256": "ff831d6444cda3745485ed47c9e8b27eebbe72ce89d5a2d588f203813eff9d0b",
+      "sourceIds": [
+        "hku-dase-rpg-overview-20261028"
+      ]
+    },
+    {
+      "url": "https://www.ds.cityu.edu.hk/programmes/postgraduate-programmes/phd-programme-data-science",
+      "status": "http_404",
+      "sourceIds": [
+        "cityu-ds-phd-2027-catalogue"
+      ]
+    },
+    {
+      "url": "https://www.earthsciences.hku.hk/education/postgraduate_students/research_postgraduates/how_to_apply/",
+      "status": "body",
+      "bodySha256": "9ff13f8938718257332afb0dbaaa830b9a6c26880608db1cb367e25731b5fdc5",
+      "sourceIds": [
+        "hku-earth-20261109-apply"
+      ]
+    },
+    {
+      "url": "https://www.ee.cityu.edu.hk/-/media/project/cityuhk/academic/ee/current_students/research-degree/checklist-for-applicants-of-ee-research-degree-programmes-2026-27.pdf?hash=DCEB9897637AF448DBD0FA234A1A2ADA&rev=eb780427017d4b389aea4eed7f5b63db",
+      "status": "body",
+      "bodySha256": "dbac6cd463c2cfa2189d0a662a6a28658aed7e29b59527eab56141e46545e696",
+      "sourceIds": [
+        "cityu-ee-application-checklist-20261128"
+      ]
+    },
+    {
+      "url": "https://www.ee.cityu.edu.hk/current_students/research_degree/application",
+      "status": "body",
+      "bodySha256": "f8073212892349423a68aff20d84e0ac6a0b6d14dfea996bfe5d2cf34c99ac96",
+      "sourceIds": [
+        "cityu-ee-rpg-application-20261029"
+      ]
+    },
+    {
+      "url": "https://www.ee.cityu.edu.hk/en/current_students/research_degree/admissions",
+      "status": "body",
+      "bodySha256": "dd81d3c9674622afba9f63a0a83aeabe759cdf3bbbf40ea516fece44f93f1a4b",
+      "sourceIds": [
+        "cityu-ee-rpg-admissions-20261029"
+      ]
+    },
+    {
+      "url": "https://www.ees.cuhk.edu.hk/programme/postgraduate-programmes/postgraduate-programme/",
+      "status": "body",
+      "bodySha256": "d29d14a4799eb55f5b085849b94d117a729bfa95dd31bd183f75dc070ed41144",
+      "sourceIds": [
+        "cuhk-ees-20261110-department-programme"
+      ],
+      "matchedDates": [
+        "2027-01-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/admissions/documents-required",
+      "status": "body",
+      "bodySha256": "26a9adece5335ec2f46c92dcaeac4b5f78425b7208b2289ab01607e8a79ba868",
+      "sourceIds": [
+        "cuhk-gs-documents",
+        "seem-central-documents"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/admissions/requirements",
+      "status": "body",
+      "bodySha256": "3c7561ba82ed99c19c379e0ca54527a9b4cbc14e0de46f147ea423efc1f7624d",
+      "sourceIds": [
+        "cuhk-ee-20261111-eligibility",
+        "cuhk-gs-requirements",
+        "seem-central-requirements"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/fees",
+      "status": "body",
+      "bodySha256": "7e850c2e783986260e84135fbc9bef9c84a4b1d648d634b6a69fdbfb26d5e049",
+      "sourceIds": [
+        "cuhk-gs-fees",
+        "seem-central-fees"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/studentships",
+      "status": "body",
+      "bodySha256": "f6bbe650fb8aef6d6496c791abc913a6a3c482b45285f8a707aac471d762ce3d",
+      "sourceIds": [
+        "cuhk-gs-studentships",
+        "seem-central-studentships"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-chinese-art",
+      "status": "body",
+      "bodySha256": "3c2bb46ee22f12a7ee884bc4a284d9761809fd0a1870e7361756891a5c85796d",
+      "sourceIds": [
+        "cuhk-chart-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-cultural-studies",
+      "status": "body",
+      "bodySha256": "80cfe05e18f016b2c30f246150137d06cea2b8d19735a07f7a3fc8ce4a214bdb",
+      "sourceIds": [
+        "cuhk-culs-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-japanese-studies",
+      "status": "body",
+      "bodySha256": "6df733f9bd4d97df7be115e50caf8fe074ddf5726a3a894141decd80754224e5",
+      "sourceIds": [
+        "cuhk-jpn-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-linguistics",
+      "status": "body",
+      "bodySha256": "ebd5788bdbc5a62b3e91ceaf38883eb8f323c0254d68b67399b34f9e902f6f05",
+      "sourceIds": [
+        "cuhk-ling-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/arts/mphil-phd-religious-studies",
+      "status": "body",
+      "bodySha256": "02c75cfd0fd454f6cffc0cc70ee5200f87562fb002851d2911917cd0d30d5598",
+      "sourceIds": [
+        "cuhk-rels-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/business-administration/mphil-phd-accountancy",
+      "status": "body",
+      "bodySha256": "2853492840d7d6ba1b09d85288a3c0f38412915d8a1aa59f83f93a898577f524",
+      "sourceIds": [
+        "cuhk-accountancy-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/business-administration/mphil-phd-decisions-operations-and-technology",
+      "status": "body",
+      "bodySha256": "9cc0f72e7f11f2efb490ae03d02a0727e1c185274e18c2a85f5b5ba2e93ce85a",
+      "sourceIds": [
+        "cuhk-dot-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/business-administration/mphil-phd-finance",
+      "status": "body",
+      "bodySha256": "8164c2a7125af4a33d519f44532175c80363d1dcce9bccbc91e5863d836e2cba",
+      "sourceIds": [
+        "cuhk-finance-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/business-administration/mphil-phd-management",
+      "status": "body",
+      "bodySha256": "d02e276ff00b22b9b4bde4ee97ea9d26e89205efba1b3fb7c92e82954282137a",
+      "sourceIds": [
+        "cuhk-management-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/business-administration/mphil-phd-marketing",
+      "status": "body",
+      "bodySha256": "4562c1eb70c4bc39c37e7dc3d1e980469933acbffd031b0993c44f352f12e089",
+      "sourceIds": [
+        "cuhk-marketing-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/education/phd-education",
+      "status": "body",
+      "bodySha256": "d7ff9a6558d86d3fe1c14b6374b9802b9d6792ce46d9627ee12b9c90d04be46b",
+      "sourceIds": [
+        "cuhk-education-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-01-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/mphil-phd-biomedical-engineering",
+      "status": "body",
+      "bodySha256": "b97a18f98593148148f60cc8ecdf68a3ed08027e842c8eec78f40c428a4478e1",
+      "sourceIds": [
+        "cuhk-bme-gs-2027-20261129"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/mphil-phd-computer-science-and-engineering",
+      "status": "body",
+      "bodySha256": "31cd277bf79bac7550b3a55fab65975222af14a404e9895025a383403c68c563",
+      "sourceIds": [
+        "CUHK-CSE-PROGRAMME"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/mphil-phd-electronic-engineering",
+      "status": "body",
+      "bodySha256": "621e48fb64dd9a7c6c8afa3d371d3869a87e7ee6af5a17476a5ff2590bba9545",
+      "sourceIds": [
+        "cuhk-ee-20261111-programme"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/mphil-phd-information-engineering",
+      "status": "body",
+      "bodySha256": "7154cacc0278f6ea20fd51ebe5780aea036ee8a9a69febf7c3a90a29f8e15e71",
+      "sourceIds": [
+        "cuhk-ie-20261111-programme"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/mphil-phd-mechanical-and-automation-engineering",
+      "status": "body",
+      "bodySha256": "4e9e1fdbc3157ce4268006a9ee658d024f0fa43b622ff7bb881ce04f3a0c79bb",
+      "sourceIds": [
+        "cuhk-mae-gs-2027-20261122"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/mphil-phd-systems-engineering-and-engineering-management",
+      "status": "body",
+      "bodySha256": "86f9a5cfa3c05814436fd29802a7c2029da80e28213f9d0718b38aac9c66de03",
+      "sourceIds": [
+        "seem-central-2027"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/inter-faculty/mphil-phd-earth-system-and-geoinformation-science",
+      "status": "body",
+      "bodySha256": "d442408938058afbfab87ff4bb5a73ebe5a020e3fc05631b2dc72ba25404093d",
+      "sourceIds": [
+        "cuhk-esgs-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/inter-faculty/mphil-phd-gender-studies",
+      "status": "body",
+      "bodySha256": "a605d3a89b8e0e3027bd731aa34b2ad42596661a9fb65cbcde117e5ccdffac05",
+      "sourceIds": [
+        "cuhk-gdrs-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/law/mphil-laws",
+      "status": "body",
+      "bodySha256": "8bacf0828822b29044adc716e6098af44b4175218f34cdd0c69a34fbcf75d0a5",
+      "sourceIds": [
+        "cuhk-law-mphil-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/law/phd-laws",
+      "status": "body",
+      "bodySha256": "f261b67c69a1cfa7b1b2364fbe79c0bfd4977010c9f7424dfe9456a1ebacd591",
+      "sourceIds": [
+        "cuhk-law-phd-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/medicine/mphil-phd-biomedical-sciences",
+      "status": "body",
+      "bodySha256": "6b1a7219ec52c3df28d2761de2676f765db6ba5da5a2340cd79280cc0abc3aea",
+      "sourceIds": [
+        "cuhk-biomedsci-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/medicine/mphil-phd-nursing",
+      "status": "body",
+      "bodySha256": "87116b9448ea0d3818f217d2a11c1208d3497e875b94bb5068e3a8634b8ba6a5",
+      "sourceIds": [
+        "cuhk-nursing-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/medicine/mphil-phd-otorhinolaryngology-and-communication-sciences",
+      "status": "body",
+      "bodySha256": "b5217e4ab1144ac875394336e04dc1f82a0055c1d4b5256931bab271ea5424f5",
+      "sourceIds": [
+        "cuhk-ent-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/medicine/mphil-phd-public-health",
+      "status": "body",
+      "bodySha256": "2f4bbde9053ea266d1f32eccf83552d2bf709f67be21d829c839e31cd264ce33",
+      "sourceIds": [
+        "cuhk-publichealth-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/medicine/mphil-phd-translational-genomics",
+      "status": "body",
+      "bodySha256": "d086544e194f49427a62ee6b4053735396ef0f31e0116ce125563ee74434f0c6",
+      "sourceIds": [
+        "cuhk-transgenomics-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/science/mphil-phd-biochemistry",
+      "status": "body",
+      "bodySha256": "55b64f32f119bf8cef7f2b0d6824f097ed243774bc228f2e957d6b45a18e4d60",
+      "sourceIds": [
+        "cuhk-biochem-gs-2027-20261129"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/science/mphil-phd-biology",
+      "status": "body",
+      "bodySha256": "1049be17b627871d669a9d7c7922ee8e5a8f7518eceb202826a32b2bb1bf4377",
+      "sourceIds": [
+        "cuhk-biology-gs-2027-20261129"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/science/mphil-phd-cell-and-molecular-biology",
+      "status": "body",
+      "bodySha256": "b89aadc80a46aa3dba735216529cdbe8b085f5684dcd6605ca56c6d56ec4a8ad",
+      "sourceIds": [
+        "cuhk-cmb-gs-2027-20261129"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/science/mphil-phd-chemistry",
+      "status": "body",
+      "bodySha256": "327364d2fcbbbcd34449a936664f9b025bd1b9df5ff6d542cee50662e78c684e",
+      "sourceIds": [
+        "cuhk-chemistry-20261109-graduate-school"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/science/mphil-phd-earth-and-environmental-sciences",
+      "status": "body",
+      "bodySha256": "7b23acb063e016d7331027004f706b00f124b4f0b4c5af8cd10a74bcf56129c1",
+      "sourceIds": [
+        "cuhk-ees-20261110-graduate-school"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-01-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/science/mphil-phd-environmental-science",
+      "status": "body",
+      "bodySha256": "247c7b9a3d1eea807c9322f53896f9c7da1bb9f2274ebd25b4cf02d2b2b4ebb8",
+      "sourceIds": [
+        "cuhk-envsci-gs-2027-20261129"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/science/mphil-phd-food-and-nutritional-sciences",
+      "status": "body",
+      "bodySha256": "2f7343f2098200d1a5efd01a068f040b9cde8ae9e7022064fda7c0aa23db1812",
+      "sourceIds": [
+        "cuhk-fns-gs-2027-20261129"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/science/mphil-phd-materials-science-and-engineering",
+      "status": "body",
+      "bodySha256": "5c1566bb909c70cc19548f5fa35add9eb26833e3c3c63a81210a09b4bf080c06",
+      "sourceIds": [
+        "cuhk-mse-rpg-gs-2027-20261122"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/science/mphil-phd-mathematics",
+      "status": "body",
+      "bodySha256": "5308b69b0ac8f3e6425a9073d08fc19a3b2ec85123ac697f2b17def7469cc995",
+      "sourceIds": [
+        "cuhk-math-rpg-gs-2027-20261122"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/science/mphil-phd-molecular-biotechnology",
+      "status": "body",
+      "bodySha256": "9aec4c4c41727fac8fc40619206e09523c6e8a8317d3e3df0e173efc9442df95",
+      "sourceIds": [
+        "cuhk-mbt-gs-2027-20261129"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-communication",
+      "status": "body",
+      "bodySha256": "8732d3c15735619a2748647039847971c751d237d9e211315838c424b41b3184",
+      "sourceIds": [
+        "cuhk-comm-mphil-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-architecture",
+      "status": "body",
+      "bodySha256": "745ccb35f75f95110dc88020e4ce86882d475ef5a1a65b37180e029ec3fc0b8b",
+      "sourceIds": [
+        "cuhk-architecture-gs-20261128"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-economics",
+      "status": "body",
+      "bodySha256": "e90ea480af61963a54214222a2cdb7498aee05b1ca0293fe09f8f2fea69c7ed5",
+      "sourceIds": [
+        "cuhk-econ-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-geography-and-resource-management",
+      "status": "body",
+      "bodySha256": "2eba7596bf415712702bbbf7a6d4bd2bec0d389b9a7cea21450861efbb31a59b",
+      "sourceIds": [
+        "cuhk-grm-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-government-and-public-administration",
+      "status": "body",
+      "bodySha256": "ed9a063e7a653108de1122fb61937609abacb739500a4465d9e4fc055a579ff9",
+      "sourceIds": [
+        "cuhk-gpa-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-industrial-organizational-psychology",
+      "status": "body",
+      "bodySha256": "fcb4515591ab855b09616ef6bf2735fd29ab0febbd5a8be1ae8f8118780fe3a2",
+      "sourceIds": [
+        "cuhk-iop-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-psychology",
+      "status": "body",
+      "bodySha256": "e0c0ac1f1d2ef65e312f823072bf98e64453830268f73f7258393cb000fac772",
+      "sourceIds": [
+        "cuhk-psychology-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-social-welfare",
+      "status": "body",
+      "bodySha256": "f462762b4f289a9c96b455cae65264269775dbcfa996766ee0a5e4b223c7800d",
+      "sourceIds": [
+        "cuhk-swk-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-sociology",
+      "status": "body",
+      "bodySha256": "a561d3ee62e910c447bf878db7aa411d655017b0ef716085da811dc44e44304c",
+      "sourceIds": [
+        "cuhk-sociology-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/social-science/phd-clinical-psychology",
+      "status": "body",
+      "bodySha256": "f05c56915bd86d88aaf5f8cd9d1a914562942dabae6207b52ecdc31825e2d87f",
+      "sourceIds": [
+        "cuhk-clinpsy-gs-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.gs.cuhk.edu.hk/programmes/social-science/phd-communication",
+      "status": "body",
+      "bodySha256": "bce4d5a73d3340b514071641aac55b9abfaa5ac462802f4f01ae0b9e64d56d96",
+      "sourceIds": [
+        "cuhk-comm-phd-2027-20261130"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.ie.cuhk.edu.hk/programmes/mphil-phd-in-information-engineering/admission-to-mphil-phd/",
+      "status": "body",
+      "bodySha256": "8257b3f24376c9510754593320aa60fb80848adae2e23147987920843727fa07",
+      "sourceIds": [
+        "cuhk-ie-20261111-admission"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www.law.hku.hk/prospective-students/research-programmes-mphil-2/",
+      "status": "http_403",
+      "sourceIds": [
+        "hku-law-mphil-2027-20261130"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://www.law.hku.hk/prospective-students/research-programmes-phd-2/",
+      "status": "http_403",
+      "sourceIds": [
+        "hku-law-phd-2027-20261130"
+      ],
+      "matchedDates": []
+    },
+    {
+      "url": "https://www.med.hku.hk/en/teaching-and-learning/postgraduate/rpg",
+      "status": "body",
+      "bodySha256": "209b3f002a33a8b5c20f057f9bd6a11f32c6372bdb16d22162d6670e8231ba48",
+      "sourceIds": [
+        "hku-medicine-rpg-2027-20261130"
+      ]
+    },
+    {
+      "url": "https://www.physics.hku.hk/graduate_studies/for_prospective_students/research_postgraduate_program/",
+      "status": "tls_failure",
+      "sourceIds": [
+        "hku-physics-rpg-20261129"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/ama/study/research-postgraduate-programme/",
+      "status": "body",
+      "bodySha256": "d97f96a0c4ed737e4a81f0a41b241934a610b76e9124d9b33e47f9d0209d2a01",
+      "sourceIds": [
+        "polyu-fcms-ama-general-programme-20261027"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/cee/prospective-students/research-postgraduate-programme/admission-requirement/",
+      "status": "body",
+      "bodySha256": "43955af19dfb2d102fb47d49ae61b995be720d8650bce995aa0b913d65e0af26",
+      "sourceIds": [
+        "polyu-cee-rpg-1-20261029"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/cee/prospective-students/research-postgraduate-programme/application-procedures-and-admission-timeline/",
+      "status": "body",
+      "bodySha256": "8a078ce4649818de97e30975227fa190121a62c1f5c493e1617becc880626607",
+      "sourceIds": [
+        "polyu-cee-may-2027-dept-timeline-20261122"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/cee/prospective-students/research-postgraduate-programme/fees-and-scholarships/",
+      "status": "body",
+      "bodySha256": "aa2b7dfa2f6c5d4d07f65a3f0bed613615e9ca96ceff62d0b060d623554bbc2d",
+      "sourceIds": [
+        "polyu-cee-rpg-3-20261029"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/cee/prospective-students/research-postgraduate-programme/hong-kong-phd-fellowship-scheme/",
+      "status": "body",
+      "bodySha256": "f1de8215495def2c73938f1b6a5eea48f278d239809f0bbbd9f5817956da193c",
+      "sourceIds": [
+        "polyu-cee-rpg-0-20261029"
+      ],
+      "matchedDates": [
+        "2026-12-01"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/comp/-/media/department/comp/programme/2026/phd-flyer-2026_20260922.pdf?rev=d9705e14239a4ea29123041043af4f32&hash=4158F764B5979124E254E8EC72462B54",
+      "status": "body",
+      "bodySha256": "c7cbcc42adb004a0a6671d1dd1e78d11c9a04f26db091d41c8616652fc553d5c",
+      "sourceIds": [
+        "polyu-comp-phd-flyer-2027-20261027"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/dsai/study/rpg/phd-and-mphil-in-data-science-and-artificial-intelligence/",
+      "status": "body",
+      "bodySha256": "69c90f3c33181dd3be74a76ed73b27bc45c3552ae011cfc075339916e26a8758",
+      "sourceIds": [
+        "polyu-fcms-dsai-general-programme-20261027"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/fsn/study/research-postgraduate-programme/",
+      "status": "body",
+      "bodySha256": "6d01f42b72218e05f82d518412fcc6a2fa70219a6c3452811bc27da4e4fe7a08",
+      "sourceIds": [
+        "polyu-fsn-department-rpg-20261122"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/gs/prospective-students/hkpfs/",
+      "status": "body",
+      "bodySha256": "964d308cf5aa5f87060bde4674f0346c8d0d6f0304791c937f4b2537f50d32b3",
+      "sourceIds": [
+        "polyu-gs-hkpfs-2027-package"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/sd/study/rpg/phd/application/",
+      "status": "body",
+      "bodySha256": "8895df844e8b974595e6929eadfc4dc99f46bba6c7da2e8c757dc3b44e50e192",
+      "sourceIds": [
+        "polyu-design-doctoral-application-20261107"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/research-postgraduate-application-fee",
+      "status": "body",
+      "bodySha256": "a03184cb70453296841c762b237fc3176d57e0df7eb5c769f50169366768770a",
+      "sourceIds": [
+        "polyu-eee-20261111-fee"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/research-postgraduate/2023/admission-requirements-rpg",
+      "status": "body",
+      "bodySha256": "a4b6d971d6dbda110dda1704a3fbbbdce3fb6b708814a1bdbaa6066596365a28",
+      "retrievedUrl": "https://www.polyu.edu.hk/study/pg/research-postgraduate/admission-requirements-rpg",
+      "sourceIds": [
+        "polyu-beee-20261110-eligibility",
+        "polyu-rpg-requirements"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/research-postgraduate/find-your-programmes-rpg",
+      "status": "body",
+      "bodySha256": "14d54a3d6b5503af6051749672335198f8e1c334f13898ad73ab3e982f085cbc",
+      "sourceIds": [
+        "polyu-beee-20261110-finder"
+      ],
+      "matchedDates": [
+        "2027-04-11"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/research-postgraduate/research-postgraduate-application-period",
+      "status": "body",
+      "bodySha256": "4e3d23e74a025ecf554919d82b04f35179de356b54a9b11c117beb95fc1c80fb",
+      "sourceIds": [
+        "polyu-calendar"
+      ],
+      "matchedDates": [
+        "2026-12-01"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/research-postgraduate/tuition-fee-and-registration-fee-rpg",
+      "status": "body",
+      "bodySha256": "33b3342eb6c66da463788b09d69a508e280d3d7c3dde316abd0fc122884593c1",
+      "sourceIds": [
+        "polyu-eee-20261111-tuition"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/20263/cee",
+      "status": "body",
+      "bodySha256": "e7cf10cdec50c25393cf998d32d9a3430c219cde58653411daa91823bd06b899",
+      "sourceIds": [
+        "polyu-cee-may-2027-catalogue-20261122"
+      ],
+      "matchedDates": [
+        "2027-01-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/aae",
+      "status": "body",
+      "bodySha256": "b398816df836713e2d0331dc343d354ce9e4a2b582bbdba2696df5f1c3ea6b4a",
+      "sourceIds": [
+        "polyu-aae-sept-2027-20261122"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/af",
+      "status": "body",
+      "bodySha256": "80d217fcde4ed385436987a55ea95364dc2811f84c364976843d5fdd6898cc3e",
+      "sourceIds": [
+        "polyu-af-phd-2027-20261130"
+      ],
+      "matchedDates": [
+        "2027-02-28"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/aih",
+      "status": "body",
+      "bodySha256": "aeaaedcc516831016e1575cda1030b88fc5d2827d20582cbe7d44e0153836372",
+      "sourceIds": [
+        "polyu-aih-rpg-2027-20261130"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/ama",
+      "status": "body",
+      "bodySha256": "d40baadce9e9bdf0538377bdc768fc77ee40cb31ee6440aede60f371c732942c",
+      "sourceIds": [
+        "polyu-fcms-ama-2027-route-20261027"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/apss",
+      "status": "body",
+      "bodySha256": "e8882809b902b2c79bca6d785dd1a897b753df40d436607268dbc4fe0536de98",
+      "sourceIds": [
+        "polyu-apss-rpg-2027-20261130"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/beee",
+      "status": "body",
+      "bodySha256": "4974fce9964efe37dd8d8c9c0b4e0a019e0de3da5055562fa4bf7b802fd3233b",
+      "sourceIds": [
+        "polyu-beee-20261110-programme"
+      ],
+      "matchedDates": [
+        "2027-04-11"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/best",
+      "status": "body",
+      "bodySha256": "dea781739da941d8c9a813737796b5d95446cdcbc267c0222f5528b642a557e8",
+      "sourceIds": [
+        "polyu-best-sept-2027-20261129"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/cee",
+      "status": "body",
+      "bodySha256": "01bcb3f601d8e2d798837639245f27fd87f4fcfe65a73119940e9e6777816cdd",
+      "sourceIds": [
+        "polyu-cee-2027-programme"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/chc",
+      "status": "body",
+      "bodySha256": "2c36ec5d9036d2b9c8debe5838f0c78bd3ad15e4a4f9e78a3084ffc300b983d5",
+      "sourceIds": [
+        "polyu-chc-rpg-2027-20261130"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/chem",
+      "status": "body",
+      "bodySha256": "bc433c5fd6e8e33b57fdf25fa3f0f9fc866c19cc09233faadeb78a9e4a357166",
+      "sourceIds": [
+        "polyu-chem-sept-2027-20261106"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/cmi",
+      "status": "body",
+      "bodySha256": "c92b351a7504f4434c11a8d380945d4dc6b33147a0c7968227bfd70b582ae61a",
+      "sourceIds": [
+        "polyu-cmi-sept-2027-20261122"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/comp",
+      "status": "body",
+      "bodySha256": "864d4c597c03b291ece4152875545970905286ef342198ac92b4a4bbd292b8a3",
+      "sourceIds": [
+        "polyu-fcms-comp-2027-route-20261027"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/dsai",
+      "status": "body",
+      "bodySha256": "34e313a870b2c635820e6880af189f298f258f544f99af993d94c5605da279b5",
+      "sourceIds": [
+        "polyu-fcms-dsai-2027-route-20261027"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/eee",
+      "status": "body",
+      "bodySha256": "191de257eff422b99453ca9c79411662dd6462fe1a7493526f32aad6ca582537",
+      "sourceIds": [
+        "polyu-eee-20261111-programme"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/engl",
+      "status": "body",
+      "bodySha256": "db321cbdaa551cb2df04925b526e29f195a7d1a7df2ef365078cb66a30da7052",
+      "sourceIds": [
+        "polyu-engl-phd-2027-20261130"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/fsn",
+      "status": "body",
+      "bodySha256": "dc242d97dd4e19b742b2ce0539870e895d56f75d2cc469188361afb28eb462e7",
+      "sourceIds": [
+        "polyu-fsn-sept-2027-20261106"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/hti",
+      "status": "body",
+      "bodySha256": "024814531e1b1c1cd4aa8a2b5a745fadab06ab57ee7fcc1425c99b7c4f1366ee",
+      "sourceIds": [
+        "polyu-hti-sept-2027-20261129"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/ise",
+      "status": "body",
+      "bodySha256": "616461b392964212dee9d55765bd717faa8a6056af27d5c75fdf2981c6bf3301",
+      "sourceIds": [
+        "polyu-ise-sept-2027-20261122"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/lms",
+      "status": "body",
+      "bodySha256": "67f2da69b27163048e1066607ab4765437a30b8433867202eff92bf0d020fa8e",
+      "sourceIds": [
+        "polyu-lms-phd-2027-20261130"
+      ],
+      "matchedDates": [
+        "2027-04-30"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/ls",
+      "status": "body",
+      "bodySha256": "d1b3d0302053272171211f9db63b915cf9287431f9d4e7e50d774391ddae7c0e",
+      "sourceIds": [
+        "polyu-ls-sept-2027-20261106"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/lsgs",
+      "status": "body",
+      "bodySha256": "55dbce49f6d9e7291271ca95de520131a27fa47f6e6f3dcfcdabc90a6b1f6808",
+      "sourceIds": [
+        "polyu-lsgs-sept-2027-20261122"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/lst",
+      "status": "body",
+      "bodySha256": "6101a0bd06fa227a0477cc39b505fb7cffb9a72b2da3d901a059337bb638c215",
+      "sourceIds": [
+        "polyu-lst-rpg-2027-20261130"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/me",
+      "status": "body",
+      "bodySha256": "e0913249c3b7230b06c5d318dcb4946c9cef49bdf4c69517299bceca5781a8c7",
+      "sourceIds": [
+        "polyu-me-sept-2027-20261107"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/mm",
+      "status": "body",
+      "bodySha256": "3adae1a2a5c762f9ed519c1eab64450afb5dae0e84e9f6eb8136faca86d098aa",
+      "sourceIds": [
+        "polyu-mm-phd-2027-20261130"
+      ],
+      "matchedDates": [
+        "2027-01-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/pm",
+      "status": "body",
+      "bodySha256": "954033e0d3912e34e7eb77cfb5734d913742f0bca3acf443c3084fbe791082ef",
+      "sourceIds": [
+        "polyu-pm-sept-2027-20261106"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/rs",
+      "status": "body",
+      "bodySha256": "680e7d9177fc023311c034b3b6d24cc3b43a0b917cf01cdffc36a32025762cca",
+      "sourceIds": [
+        "polyu-rs-sept-2027-20261129"
+      ],
+      "matchedDates": [
+        "2027-04-30"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/sd",
+      "status": "body",
+      "bodySha256": "5351f21a07cd5d20cdd1f66addbc9898fd62c408c0895c7f935ffcf54054acb0",
+      "sourceIds": [
+        "polyu-sd-sept-2027-20261106"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/sft",
+      "status": "body",
+      "bodySha256": "ccd4beedae98c6c0dc5f6c41ef1826b60fa365a58068e19c7f46353ac0276092",
+      "sourceIds": [
+        "polyu-sft-sept-2027-20261106"
+      ],
+      "matchedDates": [
+        "2027-05-31"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/shtm",
+      "status": "body",
+      "bodySha256": "682299eca363deff0272934a06e42789e4f7cb50dcdd442b045d7ba057150cc9",
+      "sourceIds": [
+        "polyu-shtm-sept-2027-20261106"
+      ],
+      "matchedDates": [
+        "2027-01-15"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/sn",
+      "status": "body",
+      "bodySha256": "43b513e60fd5e7c73e6091fa5d251208692015c586d9c39ba79bab79c58a64e4",
+      "sourceIds": [
+        "polyu-sn-sept-2027-20261129"
+      ],
+      "matchedDates": [
+        "2027-04-09"
+      ]
+    },
+    {
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/so",
+      "status": "body",
+      "bodySha256": "1402ac5b8b4d1aca6d3df33c2b6deddcc2d9817f1a719609af61f008d3089b24",
+      "sourceIds": [
+        "polyu-so-sept-2027-20261106"
+      ],
+      "matchedDates": [
+        "2027-04-30"
+      ]
+    },
+    {
+      "url": "https://www.scifac.hku.hk/rpg/apply",
+      "status": "body",
+      "bodySha256": "ebef3305ee61e5f0a7b8439c4a505aa57cf61401ec6b0fc262ce6261072097af",
+      "sourceIds": [
+        "hku-math-20261109-science-apply"
+      ]
+    },
+    {
+      "url": "https://www.scifac.hku.hk/rpg/faq",
+      "status": "body",
+      "bodySha256": "e72329f5fddd0444535b19cbd1ae0b5233b47ce55a6fefd21cb6f672103a6292",
+      "sourceIds": [
+        "hku-math-20261109-science-faq"
+      ]
+    },
+    {
+      "url": "https://www.scm.cityu.edu.hk/en/programmes/postgraduate/phd",
+      "status": "http_404",
+      "sourceIds": [
+        "cityu-scm-phd-20261203"
+      ]
+    },
+    {
+      "url": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/m-phil-ph-d-programme-finanical-aid/",
+      "status": "body",
+      "bodySha256": "4e7a5113174814888acf192c1e7c2cdc1b0c7ab1521960caf20b341188a03109",
+      "sourceIds": [
+        "seem-dept-aid"
+      ]
+    },
+    {
+      "url": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/qualifications-for-admission/",
+      "status": "body",
+      "bodySha256": "a7285ea070a89cc993ce6d0ac581949d2d17791ff74d8974402bd9b85529867e",
+      "sourceIds": [
+        "seem-dept-qualifications"
+      ]
+    },
+    {
+      "url": "https://www.sta.cuhk.edu.hk/programmes/m-phil-ph-d-in-statistics/",
+      "status": "body",
+      "bodySha256": "df0dc22d38d432d99f837e18654967cdc20eb57094f871152fb790fef204f0ff",
+      "sourceIds": [
+        "cuhk-statistics-2027"
+      ],
+      "matchedDates": [
+        "2026-12-01",
+        "2027-03-31"
+      ]
+    },
+    {
+      "url": "https://www4.mae.cuhk.edu.hk/research-postgraduate-programme/",
+      "status": "body",
+      "bodySha256": "1ad67691dceb73d74e46a3b681c60628c0ef5f0e998c7abfba2e7aea4bb0f5ed",
+      "sourceIds": [
+        "cuhk-mae-department-rpg-20261122"
+      ]
+    }
+  ],
+  "readerConfirmations": [
+    {
+      "programId": "cityu-cs-rpg",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-cityu-main-20261227"
+    },
+    {
+      "programId": "cityu-ee-phd-route",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-cityu-main-20261227"
+    },
+    {
+      "programId": "cuhksz-sse-cie",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-sse-cie-20261227"
+    },
+    {
+      "programId": "cuhksz-sse-cie",
+      "deadlineIndex": 1,
+      "reviewSourceId": "review-sz-sse-cie-20261227"
+    },
+    {
+      "programId": "cuhksz-ai-rpg",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-ai-20261227"
+    },
+    {
+      "programId": "cuhksz-ai-rpg",
+      "deadlineIndex": 1,
+      "reviewSourceId": "review-sz-ai-20261227"
+    },
+    {
+      "programId": "cuhksz-sme-finance-phd",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-sme-20261227"
+    },
+    {
+      "programId": "cuhksz-sme-economics-phd",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-sme-20261227"
+    },
+    {
+      "programId": "cuhksz-sme-accounting-phd",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-sme-20261227"
+    },
+    {
+      "programId": "cuhksz-sme-marketing-phd",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-sme-20261227"
+    },
+    {
+      "programId": "cuhksz-sme-management-phd",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-sme-20261227"
+    },
+    {
+      "programId": "cuhksz-sme-imba-phd",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-sme-20261227"
+    },
+    {
+      "programId": "cuhksz-sse-med-bme-rpg",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-med-bme-20261227"
+    },
+    {
+      "programId": "cuhksz-sse-med-bme-rpg",
+      "deadlineIndex": 1,
+      "reviewSourceId": "review-sz-sse-20261227"
+    },
+    {
+      "programId": "cuhksz-sse-mat-rpg",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-sse-mat-20261227"
+    },
+    {
+      "programId": "cuhksz-sse-mat-rpg",
+      "deadlineIndex": 1,
+      "reviewSourceId": "review-sz-sse-mat-20261227"
+    },
+    {
+      "programId": "cuhksz-sse-phy-rpg",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-sse-phy-20261227"
+    },
+    {
+      "programId": "cuhksz-sse-phy-rpg",
+      "deadlineIndex": 1,
+      "reviewSourceId": "review-sz-sse-phy-20261227"
+    },
+    {
+      "programId": "cuhksz-sse-chm-rpg",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-sse-chm-20261227"
+    },
+    {
+      "programId": "cuhksz-sse-chm-rpg",
+      "deadlineIndex": 1,
+      "reviewSourceId": "review-sz-sse-chm-20261227"
+    },
+    {
+      "programId": "cuhksz-sse-mse-rpg",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-sse-mse-20261227"
+    },
+    {
+      "programId": "cuhksz-sse-mse-rpg",
+      "deadlineIndex": 1,
+      "reviewSourceId": "review-sz-sse-mse-20261227"
+    },
+    {
+      "programId": "cuhksz-sse-ene-rpg",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-sse-ene-20261227"
+    },
+    {
+      "programId": "cuhksz-sse-ene-rpg",
+      "deadlineIndex": 1,
+      "reviewSourceId": "review-sz-sse-ene-20261227"
+    },
+    {
+      "programId": "cuhksz-med-biology-rpg",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-med-biology-20261227"
+    },
+    {
+      "programId": "cuhksz-med-biomedinfo-rpg",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-med-biomedinfo-20261227"
+    },
+    {
+      "programId": "cuhksz-med-pharmacology-rpg",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-med-pharmacology-20261227"
+    },
+    {
+      "programId": "cuhksz-med-epi-rpg",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-med-epi-20261227"
+    },
+    {
+      "programId": "cuhksz-med-clinical-rpg",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-med-clinical-20261227"
+    },
+    {
+      "programId": "cityu-ds-phd-2027",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-cityu-main-20261227"
+    },
+    {
+      "programId": "cuhksz-sds-ds-rpg-2027",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-sds-ds-20261227"
+    },
+    {
+      "programId": "cuhksz-sds-cs-rpg-2027",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-sz-sds-cs-20261227"
+    },
+    {
+      "programId": "cityu-mne-rpg-2027",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-cityu-main-20261227"
+    },
+    {
+      "programId": "cityu-mse-rpg-2027",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-cityu-main-20261227"
+    },
+    {
+      "programId": "cityu-ace-rpg-2027",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-cityu-main-20261227"
+    },
+    {
+      "programId": "cityu-sye-rpg-2027",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-cityu-main-20261227"
+    },
+    {
+      "programId": "cityu-phy-rpg-2027",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-cityu-main-20261227"
+    },
+    {
+      "programId": "cityu-chem-rpg-2027",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-cityu-main-20261227"
+    },
+    {
+      "programId": "cityu-ma-rpg-2027",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-cityu-main-20261227"
+    },
+    {
+      "programId": "cityu-see-rpg-2027",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-cityu-main-20261227"
+    },
+    {
+      "programId": "cityu-bme-rpg-2027",
+      "deadlineIndex": 0,
+      "reviewSourceId": "review-cityu-main-20261227"
+    }
+  ],
+  "unconfirmedHistoricalDeadlines": [
+    {
+      "programId": "hku-law-mphil-2027",
+      "deadlineIndex": 0
+    },
+    {
+      "programId": "hku-law-phd-2027",
+      "deadlineIndex": 0
+    },
+    {
+      "programId": "cityu-ma-rpg-2027",
+      "deadlineIndex": 1
+    },
+    {
+      "programId": "cityu-ma-rpg-2027",
+      "deadlineIndex": 2
+    },
+    {
+      "programId": "cityu-see-rpg-2027",
+      "deadlineIndex": 1
+    },
+    {
+      "programId": "cityu-see-rpg-2027",
+      "deadlineIndex": 2
+    },
+    {
+      "programId": "cityu-bms-phd-2027",
+      "deadlineIndex": 0
+    },
+    {
+      "programId": "cityu-law-rpg-2027",
+      "deadlineIndex": 0
+    },
+    {
+      "programId": "cityu-law-rpg-2027",
+      "deadlineIndex": 1
+    }
+  ],
+  "unconfirmedIntakes": {
+    "cityu-ee-mphil-route": {
+      "url": "https://www.ee.cityu.edu.hk/en/current_students/research_degree/admissions",
+      "status": "body",
+      "bodySha256": "dd81d3c9674622afba9f63a0a83aeabe759cdf3bbbf40ea516fece44f93f1a4b"
+    },
+    "cityu-neuro-rpg": {
+      "url": "https://www.cityu.edu.hk/neuro/edu/rpg.htm",
+      "status": "challenge_or_empty"
+    },
+    "cityu-bios-rpg": {
+      "url": "https://www.cityu.edu.hk/bios/pg/research.htm",
+      "status": "challenge_or_empty"
+    },
+    "cityu-ph-phd": {
+      "url": "https://www.cityu.edu.hk/en/ph/education/research-degree-programme-phd",
+      "status": "challenge_or_empty"
+    },
+    "cityu-vcs-phd": {
+      "url": "https://www.cityu.edu.hk/vcs/en/programmes/phd.htm",
+      "status": "challenge_or_empty"
+    },
+    "cityu-scm-phd": {
+      "url": "https://www.scm.cityu.edu.hk/en/programmes/postgraduate/phd",
+      "status": "http_404"
+    }
+  },
+  "watchUnits": {
+    "hkust-5": {
+      "url": "https://medicine.hkust.edu.hk/",
+      "status": "body",
+      "bodySha256": "bb47f2f2286048dcc6cd19649ecfa5706e5f1f041adb618399bb2139cdc45b01"
+    },
+    "cityu-9": {
+      "url": "https://www.cityu.edu.hk/see/",
+      "status": "challenge_or_empty"
+    },
+    "cityu-10": {
+      "url": "https://www.cityu.edu.hk/slw/",
+      "status": "challenge_or_empty"
+    },
+    "cityu-innovation": {
+      "url": "https://www.cityu.edu.hk/cai/",
+      "status": "challenge_or_empty"
+    }
+  }
+}

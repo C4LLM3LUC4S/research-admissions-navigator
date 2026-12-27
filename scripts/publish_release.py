@@ -1,6 +1,7 @@
 """Publish a checked offline alpha from an existing tag; never replace remote assets."""
 import argparse
 import hashlib
+import io
 import json
 import os
 import re
@@ -18,41 +19,106 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def bundle_files(folder, tag, source, tree):
-    info = json.loads((folder / "RELEASE_INFO.json").read_text(encoding="utf-8"))
-    if not re.fullmatch(r"v\d+\.\d+\.\d+a\d+", tag):
+def unique_fields(fields):
+    obj = dict(fields)
+    if len(obj) != len(fields):
+        raise ValueError("Duplicate metadata or manifest key")
+    return obj
+
+
+def archive_names(archive):
+    names = set()
+    folded = set()
+    for member in archive.infolist():
+        name = member.orig_filename
+        path = PurePosixPath(name)
+        if (path.is_absolute() or "\\" in name or ":" in name or "\0" in name
+                or any(part in ("", ".", "..") or part.endswith((" ", ".")) for part in name.split("/"))
+                or ((member.external_attr >> 16) & 0o170000) not in (0, 0o100000)):
+            raise ValueError("Unsafe archive path or type")
+        if name.casefold() in folded:
+            raise ValueError("Duplicate archive member")
+        names.add(name)
+        folded.add(name.casefold())
+    return names
+
+
+def checked_asset(folder, info, name, prefix=""):
+    if info.get(prefix + "archive") != name:
+        raise ValueError("Unexpected archive name")
+    path = folder / name
+    if not path.is_file() or path.is_symlink():
+        raise ValueError("Missing or invalid archive")
+    data = path.read_bytes()
+    if len(data) != info.get(prefix + "bytes") or sha(data) != info.get(prefix + "sha256"):
+        raise ValueError("Archive bytes do not match release information")
+    return data
+
+
+def check_light_archive(data, full, names, manifest, build, info):
+    metadata = {"archive", "bytes", "sha256", "app_archive", "app_bytes", "app_sha256"}
+    if build != {key: value for key, value in info.items() if key not in metadata}:
+        raise ValueError("Build and release information differ")
+    dist = {name.removeprefix("source/dist/") for name in names if name.startswith("source/dist/")}
+    shared = {"START_HERE.md", "BUILD_INFO.json"} | {"app/" + name for name in dist}
+    expected = shared | {"MANIFEST.json"} | {name for name in names if name.startswith("source/")}
+    if "index.html" not in dist or names != expected:
+        raise ValueError("Full application differs from committed distribution")
+    for name in dist:
+        if manifest["files"]["source/dist/" + name] != manifest["files"]["app/" + name]:
+            raise ValueError("Full application member differs from committed distribution")
+    with zipfile.ZipFile(io.BytesIO(data)) as app:
+        if archive_names(app) != shared:
+            raise ValueError("Missing or unexpected lightweight archive member")
+        for name in shared:
+            if app.read(name) != full.read(name):
+                raise ValueError("Lightweight archive member differs from full archive: " + name)
+
+
+def bundle_files(folder, tag, source, tree, source_names=None):
+    metadata = (folder / "RELEASE_INFO.json").read_bytes()
+    info = json.loads(metadata, object_pairs_hook=unique_fields)
+    match = re.fullmatch(r"v(\d+)\.(\d+)\.(\d+)a(\d+)", tag)
+    if not match:
         raise ValueError("Only an explicit alpha tag can be published")
     if (info["release_tag"], info["version"], info["source_commit"], info["source_tree"]) != (tag, tag[1:], source, tree):
         raise ValueError("Package, tag and checked source do not match")
     if info["repository_url"] != "https://github.com/" + REPOSITORY:
         raise ValueError("Wrong package repository")
-    name = info["archive"]
-    if name != "Yanxiang-" + tag[1:] + "-offline.zip":
-        raise ValueError("Unexpected archive name")
-    data = (folder / name).read_bytes()
-    if len(data) != info["bytes"] or sha(data) != info["sha256"]:
-        raise ValueError("Archive bytes do not match release information")
-    with zipfile.ZipFile(folder / name) as z:
-        if len(z.namelist()) != len(set(z.namelist())) or z.testzip() is not None:
-            raise ValueError("Corrupt or duplicate archive member")
-        manifest = json.loads(z.read("MANIFEST.json"))
-        build = json.loads(z.read("BUILD_INFO.json"))
+    name = f"Yanxiang-{tag[1:]}-offline.zip"
+    app_name = f"Yanxiang-{tag[1:]}-app.zip"
+    files = {name: checked_asset(folder, info, name)}
+    # A stripped app or app reference must never downgrade a new release to the legacy format.
+    has_app = tuple(map(int, match.groups())) >= (0, 1, 0, 116) or any(
+        key in info for key in ("app_archive", "app_bytes", "app_sha256"))
+    if has_app:
+        files[app_name] = checked_asset(folder, info, app_name, "app_")
+    allowed = set(files) | {"RELEASE_INFO.json", "SHA256SUMS", "summary.json", "publication.json"}
+    if any(path.name not in allowed for path in folder.iterdir()):
+        raise ValueError("Unexpected local package file")
+    with zipfile.ZipFile(io.BytesIO(files[name])) as z:
+        names = archive_names(z)
+        if not {"MANIFEST.json", "BUILD_INFO.json", "source/STATUS.json"} <= names:
+            raise ValueError("Missing full archive metadata")
+        manifest = json.loads(z.read("MANIFEST.json"), object_pairs_hook=unique_fields)
+        build = json.loads(z.read("BUILD_INFO.json"), object_pairs_hook=unique_fields)
         if manifest["source_commit"] != source or build["source_commit"] != source or build["source_tree"] != tree:
             raise ValueError("Archived source identity differs")
         if build["catalog_snapshot"] != info["catalog_snapshot"] or build["publicly_deployed"] is not None:
             raise ValueError("Snapshot or deployment scope differs")
-        if set(z.namelist()) != set(manifest["files"]) | {"MANIFEST.json"}:
+        if names - {"MANIFEST.json"} != set(manifest["files"]):
             raise ValueError("Archive member list differs from manifest")
+        if source_names is not None and {n for n in names if n.startswith("source/")} != source_names:
+            raise ValueError("Archived source paths differ from the checked tree")
         for member, expected in manifest["files"].items():
-            path = PurePosixPath(member)
-            if path.is_absolute() or ".." in path.parts or "\\" in member:
-                raise ValueError("Unsafe archive path")
             payload = z.read(member)
             if len(payload) != expected["bytes"] or sha(payload) != expected["sha256"]:
                 raise ValueError("Archive member digest differs")
-        if json.loads(z.read("source/STATUS.json"))["version"] != tag[1:]:
+        if json.loads(z.read("source/STATUS.json"), object_pairs_hook=unique_fields)["version"] != tag[1:]:
             raise ValueError("Archived version differs")
-    files = {name: data, "RELEASE_INFO.json": (folder / "RELEASE_INFO.json").read_bytes()}
+        if has_app:
+            check_light_archive(files[app_name], z, names, manifest, build, info)
+    files["RELEASE_INFO.json"] = metadata
     sums = "".join(sha(payload) + "  " + key + "\n" for key, payload in files.items()).encode("ascii")
     recorded_sums = (folder / "SHA256SUMS").read_bytes()
     if recorded_sums.decode("ascii").splitlines() != sums.decode("ascii").splitlines():
@@ -164,7 +230,9 @@ def main():
     if source != os.environ.get("GITHUB_SHA") or git("rev-parse", args.tag + "^{commit}") != source:
         raise ValueError("Tag, workflow and checked source differ")
     subprocess.run(["git", "merge-base", "--is-ancestor", source, "origin/main"], cwd=root, check=True)
-    info, files = bundle_files(args.folder, args.tag, source, tree)
+    paths = subprocess.check_output(["git", "ls-tree", "-rz", "--name-only", tree], cwd=root)
+    source_names = {"source/" + name for name in paths.decode("utf-8").split("\0") if name}
+    info, files = bundle_files(args.folder, args.tag, source, tree, source_names)
     notes = (root / "releases" / (args.tag + ".md")).read_text(encoding="utf-8")
     notes += "\n\n对应源码：`" + source + "`；资料快照：`" + info["catalog_snapshot"] + "`。\n"
     result = publish(GitHub(os.environ["GITHUB_TOKEN"]), args.tag, source, "研向 " + args.tag, notes, files)

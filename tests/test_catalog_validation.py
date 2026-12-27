@@ -369,13 +369,15 @@ class LegacyEvidenceChecks(unittest.TestCase):
 class PageAssetChecks(unittest.TestCase):
     def test_public_page_mirror_is_exactly_the_reviewed_offline_page(self):
         school_assets = [path.name for path in (builder.ROOT / 'dist').glob('catalog-*.js')]
-        for name in ('index.html', 'catalog.js', 'logic.js', 'app.js', 'styles.css', 'discovery.css', *school_assets):
+        for name in ('index.html', 'catalog.js', 'logic.js', 'app.js', 'styles.css', 'discovery.css', 'workspace.css',
+                     'planner.js', 'planner.css', 'compare.js', 'compare.css', 'startup-search.js', *school_assets):
             self.assertEqual((builder.ROOT / 'docs' / name).read_bytes(), (builder.ROOT / 'dist' / name).read_bytes(), name)
         self.assertTrue((builder.ROOT / 'docs/.nojekyll').is_file())
 
     def test_served_page_references_the_current_bytes_instead_of_an_older_cached_app(self):
         html = (builder.ROOT / 'dist/index.html').read_text(encoding='utf-8')
-        for name in ('catalog-loader.js', 'logic.js', 'app.js', 'styles.css', 'discovery.css'):
+        for name in ('catalog-loader.js', 'logic.js', 'app.js', 'styles.css', 'discovery.css', 'workspace.css',
+                     'planner.js', 'planner.css', 'compare.js', 'compare.css', 'startup-search.js'):
             digest = hashlib.sha256((builder.ROOT / 'dist' / name).read_bytes()).hexdigest()[:16]
             self.assertRegex(html, re.escape(name + '?v=' + digest))
 

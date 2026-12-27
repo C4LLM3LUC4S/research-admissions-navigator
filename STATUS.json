@@ -1,23 +1,23 @@
 {
-  "version": "0.1.0a115",
-  "stage": "alpha115_discovery_ui",
+  "version": "0.1.0a116",
+  "stage": "alpha116_application_planning",
   "public_repository": "https://github.com/C4LLM3LUC4S/research-admissions-navigator",
-  "checked_date": "2026-12-04",
+  "checked_date": "2026-12-27",
   "working_name": "研向",
-  "scope": "七校研究型硕博申请导航；逐校列学院与学系，整理部分教师研究方向及项目要求，持续扩充专业。不是完整导师库。",
+  "scope": "七校研究型硕博申请导航。比较项目要求、日期和费用，按方向查教师，在本机跟进申请进度。学院、师资名录和导师招生状态分开记录。",
   "counts": {
     "universities": 7,
     "programme_or_route_cards": 192,
     "degree_routes": 326,
     "faculty": 7764,
-    "official_sources": 9932,
-    "programmes_with_partial_requirements": 190,
-    "requirement_items": 793,
-    "programmes_with_partial_finances": 186,
-    "finance_items": 383,
+    "official_sources": 9972,
+    "programmes_with_partial_requirements": 192,
+    "requirement_items": 828,
+    "programmes_with_partial_finances": 192,
+    "finance_items": 658,
     "official_directory_entries": 272,
-    "teacher_linked_sources": 963,
-    "total_sources": 10871,
+    "teacher_linked_sources": 939,
+    "total_sources": 10913,
     "polyu_beee_roster_cards": 99,
     "polyu_beee_profiles_read": 59,
     "polyu_beee_new_faculty": 33,
@@ -257,7 +257,11 @@
     "cuhksz_sse_linked_homepages_read": 19,
     "cuhksz_sse_linked_existing_reused": 1,
     "shared_navigation_links_classified": 200,
-    "new_linked_research_pages": 8
+    "new_linked_research_pages": 8,
+    "crosschecked_external_sources": 2,
+    "unverified_cycles": 6,
+    "unknown_recruitment": 7754,
+    "programme_deadline_notices": 3
   },
   "implemented": [
     "项目/学位/办学实体筛选",
@@ -320,34 +324,30 @@
     "四个理工科学院名单继续逐项核对；跨学院学校保留关联，学院提供的其他入口与旧网址读取状态分开"
   ],
   "verification": {
-    "node_checks": 180,
-    "python_source_date_checks": 3,
-    "backup_schema_write": 3,
+    "backup_schema_write": 4,
     "backup_schema_read": [
       1,
       2,
-      3
+      3,
+      4
     ],
     "catalog_check": "Current source is checked during build and CI; exact run receipts remain separate.",
     "actual_callback_journey_with_DOM_stubs": "passed",
-    "actual_browser_visual_keyboard_native_picker_and_download": "Actual IAB390x844matched card comparison, visible-region keyboard expansion/collapse, completed browser-download event/returned file and browser-filechooser restoration on a fresh origin passed. Windows native dialog and human use not tested.",
+    "actual_browser_visual_keyboard_native_picker_and_download": "Edge automated browser on Windows. Browser download and file input, Escape to close comparison, old backup reload. OS file picker and independent human testing not assessed.",
     "github_CI": "Current commit results are recorded in Actions; this source snapshot does not claim a future CI result.",
     "hosted_service": "GitHub Pages static entry; current deployment availability is checked separately from this source snapshot.",
     "web_entry": "https://c4llm3luc4s.github.io/research-admissions-navigator/",
-    "python_checks": 53
+    "backup_without_plans": 3,
+    "current_test_results": "See Data and local application checks for the exact commit. Counts change as regression cases are added."
   },
   "limitations": [
-    "1378份研究资料、68目录仍非七校导师全集。土木环境106角色卡不当106名不同导师，97主页中30份研究仍待核，9卡无网址不猜补。",
-    "1372份接收状态未知。Kai Zhou组站有2027秋PhD广告，但不证明余位或MPhil接收；研究助理教授、实践、教学与荣休身份分别核指导安排。",
-    "数学、统计、金融和生物统计仅开始整理部分研究线索，尚未补齐各专业申请项目和政策。",
-    "40条项目卡片中38条有部分要求、29条有部分费用。CEE常规轮次未标年，HKPFS2027/28仅博士；2026/27学费与2027/28申请费不混用，完整材料、当期学费及个人资助仍待核。",
-    "部分2027/28资助金额、港理工新制TOEFL与具体院系联系要求尚待核实；未知不补0。",
-    "公开源码与静态页面仍是早期alpha；没有申请经历的公共投稿审核后台。",
-    "实际浏览器操作是开发者走查，不能当独立真人反馈或录取收益。",
-    "功能枢纽目录公开接口的分页标志矛盾，103条只代表本次返回范围；7份无研究栏目继续待核。"
+    "七校仍有师资信息和官网入口待核。7,754 份教师资料未确认招生状态，研究方向不能证明有空位。",
+    "6 个项目缺少明确招生年度。已过期、补录、候选时间、历史费用及当期标准分别展示。校级资助按条件申请，金额不代表实际获奖。",
+    "港中深两个项目与港理工土木及环境工程五月入学存在不同日期口径。请在较早节点前向项目方确认。",
+    "进度、备注和清单由当前浏览器保管。没有自动云同步，日历导出后不会随目录更新。申请记录只生成个人匿名草稿。"
   ],
-  "next": "按七校院系清单轮换。继续核对学术架构、在任研究人员和申请要求。",
-  "count_scope_notes": "observed_profile_links、profile_bodies_read及pending_research_review只统计学院图已列原主页线索；不是全校人口，也不含全部未链接卡片。各校具名计数保留各批范围。",
+  "next": "优先回访三个日期口径不同的项目、六个招生年度待核项目和四个观察单位，按学期复核费用、截止日期和学院目录。",
+  "count_scope_notes": "来源按 evidenceLevel 分类。official 前缀含学校目录入口和受限页面，教师外链及交叉核对的外部资料分别统计。observed_profile_links、profile_bodies_read及pending_research_review只统计学院图已列原主页线索；不是全校人口，也不含全部未链接卡片。各校具名计数保留各批范围。",
   "latest_coverage_batch": {
     "unit": "PolyU Civil and Environmental Engineering",
     "categoryCards": 106,
@@ -365,35 +365,24 @@
     "transportFailures": 2
   },
   "latest_usability_review": {
-    "scope": "Actual publica14 versus candidate; source/records unchanged",
-    "viewport": "390x844; page375/client375",
-    "keywordAreaHeightBefore": 210.734375,
-    "keywordAreaHeightAfter": 99.171875,
-    "mainLinkOffsetBefore": 711.3125,
-    "mainLinkOffsetAfter": 547.046875,
-    "task": "MPhil2027/28biocatalysis→Cao→Chemistry material action→actual download→browser chooser restore→visible keyword keyboard toggle",
-    "humanBenefit": "Not measured; CSS geometry is not human time saved",
-    "subject_sidebar_user_report": {
-      "date": "2026-11-05",
-      "reported": "User screenshots: clipped sidebar and too few visible subjects",
-      "scope": "All currently listed academic parents/children and original teacher research terms; not a complete seven-school census.",
-      "developerEdge": {
-        "viewportObserved": {
-          "width": 1912,
-          "height": 897
-        },
-        "sidebar": {
-          "clientHeight": 851,
-          "scrollHeight": 2372,
-          "keyboardEndScrollTop": 1521,
-          "bottomButtonTop": 810.5
-        },
-        "nativeResponsiveOverrideDidNotMatchRequestedSize": true,
-        "mobileChecked": false
-      },
-      "newSourceRecords": 0,
-      "newFaculty": 0
-    }
+    "environment": "Windows Edge, isolated automated profiles, synthetic data",
+    "viewportWidths": [
+      320,
+      375,
+      390,
+      430,
+      600,
+      740,
+      741,
+      768,
+      820,
+      1024,
+      1280,
+      1366,
+      1590
+    ],
+    "scope": "探索和我的清单全宽度，三校四页对比检查 320、390、1280。导出日历、保存进度、刷新及旧备份恢复。",
+    "independentHumanUse": false
   },
   "latest_structure_review": {
     "receipt": "data/research/college-priority-20261029.json",
@@ -462,7 +451,7 @@
       "envrStaticShellExcluded": true
     }
   },
-  "release_scope_note": "搜索入口、手机筛选和项目卡片阅读层级优化；备份恢复与申请季巡检接续验收。",
+  "release_scope_note": "线上与离线使用同一套页面。轻量包适合申请使用，完整包额外附源码与历史资料。",
   "unreleased_source_note": "版本发布与公开附件见 GitHub Releases；个人清单保存在本机，换设备前下载完整备份。",
   "released_changes_a27": [
     "港大法学院2024行政统一声明与城大商学院实给HTTPS入口",
@@ -494,20 +483,21 @@
     "项目卡片直接显示下一步和截止日期，具体申请流程、材料、资助和来源可展开查看。",
     "港中文护理及公共卫生学院接上官网入口。港科大环境及可持续发展学部增加学部主任介绍。"
   ],
-  "current_catalogue_snapshot": "sha256:0fe5963e6b47d07db3aedcef74cb70b99b2438c8416fe7bbe88143a41b7dcb7a",
-  "latest_data_batch": "data/research/cityu-ds-phd-20261117.json",
+  "current_catalogue_snapshot": "sha256:1e3e026834683d09d0b190b6ebbce898157e3904586a1fb4bbaed052fdef5b59",
+  "latest_data_batch": "data/research/application-review-20261227.json",
   "released_changes_a30": [
     "机械工程系已列人员、任职和研究资料可按方向查看。",
     "补齐一批 2027/28 当期研究学位与申请材料入口。",
     "新项目要求可加入待办，并随完整备份保存和恢复。"
   ],
   "changes_in_this_version": [
-    "搜索入口前置，按钮和回车均可查询导师。",
-    "手机按需展开筛选，当前学位和学校选择保持可见。",
-    "项目卡片突出标题、联系要求与截止日期。",
-    "接续截止巡检及完整备份恢复验收。"
+    "七校申请复核，新增 42 条来源。保留历史年度与三处日期差异提示。",
+    "项目关键词检索和 2 至 3 个项目对比。",
+    "收藏项目，按学位和入学轮次跟进阶段，导出近期申请日历。",
+    "兼容格式 1 至 4 的清单，保护旧记录并确认替换操作。",
+    "更新桌面与手机布局，提供日常轻量离线包和含源码的完整包。"
   ],
-  "catalogue_snapshot": "sha256:ae0327bdf580bdea658dc050754461369be5d3a353d1925224522898092c6356",
+  "catalogue_snapshot": "sha256:1e3e026834683d09d0b190b6ebbce898157e3904586a1fb4bbaed052fdef5b59",
   "sse_remaining_profiles_20261111": {
     "old_roster_cards": 172,
     "associated_records": 171,
@@ -528,5 +518,6 @@
     "school_duplicate": "Wenqing GAO",
     "individual_division_profiles_read_in_this_batch": 0,
     "scope": "学部与理学院名录分别保存；个人正文复用候选继续核对，未当新增研究记录。"
-  }
+  },
+  "application_audit": "data/research/application-audit-20261227.json"
 }

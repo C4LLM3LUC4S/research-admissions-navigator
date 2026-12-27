@@ -4,6 +4,7 @@ Run this script to build data/catalog.json and dist/catalog.js. --check validate
 both existing outputs against the source packs without rewriting any file.
 """
 import argparse
+from copy import deepcopy
 import hashlib
 from html import escape
 import json
@@ -14,7 +15,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-CHECKED = "2026-12-04"
+CHECKED = "2026-12-27"
 BASE_SOURCE_DATE = "2026-10-26"
 CYCLE = "2027/28"
 TAGS = ("人工智能", "机器学习", "计算机视觉", "自然语言处理", "机器人与控制", "数据挖掘", "网络与系统", "理论与优化", "数学与统计", "金融与精算", "生物医学与健康", "软件工程与编程语言", "网络安全", "人机交互", "数据库与数据系统", "计算机图形学", "计算机音乐与音频", "环境与可持续发展", "物理与化学", "材料与能源", "土木与机械工程", "经济与管理", "人文与社会科学", "教育学", "设计与创意", "旅游与酒店管理", "电子与集成电路", "生命科学与生物工程", "化学工程")
@@ -45,6 +46,44 @@ UNIVERSITIES = [
 
 def load(name):
     return json.loads((ROOT / "data/research" / name).read_text(encoding="utf-8"))
+
+
+def apply_application_review(catalog, review):
+    """Apply a dated, explicit programme list. Never infer a future intake from university policy."""
+    projects = {p["id"]: p for p in catalog["programs"]}
+    sources = {s["id"]: s for s in review["sources"]}
+    assert len(sources) == len(review["sources"])
+    assert sources.keys().isdisjoint(s["id"] for s in catalog["sources"])
+    for source in sources.values():
+        validate_read_receipt(source)
+    catalog["sources"].extend(review["sources"])
+    used = set()
+    for update in review["updates"]:
+        assert update["programIds"] and len(set(update["programIds"])) == len(update["programIds"])
+        ids = update["sourceIds"]
+        assert ids and set(ids) <= sources.keys()
+        used.update(ids)
+        for pid in update["programIds"]:
+            p = projects[pid]
+            assert p["universityId"] == update["universityId"]
+            p["sourceIds"] = p["sourceIds"] + [sid for sid in ids if sid not in p["sourceIds"]]
+            if "deadlineNotice" in update:
+                assert p["deadlines"] and "deadlineNotice" not in p and update["deadlineNotice"].strip()
+                p["deadlineNotice"] = update["deadlineNotice"]
+            for key in ("requirements", "finances"):
+                for template in update.get(key, []):
+                    item = deepcopy(template)
+                    assert item["sourceIds"] and set(item["sourceIds"]) <= set(ids)
+                    if key == "finances":
+                        item["id"] = pid + "-" + item["id"]
+                    p.setdefault(key, []).append(item)
+            for replacement in update.get("financeReplacements", []):
+                before, after = replacement["before"], replacement["after"]
+                assert before["id"] == after["id"] and before["kind"] == after["kind"]
+                assert set(after["sourceIds"]) & set(ids)
+                assert p["finances"].count(before) == 1, (pid, before["id"])
+                p["finances"][p["finances"].index(before)] = deepcopy(after)
+    assert used == sources.keys()
 
 
 def topics(words):
@@ -4810,6 +4849,7 @@ def build_catalog():
             for entry in batch["staffEntries"]
         )
 
+    apply_application_review(catalog, load("application-review-20261227.json"))
     return catalog
 
 
@@ -5640,7 +5680,8 @@ def main():
                ROOT / "data/coverage.json": json.dumps(quality, ensure_ascii=False, indent=2) + "\n",
                ROOT / "data/snapshots" / (identity + ".json"): encoded}
     assets = {name: (js.encode("utf-8") if name == "catalog.js" else (ROOT / "dist" / name).read_text(encoding="utf-8").encode("utf-8"))
-              for name in ("catalog.js", "logic.js", "app.js", "styles.css", "discovery.css", "startup-search.js")}
+              for name in ("catalog.js", "logic.js", "app.js", "styles.css", "discovery.css", "startup-search.js",
+                           "planner.js", "planner.css", "compare.js", "compare.css", "workspace.css")}
     outputs[ROOT / "docs/faculty-index.js"] = index_js
     assets.pop("catalog.js")
     assets["catalog-loader.js"] = school_scripts["catalog-loader.js"].encode("utf-8")
@@ -5654,6 +5695,10 @@ def main():
         "<!-- STARTUP_PROJECTS_START -->\n" + startup_project_html(catalog)
         + "\n<!-- STARTUP_PROJECTS_END -->", html, flags=re.S,
     )
+    assert count == 1
+    size = (f"{len(catalog['universities'])} 所学校 · {len(catalog['programs'])} 个项目 · "
+            f"{len(catalog['faculty']):,} 位导师")
+    html, count = re.subn(r'(?<=id="catalog-size">)[^<]+', size, html)
     assert count == 1
     outputs[index] = asset_versioned_html(html, assets)
     # GitHub Pages serves this generated mirror; --check prevents it drifting from the offline page.

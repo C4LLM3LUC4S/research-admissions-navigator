@@ -36,7 +36,15 @@ test('new Chinese directions and research words locate bounded original research
 });
 test('CBME and BIEN stay separate fromMSc, programme coordinators and unknown complete material lists',()=>{
  for(const code of ['cbme','bien']){const p=C.programs.find(p=>p.id==='hkust-'+code+'-rpg');assert.deepEqual(p.degrees,['MPhil','PhD']);assert.equal(source(p.sourceIds[0]).url,'https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-'+code);assert.equal(p.contact.status,'unknown');assert.match(p.selection.text,/未核到/);assert.match(p.requirements.find(r=>r.label==='完整上传材料还需核对').text,/未取得正文/);
- const fee=L.financesFor(p,profile())[0];assert.equal(fee.kind,'application_fee');assert.equal(fee.rates[0].value,180);assert.equal(fee.rates[0].basis,'page_reference');assert.ok(!p.finances.some(f=>f.kind==='tuition'||f.kind==='studentship'));
+ const [fee,tuition,pgs]=L.financesFor(p,profile());
+ assert.equal(fee.kind,'application_fee');assert.equal(fee.rates[0].value,180);assert.equal(fee.rates[0].basis,'page_reference');
+ assert.deepEqual(p.finances.map(item=>item.kind),['application_fee','tuition','studentship']);
+ assert.deepEqual(tuition.sourceIds,['review-hkust-tuition-20261227']);
+ assert.deepEqual(pgs.sourceIds,['review-hkust-pgs-20261227']);
+ assert.deepEqual(L.financeRates(tuition,profile()).matched.map(rate=>rate.value),[49500]);
+ assert.deepEqual(L.financeRates(tuition,profile('','MPhil','2026/27 Spring')).matched.map(rate=>rate.value),[47000]);
+ assert.deepEqual(L.financeRates(pgs,profile()).matched,[]);
+ assert.deepEqual(L.financeRates(pgs,profile()).reference.map(rate=>rate.value),[229620]);
  assert.match(p.requirements.find(r=>r.label==='英语：托福新旧分制分开').text,/2026年1月21日/);assert.match(p.requirements.find(r=>r.label==='英语：托福新旧分制分开').text,/4.5/);}
  const bien=C.programs.find(p=>p.id==='hkust-bien-rpg');assert.match(bien.requirements.find(r=>r.label.startsWith('非生物背景')).text,/可能/);assert.match(bien.requirements.find(r=>r.label.startsWith('非生物背景')).text,/不能改写成必须生物本科/);
 });

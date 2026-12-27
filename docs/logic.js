@@ -647,8 +647,23 @@
       /英语|IELTS|TOEFL/i.test(item.label+' '+item.text));
     return {exams,higherEnglish};
   }
+  // Exact campus aliases prevent HKU searches from also matching HKUST.
+  const campusTerms = new Map([
+    ['hku','hku'],['港大','hku'],['hkust','hkust'],['港科大','hkust'],['港科','hkust'],
+    ['港科广','hkustgz'],['hkust-gz','hkustgz'],['hkust(gz)','hkustgz'],['hkustgz','hkustgz'],
+    ['cuhk','cuhk'],['港中文','cuhk'],['港中大','cuhk'],['港中深','cuhksz'],['港中文深圳','cuhksz'],
+    ['cuhk-sz','cuhksz'],['cuhksz','cuhksz'],['cuhk(sz)','cuhksz'],['理大','polyu'],['城大','cityu']
+  ]);
   function programResults(catalog, profile, controls = {}, now = Date.now()) {
-    const rows = programsFor(catalog,profile).map(program => {
+    const fold = value => value.normalize('NFKC').toLowerCase();
+    const query = fold(controls.query || '').split(/[\s,，、]+/).filter(Boolean);
+    const rows = programsFor(catalog,profile).filter(p => {
+      if (!query.length) return true;
+      const u = catalog.universities.find(school => school.id === p.universityId);
+      const fields = fold([p.name, p.id, p.scope, u?.name, u?.short, u?.en, u?.id].join(' '));
+      return query.every(term => campusTerms.has(term) ? p.universityId === campusTerms.get(term) :
+        fields.includes(term) || (term === 'computer' && p.name.includes('计算机')));
+    }).map(program => {
       const university = catalog.universities.find(u => u.id === program.universityId);
       return {program,deadline:programDeadline(program,profile,university,now),...programRequirementFlags(program,profile)};
     }).filter(row => (!controls.upcoming || row.deadline.nearest !== null) &&
@@ -685,8 +700,11 @@
       const previous={snapshotId:state.catalogSnapshotId??null,checkedDate:state.catalogCheckedDate};
       if(!catalogHistory.some(entry=>entry.snapshotId===previous.snapshotId&&entry.checkedDate===previous.checkedDate))catalogHistory.push(previous);
     }
-    const value={kind:'research-admissions-navigator-local',schemaVersion:3,catalogCheckedDate:catalog.checkedDate,catalogSnapshotId:catalog.snapshotId||null,
+    // Keep plan-free exports readable by the previous offline edition.
+    const hasPlans = state.plans && Object.keys(state.plans).length > 0;
+    const value={kind:'research-admissions-navigator-local',schemaVersion:hasPlans?4:3,catalogCheckedDate:catalog.checkedDate,catalogSnapshotId:catalog.snapshotId||null,
       catalogHistory,profile:state.profile,shortlist:state.shortlist,tasks:state.tasks,sourceIds:state.sourceIds || []};
+    if (hasPlans) value.plans = state.plans;
     return validatePortable(value,catalog);
   }
   function validateCatalogHistory(value) {
@@ -734,9 +752,15 @@
     return null;
   }
   function validatePortable(value, catalog) {
-    if (!value || value.kind !== 'research-admissions-navigator-local' || ![1,2,3].includes(value.schemaVersion)) throw new Error('这不是当前版本可载入的完整研向备份。若来自更新版本，请用对应版本打开，并保留原文件。');
+    if (!value || value.kind !== 'research-admissions-navigator-local' || ![1,2,3,4].includes(value.schemaVersion)) throw new Error('这不是当前版本可载入的完整研向备份。若来自更新版本，请用对应版本打开，并保留原文件。');
     if(value.schemaVersion>=2&&!Array.isArray(value.catalogHistory))throw new Error('这份备份缺少资料版本历史，请保留完整原文件。');
-    if(value.schemaVersion===3&&typeof value.profile?.researchQuery!=='string')throw new Error('这份备份缺少研究关键词字段，请保留完整原文件。');
+    if(value.schemaVersion>=3&&typeof value.profile?.researchQuery!=='string')throw new Error('这份备份缺少研究关键词字段，请保留完整原文件。');
+    const extra = {};
+    if (value.schemaVersion===4) {
+      const planner = typeof module === 'object' && module.exports ? require('./planner.js') : globalThis.YXPlanner;
+      if (!planner || !Object.hasOwn(value,'plans')) throw new Error('无法读取申请计划，请使用含申请中心的完整版本。');
+      extra.plans = planner.normalizePlans(value.plans,catalog);
+    } else if (Object.hasOwn(value,'plans')) throw new Error('申请计划与备份版本不匹配。');
     const facultyIds=new Set(catalog.faculty.map(f=>f.id));
     const aliases=catalog.facultyAliases||{};
     const canonicalFacultyId=id=>Object.hasOwn(aliases,id)?aliases[id]:id;
@@ -757,12 +781,23 @@
     });
     const snapshot=value.catalogSnapshotId===undefined?null:value.catalogSnapshotId;
     if(snapshot!==null&&(typeof snapshot!=='string'||!/^sha256:[0-9a-f]{64}$/.test(snapshot)))throw new Error('资料版本编号不正确，请保留原文件。');
-    return {kind:value.kind,schemaVersion:value.schemaVersion,catalogCheckedDate:text(value.catalogCheckedDate,30,'资料日期'),catalogSnapshotId:snapshot,catalogHistory:validateCatalogHistory(value.catalogHistory),profile,shortlist,tasks,sourceIds};
+    return {kind:value.kind,schemaVersion:value.schemaVersion,catalogCheckedDate:text(value.catalogCheckedDate,30,'资料日期'),catalogSnapshotId:snapshot,catalogHistory:validateCatalogHistory(value.catalogHistory),profile,shortlist,tasks,sourceIds,...extra};
+  }
+  // The optional school index and JSON indentation must never make our own
+  // records too large to read. Only plain user data counts toward capacity.
+  function serializePortable(value, facultySchools) {
+    const encoder = new TextEncoder();
+    const fits = text => encoder.encode(text).length <= 1024*1024;
+    const preferred = facultySchools ? JSON.stringify({...value,facultySchools}) : JSON.stringify(value,null,2)+'\n';
+    if(fits(preferred))return preferred;
+    const compact = JSON.stringify(value);
+    if(fits(compact))return compact;
+    throw new Error('清单超过 1 MiB，未覆盖原记录。请精简过长的备注或待办后重试。');
   }
   function parsePortable(raw, catalog) {
     if (typeof raw!=='string' || new TextEncoder().encode(raw).length>1024*1024) throw new Error('备份超过 1 MiB，请保留原文件，不要删改后硬载入。');
     let value;try { value=JSON.parse(raw); } catch (_) { throw new Error('JSON 文件不完整或格式有误，请换回完整备份。'); }
     return validatePortable(value,catalog);
   }
-  return {academicChineseName,academicLabel,INTERESTS,officialUrl,sourceUrl,facultyLinks,facultyLinkSections,observedProfileUrl,directoryResearchSource,defaultProfile,cyclesFor,cycleLabel,matchedTopics,matchedResearchTerms,facultySearch,applicationDegrees,programsFor,programResults,programDeadline,facultyFor,directoriesFor,reviewedForDirectory,requirementsFor,financesFor,financeRates,financeRateText,preparationNote,deadlineState,isHongKongUniversity,fundingFor,deadlinesFor,availabilityText,portable,researchOptions,searchResearchOptions,sharedSchoolRead,validatePortable,parsePortable};
+  return {academicChineseName,academicLabel,INTERESTS,officialUrl,sourceUrl,facultyLinks,facultyLinkSections,observedProfileUrl,directoryResearchSource,defaultProfile,cyclesFor,cycleLabel,matchedTopics,matchedResearchTerms,facultySearch,applicationDegrees,programsFor,programResults,programDeadline,facultyFor,directoriesFor,reviewedForDirectory,requirementsFor,financesFor,financeRates,financeRateText,preparationNote,deadlineState,isHongKongUniversity,fundingFor,deadlinesFor,availabilityText,portable,researchOptions,searchResearchOptions,sharedSchoolRead,validatePortable,serializePortable,parsePortable};
 }));

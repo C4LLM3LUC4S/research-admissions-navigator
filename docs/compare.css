@@ -1,0 +1,206 @@
+/* In-page selections persist across filtering, but never as part of a backup. */
+.yx-cp-toggle {
+  color: var(--teal);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 12px;
+  min-height: 42px;
+}
+.yx-cp-toggle:hover { border-color: var(--teal); }
+.yx-cp-toggle[aria-pressed="true"] { color: white; border-color: var(--teal); background: var(--teal); }
+
+#compare-dock {
+  position: sticky;
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  margin: 12px auto;
+  width: fit-content;
+  max-width: calc(100% - 24px);
+  z-index: 6;
+}
+.yx-cp-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 10px 6px 16px;
+  background: var(--ink);
+  color: white;
+  font-size: 14px;
+  border-radius: 16px;
+  box-shadow: 0 8px 28px rgba(12, 28, 42, .2);
+}
+.yx-cp-count { font-variant-numeric: tabular-nums; }
+.yx-cp-start,
+.yx-cp-clear,
+.yx-cp-action,
+.yx-cp-plain,
+.yx-cp-tab {
+  border: 0;
+  min-height: 42px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--teal);
+}
+.yx-cp-start { background: var(--surface); color: var(--ink); }
+.yx-cp-clear { color: white; padding-inline: 6px; }
+.yx-cp-bar button:focus-visible { outline: 2px solid white; outline-offset: 2px; }
+.yx-cp-bar button:hover { text-decoration: underline; text-underline-offset: 4px; }
+.yx-cp-action { background: var(--teal-soft); }
+.yx-cp-plain { padding-inline: 4px; }
+.yx-cp-dialog button:hover { background: var(--teal-soft); color: var(--ink); }
+html:has(#compare-dock:not([hidden])) { scroll-padding-bottom: calc(86px + env(safe-area-inset-bottom, 0px)); }
+body:has(#compare-dock:not([hidden])) .results-jump {
+  bottom: calc(82px + env(safe-area-inset-bottom, 0px));
+}
+
+html:has(.yx-cp-dialog[open]) { overflow: hidden; }
+.yx-cp-dialog {
+  width: min(1120px, 96vw);
+  max-width: none;
+  height: min(880px, 92dvh);
+  max-height: 92vh;
+  max-height: 92dvh;
+  border: none;
+  border-radius: 18px;
+  padding: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 14px;
+  overflow: hidden;
+}
+.yx-cp-dialog[open] { display: flex; flex-direction: column; }
+.yx-cp-dialog::backdrop { background: rgba(14, 32, 39, .55); }
+.yx-cp-header,
+.yx-cp-top,
+.yx-cp-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.yx-cp-header { padding: 12px 20px 6px; }
+.yx-cp-title { margin: 0 auto 0 0; font-size: 21px; }
+.yx-cp-tabs {
+  display: flex;
+  border-bottom: 1px solid var(--line);
+  padding: 0 12px;
+  gap: 4px;
+}
+.yx-cp-tab { border-radius: 7px 7px 0 0; color: var(--muted); }
+.yx-cp-tab[aria-pressed="true"] { color: var(--teal); box-shadow: inset 0 -3px var(--teal); }
+.yx-cp-dialog :focus-visible { outline-offset: 0; }
+.yx-cp-scroll {
+  overflow: auto;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+  padding: 0 20px 16px;
+  scroll-padding-top: 14rem;
+}
+.yx-cp-scroll:focus-visible { outline: 2px solid var(--teal); outline-offset: -2px; }
+.yx-cp-intro {
+  padding: 8px 12px;
+  margin: 12px 0 0;
+  border-radius: 6px;
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+.yx-cp-projects, .yx-cp-cells {
+  display: grid;
+  grid-template-columns: repeat(var(--yx-cp-columns), minmax(0, 1fr));
+}
+.yx-cp-projects {
+  position: sticky;
+  top: 0;
+  border-block: 8px solid var(--surface);
+  background: var(--surface);
+}
+.yx-cp-project {
+  display: flex;
+  flex-direction: column;
+  padding: 4px 16px;
+  min-width: 0;
+}
+.yx-cp-school { font-size: 14px; color: var(--teal); }
+.yx-cp-name { font-size: 17px; line-height: 1.45; flex: 1; margin: 0 0 8px; }
+.yx-cp-links a { display: inline-flex; align-items: center; min-height: 42px; }
+.yx-cp-route, .yx-cp-select {
+  min-height: 40px;
+  font-size: 14px;
+  color: var(--ink);
+  padding: 6px 8px;
+  border-radius: 7px;
+  background: var(--paper);
+}
+.yx-cp-route { display: flex; align-items: center; }
+.yx-cp-select { border: 1px solid var(--line); max-width: 100%; }
+.yx-cp-label {
+  background: var(--teal-soft);
+  color: var(--ink);
+  font-weight: 600;
+  border-radius: 8px;
+  margin: 0;
+  padding: 7px 16px;
+  font-size: 14px;
+}
+.yx-cp-cell { padding: 14px 16px; }
+.yx-cp-cell + .yx-cp-cell, .yx-cp-project + .yx-cp-project { border-left: 1px solid var(--line); }
+.yx-cp-cell p { margin: 4px 0; }
+.yx-cp-cell strong { display: block; }
+.yx-cp-cell > * + strong { margin-top: 16px; }
+.yx-cp-refs { margin: 5px 0; }
+.yx-cp-refs summary { cursor: pointer; padding: 4px 0; color: var(--teal); }
+.yx-cp-refs small { display: block; color: var(--muted); margin-bottom: 6px; font-size: 12px; }
+.yx-cp-good { color: var(--teal); }
+.yx-cp-muted { color: var(--muted); }
+.yx-cp-warn { color: var(--amber); }
+.yx-cp-identity { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); margin: 0; }
+@media (max-height: 650px), (max-width: 740px) {
+  .yx-cp-projects { position: static; }
+  .yx-cp-scroll { scroll-padding-top: 10px; }
+}
+/* On small displays each question keeps its answers together, with explicit
+   project labels instead of requiring side-scrolling to recover a column. */
+@media (max-width: 740px) {
+  .yx-cp-dialog { width: 100vw; height: 100vh; height: 100dvh; max-height: 100%; border-radius: 0; }
+  .yx-cp-header { padding: 8px 12px; }
+  .yx-cp-title { font-size: 18px; }
+  .yx-cp-tabs { padding: 0 8px; gap: 0; }
+  .yx-cp-tab { flex: 1; padding: 6px 0; font-size: 13px; }
+  .yx-cp-scroll { padding: 0 12px calc(12px + env(safe-area-inset-bottom, 0px)); }
+  .yx-cp-scroll[data-overview="false"] { padding-top: 12px; }
+  .yx-cp-scroll[data-overview="false"] .yx-cp-projects { display: none; }
+  .yx-cp-projects, .yx-cp-cells { grid-template-columns: minmax(0, 1fr); }
+  .yx-cp-project, .yx-cp-cell { padding: 10px 4px; }
+  .yx-cp-project + .yx-cp-project, .yx-cp-cell + .yx-cp-cell {
+    border-left: none;
+    border-top: 1px solid var(--line);
+  }
+  .yx-cp-project { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 10px; align-items: center; }
+  .yx-cp-top { display: contents; }
+  .yx-cp-school { grid-area: 1 / 1; }
+  .yx-cp-top .yx-cp-plain { grid-area: 1 / 2; justify-self: end; }
+  .yx-cp-name { grid-area: 2 / 1 / 3 / 3; font-size: 16px; }
+  .yx-cp-select, .yx-cp-route { grid-area: 3 / 1; }
+  .yx-cp-links { grid-area: 3 / 2; }
+  .yx-cp-identity {
+    position: static;
+    width: auto;
+    height: auto;
+    clip-path: none;
+    color: var(--teal);
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+  .yx-cp-label { padding: 8px; }
+  .yx-cp-bar { font-size: 13px; gap: 8px; padding-inline: 12px 6px; }
+  .yx-cp-start { padding-inline: 8px; }
+}
+@media (max-width: 374px) {
+  .yx-cp-select, .yx-cp-route { grid-column: 1 / 3; }
+  .yx-cp-links { grid-area: 4 / 1 / 5 / 3; }
+}

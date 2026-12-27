@@ -64,7 +64,13 @@ test('current September routes open actual2027 pages and preserve the closed Jan
 });
 
 test('PhD fees and conditional scholarship caps never become MPhil costs, zeroes or an awarded total',()=>{
-  const p=C.programs.find(p=>p.id==='polyu-computing-rpg');assert.equal(L.financesFor(p,profile('MPhil')).length,0);
+  const p=C.programs.find(p=>p.id==='polyu-computing-rpg');
+  const mphil=L.financesFor(p,profile('MPhil'));
+  assert.deepEqual(mphil.map(item=>item.kind),['studentship','application_fee','tuition']);
+  assert.ok(mphil.every(item=>item.sourceIds.every(id=>id.startsWith('review-polyu-'))));
+  assert.ok(mphil.every(item=>!item.id.startsWith('polyu-comp-phd-')));
+  assert.deepEqual(L.financeRates(mphil[0],profile('MPhil')).matched,[]);
+  assert.deepEqual(L.financeRates(mphil[2],profile('MPhil')).matched.map(r=>r.value),[99000,49500]);
   const tuition=p.finances.find(x=>x.kind==='tuition'),rates=L.financeRates(tuition,profile()).matched;
   assert.equal(rates.length,1);assert.equal(rates[0].value,49500);assert.equal(rates[0].cycle,'2027/28');
   const award=p.finances.find(x=>x.kind==='studentship');assert.match(award.text,/不能相加/);assert.match(award.text,/已获待遇/);

@@ -144,3 +144,25 @@ test('the new backup format requires its history field while preserving old v1 r
   const current=L.portable(C,L.parsePortable(JSON.stringify(old),C));assert.equal(current.schemaVersion,3);assert.ok(Array.isArray(current.catalogHistory));
   const broken=structuredClone(current);delete broken.catalogHistory;assert.throws(()=>L.validatePortable(broken,C),/缺少资料版本历史/);
 });
+
+test('exact school terms and mixed-language partial queries keep campuses separate',()=>{
+  const catalog=require('../data/catalog.json');
+  const search=query=>L.programResults(catalog,L.defaultProfile(catalog),{query});
+  for(const [term,id] of [['ＨＫＵ','hku'],['HKUST','hkust'],['港科广','hkustgz'],['CUHK-SZ','cuhksz'],['港中深','cuhksz']]){
+    const rows=search(term);
+    assert.ok(rows.length>0,term);
+    assert.ok(rows.every(x=>x.program.universityId===id),term);
+  }
+  assert.ok(search('HKU，计算机').some(x=>x.program.id==='hku-cs-rpg'));
+});
+
+test('optional JSON whitespace and local lookup hints cannot break the one MiB import limit',()=>{
+  const value=backup(),cap=1024*1024;
+  const full={...value,notes:'x'.repeat(cap-Buffer.byteLength(JSON.stringify({...value,notes:''}))-4)};
+  for(const raw of [L.serializePortable(full), L.serializePortable(full,[['teacher','school']])]){
+    assert.ok(Buffer.byteLength(raw)<=cap);
+    assert.deepEqual(JSON.parse(raw),full);
+    assert.doesNotThrow(()=>L.parsePortable(raw,C));
+  }
+  assert.throws(()=>L.serializePortable({...full,notes:full.notes+'老师'}), /1 MiB/);
+});

@@ -57,3 +57,20 @@ class FreshnessAuditTests(unittest.TestCase):
         })
         self.assertEqual(report["oldestVerifiedPrograms"][0]["id"], "mixed")
         self.assertEqual(report["oldestVerifiedPrograms"][0]["lastCheckedAt"], "2026-10-01")
+
+    def test_hong_kong_day_title_and_linked_evidence(self):
+        report = self.run_catalog({
+            "sources": [{"id": "d", "checkedAt": "2026-10-04"}],
+            "programs": [{
+                "id": "p", "name": "计算机", "universityId": "hk", "cycle": "2027/28",
+                "deadlines": [{"at": "2026-12-04T16:00:00Z", "sourceIds": ["d"]}],
+                "deadlineNotice": "两份日期待确认",
+            }],
+        })
+        row = report["deadlines"]["upcomingWithin30Days"][0]
+        self.assertEqual(row["title"], "计算机")
+        self.assertEqual(row["date"], "2026-12-05")
+        self.assertEqual(row["notice"], "两份日期待确认")
+        self.assertEqual(row["cycle"], "2027/28")
+        self.assertEqual(report["oldestVerifiedPrograms"][0]["lastCheckedAt"], "2026-10-04")
+        self.assertEqual(report["gaps"]["missingRequirements"][0]["title"], "计算机")
